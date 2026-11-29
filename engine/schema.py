@@ -74,7 +74,7 @@ def api_schema(sch):
     return out
 
 
-_TYPES = {"object": dict, "array": list, "string": str, "integer": int, "boolean": bool, "null": type(None)}
+_TYPES = {"object": dict, "array": list, "string": str, "integer": int, "number": (int, float), "boolean": bool, "null": type(None)}
 
 
 def validate(obj, sch: dict = PIECE_SCHEMA, path: str = "$") -> list:
