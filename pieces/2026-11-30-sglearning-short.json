@@ -105,12 +105,13 @@
  "kind": "short",
  "publish_day": "2026-11-30",
  "reasons": [
-  "duration: 34.4s, allowed 40-178s"
+  "duration: 34.4s, allowed 40-178s",
+  "audit 29 Nov: the first script was 34 s, used 3 figures and left 5 of 8 facts unused; rewritten from its own sheet (judge's ruling, the firm's duty, OpenAI's own definition and terms); 9 scenes, lint and numbers pass"
  ],
  "script": {
   "captions": {
    "instagram": {
-    "caption": "ChatGPT ne poore confidence ke saath jhooth kyun bola? New York ke court mein ek lawyer par 5,000 dollar ka fine laga kyunki AI ne 6 nakli cases invent kar diye the. AI fact-checker nahi hai, ye bas agla sabse matching word jodta hai.\n\nYeh us dost ko bhejo, jo office ka saara kaam AI se karwata hai.",
+    "caption": "ChatGPT ne 6 jhoothe court case bana diye aur ek lawyer par 5,000 dollar ka fine laga. Saal 2023, New York. OpenAI khud kehta hai ki ChatGPT facts dhoondhta nahi, sabse mumkin agla shabd jodta hai. Isliye jawab khud check karo.\n\nYeh us dost ko bhejo, jo office ka saara kaam AI se karwata hai.",
     "hashtags": [
      "#SeedhiBaat",
      "#LearningWithSG",
@@ -140,90 +141,104 @@
   "cards": [],
   "carousel": false,
   "end_question": "Yeh us dost ko bhejo, jo office ka saara kaam AI se karwata hai.",
-  "hook": "ChatGPT ne poore confidence se itna bada jhooth kyun bola?",
+  "hook": "ChatGPT ne poore confidence se 6 jhoothe court case bana diye. Kyun?",
   "scenes": [
-   {
-    "facts_used": [],
-    "label": "hook",
-    "visual": {
-     "card": null,
-     "prompt": "A glowing laptop on a dark wooden desk displaying a futuristic chatbot interface with legal text.",
-     "type": "art"
-    },
-    "vo": "ChatGPT ne poore confidence se itna bada jhooth kyun bola?"
-   },
    {
     "facts_used": [
      1
+    ],
+    "label": "hook",
+    "visual": {
+     "card": null,
+     "prompt": "A glowing laptop screen in a dark law office showing a confident chat interface, a stack of legal files beside it.",
+     "type": "art"
+    },
+    "vo": "ChatGPT ne poore confidence se 6 jhoothe court case bana diye. Kyun?"
+   },
+   {
+    "facts_used": [
+     1,
+     7
     ],
     "label": "setup",
     "visual": {
      "card": null,
-     "prompt": "A grand American courtroom with high wooden walls, an empty witness stand, and neat stacks of briefs.",
+     "prompt": "An experienced grey-haired lawyer at a desk full of law books typing on a laptop, seen from behind.",
      "type": "art"
     },
-    "vo": "New York ke ek lawyer ne court mein airline par case kiya."
-   },
-   {
-    "facts_used": [
-     7
-    ],
-    "label": "choice",
-    "visual": {
-     "card": null,
-     "prompt": "An elderly male lawyer with spectacles sitting in an office surrounded by heavy law books, looking at a screen.",
-     "type": "art"
-    },
-    "vo": "Unhone research ke liye AI use kiya, 30 saal ke experience ke baad."
+    "vo": "Saal 2023, New York. Vakeel Steven Schwartz ko 30 saal ka tajurba tha. Research ChatGPT se karwayi."
    },
    {
     "facts_used": [
      1
     ],
-    "label": "choice_detail",
+    "label": "twist",
     "visual": {
      "card": null,
-     "prompt": "Close-up of a computer monitor showing bullet points of fictitious court cases with legal citations.",
+     "prompt": "A judge's bench in an American courtroom, a court clerk holding up an empty file folder.",
      "type": "art"
     },
-    "vo": "ChatGPT ne 6 purane legal cases nikal kar saamne rakh diye."
+    "vo": "ChatGPT ne 6 purane cases diye. Court mein pata chala, woh duniya mein the hi nahi!"
    },
    {
     "facts_used": [
-     1
+     2
     ],
-    "label": "cost",
+    "label": "stakes",
     "visual": {
      "card": null,
-     "prompt": "A view of an empty elevated judge bench with an open law book, a wooden gavel, and sunlight cutting through dust.",
+     "prompt": "A wooden gavel and brass scales of justice on a judge's bench in warm light, no faces.",
      "type": "art"
     },
-    "vo": "Lekin court mein pata chala, wo 6 cases duniya mein the hi nahi!"
+    "vo": "Judge ne kaha: AI galat nahi, par court mein jama papers ki zimmedari vakeel ki."
    },
    {
     "facts_used": [
      0
     ],
-    "label": "penalty",
+    "label": "stakes",
     "visual": {
      "card": null,
-     "prompt": "A formal court penalty order paper lying on a dark desk with an official red seal and stamp.",
+     "prompt": "A hand signing a cheque at a wooden desk beside a gavel, close view.",
      "type": "art"
     },
-    "vo": "Fictitious cases file karne ke jurm mein, unpar 5,000 dollar ka fine laga."
+    "vo": "Do vakeelon aur unki firm par 5,000 dollar ka fine laga."
    },
    {
     "facts_used": [
-     4,
-     5
+     4
     ],
-    "label": "twist",
+    "label": "cause 1",
     "visual": {
      "card": null,
-     "prompt": "Conceptual digital network of glowing text nodes and statistical lines connecting random words together.",
+     "prompt": "A dark keyboard with glowing letters rising and linking into a chain of words in the air.",
      "type": "art"
     },
-    "vo": "AI sach nahi janta, wo bas sabse milta-julta agla word jodta hai."
+    "vo": "Jhooth kyun? OpenAI khud kehta hai, ChatGPT facts dhoondhta nahi. Woh sabse mumkin agla shabd jodta hai."
+   },
+   {
+    "facts_used": [
+     5
+    ],
+    "label": "cause 2",
+    "visual": {
+     "card": null,
+     "prompt": "An old book whose printed lines shimmer and change as a hand turns the pages, dim library light.",
+     "type": "art"
+    },
+    "vo": "Ise hallucination kehte hain: jhooti date, jhooti citation, par bharosemand tone mein."
+   },
+   {
+    "facts_used": [
+     6
+    ],
+    "label": "resolution",
+    "visual": {
+     "card": null,
+     "prompt": "A person at a home desk comparing a laptop answer with a printed official document, a magnifying glass over it.",
+     "type": "art"
+    },
+    "vo": "OpenAI ke terms bhi kehte hain: jawab khud check karo."
    },
    {
     "facts_used": [
@@ -232,7 +247,7 @@
     "label": "send",
     "visual": {
      "card": null,
-     "prompt": "A young professional in a corporate office cubicle nervously staring at a chatbot screen while typing an email.",
+     "prompt": "A young Indian office worker at a desk in the evening asking a laptop for his work, a cup of tea beside him.",
      "type": "art"
     },
     "vo": "Yeh us dost ko bhejo, jo office ka saara kaam AI se karwata hai."
@@ -253,7 +268,7 @@
   },
   "title": "ChatGPT ne *jhooth* kyun bola? 🤖"
  },
- "status": "qa_failed",
+ "status": "written",
  "timings": [
   0.0,
   4.047,
