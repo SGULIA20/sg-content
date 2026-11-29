@@ -152,7 +152,8 @@
   "review: redrawing 4 picture(s) before upload",
   "crashed: CalledProcessError: Command '['ffmpeg', '-v', 'error', '-y', '-stream_loop', '-1', '-i', '/home/runner/work/sg-content/sg-content/out/2026-11-29-arthvan-short/move11.mp4', '-loop', '1', '-i', '/home/runner/work/sg-conten",
   "the build was stopped while assembling it (28 Nov); resumed from drawn so the script, voice and pictures are not made again",
-  "waiting for the founder's intro clip until 29 Nov 11:30 UTC"
+  "waiting for the founder's intro clip until 29 Nov 11:30 UTC",
+  "audit 29 Nov: dates and the 1915 patent and 1997 investigation added from its fact sheet; the Warren claim worded as on the sheet; clips cut in; voiced again"
  ],
  "script": {
   "captions": {
@@ -215,7 +216,7 @@
      "prompt": "Photorealistic documentary-style photo, early 1970s small Connecticut apartment, a young woman in a nursing student uniform seen from behind unwrapping a gift box with a cloth rag doll inside, warm lamp light, autumn evening through the window, no text",
      "type": "art"
     },
-    "vo": "Saal 1970, Connecticut. Nursing student ko kapde ki gudiya milti hai. Phir ghar mein parche milne lagte hain."
+    "vo": "Saal 1970, Connecticut. Kehte hain, ek nursing student ko kapde ki gudiya mili. Phir roommates ko parche milne lage."
    },
    {
     "facts_used": [
@@ -227,7 +228,7 @@
      "prompt": "Photorealistic close view of small sheets of old parchment paper scattered on a kitchen table in a 1970s apartment, faint unreadable pencil scribbles, a cold cup of coffee beside them, dim morning light, unsettling mood, no readable text",
      "type": "art"
     },
-    "vo": "Haath se likhe parche. Likha hai: madad karo. Likha kisne?"
+    "vo": "Haath se likhe parche. Daawa: likha tha madad karo. Likha kisne?"
    },
    {
     "facts_used": [
@@ -243,7 +244,7 @@
    },
    {
     "facts_used": [
-     0
+     8
     ],
     "label": "legend",
     "visual": {
@@ -251,7 +252,7 @@
      "prompt": "Photorealistic documentary photo, a 1970s couple of paranormal investigators seen from behind at an apartment doorway, the man in a jacket, the woman in a long coat, rain on the porch, a dark staircase ahead, grave mood, no text, no recognisable faces",
      "type": "art"
     },
-    "vo": "Phir aate hain bhoot-shikari Ed aur Lorraine Warren. Unka daawa: yeh bachchi nahi, shaitaan hai."
+    "vo": "Phir aate hain bhoot-shikari Ed aur Lorraine Warren. Unka daawa: gudiya mein khatarnaak shakti hai."
    },
    {
     "facts_used": [
@@ -280,7 +281,8 @@
    },
    {
     "facts_used": [
-     6
+     6,
+     4
     ],
     "label": "archaeology",
     "visual": {
@@ -288,7 +290,7 @@
      "prompt": "Photorealistic split view: on the left a pale cracked porcelain doll with glass eyes in a dark room, on the right an ordinary soft cloth rag doll with red yarn hair and a simple dress in daylight, sharp contrast, no text",
      "type": "art"
     },
-    "vo": "Film wali darawni chini ki gudiya yaad hai? Asli waisi hai hi nahi. Smithsonian ke mutabik, yeh factory wali Raggedy Ann hai. Kapde ki aam gudiya."
+    "vo": "Film wali darawni chini ki gudiya yaad hai? Asli waisi hai hi nahi. Smithsonian ke mutabik, yeh factory wali Raggedy Ann hai. Uska design patent 1915 ka hai."
    },
    {
     "facts_used": [
@@ -316,7 +318,7 @@
    },
    {
     "facts_used": [
-     7,
+     5,
      8
     ],
     "label": "disputed",
@@ -325,7 +327,7 @@
      "prompt": "Photorealistic, a modern investigator's desk with a magnifying glass, a notebook and old photographs of a 1970s apartment spread out, a cloth doll in a photo print, cool daylight, calm analytical mood, no readable text",
      "type": "art"
     },
-    "vo": "Upar se darr, jo suna wahi dikhne lagta. Jaanch karne wale bole: kisse hain, sabut nahi."
+    "vo": "Upar se darr, jo suna wahi dikhne lagta. 1997 mein New England Skeptical Society ne kaha: kisse hain, sabut nahi."
    },
    {
     "facts_used": [
@@ -366,7 +368,7 @@
   },
   "title": "*Annabelle* gudiya khud kamra badalti thi? 😱"
  },
- "status": "intro-wait",
+ "status": "written",
  "timings": [
   0.0,
   5.272,
