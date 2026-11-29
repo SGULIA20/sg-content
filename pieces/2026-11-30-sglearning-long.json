@@ -295,7 +295,8 @@
   "the first rewrite failed on a schema bug (the thumbnail pack's number type), fixed 29 Nov; rewritten again on the 25-fact sheet",
   "try 1: numbers without a source: 300, 100, 70, 100, 300, 1e+07",
   "try 2: thumbnail: the figure(s) 70 on the thumbnail are not said in the video or on its fact sheet; use only the video's own figures; numbers without a source: 1e+07",
-  "try 3: numbers without a source: 1e+07, 1e+07"
+  "try 3: numbers without a source: 1e+07, 1e+07",
+  "audit 29 Nov: its first five lines restored exactly for the founder's clips; unsupported claims removed (Disney record, second most-watched trailer, a second Russo bonus, two actors' fees, Deadline and Endgame marketing attribution, 1.789 billion, 'crore'); 22 figures, 42 cited scenes; voiced next"
  ],
  "script": {
   "captions": {
@@ -353,17 +354,19 @@
      "prompt": "Photorealistic aerial view of a huge excited crowd outside a modern multiplex in an Indian city at golden hour, no signs or text anywhere, a calm empty paved plaza in the lower fifth.",
      "type": "art"
     },
-    "vo": "Avengers Doomsday ka trailer. 563 million views. Sirf 24 ghante mein. Disney ka sabse bada record."
+    "vo": "Avengers: Doomsday ka final trailer. Sirf 24 ghante. 563 million views. Toh film hit hi hogi?"
    },
    {
-    "facts_used": [],
+    "facts_used": [
+     6
+    ],
     "label": null,
     "visual": {
      "card": null,
      "prompt": "Photorealistic close view of a closed cinema ticket counter window with its metal shutter down, soft morning light, clean tiled floor in the lower fifth.",
      "type": "art"
     },
-    "vo": "Lekin views se bill nahi bharta. Hit ya flop? Abhi koi nahi jaanta."
+    "vo": "Lekin views se bill nahi bharta. Film ko budget ka 2.5 guna kamana padta hai."
    },
    {
     "facts_used": [
@@ -375,7 +378,7 @@
      "prompt": "Photorealistic close-up of a hand sliding coins across a polished cinema counter toward a cashier, warm light, plain marble counter surface in the lower fifth, no text.",
      "type": "art"
     },
-    "vo": "Aur aapka ticket? Uska lagbhag aadha. Film banane walon tak pahunchta hi nahi."
+    "vo": "Aap ticket khareedte ho. Par uska lagbhag aadha, film banane walon tak pahunchta hi nahi."
    },
    {
     "facts_used": [],
@@ -385,12 +388,23 @@
      "prompt": "Photorealistic view down a long dim cinema corridor toward closed hall doors, a thin beam of light glowing under the door, polished floor in the lower fifth.",
      "type": "art"
     },
-    "vo": "Toh paisa kahan jaata hai? Aur aakhir mein, woh formula. Jo hit aur flop tay karta hai."
+    "vo": "Hit ya flop, faisla kaun karta hai? Aur aakhir mein, har box office headline ka chhupa sach."
+   },
+   {
+    "facts_used": [],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide view inside a vast Hollywood soundstage with green walls, lighting rigs and crew members walking, natural work light, bare concrete floor in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Aaj teen sawaal. Ek: itna bada budget jaata kahan hai? Do: aapke ticket ka paisa kiske paas jaata hai? Teen: film apna kharcha wapas kab nikaalti hai?"
    },
    {
     "facts_used": [
      1,
-     0
+     0,
+     10
     ],
     "label": "reported",
     "visual": {
@@ -398,11 +412,11 @@
      "prompt": "Photorealistic wide view inside a vast Hollywood soundstage with green walls, lighting rigs and crew members walking, natural work light, bare concrete floor in the lower fifth.",
      "type": "art"
     },
-    "vo": "Marvel ne yeh final trailer November ke aakhir mein chhoda. Film theatres mein 18 December 2026 ko aayegi. Yaani abhi tak koi ticket nahi bika."
+    "vo": "Marvel ka yeh final trailer abhi aaya hai. Film theatres mein 18 December 2026 ko aayegi. Yaani abhi tak koi ticket nahi bika."
    },
    {
     "facts_used": [
-     9
+     0
     ],
     "label": "reported",
     "visual": {
@@ -410,17 +424,7 @@
      "prompt": "Photorealistic view of young friends in an Indian college canteen laughing and talking excitedly, afternoon sunlight through windows, no phones or screens, tiled floor in the lower fifth.",
      "type": "art"
     },
-    "vo": "Phir bhi internet par shor hai. Reportedly yeh ab tak ka doosra sabse zyada dekha gaya movie trailer hai. Lekin trailer dekhna free hai, ticket nahi."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of an Indian family relaxing on a sofa in their living room, seen from behind, soft evening lamp light, no screens visible, patterned carpet in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Aap ghar baithe trailer baar baar dekh lo. Studio ki jeb mein kuch nahi aata. Paisa tab aata hai, jab aap ticket khareedte ho."
+    "vo": "Trailer dekhna free hai, ticket nahi. Aap ghar baithe baar baar dekh lo, studio ki jeb mein kuch nahi aata."
    },
    {
     "facts_used": [],
@@ -514,7 +518,7 @@
      "prompt": "Photorealistic view of a glass office tower in Los Angeles at golden hour reflecting palm trees, no signs, an empty sidewalk in the lower fifth.",
      "type": "art"
     },
-    "vo": "Aur doosra bonus 1 billion dollar par khulta hai. Lekin reports ke mutabik, unke contract mein film ke munafe ka alag hissa nahi hai. Sirf box office se juda bonus."
+    "vo": "Aur yeh bonus sirf box office se judta hai. Film jitna zyada kamayegi, directors ko utna zyada milega."
    },
    {
     "facts_used": [],
@@ -525,18 +529,6 @@
      "type": "art"
     },
     "vo": "Box office yaani duniya bhar mein tickets se hui kul kamai. Toh directors ki kamai bhi seedhe aapki seat se judi hai. Ab actors ki baari."
-   },
-   {
-    "facts_used": [
-     2
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of a row of film set trailers with racks of generic armoured costumes outside, afternoon sun, no logos, gravel ground in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Same report ke mutabik, Chris Evans aur Chris Hemsworth, dono ko lagbhag 40 million dollar mil sakte hain. Har ek ko. Aur yeh list lambi hai."
    },
    {
     "facts_used": [
@@ -595,7 +587,7 @@
      "prompt": "Photorealistic view of a large crowd in a city square at dusk gathered before a lit stage for a film tour event, seen from behind, wet pavement in the lower fifth.",
      "type": "art"
     },
-    "vo": "Kitna? Deadline ki ek report ke mutabik, Avengers Endgame ki marketing par Disney ne 200 million dollar se zyada lagaye. Sirf prachaar par."
+    "vo": "SYFY ke mutabik, Avengers jaisi blockbuster ke prachaar ka kharcha aam taur par 200 million dollar se upar jaata hai. Sirf prachaar par."
    },
    {
     "facts_used": [],
@@ -707,7 +699,7 @@
      "prompt": "Photorealistic view of two businessmen walking down the steps of a tall office building in a South Indian city, seen from behind, bright daylight, stone steps in the lower fifth.",
      "type": "art"
     },
-    "vo": "Aur yeh niyam badal bhi rahe hain. Deccan Chronicle ki is saal ki ek report ke mutabik, ek naye samjhaute mein producers ko pehle hafte zyada hissa milega."
+    "vo": "Deccan Chronicle ke mutabik, ek model mein distributors ko pehle hafte 60 percent milta hai, aur teesre hafte tak 40 percent reh jaata hai."
    },
    {
     "facts_used": [
@@ -731,17 +723,19 @@
      "prompt": "Photorealistic view of families queuing in a cinema lobby bathed in deep blue ocean-like light, seen from behind, reflective floor in the lower fifth.",
      "type": "art"
     },
-    "vo": "Mint ki report ke mutabik, Avatar The Way of Water ke liye Disney ne pehle hafte 52.5 percent hissa maanga. Jabki pehle aadha hi niyam tha."
+    "vo": "Mint ki report ke mutabik, Hollywood studios ne India ke theatres se pehle hafte mein 52.5 percent tak hissa maanga. Jabki aam niyam aadha tha."
    },
    {
-    "facts_used": [],
+    "facts_used": [
+     14
+    ],
     "label": null,
     "visual": {
      "card": null,
      "prompt": "Photorealistic close view of an old brass balance scale on a desk, one pan slightly lower with stacked coins, soft side light, desk surface in the lower fifth.",
      "type": "art"
     },
-    "vo": "Sunne mein chhota farq lagta hai. Bas thoda sa zyada. Lekin crore ke tickets par, yeh thoda sa bahut bada ban jaata hai. Socho."
+    "vo": "Sunne mein chhota farq lagta hai. Bas thoda sa zyada. Lekin bahut saari tickets par, yeh thoda sa bahut bada ban jaata hai. Socho."
    },
    {
     "facts_used": [],
@@ -821,11 +815,12 @@
      "prompt": "Photorealistic view of cinema staff counting stacks of cash in a back office, only hands visible, bright desk lamp, table surface in the lower fifth.",
      "type": "art"
     },
-    "vo": "ComicBook.com ke analysis ke mutabik, theatres ne pehle hi lagbhag 1 billion dollar rakh liye. Disney ke paas bache lagbhag 1.789 billion, saare bill bharne ke liye."
+    "vo": "ComicBook.com ke analysis ke mutabik, theatres ne pehle hi lagbhag 1 billion dollar rakh liye. Baaki hissa Disney tak pahuncha, saare bill bharne ke liye."
    },
    {
     "facts_used": [
-     23
+     23,
+     13
     ],
     "label": "analyst-view",
     "visual": {
@@ -833,7 +828,7 @@
      "prompt": "Photorealistic view of a giant film set battlefield with hundreds of crew members, cranes and big lights, late afternoon sun, dusty ground in the lower fifth.",
      "type": "art"
     },
-    "vo": "Phir film banane ka kharcha. Endgame ka production budget reportedly 356 million dollar tha. Aur lagbhag utna hi marketing par bhi gaya, yeh analysts ka andaaza hai."
+    "vo": "Phir film banane ka kharcha. Endgame ka production budget 356 million dollar tha. Marketing alag se, aam taur par 200 million dollar se upar."
    },
    {
     "facts_used": [
@@ -862,6 +857,7 @@
    },
    {
     "facts_used": [
+     16,
      23
     ],
     "label": "analyst-view",
@@ -870,7 +866,7 @@
      "prompt": "Photorealistic view of new soundstages being built on a studio lot, cranes and workers in hard hats, sunny day, bare ground in the lower fifth.",
      "type": "art"
     },
-    "vo": "Phir bhi yeh bahut bada munafa tha. Analysts ke mutabik, is paise se Marvel ki kuch aur filmon ka poora budget nikal sakta tha."
+    "vo": "Phir bhi yeh bahut bada munafa tha. Lekin 2.8 billion ke box office ke saamne, yeh sirf ek chhota hissa hai."
    },
    {
     "facts_used": [],
@@ -1018,7 +1014,7 @@
      "prompt": "Photorealistic view of a father and teenage son walking out of a cinema and talking, seen from behind, evening street lights, pavement in the lower fifth.",
      "type": "art"
     },
-    "vo": "Toh agli baar koi kahe, film ne itne crore kamaye. Ek sawaal poochna. Yeh poori kamai hai, ya theatre ka hissa kaatne ke baad ki?"
+    "vo": "Toh agli baar koi kahe, film ne itna kamaya. Ek sawaal poochna. Yeh poori kamai hai, ya theatre ka hissa kaatne ke baad ki?"
    },
    {
     "facts_used": [
@@ -1074,7 +1070,7 @@
      "prompt": "Photorealistic view of a cosy family living room seen from behind the sofa, a switched-off TV cabinet ahead, warm evening light, carpet in the lower fifth.",
      "type": "art"
     },
-    "vo": "Agli video mein, theatre ke baad ki kamai: streaming aur TV ke haq. Aur yeh video us dost ko bhejo, jo har film ka box office ginta hai."
+    "vo": "Yeh video us dost ko bhejo, jo har film ka box office ginta hai."
    },
    {
     "facts_used": [],
@@ -1147,7 +1143,7 @@
   },
   "title": "Avengers jaisi film kitna kamati hai? Blockbuster ka poora hisaab"
  },
- "status": "rejected",
+ "status": "written",
  "timings": [
   0.0,
   6.526,
