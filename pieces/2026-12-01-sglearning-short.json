@@ -130,11 +130,12 @@
    "research": 1
   },
   "cost": {
-   "inr": 16.5,
-   "usd": 0.044908,
+   "inr": 18.0,
+   "usd": 0.112648,
    "voice": 8
   },
   "drafts": 2,
+  "intro_sent": "2026-11-29T08:43:11+00:00",
   "music": {
    "by": "Kevin MacLeod (incompetech.com)",
    "licence": "CC BY 4.0",
@@ -155,7 +156,8 @@
  "publish_day": "2026-12-01",
  "reasons": [
   "try 1: facts: only 1 different numbers or years spoken, need at least 3; put the strongest figures and dates of the fact sheet in the hook and the middle lines, in digits",
-  "review: redrawing 1 picture(s) before upload"
+  "review: redrawing 1 picture(s) before upload",
+  "waiting for the founder's intro clip until 01 Dec 11:30 UTC"
  ],
  "script": {
   "captions": {
@@ -301,7 +303,7 @@
   },
   "title": "Antibiotic ab *fail* kyun ho rahi hai? 💊"
  },
- "status": "voiced",
+ "status": "intro-wait",
  "timings": [
   0.0,
   5.625,
@@ -319,6 +321,52 @@
    "Kya aapne kabhi adhoori antibiotic chhodi hai?"
   ],
   "id": "wk-2026-12-01-sglearning-short",
+  "intro": {
+   "aspect": "9:16",
+   "bridge": "",
+   "closing": "",
+   "options": [
+    {
+     "closing": "",
+     "question": "4.7 million log mare. Sirf 2021 mein. Dawai ab kaam nahi kar rahi. Bhai ne bas course beech mein chhoda. Kaise?",
+     "score": 6.7,
+     "text": "4.7 million log mare. Sirf 2021 mein. Dawai ab kaam nahi kar rahi. Bhai ne bas course beech mein chhoda. Kaise?",
+     "words": 21
+    },
+    {
+     "closing": "",
+     "question": "39 million jaanein ja sakti hain. Sirf 2050 tak. Superbugs ko hamne hi banaya. Sirf ek adhoori dawai se. Kaise?",
+     "score": 6.7,
+     "text": "39 million jaanein ja sakti hain. Sirf 2050 tak. Superbugs ko hamne hi banaya. Sirf ek adhoori dawai se. Kaise?",
+     "words": 20
+    },
+    {
+     "closing": "",
+     "question": "Viral bukhar mein antibiotic bekaar. Phir bhi sab khate hain. Bina prescription ke. 2021 mein 4.7 million mare. Yeh kaise hua?",
+     "score": 6.3,
+     "text": "Viral bukhar mein antibiotic bekaar. Phir bhi sab khate hain. Bina prescription ke. 2021 mein 4.7 million mare. Yeh kaise hua?",
+     "words": 21
+    },
+    {
+     "closing": "",
+     "question": "Thoda sa bukhar aaya. Drawer ki purani antibiotic khayi. Bhai ne beech mein course chhoda. 2050 tak 39 million jaanein. Kaise?",
+     "score": 6.3,
+     "text": "Thoda sa bukhar aaya. Drawer ki purani antibiotic khayi. Bhai ne beech mein course chhoda. 2050 tak 39 million jaanein. Kaise?",
+     "words": 21
+    },
+    {
+     "closing": "",
+     "question": "Bina prescription ki antibiotic goli. Viral bukhar mein bilkul bekaar. Phir bhi sab khate hain. 2050 tak 39 million jaanein. Kyun?",
+     "score": 6.3,
+     "text": "Bina prescription ki antibiotic goli. Viral bukhar mein bilkul bekaar. Phir bhi sab khate hain. 2050 tak 39 million jaanein. Kyun?",
+     "words": 21
+    }
+   ],
+   "prompt": "9:16 vertical, 1080x1920, about 8 seconds, photorealistic and cinematic, bright vivid colour. Setting: A stark close-up of an opened blister pack of colorful antibiotic capsules lying next to an ominous dark petri dish under a harsh laboratory lamp, moody dramatic lighting. Time of day and light, overriding anything darker in the setting above: bright golden-hour sunlight or clear daylight, a blue or golden sky, warm saturated colours, his face and clothes fully lit; never night, dusk, storm clouds, lightning, fog, grey overcast, a dark or desaturated look. The background is real and in motion behind him (as fits the place: waves, mist, leaves, flags, lamps flickering, people walking, traffic, light shifting); never a still, flat or heavily blurred backdrop. Movement and framing: like a TV news reporter on location, he walks toward the camera while he speaks: he starts three or four steps back, seen from the knees up, walks steadily and confidently toward the lens, and stops at a medium shot from the waist up for the last words. His whole head and both shoulders stay inside the frame the whole time, with clear space above his hair and on both sides; do not crop the top of his head. Lighting: warm key light on the face, a soft rim light on the hair, matched to the scene; flattering, no harsh shadows, no dull or flat grey look. SG [locked] walking tall and lively, shoulders open, energetic and confident, wearing a white blazer over a white tee. His forehead is clean and bare: no tilak, no bindi, no vermilion or sandal-paste mark, no dot or line of any colour on his face. Speaks from the first frame, mouth matched to the words, steady eye contact with the lens. Face and delivery: an excited, high-energy presenter breaking a big story, full of life, as if he cannot wait to tell you. Bright, wide-awake eyes, lively eyebrows that lift on the question, an alert, bright, wide-awake face with a light, friendly smile. On the question his voice rises with excitement as he strides closer. On the last line a firm, energetic nod with bright, eager eyes. Natural blinking, lively head movement. Never sad, gloomy, worried, tired, sleepy, flat or bored; never a frown, never a blank face. Voice: energetic, upbeat, punchy and clear, a brisk pace, rising on the question, with a quick beat before the last line. Hands: energetic, natural gestures at chest height: a quick point toward the scene behind him on the question and an open palm toward the viewer on the last line; never limp, never hanging still by his sides. Camera: eye level, steady, holding its place as he walks up to it (a very slight slow push-in at most), slight handheld feel. Empty hands, no prop. @SGLearning watermark in the top right corner, white, bold, 80% opacity. No captions, no subtitles, no other on-screen text. No hologram, no floating screen, no graph, no chart, no laptop, tablet, monitor, TV or glowing blue panel anywhere in the frame. Export at 1080x1920.",
+   "question": "4.7 million log mare. Sirf 2021 mein. Dawai ab kaam nahi kar rahi. Bhai ne bas course beech mein chhoda. Kaise?",
+   "text": "4.7 million log mare. Sirf 2021 mein. Dawai ab kaam nahi kar rahi. Bhai ne bas course beech mein chhoda. Kaise?",
+   "words": 21
+  },
   "summary": "Explains antibiotic resistance: overuse and unfinished courses let bacteria adapt. Verify the WHO and Lancet estimates of yearly deaths linked to resistant infections, and what actually helps (finish the course only as prescribed, no self-medication).",
   "target_minutes": null,
   "title": "Antibiotic ab kaam kyun nahi karti?",
@@ -331,6 +379,6 @@
   "voice": "voice_1kn3blc2u13l",
   "weekly": true
  },
- "updated": "2026-11-29T08:05:08+00:00",
+ "updated": "2026-11-29T08:43:59+00:00",
  "writer": "gemini"
 }
