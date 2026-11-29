@@ -101,3 +101,15 @@ def test_a_figure_on_the_thumbnail_must_be_a_figure_of_the_video():
     assert lint.pack_hits(p) == []
     p.script["thumbnail"]["pack"] = {**PACK, "l1": "सोना **99.9%** गिरा"}
     assert any("99.9" in r for r in lint.pack_hits(p))
+
+
+def test_a_script_with_a_thumbnail_pack_validates_against_the_schema():
+    """29 Nov 2026: the pack's numeric `value` made every draft fail with KeyError 'number' because the validator had no 'number' type."""
+    from engine import schema
+    s = good_script()
+    s["thumbnail"] = {"name": "GOLD", "name_hi": "सोना", "words": ["24.6%", "CRASH"], "words_hi": ["24.6%", "क्रैश"], "scene": "gold bars",
+                      "pack": {"l1": "a", "l2": "b", "l3": "c", "inset": [{"label": "x", "value": 15}, {"label": "y", "value": 24.6}],
+                               "doc": {"title": "T", "rows": [["a", "b"]], "total": ["c", "d"]}, "chips": ["one", "two", "three"]}}
+    assert schema.validate(s) == []
+    s["thumbnail"]["pack"]["inset"][0]["value"] = "fifteen"
+    assert any("expected number" in e for e in schema.validate(s))
