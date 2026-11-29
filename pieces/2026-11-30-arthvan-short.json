@@ -72,7 +72,7 @@
   "cost": {
    "inr": 51.0,
    "usd": 0.37217,
-   "voice": 11
+   "voice": 15
   },
   "drafts": 1,
   "ig_story_id": "skipped: Reel over 60 s",
@@ -82,6 +82,19 @@
    "licence": "CC BY 4.0",
    "title": "Truth of the Legend"
   },
+  "scene_clips": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
   "sound": "track",
   "watch": {
    "best_change": "Open on the twist instead of saving it for 43 seconds, e.g. 'Mathura mein Chhathi Maiya ki patthar ki murti mili hai, phir ghat par kyun nahi?' over the Shashthi statue, so the first second carries a real surprise.",
@@ -100,7 +113,8 @@
  "reasons": [
   "review: redrawing 3 picture(s) before upload",
   "waiting for the founder's intro clip until 30 Nov 11:30 UTC",
-  "audit 29 Nov: dates added (200 BCE, 1st-3rd century CE, 8th-15th century CE), the unsourced Usha attribution replaced by what the sheet says; clips cut in; voiced again"
+  "audit 29 Nov: dates added (200 BCE, 1st-3rd century CE, 8th-15th century CE), the unsourced Usha attribution replaced by what the sheet says; clips cut in; voiced again",
+  "waiting for the founder's intro clip until 30 Nov 11:30 UTC"
  ],
  "script": {
   "captions": {
@@ -292,19 +306,19 @@
   },
   "title": "Chhathi Maiya ki *murti* kyun nahi? 🤯"
  },
- "status": "written",
+ "status": "intro-wait",
  "timings": [
   0.0,
-  5.845,
-  15.762,
-  23.837,
-  29.525,
-  35.994,
-  41.631,
-  49.151,
-  57.23,
-  64.647,
-  71.726
+  5.396,
+  15.313,
+  23.388,
+  29.076,
+  35.545,
+  41.182,
+  48.039,
+  54.577,
+  63.704,
+  70.782
  ],
  "topic": {
   "allowed_sources": [
@@ -385,6 +399,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-11-28T16:45:55+00:00",
+ "updated": "2026-11-29T01:17:18+00:00",
  "writer": "claude"
 }
