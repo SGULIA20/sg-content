@@ -1,0 +1,1143 @@
+{
+ "channel": "sglearning",
+ "facts": [
+  {
+   "label": "reported",
+   "number": null,
+   "quote": "India's Gukesh Dommaraju is defending his world chess championship against fast-rising Uzbek grandmaster Javokhir Sindarov in the youngest world title match in chess history.",
+   "source_date": "2026-11-28",
+   "source_name": "The Guardian",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENeh_9WWtbs2CMyctPOvVOTOHPU5lrdKrq8BVHgk-GA7kf2n7C2r9oa8KPQjzCKuGhkSaNh2HuIVcB7p2Cu9v-CYfzUSdvMupPhwkVV3pS3uvfoy9peJRv1ujCxDOiu_GsCutQtqPVRLXDVOtvOQz5OyXAUZr0t4K1u4l4F_IfVgsjCNIDnSDMEZ-AGCXsy9GulSTVLFZH",
+   "text": "Defending champion Gukesh Dommaraju is competing against Uzbek grandmaster Javokhir Sindarov in Geneva in the youngest World Chess Championship match in history.",
+   "unit": null
+  },
+  {
+   "label": "official",
+   "number": 7.5,
+   "quote": "The first player to 7½ points wins the match, and play stops the moment that score is reached — a match can therefore end before game fourteen.",
+   "source_date": "2026-11-28",
+   "source_name": "International Chess Federation",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtaBm_HG0tTkEedKKwYFM1WfN3NzThOUYBMjVaNzBffEzckkJfXnLIxy2kjpKUS3v2q7Qta6uKSauyh8cZii8ui5b1M1rNHZtPSXXXlYVWm0thOyUKqFf-UBPodvWE84w1H2Y=",
+   "text": "The World Championship match is contested across 14 classical games, where reaching 7.5 points secures victory.",
+   "unit": "points"
+  },
+  {
+   "label": "official",
+   "number": 120.0,
+   "quote": "Moves 1–40, 120 minutes. Move 41 onward, 30 minutes added, plus 30 seconds per move.",
+   "source_date": "2026-11-28",
+   "source_name": "International Chess Federation",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtaBm_HG0tTkEedKKwYFM1WfN3NzThOUYBMjVaNzBffEzckkJfXnLIxy2kjpKUS3v2q7Qta6uKSauyh8cZii8ui5b1M1rNHZtPSXXXlYVWm0thOyUKqFf-UBPodvWE84w1H2Y=",
+   "text": "Each classical game provides 120 minutes for the opening 40 moves before adding 30 minutes and a 30-second increment starting at move 41.",
+   "unit": "minutes"
+  },
+  {
+   "label": "official",
+   "number": 40.0,
+   "quote": "The players cannot agree a draw before Black has completed move 40.",
+   "source_date": "2026-11-28",
+   "source_name": "International Chess Federation",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtaBm_HG0tTkEedKKwYFM1WfN3NzThOUYBMjVaNzBffEzckkJfXnLIxy2kjpKUS3v2q7Qta6uKSauyh8cZii8ui5b1M1rNHZtPSXXXlYVWm0thOyUKqFf-UBPodvWE84w1H2Y=",
+   "text": "Players are barred from agreeing to a draw before Black has completed 40 moves on the board.",
+   "unit": "moves"
+  },
+  {
+   "label": "official",
+   "number": 2.0,
+   "quote": "Both contenders once again displayed a high level of play, eventually steering the game towards a draw.",
+   "source_date": "2026-11-28",
+   "source_name": "International Chess Federation",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-LBI-_KON7INxh-gcPZtSjkTiDqPLVlXWLaeBcrByVYvK-SYRMmaUrsS75ZabbwHwI76zGmd-Lu10cF2lka9840IGLxJ8X4701vtcRhOSdvx5fRIkuaPcE6YGYQYqsBgKXVNJd3bSfvfNWRXUkbbocHh-gA4fBogG7i9wcwF0m6a3rl0k8UIDmOzm3itP2MTbttjmRMWqrKH0Ixdtb9-EvvyBVQ7v0VR9",
+   "text": "The fourth game of the 2026 match concluded in a draw after 34 moves, leaving the overall match score tied at 2-2.",
+   "unit": "points"
+  },
+  {
+   "label": "reported",
+   "number": 7.0,
+   "quote": "If the score is locked at 7-7 after the conclusion of the 14 games, the contest will move into tie-breaks, which are slated for December 12.",
+   "source_date": "2026-11-24",
+   "source_name": "Sportstar",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUUcVByVBeKY7gwtQczjtLQT88buDERGgQnRL3zNwZwW7o9ytIB9o5GVXhZ5fEh-n8JGYq3qLEYi5Hed9VOcAchbRU703PjQX1Lvdkv4T_j5utvHNr0FVcsPMoivl4XVEidOKDEs9Moew8MltHRivgfTd0yW2150dKj0XTVXnLQWH7WmFl_x4qeWmbSn94oqtg1Q4SEbzH4duru7AZaFem7B5LmrLTXjPEnSku5b3d9QyDwf3RH8Jw7Ns8BwEJ_hObVASEbWz3BA==",
+   "text": "If the players finish deadlocked at 7-7 after the classical portion, the title will be settled via rapid and blitz tiebreaks on December 12.",
+   "unit": "points"
+  },
+  {
+   "label": "reported",
+   "number": 200000.0,
+   "quote": "In principle, each player receives $200,000 for every point scored through a game victory.",
+   "source_date": "2026-11-21",
+   "source_name": "ChessBase",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2HmUURb3u8lAqGPVPU06DctXdQu1RXT4DUqWxD271eI76rPbxZv9fgW2iNMIh1AqyZRxiEBUmWupEXJs6EVADgnxQBQUlBtDDGo3AGCUgRJTJk3jDcIc_BCYgBl9i9dQ1NOSYAvOxuMGJsdl1ks9LgjubVd0lshq14LPt",
+   "text": "Each player receives an individual bonus of $200,000 for each classical game won from the $2.5 million prize fund.",
+   "unit": "USD"
+  },
+  {
+   "label": "reported",
+   "number": 12.0,
+   "quote": "In the Carlsen-Caruana match last year all twelve regular games were drawn, so the title had to be decided in tiebreaks.",
+   "source_date": "2019-11-04",
+   "source_name": "ChessBase",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8_w9lrlXZR_sU5HSY722PPGYIyLn67pIbk8nfaFw5QZDW_9kKQhMnt1Q3cVE21E4PzWzhTwveioqTcIXQmsdHQ0CJutGrE5q1NoaTJHu6SXP4W97vaYACHAs1t-snnE6TNPlmD7XD08loxnUntaXiHZMS-x9mulirmRI=",
+   "text": "The 2018 World Chess Championship between Magnus Carlsen and Fabiano Caruana resulted in all 12 classical games ending in draws.",
+   "unit": "games"
+  },
+  {
+   "label": "official",
+   "number": 2.5,
+   "quote": "FIDE is pleased to announce the regulations for the Salesforce FIDE World Championship Match 2026, confirming the venue, format, schedule, and prize distribution for the meeting between reigning World Champion Grandmaster Gukesh D and his challenger, Grandmaster Javokhir Sindarov.",
+   "source_date": "2026-09-14",
+   "source_name": "FIDE",
+   "source_url": "https://worldchampionship.fide.com/sfsites/c/cms/delivery/media/MCGU35ATG3GJAIJOKHSBFYDOXAOI?channelId=0apVj0000000jA1",
+   "text": "On September 14, 2026, the International Chess Federation officially confirmed the regulations, schedule, and US$2.5 million prize fund for the world championship match between defending champion Gukesh D and challenger Javokhir Sindarov.",
+   "unit": "million USD"
+  },
+  {
+   "label": "official",
+   "number": 20.0,
+   "quote": "FACT SHEET – Game 2, Salesforce FIDE World Championship Match 2026. White: Gukesh Dommaraju; Black: Javokhir Sindarov; Result: ½–½; Opening: London System; Game length: 20 moves; Match score: 1–1.",
+   "source_date": "2026-11-28",
+   "source_name": "FIDE",
+   "source_url": "https://fide.com/news/salesforce-fide-world-championship-match-gukesh-and-sindarov-size-each-other-up",
+   "text": "On November 25, 2026, Game 2 ended in a rapid 20-move draw in the London System, keeping the score level at 1–1.",
+   "unit": "moves"
+  },
+  {
+   "label": "official",
+   "number": 7.5,
+   "quote": "The World Championship Match consists of 14 games. The player who scores 7.5 points or more wins the Match, and no further games are played.",
+   "source_date": "2026-09-14",
+   "source_name": "FIDE",
+   "source_url": "https://worldchampionship.fide.com/regulations",
+   "text": "On December 11, 2026, the 14-game classical series is scheduled to conclude, with either player needing at least 7.5 points to secure the world title.",
+   "unit": "points"
+  },
+  {
+   "label": "official",
+   "number": 4.0,
+   "quote": "Stage 1: Four games, 15 minutes + 10 seconds per move from move 1.",
+   "source_date": "2026-09-14",
+   "source_name": "FIDE",
+   "source_url": "https://worldchampionship.fide.com/regulations",
+   "text": "On December 12, 2026, a tiebreak day featuring an initial four-game rapid match is scheduled if the classical contest remains deadlocked at 7–7.",
+   "unit": "games"
+  },
+  {
+   "label": "analyst-view",
+   "number": 25.0,
+   "quote": "Typically, opening preparation lasts for the first 10-25 moves, with 25 moves of preparation often seen only in World Championships.",
+   "source_date": "2025-06-24",
+   "source_name": "The India Forum",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7p2QOiepfvpy7BY6kXnRrVXVr2G4Mp6Zqm6kmaCUDNYdPdnME6c_QuSdAG0x4ydx7DiE0DovH4pRB6ZjoSMP5LVQeGR_mbd0IEfs7lwRbbwBstbNov43XKV-7ZSjGgOu6KDGfJAQhCSP1qj1KGDViVeOs5csRjA==",
+   "text": "Deep opening preparation powered by chess engines typically stretches across 10 to 25 moves, with 25 moves of memorized home analysis routinely observed in World Championship games.",
+   "unit": "moves"
+  },
+  {
+   "label": "analyst-view",
+   "number": 8.0,
+   "quote": "These lines are a common energy-saving tactic in classical chess tournaments, where each game can last for as long as eight hours.",
+   "source_date": "2025-06-24",
+   "source_name": "The India Forum",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7p2QOiepfvpy7BY6kXnRrVXVr2G4Mp6Zqm6kmaCUDNYdPdnME6c_QuSdAG0x4ydx7DiE0DovH4pRB6ZjoSMP5LVQeGR_mbd0IEfs7lwRbbwBstbNov43XKV-7ZSjGgOu6KDGfJAQhCSP1qj1KGDViVeOs5csRjA==",
+   "text": "Elite competitors frequently steer into known drawn variations as an energy-saving tactic during classical tournaments where single games can stretch up to 8 hours.",
+   "unit": "hours"
+  },
+  {
+   "label": "official",
+   "number": 54.1,
+   "quote": "\"This seems to suggest that the starting position might be theoretically drawn in these chess variants, like in classical chess, and that some of the variants are simply harder to play, involving more calculation and richer patterns,\" the researchers write.",
+   "source_date": "2020-09-22",
+   "source_name": "Chess.com",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9aHanCyf2eYeLYa9Yqb5NnNWIdW897SJFmS3S3FeRnbybYn7oyp5x8fSNjawi1Yb1kGWOXBXHjcrCUJ7lJc6GcS_BSavC973HXWjXjI5usvATyJUbrFnhdACNb79yEuvX4-hwaQ_yL7P5U7IMNlagoW7IANaGFBCr-JeI5UMMuX8=",
+   "text": "A joint research project with DeepMind's AlphaZero co-authored by Vladimir Kramnik showed that classical chess inherently tends toward a draw under optimal play, generating a 54.1 percent draw rate during model training.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 12.0,
+   "quote": "The classical time-control portion of the match ended with 12 consecutive draws, the only time in the history of the world chess championship that all classical games have been drawn.",
+   "source_date": "2018-11-28",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGifPXGbFUeg5Wl99raGHjgvu2esjeo26W50P69-VhDb3nIzFaSMAThLPLQKObVH4Jzkgg2d1nCrnYy3gOIw-5KCdrwh5NeocqrQri2kV4Rz6LppeftNBzBtxlw569WgSthDfNC63jT1lLeajUMC28hhw==",
+   "text": "In the 2018 World Chess Championship between Magnus Carlsen and Fabiano Caruana, all 12 classical games ended in draws, marking the first time in title history that the classical portion saw no decisive game.",
+   "unit": "draws"
+  },
+  {
+   "label": "official",
+   "number": 40.0,
+   "quote": "The players cannot agree on a draw before Black has completed its 40 moves.",
+   "source_date": "2026-11-24",
+   "source_name": "Sportstar",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1Tgh7UyKhF5YYZO6UTUQBHET8CNRn7FWtR-jsiv_N5tuQhACer7XFGDeR77cEI6sGyytmfiD5Q24dMqfAkva6WTGwo9a6eEbjgBhwi0eCjU8M36h5WVLSLf_L9wtOm5023igqLP_p8YrYBYPOh2E7VuV7skWSPt67Z37AfaSuTRu4X1j1-lgSR1Q54661A_IKLa44-WeMx4PaUB5ijdA0GCvZ-5xVo3JkfKUsLUFapEUh0bMnsCi2lArj8tavIg3R0yBqGU7x3A==",
+   "text": "To curb premature agreements, official FIDE regulations strictly forbid players from agreeing to a draw before Black has completed 40 moves.",
+   "unit": "moves"
+  },
+  {
+   "label": "reported",
+   "number": 4.0,
+   "quote": "The score stands at 2–2 after four draws.",
+   "source_date": "2026-11-28",
+   "source_name": "Chess.com",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxJ1ap9kyEijB9Ikzr_vBLoa507vv_KrQiKS2NwYcEek1rWBuO7SMA2HnRAIjcD22SkjMn2O-8fN3oEKB8AnrJsuJ3eukE1gwQsxn11kr5b16UAyJ7hKhvubpAfc_qhLwql5JjXJIrARn4Hj-casos6XW4dA==",
+   "text": "In the 2026 World Chess Championship in Geneva between D. Gukesh and Javokhir Sindarov, the first four games all resulted in draws, leaving the match tied 2–2.",
+   "unit": "draws"
+  },
+  {
+   "label": "reported",
+   "number": 48.0,
+   "quote": "After 5 months and 48 games, the match was called off, with Karpov leading 5 to 3, and 40 draws.",
+   "source_date": "1985-02-15",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1984%E2%80%931985",
+   "text": "The aborted 1984 marathon forced FIDE to discard the open-ended format and reset the rivalry with a replay match.",
+   "unit": "games"
+  },
+  {
+   "label": "reported",
+   "number": 7.0,
+   "quote": "The match opened with seven consecutive draws before Karjakin won the eighth game.",
+   "source_date": "2016-11-30",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2016",
+   "text": "The 2016 World Chess Championship in New York between Magnus Carlsen and Sergey Karjakin began with seven consecutive drawn games.",
+   "unit": "games"
+  },
+  {
+   "label": "reported",
+   "number": 6.0,
+   "quote": "All other games were drawn, leaving the match at a 6–6 tie, so tie breaks decided the match.",
+   "source_date": "2016-11-30",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2016",
+   "text": "Ten draws across the 12 classical games in 2016 left Carlsen and Karjakin tied 6–6, forcing the championship to be decided by rapid tiebreaks.",
+   "unit": "points"
+  },
+  {
+   "label": "official",
+   "number": 14.0,
+   "quote": "The World Championship Match consists of fourteen games.",
+   "source_date": "2026-11-20",
+   "source_name": "FIDE",
+   "source_url": "https://worldchampionship.fide.com/",
+   "text": "The FIDE World Championship match consists of 14 classical games between the defending champion and the challenger.",
+   "unit": "games"
+  },
+  {
+   "label": "official",
+   "number": 7.5,
+   "quote": "The first player to 7½ points wins the match, and play stops the moment that score is reached — a match can therefore end before game fourteen.",
+   "source_date": "2026-11-20",
+   "source_name": "FIDE",
+   "source_url": "https://worldchampionship.fide.com/",
+   "text": "The first player to score 7.5 points wins the championship match, ending the contest immediately.",
+   "unit": "points"
+  }
+ ],
+ "id": "2026-12-02-sglearning-long",
+ "ids": {
+  "budget": {
+   "day": "2026-11-29",
+   "drafts": 1,
+   "research": 1
+  },
+  "cost": {
+   "inr": 0.0,
+   "usd": 0.36613,
+   "voice": 1
+  },
+  "drafts": 1
+ },
+ "kind": "long",
+ "publish_day": "2026-12-02",
+ "reasons": [
+  "voice synthesis failed (402): Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. "
+ ],
+ "script": {
+  "captions": {
+   "instagram": {
+    "caption": "Har jeet par 200,000 dollar. Phir bhi pehle 4 game, 4 draw. ♟️\nGukesh vs Sindarov, Geneva. Kya players dar gaye, ya engine ne chess ko itna gehra bana diya ki aankh se dikhta nahi?\n2018 mein 12 ke 12 game draw the. Aur ek machine ke experiment ne bataya kyun.\nAapko kya lagta hai, draw par naya rule aana chahiye?\nUs dost ko bhejo jo kehta hai chess mein draw matlab time waste.",
+    "hashtags": [
+     "#LearningWithSG",
+     "#SeedhiBaat",
+     "#PaiseKiKhabar",
+     "#HinglishFinance",
+     "#MoneyTipsHindi"
+    ]
+   },
+   "threads": {
+    "text": "Chess World Championship: har jeet par 200,000 dollar, phir bhi Gukesh aur Sindarov ke pehle 4 game draw. Darr hai ya engine ki taiyari? Aapke hisaab se draw par naya rule aana chahiye? #PaiseKiKhabar #MoneyTipsHindi"
+   },
+   "youtube": {
+    "chapters": [
+     "00:00 4 draw, 200,000 dollar ka sawaal",
+     "00:00 Match ka hisaab: 14 game, 7.5 point",
+     "00:00 2018 ke 12 draw aur 1984 ka adhoora match",
+     "00:00 Engine ki 25 chaal wali taiyari",
+     "00:00 Machine ka jawab aur tiebreak"
+    ],
+    "description": "Har jeet par 200,000 dollar, phir bhi Gukesh aur Sindarov ke pehle 4 game draw. Is video mein samjhiye match ka hisaab, 2018 aur 1984 ke ajeeb kisse, aur engine ki 25 chaal wali taiyari. Aakhir mein ek machine ka experiment batata hai ki draw kamzori nahi, barabari ki ladai hai. Us dost ko bhejo jo kehta hai chess mein draw matlab time waste.",
+    "tags": [
+     "chess",
+     "gukesh",
+     "sindarov",
+     "world chess championship",
+     "chess draw",
+     "FIDE",
+     "chess engine",
+     "geneva 2026",
+     "alphazero",
+     "carlsen",
+     "hindi chess",
+     "learning with sg"
+    ],
+    "title": "Chess World Championship: 4 draw kyun?"
+   }
+  },
+  "cards": [
+   {
+    "big_number": "4 draw",
+    "line": "Geneva ke pehle 4 game",
+    "source": "Chess.com"
+   },
+   {
+    "big_number": "$200,000",
+    "line": "Har classical jeet ka bonus",
+    "source": "ChessBase"
+   },
+   {
+    "big_number": "12/12",
+    "line": "2018 ke saare game draw",
+    "source": "Wikipedia"
+   },
+   {
+    "big_number": "48 game",
+    "line": "1984 ka match beech mein ruka",
+    "source": "Wikipedia"
+   },
+   {
+    "big_number": "54.1%",
+    "line": "AlphaZero training mein draw",
+    "source": "Chess.com"
+   }
+  ],
+  "carousel": false,
+  "end_question": "Ab aap comment mein batao. World Championship mein draw rokne ke liye koi naya rule aana chahiye? Bas haan ya na likho.",
+  "hook": "Chess World Championship. Pehle 4 game. 4 draw. Har jeet par 200,000 dollar. Phir bhi koi nahi jeeta.",
+  "scenes": [
+   {
+    "facts_used": [
+     17,
+     6
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of a polished wooden chessboard under a single spotlight in a hushed championship hall, pieces locked in a balanced middle-game position, dark polished floor in the lower fifth, cool evening light",
+     "type": "art"
+    },
+    "vo": "Chess World Championship. Pehle 4 game. 4 draw. Har jeet par 200,000 dollar. Phir bhi koi nahi jeeta."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide shot of spectators in a dim viewing gallery seen from behind, some leaning back with crossed arms, a distant lit stage with a chess table, calm dark carpet in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Log kehte hain, players dar gaye. Chess boring ho gaya. Lekin sach ulta hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic macro shot of a white knight and a black knight standing face to face on a chessboard, shallow depth of field, dramatic side light, smooth dark wood in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Aap draw ko zero samajhte hain? Yahin galti hai. Draw ke andar jung chhupi hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a quiet server room with long rows of humming computer racks glowing softly blue, an empty chess table placed in the aisle, clean grey floor in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Jeet itni keemti, toh draw kyun? Aakhir mein milega jawab. Ek machine ka experiment."
+   },
+   {
+    "facts_used": [
+     0
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic aerial view of Geneva at dusk, the lake reflecting city lights and the tall lake fountain, mountains in the distance, calm water filling the lower fifth",
+     "type": "art"
+    },
+    "vo": "Jagah, Geneva. Ek taraf India ke Gukesh Dommaraju, defending champion, yaani title jinke paas pehle se hai. Saamne Uzbekistan ke grandmaster Javokhir Sindarov. Itihaas ka sabse young title match."
+   },
+   {
+    "facts_used": [
+     8,
+     6
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of neat stacks of US dollar notes beside a gold trophy on a velvet-covered table in a grand hall, warm light, plain dark tabletop in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Inaam chhota nahi. FIDE, yaani duniya ki chess sanstha, ne 2.5 million dollar ka prize fund rakha hai. Isi mein se, har classical jeet par 200,000 dollar ka bonus, reportedly."
+   },
+   {
+    "facts_used": [
+     6
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close shot of two young men's hands shaking over a chessboard at the end of a game, faces out of frame, soft overhead light, dark table edge in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Ab socho. Ek jeet, aur 200,000 dollar seedhe jeb mein. Phir bhi game ke ant mein dono ke haath barabari par rukte hain. Kya yeh darr hai? Ya kuch aur?"
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of three chess pieces, a king, a rook and a pawn, standing in a row on a wooden table by a window at morning light, calm tabletop in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Aaj 3 sawaal. Pehla, match ka hisaab kya hai? Doosra, kya pehle bhi aisa hua hai? Teesra, computer engine ne chess ke saath asal mein kya kiya?"
+   },
+   {
+    "facts_used": [
+     21
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide view of an empty championship playing hall before the game, a single chess table on a raised stage, rows of empty seats, quiet polished floor in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Pehla sawaal. Yeh match ek game ka nahi hai. FIDE ke rule mein 14 classical game hain. Classical yaani lamba game, jismein har chaal ke liye sochne ka poora samay."
+   },
+   {
+    "facts_used": [
+     1
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of an old brass balance scale on a wooden desk with a white pawn on one pan and a black pawn on the other, perfectly level, soft daylight, plain desk surface in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Hisaab seedha hai. Jeet par poora point. Draw par dono ko aadha-aadha. Haar par kuch nahi. Jo pehle 7.5 point tak pahuncha, match wahin khatam."
+   },
+   {
+    "facts_used": [
+     21,
+     22
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a row of identical chess sets laid out on long tables in a quiet hall, most of them covered with cloth, one uncovered under a lamp, calm floor in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Matlab saare 14 game khelna zaroori nahi. Koi pehle hi 7.5 chhoo le, toh baaki game hote hi nahi. Isliye har aadha point bahut keemti hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic Indian living room at night seen from behind a sofa, a father and a ten-year-old son sitting together, glow of a television on their faces from the side, cups of tea on a low table, calm rug in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Ab ek ghar ka scene socho. TV par match chal raha hai. Beta poochta hai, Papa, aaj phir draw? Yeh log khelte bhi hain, ya sirf baithe rehte hain?"
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of a toppled black king lying on its side on a chessboard, the white king standing tall behind it, moody low light, dark board edge in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Papa ke paas jawab nahi. Lekin jawab hisaab mein chhupa hai. Ek haar, aur saamne wala poora point aage. Itne kam game mein wapas aana bahut mushkil."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic shot of a chess player seen from behind, elbows on the table, hands clasped, staring at the board in a silent hall, soft stage light, dark floor in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Isliye top khiladi ek seedhe niyam par chalte hain. Haarna nahi hai, chahe jeet na mile. Draw se kuch nahi khota. Haar se poora match khatre mein."
+   },
+   {
+    "facts_used": [
+     9
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of white chess pieces arranged in a calm, solid opening setup, pawns forming a neat wall, cool morning light from a tall window, plain wooden table in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Ab Geneva ka haal dekho. Game 2, 25 November. Gukesh safed mohron se khele. Opening thi London System, yaani ek shaant, surakshit shuruaat. Aur sirf 20 chaal mein draw."
+   },
+   {
+    "facts_used": [
+     9,
+     4,
+     17
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a chess table on an empty stage just after a game, two chairs pushed back, pieces left in the final position, spotlight fading, calm stage floor in the lower fifth",
+     "type": "art"
+    },
+    "vo": "20 chaal! Classical game ke liye yeh bahut jaldi hai. Score 1–1. Phir Game 4 aaya. 34 chaal mein phir draw. Pehle 4 game ke baad score 2–2."
+   },
+   {
+    "facts_used": [
+     3,
+     16,
+     9
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of a thick printed rulebook lying open on an arbiter's desk beside a pen and reading glasses, pages blurred so no text is readable, warm lamp light, plain desk in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Par yahan ek paheli hai. FIDE ka rule kehta hai, Black ki 40 chaal poori hone se pehle draw par samjhauta mana hai. Toh 20 chaal mein draw kaise hua?"
+   },
+   {
+    "facts_used": [
+     3
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic overhead view of a chessboard where the same pieces stand frozen in a locked position, no way forward for either side, soft even light, dark table border in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Rule ka shabd dhyaan se suniye. Agree, yaani aapas ka samjhauta. Dono bas haath mila kar uth nahi sakte. Lekin board khud barabari par atak jaaye, toh woh alag baat hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of an old analog wooden chess clock with two round faces beside a board, one button pressed down, dramatic side light, plain dark tabletop in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Matlab draw ka darwaza band nahi hua. Sirf aalas ka darwaza band hua. Aur ghadi bhi har khiladi ki pariksha leti hai. Samay ka hisaab bhi suniye."
+   },
+   {
+    "facts_used": [
+     2
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a chess player's hand hovering over a piece, a cup of water and a notepad nearby, long shadows of late afternoon, calm table surface in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Pehli 40 chaal ke liye 120 minute milte hain. Uske baad aur samay judta hai, aur har chaal par thoda extra. Har minute mein dimaag poori raftaar par chalta hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a dusty archive shelf full of old leather-bound scorebooks and a vintage chess set, a beam of light through a window, quiet wooden floor in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Toh kya itne draw sirf aaj ki bimari hai? Ya World Championship ka itihaas bhi draw se bhara pada hai? Jawab sunkar aap chaunk jaayenge."
+   },
+   {
+    "facts_used": [
+     7,
+     15
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide shot of a modern championship stage in 2018 seen from the back of the audience, two players at a single table under bright lights, dark audience floor in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Kya World Championship mein kabhi ek bhi classical game nahi jeeta gaya? Haan, aisa hua hai. Saal 2018. Magnus Carlsen aur Fabiano Caruana aamne saamne the."
+   },
+   {
+    "facts_used": [
+     15,
+     7
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a long row of chessboards on a table, every one frozen in a balanced position with both kings standing, soft museum lighting, plain grey floor in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Chess World Championship 2018 mein 12 classical game khele gaye. 12 ke 12 draw. Ek bhi jeet nahi. Poore itihaas mein aisa sirf ek hi baar hua hai."
+   },
+   {
+    "facts_used": [
+     7
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close shot of a hand slamming the button of an analog chess clock mid-game, motion blur on the hand, tense stage lighting, dark table edge in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Toh champion kaise chuna gaya? Faisla tiebreak se hua. Tiebreak yaani jaldi wale game, jahan har khiladi ke paas sochne ka samay bahut kam hota hai."
+   },
+   {
+    "facts_used": [
+     18
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a 1980s tournament hall with heavy curtains, wooden tables and an old wooden chess clock, grainy warm light of that decade, worn parquet floor in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Lekin 2018 sabse ajeeb kissa nahi hai. Usse bhi pehle, 1984 mein, ek World Championship match aisa chala ki kabhi apne faisle tak pahuncha hi nahi."
+   },
+   {
+    "facts_used": [
+     18
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic 1980s scene of two players in suits seen from behind at a chess table on a large stage, audience in dim rows, smoke-hazed light, dark stage floor in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Ek taraf Anatoly Karpov, saamne unka challenger. Format khula tha, yaani games ki koi tay ginti nahi. Bas khelte raho, jab tak faisla na ho. Aur khel chalta raha."
+   },
+   {
+    "facts_used": [
+     18
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a 1980s desk piled high with handwritten score sheets and a wall calendar with many pages torn off, winter light through a window, worn wooden floor in the lower fifth",
+     "type": "art"
+    },
+    "vo": "5 mahine beet gaye. 48 game khele gaye. Inmein 40 draw. Karpov 5 jeet ke saath aage, challenger ke paas 3. Aur phir match beech mein hi rok diya gaya."
+   },
+   {
+    "facts_used": [
+     18
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a 1980s meeting room with officials in suits seen from behind around a long table covered with papers, a chess set at one end, grey daylight, plain carpet in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Is ek match ne FIDE ko majboor kiya. Bina hadd wala khula format khatam. Muqabla dobara shuru hua, ek naye match se, nayi shuruaat ke saath."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of two kings, one white and one black, standing alone in the centre of an empty board, symmetrical lighting, smooth dark wood in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Toh sabak saaf hai. Chess World Championship mein draw koi nayi bimari nahi. Jab do barabar ke dimaag takrate hain, barabari sabse aam nateeja ban jaata hai."
+   },
+   {
+    "facts_used": [
+     19
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of the New York skyline at night seen across the river, city lights reflected on dark calm water filling the lower fifth",
+     "type": "art"
+    },
+    "vo": "Aur 2016 dekhiye. Magnus Carlsen aur Sergey Karjakin, New York mein. Pehle 7 game, lagataar draw. Phir Game 8 mein Karjakin ne pehli jeet li."
+   },
+   {
+    "facts_used": [
+     20,
+     7
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close shot of a fast rapid game in progress, blurred hands moving pieces, a wooden clock in focus, crowd silhouettes behind glass, calm dark floor in the lower fifth",
+     "type": "art"
+    },
+    "vo": "12 classical game mein 10 draw. Score 6–6. Phir tiebreak. 2016 aur 2018, dono baar champion ka faisla jaldi wale game se hua."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a dark study room lit only by the cold glow of computer towers under a desk, a chessboard on the desk with pieces mid-game, calm wooden floor in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Lekin aaj ke draw ke peeche ek naya kirdaar hai. Woh insaan nahi. Woh ek machine hai, jo har top khiladi ki taiyari mein saath baithi hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic deep perspective down a corridor of glowing server racks fading into darkness, a single chess pawn on the floor in the foreground, calm reflective floor in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Kya us machine ne chess ko boring bana diya? Ya itna gehra, ki aam aankh use dekh hi nahi paati? Yahin se teesra sawaal shuru hota hai."
+   },
+   {
+    "facts_used": [
+     12
+    ],
+    "label": "analyst-view",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of a powerful desktop computer tower with its side panel open, cooling fans lit softly, a chess knight placed on top, dark desk surface in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Chess engine yaani ek computer program, jo har position mein sabse achhi chaal dhoondta hai. Aur World Championship ki taiyari mahino tak isi ke saath hoti hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic hotel room at night with curtains drawn, three people seen from behind gathered around a chessboard covered in notes and coffee cups, warm lamp light, calm carpet in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Socho, match se mahino pehle. Ek band kamra, parde gire hue, mez par chessboard. Khiladi aur uski team raat bhar ek hi sawaal poochte hain. Saamne wala kya khelega?"
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of a notebook filled with hand-drawn branching arrows and chess diagrams, lines too small to read, a pencil resting across it, soft lamp light, plain desk in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Har sambhav chaal ka jawab taiyaar. Phir us jawab ka jawab. Phir uska bhi. Engine har raste ko jaanchta hai, aur batata hai kaunsa raasta surakshit hai."
+   },
+   {
+    "facts_used": [
+     12
+    ],
+    "label": "analyst-view",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a chessboard where the first many moves have been played quickly, pieces developed neatly, a player's hand moving without hesitation, morning light, calm tabletop in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Nateeja kya? The India Forum ke ek analysis ke mutabik, opening ki yeh taiyari aam taur par pehli 10 se 25 chaal tak jaati hai."
+   },
+   {
+    "facts_used": [
+     12
+    ],
+    "label": "analyst-view",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic shot of a young chess player seen from behind on a train at dawn, a pocket chess set open on his knees, countryside passing outside, calm seat fabric in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Aur World Championship mein? Wahan 25 chaal tak ki ratti hui taiyari aksar dikhti hai. Yaani game ki pehli 25 chaal, dono khiladi ghar se yaad karke aate hain."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of a chess player's fingers pausing above the board for the first time in the game, tension in the knuckles, dramatic spotlight, dark table edge in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Matlab shuruaat mein board par jo dikhta hai, woh taaza soch kam, yaad kiya hua hisaab zyada hai. Asli game tab shuru hota hai, jab taiyari khatam hoti hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic split-lit scene of two identical late-night study desks side by side in different rooms, each with a chessboard and a glowing lamp, symmetrical composition, calm floors in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Par yahan twist hai. Dono taraf engine ek jaisa taakatwar. Dono ne ek jaisi raatein jaagi hain. Toh dono ki taiyari ek doosre ko kaat deti hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of a white bishop advancing toward a black piece that is already guarded by another, the trap closed, cool side light, smooth board edge in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Ek ne jaal bichhaya, doosre ne pehle hi dekh liya. Ek ne naya idea nikala, doosre ke paas jawab taiyaar. Nateeja, board par phir barabari."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic football stadium at night, a goalkeeper crouched in the goal seen from behind the penalty taker, floodlights blazing, green grass filling the lower fifth",
+     "type": "art"
+    },
+    "vo": "Ise aise samjho. Football ke do bahut achhe goalkeeper. Dono team ke paas ek doosre ki har penalty ka video. Har kona pehle se pata. Ab goal kaise hoga?"
+   },
+   {
+    "facts_used": [
+     13
+    ],
+    "label": "analyst-view",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic late-night view of a tournament hall almost empty, a lone player seen from behind slumped slightly over the board, empty water bottles beside him, tired warm light, dark floor in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Aur ek doosra kaaran hai, thakaan. Classical chess ka ek game 8 ghante tak khinch sakta hai. 8 ghante, ek kursi, ek board, aur poora dimaag daav par."
+   },
+   {
+    "facts_used": [
+     13
+    ],
+    "label": "analyst-view",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a marathon runner seen from behind easing his pace on a long empty road at sunrise, conserving energy, calm asphalt in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Isliye top khiladi kabhi kabhi jaan-boojh kar woh line chunte hain, jo pehle se draw jaani jaati hai. Analysts ise taakat bachane ki chaal kehte hain."
+   },
+   {
+    "facts_used": [
+     21,
+     13
+    ],
+    "label": "analyst-view",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a player seen from behind walking alone by Lake Geneva in the evening, coat collar up, calm lake water filling the lower fifth",
+     "type": "art"
+    },
+    "vo": "Match lamba hai, 14 game ka. Aaj sab kuch jhonk diya, toh kal dimaag khaali. Kabhi kabhi aaj ka shaant draw, kal ki ladai ke liye taakat bachata hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of a lone white queen pushed deep into enemy territory and surrounded by black pieces, ominous shadow falling across the board, dark wood in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Aur khatra bhi bada hai. Barabar position mein zabardasti jeetne gaye, toh ek galti, aur ulta haar. Chess mein ise overpressing kehte hain, yaani zaroorat se zyada dabaav."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a modern research lab at night, rows of computers with soft blue light, a single chessboard on a lab bench, calm polished floor in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Toh draw darr nahi, hisaab hai. Lekin kya sach mein? Ya engine ne chess ka dil hi nikaal diya? Iska jawab ek anokhe experiment se mila."
+   },
+   {
+    "facts_used": [
+     14
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide view of a glass-walled research office overlooking a city at night, researchers seen from behind discussing around a chessboard, reflective floor in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Ab woh experiment, jiska vaada shuru mein kiya tha. DeepMind ka AlphaZero, ek AI chess program. Uske saath ek research project mein shaamil the Vladimir Kramnik."
+   },
+   {
+    "facts_used": [
+     14
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic overhead view of a chessboard in its starting position, every piece in place, perfectly symmetrical, crisp even light, dark table border in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Sawaal simple tha. Agar dono taraf se sabse behtareen chaal chali jaaye, toh chess ka nateeja kya hoga? Safed jeetega, kaala jeetega, ya barabari?"
+   },
+   {
+    "facts_used": [
+     14
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of hundreds of tiny chess kings arranged in neat rows on a lab table, most of them standing side by side in pairs, cool clinical light, plain white surface in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Jawab chaunkane wala tha. Machine ki training ke dauraan 54.1 percent game draw par khatam hue. Aadhe se zyada game, bina kisi jeet ke."
+   },
+   {
+    "facts_used": [
+     14
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a perfectly balanced stone arch in a desert at golden hour, every stone holding the other in place, calm sand in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Researchers ne likha, chess ki shuruaati position shayad siddhaant mein draw hi hai. Yaani jab dono bilkul sahi khelein, toh kisi ke liye jeet ka rasta nahi bachta."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of two tightrope walkers seen from a distance crossing parallel ropes high between cliffs at dawn, both perfectly balanced, misty valley in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Ab is baat ka matlab samjho. Draw kamzori ka nishaan nahi. Draw aksar is baat ka saboot hai ki dono ne koi badi galti nahi ki."
+   },
+   {
+    "facts_used": [
+     17,
+     4
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a Geneva street in the evening outside a modern venue, people in winter coats seen from behind walking toward the entrance, wet cobblestones in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Wapas Geneva chalo. Gukesh aur Sindarov, pehle 4 game, 4 draw. Game 4 ke baad FIDE ne likha, dono ne phir se bahut ooncha khel dikhaya."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of a calm chessboard in the foreground while behind it a blurred player seen from behind holds his head in both hands, intense stage light, dark floor in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Board par shaanti dikhi. Lekin andar jung chal rahi thi. Har chaal ke peeche lamba hisaab, aur ek chhoti si galti ka darr. Bahar se yeh dikhta nahi."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a family seen from behind on a sofa in an Indian home, the father looking away from the television toward his tea, evening light, calm rug in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Toh dekhte waqt hum sabse badi galti kya karte hain? Hum sirf nateeja dekhte hain, jeet ya haar. Beech ki khamosh ladai hum poori miss kar dete hain."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of an analog wooden chess clock where one side's flag is rising, the other side barely touched, sharp focus, dark tabletop in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Agli baar match dekho, toh sirf score mat dekho. Ghadi dekho. Kaun zyada samay le raha hai? Jo lamba soch raha hai, uske saamne kuch naya aaya hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close shot of a chess player seen from behind leaning far forward over the board, completely still, the hall silent around him, single spotlight, dark floor in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Aur woh pal pakdo, jab ratti hui taiyari khatam hoti hai. Jis chaal par khiladi achanak ruk kar sochne lage, wahin se asli chess shuru hota hai."
+   },
+   {
+    "facts_used": [
+     10,
+     21
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a gleaming championship trophy on a pedestal in an empty hall, soft spotlight from above, calm marble floor in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Ab aage kya? 14 classical game ka silsila 11 December ko khatam hona tay hai. Jo pehle 7.5 point chhoo le, World Championship ka title uska."
+   },
+   {
+    "facts_used": [
+     5,
+     11
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic winter view of Geneva's lakeside at night, the fountain lit, snow on the railings, calm dark water filling the lower fifth",
+     "type": "art"
+    },
+    "vo": "Aur agar score 7–7 par atak gaya? Toh 12 December ko tiebreak. Pehle 4 rapid game, yaani har khiladi ko bas 15 minute, aur har chaal par 10 second."
+   },
+   {
+    "facts_used": [
+     20,
+     7
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of a chess piece knocked over in haste next to a chess clock, a hand pulling back, dramatic low light, dark table edge in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Wahi kahani, jo 2016 aur 2018 mein hui thi. Lambi soch ki jagah tez faisle. Ghadi ka dabaav, aur ek pal ki chook, poora title badal sakti hai."
+   },
+   {
+    "facts_used": [
+     6
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of an old brass balance scale with a small stack of dollar notes on one pan and a single fallen black king on the other, the king's side lower, warm light, plain wooden desk in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Toh shuru wala sawaal. Har jeet par 200,000 dollar, phir bhi draw kyun? Kyunki ek haar ka nuksaan, ek jeet ke inaam se bhaari pad sakta hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide view of a deep, clear ocean surface at dusk that looks still, with light revealing great depth beneath, calm water filling the lower fifth",
+     "type": "art"
+    },
+    "vo": "Draw boring nahi. Woh do sabse taiyaar dimaagon ki khamosh ladai hai. Engine ne chess khatam nahi kiya. Use itna gehra bana diya, ki aankh se dikhta nahi."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of two friends seen from behind at a roadside chai stall in the evening, a small chess set between them on the bench, warm bulb light, dusty ground in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Agli video mein ek aur sawaal, jiska jawab zyada log galat samajhte hain. Aur yeh video us dost ko bhejo, jo kehta hai chess mein draw matlab time waste."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of an empty chess table on a stage after the match, chairs pushed in, pieces reset to the starting position, lights dimming, calm stage floor in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Ab aap comment mein batao. World Championship mein draw rokne ke liye koi naya rule aana chahiye? Bas haan ya na likho."
+   }
+  ],
+  "short_section": [
+   22,
+   29
+  ],
+  "thumbnail": {
+   "name": "GUKESH",
+   "name_hi": "गुकेश",
+   "pack": {
+    "chips": [
+     "Draw का असली हिसाब",
+     "Engine की 25 चाल वाली तैयारी",
+     "Machine का चौंकाने वाला जवाब"
+    ],
+    "doc": {
+     "rows": [
+      [
+       "Game 2",
+       "20 moves, Draw"
+      ],
+      [
+       "Game 4",
+       "34 moves, Draw"
+      ],
+      [
+       "Total games",
+       "14"
+      ],
+      [
+       "To win",
+       "7.5 points"
+      ]
+     ],
+     "title": "GENEVA 2026 SCORECARD",
+     "total": [
+      "Score",
+      "2–2"
+     ]
+    },
+    "inset": [
+     {
+      "label": "1984 match\nकुल game",
+      "value": 48
+     },
+     {
+      "label": "इनमें\nDraw",
+      "value": 40
+     }
+    ],
+    "l1": "4 गेम, 4 **Draw**",
+    "l2": "हर जीत पर **$200,000**",
+    "l3": "फिर भी **जीत क्यों नहीं?**"
+   },
+   "scene": "A spotlit chessboard in a silent championship hall with both kings standing in a locked, balanced position, an untouched stack of dollar notes beside the board.",
+   "words": [
+    "$200,000",
+    "ZERO?"
+   ],
+   "words_hi": [
+    "$200,000",
+    "ज़ीरो?"
+   ]
+  },
+  "title": "Chess World Championship mein itne *draw* kyun? ♟️"
+ },
+ "status": "failed-voice",
+ "timings": [],
+ "topic": {
+  "follows": "Gukesh vs Sindarov world championship streams drew 1.9M views on the India chart.",
+  "hooks": [
+   "14 game khele, phir bhi jeet nahi, aisa kyun?",
+   "Engine ne chess ko boring bana diya, ya aur gehra?"
+  ],
+  "id": "wk-2026-12-02-sglearning-long",
+  "summary": "Explains the world championship format: classical games, draws, rapid and blitz tiebreaks, and why elite players draw so often because of engine preparation. Verify the 2026 format, current score and the Gukesh vs Sindarov match details from FIDE.",
+  "target_minutes": 12,
+  "title": "Chess world championship mein itne draw kyun hote hain?",
+  "topic_score": 4,
+  "topic_score_why": [
+   "+1 touches the viewer's own money (in the summary)",
+   "+1 a choice the viewer faces",
+   "+1 a concrete number",
+   "+1 asks a question"
+  ],
+  "trend": true,
+  "voice": "voice_1kn3blc2u13l",
+  "weekly": true
+ },
+ "updated": "2026-11-29T12:46:09+00:00",
+ "writer": "claude"
+}
