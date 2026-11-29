@@ -1,0 +1,479 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,86,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:03.10,Default,,0,0,0,,Alexandria library ek raat mein nahi
+Dialogue: 0,0:00:03.10,0:00:03.62,Default,,0,0,0,,jali.
+Dialogue: 0,0:00:03.62,0:00:05.69,Default,,0,0,0,,Uski maut sadiyon lambi thi.
+Dialogue: 0,0:00:06.14,0:00:10.01,Default,,0,0,0,,Lekin duniya kuch aur maanti hai.
+Dialogue: 0,0:00:10.01,0:00:10.87,Default,,0,0,0,,Ek aag.
+Dialogue: 0,0:00:10.87,0:00:11.73,Default,,0,0,0,,Ek raat.
+Dialogue: 0,0:00:11.73,0:00:13.45,Default,,0,0,0,,Saara gyaan raakh.
+Dialogue: 0,0:00:13.89,0:00:14.83,Default,,0,0,0,,Shak kai hain.
+Dialogue: 0,0:00:14.83,0:00:16.70,Default,,0,0,0,,Ek Roman general.
+Dialogue: 0,0:00:16.70,0:00:17.64,Default,,0,0,0,,Ek samrat.
+Dialogue: 0,0:00:17.64,0:00:18.88,Default,,0,0,0,,Ek dharm-guru.
+Dialogue: 0,0:00:18.88,0:00:20.13,Default,,0,0,0,,Ek khalifa.
+Dialogue: 0,0:00:20.13,0:00:22.31,Default,,0,0,0,,Aap khud faisla karenge.
+Dialogue: 0,0:00:22.76,0:00:23.57,Default,,0,0,0,,Qatil kaun?
+Dialogue: 0,0:00:23.57,0:00:24.38,Default,,0,0,0,,Aakhir mein,
+Dialogue: 0,0:00:24.38,0:00:26.00,Default,,0,0,0,,ek khudai ka sabut.
+Dialogue: 0,0:00:26.00,0:00:28.42,Default,,0,0,0,,Zameen ke neeche mile class-room.
+Dialogue: 0,0:00:28.42,0:00:30.84,Default,,0,0,0,,Jo kahani palat dete hain.
+Dialogue: 0,0:00:31.29,0:00:34.50,Default,,0,0,0,,Yeh sirf kitaabon ki kahani nahi
+Dialogue: 0,0:00:34.50,0:00:34.79,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:34.79,0:00:36.25,Default,,0,0,0,,Sawaal bada hai.
+Dialogue: 0,0:00:36.25,0:00:38.58,Default,,0,0,0,,Gyaan sach mein marta kaise hai?
+Dialogue: 0,0:00:38.58,0:00:40.03,Default,,0,0,0,,Ek dhamake se?
+Dialogue: 0,0:00:40.03,0:00:41.49,Default,,0,0,0,,Ya dheere-dheere,
+Dialogue: 0,0:00:41.49,0:00:43.53,Default,,0,0,0,,bina kisi ke dhyaan diye?
+Dialogue: 0,0:00:43.98,0:00:45.35,Default,,0,0,0,,Jawab se pehle,
+Dialogue: 0,0:00:45.35,0:00:48.36,Default,,0,0,0,,woh kahani suniye jo duniya sadiyon
+Dialogue: 0,0:00:48.36,0:00:50.00,Default,,0,0,0,,se sunati aayi hai.
+Dialogue: 0,0:00:50.00,0:00:51.92,Default,,0,0,0,,Ek shaandaar library ki.
+Dialogue: 0,0:00:51.92,0:00:53.02,Default,,0,0,0,,Aur ek aag ki,
+Dialogue: 0,0:00:53.02,0:00:54.38,Default,,0,0,0,,jo sab nigal gayi.
+Dialogue: 0,0:00:54.83,0:00:56.41,Default,,0,0,0,,Kahani kehti hai,
+Dialogue: 0,0:00:56.41,0:00:58.76,Default,,0,0,0,,Misr ke kinare ek shehar tha,
+Dialogue: 0,0:00:58.76,0:00:59.81,Default,,0,0,0,,Alexandria.
+Dialogue: 0,0:00:59.81,0:01:02.95,Default,,0,0,0,,Wahan ke raja ek library banwate
+Dialogue: 0,0:01:02.95,0:01:03.22,Default,,0,0,0,,hain.
+Dialogue: 0,0:01:03.22,0:01:04.53,Default,,0,0,0,,Sapna bada tha:
+Dialogue: 0,0:01:04.53,0:01:06.10,Default,,0,0,0,,duniya ka saara gyaan,
+Dialogue: 0,0:01:06.10,0:01:07.41,Default,,0,0,0,,ek chhat ke neeche.
+Dialogue: 0,0:01:07.86,0:01:10.47,Default,,0,0,0,,Tab kitaabein scroll hoti thin.
+Dialogue: 0,0:01:10.47,0:01:12.75,Default,,0,0,0,,Scroll yaani lamba kagaz,
+Dialogue: 0,0:01:12.75,0:01:14.71,Default,,0,0,0,,lapet kar rakha hua.
+Dialogue: 0,0:01:14.71,0:01:15.69,Default,,0,0,0,,Shelf par shelf,
+Dialogue: 0,0:01:15.69,0:01:16.99,Default,,0,0,0,,anginat scroll.
+Dialogue: 0,0:01:16.99,0:01:20.25,Default,,0,0,0,,Yahi tasveer hum sabke dimaag mein
+Dialogue: 0,0:01:20.25,0:01:20.58,Default,,0,0,0,,hai.
+Dialogue: 0,0:01:21.03,0:01:22.66,Default,,0,0,0,,Wahan vidvaan rehte the,
+Dialogue: 0,0:01:22.66,0:01:23.35,Default,,0,0,0,,padhte the,
+Dialogue: 0,0:01:23.35,0:01:24.51,Default,,0,0,0,,behes karte the.
+Dialogue: 0,0:01:24.51,0:01:26.37,Default,,0,0,0,,Is jagah ka naam tha Mouseion,
+Dialogue: 0,0:01:26.37,0:01:27.99,Default,,0,0,0,,yaani vidvaanon ka ghar.
+Dialogue: 0,0:01:27.99,0:01:31.01,Default,,0,0,0,,Library isi parisar ka hissa maani
+Dialogue: 0,0:01:31.01,0:01:31.71,Default,,0,0,0,,jaati hai.
+Dialogue: 0,0:01:32.16,0:01:35.08,Default,,0,0,0,,Phir kahani mein aag aati hai.
+Dialogue: 0,0:01:35.08,0:01:35.73,Default,,0,0,0,,Ek raat,
+Dialogue: 0,0:01:35.73,0:01:38.01,Default,,0,0,0,,lapten aasmaan chhooti hain.
+Dialogue: 0,0:01:38.01,0:01:39.64,Default,,0,0,0,,Scroll chatakte hain,
+Dialogue: 0,0:01:39.64,0:01:40.94,Default,,0,0,0,,shelf girti hain.
+Dialogue: 0,0:01:40.94,0:01:43.22,Default,,0,0,0,,Subah tak sirf dhuaan aur raakh.
+Dialogue: 0,0:01:43.67,0:01:44.12,Default,,0,0,0,,Films mein,
+Dialogue: 0,0:01:44.12,0:01:45.03,Default,,0,0,0,,kitaabon mein,
+Dialogue: 0,0:01:45.03,0:01:46.17,Default,,0,0,0,,school ki baaton mein,
+Dialogue: 0,0:01:46.17,0:01:47.76,Default,,0,0,0,,yahi scene aata hai.
+Dialogue: 0,0:01:47.76,0:01:50.26,Default,,0,0,0,,Smithsonian Magazine bhi likhti hai:
+Dialogue: 0,0:01:50.26,0:01:52.30,Default,,0,0,0,,library ka ant aksar ek hi
+Dialogue: 0,0:01:52.30,0:01:54.80,Default,,0,0,0,,bade haadse ki tarah dikhaya jaata
+Dialogue: 0,0:01:54.80,0:01:55.03,Default,,0,0,0,,hai.
+Dialogue: 0,0:01:55.48,0:01:57.86,Default,,0,0,0,,Lekin is kahani mein ek dikkat
+Dialogue: 0,0:01:57.86,0:01:58.10,Default,,0,0,0,,hai.
+Dialogue: 0,0:01:58.10,0:01:59.29,Default,,0,0,0,,Aag lagayi kisne?
+Dialogue: 0,0:01:59.29,0:02:01.91,Default,,0,0,0,,Har sunane wala alag naam leta
+Dialogue: 0,0:02:01.91,0:02:02.15,Default,,0,0,0,,hai.
+Dialogue: 0,0:02:02.15,0:02:03.81,Default,,0,0,0,,Koi general kehta hai,
+Dialogue: 0,0:02:03.81,0:02:04.53,Default,,0,0,0,,koi samrat,
+Dialogue: 0,0:02:04.53,0:02:05.48,Default,,0,0,0,,koi khalifa.
+Dialogue: 0,0:02:05.93,0:02:07.74,Default,,0,0,0,,Ek hi aag ke itne saare
+Dialogue: 0,0:02:07.74,0:02:08.42,Default,,0,0,0,,zimmedaar?
+Dialogue: 0,0:02:08.42,0:02:09.55,Default,,0,0,0,,Kuch toh gadbad hai.
+Dialogue: 0,0:02:09.55,0:02:12.04,Default,,0,0,0,,Aur sabse pehla ilzaam sabse bade
+Dialogue: 0,0:02:12.04,0:02:13.17,Default,,0,0,0,,naam par lagta hai:
+Dialogue: 0,0:02:13.17,0:02:14.07,Default,,0,0,0,,Julius Caesar,
+Dialogue: 0,0:02:14.07,0:02:15.43,Default,,0,0,0,,Rome ka general.
+Dialogue: 0,0:02:15.88,0:02:18.75,Default,,0,0,0,,Kya Julius Caesar ne Alexandria ki
+Dialogue: 0,0:02:18.75,0:02:20.06,Default,,0,0,0,,library jalayi?
+Dialogue: 0,0:02:20.06,0:02:22.93,Default,,0,0,0,,Duniya ka sabse mashhoor ilzaam yahi
+Dialogue: 0,0:02:22.93,0:02:23.19,Default,,0,0,0,,hai.
+Dialogue: 0,0:02:23.19,0:02:24.23,Default,,0,0,0,,Gawah kai hain.
+Dialogue: 0,0:02:24.23,0:02:26.58,Default,,0,0,0,,Aur pehla gawah khud Caesar hai.
+Dialogue: 0,0:02:27.03,0:02:28.01,Default,,0,0,0,,Saal 48 BCE,
+Dialogue: 0,0:02:28.01,0:02:30.24,Default,,0,0,0,,yaani Isa se pehle ka saal.
+Dialogue: 0,0:02:30.24,0:02:33.19,Default,,0,0,0,,Julius Caesar Alexandria mein ghira hua
+Dialogue: 0,0:02:33.19,0:02:33.44,Default,,0,0,0,,hai.
+Dialogue: 0,0:02:33.44,0:02:34.67,Default,,0,0,0,,Sena chhoti hai.
+Dialogue: 0,0:02:34.67,0:02:37.39,Default,,0,0,0,,Bandargaah mein dushman ke shahi jahaaz
+Dialogue: 0,0:02:37.39,0:02:38.13,Default,,0,0,0,,khade hain.
+Dialogue: 0,0:02:38.58,0:02:40.52,Default,,0,0,0,,Caesar apni kitaab Civil Wars mein
+Dialogue: 0,0:02:40.52,0:02:41.29,Default,,0,0,0,,khud likhta hai:
+Dialogue: 0,0:02:41.29,0:02:43.62,Default,,0,0,0,,maine bandargaah ke saare jahaaz jala
+Dialogue: 0,0:02:43.62,0:02:43.81,Default,,0,0,0,,diye.
+Dialogue: 0,0:02:43.81,0:02:45.37,Default,,0,0,0,,Itne bade ilaake ko,
+Dialogue: 0,0:02:45.37,0:02:47.69,Default,,0,0,0,,itni chhoti sena se bachana mumkin
+Dialogue: 0,0:02:47.69,0:02:48.28,Default,,0,0,0,,nahi tha.
+Dialogue: 0,0:02:48.73,0:02:50.36,Default,,0,0,0,,Ab sabse ajeeb baat.
+Dialogue: 0,0:02:50.36,0:02:53.37,Default,,0,0,0,,Caesar ki apni kitaab mein library
+Dialogue: 0,0:02:53.37,0:02:55.00,Default,,0,0,0,,ka zikr tak nahi hai.
+Dialogue: 0,0:02:55.00,0:02:55.55,Default,,0,0,0,,Na scroll,
+Dialogue: 0,0:02:55.55,0:02:56.37,Default,,0,0,0,,na kitaab.
+Dialogue: 0,0:02:56.37,0:02:57.19,Default,,0,0,0,,Sirf jahaaz.
+Dialogue: 0,0:02:57.19,0:02:59.09,Default,,0,0,0,,Toh ilzaam aaya kahan se?
+Dialogue: 0,0:02:59.54,0:03:00.58,Default,,0,0,0,,Doosra gawah,
+Dialogue: 0,0:03:00.58,0:03:01.36,Default,,0,0,0,,Cassius Dio,
+Dialogue: 0,0:03:01.36,0:03:03.70,Default,,0,0,0,,Rome ka baad ka itihaaskaar.
+Dialogue: 0,0:03:03.70,0:03:04.74,Default,,0,0,0,,Woh likhta hai:
+Dialogue: 0,0:03:04.74,0:03:06.81,Default,,0,0,0,,bandargaah ke godaam jale,
+Dialogue: 0,0:03:06.81,0:03:08.63,Default,,0,0,0,,anaaj ke store jale,
+Dialogue: 0,0:03:08.63,0:03:09.93,Default,,0,0,0,,aur library bhi.
+Dialogue: 0,0:03:09.93,0:03:11.22,Default,,0,0,0,,Toh kya case band?
+Dialogue: 0,0:03:11.67,0:03:12.08,Default,,0,0,0,,Nahi.
+Dialogue: 0,0:03:12.08,0:03:12.69,Default,,0,0,0,,Seneca,
+Dialogue: 0,0:03:12.69,0:03:13.90,Default,,0,0,0,,Rome ka darshanik,
+Dialogue: 0,0:03:13.90,0:03:16.54,Default,,0,0,0,,itihaaskaar Livy ka hawala deta hai:
+Dialogue: 0,0:03:16.54,0:03:18.77,Default,,0,0,0,,Alexandria mein 40,000 kitaabein jalin.
+Dialogue: 0,0:03:18.77,0:03:19.99,Default,,0,0,0,,Kai vidvaan kehte hain,
+Dialogue: 0,0:03:19.99,0:03:22.22,Default,,0,0,0,,yeh kinare ke godaamon mein rakhi
+Dialogue: 0,0:03:22.22,0:03:22.42,Default,,0,0,0,,thin,
+Dialogue: 0,0:03:22.42,0:03:23.43,Default,,0,0,0,,Mouseion mein nahi.
+Dialogue: 0,0:03:23.88,0:03:25.78,Default,,0,0,0,,Phir baad ke lekhak Aulus Gellius
+Dialogue: 0,0:03:25.78,0:03:27.47,Default,,0,0,0,,ne kahani badi kar di:
+Dialogue: 0,0:03:27.47,0:03:27.89,Default,,0,0,0,,700,000 scroll!
+Dialogue: 0,0:03:27.89,0:03:30.20,Default,,0,0,0,,Purane kagaz padhne wale aaj ke
+Dialogue: 0,0:03:30.20,0:03:32.73,Default,,0,0,0,,vidvaan is number ko bahut badha-chadha
+Dialogue: 0,0:03:32.73,0:03:34.21,Default,,0,0,0,,kar bataya hua maante hain.
+Dialogue: 0,0:03:34.66,0:03:36.63,Default,,0,0,0,,Toh kya Julius Caesar ke saath
+Dialogue: 0,0:03:36.63,0:03:39.60,Default,,0,0,0,,Alexandria ki library khatam ho gayi?
+Dialogue: 0,0:03:39.60,0:03:41.82,Default,,0,0,0,,Lagbhag 25 BCE mein Greek yatri
+Dialogue: 0,0:03:41.82,0:03:43.79,Default,,0,0,0,,Strabo wahan pahunchta hai.
+Dialogue: 0,0:03:43.79,0:03:46.02,Default,,0,0,0,,Aur Mouseion mein vidvaan saath baithkar
+Dialogue: 0,0:03:46.02,0:03:47.50,Default,,0,0,0,,khana kha rahe hain.
+Dialogue: 0,0:03:47.95,0:03:50.62,Default,,0,0,0,,Strabo khambon wala rasta likhta hai,
+Dialogue: 0,0:03:50.62,0:03:52.56,Default,,0,0,0,,baithne ki jagah likhta hai,
+Dialogue: 0,0:03:52.56,0:03:55.47,Default,,0,0,0,,vidvaanon ka bada bhojan-ghar likhta hai.
+Dialogue: 0,0:03:55.47,0:03:57.89,Default,,0,0,0,,Poori tabaahi ka ek shabd nahi.
+Dialogue: 0,0:03:57.89,0:03:59.84,Default,,0,0,0,,Aag ke baad bhi jagah zinda
+Dialogue: 0,0:03:59.84,0:04:00.08,Default,,0,0,0,,thi.
+Dialogue: 0,0:04:00.53,0:04:03.82,Default,,0,0,0,,Matlab Caesar akela qatil nahi lagta.
+Dialogue: 0,0:04:03.82,0:04:06.10,Default,,0,0,0,,Toh phir sawaal palat jaata hai:
+Dialogue: 0,0:04:06.10,0:04:08.38,Default,,0,0,0,,agar ek aag ne nahi maara,
+Dialogue: 0,0:04:08.38,0:04:10.91,Default,,0,0,0,,toh library ko andar se khokhla
+Dialogue: 0,0:04:10.91,0:04:11.67,Default,,0,0,0,,kisne kiya?
+Dialogue: 0,0:04:12.12,0:04:14.05,Default,,0,0,0,,Iska jawab Caesar se bhi pehle
+Dialogue: 0,0:04:14.05,0:04:15.01,Default,,0,0,0,,shuru hota hai.
+Dialogue: 0,0:04:15.01,0:04:16.75,Default,,0,0,0,,Misr ka raja Ptolemy Physcon.
+Dialogue: 0,0:04:16.75,0:04:18.87,Default,,0,0,0,,Shahi parivaar mein gaddi ka jhagda
+Dialogue: 0,0:04:18.87,0:04:19.45,Default,,0,0,0,,chalta hai.
+Dialogue: 0,0:04:19.45,0:04:21.19,Default,,0,0,0,,Aur raja ek faisla leta hai.
+Dialogue: 0,0:04:21.64,0:04:22.77,Default,,0,0,0,,Saal 145 BCE.
+Dialogue: 0,0:04:22.77,0:04:25.71,Default,,0,0,0,,Ptolemy Physcon shehar ke saare videshi
+Dialogue: 0,0:04:25.71,0:04:27.75,Default,,0,0,0,,vidvaan bahar nikaal deta hai.
+Dialogue: 0,0:04:27.75,0:04:29.11,Default,,0,0,0,,Vyakaran ke guru,
+Dialogue: 0,0:04:29.11,0:04:29.79,Default,,0,0,0,,darshanik,
+Dialogue: 0,0:04:29.79,0:04:30.47,Default,,0,0,0,,vaigyanik,
+Dialogue: 0,0:04:30.47,0:04:30.70,Default,,0,0,0,,sab.
+Dialogue: 0,0:04:30.70,0:04:32.74,Default,,0,0,0,,Yeh Athenaeus ki kitaab mein darj
+Dialogue: 0,0:04:32.74,0:04:32.97,Default,,0,0,0,,hai.
+Dialogue: 0,0:04:33.42,0:04:33.90,Default,,0,0,0,,Sochiye,
+Dialogue: 0,0:04:33.90,0:04:36.55,Default,,0,0,0,,ek library jismein padhne wale hi
+Dialogue: 0,0:04:36.55,0:04:37.27,Default,,0,0,0,,na bachen.
+Dialogue: 0,0:04:37.27,0:04:38.23,Default,,0,0,0,,Shelf bhari hain,
+Dialogue: 0,0:04:38.23,0:04:40.40,Default,,0,0,0,,par scroll kholne wala koi nahi.
+Dialogue: 0,0:04:40.40,0:04:43.53,Default,,0,0,0,,Itihaaskaar Mouseion ki giravat yahin se
+Dialogue: 0,0:04:43.53,0:04:44.74,Default,,0,0,0,,shuru maante hain.
+Dialogue: 0,0:04:45.19,0:04:47.03,Default,,0,0,0,,Par kya library ka kaam ruk
+Dialogue: 0,0:04:47.03,0:04:47.26,Default,,0,0,0,,gaya?
+Dialogue: 0,0:04:47.26,0:04:47.72,Default,,0,0,0,,Nahi.
+Dialogue: 0,0:04:47.72,0:04:50.26,Default,,0,0,0,,Iska sabut ek purane kagaz ke
+Dialogue: 0,0:04:50.26,0:04:51.64,Default,,0,0,0,,tukde se milta hai.
+Dialogue: 0,0:04:51.64,0:04:52.79,Default,,0,0,0,,Woh Misr ki ret mein,
+Dialogue: 0,0:04:52.79,0:04:55.32,Default,,0,0,0,,Oxyrhynchus naam ki jagah khudai mein
+Dialogue: 0,0:04:55.32,0:04:55.78,Default,,0,0,0,,nikla.
+Dialogue: 0,0:04:56.23,0:04:58.56,Default,,0,0,0,,Papyrus yaani nadi ke paudhe se
+Dialogue: 0,0:04:58.56,0:05:00.04,Default,,0,0,0,,bana purana kagaz.
+Dialogue: 0,0:05:00.04,0:05:03.21,Default,,0,0,0,,Egypt Exploration Society ne 1914 mein
+Dialogue: 0,0:05:03.21,0:05:04.69,Default,,0,0,0,,is papyrus ko chhapa.
+Dialogue: 0,0:05:04.69,0:05:06.16,Default,,0,0,0,,Aur us par likha tha kuch
+Dialogue: 0,0:05:06.16,0:05:06.80,Default,,0,0,0,,kamaal ka.
+Dialogue: 0,0:05:07.25,0:05:07.79,Default,,0,0,0,,Ek list.
+Dialogue: 0,0:05:07.79,0:05:10.49,Default,,0,0,0,,Alexandria ke head librarians ki,
+Dialogue: 0,0:05:10.49,0:05:12.92,Default,,0,0,0,,yaani library ke mukhiyaon ki.
+Dialogue: 0,0:05:12.92,0:05:14.00,Default,,0,0,0,,Ek ke baad ek,
+Dialogue: 0,0:05:14.00,0:05:15.89,Default,,0,0,0,,kaun is kursi par baitha.
+Dialogue: 0,0:05:15.89,0:05:18.05,Default,,0,0,0,,Library ke paas ab bhi ek
+Dialogue: 0,0:05:18.05,0:05:18.86,Default,,0,0,0,,mukhiya tha.
+Dialogue: 0,0:05:19.31,0:05:20.97,Default,,0,0,0,,Mukhiya badalte rahe,
+Dialogue: 0,0:05:20.97,0:05:22.15,Default,,0,0,0,,kaam chalta raha.
+Dialogue: 0,0:05:22.15,0:05:24.04,Default,,0,0,0,,Phir Rome ki ek jung shehar
+Dialogue: 0,0:05:24.04,0:05:26.65,Default,,0,0,0,,ke shahi mohalle tak pahunchti hai.
+Dialogue: 0,0:05:26.65,0:05:28.54,Default,,0,0,0,,Aur is baar Rome ka samrat
+Dialogue: 0,0:05:28.54,0:05:30.44,Default,,0,0,0,,khud sena lekar aata hai.
+Dialogue: 0,0:05:30.89,0:05:32.19,Default,,0,0,0,,Samrat Aurelian.
+Dialogue: 0,0:05:32.19,0:05:35.04,Default,,0,0,0,,Alexandria mein bagaavat hoti hai,
+Dialogue: 0,0:05:35.04,0:05:38.16,Default,,0,0,0,,aur Aurelian ki sena use kuchalne
+Dialogue: 0,0:05:38.16,0:05:38.94,Default,,0,0,0,,aati hai.
+Dialogue: 0,0:05:38.94,0:05:40.50,Default,,0,0,0,,Nishaana hai Brouchion,
+Dialogue: 0,0:05:40.50,0:05:43.10,Default,,0,0,0,,yaani shehar ka shahi mohalla.
+Dialogue: 0,0:05:43.55,0:05:44.82,Default,,0,0,0,,Wahi mohalla,
+Dialogue: 0,0:05:44.82,0:05:47.35,Default,,0,0,0,,jahan library maani jaati thi.
+Dialogue: 0,0:05:47.35,0:05:48.62,Default,,0,0,0,,Saal 272 CE,
+Dialogue: 0,0:05:48.62,0:05:50.65,Default,,0,0,0,,yaani Isa ke baad ka saal.
+Dialogue: 0,0:05:50.65,0:05:54.71,Default,,0,0,0,,Roman itihaaskaar Ammianus Marcellinus likhta hai:
+Dialogue: 0,0:05:54.71,0:05:57.24,Default,,0,0,0,,mohalla poori tarah barbaad hua.
+Dialogue: 0,0:05:57.69,0:05:58.97,Default,,0,0,0,,Deewarein giraayi gayin.
+Dialogue: 0,0:05:58.97,0:06:01.10,Default,,0,0,0,,Shahi mohalla khandahar bana.
+Dialogue: 0,0:06:01.10,0:06:03.23,Default,,0,0,0,,Toh kya yahi library ka aakhri
+Dialogue: 0,0:06:03.23,0:06:03.66,Default,,0,0,0,,din tha?
+Dialogue: 0,0:06:03.66,0:06:06.64,Default,,0,0,0,,Yahin par itihaaskaar aamne-saamne khade ho
+Dialogue: 0,0:06:06.64,0:06:07.28,Default,,0,0,0,,jaate hain.
+Dialogue: 0,0:06:07.73,0:06:08.85,Default,,0,0,0,,Ek gutt kehta hai,
+Dialogue: 0,0:06:08.85,0:06:11.30,Default,,0,0,0,,Aurelian ke hamle ne library ko
+Dialogue: 0,0:06:11.30,0:06:12.85,Default,,0,0,0,,poori tarah mita diya.
+Dialogue: 0,0:06:12.85,0:06:14.19,Default,,0,0,0,,Doosra gutt kehta hai,
+Dialogue: 0,0:06:14.19,0:06:16.19,Default,,0,0,0,,us waqt tak library pehle hi
+Dialogue: 0,0:06:16.19,0:06:17.53,Default,,0,0,0,,gumnaam ho chuki thi.
+Dialogue: 0,0:06:17.98,0:06:18.74,Default,,0,0,0,,Gumnaam kyun?
+Dialogue: 0,0:06:18.74,0:06:20.01,Default,,0,0,0,,Ek seedhi wajah:
+Dialogue: 0,0:06:20.01,0:06:20.52,Default,,0,0,0,,paisa.
+Dialogue: 0,0:06:20.52,0:06:22.30,Default,,0,0,0,,Budget mein katauti hui.
+Dialogue: 0,0:06:22.30,0:06:23.31,Default,,0,0,0,,Paisa ghatta,
+Dialogue: 0,0:06:23.31,0:06:24.58,Default,,0,0,0,,toh dekhbhaal ghati.
+Dialogue: 0,0:06:24.58,0:06:27.38,Default,,0,0,0,,Is nazariye mein library ko khaali
+Dialogue: 0,0:06:27.38,0:06:29.67,Default,,0,0,0,,khazane ne dheere-dheere khaaya.
+Dialogue: 0,0:06:30.11,0:06:30.85,Default,,0,0,0,,Aag nahi,
+Dialogue: 0,0:06:30.85,0:06:32.07,Default,,0,0,0,,khaali khazana.
+Dialogue: 0,0:06:32.07,0:06:35.00,Default,,0,0,0,,Par kahani yahan khatam nahi hoti.
+Dialogue: 0,0:06:35.00,0:06:37.20,Default,,0,0,0,,Shehar ke doosre kone mein ek
+Dialogue: 0,0:06:37.20,0:06:38.91,Default,,0,0,0,,vishaal mandir khada tha.
+Dialogue: 0,0:06:38.91,0:06:40.62,Default,,0,0,0,,Uska naam tha Serapeum.
+Dialogue: 0,0:06:41.07,0:06:41.84,Default,,0,0,0,,Serapeum,
+Dialogue: 0,0:06:41.84,0:06:44.92,Default,,0,0,0,,Alexandria ka ek purana aur vishaal
+Dialogue: 0,0:06:44.92,0:06:45.44,Default,,0,0,0,,mandir.
+Dialogue: 0,0:06:45.44,0:06:48.01,Default,,0,0,0,,Kai kahaniyan iske girne ko bhi
+Dialogue: 0,0:06:48.01,0:06:50.32,Default,,0,0,0,,library ke ant se jod deti
+Dialogue: 0,0:06:50.32,0:06:50.57,Default,,0,0,0,,hain.
+Dialogue: 0,0:06:50.57,0:06:52.37,Default,,0,0,0,,Par sabut kya kehta hai?
+Dialogue: 0,0:06:52.82,0:06:54.01,Default,,0,0,0,,Saal 391 CE.
+Dialogue: 0,0:06:54.01,0:06:56.38,Default,,0,0,0,,Rome ke samrat ka aadesh aata
+Dialogue: 0,0:06:56.38,0:06:56.62,Default,,0,0,0,,hai.
+Dialogue: 0,0:06:56.62,0:06:58.99,Default,,0,0,0,,Alexandria ke Patriarch Theophilus,
+Dialogue: 0,0:06:58.99,0:07:01.84,Default,,0,0,0,,yaani shehar ke sabse bade church-guru,
+Dialogue: 0,0:07:01.84,0:07:03.98,Default,,0,0,0,,Serapeum ko girwa dete hain.
+Dialogue: 0,0:07:04.43,0:07:06.91,Default,,0,0,0,,Yeh baat church ke itihaaskaar Socrates
+Dialogue: 0,0:07:06.91,0:07:09.62,Default,,0,0,0,,Scholasticus ne apni kitaab mein likhi.
+Dialogue: 0,0:07:09.62,0:07:10.53,Default,,0,0,0,,Mandir gira.
+Dialogue: 0,0:07:10.53,0:07:12.11,Default,,0,0,0,,Moortiyan neeche giraayi gayin.
+Dialogue: 0,0:07:12.11,0:07:14.37,Default,,0,0,0,,Ek purana daur wahin khatam hua.
+Dialogue: 0,0:07:14.82,0:07:16.94,Default,,0,0,0,,Par yahan ek baarik baat hai.
+Dialogue: 0,0:07:16.94,0:07:21.20,Default,,0,0,0,,Socrates Scholasticus kitaabein jalane ka seedha
+Dialogue: 0,0:07:21.20,0:07:22.53,Default,,0,0,0,,zikr nahi karta.
+Dialogue: 0,0:07:22.53,0:07:23.06,Default,,0,0,0,,Na scroll,
+Dialogue: 0,0:07:23.06,0:07:24.12,Default,,0,0,0,,na library.
+Dialogue: 0,0:07:24.12,0:07:25.72,Default,,0,0,0,,Sirf mandir aur moortiyan.
+Dialogue: 0,0:07:26.17,0:07:28.59,Default,,0,0,0,,Toh Serapeum ka girna bhi poora
+Dialogue: 0,0:07:28.59,0:07:29.56,Default,,0,0,0,,jawab nahi.
+Dialogue: 0,0:07:29.56,0:07:31.75,Default,,0,0,0,,Aur ab aata hai sabse mashhoor,
+Dialogue: 0,0:07:31.75,0:07:33.45,Default,,0,0,0,,sabse vivaadit kissa.
+Dialogue: 0,0:07:33.45,0:07:34.42,Default,,0,0,0,,Ek khalifa,
+Dialogue: 0,0:07:34.42,0:07:36.60,Default,,0,0,0,,aur shehar ke garam paani ke
+Dialogue: 0,0:07:36.60,0:07:37.09,Default,,0,0,0,,hammaam.
+Dialogue: 0,0:07:37.54,0:07:39.74,Default,,0,0,0,,Khalifa yaani us daur ke Arab
+Dialogue: 0,0:07:39.74,0:07:41.06,Default,,0,0,0,,saltanat ka shasak.
+Dialogue: 0,0:07:41.06,0:07:42.16,Default,,0,0,0,,Kissa kehta hai,
+Dialogue: 0,0:07:42.16,0:07:44.14,Default,,0,0,0,,Khalifa Umar ne aadesh diya:
+Dialogue: 0,0:07:44.14,0:07:47.23,Default,,0,0,0,,Alexandria ki kitaabein shehar ke hammaamon
+Dialogue: 0,0:07:47.23,0:07:47.89,Default,,0,0,0,,ko de do.
+Dialogue: 0,0:07:48.34,0:07:50.63,Default,,0,0,0,,Hammaam yaani saarvajanik snaan-ghar,
+Dialogue: 0,0:07:50.63,0:07:52.93,Default,,0,0,0,,jahan paani garam karne ke liye
+Dialogue: 0,0:07:52.93,0:07:53.85,Default,,0,0,0,,aag jalti thi.
+Dialogue: 0,0:07:53.85,0:07:55.00,Default,,0,0,0,,Kissa kehta hai,
+Dialogue: 0,0:07:55.00,0:07:57.52,Default,,0,0,0,,kitaabein usi aag ka eedhan bani.
+Dialogue: 0,0:07:57.97,0:07:58.88,Default,,0,0,0,,Aur kitne din?
+Dialogue: 0,0:07:58.88,0:08:00.00,Default,,0,0,0,,Kissa kehta hai,
+Dialogue: 0,0:08:00.00,0:08:02.48,Default,,0,0,0,,hammaamon ko 6 mahine tak eedhan
+Dialogue: 0,0:08:02.48,0:08:03.38,Default,,0,0,0,,milta raha.
+Dialogue: 0,0:08:03.38,0:08:05.64,Default,,0,0,0,,Sunne mein dil dahla dene wali
+Dialogue: 0,0:08:05.64,0:08:06.31,Default,,0,0,0,,tasveer hai.
+Dialogue: 0,0:08:06.31,0:08:07.89,Default,,0,0,0,,Par ise likha kisne?
+Dialogue: 0,0:08:08.34,0:08:10.01,Default,,0,0,0,,Likha Ibn al-Qifti ne,
+Dialogue: 0,0:08:10.01,0:08:11.44,Default,,0,0,0,,ek itihaaskaar ne.
+Dialogue: 0,0:08:11.44,0:08:13.10,Default,,0,0,0,,Aur woh is ghatna ke kai
+Dialogue: 0,0:08:13.10,0:08:14.77,Default,,0,0,0,,sadiyon baad likh raha tha.
+Dialogue: 0,0:08:14.77,0:08:16.43,Default,,0,0,0,,Itne lambe faasle par,
+Dialogue: 0,0:08:16.43,0:08:17.86,Default,,0,0,0,,sabut kahan se aaya?
+Dialogue: 0,0:08:18.31,0:08:19.89,Default,,0,0,0,,Uske apne shabd dekhiye:
+Dialogue: 0,0:08:19.89,0:08:21.02,Default,,0,0,0,,'mujhe bataya gaya',
+Dialogue: 0,0:08:21.02,0:08:22.15,Default,,0,0,0,,'kaha jaata hai'.
+Dialogue: 0,0:08:22.15,0:08:24.40,Default,,0,0,0,,Yeh aankhon dekhi gawahi nahi,
+Dialogue: 0,0:08:24.40,0:08:25.76,Default,,0,0,0,,suni-sunaayi baat hai.
+Dialogue: 0,0:08:25.76,0:08:28.69,Default,,0,0,0,,Isliye itihaaskaar ise kissa hi maante
+Dialogue: 0,0:08:28.69,0:08:28.92,Default,,0,0,0,,hain.
+Dialogue: 0,0:08:29.37,0:08:31.94,Default,,0,0,0,,Har shak par sabut adhoora nikla.
+Dialogue: 0,0:08:31.94,0:08:34.52,Default,,0,0,0,,Toh aaj ke bade itihaaskaar kya
+Dialogue: 0,0:08:34.52,0:08:35.29,Default,,0,0,0,,kehte hain?
+Dialogue: 0,0:08:35.29,0:08:38.13,Default,,0,0,0,,Yahan vidvaan khul kar aamne-saamne hain,
+Dialogue: 0,0:08:38.13,0:08:39.93,Default,,0,0,0,,aur dono ke paas tark hain.
+Dialogue: 0,0:08:40.38,0:08:43.40,Default,,0,0,0,,Ek taraf itihaaskaar Luciano Canfora.
+Dialogue: 0,0:08:43.40,0:08:44.56,Default,,0,0,0,,Unke hisaab se,
+Dialogue: 0,0:08:44.56,0:08:46.65,Default,,0,0,0,,Caesar ki aag ne hi library
+Dialogue: 0,0:08:46.65,0:08:48.04,Default,,0,0,0,,ko jaanleva chot di.
+Dialogue: 0,0:08:48.04,0:08:49.67,Default,,0,0,0,,Baaki sab us chot ke baad
+Dialogue: 0,0:08:49.67,0:08:50.83,Default,,0,0,0,,ki kahani hai.
+Dialogue: 0,0:08:51.28,0:08:53.82,Default,,0,0,0,,Doosri taraf Roger Bagnall aur Bernard
+Dialogue: 0,0:08:53.82,0:08:54.28,Default,,0,0,0,,Lewis.
+Dialogue: 0,0:08:54.28,0:08:55.44,Default,,0,0,0,,Unka kehna hai,
+Dialogue: 0,0:08:55.44,0:08:58.21,Default,,0,0,0,,library kisi ek dhamake se nahi
+Dialogue: 0,0:08:58.21,0:08:58.67,Default,,0,0,0,,mari.
+Dialogue: 0,0:08:58.67,0:09:00.74,Default,,0,0,0,,Jungon aur ghat-te paise ke beech,
+Dialogue: 0,0:09:00.74,0:09:02.36,Default,,0,0,0,,woh sadiyon mein ghisti gayi.
+Dialogue: 0,0:09:02.81,0:09:03.97,Default,,0,0,0,,Bagnall likhte hain,
+Dialogue: 0,0:09:03.97,0:09:05.59,Default,,0,0,0,,48 BCE ki aag ne shayad
+Dialogue: 0,0:09:05.59,0:09:06.97,Default,,0,0,0,,kai kitaabein jalaayin.
+Dialogue: 0,0:09:06.97,0:09:09.29,Default,,0,0,0,,Par sabut dikhata hai ki uske
+Dialogue: 0,0:09:09.29,0:09:11.83,Default,,0,0,0,,baad bhi Alexandria mein library ka
+Dialogue: 0,0:09:11.83,0:09:12.99,Default,,0,0,0,,kaam chalta raha.
+Dialogue: 0,0:09:13.44,0:09:15.84,Default,,0,0,0,,Is nazariye mein qatil koi ek
+Dialogue: 0,0:09:15.84,0:09:16.91,Default,,0,0,0,,insaan nahi.
+Dialogue: 0,0:09:16.91,0:09:17.98,Default,,0,0,0,,Qatil hai waqt,
+Dialogue: 0,0:09:17.98,0:09:20.38,Default,,0,0,0,,jung aur khaali hota khazana.
+Dialogue: 0,0:09:20.38,0:09:21.98,Default,,0,0,0,,Ek dhamaka nahi,
+Dialogue: 0,0:09:21.98,0:09:23.58,Default,,0,0,0,,ek lambi bimaari.
+Dialogue: 0,0:09:24.03,0:09:26.11,Default,,0,0,0,,Lekin ek sawaal dono taraf ke
+Dialogue: 0,0:09:26.11,0:09:28.19,Default,,0,0,0,,vidvaanon ko pareshaan karta hai.
+Dialogue: 0,0:09:28.19,0:09:29.44,Default,,0,0,0,,Library thi kahan?
+Dialogue: 0,0:09:29.44,0:09:31.73,Default,,0,0,0,,Uski asli imaarat aaj tak nishchit
+Dialogue: 0,0:09:31.73,0:09:33.40,Default,,0,0,0,,roop se pehchaani nahi gayi.
+Dialogue: 0,0:09:33.85,0:09:35.76,Default,,0,0,0,,Jawab ka ek hissa paani ke
+Dialogue: 0,0:09:35.76,0:09:36.40,Default,,0,0,0,,neeche hai.
+Dialogue: 0,0:09:36.40,0:09:38.53,Default,,0,0,0,,Alexandria ka shahi mohalla,
+Dialogue: 0,0:09:38.53,0:09:40.88,Default,,0,0,0,,jahan Mouseion ka mahal-parisar tha,
+Dialogue: 0,0:09:40.88,0:09:42.79,Default,,0,0,0,,aaj samundar mein dooba hua hai.
+Dialogue: 0,0:09:43.24,0:09:43.75,Default,,0,0,0,,Kaise?
+Dialogue: 0,0:09:43.75,0:09:46.00,Default,,0,0,0,,Bhookamp aur samundari lehrein.
+Dialogue: 0,0:09:46.00,0:09:47.75,Default,,0,0,0,,Sadiyon mein zameen dhansi,
+Dialogue: 0,0:09:47.75,0:09:50.76,Default,,0,0,0,,aur purana kinara paani mein chala
+Dialogue: 0,0:09:50.76,0:09:51.01,Default,,0,0,0,,gaya.
+Dialogue: 0,0:09:51.01,0:09:53.51,Default,,0,0,0,,Shahi imaaratein bhi saath doob gayin.
+Dialogue: 0,0:09:53.96,0:09:55.00,Default,,0,0,0,,Phir aaye Franck Goddio,
+Dialogue: 0,0:09:55.00,0:09:56.87,Default,,0,0,0,,ek underwater archaeologist,
+Dialogue: 0,0:09:56.87,0:09:59.15,Default,,0,0,0,,yaani paani ke neeche khudai karne
+Dialogue: 0,0:09:59.15,0:09:59.98,Default,,0,0,0,,wale khoji.
+Dialogue: 0,0:09:59.98,0:10:03.08,Default,,0,0,0,,Unke saath European Institute for Underwater
+Dialogue: 0,0:10:03.08,0:10:04.33,Default,,0,0,0,,Archaeology ki team.
+Dialogue: 0,0:10:04.78,0:10:06.47,Default,,0,0,0,,Team ne Eastern Harbour ka lagbhag
+Dialogue: 0,0:10:06.47,0:10:08.53,Default,,0,0,0,,400 hectare ilaaka naapa.
+Dialogue: 0,0:10:08.53,0:10:10.79,Default,,0,0,0,,Hectare yaani zameen naapne ki ikaai,
+Dialogue: 0,0:10:10.79,0:10:12.29,Default,,0,0,0,,ek bade khel ke maidan se
+Dialogue: 0,0:10:12.29,0:10:12.85,Default,,0,0,0,,bhi badi.
+Dialogue: 0,0:10:13.30,0:10:15.54,Default,,0,0,0,,Neeche mile Ptolemy rajaon ke doobe
+Dialogue: 0,0:10:15.54,0:10:17.21,Default,,0,0,0,,hue shahi mohalle ke nishaan.
+Dialogue: 0,0:10:17.21,0:10:18.14,Default,,0,0,0,,Wahi ilaaka,
+Dialogue: 0,0:10:18.14,0:10:20.75,Default,,0,0,0,,jahan kabhi Mouseion ka mahal-parisar khada
+Dialogue: 0,0:10:20.75,0:10:20.93,Default,,0,0,0,,tha.
+Dialogue: 0,0:10:21.38,0:10:23.76,Default,,0,0,0,,Par library ka apna kamra?
+Dialogue: 0,0:10:23.76,0:10:24.55,Default,,0,0,0,,Uski shelf?
+Dialogue: 0,0:10:24.55,0:10:25.87,Default,,0,0,0,,Woh theek kahan thi,
+Dialogue: 0,0:10:25.87,0:10:27.72,Default,,0,0,0,,aaj bhi koi nahi jaanta.
+Dialogue: 0,0:10:27.72,0:10:29.03,Default,,0,0,0,,Lekin zameen par,
+Dialogue: 0,0:10:29.03,0:10:30.09,Default,,0,0,0,,shehar ke beech,
+Dialogue: 0,0:10:30.09,0:10:31.14,Default,,0,0,0,,kuch aur mila.
+Dialogue: 0,0:10:31.14,0:10:31.67,Default,,0,0,0,,Class-room.
+Dialogue: 0,0:10:32.12,0:10:33.74,Default,,0,0,0,,Jagah ka naam Kom el-Dikka,
+Dialogue: 0,0:10:33.74,0:10:35.96,Default,,0,0,0,,purane Alexandria ke beecho-beech.
+Dialogue: 0,0:10:35.96,0:10:37.98,Default,,0,0,0,,Yahan khudai kar rahi thi Polish
+Dialogue: 0,0:10:37.98,0:10:40.40,Default,,0,0,0,,Centre of Mediterranean Archaeology,
+Dialogue: 0,0:10:40.40,0:10:42.42,Default,,0,0,0,,University of Warsaw ki team.
+Dialogue: 0,0:10:42.87,0:10:44.89,Default,,0,0,0,,Unhe mile lecture hall.
+Dialogue: 0,0:10:44.89,0:10:45.64,Default,,0,0,0,,Ek nahi,
+Dialogue: 0,0:10:45.64,0:10:45.90,Default,,0,0,0,,kai.
+Dialogue: 0,0:10:45.90,0:10:47.41,Default,,0,0,0,,Seedhiyon jaisi baithak,
+Dialogue: 0,0:10:47.41,0:10:49.18,Default,,0,0,0,,beech mein guru ki jagah.
+Dialogue: 0,0:10:49.18,0:10:51.70,Default,,0,0,0,,Bilkul aaj ke college ke class-room
+Dialogue: 0,0:10:51.70,0:10:52.21,Default,,0,0,0,,jaise.
+Dialogue: 0,0:10:52.66,0:10:54.61,Default,,0,0,0,,2004 ki khudai ke baad yeh
+Dialogue: 0,0:10:54.61,0:10:56.97,Default,,0,0,0,,ginti 20 lecture hall tak pahunchi.
+Dialogue: 0,0:10:56.97,0:10:57.94,Default,,0,0,0,,Ek hi parisar,
+Dialogue: 0,0:10:57.94,0:10:59.51,Default,,0,0,0,,ek bade baraamde ke saath,
+Dialogue: 0,0:10:59.51,0:11:00.69,Default,,0,0,0,,line se bane hue.
+Dialogue: 0,0:11:01.13,0:11:02.43,Default,,0,0,0,,Yeh hall kab ke hain?
+Dialogue: 0,0:11:02.43,0:11:04.77,Default,,0,0,0,,Roman daur ke aakhri hisse ke.
+Dialogue: 0,0:11:04.77,0:11:07.12,Default,,0,0,0,,Yaani Caesar ki aag ke sadiyon
+Dialogue: 0,0:11:07.12,0:11:07.38,Default,,0,0,0,,baad.
+Dialogue: 0,0:11:07.38,0:11:09.98,Default,,0,0,0,,Shahi library ke mitne ke bhi
+Dialogue: 0,0:11:09.98,0:11:10.24,Default,,0,0,0,,baad.
+Dialogue: 0,0:11:10.69,0:11:13.05,Default,,0,0,0,,Matlab Alexandria mein padhai kabhi mari
+Dialogue: 0,0:11:13.05,0:11:13.60,Default,,0,0,0,,hi nahi.
+Dialogue: 0,0:11:13.60,0:11:14.87,Default,,0,0,0,,Shahi library mit gayi,
+Dialogue: 0,0:11:14.87,0:11:16.69,Default,,0,0,0,,par shehar sadiyon tak vidvaanon aur
+Dialogue: 0,0:11:16.69,0:11:18.51,Default,,0,0,0,,vidyarthiyon ka adda bana raha.
+Dialogue: 0,0:11:18.96,0:11:20.33,Default,,0,0,0,,Polish team ke mutabik,
+Dialogue: 0,0:11:20.33,0:11:21.51,Default,,0,0,0,,yeh Mediterranean,
+Dialogue: 0,0:11:21.51,0:11:22.50,Default,,0,0,0,,yaani Europe,
+Dialogue: 0,0:11:22.50,0:11:24.26,Default,,0,0,0,,Africa aur Asia ke beech ke
+Dialogue: 0,0:11:24.26,0:11:26.23,Default,,0,0,0,,samundar ke poore ilaake mein,
+Dialogue: 0,0:11:26.23,0:11:29.18,Default,,0,0,0,,mili hui akeli purani 'university' hai.
+Dialogue: 0,0:11:29.63,0:11:31.25,Default,,0,0,0,,Aur in hallon mein ek baaki
+Dialogue: 0,0:11:31.25,0:11:32.26,Default,,0,0,0,,sab se bada tha.
+Dialogue: 0,0:11:32.26,0:11:34.09,Default,,0,0,0,,Uski marble ki seedhiyon par ek
+Dialogue: 0,0:11:34.09,0:11:36.12,Default,,0,0,0,,saath kitne vidyarthi baith sakte the?
+Dialogue: 0,0:11:36.12,0:11:37.33,Default,,0,0,0,,Jawab chaunkata hai.
+Dialogue: 0,0:11:37.78,0:11:40.05,Default,,0,0,0,,Ise Auditorium Maximum kaha gaya,
+Dialogue: 0,0:11:40.05,0:11:41.94,Default,,0,0,0,,yaani sabse bada lecture hall.
+Dialogue: 0,0:11:41.94,0:11:43.83,Default,,0,0,0,,Marble ki seedhiyon par 800 tak
+Dialogue: 0,0:11:43.83,0:11:45.15,Default,,0,0,0,,vidyarthi baith sakte the.
+Dialogue: 0,0:11:45.60,0:11:46.09,Default,,0,0,0,,Sochiye,
+Dialogue: 0,0:11:46.09,0:11:48.06,Default,,0,0,0,,Caesar ki aag ke sadiyon baad,
+Dialogue: 0,0:11:48.06,0:11:50.03,Default,,0,0,0,,ek hall mein itne vidyarthi.
+Dialogue: 0,0:11:50.03,0:11:52.25,Default,,0,0,0,,Kya yeh us shehar jaisa lagta
+Dialogue: 0,0:11:52.25,0:11:52.49,Default,,0,0,0,,hai,
+Dialogue: 0,0:11:52.49,0:11:54.22,Default,,0,0,0,,jiska gyaan ek raat mein mar
+Dialogue: 0,0:11:54.22,0:11:54.46,Default,,0,0,0,,gaya?
+Dialogue: 0,0:11:54.91,0:11:57.31,Default,,0,0,0,,Aaj Kom el-Dikka Alexandria shehar ke
+Dialogue: 0,0:11:57.31,0:11:57.91,Default,,0,0,0,,beech mein hai.
+Dialogue: 0,0:11:57.91,0:11:59.90,Default,,0,0,0,,Wahan lecture hallon ke saath ek
+Dialogue: 0,0:11:59.90,0:12:01.90,Default,,0,0,0,,chhota theatre aur ek bada shahi
+Dialogue: 0,0:12:01.90,0:12:03.70,Default,,0,0,0,,snaan-ghar bhi khudai mein mila hai.
+Dialogue: 0,0:12:04.14,0:12:06.88,Default,,0,0,0,,Phir Eastern Harbour ke kinare khade
+Dialogue: 0,0:12:06.88,0:12:07.13,Default,,0,0,0,,hoiye.
+Dialogue: 0,0:12:07.13,0:12:08.62,Default,,0,0,0,,Saamne neela paani.
+Dialogue: 0,0:12:08.62,0:12:10.11,Default,,0,0,0,,Uske neeche kahin,
+Dialogue: 0,0:12:10.11,0:12:13.10,Default,,0,0,0,,Ptolemy rajaon ka shahi mohalla soya
+Dialogue: 0,0:12:13.10,0:12:13.35,Default,,0,0,0,,hai.
+Dialogue: 0,0:12:13.35,0:12:15.34,Default,,0,0,0,,Aur shayad library ka raaz bhi.
+Dialogue: 0,0:12:15.79,0:12:17.92,Default,,0,0,0,,Ab shuruaati sawaal par lautiye.
+Dialogue: 0,0:12:17.92,0:12:21.00,Default,,0,0,0,,Alexandria ki library ko kisne jalaya?
+Dialogue: 0,0:12:21.00,0:12:22.43,Default,,0,0,0,,Sabut ke hisaab se,
+Dialogue: 0,0:12:22.43,0:12:23.85,Default,,0,0,0,,koi ek haath nahi tha.
+Dialogue: 0,0:12:23.85,0:12:24.56,Default,,0,0,0,,Kai haath the,
+Dialogue: 0,0:12:24.56,0:12:25.51,Default,,0,0,0,,kai sadiyon mein.
+Dialogue: 0,0:12:25.96,0:12:28.45,Default,,0,0,0,,145 BCE mein vidvaan nikaale gaye.
+Dialogue: 0,0:12:28.45,0:12:30.48,Default,,0,0,0,,Caesar ki jung mein bandargaah ke
+Dialogue: 0,0:12:30.48,0:12:31.16,Default,,0,0,0,,scroll jale.
+Dialogue: 0,0:12:31.16,0:12:33.87,Default,,0,0,0,,Aurelian ke hamle mein shahi mohalla
+Dialogue: 0,0:12:33.87,0:12:34.32,Default,,0,0,0,,gira.
+Dialogue: 0,0:12:34.32,0:12:35.22,Default,,0,0,0,,Paisa ghatta.
+Dialogue: 0,0:12:35.22,0:12:37.25,Default,,0,0,0,,Samundar ne kinara nigla.
+Dialogue: 0,0:12:37.70,0:12:40.17,Default,,0,0,0,,Serapeum 391 CE mein gira,
+Dialogue: 0,0:12:40.17,0:12:42.40,Default,,0,0,0,,par kitaabon ke jalne ka zikr
+Dialogue: 0,0:12:42.40,0:12:42.89,Default,,0,0,0,,nahi.
+Dialogue: 0,0:12:42.89,0:12:44.87,Default,,0,0,0,,Aur khalifa wala kissa,
+Dialogue: 0,0:12:44.87,0:12:47.34,Default,,0,0,0,,kai sadiyon baad ki suni-sunaayi baat
+Dialogue: 0,0:12:47.34,0:12:47.59,Default,,0,0,0,,hai.
+Dialogue: 0,0:12:47.59,0:12:48.58,Default,,0,0,0,,Ek aag nahi,
+Dialogue: 0,0:12:48.58,0:12:50.06,Default,,0,0,0,,ek lambi kahani.
+Dialogue: 0,0:12:50.51,0:12:52.36,Default,,0,0,0,,Aur shayad yahi sabse badi seekh
+Dialogue: 0,0:12:52.36,0:12:52.56,Default,,0,0,0,,hai.
+Dialogue: 0,0:12:52.56,0:12:54.00,Default,,0,0,0,,Bagnall ke nazariye mein,
+Dialogue: 0,0:12:54.00,0:12:55.85,Default,,0,0,0,,gyaan ek dhamake se kam marta
+Dialogue: 0,0:12:55.85,0:12:56.05,Default,,0,0,0,,hai.
+Dialogue: 0,0:12:56.05,0:12:57.08,Default,,0,0,0,,Woh tab marta hai,
+Dialogue: 0,0:12:57.08,0:12:59.13,Default,,0,0,0,,jab uski dekhbhaal ka paisa khatam
+Dialogue: 0,0:12:59.13,0:12:59.95,Default,,0,0,0,,ho jaata hai.
+Dialogue: 0,0:13:00.40,0:13:03.30,Default,,0,0,0,,Agli kahani bhi aisi hi hogi,
+Dialogue: 0,0:13:03.30,0:13:05.14,Default,,0,0,0,,mashhoor aur sabut ke saath.
+Dialogue: 0,0:13:05.14,0:13:06.73,Default,,0,0,0,,Par pehle aap bataiye:
+Dialogue: 0,0:13:06.73,0:13:09.89,Default,,0,0,0,,library ka sabse bada nuksaan kisne
+Dialogue: 0,0:13:09.89,0:13:10.15,Default,,0,0,0,,kiya,
+Dialogue: 0,0:13:10.15,0:13:12.26,Default,,0,0,0,,Caesar ki aag ne ya ghat-te
+Dialogue: 0,0:13:12.26,0:13:13.05,Default,,0,0,0,,paise ne?
