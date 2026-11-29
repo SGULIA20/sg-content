@@ -276,7 +276,11 @@
    1,
    2,
    3,
-   4
+   4,
+   5,
+   6,
+   7,
+   8
   ],
   "sound": "track",
   "watch": {
@@ -305,7 +309,8 @@
   "try 3: numbers without a source: 1e+07, 1e+07",
   "audit 29 Nov: its first five lines restored exactly for the founder's clips; unsupported claims removed (Disney record, second most-watched trailer, a second Russo bonus, two actors' fees, Deadline and Endgame marketing attribution, 1.789 billion, 'crore'); 22 figures, 42 cited scenes; voiced next",
   "waiting for the founder's intro clip until 30 Nov 10:30 UTC",
-  "the founder's clips 4, 5 and 6 are cut to lines 6 to 9; put together again with clips on lines 1 to 9 (29 Nov 2026)"
+  "the founder's clips 4, 5 and 6 are cut to lines 6 to 9; put together again with clips on lines 1 to 9 (29 Nov 2026)",
+  "waiting for the founder's intro clip until 30 Nov 10:30 UTC"
  ],
  "script": {
   "captions": {
@@ -1152,7 +1157,7 @@
   },
   "title": "Avengers jaisi film kitna kamati hai? Blockbuster ka poora hisaab"
  },
- "status": "voiced",
+ "status": "intro-wait",
  "timings": [
   0.0,
   6.526,
@@ -1288,6 +1293,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-11-29T08:34:35+00:00",
+ "updated": "2026-11-29T10:59:27+00:00",
  "writer": "claude"
 }
