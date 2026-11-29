@@ -256,15 +256,15 @@
  "ids": {
   "budget": {
    "day": "2026-11-28",
-   "drafts": 3,
+   "drafts": 6,
    "research": 1
   },
   "cost": {
    "inr": 198.0,
-   "usd": 1.961438,
+   "usd": 3.741126,
    "voice": 62
   },
-  "drafts": 2,
+  "drafts": 5,
   "intro_sent": "2026-11-28T16:26:09+00:00",
   "music": {
    "by": "Kevin MacLeod (incompetech.com)",
@@ -292,12 +292,15 @@
   "waiting for the founder's intro clip until 30 Nov 10:30 UTC",
   "audit 29 Nov: the first script used 9 figures on 9 facts; researched deeper and rewritten, scenes 1-5 kept for the founder's clips",
   "claude failed: KeyError: 'number'; gemini failed: KeyError: 'number'",
-  "the first rewrite failed on a schema bug (the thumbnail pack's number type), fixed 29 Nov; rewritten again on the 25-fact sheet"
+  "the first rewrite failed on a schema bug (the thumbnail pack's number type), fixed 29 Nov; rewritten again on the 25-fact sheet",
+  "try 1: numbers without a source: 300, 100, 70, 100, 300, 1e+07",
+  "try 2: thumbnail: the figure(s) 70 on the thumbnail are not said in the video or on its fact sheet; use only the video's own figures; numbers without a source: 1e+07",
+  "try 3: numbers without a source: 1e+07, 1e+07"
  ],
  "script": {
   "captions": {
    "instagram": {
-    "caption": "Avengers: Doomsday ke trailer ko reportedly 24 ghante mein 563 million views mile.\nPar aapke ticket ka lagbhag aadha theatre rakh leta hai.\nAur film ko budget ka 2.5 guna kamana padta hai, tab jaakar break-even.\nHit ya flop asal mein kaun tay karta hai?\nYeh investment advice nahi hai.\nUs dost ko bhejo jo collection sunte hi film ko hit bol deta hai.",
+    "caption": "Avengers ke ticket ka lagbhag aadha paisa film banane walon tak pahunchta hi nahi. Theatre, prachaar aur sitaron ki fees ke baad studio ke haath kitna bachta hai? Endgame ka asli hisaab is video mein. Aap Doomsday theatre mein dekhoge ya streaming par? Yeh investment advice nahi hai. Us dost ko bhejo jo har film ka box office ginta hai.",
     "hashtags": [
      "#LearningWithSG",
      "#SeedhiBaat",
@@ -307,170 +310,60 @@
     ]
    },
    "threads": {
-    "text": "563 million views, phir bhi film ka hisaab adhoora? Theatre har ticket ka lagbhag aadha rakhta hai, aur film ko budget ka 2.5 guna kamana padta hai. Aap Avengers: Doomsday theatre mein dekhoge ya OTT ka intezaar karoge? #PaiseKiKhabar #MoneyTipsHindi"
+    "text": "Avengers Doomsday trailer: 563 million views, 24 ghante mein. Phir bhi aapke ticket ka lagbhag aadha theatre rakh leta hai. Film hit ya flop, kaun tay karta hai? Aap theatre mein dekhoge ya streaming par? #PaiseKiKhabar #MoneyTipsHindi"
    },
    "youtube": {
     "chapters": [
-     "00:00 Trailer ka record",
-     "00:00 Budget kahan jaata hai",
-     "00:00 Ticket ka aadha paisa",
-     "00:00 Hit ya flop ka hisaab",
-     "00:00 Theatre ke baad ki kamai"
+     "00:00 563 million views, phir bhi flop?",
+     "00:00 600 million dollar kahan kharch hote hain",
+     "00:00 Aapka ticket: aadha paisa kiske paas",
+     "00:00 Avengers Endgame ka asli hisaab",
+     "00:00 Hit ya flop: 2.5 guna ka formula"
     ],
-    "description": "Avengers: Doomsday ke trailer ko reportedly 24 ghante mein 563 million views mile, par views se film ka bill nahi bharta. Theatre aam taur par har ticket ka lagbhag aadha rakhta hai, aur industry ke thumb rule ke hisaab se film ko budget ka 2.5 guna kamana padta hai. Is video mein budget, ticket ka bantwara, OTT aur hit ya flop ka poora hisaab, seedhi bhasha mein. Yeh investment advice nahi hai. Us dost ko bhejo jo collection sunte hi film ko hit bol deta hai.",
+    "description": "Avengers Doomsday ke trailer ko 24 ghante mein 563 million views mile, lekin aapke ticket ka lagbhag aadha theatre rakh leta hai. Is video mein budget, sitaron ki fees, theatre ka hissa aur 2.5 guna wala break-even rule, Avengers Endgame ke asli hisaab ke saath. Us dost ko bhejo jo har film ka box office ginta hai.",
     "tags": [
      "Avengers Doomsday",
      "box office",
      "film budget",
      "Marvel",
-     "break even",
-     "multiplex",
+     "Avengers Endgame",
      "movie business",
+     "break even",
+     "theatre share",
      "Hollywood",
-     "OTT rights",
-     "ticket share",
-     "hit ya flop",
+     "Hindi explainer",
      "Learning with SG"
     ],
-    "title": "Avengers Doomsday: ticket ka aadha paisa kiska?"
+    "title": "Avengers ticket ka aadha paisa kahan jaata hai?"
    }
   },
   "cards": [],
   "carousel": false,
-  "end_question": "Avengers: Doomsday aap theatre mein dekhoge, ya OTT par aane ka intezaar karoge?",
-  "hook": "Avengers: Doomsday ka final trailer. Sirf 24 ghante. 563 million views. Toh film hit hi hogi?",
+  "end_question": "Aap Avengers Doomsday theatre mein dekhoge, ya ghar par streaming aane ka intezaar karoge?",
+  "hook": "Avengers Doomsday ka trailer. 563 million views. Sirf 24 ghante mein. Disney ka sabse bada record.",
   "scenes": [
    {
     "facts_used": [
-     0
+     0,
+     9
     ],
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic night view of a crowded street outside a large Indian multiplex, young people in jackets gathered under warm lobby lights, excitement in the air, no signboards or text; the lower fifth is calm wet pavement reflecting the lights. Correction after review: Make this opening picture the most dramatic, close and high-contrast view of the subject, filling the frame: a viewer scrolling past must stop on it.",
+     "prompt": "Photorealistic aerial view of a huge excited crowd outside a modern multiplex in an Indian city at golden hour, no signs or text anywhere, a calm empty paved plaza in the lower fifth.",
      "type": "art"
     },
-    "vo": "Avengers: Doomsday ka final trailer. Sirf 24 ghante. 563 million views. Toh film hit hi hogi?"
-   },
-   {
-    "facts_used": [
-     6
-    ],
-    "label": "analyst-view",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic close view of a wooden desk in a dim film studio accounts office, a thick stack of paper invoices and a closed leather ledger under a desk lamp, late evening; calm dark floor in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Lekin views se bill nahi bharta. Film ko budget ka 2.5 guna kamana padta hai."
-   },
-   {
-    "facts_used": [
-     5
-    ],
-    "label": "analyst-view",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view from behind of a young Indian couple at a multiplex ticket counter handing over cash, a staff member's hands taking it, bright lobby; plain polished floor in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Aap ticket khareedte ho. Par uska lagbhag aadha, film banane walon tak pahunchta hi nahi."
+    "vo": "Avengers Doomsday ka trailer. 563 million views. Sirf 24 ghante mein. Disney ka sabse bada record."
    },
    {
     "facts_used": [],
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "Photorealistic wide view of a deserted multiplex corridor in India at night after the last show, rows of closed hall doors, a single cleaner with a broom far away; calm empty floor in the lower fifth. Correction after review: Brighten it, or use a split image of a hit headline against a flop headline to show 'hit ya flop'.",
+     "prompt": "Photorealistic close view of a closed cinema ticket counter window with its metal shutter down, soft morning light, clean tiled floor in the lower fifth.",
      "type": "art"
     },
-    "vo": "Hit ya flop, faisla kaun karta hai? Aur aakhir mein, har box office headline ka chhupa sach."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic aerial view at dusk of a large film studio lot in California, rows of huge white sound stage buildings and palm trees, no signs; calm empty parking ground in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Aaj teen sawaal. Ek: itna bada budget jaata kahan hai? Do: aapke ticket ka paisa kiske paas jaata hai? Teen: film apna kharcha wapas kab nikaalti hai?"
-   },
-   {
-    "facts_used": [
-     0
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of a vast American film studio lot in Los Angeles at golden hour, giant sound stage buildings, crew carts parked in a row, no logos; calm asphalt in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Pehle us record ko dekho. Marvel Studios, yaani America ki superhero filmein banane wali company. Uske trailer ko 24 ghante mein 563 million views mile."
-   },
-   {
-    "facts_used": [
-     0
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view inside a busy Mumbai local train compartment in the morning, commuters chatting animatedly, seen from a seat, sunlight through the windows; calm floor in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Yeh sirf ek din ka hisaab hai. Film abhi theatre mein aayi bhi nahi. Phir bhi duniya bhar mein log isi trailer ki baat kar rahe hain."
-   },
-   {
-    "facts_used": [
-     1
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of a multiplex staff member in uniform rolling out a red carpet across an empty grand lobby in India, preparing for a premiere, soft morning light; polished floor in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Taareekh bhi tay hai. Report ke mutabik, Marvel yeh film 18 December 2026 ko theatre mein laayegi. Yaani trailer aur ticket ke beech bas kuch hafte."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of an Indian middle-class family at a dinner table at night, a 10-year-old boy talking excitedly to his father, the mother serving rotis, warm tube light; plain tiled floor in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Ab ek ghar ka scene socho. Dinner par beta kehta hai, papa, yeh film toh record todegi. Papa poochte hain, record views ka, ya kamai ka?"
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of a roadside chai stall in an Indian town at evening, a group of young men in a lively debate holding glass tumblers of tea, a kettle steaming; dusty ground in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Chai ki tapri par bhi yahi bahas hai. Koi kehta hai, itne views, toh paisa vasool. Doosra poochta hai, pehle yeh batao, banane mein laga kitna?"
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of a quiet suburban Indian living room at night, a teenager on a sofa seen from behind, lit by a soft blue glow from out of frame; calm carpet in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Yahi asli sawaal hai. Views free hain. Trailer dekhne ke aap kuch nahi dete. Lekin trailer ko aap tak pahunchana, studio ke liye free nahi hai."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of a large printing press in an Indian print shop, colourful printed sheets with no readable text flying through the rollers, workers watching; concrete floor in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Is kharche ko marketing kehte hain. Marketing yaani film ka prachaar. Poster, ads, trailer, stars ke interview, sab. Aur yahin pehla jhatka chhupa hai."
+    "vo": "Lekin views se bill nahi bharta. Hit ya flop? Abhi koi nahi jaanta."
    },
    {
     "facts_used": [
@@ -479,44 +372,159 @@
     "label": "analyst-view",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view of a glass-walled boardroom in a Los Angeles office tower, executives around a long table seen from behind, city skyline at sunset; calm dark carpet in the lower fifth.",
+     "prompt": "Photorealistic close-up of a hand sliding coins across a polished cinema counter toward a cashier, warm light, plain marble counter surface in the lower fifth, no text.",
      "type": "art"
     },
-    "vo": "Jo budget aap khabron mein padhte ho, usme prachaar shaamil hi nahi hota. Fortune magazine ki report kehti hai, production budget mein marketing ka kharcha nahi judta."
-   },
-   {
-    "facts_used": [
-     5
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of a busy Hollywood film set, a crane camera over a constructed city street set, crew in caps setting up lights in daylight; dusty studio floor in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Production budget yaani sirf film banane ka kharcha. Shooting, sets, actors, computer wale effects. Prachaar ka bill uske upar, alag se aata hai."
-   },
-   {
-    "facts_used": [
-     5
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of workers installing a huge blank billboard frame beside a highway in an Indian city at dawn; calm empty road in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Matlab film ka asli kharcha, khabar wale budget se bada hota hai. Kitna bada, woh har film ka alag hai. Isliye sirf budget dekhkar hisaab adhoora rehta hai."
+    "vo": "Aur aapka ticket? Uska lagbhag aadha. Film banane walon tak pahunchta hi nahi."
    },
    {
     "facts_used": [],
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view of a film studio warehouse at night, rows of stored props, costumes on racks and big set pieces under dim work lights; calm concrete floor in the lower fifth.",
+     "prompt": "Photorealistic view down a long dim cinema corridor toward closed hall doors, a thin beam of light glowing under the door, polished floor in the lower fifth.",
      "type": "art"
     },
-    "vo": "Toh trailer ka yeh shor muft mein nahi aata. Ab agla sawaal: film banane mein khud kitna laga? Aur woh saara paisa gaya kahan?"
+    "vo": "Toh paisa kahan jaata hai? Aur aakhir mein, woh formula. Jo hit aur flop tay karta hai."
+   },
+   {
+    "facts_used": [
+     1,
+     0
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide view inside a vast Hollywood soundstage with green walls, lighting rigs and crew members walking, natural work light, bare concrete floor in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Marvel ne yeh final trailer November ke aakhir mein chhoda. Film theatres mein 18 December 2026 ko aayegi. Yaani abhi tak koi ticket nahi bika."
+   },
+   {
+    "facts_used": [
+     9
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of young friends in an Indian college canteen laughing and talking excitedly, afternoon sunlight through windows, no phones or screens, tiled floor in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Phir bhi internet par shor hai. Reportedly yeh ab tak ka doosra sabse zyada dekha gaya movie trailer hai. Lekin trailer dekhna free hai, ticket nahi."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of an Indian family relaxing on a sofa in their living room, seen from behind, soft evening lamp light, no screens visible, patterned carpet in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Aap ghar baithe trailer baar baar dekh lo. Studio ki jeb mein kuch nahi aata. Paisa tab aata hai, jab aap ticket khareedte ho."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic side view of a long queue of people waiting outside a cinema box office at noon, bright daylight, paved ground in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Toh views kya batate hain? Sirf itna ki log utsuk hain. Lekin utsuk log aur ticket khareedne wale log, dono alag cheez hain."
+   },
+   {
+    "facts_used": [
+     0
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a young man in a hoodie sitting alone on a rooftop ledge at sunset, seen from behind, the city spread below, calm rooftop floor in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Aur ek baat. 563 million views ka matlab 563 million alag log nahi. Ek fan wahi trailer kai baar dekh leta hai, har baar naya view."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a vault-like archive room with stacks of film reels in metal cans, warm overhead light, dust in the air, concrete floor in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Ab sawaal, is film par kitna paisa laga? Aur woh paisa jaata kis jeb mein? Jawab mein Hollywood ke bade bade naam hain."
+   },
+   {
+    "facts_used": [
+     2,
+     11
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic aerial view of a sprawling film studio lot in Los Angeles with large white soundstage buildings, sunny day, no signs, an empty road in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Economic Times ki report kehti hai, Marvel 2 Avengers filmein saath bana raha hai. Doomsday, aur uske baad Secret Wars. Dono ka milaakar budget reportedly 600 million dollar."
+   },
+   {
+    "facts_used": [
+     5
+    ],
+    "label": "analyst-view",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a film crew building a huge set of a ruined city, scaffolding, cranes and cameras, workers in hard hats, dusty floor in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Budget yaani film banane ka kharcha. Set, camera, crew, special effects, sab ismein. Lekin ek badi cheez ismein shaamil nahi hai. Woh baad mein aayegi."
+   },
+   {
+    "facts_used": [
+     3,
+     17
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of two men seen from behind sitting in director's chairs beside a large film camera on a busy set, studio lights glowing, floor in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Pehla bada kharcha, directors. Anthony aur Joe Russo, yeh bhai jodi dono filmein banayegi. Unki fees reportedly 80 million dollar, upar se performance bonus."
+   },
+   {
+    "facts_used": [
+     18
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of an open leather briefcase on a wooden desk with a signed contract face down, no readable text, warm office light, desk surface in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Performance bonus ka matlab? Film jitna zyada kamayegi, directors ko utna zyada milega. Reports ke mutabik pehla bonus tab khulta hai, jab box office 750 million dollar chhoo le."
+   },
+   {
+    "facts_used": [
+     18
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a glass office tower in Los Angeles at golden hour reflecting palm trees, no signs, an empty sidewalk in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Aur doosra bonus 1 billion dollar par khulta hai. Lekin reports ke mutabik, unke contract mein film ke munafe ka alag hissa nahi hai. Sirf box office se juda bonus."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of people buying tickets at a busy cinema counter in the evening, seen from behind, warm lobby lights, shiny floor in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Box office yaani duniya bhar mein tickets se hui kul kamai. Toh directors ki kamai bhi seedhe aapki seat se judi hai. Ab actors ki baari."
    },
    {
     "facts_used": [
@@ -525,140 +533,45 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view of an American bank vault with neat stacks of dollar banknotes on steel shelves, cool light; calm steel floor in the lower fifth.",
+     "prompt": "Photorealistic view of a row of film set trailers with racks of generic armoured costumes outside, afternoon sun, no logos, gravel ground in the lower fifth.",
      "type": "art"
     },
-    "vo": "The Economic Times ki report ke mutabik, agli dono Avengers filmon ka milaakar budget lagbhag 600 million dollar hai. Dollar, yaani America ki currency."
+    "vo": "Same report ke mutabik, Chris Evans aur Chris Hemsworth, dono ko lagbhag 40 million dollar mil sakte hain. Har ek ko. Aur yeh list lambi hai."
    },
    {
     "facts_used": [
-     2,
-     5
+     19
     ],
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view of a wooden desk in a studio office with paper receipts, a fountain pen and a brass paperweight, afternoon light through blinds; plain floor in the lower fifth.",
+     "prompt": "Photorealistic view of an actor in a dark hooded cloak seen from behind, walking alone onto a huge soundstage toward bright lights, smoke in the air, floor in the lower fifth.",
      "type": "art"
     },
-    "vo": "Aur dhyaan dijiye. Yeh 600 million sirf banane ka kharcha hai. Prachaar ka bill isme nahi. Toh itna paisa jaata kahan hai?"
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of a large film crew at work at dawn on an outdoor location in America, lighting technicians, carpenters and makeup artists seen from behind; open grassy field in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Pehla bada hissa jaata hai logon par. Director, actors, writers, aur woh technicians jo parde ke peeche kaam karte hain. Har naam ki ek fees hai."
-   },
-   {
-    "facts_used": [
-     3
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of two empty director's chairs side by side beside a cinema camera on a film set, soft studio lights, nobody seated, no names on the chairs; calm dark floor in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Ek misaal suniye. Directors Anthony aur Joe Russo, jinhe Russo brothers kehte hain. Report ke mutabik, dono filmein direct karne ke unhe 80 million dollar mil rahe hain."
-   },
-   {
-    "facts_used": [
-     3
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic close view of a thick signed contract and a fountain pen on a mahogany desk in a Hollywood agent's office, warm lamp light, no readable text; calm desk surface in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Aur kahani yahin khatam nahi. Report kehti hai, film achchi chali toh unhe performance ke hisaab se bonus alag milega. Yaani kharcha release ke baad bhi badh sakta hai."
+    "vo": "Phir sabse bada naam, Robert Downey Junior. Iron Man wale actor. Is baar woh villain Doctor Doom ban rahe hain. Unki purani kamai sunkar budget samajh aata hai."
    },
    {
     "facts_used": [
      4,
-     3
+     19
     ],
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view of a gleaming red and gold armoured costume on a mannequin in a dim studio archive under a single spotlight, no logos; calm dark floor in the lower fifth.",
+     "prompt": "Photorealistic view of a red carpet premiere seen from behind the crowd, camera flashes popping, rope barriers, the red carpet in the lower fifth.",
      "type": "art"
     },
-    "vo": "Ab stars ki baat. Robert Downey Jr., jo Iron Man bane the. Report kehti hai, Marvel filmon se unki kamai Russo brothers ki is fees se kai guna zyada rahi."
+    "vo": "Reports ke mutabik, Marvel ki pichhli filmon se unhone 500 se 600 million dollar kamaye. Iron Man ki filmein, Avengers ki filmein, aur kai chhote roles."
    },
    {
     "facts_used": [],
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view of a huge crowd of fans outside a film premiere in Los Angeles at night, seen from behind, camera flashes in the distance, red carpet; calm street in the lower fifth.",
+     "prompt": "Photorealistic side view of excited fans waiting behind metal barricades outside a premiere, faces lit with joy, daylight, pavement in the lower fifth.",
      "type": "art"
     },
-    "vo": "Studio itna kyun dete hain? Kyunki unhe lagta hai, bade naam bheed laate hain. Star ka chehra poster par, aur log ticket khidki par. Yahi daav hai."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of a visual effects studio at night, rows of artists at desks seen from behind, the room bathed in blue light, bare walls; calm floor in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Doosra bada hissa: computer wale effects. Aasmaan mein ladaai, tootte shehar, udte jahaz. Superhero film ki har jhalak, kai mahinon ki mehnat se banti hai."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of a massive outdoor film set in an American desert at sunrise, a crew of dozens around a camera crane, costumed extras waiting; sandy ground in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Teesra hissa: shooting. Bade sets, alag alag jagah locations, costume, aur poori team ka rehna khaana. Har din camera chalta hai, har din bill banta hai."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of an empty cinema ticket counter in an Indian multiplex before opening, shutters half raised, clean lobby, early morning; polished floor in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Ab ek baat dhyaan se suniye. Yeh poora kharcha release se pehle ho chuka hota hai. Ticket ka ek bhi paisa abhi tak aaya nahi hai."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of an Indian farmer sowing seeds by hand in a freshly ploughed field at dawn, seen from the side, a bullock in the distance; brown soil in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Jaise kisaan pehle beej, khaad aur paani par paisa lagata hai. Fasal ka bhaav baad mein pata chalta hai. Studio bhi wahi kisaan hai."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of a ripe golden wheat field at harvest in Punjab, evening light, a single harvester far away; calm stubble in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Aur fasal kategi tab, jab film theatre mein aayegi. Par jo kamai aayegi, kya woh poori studio ki hogi? Nahi. Beech mein ek hissedaar baitha hai: theatre."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of a hand holding a blank paper cinema ticket inside a bustling Indian multiplex lobby, the popcorn counter blurred behind; polished floor in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Film ka ticket aap khareedte ho. Par uska paisa jaata kiske paas hai? Avengers: Doomsday jaisi badi film mein bhi, jawab chaunkaane wala hai."
+    "vo": "Matlab bade sitare saste nahi aate. Lekin studio itna paisa deta kyun hai? Studio ko umeed hoti hai ki chehra dekh kar log theatre aayenge."
    },
    {
     "facts_used": [
@@ -667,176 +580,342 @@
     "label": "analyst-view",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view from the back row of a packed Indian multiplex hall, audience silhouettes lit by light from ahead; dark carpeted steps in the lower fifth.",
+     "prompt": "Photorealistic view of workers installing a huge blank billboard frame beside a highway in an Indian city, morning light, no text, the road in the lower fifth.",
      "type": "art"
     },
-    "vo": "Pehla hissedaar: theatre. Fortune magazine ki report kehti hai, theatre aam taur par har ticket ka lagbhag aadha apne paas rakhta hai. Aadha, yaani 50 percent."
+    "vo": "Ab woh cheez jo budget mein shaamil nahi thi. Marketing, yaani prachaar. Trailer, poster, TV ad, premiere, duniya bhar ke tour. Yeh sab alag se lagta hai."
+   },
+   {
+    "facts_used": [
+     13
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a large crowd in a city square at dusk gathered before a lit stage for a film tour event, seen from behind, wet pavement in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Kitna? Deadline ki ek report ke mutabik, Avengers Endgame ki marketing par Disney ne 200 million dollar se zyada lagaye. Sirf prachaar par."
    },
    {
     "facts_used": [],
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view inside a cinema projection room, a large projector sending a beam of light through a small window, a technician seen from behind; dark floor in the lower fifth.",
+     "prompt": "Photorealistic view of a wooden accounting desk with stacked ledger books and piles of coins, no readable text, warm lamp light, desk surface in the lower fifth.",
      "type": "art"
     },
-    "vo": "Kyun? Kyunki hall theatre ka hai. Kiraya, bijli, AC, staff, safai, projector, sab uska kharcha. Film dikhane ki dukaan wahi chalata hai."
+    "vo": "Toh ab tasveer dekho. Ek taraf bada budget, jismein sitaron ki fees bhi hai. Doosri taraf prachaar ka alag kharcha. Ab yeh sab wapas kaise aayega?"
    },
    {
-    "facts_used": [
-     7
-    ],
-    "label": "reported",
+    "facts_used": [],
+    "label": null,
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view of a meeting table in a Mumbai office, a film producer and a multiplex manager shaking hands over papers, seen from the side, afternoon light; calm floor in the lower fifth.",
+     "prompt": "Photorealistic view from behind a cinema cashier as a customer's hand reaches through the counter window, warm light, wooden counter in the lower fifth.",
      "type": "art"
     },
-    "vo": "India mein yeh hisaab hafte ke saath badalta hai. Multiplex ke samjhauton mein, pehle hafte ka collection producer aur theatre mein aadha aadha batta hai. Producer yaani film par paisa lagane wala."
+    "vo": "Seedha jawab, aapke ticket se. Lekin yahin sabse bada jhatka hai. Aapke ticket ka paisa seedha studio tak jaata hi nahi. Beech mein koi aur baitha hai."
    },
    {
-    "facts_used": [
-     8,
-     7
-    ],
-    "label": "reported",
+    "facts_used": [],
+    "label": null,
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view of a half-empty Indian cinema hall on a weekday afternoon, scattered viewers among rows of red seats, seen from the side; carpeted aisle in the lower fifth.",
+     "prompt": "Photorealistic view of an Indian family of four in sarees and casual clothes walking into a bright multiplex lobby on a Friday evening, seen from behind, shiny floor in the lower fifth.",
      "type": "art"
     },
-    "vo": "Par doosre hafte se producer ka hissa girne lagta hai. Mint akhbaar ki report ke mutabik, chauthe hafte tak producer ka hissa sirf 30 percent reh jaata hai."
+    "vo": "Socho, Shukravaar ki shaam. Ek parivaar multiplex pahunchta hai. Tickets, popcorn, parking, sab ka bill ban jaata hai. Unhe lagta hai, yeh sab film walon ko gaya."
    },
    {
     "facts_used": [
-     8
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of a multiplex usher sweeping spilled popcorn between empty seats after a show, seen from behind, soft house lights; carpet in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Seedhi baat: film jitna lamba chalti hai, theatre ka hissa utna badhta hai. Isliye producer chahta hai, zyada kamai pehle hafte mein hi ho jaaye."
-   },
-   {
-    "facts_used": [
-     7,
      5
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic close view of a clerk's hands counting neat bundles of rupee notes in a cinema box office cash drawer, evening light; wooden counter in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Ab apne ticket ko dekho. Pehle hafte bhi uska aadha theatre ke paas gaya. Aur producer ko bache hisse se hi budget aur prachaar, dono nikaalne hain."
-   },
-   {
-    "facts_used": [
-     5,
-     7
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of an old single-screen cinema facade in an Indian city at night, a crowd streaming out after a show, no signboards; calm street in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Yahi sabse bada sach hai. Box office collection, yaani bike hue sab ticket ka total, studio ki kamai nahi hai. Studio ke haath uska sirf ek hissa aata hai."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of a film producer's office in Mumbai at night, a man seen from behind at the window looking at the city lights, files on his desk; calm floor in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Toh teesra sawaal. Itna kuch katne ke baad, film apna kharcha wapas kab nikaalti hai? Iske liye film industry ke paas ek purana thumb rule hai."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of a traditional brass weighing balance perfectly level on a shop counter, two equal piles of coins on its pans, soft light; wooden counter in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Pehle ek shabd: break-even. Break-even yaani woh point, jahan kamai ne kharcha barabar kar diya. Na fayda, na nuksaan. Bas lagaya hua paisa wapas."
-   },
-   {
-    "facts_used": [
-     6
     ],
     "label": "analyst-view",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic aerial night view of a huge city with glowing highways and lit buildings seen from high above; calm dark river in the lower fifth.",
+     "prompt": "Photorealistic view of hands counting cash bundles beside an open safe in a multiplex back office, no faces, soft overhead light, desk surface in the lower fifth.",
      "type": "art"
     },
-    "vo": "Fortune ke mutabik, industry ka thumb rule kehta hai: film ko duniya bhar mein apne production budget ka lagbhag 2.5 guna kamana chahiye. Tab theatre se break-even hota hai."
+    "vo": "Par Fortune ke ek analysis ke mutabik, theatre aam taur par har ticket ka lagbhag aadha khud rakhta hai. Aadha. Baaki aadha aage jaata hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of an empty cinema hall with plush red seats while a technician works in the projector booth above, dim light, carpeted aisle in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Theatre aisa kyun karta hai? Kyunki building, screen, AC, staff, bijli, sab uska. Film dikhane ki dukaan uski hai, toh kiraya bhi woh lega."
+   },
+   {
+    "facts_used": [
+     24
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide view of a multiplex lobby in late afternoon with only a few people crossing, long shadows on the floor, polished floor in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "India mein yeh batwara ek sliding scale par chalta hai. Sliding scale yaani har hafte producer ka hissa ghat-ta jaata hai. Kaise? Dekho."
+   },
+   {
+    "facts_used": [
+     24,
+     7
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of men and women in formal clothes shaking hands across a long conference table in a Mumbai office, papers face down, daylight, carpet in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Pinkvilla ke mutabik, 2009 mein multiplexes aur producers ke beech samjhauta hua. Pehle hafte producer ko 50 percent, yaani aadha. Phir har hafte hissa ghat-ta hai."
+   },
+   {
+    "facts_used": [
+     24,
+     7
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a nearly empty cinema hall with only a few viewers seen from behind, dim projector light, carpeted aisle in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Chauthe hafte tak producer ka hissa sirf 30 percent reh jaata hai. Matlab har ticket ke paise ka zyada bada hissa ab theatre ka."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a packed cinema hall on opening night seen from behind, the audience cheering with arms raised, projector beam overhead, aisle in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Isliye producers pehle weekend ke peeche paagal rehte hain. Jitni jaldi bheed aaye, utna bada hissa unka. Der se aayi bheed, theatre ki jeb bharti hai."
+   },
+   {
+    "facts_used": [
+     15
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of two businessmen walking down the steps of a tall office building in a South Indian city, seen from behind, bright daylight, stone steps in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Aur yeh niyam badal bhi rahe hain. Deccan Chronicle ki is saal ki ek report ke mutabik, ek naye samjhaute mein producers ko pehle hafte zyada hissa milega."
+   },
+   {
+    "facts_used": [
+     14
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic aerial view of the Hollywood hills and studio buildings at golden hour, no signs or lettering, an empty winding road in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Ab yahan Hollywood ki entry hoti hai. Bade studios is batware se khush nahi. Woh India ke theatres se zyada maangte hain. Aur kabhi kabhi le bhi lete hain."
+   },
+   {
+    "facts_used": [
+     14
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of families queuing in a cinema lobby bathed in deep blue ocean-like light, seen from behind, reflective floor in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Mint ki report ke mutabik, Avatar The Way of Water ke liye Disney ne pehle hafte 52.5 percent hissa maanga. Jabki pehle aadha hi niyam tha."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of an old brass balance scale on a desk, one pan slightly lower with stacked coins, soft side light, desk surface in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Sunne mein chhota farq lagta hai. Bas thoda sa zyada. Lekin crore ke tickets par, yeh thoda sa bahut bada ban jaata hai. Socho."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of film equipment crates being loaded onto a cargo plane at an international airport at dawn, workers in vests, tarmac in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Aur Avengers ki kamai sirf India se nahi aati. Duniya bhar se aati hai. Lekin har desh ka niyam alag hai. Ek desh mein toh hissa aur bhi chhota hai."
+   },
+   {
+    "facts_used": [
+     20
+    ],
+    "label": "analyst-view",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a huge modern cinema complex in a Chinese city at dusk with crowds arriving, no readable signs, a wet plaza in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Woh desh hai China. Ek analysis ke mutabik, wahan videshi studio ko ticket ki kamai ka sirf lagbhag 25 percent milta hai. Baaki wahan reh jaata hai."
+   },
+   {
+    "facts_used": [
+     20
+    ],
+    "label": "analyst-view",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a full cinema hall in China seen from behind, rows of viewers lit by the projector beam, carpeted aisle in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Yaani China mein aapki film houseful chale, tab bhi studio ke haath chauthaai hi aata hai. Isliye bada box office number, poori kahani nahi batata."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of an old film archive shelf lined with metal film canisters under a single hanging lamp, dust in the air, wooden floor in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Ab sabse bada sawaal. Itni katauti ke baad studio ke haath bachta kitna hai? Iska sabse saaf jawab ek purani film deti hai. Avengers Endgame."
+   },
+   {
+    "facts_used": [
+     16
+    ],
+    "label": "analyst-view",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic high view of a massive opening-day crowd outside a cinema in an American city in spring sunshine, no signs, pavement in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Ek blockbuster film asal mein kitna kamati hai? Avengers Endgame ko lijiye, Marvel ki Infinity Saga ki aakhri film. Duniya bhar mein isne lagbhag 2.8 billion dollar ke ticket beche."
+   },
+   {
+    "facts_used": [
+     16
+    ],
+    "label": "analyst-view",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a grand corporate headquarters building in California with palm trees, sunny day, no logos, a green lawn in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "2.8 billion dollar. Sunkar lagta hai, sab Disney ki jeb mein gaya. Disney, jo Marvel ka malik studio hai. Lekin aisa bilkul nahi hua."
+   },
+   {
+    "facts_used": [
+     22
+    ],
+    "label": "analyst-view",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of cinema staff counting stacks of cash in a back office, only hands visible, bright desk lamp, table surface in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "ComicBook.com ke analysis ke mutabik, theatres ne pehle hi lagbhag 1 billion dollar rakh liye. Disney ke paas bache lagbhag 1.789 billion, saare bill bharne ke liye."
+   },
+   {
+    "facts_used": [
+     23
+    ],
+    "label": "analyst-view",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a giant film set battlefield with hundreds of crew members, cranes and big lights, late afternoon sun, dusty ground in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Phir film banane ka kharcha. Endgame ka production budget reportedly 356 million dollar tha. Aur lagbhag utna hi marketing par bhi gaya, yeh analysts ka andaaza hai."
+   },
+   {
+    "facts_used": [
+     16
+    ],
+    "label": "analyst-view",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a lawyer's desk with contract folders and a fountain pen, no readable text, soft window light, desk surface in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Phir sitaron aur creators ka hissa, jo kamai se juda hota hai. Upar se baaki kharche. Har katauti ke baad, aakhir mein kitna bacha?"
+   },
+   {
+    "facts_used": [
+     16,
+     23
+    ],
+    "label": "analyst-view",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a vault with neatly stacked cash bundles on metal shelves under soft light, polished floor in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Endgame ka shuddh munafa, analysts ke hisaab se, lagbhag 890 million dollar. Yaani 2.8 billion ki kamai mein se, haath mein ek tihaai se bhi kam."
+   },
+   {
+    "facts_used": [
+     23
+    ],
+    "label": "analyst-view",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of new soundstages being built on a studio lot, cranes and workers in hard hats, sunny day, bare ground in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Phir bhi yeh bahut bada munafa tha. Analysts ke mutabik, is paise se Marvel ki kuch aur filmon ka poora budget nikal sakta tha."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of an empty cinema hall after a show, popcorn tubs left on seats, a cleaner with a broom seen from behind, carpeted aisle in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Toh Avengers Endgame ka sabak? Box office ka bada number, munafa nahi hota. Theatre, kharcha aur prachaar kaatne ke baad hi asli kamai dikhti hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of an old film projector running in a dim booth, its light beam cutting through floating dust, wooden floor in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Ab Endgame ka yahi hisaab, Doomsday par lagate hain. Lekin pehle woh formula, jiska vaada shuru mein kiya tha. Hit aur flop ka formula."
    },
    {
     "facts_used": [
      6,
-     5
+     21
     ],
     "label": "analyst-view",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view of two neat stacks of coins of different heights on a dark table, one twice as tall as the other, soft side light; calm table surface in the lower fifth.",
+     "prompt": "Photorealistic view of a finance analyst seen from behind standing at a window overlooking the Mumbai skyline, papers on the desk, morning light, floor in the lower fifth.",
      "type": "art"
     },
-    "vo": "2.5 guna kyun? Pehla kaaran aap jaan chuke ho. Ticket ka lagbhag aadha theatre le jaata hai. Toh budget wapas laane ko, collection double toh chahiye hi."
+    "vo": "Film industry ka ek purana thumb rule hai, Fortune bhi yahi likhta hai. Break-even ke liye film ko budget ka lagbhag 2.5 guna kamana padta hai."
    },
    {
     "facts_used": [
-     5,
-     6
+     21
     ],
     "label": "analyst-view",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view of a marketing team pinning blank poster proofs on a large wall in a creative agency office, seen from behind; plain floor in the lower fifth.",
+     "prompt": "Photorealistic view of a children's see-saw in a park resting perfectly level at golden hour, trees behind, soft green grass in the lower fifth.",
      "type": "art"
     },
-    "vo": "Doosra kaaran: prachaar. Production budget mein marketing shaamil nahi hoti. Woh alag bill bhi isi kamai se bharna hai. Isliye double kaafi nahi, 2.5 guna chahiye."
-   },
-   {
-    "facts_used": [
-     2,
-     6
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of a gigantic sound stage in Los Angeles with a partly built city set, a single worker on a tall ladder, dramatic shafts of light; concrete floor in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Ab yeh rule Avengers par lagao. Dono filmon ka milaakar budget reportedly 600 million dollar. Thumb rule ke hisaab se, kamai isse kahin aage jaani chahiye."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of a long queue of young people at a multiplex ticket window in India on a Friday evening, seen from the side; calm pavement in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Toh trailer ke record views ka matlab kya? Utna hi, jitne log sach mein ticket khareedenge. Trailer dekhna free hai. Ticket khareedna ek faisla hai."
-   },
-   {
-    "facts_used": [
-     7
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of a packed Indian cinema hall on opening night, the audience cheering with raised arms, seen from behind; dark carpeted steps in the lower fifth. Correction after review: Shorten it to 'HT' or widen the tag so 'Hindustan Times' fits.",
-     "type": "art"
-    },
-    "vo": "Isliye hit ya flop ka faisla trailer nahi karta. Faisla karta hai pehla hafta. Wahi hafta jab theatre aur producer, aadha aadha baant rahe hote hain."
+    "vo": "Break-even yaani jitna lagaya, utna wapas. Na munafa, na nuksaan. Aur 2.5 guna isliye, kyunki theatre ka hissa, prachaar aur baaki katauti beech mein kat jaati hai."
    },
    {
     "facts_used": [
@@ -845,221 +924,230 @@
     "label": "analyst-view",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view of folded newspapers stacked at a roadside news stall in Delhi at dawn, the vendor seen from behind, no readable headlines; calm pavement in the lower fifth.",
+     "prompt": "Photorealistic distant view of a tightrope walker crossing between two tall buildings at dawn, clear sky, a calm empty plaza in the lower fifth.",
      "type": "art"
     },
-    "vo": "Ab socho, ek film ka collection bahut bada aaya. Headline chillati hai, record toot gaya. Par agar collection budget ke 2.5 guna tak nahi pahuncha, toh theatre se kharcha poora nahi nikla."
+    "vo": "Matlab budget ke barabar kamai, nuksaan hai. Budget ka double bhi, aksar kaafi nahi. Kamai budget se 2.5 guna paar jaye, tab jaakar film safe hoti hai."
    },
    {
     "facts_used": [
-     5
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of cinema staff locking the hall doors from outside at night, one worker carrying a metal film reel can under his arm; calm floor in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Lekin yahan twist hai. Theatre film ki akeli dukaan nahi. Theatre se utarne ke baad bhi film kamaati hai. Aur yahi kamai kai filmon ko sahara deti hai."
-   },
-   {
-    "facts_used": [
-     5
-    ],
-    "label": "analyst-view",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of an Indian family on a sofa at home in the evening watching a film together, seen from behind, lit by a soft glow from out of frame, snacks on the table; calm carpet in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Fortune ki report bhi yahi kehti hai. Ghar par dekhi jaane wali film, aur doosre deshon ke ticket, dono se madad milti hai. Film ki doosri zindagi shuru hoti hai."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of a long modern data centre corridor with rows of server racks and small blinking lights, cool blue tone; reflective floor in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Pehla rasta: OTT. OTT yaani internet wale streaming apps, jahan aap ghar baithe film dekhte ho. Platform film dikhane ka haq khareedta hai, aur studio ko paisa deta hai."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of satellite dishes on the rooftop of an Indian apartment building at sunset, washing lines fluttering nearby; calm rooftop floor in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Doosra rasta: satellite rights. Yaani TV channel film ko TV par dikhane ka haq khareedta hai. Isliye purani hit filmein baar baar TV par lautti hain."
-   },
-   {
-    "facts_used": [
-     5
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of moviegoers in winter coats queuing outside a classic cinema in a European city at night, warm lights, seen from behind, no signage; snowy pavement in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Teesra rasta: doosre desh. America ke bahar ke theatre bhi ginti mein aate hain. India, Europe, Asia, har jagah ka ticket studio ke hisaab mein judta hai."
-   },
-   {
-    "facts_used": [
-     8
+     12
     ],
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view of a long corridor in a grand old building with a row of doors, the first door open with light spilling out, the others closed; calm marble floor in the lower fifth.",
+     "prompt": "Photorealistic view of giant soundstage doors wide open with a film crew wheeling equipment inside, afternoon light, concrete apron in the lower fifth.",
      "type": "art"
     },
-    "vo": "Toh kamai ke kai darwaze hain. Par sabse pehle khulta hai theatre. Aur wahan ka hisaab, har hafte producer ke liye thoda chhota hota jaata hai."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of a man reading a newspaper at a bus stop in Mumbai in the morning, seen from the side, no readable headlines; calm road in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Ab woh vaada, jo shuru mein kiya tha. Har box office headline ka chhupa sach. Jab aap padhte ho, film ne record kamai ki, toh zara ruko."
+    "vo": "Ab Doomsday aur Secret Wars ko dekho. Dono ka milaakar budget reportedly 600 million dollar. Aur yeh prachaar ke kharche se pehle ka number hai."
    },
    {
     "facts_used": [
-     5,
-     7
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of a cinema box office clerk handing a sealed cash bag to a man in a suit across the counter, seen from the side, evening; counter and floor in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Woh number theatre mein bike sab ticket ka total hai. Usme theatre ka hissa bhi shaamil hai. Producer tak uska sirf ek hissa pahunchta hai."
-   },
-   {
-    "facts_used": [
-     5
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of a tall staircase in a Mumbai office building, a single person at the bottom step looking up toward light at the top; calm floor in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Aur us hisse se abhi budget nikalna hai, prachaar nikalna hai. Matlab headline ka number, film banane walon ka munafa nahi hai. Yeh pehli seedhi hai, aakhri nahi."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of a group of college friends walking out of a multiplex in India at night, arguing cheerfully, seen from behind; calm pavement in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Yahi galti hum sab karte hain. Collection ko kamai samajh lete hain. Aur phir bolte hain, itna kamaya, toh film hit. Asli hisaab is se kahin lamba hai."
-   },
-   {
-    "facts_used": [
-     6
+     6,
+     12,
+     20
     ],
     "label": "analyst-view",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view of a young woman with a notebook at a cafe table in Bengaluru, pen in hand, thinking, afternoon light; calm floor in the lower fifth.",
+     "prompt": "Photorealistic view of a big city skyline at dusk with several lit multiplex buildings, a calm river reflecting the lights in the lower fifth.",
      "type": "art"
     },
-    "vo": "Toh agli baar koi kahe, film ne record tod diya, toh teen sawaal poochna. Budget kitna tha? Prachaar alag kitna laga? Aur collection budget ka 2.5 guna hua?"
+    "vo": "Isi thumb rule se socho, toh dono filmon ko milkar budget ka 2.5 guna laana hoga. Woh bhi us duniya mein, jahan har desh apna hissa kaat-ta hai."
    },
    {
     "facts_used": [
-     7
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of a big South Indian film shoot on an outdoor location, a crowd of extras and a crane camera, hot daylight; dusty ground in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Yeh sawaal sirf Hollywood ke nahi. Bollywood aur South ki filmon par bhi lagte hain. India mein bhi theatre aur producer, ticket ka paisa baantte hain."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of an empty grand cinema hall with spotlights on a closed red velvet curtain, a sense of anticipation; dark carpeted floor in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Aur ek baat yaad rakhna. Bade stars, bade effects, bada trailer, sab ek daav hai. Studio pehle paisa lagata hai. Nateeja aap jaise darshak tay karte ho."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view of a calm Indian living room at dusk, a cup of chai on a side table beside a closed notebook, soft window light; calm floor in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Yeh investment advice nahi hai. Bas ek koshish hai, yeh dikhane ki ki parde ke peeche paisa kaise ghoomta hai. Aur kaun kab kamaata hai."
-   },
-   {
-    "facts_used": [
+     0,
      1
     ],
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view of workers on ladders hanging strings of warm lights in a grand multiplex lobby in India on a winter evening; polished floor in the lower fifth.",
+     "prompt": "Photorealistic view of workers setting up crowd barricades outside an Indian multiplex on a misty winter morning before a big release, pavement in the lower fifth.",
      "type": "art"
     },
-    "vo": "Avengers: Doomsday 18 December 2026 ko aa rahi hai. Tab pata chalega, trailer ke record views ticket ki khidki tak pahunche ya nahi."
+    "vo": "Isliye 563 million views mazedaar hain, lekin jawab nahi. Asli jawab 18 December ke baad aayega. Jab theatre ke counter par tickets bikenge."
+   },
+   {
+    "facts_used": [
+     24
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a first-show crowd rushing into a single-screen cinema in a small Indian town on a Friday morning, seen from behind, dusty road in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Pehla hafta itna zaroori kyun hai? Kyunki India mein producer ka sabse bada hissa pehle hafte hi milta hai. Chauthe hafte tak woh 30 percent reh jaata hai."
    },
    {
     "facts_used": [],
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view of two friends sitting on a scooter at night outside a cinema in an Indian city, chatting and laughing, seen from the side; calm road in the lower fifth.",
+     "prompt": "Photorealistic view of a half-full cinema hall weeks after release, scattered viewers seen from behind, dim light, carpeted aisle in the lower fifth.",
      "type": "art"
     },
-    "vo": "Agli video mein, ek aur roz ki cheez ke peeche ka paisa kholenge. Yeh video us dost ko bhejo, jo collection sunte hi film hit bol deta hai."
+    "vo": "Matlab film dheere dheere chale, toh bhi theatre kamata hai. Lekin studio ka break-even door hota jaata hai. Isliye release se pehle itna shor machaaya jaata hai."
    },
    {
     "facts_used": [],
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view of a near-empty modern cinema hall with a single bucket of popcorn resting on a red seat, soft light from ahead; carpeted steps in the lower fifth.",
+     "prompt": "Photorealistic side view of a group of friends debating cheerfully at a roadside chai stall in the evening, warm bulb light, the road in the lower fifth.",
      "type": "art"
     },
-    "vo": "Ab aapse ek aasaan sawaal. Avengers: Doomsday aap theatre mein dekhoge, ya OTT par aane ka intezaar karoge? Comment mein bas theatre ya OTT likho."
+    "vo": "Ab woh galti, jo hum sab karte hain. Hum views ko kamai samajh lete hain. Ya box office ke bade number ko munafa. Dono baar hum galat hote hain."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of three glass jars on a wooden table, one full of coins, one half full, one with only a few coins, soft light, table surface in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Views batate hain ki log utsuk hain. Box office batata hai ki kitne tickets bike. Lekin munafa tab dikhta hai, jab sab katauti ho chuki ho."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a father and teenage son walking out of a cinema and talking, seen from behind, evening street lights, pavement in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Toh agli baar koi kahe, film ne itne crore kamaye. Ek sawaal poochna. Yeh poori kamai hai, ya theatre ka hissa kaatne ke baad ki?"
+   },
+   {
+    "facts_used": [
+     6
+    ],
+    "label": "analyst-view",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic side view of a young woman at a cinema counter looking thoughtfully at a blank ticket in her hand, warm light, counter surface in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Aur doosra sawaal. Budget kitna tha, aur kya kamai uske 2.5 guna paar gayi? Sirf itna poochne se, aap hit aur flop khud pehchaan loge."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a quiet library reading table with an open notebook and a pen, no readable text, morning light, wooden floor in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Yeh investment advice nahi hai. Yeh sirf samajhne ka tareeka hai ki aapke ticket ka paisa kahan jaata hai, aur badi filmein kaise kamati hain."
+   },
+   {
+    "facts_used": [
+     5
+    ],
+    "label": "analyst-view",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of a single cinema ticket torn into two halves lying on a dark wooden counter under a soft spotlight, no text, counter surface in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Toh shuruaati sawaal ka jawab. Aapke ticket ka lagbhag aadha theatre ke paas. Baaki se studio budget, sitare aur prachaar ka bill bharta hai. Bacha, toh munafa."
+   },
+   {
+    "facts_used": [
+     0
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a crowd waiting at the closed glass doors of a multiplex before opening, seen from behind, bright daylight, pavement in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Aur 563 million views? Woh sirf darwaze tak bheed laate hain. Film hit tabhi hogi, jab woh bheed andar aakar ticket khareede, aur baar baar aaye."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a cosy family living room seen from behind the sofa, a switched-off TV cabinet ahead, warm evening light, carpet in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Agli video mein, theatre ke baad ki kamai: streaming aur TV ke haq. Aur yeh video us dost ko bhejo, jo har film ka box office ginta hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a grand multiplex lobby at golden hour with people walking in excitedly, no signs or screens, polished floor in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Ab ek aasaan sawaal. Aap Avengers Doomsday theatre mein dekhoge, ya ghar par streaming aane ka intezaar karoge? Comment mein zaroor bataiye."
    }
   ],
   "short_section": [
-   29,
-   36
+   40,
+   47
   ],
   "thumbnail": {
    "name": "AVENGERS",
    "name_hi": "एवेंजर्स",
-   "scene": "LEFT: a packed Indian multiplex hall on opening night, the cheering audience seen from behind in the glow from ahead; RIGHT: the same hall weeks later, rows of empty red seats with a single spilled popcorn bucket.",
+   "pack": {
+    "chips": [
+     "टिकट का पैसा कहाँ जाता है",
+     "हिट-फ्लॉप का 2.5 गुना रूल",
+     "Endgame का असली मुनाफा"
+    ],
+    "doc": {
+     "rows": [
+      [
+       "Box office",
+       "$2.8 billion"
+      ],
+      [
+       "Theatres kept",
+       "$1 billion"
+      ],
+      [
+       "Production",
+       "$356 million"
+      ]
+     ],
+     "title": "AVENGERS: ENDGAME HISAAB",
+     "total": [
+      "Net profit",
+      "$890 million"
+     ]
+    },
+    "inset": [
+     {
+      "label": "पहला हफ्ता\nProducer",
+      "value": 50
+     },
+     {
+      "label": "चौथा हफ्ता\nProducer",
+      "value": 30
+     }
+    ],
+    "l1": "563M **व्यूज़**",
+    "l2": "टिकट का **आधा** पैसा गायब?",
+    "l3": "हिट या फ्लॉप, **कौन तय करता?**"
+   },
+   "scene": "LEFT: a packed Indian multiplex hall seen from behind, hundreds of silhouetted heads under a bright projector beam; RIGHT: a single cinema ticket torn neatly in half on a dark counter with coins sliding away.",
    "words": [
-    "600 MILLION",
+    "563M",
     "FLOP?"
    ],
    "words_hi": [
-    "600 मिलियन",
+    "563M",
     "फ्लॉप?"
    ]
   },
   "title": "Avengers jaisi film kitna kamati hai? Blockbuster ka poora hisaab"
  },
- "status": "planned",
+ "status": "rejected",
  "timings": [
   0.0,
   6.526,
@@ -1178,8 +1266,7 @@
    "text": "Ticket ka lagbhag aadha paisa gayab. Aap poora dete ho. Film banane walon tak pahunchta hi nahi. Toh kiske paas?",
    "words": 20
   },
-  "patch_tries": 1,
-  "revise": "AUDIT 29 Nov 2026: the first draft spoke only 9 different numbers and left most of its fact sheet unused. Rewrite on the ENLARGED fact sheet: speak at least 14 different numbers or years, each taken from the sheet and said in digits with its plain meaning beside it; at least half the scenes must state a fact and list it in facts_used; use the Indian facts (multiplex revenue share by week, who keeps what) and Indian film examples that are on the sheet, not only Hollywood rules; never invent an event; every claim stands on the sheet. Keep scenes 1 to 5 EXACTLY as written here (the founder's moving clips are cut to them): 1: Avengers: Doomsday ka final trailer. Sirf 24 ghante. 563 million views. Toh film hit hi hogi? | 2: Lekin views se bill nahi bharta. Film ko budget ka 2.5 guna kamana padta hai. | 3: Aap ticket khareedte ho. Par uska lagbhag aadha, film banane walon tak pahunchta hi nahi. | 4: Hit ya flop, faisla kaun karta hai? Aur aakhir mein, har box office headline ka chhupa sach. | 5: Aaj teen sawaal. Ek: itna bada budget jaata kahan hai? Do: aapke ticket ka paisa kiske paas jaata hai? Teen: film apna kharcha wapas kab nikaalti hai? From scene 6 on write the new, richer telling. Write the thumbnail pack from the video's own figures.",
+  "patch_tries": 2,
   "summary": "How a big film's money works, with Avengers: Doomsday as the example (founder-chosen trending subject): the budget and what it pays for, the marketing spend, why theatres keep a share of every ticket, OTT and satellite rights, and the break-even point that decides hit or flop. Check: the trailer's reported views and release date, the film's reported budget, and ticket-revenue sharing between producers and theatres in India. Explanation only; no advice to invest.",
   "target_minutes": 12,
   "title": "Avengers jaisi film kitna kamati hai? Blockbuster ka poora hisaab",
@@ -1192,9 +1279,8 @@
   ],
   "trend": true,
   "voice": "voice_g8azc8xcwhlu",
-  "weekly": true,
-  "rewrite": "AUDIT 29 Nov 2026: the first draft spoke only 9 different numbers and left most of its fact sheet unused. Rewrite on the ENLARGED fact sheet (25 facts): speak at least 14 different numbers or years, each taken from the sheet and said in digits with its plain meaning beside it; at least half the scenes must state a fact and list it in facts_used; use the Indian facts (multiplex revenue share by week, who keeps what) and Indian film examples that are on the sheet, not only Hollywood rules; never invent an event; every claim stands on the sheet. Keep scenes 1 to 5 EXACTLY as written here (the founder's moving clips are cut to them): 1: Avengers: Doomsday ka final trailer. Sirf 24 ghante. 563 million views. Toh film hit hi hogi? | 2: Lekin views se bill nahi bharta. Film ko budget ka 2.5 guna kamana padta hai. | 3: Aap ticket khareedte ho. Par uska lagbhag aadha, film banane walon tak pahunchta hi nahi. | 4: Hit ya flop, faisla kaun karta hai? Aur aakhir mein, har box office headline ka chhupa sach. | 5: Aaj teen sawaal. Ek: itna bada budget jaata kahan hai? Do: aapke ticket ka paisa kiske paas jaata hai? Teen: film apna kharcha wapas kab nikaalti hai? From scene 6 on write the new, richer telling. Write the thumbnail pack from the video's own figures."
+  "weekly": true
  },
- "updated": "2026-11-29T01:14:55+00:00",
+ "updated": "2026-11-29T07:46:15+00:00",
  "writer": "claude"
 }
