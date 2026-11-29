@@ -1,0 +1,33 @@
+{
+ "score": 8,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 19,
+   "kind": "captions",
+   "what": "The spoken introductory word 'Analyst' is missing from the on-screen caption.",
+   "fix": "Add 'Analyst:' to the caption text to match the narration."
+  },
+  {
+   "at": 45,
+   "kind": "captions",
+   "what": "The final sentence caption lingers onto the branded end-screen card and overlaps the subscribe section.",
+   "fix": "Cut caption timing at 00:44 before the outro screen appears."
+  },
+  {
+   "at": 38,
+   "kind": "quality",
+   "what": "AI text artifact prominently misspells document header as 'LOAN AGURFEEMENT'.",
+   "fix": "Replace with b-roll of a clean document or mask/correct the header text."
+  },
+  {
+   "at": 32,
+   "kind": "quality",
+   "what": "Silver bars slide off the shelf with weightless, unnatural AI motion physics.",
+   "fix": "Trim or replace the falling silver bar clip with realistic footage."
+  }
+ ],
+ "strongest": "Strong, direct financial hook in the first three seconds paired with clean pacing and clear voiceover delivery.",
+ "weakest": "The outro card displays leftover subtitle text underneath the subscribe button, making the finish look unpolished.",
+ "lines_heard": 9
+}

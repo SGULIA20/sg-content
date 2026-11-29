@@ -54,6 +54,11 @@
  ],
  "id": "2026-11-29-sglearning-short",
  "ids": {
+  "audit": {
+   "faults": 4,
+   "score": 8,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-11-28",
    "drafts": 1,
@@ -67,6 +72,7 @@
   "drafts": 1,
   "intro_overdue": "2026-11-29T11:34:49+00:00",
   "intro_sent": "2026-11-28T16:13:57+00:00",
+  "intro_skipped": "2026-11-29T13:34:45+00:00",
   "music": {
    "by": "Kevin MacLeod (incompetech.com)",
    "licence": "CC BY 4.0",
@@ -92,7 +98,8 @@
   },
   "watch_redo": [
    0
-  ]
+  ],
+  "yt_id": "4u6aTMXS1Os"
  },
  "kind": "short",
  "publish_day": "2026-11-29",
@@ -270,7 +277,7 @@
   },
   "title": "Sona chandi *achanak* kyun gire? 📉"
  },
- "status": "intro-wait",
+ "status": "uploaded",
  "timings": [
   0.0,
   4.232,
@@ -335,6 +342,7 @@
    "text": "Chandi 20 percent giri. Sona 13 percent gira. Sirf November mein. Saal bhar ki chadhai poori dab gayi. Yeh kisne kiya?",
    "words": 21
   },
+  "look": "claymation",
   "summary": "The Short of the 28 Nov long on the same subject (founder, 28 Nov 2026: 'on same topic you make short of that sona chandi ke rates kyun gire'). One clear answer in under a minute: how far gold and silver fell and in how many days (check peak and current prices against LBMA, MCX, COMEX), the two or three causes that mattered most (the dollar and interest-rate expectations, profit-booking after the rally, exchange margin changes), why silver fell further, and the one mistake buyers make. Explanation only, no advice to buy or sell. Point to the long video for the full study.",
   "target_minutes": null,
   "title": "Sona aur chandi ke rate achanak kyun gire?",
@@ -348,6 +356,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-11-29T00:55:22+00:00",
+ "updated": "2026-11-29T13:36:13+00:00",
  "writer": "claude"
 }

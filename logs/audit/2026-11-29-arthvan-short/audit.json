@@ -1,0 +1,27 @@
+{
+ "score": 8,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 129,
+   "kind": "captions",
+   "what": "The subtitle 'Us dost ko bhejo jo Annabelle dekhkar raat bhar soya nahi.' persists onto the final black subscribe/outro card, overlapping with outro text.",
+   "fix": "Cut the dialogue caption at 01:28 when the narration finishes before transitioning to the outro screen."
+  },
+  {
+   "at": 3,
+   "kind": "captions",
+   "what": "Source tag pills throughout the video (e.g. 'KAHANI • SMITHSONIAN...', 'KAHANI • THE DEMONOLO...') get truncated with ellipses.",
+   "fix": "Shorten the citation label text or expand pill width so source references do not get clipped."
+  },
+  {
+   "at": 57,
+   "kind": "quality",
+   "what": "The fingers turning the page of the record book warp and fuse awkwardly due to AI generation artifacting.",
+   "fix": "Regenerate or replace the hand-turning-page b-roll shot with cleaner stock footage."
+  }
+ ],
+ "strongest": "The pacing and skeptical contrast between paranormal claims and rational explanations (Raggedy Ann patent and sleep paralysis) is clearly delivered and engaging.",
+ "weakest": "The lingering subtitle on the black end screen clutters the final call to action.",
+ "lines_heard": 13
+}

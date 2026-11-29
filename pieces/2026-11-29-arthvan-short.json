@@ -114,6 +114,11 @@
  ],
  "id": "2026-11-29-arthvan-short",
  "ids": {
+  "audit": {
+   "faults": 3,
+   "score": 8,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-11-28",
    "drafts": 1,
@@ -128,6 +133,7 @@
   "ig_story_id": "skipped: Reel over 60 s",
   "intro_overdue": "2026-11-29T11:34:49+00:00",
   "intro_sent": "2026-11-28T11:40:27+00:00",
+  "intro_skipped": "2026-11-29T13:34:45+00:00",
   "music": {
    "by": "Kevin MacLeod (incompetech.com)",
    "licence": "CC BY 4.0",
@@ -158,7 +164,8 @@
    6,
    9,
    11
-  ]
+  ],
+  "yt_id": "tlKHaez3IPk"
  },
  "kind": "short",
  "publish_day": "2026-11-29",
@@ -383,7 +390,7 @@
   },
   "title": "*Annabelle* gudiya khud kamra badalti thi? 😱"
  },
- "status": "intro-wait",
+ "status": "uploaded",
  "timings": [
   0.0,
   5.272,
@@ -465,6 +472,7 @@
    "text": "Museum mein kisi ne mazaak udaya. Kuch ghanton baad, maut. Motorcycle accident mein. Gudiya sheeshe ke andar thi. Itefaq ya shraap?",
    "words": 21
   },
+  "look": "indian-comic",
   "summary": "Popular story: a haunted doll killed people. Compare the Warrens' claims with the real doll, a Raggedy Ann at the Occult Museum, the film's different porcelain doll, and what the museum records show.",
   "target_minutes": null,
   "title": "Annabelle gudiya sach mein bhootiya thi?",
@@ -478,6 +486,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-11-29T00:52:55+00:00",
+ "updated": "2026-11-29T13:35:27+00:00",
  "writer": "claude"
 }
