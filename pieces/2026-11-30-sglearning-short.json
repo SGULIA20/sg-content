@@ -90,9 +90,9 @@
    "research": 1
   },
   "cost": {
-   "inr": 27.0,
-   "usd": 0.0,
-   "voice": 8
+   "inr": 63.0,
+   "usd": 0.055592,
+   "voice": 16
   },
   "drafts": 1,
   "music": {
@@ -100,13 +100,24 @@
    "licence": "CC BY 4.0",
    "title": "Dream Culture"
   },
-  "sound": "track"
+  "sound": "track",
+  "watch": {
+   "best_change": "Replace the first frame with a courtroom or legal-brief image that shows the fake cases being exposed, so the picture matches the strong spoken hook in the first second.",
+   "issues": 5,
+   "opening": 6,
+   "verdict": "fix"
+  },
+  "watch_redo": [
+   0,
+   6
+  ]
  },
  "kind": "short",
  "publish_day": "2026-11-30",
  "reasons": [
   "duration: 34.4s, allowed 40-178s",
-  "audit 29 Nov: the first script was 34 s, used 3 figures and left 5 of 8 facts unused; rewritten from its own sheet (judge's ruling, the firm's duty, OpenAI's own definition and terms); 9 scenes, lint and numbers pass"
+  "audit 29 Nov: the first script was 34 s, used 3 figures and left 5 of 8 facts unused; rewritten from its own sheet (judge's ruling, the firm's duty, OpenAI's own definition and terms); 9 scenes, lint and numbers pass",
+  "review: redrawing 2 picture(s) before upload"
  ],
  "script": {
   "captions": {
@@ -150,7 +161,7 @@
     "label": "hook",
     "visual": {
      "card": null,
-     "prompt": "A glowing laptop screen in a dark law office showing a confident chat interface, a stack of legal files beside it.",
+     "prompt": "A glowing laptop screen in a dark law office showing a confident chat interface, a stack of legal files beside it. Correction after review: Open on a courtroom or a legal brief with case names visibly stamped FAKE, or on a stern judge, so the picture sells the lie in the line.",
      "type": "art"
     },
     "vo": "ChatGPT ne poore confidence se 6 jhoothe court case bana diye. Kyun?"
@@ -223,7 +234,7 @@
     "label": "cause 2",
     "visual": {
      "card": null,
-     "prompt": "An old book whose printed lines shimmer and change as a hand turns the pages, dim library light.",
+     "prompt": "An old book whose printed lines shimmer and change as a hand turns the pages, dim library light. Correction after review: Show a citation or case list with a red 'does not exist' mark, and shorten the tag so it fits.",
      "type": "art"
     },
     "vo": "Ise hallucination kehte hain: jhooti date, jhooti citation, par bharosemand tone mein."
@@ -268,16 +279,17 @@
   },
   "title": "ChatGPT ne *jhooth* kyun bola? 🤖"
  },
- "status": "written",
+ "status": "voiced",
  "timings": [
   0.0,
-  4.047,
-  7.4,
-  11.66,
-  15.35,
-  19.055,
-  23.5,
-  27.271
+  4.628,
+  11.363,
+  16.877,
+  21.37,
+  24.847,
+  31.323,
+  36.528,
+  40.009
  ],
  "topic": {
   "follows": "AI 'chatgpt gone wrong' Short took 21.7M views this week; a world tech angle.",
@@ -297,6 +309,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-11-29T07:52:47+00:00",
+ "updated": "2026-11-29T08:39:12+00:00",
  "writer": "gemini"
 }
