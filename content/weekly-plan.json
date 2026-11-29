@@ -37,22 +37,23 @@
   },
   "2026-12-02-sglearning-long": {
    "id": "wk-2026-12-02-sglearning-long",
-   "title": "Chess world championship mein itne draw kyun hote hain?",
-   "summary": "Explains the world championship format: classical games, draws, rapid and blitz tiebreaks, and why elite players draw so often because of engine preparation. Verify the 2026 format, current score and the Gukesh vs Sindarov match details from FIDE.",
+   "title": "Esports ka paisa kahan se aata hai? Prize pool, sponsor aur khiladi ki kamai",
+   "summary": "Where the money in esports comes from, with the PMGC and Free Fire world finals as the examples: how a prize pool is built (publisher funding, sponsors, ticket and viewer revenue), how a prize is split between team, players and organisers, what a pro player earns beyond the prize, and what happens to the teams that do not win. Check: the reported prize pools of PMGC 2026 and FFWS Global Finals, and how Indian tournaments pay tax on winnings. Explanation only; no advice to invest or play for money.",
    "hooks": [
-    "14 game khele, phir bhi jeet nahi, aisa kyun?",
-    "Engine ne chess ko boring bana diya, ya aur gehra?"
+    "Prize pool kaun deta hai, aur kyun?",
+    "Jeetne wale ko kitna milta hai, haarne wale ko kitna?",
+    "Khiladi ki asli kamai kahan se aati hai?"
    ],
    "weekly": true,
-   "topic_score": 4,
+   "topic_score": 0,
    "topic_score_why": [
     "+1 touches the viewer's own money (in the summary)",
-    "+1 a choice the viewer faces",
-    "+1 a concrete number",
+    "-2 company results or deals (in the summary)",
     "+1 asks a question"
    ],
-   "follows": "Gukesh vs Sindarov world championship streams drew 1.9M views on the India chart.",
-   "trend": true
+   "follows": "PMGC 2026 (5.1M views) and FFWS Global Finals (2.9M) are both on the India chart this week.",
+   "trend": true,
+   "locked": true
   },
   "2026-12-02-sglearning-short": {
    "id": "wk-2026-12-02-sglearning-short",
@@ -92,20 +93,22 @@
   },
   "2026-12-04-sglearning-long": {
    "id": "wk-2026-12-04-sglearning-long",
-   "title": "Ek video game banane mein 2 billion dollar kyun lag sakte hain?",
-   "summary": "Breaks down the cost of an AAA game such as GTA: development years, teams, marketing, and the platform cut. Verify the GTA V budget, the GTA 6 release status from Rockstar and Take-Two filings, and typical AAA costs.",
+   "title": "Bernie Madoff ka 65 arab dollar ka jaal kaise chala?",
+   "summary": "How a Ponzi scheme paid old investors with new money for decades until the 2008 crash, and what warning signs were missed. Check: Madoff's arrest on 11 Dec 2008, the SEC Inspector General report and the court-recorded figures.",
    "hooks": [
-    "Ek game film se zyada mehnga kaise ho gaya?",
-    "GTA 6 ka paisa aakhir jata kahan hai?"
+    "Ek aadmi ne dashakon tak sabko kaise bewakoof banaya?",
+    "Har mahine fixed return milna kab khatre ki ghanti hai?"
    ],
    "weekly": true,
-   "topic_score": 2,
+   "topic_score": 3,
    "topic_score_why": [
+    "+1 a scare or a crash (in the summary)",
     "+1 a concrete number",
     "+1 asks a question"
    ],
-   "follows": "GTA gameplay videos hold several chart slots with 3-9M views each.",
-   "trend": true
+   "follows": "The Sahara refund Short held 92% of viewers because it was a famous real fraud case. Madoff is a different case from Sahara and Saradha, and the anniversary is ",
+   "trend": true,
+   "locked": true
   },
   "2026-12-04-sglearning-short": {
    "id": "wk-2026-12-04-sglearning-short",
@@ -380,21 +383,21 @@
    "trend": true
   },
   "2026-12-01-arthvan-long": {
-   "id": "wk-2026-12-01-arthvan-long",
-   "title": "Alexandria ki library ko kisne jalaya, ek aag ya kai sadiyan?",
-   "summary": "Kahani: ek raat mein sab jal gaya. Jaanch: Caesar 48 BCE ki aag, Aurelian ka hamla, funding ki kami, Serapeum ka vinaash, Omar wali kahani ka late source. Plutarch, Strabo aur Ammianus ke paath milaye jayenge.",
+   "id": "wk-2026-11-29-arthvan-long",
+   "title": "Japan ne Ramayan Bollywood se pehle kaise banayi?",
+   "summary": "Told as people tell it: Japan made Ramayan first. Check the 1993 Japan-India anime Ramayana: The Legend of Prince Rama (Yugo Sako, Ram Mohan), the older Japanese Rama tales in Konjaku Monogatari, and how Rama travelled via Buddhist texts.",
    "hooks": [
-    "Alexandria ki library ek raat mein nahi jali.",
-    "Us library ko kisi ek raja ne nahi jalaya."
+    "Japan ne Bollywood se pehle Ramayan banayi thi, sach mein?",
+    "Japani Ram aur Sita kaise bane, kisne banaya?"
    ],
    "weekly": true,
-   "topic_score": 2,
+   "topic_score": 8,
    "topic_score_why": [
-    "-2 no famous name",
+    "+4 one of the most-watched names",
     "+3 a shock question or a mystery",
     "+1 asks a question"
    ],
-   "follows": "Famous name plus untold angle; worldwide slot. Our shock-denial hook format worked (Napoleon).",
+   "follows": "Japan Ramayana Short has 10M views; Ramayan stays popular, but this one is non-India framed and checkable.",
    "viral": true,
    "allowed_sources": [
     "asi.nic.in",
@@ -408,7 +411,8 @@
     "nationalgeographic.com",
     "smithsonianmag.com",
     "a university or museum page"
-   ]
+   ],
+   "locked": true
   },
   "2026-12-02-arthvan-short": {
    "id": "wk-2026-12-02-arthvan-short",
@@ -443,11 +447,11 @@
   },
   "2026-12-03-arthvan-long": {
    "id": "wk-2026-12-03-arthvan-long",
-   "title": "Thailand aur Indonesia mein bhi Ramayan kyun hai, Ayodhya se Ayutthaya tak?",
-   "summary": "Ramakien (Thailand), Kakawin Ramayana (Java), Prambanan reliefs, Ayutthaya ka naam Ayodhya se. Kaise katha vyapar aur darbaron se phaili, aur har desh ne kya badla. Source: Prambanan ke relief, Ramakien ke paath, itihas ke record.",
+   "title": "Ekalavya ka angootha Dronacharya ne kyun manga?",
+   "summary": "The Mahabharata story as told, then Adi Parva text, which versions differ, and how later retellings changed it. Check the verses, Nishada context, and what scholars say about guru-dakshina. Told respectfully, no politics.",
    "hooks": [
-    "Ramayan sirf Bharat ki kitaab nahi hai.",
-    "Thailand ke raja aaj bhi Rama naam se jaane jaate hain."
+    "Ekalavya ka angootha Dronacharya ne kyun manga?",
+    "Mahabharat mein Ekalavya ki kahani asli text mein kitni hai?"
    ],
    "weekly": true,
    "topic_score": 8,
@@ -456,7 +460,7 @@
     "+3 a shock question or a mystery",
     "+1 asks a question"
    ],
-   "follows": "Japan Ramayana Short got 10.3M views; Ramayan stays welcome with an untold angle.",
+   "follows": "Mahabharata is a steady theme; famous name with an untold angle, not covered recently.",
    "viral": true,
    "allowed_sources": [
     "asi.nic.in",
@@ -470,7 +474,8 @@
     "nationalgeographic.com",
     "smithsonianmag.com",
     "a university or museum page"
-   ]
+   ],
+   "locked": true
   },
   "2026-12-04-arthvan-short": {
    "id": "wk-2026-12-04-arthvan-short",
@@ -505,20 +510,21 @@
   },
   "2026-12-05-arthvan-long": {
    "id": "wk-2026-12-05-arthvan-long",
-   "title": "Troy ka lakdi ka ghoda sach mein tha, ya sirf Homer ki kavita?",
-   "summary": "Iliad mein ghoda nahi hai; Odyssey aur Virgil mein hai. Hisarlik ki khudai, Troy VIIa ki aag, Schliemann ki galtiyan, Hittite records mein Wilusa. Kya ghoda kisi ghera-yantra ya bhukamp ka pratik tha, ye bhi dekhein.",
+   "title": "Qin Shi Huang ne amrit ki khoj mein paara piya?",
+   "summary": "China ke pehle samraat ka amar hone ka junoon. Check: Sima Qian ka Shiji, Xu Fu ki yatra, Terracotta army, maqbare mein paare ki jaanch.",
    "hooks": [
-    "Homer ki Iliad mein lakdi ka ghoda hai hi nahi.",
-    "Troy sach mein tha, par ghode ka koi sabut nahi."
+    "Qin Shi Huang amar hone ke liye kya peete the?",
+    "Samraat ke maqbare mein paare ki nadiyan sach hain?"
    ],
    "weekly": true,
-   "topic_score": 7,
+   "topic_score": 2,
    "topic_score_why": [
-    "+3 a widely held belief and its reason",
+    "-2 no famous name",
     "+3 a shock question or a mystery",
     "+1 asks a question"
    ],
-   "follows": "Epic from outside India; famous name with an untold angle.",
+   "follows": "Famous-name and a haunting question; strong history-myth slot.",
+   "spare": true,
    "viral": true,
    "allowed_sources": [
     "asi.nic.in",
@@ -532,7 +538,8 @@
     "nationalgeographic.com",
     "smithsonianmag.com",
     "a university or museum page"
-   ]
+   ],
+   "locked": true
   },
   "2026-12-05-arthvan-short": {
    "id": "wk-2026-12-05-arthvan-short",
@@ -979,7 +986,8 @@
   "2026-12-07-sglearning-short: proposal 'Digital arrest scam mein log paisa kaise de dete h' dropped (repeat)",
   "2026-12-11-sglearning-long: proposal 'No-Cost EMI sach mein free hota hai?' dropped (repeat)",
   "2026-12-16-sglearning-long: proposal 'Health insurance claim 40% kyun kat jata hai?' dropped (repeat)",
-  "2026-12-05-arthvan-short: proposal 'Puri ke Jagannath mandir ke upar se panchhi kyun n' dropped (repeat)"
+  "2026-12-05-arthvan-short: proposal 'Puri ke Jagannath mandir ke upar se panchhi kyun n' dropped (repeat)",
+  "29 Nov 2026: the founder's approved long-video topics are locked; the morning search replaced them at 05:33 UTC and they are restored"
  ],
  "signals": {
   "sglearning": [
