@@ -477,8 +477,17 @@ def _make(piece: Piece, deps: Deps, root: Path = ROOT, dry_run: bool = False, pa
         script, sheet, revise = None, piece.topic["sheet"], piece.topic.get("revise")
         piece.facts = sheet.get("facts", piece.facts)
     carried = piece.topic.pop("rewrite", None) if script is None else None
+    deepen = piece.topic.pop("deepen", None) if script is None else None
     if carried and (piece.topic.get("title") or piece.topic.get("long_scenes")):
         sheet = {"facts": piece.facts, "summary": ""}             # a video that came out too long: same topic, shorter script
+        if deepen:                                                 # 29 Nov 2026 audit: the same topic is researched again, deeper, and the new facts join the old
+            try:
+                more = deps.research({**{k: v for k, v in piece.topic.items() if k not in ("sheet", "revise")}, "kind": piece.kind}, piece.channel)
+                seen = {research._fact_key(f) for f in piece.facts}
+                piece.facts = piece.facts + [f for f in more.get("facts", []) if research._fact_key(f) not in seen]
+                sheet["facts"] = piece.facts
+            except Exception as e:                                 # noqa: BLE001  the old sheet still stands
+                print(f"deeper research skipped for {piece.id}: {secrets.scrub(str(e))[:160]}", flush=True)
         if piece.topic.get("long_scenes"):
             sheet.update(summary=FROM_LONG_NOTE, long_scenes=piece.topic["long_scenes"], hook=piece.topic.get("hook"))
         revise = carried

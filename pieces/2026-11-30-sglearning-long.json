@@ -129,7 +129,8 @@
  "reasons": [
   "try 1: numbers without a source: 1e+07",
   "review: redrawing 3 picture(s) before upload",
-  "waiting for the founder's intro clip until 30 Nov 10:30 UTC"
+  "waiting for the founder's intro clip until 30 Nov 10:30 UTC",
+  "audit 29 Nov: the first script used 9 figures on 9 facts; researched deeper and rewritten, scenes 1-5 kept for the founder's clips"
  ],
  "script": {
   "captions": {
@@ -896,7 +897,7 @@
   },
   "title": "Avengers jaisi film kitna kamati hai? Blockbuster ka poora hisaab"
  },
- "status": "intro-wait",
+ "status": "planned",
  "timings": [
   0.0,
   6.526,
@@ -1028,7 +1029,9 @@
   ],
   "trend": true,
   "voice": "voice_g8azc8xcwhlu",
-  "weekly": true
+  "weekly": true,
+  "rewrite": "AUDIT 29 Nov 2026: the first draft spoke only 9 different numbers and left most of its fact sheet unused. Rewrite on the ENLARGED fact sheet: speak at least 14 different numbers or years, each taken from the sheet and said in digits with its plain meaning beside it; at least half the scenes must state a fact and list it in facts_used; use the Indian facts (multiplex revenue share by week, who keeps what) and Indian film examples that are on the sheet, not only Hollywood rules; never invent an event; every claim stands on the sheet. Keep scenes 1 to 5 EXACTLY as written here (the founder's moving clips are cut to them): 1: Avengers: Doomsday ka final trailer. Sirf 24 ghante. 563 million views. Toh film hit hi hogi? | 2: Lekin views se bill nahi bharta. Film ko budget ka 2.5 guna kamana padta hai. | 3: Aap ticket khareedte ho. Par uska lagbhag aadha, film banane walon tak pahunchta hi nahi. | 4: Hit ya flop, faisla kaun karta hai? Aur aakhir mein, har box office headline ka chhupa sach. | 5: Aaj teen sawaal. Ek: itna bada budget jaata kahan hai? Do: aapke ticket ka paisa kiske paas jaata hai? Teen: film apna kharcha wapas kab nikaalti hai? From scene 6 on write the new, richer telling. Write the thumbnail pack from the video's own figures.",
+  "deepen": true
  },
  "updated": "2026-11-28T16:26:57+00:00",
  "writer": "claude"

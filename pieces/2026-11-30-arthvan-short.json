@@ -99,7 +99,8 @@
  "publish_day": "2026-11-30",
  "reasons": [
   "review: redrawing 3 picture(s) before upload",
-  "waiting for the founder's intro clip until 30 Nov 11:30 UTC"
+  "waiting for the founder's intro clip until 30 Nov 11:30 UTC",
+  "audit 29 Nov: dates added (200 BCE, 1st-3rd century CE, 8th-15th century CE), the unsourced Usha attribution replaced by what the sheet says; clips cut in; voiced again"
  ],
  "script": {
   "captions": {
@@ -152,7 +153,7 @@
      "prompt": "Photorealistic wide aerial view at dawn of a vast river ghat in Bihar, thousands of women in bright sarees standing waist-deep in the river holding bamboo baskets of fruit toward a huge blood-red rising sun, mist on the water, oil lamps floating, no idol or shrine anywhere, dramatic golden light filling the frame, no text",
      "type": "art"
     },
-    "vo": "Chhathi Maiya ki murti kyun nahi hoti? Ghat par lakhon log. Haath mein soop. Saamne koi murti nahi."
+    "vo": "Chhathi Maiya ki murti kyun nahi hoti? Ghat par soop liye bheed. Saamne koi murti nahi."
    },
    {
     "facts_used": [
@@ -225,22 +226,24 @@
      "prompt": "Photorealistic museum-style view of an ancient weathered red sandstone sculpture of a mother goddess holding a child, shown at a respectful distance on a stone pedestal under soft spotlight, chisel marks and cracks visible, dark background, no labels, no text",
      "type": "art"
     },
-    "vo": "Ab twist. Mathura mein Shashthi devi ki patthar ki murtiyan bani thi. Shashthi, yaani Chhathi Maiya ka hi naam. Par purab ke ghaton ne murti nahi apnayi."
+    "vo": "Ab twist. Pehli se teesri sadi mein Mathura mein Shashthi devi ki patthar ki murtiyan bani. Par purab ke ghaton ne murti nahi apnayi."
    },
    {
     "facts_used": [
-     0
+     0,
+     1
     ],
-    "label": "disputed",
+    "label": "legend",
     "visual": {
      "card": null,
      "prompt": "Photorealistic split-mood landscape in ancient India, on one side a pink dawn sky over open plains, on the other a village shrine of clay and terracotta mother figures under a banyan tree with women in sarees offering flowers, natural soft light, no text. Correction after review: Replace it with a single full image of a simple village mother-goddess shrine (a stone or mound, not a carved idol), or of a dawn sky for Usha, and fix the tag.",
      "type": "art"
     },
-    "vo": "Toh Maiya hain kaun? Kuch historians kehte hain, Vedic Usha. Kuch kehte hain, gaon ki purani maa-devi, jo Surya puja se judi."
+    "vo": "Toh Maiya hain kaun? Veda mein Usha ki stuti hai. Lok-parampara mein woh nirakaar prakriti-shakti hain."
    },
    {
     "facts_used": [
+     3,
      5
     ],
     "label": "archaeology",
@@ -249,7 +252,7 @@
      "prompt": "Photorealistic wide view at sunset of the tall carved stone Deo Sun Temple in Bihar, its weathered shikhara glowing orange, a large pond in front crowded with devotees in sarees offering water toward the sun, reflections on the water, no text. Correction after review: Shorten it to something like 'KHOJ • ASI'.",
      "type": "art"
     },
-    "vo": "Aaj Bihar ka Deo Surya Mandir dekhiye. Surya ki purani moortiyan wahan hain. Par Chhathi Maiya ki murti nahi. Log talaab par arghya dete hain."
+    "vo": "Bodh Gaya ki 200 BCE ki railing par Surya rath par hain. Deo Mandir mein 8vi se 15vi sadi ki Surya kala. Par Chhathi Maiya ki murti nahi."
    },
    {
     "facts_used": [
@@ -289,7 +292,7 @@
   },
   "title": "Chhathi Maiya ki *murti* kyun nahi? 🤯"
  },
- "status": "intro-wait",
+ "status": "written",
  "timings": [
   0.0,
   5.845,

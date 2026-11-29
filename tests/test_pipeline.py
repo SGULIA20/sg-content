@@ -201,6 +201,22 @@ def test_the_production_picker_never_takes_a_bank_topic_for_a_daily_slot(tmp_pat
     assert d.topic(_piece(day=date(2026, 12, 2)), set()) is None
 
 
+def test_a_deepen_flag_researches_the_same_topic_again_and_keeps_the_old_facts(tmp_path):
+    """29 Nov 2026 audit: the blockbuster long was written on 9 facts; it is researched again and rewritten on the larger sheet."""
+    seen = {}
+    def write_fn(piece, sheet, library, hashtags):
+        seen["facts"] = len(sheet["facts"]); seen["revise"] = piece.topic.get("revise")
+        return {"script": good_script(), "writer": "claude"}
+    d, calls = deps(tmp_path, write=write_fn)
+    d.research = lambda topic, ch: (seen.setdefault("kind", topic.get("kind")), {"facts": FACTS + [dict(FACTS[0], text="a brand new fact", number=99.0)], "summary": "s"})[1]
+    p = _piece("long")
+    p.topic = {"title": "Avengers money", "id": "x", "rewrite": "keep scenes 1-5; speak more figures", "deepen": True}
+    p.facts = list(FACTS); p.status = "planned"
+    out = pipeline.make(p, d, tmp_path)
+    assert seen["kind"] == "long" and seen["facts"] == len(FACTS) + 1 and "keep scenes 1-5" in (seen["revise"] or "") and out.status == "uploaded"
+    assert calls["topics"] == 0 and "deepen" not in out.topic
+
+
 def test_myth_short_reuses_long_scenes(tmp_path, monkeypatch):
     from engine import config
     monkeypatch.setattr(config, "STORY_FORMAT", {("sglearning", "short")})

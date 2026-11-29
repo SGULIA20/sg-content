@@ -104,7 +104,8 @@
   "review: redrawing 1 picture(s) before upload",
   "waiting for the founder's intro clip until 29 Nov 11:30 UTC",
   "the founder's three tall clips reached the repository after it was assembled; put together again with them (28 Nov 2026)",
-  "waiting for the founder's intro clip until 29 Nov 11:30 UTC"
+  "waiting for the founder's intro clip until 29 Nov 11:30 UTC",
+  "audit 29 Nov: lines rewritten from its own fact sheet (more figures: 13%, 20%, Rs 1,36,712, 90%, 20 billion dollar; no uncited claims); voiced again"
  ],
  "script": {
   "captions": {
@@ -144,7 +145,7 @@
   "cards": [],
   "carousel": false,
   "end_question": "Yeh Mummy ko bhejo, jo shaadi ke liye sona khareedne wali hain.",
-  "hook": "Sona sirf November mein lagbhag 13 percent kyun gira?",
+  "hook": "MCX par sona November mein 13 percent gira. Kyun?",
   "scenes": [
    {
     "facts_used": [
@@ -156,11 +157,12 @@
      "prompt": "Photorealistic close view of an Indian jewellery showroom glass counter, rows of heavy gold bangles and necklaces glowing under warm spotlights, the counter empty of customers, evening, natural shop light, no text. Correction after review: Make this opening picture the most dramatic, close and high-contrast view of the subject, filling the frame: a viewer scrolling past must stop on it.",
      "type": "art"
     },
-    "vo": "Sona sirf November mein lagbhag 13 percent kyun gira?"
+    "vo": "MCX par sona November mein 13 percent gira. Kyun?"
    },
    {
     "facts_used": [
-     0
+     0,
+     1
     ],
     "label": "setup",
     "visual": {
@@ -168,11 +170,11 @@
      "prompt": "Photorealistic scene of an Indian middle-aged couple at a jewellery shop counter, the woman holding a small gold chain in her palm, both looking uneasy, shopkeeper behind the counter, afternoon light, no text",
      "type": "art"
     },
-    "vo": "Saal bhar sona chandi lagatar chadhe. Jisne upar khareeda, uska paisa ab phansa."
+    "vo": "Chandi usse bhi zyada, lagbhag 20 percent giri. Ab 1,36,712 rupaye kilo."
    },
    {
     "facts_used": [
-     0
+     1
     ],
     "label": "stakes",
     "visual": {
@@ -180,7 +182,7 @@
      "prompt": "Photorealistic close-up of a silversmith's wooden tray in an old Indian bazaar shop, silver anklets, coins and plates piled loosely, dull morning light falling through a half-open shutter, no text",
      "type": "art"
     },
-    "vo": "Aur chandi lagbhag 20 percent giri. Itna kisne becha?"
+    "vo": "September 2025 ke baad sabse neeche. Itna kisne becha?"
    },
    {
     "facts_used": [
@@ -192,7 +194,7 @@
      "prompt": "Photorealistic view of a busy American supermarket aisle, shoppers pushing carts past shelves of groceries, a woman frowning at items in her hand, bright indoor light, no readable text or price tags",
      "type": "art"
     },
-    "vo": "Pehla kaaran: America mein mehngai umeed se zyada nikli. Wahan byaaj badhne ki baat chal padi."
+    "vo": "Pehla kaaran: America mein mehngai umeed se zyada nikli. Byaaj badhne ki umeed 90 percent ke paas pahunchi."
    },
    {
     "facts_used": [
@@ -204,7 +206,7 @@
      "prompt": "Photorealistic close-up of a neat stack of US dollar notes beside a single small gold bar on a dark wooden desk, cold office light from a window, no readable text",
      "type": "art"
     },
-    "vo": "Dollar mazboot hua, sona dab gaya. Phir bade funds bhi bechne utre."
+    "vo": "Analyst: byaaj badhne ki umeed se sona dabaa. Phir bade funds bhi bechne utre."
    },
    {
     "facts_used": [
@@ -216,7 +218,7 @@
      "prompt": "Photorealistic glass-walled office in a financial district at night, a few tired fund managers in suits standing around a meeting table with papers, city lights outside, tense mood, no screens or text visible",
      "type": "art"
     },
-    "vo": "Reportedly, unhe AI wale shares mein ghaata hua. Paisa chahiye tha, toh sona chandi bech diya."
+    "vo": "Mint ke mutabik, bade funds ne lagbhag 20 billion dollar ke metals bechein. Ghaate ki bharpai karni thi."
    },
    {
     "facts_used": [
@@ -228,7 +230,7 @@
      "prompt": "Photorealistic side-by-side on a vault shelf: a large tall stack of gold bars next to a much smaller stack of silver bars, cool metallic light, dramatic shadows, no text",
      "type": "art"
     },
-    "vo": "Chandi zyada kyun giri? Uska bazaar chhota hai, thoda bechna bhi bada jhatka."
+    "vo": "Chandi zyada kyun giri? Bazaar chhota hai, thoda bechna bhi bada jhatka."
    },
    {
     "facts_used": [],
@@ -238,7 +240,7 @@
      "prompt": "Photorealistic close-up of a young Indian man's hands at a dining table at night, a loan document and a small gold coin side by side under a single lamp, the mood hesitant, no readable text",
      "type": "art"
     },
-    "vo": "Sabse badi galti? Udhaar lekar girta daam pakadna. Yeh investment advice nahi hai. Poori kahani kal wali lambi video mein."
+    "vo": "Safe maanne wala sona bhi girta hai. Udhaar lekar khareedna bhaari pad sakta hai. Yeh investment advice nahi hai."
    },
    {
     "facts_used": [],
@@ -266,7 +268,7 @@
   },
   "title": "Sona chandi *achanak* kyun gire? 📉"
  },
- "status": "intro-wait",
+ "status": "written",
  "timings": [
   0.0,
   3.204,
