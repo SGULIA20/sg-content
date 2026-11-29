@@ -285,7 +285,8 @@
  "publish_day": "2026-12-01",
  "reasons": [
   "try 1: length: 129 words, allowed 85-125",
-  "review: redrawing 2 picture(s) before upload"
+  "review: redrawing 2 picture(s) before upload",
+  "audit 29 Nov: line 4 no longer says 'about half' beside a billion that is not half of 2.8 billion; line 5 gains the 356 million production and 200 million marketing figures from its sheet; voiced again"
  ],
  "script": {
   "captions": {
@@ -369,13 +370,13 @@
      "prompt": "Photorealistic back-office of an Indian cinema, a cashier at a wooden desk dividing a thick pile of rupee notes into two equal stacks under a desk lamp, serious focused expression, late night",
      "type": "art"
     },
-    "vo": "Theatre ticket ka lagbhag aadha rakhta hai. Endgame mein lagbhag 1 billion dollar."
+    "vo": "Theatre aam taur par ticket ka lagbhag aadha rakhta hai. Endgame mein theatres ne lagbhag 1 billion dollar rakhe."
    },
    {
     "facts_used": [
-     5,
+     23,
      13,
-     23
+     5
     ],
     "label": "analyst-view",
     "visual": {
@@ -383,7 +384,7 @@
      "prompt": "Photorealistic large film set with huge studio lights, cranes, cameras and dozens of crew members at work, a costumed actor standing under spotlights, expensive busy atmosphere, daytime inside a hangar, no text. Correction after review: Cut to quick separate shots for posters/ads and for a star, so each cost gets its own picture.",
      "type": "art"
     },
-    "vo": "Phir film banane ka kharcha. Phir ads aur posters. Phir sitaron ka hissa."
+    "vo": "Phir film banane ka 356 million dollar. Phir ads par 200 million dollar se upar. Phir sitaron ka hissa."
    },
    {
     "facts_used": [
@@ -437,7 +438,7 @@
   },
   "title": "2.8 billion kamaye, *munafa* kitna bacha? 🎬"
  },
- "status": "voiced",
+ "status": "written",
  "timings": [
   0.0,
   4.72,
