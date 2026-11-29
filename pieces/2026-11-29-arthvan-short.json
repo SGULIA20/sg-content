@@ -122,7 +122,7 @@
   "cost": {
    "inr": 84.0,
    "usd": 0.43593,
-   "voice": 13
+   "voice": 18
   },
   "drafts": 1,
   "ig_story_id": "skipped: Reel over 60 s",
@@ -132,6 +132,19 @@
    "licence": "CC BY 4.0",
    "title": "Darkness is Coming"
   },
+  "scene_clips": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   11
+  ],
   "sound": "track",
   "watch": {
    "best_change": "Rebuild the first frame as a close, well-lit shot of the doll caught where it shouldn't be, such as on the sofa with an empty bed behind it, so the hook is seen as well as heard.",
@@ -153,7 +166,8 @@
   "crashed: CalledProcessError: Command '['ffmpeg', '-v', 'error', '-y', '-stream_loop', '-1', '-i', '/home/runner/work/sg-content/sg-content/out/2026-11-29-arthvan-short/move11.mp4', '-loop', '1', '-i', '/home/runner/work/sg-conten",
   "the build was stopped while assembling it (28 Nov); resumed from drawn so the script, voice and pictures are not made again",
   "waiting for the founder's intro clip until 29 Nov 11:30 UTC",
-  "audit 29 Nov: dates and the 1915 patent and 1997 investigation added from its fact sheet; the Warren claim worded as on the sheet; clips cut in; voiced again"
+  "audit 29 Nov: dates and the 1915 patent and 1997 investigation added from its fact sheet; the Warren claim worded as on the sheet; clips cut in; voiced again",
+  "waiting for the founder's intro clip until 29 Nov 11:30 UTC"
  ],
  "script": {
   "captions": {
@@ -368,21 +382,21 @@
   },
   "title": "*Annabelle* gudiya khud kamra badalti thi? 😱"
  },
- "status": "written",
+ "status": "intro-wait",
  "timings": [
   0.0,
   5.272,
-  11.546,
-  16.791,
-  22.806,
-  28.717,
-  36.746,
-  44.873,
-  53.5,
-  59.697,
-  67.368,
-  72.751,
-  79.742
+  13.549,
+  18.1,
+  24.115,
+  30.406,
+  38.434,
+  46.561,
+  55.974,
+  62.171,
+  69.842,
+  77.866,
+  84.857
  ],
  "topic": {
   "allowed_sources": [
@@ -463,6 +477,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-11-28T11:41:08+00:00",
+ "updated": "2026-11-29T00:52:55+00:00",
  "writer": "claude"
 }
