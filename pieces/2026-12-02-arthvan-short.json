@@ -246,15 +246,31 @@
  "ids": {
   "budget": {
    "day": "2026-11-30",
-   "drafts": 4
+   "drafts": 5
   },
   "cost": {
-   "inr": 81.0,
-   "usd": 1.144156,
-   "voice": 26
+   "inr": 117.0,
+   "usd": 1.554316,
+   "voice": 37
   },
-  "drafts": 4,
-  "ig_story_id": "skipped: Reel over 60 s"
+  "drafts": 5,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Nerves"
+  },
+  "sound": "track",
+  "watch": {
+   "best_change": "Open with the conflict instead of the setup, e.g. 'Sab kehte hain Japan ne Ramayan pehle banayi, par record kuch aur kehta hai', over a striking image of the animated Ram or the Lanka Dahan crowd.",
+   "issues": 4,
+   "opening": 5,
+   "verdict": "fix"
+  },
+  "watch_redo": [
+   0,
+   8
+  ]
  },
  "kind": "short",
  "publish_day": "2026-12-02",
@@ -265,11 +281,231 @@
   "try 1: send: the last spoken scene must say the send line",
   "review: redrawing 4 picture(s) before upload",
   "waiting for the founder's intro clip until 02 Dec 11:30 UTC",
-  "reset 30 Nov 2026 (second time): a build that began before the playbook was merged rewrote it by the old rules; to be written again by the playbook"
+  "reset 30 Nov 2026 (second time): a build that began before the playbook was merged rewrote it by the old rules; to be written again by the playbook",
+  "review: redrawing 2 picture(s) before upload"
  ],
- "script": null,
- "status": "planned",
- "timings": [],
+ "script": {
+  "captions": {
+   "instagram": {
+    "caption": "1983, Allahabad ke paas ek khudai, aur camera ke peeche ek Japani film-maker. Wahin se shuru hua Ramayan ka anime, jise Bharat ke theatres ne dashakon tak nahi dikhaya. Par kya sach mein Japan ne Bollywood se pehle Ramayan banayi? Record kuch aur kehta hai. Us dost ko bhejo jo kehta hai Ramayan anime hi pehli film thi.",
+    "hashtags": [
+     "#Ramayan",
+     "#SabutKeSaath",
+     "#IndianHistory",
+     "#Itihaas",
+     "#Rahasya",
+     "#SGMythWorld"
+    ]
+   },
+   "threads": {
+    "text": "Ek Japani film-maker Bharat mein khudai filmane aaya aur Ramayan ka anime bana daala. Par 1917 mein Bombay ke parde par Lanka Dahan pehle hi jal chuki thi. Toh pehla kaun? #SabutKeSaath #IndianHistory"
+   },
+   "youtube": {
+    "chapters": [
+     "00:00 Khudai mein ek Japani",
+     "00:00 Ram ka anime",
+     "00:00 1917 ka record"
+    ],
+    "description": "Ek Japani film-maker 1983 mein Bharat ki ek khudai filmane aaya, aur Ramayan ka deewana ho gaya. Usne Ram ko actor se nahi, animation mein dikhaya, lekin internet ka daava ki Japan ne Bollywood se pehle Ramayan banayi, record se aadha hi sach nikalta hai. Us dost ko bhejo jo kehta hai Ramayan anime hi pehli film thi.",
+    "tags": [
+     "Ramayan",
+     "Ramayana anime",
+     "Yugo Sako",
+     "Legend of Prince Rama",
+     "Lanka Dahan",
+     "Dadasaheb Phalke",
+     "Indian cinema history",
+     "Ramayan film",
+     "Japan Ramayan",
+     "SG Myth World"
+    ],
+    "title": "Ramayan anime Japan ka, par pehli film kiski?"
+   }
+  },
+  "cards": [
+   {
+    "big_number": "1917",
+    "line": "Phalke ki Lanka Dahan, Bombay mein bheed",
+    "source": "National Film Archive of India"
+   },
+   {
+    "big_number": "75 saal",
+    "line": "Japani anime se lagbhag itne saal pehle",
+    "source": "The Juggernaut"
+   }
+  ],
+  "carousel": false,
+  "end_question": "Us dost ko bhejo jo kehta hai Ramayan anime hi pehli film thi.",
+  "hook": "Saal 1983, Allahabad ke paas ek khudai. Ek Japani film-maker, Yugo Sako, camera lekar mitti mein utarte archaeologists ko film kar raha hai.",
+  "scenes": [
+   {
+    "facts_used": [
+     12
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic documentary photograph, 1980s North India: a Japanese film-maker in his forties, khaki shirt, crouches at the edge of a deep excavation trench, a heavy film camera on his shoulder, mid-action as he swings it toward Indian labourers in dhotis lifting baskets of earth from the trench below, dust in the air, bright afternoon sun, medium shot, face readable, warm golden colour. Correction after review: Make this opening picture the most dramatic, close and high-contrast view of the subject, filling the frame: a viewer scrolling past must stop on it.",
+     "type": "art"
+    },
+    "vo": "Saal 1983, Allahabad ke paas ek khudai. Ek Japani film-maker, Yugo Sako, camera lekar mitti mein utarte archaeologists ko film kar raha hai."
+   },
+   {
+    "facts_used": [
+     12
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic scene at an excavation camp in 1980s Uttar Pradesh at dusk: an elderly Indian archaeologist in a white kurta points across ancient brick layers in a trench while the Japanese film-maker listens intently beside him, notebook in hand, oil lantern glowing on a folding table, wide shot, warm golden light",
+     "type": "art"
+    },
+    "vo": "Khudai Ramayan se jude thikaanon ki hai, aur tabhi Sako pehli baar woh katha sunta hai, Ram, Sita aur Lanka ki."
+   },
+   {
+    "facts_used": [
+     5
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic interior of a small 1980s Tokyo apartment at night: the Japanese film-maker sits on a tatami floor surrounded by stacks of open books, turning a page under a desk lamp, cups of tea gone cold, books spread in a circle around him, close view, warm lamp light against blue night outside the window, no readable lettering",
+     "type": "art"
+    },
+    "vo": "Katha mann mein ghar kar leti hai, aur woh Japani mein Ramayan ke anuvaad ek ke baad ek padh daalta hai."
+   },
+   {
+    "facts_used": [
+     5
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of the Japanese film-maker at a wooden drawing table, pausing with a pencil in hand, looking at a sketch of a divine archer seen only from behind at a distance, standing on a riverbank in ancient Indian dress with a bow, soft window daylight, thoughtful moment, no readable lettering",
+     "type": "art"
+    },
+    "vo": "Phir sawaal uthta hai, Ram ko kaun nibhayega? Sako kehte hain: 'Ram Bhagwan hain, actor se nahi, animation mein dikhana hi theek laga.'"
+   },
+   {
+    "facts_used": [
+     6,
+     7
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide view of a busy early 1990s animation studio: long rows of Japanese and Indian artists bent over light tables, hand-painting transparent celluloid sheets, a sheet slides off a desk and an artist catches it mid-fall, piles of finished cels in trays, bright overhead fluorescent light mixed with warm desk lamps",
+     "type": "art"
+    },
+    "vo": "Aur phir shuru hota hai ek pagal kar dene wala kaam: Japan aur Bharat ki teamein haath se ek-ek frame banati hain."
+   },
+   {
+    "facts_used": [
+     6,
+     20
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of hands lifting the last painted celluloid sheet onto a tall stack of thousands of finished cels in a studio, a figure of an ancient Indian prince in saffron seen from behind at a distance on the top sheet, golden morning light through a window, sense of a long journey finished",
+     "type": "art"
+    },
+    "vo": "Saalon ki mehnat aur karodon yen ke kharche ke baad film aakhir taiyaar hoti hai."
+   },
+   {
+    "facts_used": [
+     21,
+     23
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of an empty Indian single-screen cinema hall in the 1990s, rows of red seats under dim house lights, a film reel in its tin case lying unopened on the projection room shelf, dust in a thin beam of daylight, melancholic mood, the Japanese film-maker seen from behind standing alone in the aisle",
+     "type": "art"
+    },
+    "vo": "Lekin tabhi sabse bada jhatka: film New Delhi ke ek festival mein dikhti hai, phir dashakon tak Bharat ke kisi theatre mein nahi lagti."
+   },
+   {
+    "facts_used": [
+     23
+    ],
+    "label": "disputed",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a crowded Indian tea stall at evening, a group of young men in a circle laughing and arguing, one points excitedly across the street, steam rising from kulhad cups, warm string lights, lively motion, faces seen at a natural distance, no screens or text visible",
+     "type": "art"
+    },
+    "vo": "Aaj wahi film internet par is daave ke saath ghoomti hai, aapne bhi dekha hoga: Japan ne Bollywood se pehle Ramayan banayi."
+   },
+   {
+    "facts_used": [
+     16,
+     0
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic scene of a 1917 Bombay cinema entrance in bright daylight: a large crowd of Indian men in dhotis, turbans and angavastram and women in sarees pressing toward the doors, in the foreground on a wooden ticket counter an old cloth-bound box-office ledger lies open beside a tin film reel, the ledger's lines blank with no readable writing, warm sepia-gold colour. Correction after review: Regenerate or crop the image so only clean, legible signage (Lanka Dahan) is visible.",
+     "type": "art"
+    },
+    "vo": "Par record kholo: saal 1917, Bombay mein Dadasaheb Phalke ki bina aawaz wali film Lanka Dahan ke liye bheed umad padti hai."
+   },
+   {
+    "facts_used": [
+     16,
+     23
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic interior of an early 1900s Indian cinema at the moment of the film's climax: a hand-cranked projector beam cuts through smoke onto a screen glowing orange with flames of a burning city, the audience in dhotis and sarees seen from behind rising from their benches in awe, a live harmonium player at the side",
+     "type": "art"
+    },
+    "vo": "Yaani Ramayan ki film Bharat mein Sako ki film se lagbhag 75 saal pehle parde par aa chuki thi."
+   },
+   {
+    "facts_used": [
+     23,
+     12
+    ],
+    "label": "disputed",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view at sunset of the Japanese film-maker, now older, standing at the edge of the same Indian excavation trench, camera lowered, one painted animation cel held up against the golden sky so the light shines through its colours, the trench and brick layers below, quiet triumphant mood, medium shot",
+     "type": "art"
+    },
+    "vo": "Phir bhi pehla Sako hi tha: duniya ki pehli animated Ramayan film uski thi, us Japani ki jo bas ek khudai filmane aaya tha."
+   }
+  ],
+  "thumbnail": {
+   "name": "RAMAYAN",
+   "name_hi": "रामायण",
+   "scene": "LEFT: a packed 1917 Bombay cinema with a projector beam throwing orange flames of a burning city onto the screen; RIGHT: a 1990s animation desk piled high with glowing hand-painted celluloid sheets of an ancient Indian epic.",
+   "words": [
+    "75 SAAL",
+    "SACH?"
+   ],
+   "words_hi": [
+    "75 साल",
+    "सच?"
+   ]
+  },
+  "title": "Japani ne banayi *Ramayan*, par pehle kaun? 🤯"
+ },
+ "status": "voiced",
+ "timings": [
+  0.0,
+  8.406,
+  14.938,
+  20.368,
+  27.575,
+  34.324,
+  38.664,
+  45.56,
+  51.718,
+  59.176,
+  64.551
+ ],
  "topic": {
   "from_long": "2026-12-01-arthvan-long",
   "hook": "Japan ne Bollywood se pehle Ramayan banayi thi, sach mein?",
@@ -596,11 +832,10 @@
     "vo": "Yahi poora sach hai. Ramayan ki film, Bharat ne pehle banayi. Ramayan ka anime, Japan ne pehle banaya. Forward bas aadha sach sunata hai."
    }
   ],
-  "rewrite": "playbook: the earlier draft was written under the old rules (fragments, the answer given in the first line, a spoken send line). Write this same subject again from the fact sheet, wholly by THE PLAYBOOK: open inside a scene with Yugo Sako as the one person the story follows, flowing joined sentences, three rising beats from the recorded account, the record (Lanka Dahan of 1917, and what the Japanese film really was first at) as the last-third reveal, and the story's last line as the ending; the send line only in `end_question`",
   "target_minutes": null,
   "title": "Japan ne *Ramayan* Bollywood se pehle banayi? 🤯",
   "voice": "voice_7o0kddoq6q2z"
  },
- "updated": "2026-11-30T14:52:07+00:00",
+ "updated": "2026-11-30T15:20:54+00:00",
  "writer": "claude"
 }
