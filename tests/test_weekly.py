@@ -166,3 +166,15 @@ def test_todays_own_slots_are_planned_too(tmp_path):
     """28 Nov 2026: a long is made the morning it goes out, so the morning's search must give today's long a topic."""
     slots_today = [s for s in weekly.open_slots(tmp_path, date(2026, 11, 28)) if s[3] == date(2026, 11, 28)]
     assert ("2026-11-28-sglearning-long", "sglearning", "long", date(2026, 11, 28)) in slots_today
+
+
+def test_a_topic_the_founder_locked_survives_every_replan(tmp_path):
+    """29 Nov 2026: the 05:33 search replaced his approved long-video chart; a locked entry is kept and its slot is not planned again."""
+    (tmp_path / "content").mkdir()
+    locked = {"id": "wk-locked", "title": "Japan ne Ramayan Bollywood se pehle kaise banayi?", "weekly": True, "locked": True}
+    weekly.save({"week_of": "2026-11-14", "generated": "x", "entries": {FINANCE_SLOT: locked, MYTH_SLOT: {"id": "wk-old", "title": "old, not locked"}}},
+                tmp_path / "content" / "weekly-plan.json")
+    plan = weekly.run(tmp_path, TODAY, rows={"sglearning": [], "arthvan": []}, ask=_ask, notify=lambda t: None)
+    assert plan["entries"][FINANCE_SLOT] == locked                                  # kept exactly
+    assert plan["entries"][MYTH_SLOT]["id"] != "wk-old"                              # an unlocked one is planned afresh
+    assert weekly.build(tmp_path, TODAY, {}, ask=_ask, calendar=[], keep={FINANCE_SLOT: locked})["entries"][FINANCE_SLOT]["title"].startswith("Japan")

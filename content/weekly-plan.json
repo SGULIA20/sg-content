@@ -39,21 +39,22 @@
   },
   "2026-12-04-sglearning-long": {
    "id": "wk-2026-12-04-sglearning-long",
-   "title": "Plane itne safe kyun hain, jabki udaana itna mushkil lagta hai?",
-   "summary": "Ten-minute explainer on why commercial flying is statistically very safe: checklists, autopilot, redundancy, black-box investigations. Check ICAO/IATA safety figures, and the fact that takeoff and landing are the riskiest phases. Corrects the myth that autopilot flies the whole trip alone.",
+   "title": "Bernie Madoff ka 65 arab dollar ka jaal kaise chala?",
+   "summary": "How a Ponzi scheme paid old investors with new money for decades until the 2008 crash, and what warning signs were missed. Check: Madoff's arrest on 11 Dec 2008, the SEC Inspector General report and the court-recorded figures.",
    "hooks": [
-    "Flying a plane is not that easy, phir bhi 1 lakh flights roz bina haadse kaise?",
-    "Ek pilot cockpit mein asal mein kya karta hai?"
+    "Ek aadmi ne dashakon tak sabko kaise bewakoof banaya?",
+    "Har mahine fixed return milna kab khatre ki ghanti hai?"
    ],
    "weekly": true,
    "topic_score": 3,
    "topic_score_why": [
-    "+1 a choice the viewer faces",
+    "+1 a scare or a crash (in the summary)",
     "+1 a concrete number",
     "+1 asks a question"
    ],
-   "follows": "Ujjwal's 'Flying a plane is not that easy' has 5.1M views, 48 minutes, on the India chart.",
-   "trend": true
+   "follows": "The Sahara refund Short held 92% of viewers because it was a famous real fraud case. Madoff is a different case from Sahara and Saradha, and the anniversary is ",
+   "trend": true,
+   "locked": true
   },
   "2026-12-04-sglearning-short": {
    "id": "wk-2026-12-04-sglearning-short",
@@ -376,20 +377,20 @@
   },
   "2026-12-03-arthvan-long": {
    "id": "wk-2026-12-03-arthvan-long",
-   "title": "Trojan Horse sach mein tha, ya sirf Homer ki kahani?",
-   "summary": "Tell the wooden horse as Virgil's Aeneid and Odyssey tell it. Homer's Iliad does not include it. Compare with Troy's excavations (Schliemann, Korfmann), the Hisarlik layers and the earthquake-or-siege-engine theories.",
+   "title": "Ekalavya ka angootha Dronacharya ne kyun manga?",
+   "summary": "The Mahabharata story as told, then Adi Parva text, which versions differ, and how later retellings changed it. Check the verses, Nishada context, and what scholars say about guru-dakshina. Told respectfully, no politics.",
    "hooks": [
-    "Iliad mein Trojan Horse hai hi nahi.",
-    "Trojan Horse ka zikr kis kitaab mein sabse pehle aata hai?"
+    "Ekalavya ka angootha Dronacharya ne kyun manga?",
+    "Mahabharat mein Ekalavya ki kahani asli text mein kitni hai?"
    ],
    "weekly": true,
-   "topic_score": 7,
+   "topic_score": 8,
    "topic_score_why": [
-    "+3 a widely held belief and its reason",
+    "+4 one of the most-watched names",
     "+3 a shock question or a mystery",
     "+1 asks a question"
    ],
-   "follows": "Famous name, well-known story with an untold angle (it is missing from the Iliad); world-myth slot.",
+   "follows": "Mahabharata is a steady theme; famous name with an untold angle, not covered recently.",
    "viral": true,
    "allowed_sources": [
     "asi.nic.in",
@@ -403,7 +404,8 @@
     "nationalgeographic.com",
     "smithsonianmag.com",
     "a university or museum page"
-   ]
+   ],
+   "locked": true
   },
   "2026-12-04-arthvan-short": {
    "id": "wk-2026-12-04-arthvan-short",
@@ -438,20 +440,21 @@
   },
   "2026-12-05-arthvan-long": {
    "id": "wk-2026-12-05-arthvan-long",
-   "title": "Cleopatra Misri thi ya Yunani, aur kya wo sach mein sabse sundar thi?",
-   "summary": "Cleopatra VII came from the Macedonian Greek Ptolemies. Check Plutarch's description, her coins showing a strong nose, her languages (she was the first Ptolemy to learn Egyptian) and the Roman propaganda against her.",
+   "title": "Qin Shi Huang ne amrit ki khoj mein paara piya?",
+   "summary": "China ke pehle samraat ka amar hone ka junoon. Check: Sima Qian ka Shiji, Xu Fu ki yatra, Terracotta army, maqbare mein paare ki jaanch.",
    "hooks": [
-    "Cleopatra Misr ki mool nivasi nahi thi.",
-    "Cleopatra asal mein kaun thi aur kaisi dikhti thi?"
+    "Qin Shi Huang amar hone ke liye kya peete the?",
+    "Samraat ke maqbare mein paare ki nadiyan sach hain?"
    ],
    "weekly": true,
-   "topic_score": 7,
+   "topic_score": 2,
    "topic_score_why": [
-    "+3 a widely held belief and its reason",
+    "-2 no famous name",
     "+3 a shock question or a mystery",
     "+1 asks a question"
    ],
-   "follows": "Famous name with an untold angle; non-India; ancient sources are checkable.",
+   "follows": "Famous-name and a haunting question; strong history-myth slot.",
+   "spare": true,
    "viral": true,
    "allowed_sources": [
     "asi.nic.in",
@@ -465,7 +468,8 @@
     "nationalgeographic.com",
     "smithsonianmag.com",
     "a university or museum page"
-   ]
+   ],
+   "locked": true
   },
   "2026-12-05-arthvan-short": {
    "id": "wk-2026-12-05-arthvan-short",
@@ -935,6 +939,58 @@
     "smithsonianmag.com",
     "a university or museum page"
    ]
+  },
+  "2026-12-02-sglearning-long": {
+   "id": "wk-2026-12-02-sglearning-long",
+   "title": "Esports ka paisa kahan se aata hai? Prize pool, sponsor aur khiladi ki kamai",
+   "summary": "Where the money in esports comes from, with the PMGC and Free Fire world finals as the examples: how a prize pool is built (publisher funding, sponsors, ticket and viewer revenue), how a prize is split between team, players and organisers, what a pro player earns beyond the prize, and what happens to the teams that do not win. Check: the reported prize pools of PMGC 2026 and FFWS Global Finals, and how Indian tournaments pay tax on winnings. Explanation only; no advice to invest or play for money.",
+   "hooks": [
+    "Prize pool kaun deta hai, aur kyun?",
+    "Jeetne wale ko kitna milta hai, haarne wale ko kitna?",
+    "Khiladi ki asli kamai kahan se aati hai?"
+   ],
+   "weekly": true,
+   "topic_score": 0,
+   "topic_score_why": [
+    "+1 touches the viewer's own money (in the summary)",
+    "-2 company results or deals (in the summary)",
+    "+1 asks a question"
+   ],
+   "follows": "PMGC 2026 (5.1M views) and FFWS Global Finals (2.9M) are both on the India chart this week.",
+   "trend": true,
+   "locked": true
+  },
+  "2026-12-01-arthvan-long": {
+   "id": "wk-2026-11-29-arthvan-long",
+   "title": "Japan ne Ramayan Bollywood se pehle kaise banayi?",
+   "summary": "Told as people tell it: Japan made Ramayan first. Check the 1993 Japan-India anime Ramayana: The Legend of Prince Rama (Yugo Sako, Ram Mohan), the older Japanese Rama tales in Konjaku Monogatari, and how Rama travelled via Buddhist texts.",
+   "hooks": [
+    "Japan ne Bollywood se pehle Ramayan banayi thi, sach mein?",
+    "Japani Ram aur Sita kaise bane, kisne banaya?"
+   ],
+   "weekly": true,
+   "topic_score": 8,
+   "topic_score_why": [
+    "+4 one of the most-watched names",
+    "+3 a shock question or a mystery",
+    "+1 asks a question"
+   ],
+   "follows": "Japan Ramayana Short has 10M views; Ramayan stays popular, but this one is non-India framed and checkable.",
+   "viral": true,
+   "allowed_sources": [
+    "asi.nic.in",
+    "en.wikipedia.org",
+    "nio.res.in",
+    "britannica.com",
+    "the scripture or text named in the story",
+    "nasa.gov",
+    "who.int",
+    "nih.gov",
+    "nationalgeographic.com",
+    "smithsonianmag.com",
+    "a university or museum page"
+   ],
+   "locked": true
   }
  },
  "notes": [

@@ -253,10 +253,13 @@ def parse(raw: str) -> list:
     return out
 
 
-def build(root: Path, today: date, rows: dict, ask=_ask_claude, calendar: list | None = None, content: Path = CONTENT_DIR) -> dict:
-    """The plan: {piece_id: topic}, with each topic's score and why. Claude's proposals first; banks fill what is missing or weak."""
+def build(root: Path, today: date, rows: dict, ask=_ask_claude, calendar: list | None = None, content: Path = CONTENT_DIR,
+          keep: dict | None = None) -> dict:
+    """The plan: {piece_id: topic}, with each topic's score and why. Claude's proposals first; banks fill what is missing or weak.
+    `keep` are entries the founder locked (29 Nov 2026: the morning search had replaced his approved chart): they are not planned again."""
     calendar = calendar if calendar is not None else topicscore.load_calendar(content)
-    todo = open_slots(root, today)
+    keep = keep or {}
+    todo = [s for s in open_slots(root, today) if s[0] not in keep]
     seen = recent_titles(root)
     plan, notes = {}, []
     for ch in CHANNELS:
@@ -331,6 +334,7 @@ def build(root: Path, today: date, rows: dict, ask=_ask_claude, calendar: list |
                 week.append((day, themes.theme_of(topic, ch)))
                 used_here.append(str(topic.get("title") or topic.get("title_hi") or ""))
                 plan[pid] = topic
+    plan.update(keep)
     return {"week_of": today.isoformat(), "generated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "entries": plan, "notes": notes,
             "signals": {ch: [f"{r['views']:,} {r['title'][:70]}" for r in rows.get(ch, [])[:5]] for ch in rows},
             # 24 Nov 2026: the week's most-viewed videos with their ids, so the weekly post-mortem can look at their thumbnails
@@ -401,7 +405,10 @@ def message(plan: dict) -> str:
 def run(root: Path = ROOT, today: date | None = None, env=None, ask=_ask_claude, notify=telegram.send, rows: dict | None = None, dry: bool = False) -> dict:
     today = today or date.today()
     rows = rows if rows is not None else research(env)
-    plan = build(root, today, rows, ask)
+    open_ids = {s[0] for s in open_slots(root, today)}
+    old = (load(Path(root) / "content" / "weekly-plan.json").get("entries") or {})
+    keep = {k: v for k, v in old.items() if v.get("locked") and k in open_ids}          # the founder's approved topics for slots not started yet
+    plan = build(root, today, rows, ask, keep=keep)
     if not dry:
         save(plan, Path(root) / "content" / "weekly-plan.json")
         notify(message(plan))
