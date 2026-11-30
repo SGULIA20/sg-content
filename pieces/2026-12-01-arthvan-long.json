@@ -250,11 +250,12 @@
    "research": 1
   },
   "cost": {
-   "inr": 228.0,
-   "usd": 0.98038,
+   "inr": 231.0,
+   "usd": 1.048062,
    "voice": 76
   },
   "drafts": 1,
+  "intro_sent": "2026-11-30T14:30:26+00:00",
   "music": {
    "by": "Kevin MacLeod (incompetech.com)",
    "licence": "CC BY 4.0",
@@ -274,7 +275,8 @@
  "kind": "long",
  "publish_day": "2026-12-01",
  "reasons": [
-  "review: redrawing 1 picture(s) before upload"
+  "review: redrawing 1 picture(s) before upload",
+  "waiting for the founder's intro clip until 01 Dec 10:30 UTC"
  ],
  "script": {
   "captions": {
@@ -1276,7 +1278,7 @@
   },
   "title": "Japan ne *Ramayan* Bollywood se pehle banayi? 🤯"
  },
- "status": "voiced",
+ "status": "intro-wait",
  "timings": [
   0.0,
   4.921,
@@ -1374,6 +1376,52 @@
    "Japani Ram aur Sita kaise bane, kisne banaya?"
   ],
   "id": "wk-2026-11-29-arthvan-long",
+  "intro": {
+   "aspect": "16:9",
+   "bridge": "",
+   "closing": "",
+   "options": [
+    {
+     "closing": "",
+     "question": "Ek Japani khudai mein camera lekar pahuncha. Uttar Pradesh, saal 1983. Naam Yugo Sako. Wahan Ram ki kahani mili. Kaise?",
+     "score": 5.3,
+     "text": "Ek Japani khudai mein camera lekar pahuncha. Uttar Pradesh, saal 1983. Naam Yugo Sako. Wahan Ram ki kahani mili. Kaise?",
+     "words": 20
+    },
+    {
+     "closing": "",
+     "question": "Rani ko dragon le gaya. Yeh Japani kitaab mein likha hai. Ek khudai ka raaz chhupa hai. Ram Japan kaise pahunche?",
+     "score": 5.3,
+     "text": "Rani ko dragon le gaya. Yeh Japani kitaab mein likha hai. Ek khudai ka raaz chhupa hai. Ram Japan kaise pahunche?",
+     "words": 21
+    },
+    {
+     "closing": "",
+     "question": "Khudai mein mitti hat rahi thi. Tabhi ek Japani camera lekar aaya. Saal 1983. Naam Yugo Sako. Ramayan se rishta?",
+     "score": 5.3,
+     "text": "Khudai mein mitti hat rahi thi. Tabhi ek Japani camera lekar aaya. Saal 1983. Naam Yugo Sako. Ramayan se rishta?",
+     "words": 20
+    },
+    {
+     "closing": "",
+     "question": "Aapke phone ka woh forward. Film sach mein sundar hai. Lekin ek daava Bombay se takraata hai. Duniya ki pehli film? Kaun galat?",
+     "score": 5.3,
+     "text": "Aapke phone ka woh forward. Film sach mein sundar hai. Lekin ek daava Bombay se takraata hai. Duniya ki pehli film? Kaun galat?",
+     "words": 23
+    },
+    {
+     "closing": "",
+     "question": "Ram ki kahani Japan pahunchi. Ek khudai ke gaddhe se. Uttar Pradesh mein, saal 1983. Camera lekar Yugo Sako aaye. Kaise?",
+     "score": 5.3,
+     "text": "Ram ki kahani Japan pahunchi. Ek khudai ke gaddhe se. Uttar Pradesh mein, saal 1983. Camera lekar Yugo Sako aaye. Kaise?",
+     "words": 21
+    }
+   ],
+   "prompt": "16:9 landscape, 1920x1080, about 8 seconds, photorealistic and cinematic, bright vivid colour. Setting: view at night of a late-1980s Japanese animation studio, one light table glowing among towering stacks of hand-drawn transparent cels, figures on the sheets too small to see, dramatic lamp light and deep shadows; lower fifth calm dark wooden floor. Time of day and light, overriding anything darker in the setting above: bright golden-hour sunlight or clear daylight, a blue or golden sky, warm saturated colours, his face and clothes fully lit; never night, dusk, storm clouds, lightning, fog, grey overcast, a dark or desaturated look. The background is real and in motion behind him (as fits the place: waves, mist, leaves, flags, lamps flickering, people walking, traffic, light shifting); never a still, flat or heavily blurred backdrop. If the scene shows the past of an Indian story, it is ancient India (a story from another country keeps that country's own dress and buildings): Indian people in dhotis, sarees and angavastram, warriors with bows, spears and bronze or leather armour, carved stone pillars, oil lamps; never European knights, plate armour, castles or anything medieval European. Movement and framing: like a TV news reporter on location, he walks toward the camera while he speaks: he starts three or four steps back, seen from the knees up, walks steadily and confidently toward the lens, and stops at a medium shot from the waist up for the last words. His whole head and both shoulders stay inside the frame the whole time, with clear space above his hair and on both sides; do not crop the top of his head. Lighting: warm key light on the face, a soft rim light on the hair, matched to the scene; flattering, no harsh shadows, no dull or flat grey look. SG [locked] walking tall and lively, shoulders open, energetic and confident, wearing a charcoal grey mandarin-collar jacket over a white shirt. Speaks from the first frame, mouth matched to the words, steady eye contact with the lens. Face and delivery: an excited, high-energy presenter breaking a big story, full of life, as if he cannot wait to tell you. Bright, wide-awake eyes, lively eyebrows that lift on the question, a big, bright, genuine smile. On the question his voice rises with excitement as he strides closer. On the last line a big confident smile, a quick nod and a point at the viewer. Natural blinking, lively head movement. Never sad, gloomy, worried, tired, sleepy, flat or bored; never a frown, never a blank face. Voice: energetic, upbeat, punchy and clear, a brisk pace, rising on the question, with a quick beat before the last line. Hands: energetic, natural gestures at chest height: a quick point toward the scene behind him on the question and an open palm toward the viewer on the last line; never limp, never hanging still by his sides. Camera: eye level, steady, holding its place as he walks up to it (a very slight slow push-in at most), slight handheld feel. Empty hands, no prop. @SGMythWorld watermark in the top right corner, white, bold, 80% opacity. No captions, no subtitles, no other on-screen text. No hologram, no floating screen, no graph, no chart, no laptop, tablet, monitor, TV or glowing blue panel anywhere in the frame. Export at 1920x1080.",
+   "question": "Ek Japani khudai mein camera lekar pahuncha. Uttar Pradesh, saal 1983. Naam Yugo Sako. Wahan Ram ki kahani mili. Kaise?",
+   "text": "Ek Japani khudai mein camera lekar pahuncha. Uttar Pradesh, saal 1983. Naam Yugo Sako. Wahan Ram ki kahani mili. Kaise?",
+   "words": 20
+  },
   "locked": true,
   "summary": "Told as people tell it: Japan made Ramayan first. Check the 1993 Japan-India anime Ramayana: The Legend of Prince Rama (Yugo Sako, Ram Mohan), the older Japanese Rama tales in Konjaku Monogatari, and how Rama travelled via Buddhist texts.",
   "target_minutes": 14,
@@ -1388,6 +1436,6 @@
   "voice": "voice_1kn3blc2u13l",
   "weekly": true
  },
- "updated": "2026-11-30T11:57:30+00:00",
+ "updated": "2026-11-30T14:31:13+00:00",
  "writer": "claude"
 }
