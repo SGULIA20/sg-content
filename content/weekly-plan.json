@@ -1,30 +1,31 @@
 {
- "week_of": "2026-11-29",
- "generated": "2026-11-29T05:33:24+00:00",
+ "week_of": "2026-11-30",
+ "generated": "2026-11-30T05:29:40+00:00",
  "entries": {
-  "2026-11-30-sglearning-short": {
-   "id": "wk-2026-11-30-sglearning-short",
-   "title": "ChatGPT ne confidently jhooth kyun bola?",
-   "summary": "Explains AI hallucination: language models predict likely words, not verified facts. Check a documented case such as the 2023 lawyer who filed fake ChatGPT case citations, and what vendors say about accuracy limits.",
+  "2026-12-02-sglearning-short": {
+   "id": "wk-2026-12-02-sglearning-short",
+   "title": "Minecraft mein 50,000 players ek saath kaise khele?",
+   "summary": "Explains how huge Minecraft server wars work: server splitting, limits, lag. Check the Parrot 50,000-player event details, the server software used, and published player-cap numbers. Corrects the idea that one computer runs it all.",
    "hooks": [
-    "ChatGPT ne ek jhooth poore confidence se bola, kyun?",
-    "AI ko pata hi nahi hota ki wo galat hai, sach?"
+    "50,000 players ek hi server par, computer phat kyun nahi gaya?",
+    "Ek game mein 50,000 log: ye hota kaise hai?"
    ],
    "weekly": true,
-   "topic_score": 1,
+   "topic_score": 2,
    "topic_score_why": [
+    "+1 a concrete number",
     "+1 asks a question"
    ],
-   "follows": "AI 'chatgpt gone wrong' Short took 21.7M views this week; a world tech angle.",
+   "follows": "Parrot's 50,000-player Minecraft war has 7.5M views and is on the US chart; gaming is a top theme worldwide.",
    "trend": true
   },
-  "2026-12-01-sglearning-short": {
-   "id": "wk-2026-12-01-sglearning-short",
-   "title": "Antibiotic ab kaam kyun nahi karti?",
-   "summary": "Explains antibiotic resistance: overuse and unfinished courses let bacteria adapt. Verify the WHO and Lancet estimates of yearly deaths linked to resistant infections, and what actually helps (finish the course only as prescribed, no self-medication).",
+  "2026-12-03-sglearning-short": {
+   "id": "wk-2026-12-03-sglearning-short",
+   "title": "Cricket ball kabhi laal, kabhi safed, kabhi pink kyun hoti hai?",
+   "summary": "Why cricket uses red, white and pink balls: visibility, dye, swing, and floodlight play. Check the ICC rules and the first day-night Test in 2015.",
    "hooks": [
-    "Dawai wahi hai, phir asar kyun nahi?",
-    "Kya aapne kabhi adhoori antibiotic chhodi hai?"
+    "Test mein laal, ODI mein safed gend kyun?",
+    "Pink ball se day-night Test mein kya badalta hai?"
    ],
    "weekly": true,
    "topic_score": 2,
@@ -32,63 +33,8 @@
     "+1 a choice the viewer faces",
     "+1 asks a question"
    ],
-   "follows": "Health is a worldwide evergreen subject, and a direct personal-benefit opening held viewers best in our own data.",
-   "trend": true
-  },
-  "2026-12-02-sglearning-long": {
-   "id": "wk-2026-12-02-sglearning-long",
-   "title": "Esports ka paisa kahan se aata hai? Prize pool, sponsor aur khiladi ki kamai",
-   "summary": "Where the money in esports comes from, with the PMGC and Free Fire world finals as the examples: how a prize pool is built (publisher funding, sponsors, ticket and viewer revenue), how a prize is split between team, players and organisers, what a pro player earns beyond the prize, and what happens to the teams that do not win. Check: the reported prize pools of PMGC 2026 and FFWS Global Finals, and how Indian tournaments pay tax on winnings. Explanation only; no advice to invest or play for money.",
-   "hooks": [
-    "Prize pool kaun deta hai, aur kyun?",
-    "Jeetne wale ko kitna milta hai, haarne wale ko kitna?",
-    "Khiladi ki asli kamai kahan se aati hai?"
-   ],
-   "weekly": true,
-   "topic_score": 0,
-   "topic_score_why": [
-    "+1 touches the viewer's own money (in the summary)",
-    "-2 company results or deals (in the summary)",
-    "+1 asks a question"
-   ],
-   "follows": "PMGC 2026 (5.1M views) and FFWS Global Finals (2.9M) are both on the India chart this week.",
-   "trend": true,
-   "locked": true
-  },
-  "2026-12-02-sglearning-short": {
-   "id": "wk-2026-12-02-sglearning-short",
-   "title": "Train chhoot jaye to ticket ka paisa wapas milta hai?",
-   "summary": "Explains Indian Railways rules when you miss a train: TDR filing deadlines, chart-prepared cases, and no refund on most confirmed tickets. Verify the current IRCTC rules and time limits on the official site.",
-   "hooks": [
-    "Train 2 minute se chhooti, paisa gaya?",
-    "Ticket confirm tha, phir bhi refund kyun nahi?"
-   ],
-   "weekly": true,
-   "topic_score": 5,
-   "topic_score_why": [
-    "+3 touches the viewer's own money",
-    "+1 a concrete number",
-    "+1 asks a question"
-   ],
-   "follows": "Train TTE and army jawans viral Short (3.5M views) shows interest in train rules.",
-   "trend": true
-  },
-  "2026-12-03-sglearning-short": {
-   "id": "wk-2026-12-03-sglearning-short",
-   "title": "Voyager 1 aaj Prithvi se kitni door hai?",
-   "summary": "Voyager 1, launched 1977, is the farthest human-made object, in interstellar space. Verify its current distance on NASA JPL's live tracker, light-travel time of the signal, and its power limits.",
-   "hooks": [
-    "Ek 1977 ki machine abhi bhi baat kar rahi hai, kahan se?",
-    "Voyager ka signal aap tak kitne ghante mein aata hai?"
-   ],
-   "weekly": true,
-   "topic_score": 3,
-   "topic_score_why": [
-    "+1 touches the viewer's own money (in the summary)",
-    "+1 a concrete number",
-    "+1 asks a question"
-   ],
-   "follows": "Science and record curiosity; opens on one number, as our hook notes advise.",
+   "follows": "Cricket is a world subject with a strong Short audience.",
+   "spare": true,
    "trend": true
   },
   "2026-12-04-sglearning-long": {
@@ -112,11 +58,11 @@
   },
   "2026-12-04-sglearning-short": {
    "id": "wk-2026-12-04-sglearning-short",
-   "title": "Periods ka dard normal hai ya bimari ka signal?",
-   "summary": "Explains the difference between common period cramps and signs of endometriosis, PCOS or other problems. Verify with WHO or NHS guidance on when pain needs a doctor. Tone must stay plain and respectful.",
+   "title": "Panchayat ka Phulera gaon asli mein kahan hai?",
+   "summary": "The real shooting location of Panchayat, the village Mahodiya in Sehore, Madhya Pradesh, how the show reshaped it, and why small-town stories travel so far. Check the location, the season count, and the trailer date.",
    "hooks": [
-    "Har mahine ka dard, kab ilaaj maangta hai?",
-    "Dard 'normal' hai, ye kaun tay karta hai?"
+    "Phulera gaon kya sach mein exist karta hai?",
+    "Panchayat ki shooting kis gaon mein hui?"
    ],
    "weekly": true,
    "topic_score": 2,
@@ -124,107 +70,16 @@
     "+1 a choice the viewer faces",
     "+1 asks a question"
    ],
-   "follows": "A periods Short had 2.2M views this week; health is a global subject.",
+   "follows": "Panchayat Season 5 trailer has 39.5M views, top Short this week.",
    "trend": true
   },
   "2026-12-05-sglearning-short": {
    "id": "wk-2026-12-05-sglearning-short",
-   "title": "Coffee ka daam record par kyun pahuncha?",
-   "summary": "Explains the coffee price surge: weather in Brazil and Vietnam, supply shocks, stocks, and tariffs. Verify current Arabica futures and record highs from ICE data and the ICO.",
+   "title": "China ka gaokao itna mushkil kyun mana jata hai?",
+   "summary": "Gaokao explained: who sits it, how many candidates, how scores decide university places, compared plainly with India's entrance exams. Check candidate numbers from China's education ministry. Avoid ranking one country above the other.",
    "hooks": [
-    "Ek cup coffee mehngi kyun ho gayi?",
-    "Brazil ki baarish aur aapke cup ka kya rishta?"
-   ],
-   "weekly": true,
-   "topic_score": 4,
-   "topic_score_why": [
-    "+1 touches the viewer's own money (in the summary)",
-    "+1 a scare or a crash (in the summary)",
-    "+1 a choice the viewer faces",
-    "+1 asks a question"
-   ],
-   "follows": "A price-shock subject that a viewer in any country can follow.",
-   "trend": true
-  },
-  "2026-12-06-sglearning-short": {
-   "id": "wk-2026-12-06-sglearning-short",
-   "title": "Mutual fund ka return index se kam kyun aata hai?",
-   "summary": "Explains the gap between index and fund returns: expense ratio, cash drag and tracking error. Verify SEBI's expense ratio caps and an index fund's fact sheet.",
-   "hooks": [
-    "Index 12% badha, mera fund 10.8% kyun?",
-    "Fund ki fees return kaise khati hain?"
-   ],
-   "weekly": true,
-   "topic_score": 5,
-   "topic_score_why": [
-    "+3 touches the viewer's own money",
-    "+1 a concrete number",
-    "+1 asks a question"
-   ],
-   "follows": "Suggested by the Studio's tool; direct consumer saving.",
-   "spare": true,
-   "trend": true
-  },
-  "2026-12-07-sglearning-long": {
-   "id": "wk-2026-12-07-sglearning-long",
-   "title": "Panchayat jaisi chhoti web series itni badi hit kaise bani?",
-   "summary": "Explains why a small-town show with no big stars grew into a streaming hit: writing, relatable setting, word of mouth and OTT economics. Verify the Season 5 trailer views and the previous seasons' release facts from Prime Video.",
-   "hooks": [
-    "Na bade star, na action, phir bhi 38 million views kaise?",
-    "Phulera gaon ne OTT ka formula kaise badal diya?"
-   ],
-   "weekly": true,
-   "topic_score": 2,
-   "topic_score_why": [
-    "+1 a concrete number",
-    "+1 asks a question"
-   ],
-   "follows": "The Panchayat Season 5 trailer is the top Short at 38.9M views.",
-   "trend": true
-  },
-  "2026-12-07-sglearning-short": {
-   "id": "wk-2026-12-07-sglearning-short",
-   "title": "Hollow Knight Silksong jaisa indie game itna bada hit kaise bana?",
-   "summary": "Explains how a small studio, Team Cherry, built a game awaited for years and topped sales charts. Verify the launch date, Steam peak concurrent players and the team size.",
-   "hooks": [
-    "3 logon ki team ne duniya ka sabse intezaar wala game banaya?",
-    "Itna intezaar, phir bhi hype kyun nahi tuta?"
-   ],
-   "weekly": true,
-   "topic_score": 4,
-   "topic_score_why": [
-    "+1 touches the viewer's own money (in the summary)",
-    "+1 a choice the viewer faces",
-    "+1 a concrete number",
-    "+1 asks a question"
-   ],
-   "follows": "The Silksong launch trailer took 2.9M views on the US chart.",
-   "spare": true,
-   "trend": true
-  },
-  "2026-12-08-sglearning-short": {
-   "id": "wk-2026-12-08-sglearning-short",
-   "title": "Guinness record ko sach kaun maanta hai?",
-   "summary": "Explains how Guinness World Records verifies claims: evidence, witnesses, independent adjudicators and fees for some services. Verify the guidelines on guinnessworldrecords.com and a few examples of rejected claims.",
-   "hooks": [
-    "Record banane ke baad bhi record kyun nahi maana jaata?",
-    "Guinness kaise tay karta hai ki aap sach bol rahe hain?"
-   ],
-   "weekly": true,
-   "topic_score": 1,
-   "topic_score_why": [
-    "+1 asks a question"
-   ],
-   "follows": "Record subjects pull curiosity worldwide; the format suits a short, sharp question.",
-   "trend": true
-  },
-  "2026-12-09-sglearning-long": {
-   "id": "wk-2026-12-09-sglearning-long",
-   "title": "Sully ne Hudson nadi par plane kaise utara?",
-   "summary": "The true 2009 US Airways Flight 1549 story: bird strike, 155 survivors, the NTSB investigation and the debate over simulation tests. Verify the timeline, 208 seconds from strike to landing, and the NTSB report.",
-   "hooks": [
-    "Dono engine band, 208 second, aur 155 zindagiyan.",
-    "Kya Sully sahi tha ya wapas airport ja sakta tha?"
+    "Ek exam jo 1 crore se zyada bachche ek din mein dete hain, kya hai ye?",
+    "China vs India education: asli fark kya hai?"
    ],
    "weekly": true,
    "topic_score": 3,
@@ -233,16 +88,87 @@
     "+1 a concrete number",
     "+1 asks a question"
    ],
-   "follows": "Flying and plane videos (3.5M views, Ujjwal) show strong interest.",
+   "follows": "Kuldeep Singhania's China vs India education Short has 11.5M views.",
    "trend": true
   },
-  "2026-12-09-sglearning-short": {
-   "id": "wk-2026-12-09-sglearning-short",
-   "title": "Minecraft ke 50,000 players ek server par kaise chalte hain?",
-   "summary": "Explains how large game servers handle many players: sharding, tick rate, lag limits and custom software. Verify the Parrot 50,000-player event details and any server-software notes from the developers.",
+  "2026-12-06-sglearning-short": {
+   "id": "wk-2026-12-06-sglearning-short",
+   "title": "Nvidia ek chip bechkar duniya ki sabse badi company kaise bani?",
+   "summary": "How Nvidia moved from gaming graphics cards to AI chips, why GPUs suit AI training, and what its market value means. Check current market cap, the data-centre revenue share, and the CEO status story in the viral clip.",
    "hooks": [
-    "50,000 log ek saath, computer jam kyun nahi hua?",
-    "Itne players ka server chalta kaise hai?"
+    "Nvidia ke chip ke bina AI kyun nahi chalta?",
+    "Jensen Huang ki company gaming se AI tak kaise pahunchi?"
+   ],
+   "weekly": true,
+   "topic_score": 1,
+   "topic_score_why": [
+    "+1 touches the viewer's own money (in the summary)",
+    "+1 a choice the viewer faces",
+    "-2 company results or deals (in the summary)",
+    "+1 asks a question"
+   ],
+   "follows": "Nvidia/Jensen Huang Short has 1.3M views, and AI is a worldwide theme.",
+   "trend": true
+  },
+  "2026-12-07-sglearning-long": {
+   "id": "wk-2026-12-07-sglearning-long",
+   "title": "Cricket mein DRS aur Hawk-Eye kaise decide karte hain?",
+   "summary": "Ten-minute walkthrough of DRS: ball tracking, UltraEdge, Snicko, margin of error and umpire's call. Check ICC playing-conditions wording, the 2008 trial, and known accuracy limits. Corrects the belief that the machine is always right.",
+   "hooks": [
+    "Umpire ka faisla badalne wali machine par kitna bharosa karein?",
+    "Hawk-Eye ka 'umpire's call' kya hota hai?"
+   ],
+   "weekly": true,
+   "topic_score": 2,
+   "topic_score_why": [
+    "+1 a choice the viewer faces",
+    "+1 asks a question"
+   ],
+   "follows": "Cricket (Kevin Pietersen Panchayat Short, 4.5M views) is a worldwide topic; viewers want the 'why' behind decisions.",
+   "trend": true
+  },
+  "2026-12-07-sglearning-short": {
+   "id": "wk-2026-12-07-sglearning-short",
+   "title": "Weekend par neend poori karne se kya sleep debt utar jata hai?",
+   "summary": "What sleep research says on catching up at weekends: partial recovery, effects on attention and metabolism. Check studies such as the 2019 Current Biology study and WHO/CDC sleep guidance. Not medical advice.",
+   "hooks": [
+    "Hafte bhar kam soye, kya Sunday ki neend kaafi hai?",
+    "Kya neend ka karz sach mein chukaya ja sakta hai?"
+   ],
+   "weekly": true,
+   "topic_score": 3,
+   "topic_score_why": [
+    "+1 touches the viewer's own money (in the summary)",
+    "+1 a choice the viewer faces",
+    "+1 asks a question"
+   ],
+   "follows": "Health explainers with a direct personal angle held viewers best, per our own analysis.",
+   "trend": true
+  },
+  "2026-12-08-sglearning-short": {
+   "id": "wk-2026-12-08-sglearning-short",
+   "title": "Chocolate itni mehengi kyun hui, phir sasti kaise?",
+   "summary": "Why cocoa futures spiked in 2024 to over $10,000 a tonne (West African crop disease and weather, low stocks) and later eased. Check ICE cocoa prices, ICCO figures, and effects on chocolate makers' prices.",
+   "hooks": [
+    "Cocoa ka bhav ek saal mein double kyun hua?",
+    "Chocolate bar ka daam badhne ke peeche asli wajah kya hai?"
+   ],
+   "weekly": true,
+   "topic_score": 2,
+   "topic_score_why": [
+    "+1 a choice the viewer faces",
+    "+1 asks a question"
+   ],
+   "follows": "Price-shock explainers follow the gold-crash interest (many gold videos in the list), but on a global commodity.",
+   "trend": true
+  },
+  "2026-12-09-sglearning-long": {
+   "id": "wk-2026-12-09-sglearning-long",
+   "title": "Rocket khud wapas utarkar dubara kaise udta hai?",
+   "summary": "How reusable rockets (Falcon 9, Starship booster catch) land: grid fins, engine relights, landing burns. Check landing counts, SpaceX's published launch pricing, and the cost-per-kg trend. Corrects the idea that reuse is free.",
+   "hooks": [
+    "Ek rocket 70 meter ki tower ki baanhon mein wapas kaise aata hai?",
+    "Rocket reuse karne se launch ka kharcha kitna ghata?"
    ],
    "weekly": true,
    "topic_score": 2,
@@ -250,16 +176,53 @@
     "+1 a concrete number",
     "+1 asks a question"
    ],
-   "follows": "The 50,000-player Minecraft war is on the US chart with 3.4M views.",
+   "follows": "Science and technology draws worldwide viewers; Subnautica and Silksong trailers show strong sci-tech curiosity.",
+   "trend": true
+  },
+  "2026-12-09-sglearning-short": {
+   "id": "wk-2026-12-09-sglearning-short",
+   "title": "Digital arrest scam mein log lakhon kaise gawa dete hain?",
+   "summary": "How the digital arrest scam works: fake officials, video calls, pressure to transfer money. Check the government and I4C advisories, reported loss totals, and the fact that no agency arrests anyone over video call. Include the 1930 helpline.",
+   "hooks": [
+    "Phone par police bankar koi bole 'aap arrest hain', toh kya karein?",
+    "Digital arrest asal mein hota kya hai?"
+   ],
+   "weekly": true,
+   "topic_score": 9,
+   "topic_score_why": [
+    "+3 touches the viewer's own money",
+    "+3 a scare or a crash",
+    "+1 a choice the viewer faces",
+    "+1 a concrete number",
+    "+1 asks a question"
+   ],
+   "follows": "Scams are a core theme, and personal-safety explainers hold viewers.",
    "trend": true
   },
   "2026-12-10-sglearning-short": {
    "id": "wk-2026-12-10-sglearning-short",
-   "title": "Australia mein 16 saal se kam ke liye social media band kyun?",
-   "summary": "Explains Australia's under-16 social media minimum-age law, which took effect on 10 Dec 2025, and what platforms must do. Verify the Online Safety Amendment text, the penalties, and the eSafety Commissioner's reports.",
+   "title": "Guinness World Record banta kaise hai?",
+   "summary": "How Guinness verifies records: application, rules, witnesses, video evidence, fees for fast-track. Check the official Guinness process, and that records can be rejected. Corrects the idea that anyone can just claim one.",
    "hooks": [
-    "Ek poora desh bachchon ko social media se kyun rok raha hai?",
-    "Kya ye rule asal mein kaam kar raha hai?"
+    "Koi bhi record Guinness mein kaise register hota hai?",
+    "Record todne ke liye kya kya saboot dene padte hain?"
+   ],
+   "weekly": true,
+   "topic_score": 2,
+   "topic_score_why": [
+    "+1 a choice the viewer faces",
+    "+1 asks a question"
+   ],
+   "follows": "Record stories are a named subject for the channel, and viral-record content performs on Shorts.",
+   "trend": true
+  },
+  "2026-12-11-sglearning-long": {
+   "id": "wk-2026-12-11-sglearning-long",
+   "title": "D. B. Cooper ne plane hijack karke 2 lakh dollar leke kahan gayab ho gaya?",
+   "summary": "The 1971 Northwest Orient hijacking: $200,000 ransom, parachute jump, the 1980 cash discovery, FBI closing its active investigation in 2016. Check dates, amounts and ruled-out suspects; explain without guessing at one.",
+   "hooks": [
+    "1971 mein ek aadmi plane se kud gaya aur kabhi nahi mila, kya hua?",
+    "FBI 45 saal baad bhi ye case band kyun nahi kar paya?"
    ],
    "weekly": true,
    "topic_score": 6,
@@ -269,54 +232,52 @@
     "+1 a concrete number",
     "+1 asks a question"
    ],
-   "follows": "Law subject, an anniversary on 10 Dec, and a worldwide debate.",
-   "trend": true
-  },
-  "2026-12-11-sglearning-long": {
-   "id": "wk-2026-12-11-sglearning-long",
-   "title": "Chernobyl mein 26 April 1986 ko kya hua tha?",
-   "summary": "The true story of the reactor 4 test, the explosion, evacuation and the exclusion zone. Verify the timeline and casualties from IAEA, WHO and UNSCEAR reports, and today's state of the zone.",
-   "hooks": [
-    "Ek safety test ne poore shehar ko khali kaise karaya?",
-    "Aaj Chernobyl ke andar kya hai?"
-   ],
-   "weekly": true,
-   "topic_score": 1,
-   "topic_score_why": [
-    "+1 a choice the viewer faces",
-    "-2 a roundup, not one story (in the summary)",
-    "+1 a concrete number",
-    "+1 asks a question"
-   ],
-   "follows": "A big world story that holds ten minutes with an untold angle.",
-   "spare": true,
+   "follows": "Strange-true-story slot; long viewers on the lists watch 10+ minute tellings.",
    "trend": true
   },
   "2026-12-11-sglearning-short": {
    "id": "wk-2026-12-11-sglearning-short",
-   "title": "Samundar sabse gehra kahan hai aur wahan kya milta hai?",
-   "summary": "Covers the Mariana Trench and Challenger Deep, about 10,900 m deep. Verify the depth, the pressure and the crewed dives (Trieste 1960, Cameron 2012, Vescovo 2019) from NOAA and Smithsonian sources.",
+   "title": "AI data centre itni bijli kyun khate hain?",
+   "summary": "How data centres use electricity: chips, cooling, scale. Check the IEA's data-centre electricity estimates and per-query figures, which vary by source and should be stated as ranges.",
    "hooks": [
-    "10,900 metre neeche insaan kaise gaya?",
-    "Wahan ka pressure aapko kitna dabayega?"
+    "Ek AI sawal par kitni bijli lagti hai?",
+    "Data centre ek shehar jitni bijli kaise kharch karte hain?"
    ],
    "weekly": true,
-   "topic_score": 3,
+   "topic_score": 1,
    "topic_score_why": [
-    "+1 a choice the viewer faces",
-    "+1 a concrete number",
     "+1 asks a question"
    ],
-   "follows": "Record and science question that a viewer in any country can follow.",
+   "follows": "AI is trending (ChatGPT Short with 22M views, Nvidia clip).",
+   "spare": true,
    "trend": true
   },
   "2026-12-12-sglearning-short": {
    "id": "wk-2026-12-12-sglearning-short",
-   "title": "Cricket ball swing kaise hoti hai?",
-   "summary": "Explains conventional and reverse swing: seam, shine, airflow and humidity. Verify the physics from MCC or university explanations and the history of reverse swing in the 1990s.",
+   "title": "Train mein TTE se jawan ka jhagda: rule kya kehta hai?",
+   "summary": "What Indian Railways rules say about ticketless travel, warrants and TTE powers, using the viral clip only as a hook. Check the Railways Act sections and the Railway Board circulars. No taking sides on personalities.",
    "hooks": [
-    "Ek chamakti gend hawa mein mudti kyun hai?",
-    "Reverse swing ka raaz kya hai?"
+    "Viral TTE video mein sahi kaun tha, rule ke hisab se?",
+    "Bina ticket army jawan travel kar sakta hai?"
+   ],
+   "weekly": true,
+   "topic_score": 3,
+   "topic_score_why": [
+    "+1 touches the viewer's own money (in the summary)",
+    "+1 a choice the viewer faces",
+    "+1 asks a question"
+   ],
+   "follows": "Train TTE viral video drew 3.5M views.",
+   "spare": true,
+   "trend": true
+  },
+  "2026-12-13-sglearning-short": {
+   "id": "wk-2026-12-13-sglearning-short",
+   "title": "Kya court kisi desh ko climate ke liye zimmedar thehra sakta hai?",
+   "summary": "The International Court of Justice's July 2025 advisory opinion on states' climate obligations: what it said, and that it is non-binding but influential. Check the ruling text and the Vanuatu-led UN request. No party politics.",
+   "hooks": [
+    "Duniya ki sabse badi court ne climate par kya kaha?",
+    "Climate par ICJ ki raay ka matlab kya hai?"
    ],
    "weekly": true,
    "topic_score": 2,
@@ -324,34 +285,54 @@
     "+1 a choice the viewer faces",
     "+1 asks a question"
    ],
-   "follows": "Cricket is a top world sport; the Kevin Pietersen Panchayat cameo took 3.4M views.",
+   "follows": "A court-order topic from the brief, with worldwide reach.",
    "trend": true
   },
   "2026-12-14-sglearning-long": {
    "id": "wk-2026-12-14-sglearning-long",
-   "title": "Apollo 13 mein kya bigda aur sab zinda wapas kaise aaye?",
-   "summary": "True story of the April 1970 oxygen tank explosion, the improvised CO2 scrubber and the safe return. Verify the timeline from NASA's Apollo 13 report and mission logs.",
+   "title": "Turkey ki lira itni kaise gir gayi?",
+   "summary": "The lira's long fall: high inflation, unorthodox low-rate policy in 2021-23, reserve losses, later rate hikes. Check central bank rates, exchange rates and inflation from official data. Corrects the claim that it was one event.",
    "hooks": [
-    "Houston, we've had a problem: aage kya hua?",
-    "Ek dibbe ne teen logon ki jaan kaise bachayi?"
+    "Turkey mein ek dollar ke liye ab kitni lira lagti hai, aur 2005 mein?",
+    "Mehengai mein byaaj kam karne se kya hota hai?"
    ],
    "weekly": true,
-   "topic_score": 3,
+   "topic_score": 4,
    "topic_score_why": [
+    "+1 touches the viewer's own money (in the summary)",
     "+1 a choice the viewer faces",
     "+1 a concrete number",
     "+1 asks a question"
    ],
-   "follows": "A strong untold-angle story that holds ten minutes, drawing on the space interest above.",
+   "follows": "Money-story long following huge gold and price-crash interest, from another country.",
    "trend": true
   },
   "2026-12-16-sglearning-long": {
    "id": "wk-2026-12-16-sglearning-long",
-   "title": "Netflix ek show par kitna kharch karta hai aur kamata kaise hai?",
-   "summary": "Explains streaming economics: content spend, subscribers, ad tiers and a hit's real payoff. Verify Netflix's annual report content-spend figures and its India pricing and plans.",
+   "title": "Weight-loss injections (Ozempic) sach mein kaam kaise karte hain?",
+   "summary": "How GLP-1 drugs such as semaglutide act on appetite and blood sugar, trial results (about 15% weight loss in STEP trials), side effects, cost, and regain after stopping. Check the NEJM trials and regulator labels. Not medical advice.",
    "hooks": [
-    "Ek show hit hone par bhi Netflix ko kya milta hai?",
-    "Trailer ke 4.5 million views ka paisa kahan hai?"
+    "Ek injection se bhookh kaise kam hoti hai?",
+    "Ozempic band karne par weight wapas kyun aata hai?"
+   ],
+   "weekly": true,
+   "topic_score": 3,
+   "topic_score_why": [
+    "+3 a scare or a crash",
+    "+1 a choice the viewer faces (in the summary)",
+    "-2 company results or deals (in the summary)",
+    "+1 asks a question"
+   ],
+   "follows": "Health is a worldwide theme and the founder wants awareness; trending global health topic.",
+   "trend": true
+  },
+  "2026-12-18-sglearning-long": {
+   "id": "wk-2026-12-18-sglearning-long",
+   "title": "Avengers: Doomsday se pehle Marvel ka multiverse kya hai?",
+   "summary": "A plain recap of Marvel's multiverse: Loki, What If, Doctor Strange, Kang, and the move to Doctor Doom with Russo brothers directing. Check the December 18 release date and announced cast; no spoilers or rumours.",
+   "hooks": [
+    "Doomsday dekhne se pehle kaun si 5 baatein jaanna zaroori hai?",
+    "Multiverse ka matlab Marvel mein asal mein kya hai?"
    ],
    "weekly": true,
    "topic_score": 3,
@@ -360,76 +341,25 @@
     "+1 a concrete number",
     "+1 asks a question"
    ],
-   "follows": "The Netflix trailer tops the India chart at 4.5M views; strong film and OTT interest.",
-   "spare": true,
+   "follows": "Avengers: Doomsday trailer has 77.8M views and releases on Dec 18; avoids the covered box-office angle.",
    "trend": true
-  },
-  "2026-12-18-sglearning-long": {
-   "id": "wk-2026-12-18-sglearning-long",
-   "title": "Aral Sea ka samundar kahan gaya?",
-   "summary": "Explains how Soviet irrigation diversion of the Amu Darya and Syr Darya shrank the Aral Sea, harming fishing towns and health. Verify the area lost since 1960 from NASA imagery and UN reports, and recent partial recovery of the North Aral.",
-   "hooks": [
-    "Ek poora samundar 50 saal mein sookh gaya, kaise?",
-    "Nahar ka rukh badla aur shehar bhi mit gaye?"
-   ],
-   "weekly": true,
-   "topic_score": 3,
-   "topic_score_why": [
-    "+1 a choice the viewer faces (in the summary)",
-    "+1 a concrete number",
-    "+1 asks a question"
-   ],
-   "follows": "A world environment story with an untold angle that holds ten minutes.",
-   "trend": true
-  },
-  "2026-12-01-arthvan-long": {
-   "id": "wk-2026-11-29-arthvan-long",
-   "title": "Japan ne Ramayan Bollywood se pehle kaise banayi?",
-   "summary": "Told as people tell it: Japan made Ramayan first. Check the 1993 Japan-India anime Ramayana: The Legend of Prince Rama (Yugo Sako, Ram Mohan), the older Japanese Rama tales in Konjaku Monogatari, and how Rama travelled via Buddhist texts.",
-   "hooks": [
-    "Japan ne Bollywood se pehle Ramayan banayi thi, sach mein?",
-    "Japani Ram aur Sita kaise bane, kisne banaya?"
-   ],
-   "weekly": true,
-   "topic_score": 8,
-   "topic_score_why": [
-    "+4 one of the most-watched names",
-    "+3 a shock question or a mystery",
-    "+1 asks a question"
-   ],
-   "follows": "Japan Ramayana Short has 10M views; Ramayan stays popular, but this one is non-India framed and checkable.",
-   "viral": true,
-   "allowed_sources": [
-    "asi.nic.in",
-    "en.wikipedia.org",
-    "nio.res.in",
-    "britannica.com",
-    "the scripture or text named in the story",
-    "nasa.gov",
-    "who.int",
-    "nih.gov",
-    "nationalgeographic.com",
-    "smithsonianmag.com",
-    "a university or museum page"
-   ],
-   "locked": true
   },
   "2026-12-02-arthvan-short": {
    "id": "wk-2026-12-02-arthvan-short",
-   "title": "Hum dimaag ka sirf 10 percent hi use karte hain, ye kahan se aaya?",
-   "summary": "Belief: dimaag ka 90 percent hissa soya hai. Check: fMRI aur PET scans, stroke se hui kshati, energy use (sharir ki lagbhag 20 percent). Is dawe ki shuruaat ka source (William James ke lekh ki galat vyakhya) bhi jaanchein.",
+   "title": "Vikings ke helmet mein sing the, ye kisne kaha?",
+   "summary": "Horned Viking helmets came from 1876 Wagner opera costumes (Carl Emil Doepler), not from raids. Check the Gjermundbu helmet find (Norway, hornless) and the Bronze Age Veksø horned helmets, which are about 1,000 years older.",
    "hooks": [
-    "Hum dimaag ka sirf das percent use nahi karte.",
-    "Dimaag ka koi hissa band nahi padha hota."
+    "Vikings ke helmet mein sing nahi hote the.",
+    "Vikings ke helmet mein sing kisne jode?"
    ],
    "weekly": true,
-   "topic_score": 5,
+   "topic_score": 2,
    "topic_score_why": [
-    "+3 a widely held belief and its reason",
-    "+1 a concrete number",
+    "-2 no famous name",
+    "+3 a shock question or a mystery",
     "+1 asks a question"
    ],
-   "follows": "Body myth, fits Meanwhile Mayank science myth Short (3.2M views).",
+   "follows": "Flat-denial hook like the Napoleon Short that held viewers; a non-India myth, and the helmet find is easy to check.",
    "viral": true,
    "allowed_sources": [
     "asi.nic.in",
@@ -479,20 +409,20 @@
   },
   "2026-12-04-arthvan-short": {
    "id": "wk-2026-12-04-arthvan-short",
-   "title": "Gajar khane se aankhein tez hoti hain, ye baat kisne phailayi?",
-   "summary": "WWII mein Britain ne radar ka raaz chhupane ke liye gajar ka prachar kiya. Gajar mein beta-carotene vitamin A banata hai, par normal nazar se zyada tez nahi karta. Source: Imperial War Museum aur nutrition research.",
+   "title": "Einstein maths mein fail hue the?",
+   "summary": "Einstein excelled at maths; he mastered calculus by about 15. Check the Swiss Aargau school grade scale (6 became top), his 1895 entrance exam, and his own denial in a 1935 Ripley's cutting.",
    "hooks": [
-    "Gajar se aapki nazar tez nahi hoti.",
-    "Gajar ka kissa ek yuddh ka jhooth tha."
+    "Einstein maths mein kabhi fail nahi hue.",
+    "Einstein ke fail hone ki kahani kahan se aayi?"
    ],
    "weekly": true,
-   "topic_score": 7,
+   "topic_score": -1,
    "topic_score_why": [
-    "+3 a widely held belief and its reason",
-    "+3 a shock question or a mystery",
+    "-2 no famous name",
     "+1 asks a question"
    ],
-   "follows": "Food myth; Khabri News myth-vs-fact food Short drew 1.7M.",
+   "follows": "Famous name with flat-denial hook like Napoleon.",
+   "spare": true,
    "viral": true,
    "allowed_sources": [
     "asi.nic.in",
@@ -543,21 +473,20 @@
   },
   "2026-12-05-arthvan-short": {
    "id": "wk-2026-12-05-arthvan-short",
-   "title": "Vikings ke helmet par sing hote the, ye kahan se aaya?",
-   "summary": "Asli Viking helmets (Gjermundbu) mein sing nahi. 1876 mein Wagner ke opera ke costume se ye chhavi bani. Source: Gjermundbu helmet aur costume designer Carl Emil Doepler.",
+   "title": "Goldfish ki yaaddaasht sirf 3 second ki hoti hai?",
+   "summary": "The 3-second claim has no scientific basis. Check the lab studies in which goldfish learn feeding times and respond to trained cues for months, such as work at Plymouth University and Israeli research on fish memory.",
    "hooks": [
-    "Vikings ke helmet par sing nahi hote the.",
-    "Ye chhavi ek opera se aayi."
+    "Goldfish ki yaaddaasht 3 second ki nahi hoti.",
+    "Goldfish kitne mahine tak yaad rakh sakti hai?"
    ],
    "weekly": true,
    "topic_score": 0,
    "topic_score_why": [
     "-2 no famous name",
-    "+1 a shock question or a mystery (in the summary)",
+    "+1 a concrete number",
     "+1 asks a question"
    ],
-   "follows": "Norse theme; shock-denial hook format.",
-   "spare": true,
+   "follows": "Belief-then-deny hook; short Q&A myth format, in the same family as the viral 'daant mein keeda' Short.",
    "viral": true,
    "allowed_sources": [
     "asi.nic.in",
@@ -575,20 +504,20 @@
   },
   "2026-12-06-arthvan-short": {
    "id": "wk-2026-12-06-arthvan-short",
-   "title": "Kya poornima ki raat log sach mein pagal ho jaate hain?",
-   "summary": "Lunar effect: lunatic shabd Latin Luna se. Hospital admissions, crime aur neend par 30 se zyada adhyayan koi pakka asar nahi dikhate. Chandni se neend thodi kharab ho sakti hai. Sources: meta-analyses.",
+   "title": "Ahilya patthar ban gayi thi, Valmiki ne kya likha?",
+   "summary": "Valmiki Ramayana (Bala Kanda) says Ahilya was cursed to live unseen, fasting, on ashes, and became pure when Rama arrived. The stone version comes from later texts. Check the Bala Kanda verses and the later Puranic retellings.",
    "hooks": [
-    "Poornima se koi pagal nahi hota.",
-    "Lunatic shabd chand se aaya, par sabut nahi aaya."
+    "Valmiki ki Ahilya patthar nahi bani thi.",
+    "Valmiki Ramayan mein Ahilya ke saath asal mein kya hua?"
    ],
    "weekly": true,
-   "topic_score": 7,
+   "topic_score": 6,
    "topic_score_why": [
-    "+3 a widely held belief and its reason",
-    "+3 a shock question or a mystery",
+    "+4 one of the most-watched names",
+    "+1 a shock question or a mystery (in the summary)",
     "+1 asks a question"
    ],
-   "follows": "Sky myth; Kartik Purnima and Dev Deepawali interest.",
+   "follows": "Valmiki-versus-popular-version Shorts are pulling about 1.2M views; told with respect, with text beside tradition.",
    "viral": true,
    "allowed_sources": [
     "asi.nic.in",
@@ -606,20 +535,21 @@
   },
   "2026-12-07-arthvan-short": {
    "id": "wk-2026-12-07-arthvan-short",
-   "title": "Shuturmurg khatre mein sir ret mein kyun chhupata hai?",
-   "summary": "Belief: ostrich ret mein sir daba leta hai. Sach: wo ghosle ke ande palatne ya ghaas khane ke liye sir jhukata hai, aur khatre mein bhaagta ya zameen par let jaata hai. Source: zoologist observations.",
+   "title": "Daant mein keeda lagta hai, ye vishwas kahan se aaya?",
+   "summary": "A Sumerian tablet (about 1800 BCE) blames a tooth worm for toothache. Check the later spread of the idea across Egypt, India and Europe, and how 18th-century dentistry showed that bacteria and sugar cause cavities.",
    "hooks": [
-    "Shuturmurg ret mein sir nahi chhupata.",
-    "Ye kahawat Pliny ke ek lekh se nikli maani jaati hai."
+    "Daant mein koi keeda nahi hota.",
+    "Daant ke keede ka vishwas 4,000 saal purana kyon hai?"
    ],
    "weekly": true,
-   "topic_score": 7,
+   "topic_score": 3,
    "topic_score_why": [
-    "+3 a widely held belief and its reason",
+    "-2 no famous name",
     "+3 a shock question or a mystery",
+    "+1 a concrete number",
     "+1 asks a question"
    ],
-   "follows": "Animal myth; viewers liked pet and animal tales (Alternative World).",
+   "follows": "The tooth-worm Short has 3.4M views; the angle adds ancient sources.",
    "viral": true,
    "allowed_sources": [
     "asi.nic.in",
@@ -637,11 +567,11 @@
   },
   "2026-12-08-arthvan-long": {
    "id": "wk-2026-12-08-arthvan-long",
-   "title": "Stonehenge kisne banaya, Druid ya usse hazaron saal pehle ke log?",
-   "summary": "Dawa: Druids ne banaya. Check: nirman 3000-2000 BCE, Druids Iron Age ke baad aaye. Welsh Preseli se bluestone, Altar Stone Scotland se (2024 study), Durrington Walls ka gaon. Sources: Historic England aur excavation reports.",
+   "title": "Stonehenge kisne banaya, Druids ne ya usse pehle ke log?",
+   "summary": "Check the dating (about 3000-2000 BCE), the Druids who came much later, the Welsh bluestone sourcing from Preseli, the sarsen sources in the Marlborough Downs and the 2020 research on the Altar Stone.",
    "hooks": [
     "Stonehenge Druids ne nahi banaya.",
-    "Sabse bhaari patthar Scotland se laya gaya tha."
+    "Stonehenge ke patthar itni door se kaise aaye?"
    ],
    "weekly": true,
    "topic_score": 2,
@@ -650,7 +580,8 @@
     "+3 a shock question or a mystery",
     "+1 asks a question"
    ],
-   "follows": "Monument myth; Delhi Iron Pillar style fresh contradiction needed.",
+   "follows": "A monument myth from outside India with fresh evidence.",
+   "spare": true,
    "viral": true,
    "allowed_sources": [
     "asi.nic.in",
@@ -668,11 +599,11 @@
   },
   "2026-12-08-arthvan-short": {
    "id": "wk-2026-12-08-arthvan-short",
-   "title": "13 number ashubh kyun maana jaata hai, Friday the 13th ka darr kahan se aaya?",
-   "summary": "Norse Loki ka 13va mehmaan, Last Supper ki kahani, hotels mein 13va floor nahi. Triskaidekaphobia ke aankde aur 1900s ki kitabon se asli shuruaat check karein. Kya wakai 13 tareekh ko haadse zyada hote hain?",
+   "title": "13 number ashubh kyon maana jaata hai?",
+   "summary": "Trace the Norse dinner story of 13 guests, the Last Supper link, Friday the 13th's modern spread, and the 1907 novel 'Friday, the Thirteenth'. Check the sources and the fear's name, triskaidekaphobia.",
    "hooks": [
-    "13 number khud mein ashubh nahi hai.",
-    "Friday the 13th ka darr purana nahi, kaafi naya hai."
+    "13 number asal mein ashubh nahi hai.",
+    "13 ka darr kahan se shuru hua?"
    ],
    "weekly": true,
    "topic_score": 8,
@@ -682,7 +613,7 @@
     "+1 a concrete number",
     "+1 asks a question"
    ],
-   "follows": "Number slot from the founder's list; short and sharp.",
+   "follows": "Number myth fits the founder's brief; flat-denial hook.",
    "viral": true,
    "allowed_sources": [
     "asi.nic.in",
@@ -700,21 +631,21 @@
   },
   "2026-12-09-arthvan-short": {
    "id": "wk-2026-12-09-arthvan-short",
-   "title": "Ram Setu ke patthar sach mein tairte hain, aur setu kaisa bana?",
-   "summary": "Katha: vanar sena ne patthar se setu banaya. Jaanch: Palk Strait ki limestone shoal, pumice ke tairte patthar, NASA image ki bahas, ASI ke sheetal record. Aastha aur geology ko alag-alag labelled karke batayein.",
+   "title": "Bijli ek hi jagah par do baar nahi girti?",
+   "summary": "Lightning strikes the same place repeatedly. Check the Empire State Building (about 20-25 strikes a year), lightning-rod physics and the NOAA records. Trace the proverb's origin.",
    "hooks": [
-    "Ram Setu ke baare mein do alag sachchaiyan hain.",
-    "Pumice patthar paani par tairta hai, ye sach hai."
+    "Bijli ek hi jagah par baar baar girti hai.",
+    "Bijli ek hi jagah par kyon girti hai?"
    ],
    "weekly": true,
-   "topic_score": 10,
+   "topic_score": 2,
    "topic_score_why": [
-    "+4 one of the most-watched names",
+    "-2 no famous name",
     "+3 a shock question or a mystery",
-    "+2 an untold angle",
     "+1 asks a question"
    ],
-   "follows": "Ram Setu Short got 233K views; spaced from the Dec 3 Ramayan video.",
+   "follows": "Sky myth with checkable facts.",
+   "spare": true,
    "viral": true,
    "allowed_sources": [
     "asi.nic.in",
@@ -732,20 +663,20 @@
   },
   "2026-12-10-arthvan-long": {
    "id": "wk-2026-12-10-arthvan-long",
-   "title": "Maya calendar ne 2012 mein duniya khatam hone ki baat kahi thi?",
-   "summary": "Long Count 13 baktun ka 21 Dec 2012 par chakra poora hua. Tortuguero Monument 6 ka paath, Maya ka agla chakra, codices. Kya kisi Maya text mein qayamat hai? Experts aur inscription reading par aadhaarit.",
+   "title": "Eklavya ka angootha, Mahabharat mein asal mein kya likha hai?",
+   "summary": "Check the Adi Parva account of Drona, Eklavya and the thumb. Compare the Nishada background, later folk retellings and modern readings, and show what the Critical Edition says versus tradition.",
    "hooks": [
-    "Maya calendar mein duniya ka ant likha hi nahi tha.",
-    "Tortuguero ka patthar sirf ek chakra ka ant batata hai."
+    "Eklavya ki kahani mein sabse bada sawal kuch aur hai.",
+    "Drona ne Eklavya ka angootha kyon maanga?"
    ],
    "weekly": true,
-   "topic_score": 0,
+   "topic_score": 8,
    "topic_score_why": [
-    "-2 no famous name",
-    "+1 a concrete number",
+    "+4 one of the most-watched names",
+    "+3 a shock question or a mystery",
     "+1 asks a question"
    ],
-   "follows": "Americas slot; calendar and number myth with shock denial.",
+   "follows": "Famous epic name with an untold angle; Mahabharat theme appears only twice this week.",
    "viral": true,
    "allowed_sources": [
     "asi.nic.in",
@@ -763,20 +694,19 @@
   },
   "2026-12-10-arthvan-short": {
    "id": "wk-2026-12-10-arthvan-short",
-   "title": "Dukaan par nimbu mirchi kyun latkate hain?",
-   "summary": "Nazar utarne ki parampara. Mirchi ki teekhi gandh aur nimbu ka khatta ras keeton ko door rakhne ka daawa, ayurved aur lok-parampara. Kya kisi text mein ye hai, aur kya vigyan keede door rakhne ka asar mante hain?",
+   "title": "Palak khane se Popeye jaisi taakat milti hai?",
+   "summary": "The claim of 'spinach has 10x the iron' is linked to a decimal-point error story. Check the actual iron content (about 2.7 mg per 100 g), the Popeye comic's 1929 origin and how the error story itself has been questioned.",
    "hooks": [
-    "Nimbu mirchi se nazar nahi lagti, par ise kayi log maante hain.",
-    "Nimbu mirchi ke peeche ek kudrati taraka bhi hai."
+    "Palak mein Popeye jaisa lohe ka khazana nahi hai.",
+    "Palak mein asal mein kitna iron hota hai?"
    ],
    "weekly": true,
-   "topic_score": 7,
+   "topic_score": -1,
    "topic_score_why": [
-    "+3 a widely held belief and its reason",
-    "+3 a shock question or a mystery",
+    "-2 no famous name",
     "+1 asks a question"
    ],
-   "follows": "Custom slot; Indian custom with respectful evidence.",
+   "follows": "Food myth in the founder's brief; flat denial of a belief viewers hold.",
    "viral": true,
    "allowed_sources": [
     "asi.nic.in",
@@ -794,19 +724,20 @@
   },
   "2026-12-11-arthvan-short": {
    "id": "wk-2026-12-11-arthvan-short",
-   "title": "Fortune cookie China ki nahi hai, to kahan se aayi?",
-   "summary": "Japanese tsujiura senbei aur California ke cafe (1900s) se jodi gayi. Kyoto ke dukano aur San Francisco ke Japanese Tea Garden ke records; China mein ise import mana jaata hai. Source: Yale aur museum research.",
+   "title": "Grahan mein khana kyon nahi khaate, aur vigyan kya kehta hai?",
+   "summary": "Tell the tradition respectfully, with its Samudra Manthan story of Rahu and Ketu. Then check what NASA and ISRO say: eclipses do not make food poisonous. Distinguish the belief from the science and the old reasons of habit and caution.",
    "hooks": [
-    "Fortune cookie Chinese nahi hai.",
-    "Ye mithai China mein nahi, California mein mashhoor hui."
+    "Grahan se khana zeher nahi banta.",
+    "Grahan mein khana na khane ki parampara kahan se aayi?"
    ],
    "weekly": true,
-   "topic_score": -1,
+   "topic_score": 7,
    "topic_score_why": [
-    "-2 no famous name",
+    "+3 a widely held belief and its reason",
+    "+3 a shock question or a mystery",
     "+1 asks a question"
    ],
-   "follows": "Food origin shock denial; fits our best hook format.",
+   "follows": "Sky myth with respectful framing; belief and evidence told side by side.",
    "viral": true,
    "allowed_sources": [
     "asi.nic.in",
@@ -824,20 +755,21 @@
   },
   "2026-12-12-arthvan-long": {
    "id": "wk-2026-12-12-arthvan-long",
-   "title": "Taj Mahal banane wale kaarigaron ke haath sach mein kate the?",
-   "summary": "Lok-kahani: Shah Jahan ne haath katwaye. Check: Mughal records, Lahori, Tavernier aur Manucci ke bayan, kaarigaron ke naam aur mazdoori ke record, 20,000 kaarigar. Kahani kab aur kisne phailayi, source se milayein.",
+   "title": "Ramayan Thailand aur Indonesia mein alag kyon hai?",
+   "summary": "Compare the Thai Ramakien, Indonesian Kakawin and Javanese stories with Valmiki's version. Check Ayutthaya's naming, the Prambanan reliefs, and how the same epic changed as it travelled across Asia.",
    "hooks": [
-    "Taj Mahal ke kaarigaron ke haath katne ka koi Mughal record nahi.",
-    "Ye kahani Taj ke saath baad mein judi."
+    "Thailand ke raja khud ko Ram kehte hain.",
+    "Thailand aur Indonesia ki Ramayan Valmiki se kitni alag hai?"
    ],
    "weekly": true,
-   "topic_score": 7,
+   "topic_score": 10,
    "topic_score_why": [
-    "+3 a widely held belief and its reason",
+    "+4 one of the most-watched names",
     "+3 a shock question or a mystery",
+    "+2 an untold angle",
     "+1 asks a question"
    ],
-   "follows": "Untold human angle on a saturated monument, as the tools advise.",
+   "follows": "The Japan-Ramayana Short has 10M views; this widens it to Asia with an untold angle.",
    "viral": true,
    "allowed_sources": [
     "asi.nic.in",
@@ -855,20 +787,50 @@
   },
   "2026-12-12-arthvan-short": {
    "id": "wk-2026-12-12-arthvan-short",
-   "title": "Lemming sameeh khudkushi karte hain, ye jhooth kisne banaya?",
-   "summary": "1958 ki Disney documentary White Wilderness ne scene banaya: lemmings ko Alberta mein cliff se dhakela gaya. Asli lemming migrate karte hain aur aabadi ghatne par bikharte hain. Source: CBC investigation.",
+   "title": "Shuturmurg khatre mein sir ret mein chhupata hai?",
+   "summary": "No documented ostrich buries its head. Check the Pliny the Elder origin, the ostrich's habit of turning eggs in a shallow nest, and what zoologists observe when it lowers its head to the ground.",
    "hooks": [
-    "Lemming khudkushi nahi karte.",
-    "Ye scene ek film ke liye banaya gaya tha."
+    "Shuturmurg ret mein sir nahi chhupata.",
+    "Shuturmurg ret mein sir kyon jhukata hai?"
    ],
    "weekly": true,
-   "topic_score": 7,
+   "topic_score": 2,
    "topic_score_why": [
-    "+3 a widely held belief and its reason",
+    "-2 no famous name",
     "+3 a shock question or a mystery",
     "+1 asks a question"
    ],
-   "follows": "Animal slot; spaced from Dec 7 animal Short by a few days.",
+   "follows": "Animal myth in the brief; different subject from the other slots that day.",
+   "viral": true,
+   "allowed_sources": [
+    "asi.nic.in",
+    "en.wikipedia.org",
+    "nio.res.in",
+    "britannica.com",
+    "the scripture or text named in the story",
+    "nasa.gov",
+    "who.int",
+    "nih.gov",
+    "nationalgeographic.com",
+    "smithsonianmag.com",
+    "a university or museum page"
+   ]
+  },
+  "2026-12-13-arthvan-short": {
+   "id": "wk-2026-12-13-arthvan-short",
+   "title": "Salem mein dayanon ko jalaya gaya tha?",
+   "summary": "Salem witch trials (1692): 19 were hanged, one pressed to death, none burned. Check the court records, the ergot theory, and why the burning image came from European trials and later retellings.",
+   "hooks": [
+    "Salem mein kisi ko jalaya nahi gaya tha.",
+    "Salem ke trials mein asal mein kya hua tha?"
+   ],
+   "weekly": true,
+   "topic_score": -1,
+   "topic_score_why": [
+    "-2 no famous name",
+    "+1 asks a question"
+   ],
+   "follows": "Flat-denial hook; the dark-story theme pulls, and the facts are on documented court records.",
    "viral": true,
    "allowed_sources": [
     "asi.nic.in",
@@ -886,21 +848,20 @@
   },
   "2026-12-15-arthvan-long": {
    "id": "wk-2026-12-15-arthvan-long",
-   "title": "Tutankhamun ka shraap sach mein tha, ya akhbaaron ki kahani?",
-   "summary": "1922 mein Carter ne maqbara khola; 1923 mein Carnarvon ki mrityu. Papyrus mein koi shraap nahi, Marie Corelli ka patra, Carter ki team ka lamba jeevan, mold aur bimari ke siddhant. Egyptology records se milayein.",
+   "title": "Tutankhamun ka shraap sach mein tha?",
+   "summary": "Check the 1923 deaths linked to Lord Carnarvon's mosquito bite and infection, the newspaper hype, Arthur Conan Doyle's remarks, and studies showing Carter's team lived long. Treat the Egyptian funerary texts with respect.",
    "hooks": [
-    "Tutankhamun ke maqbare par koi shraap nahi likha tha.",
-    "Carter 1939 tak jeevit rahe."
+    "Tutankhamun ka koi shraap nahi likha mila.",
+    "Tutankhamun ki kabr kholne walon ke saath asal mein kya hua?"
    ],
    "weekly": true,
-   "topic_score": 8,
+   "topic_score": 7,
    "topic_score_why": [
     "+3 a widely held belief and its reason",
     "+3 a shock question or a mystery",
-    "+1 a concrete number",
     "+1 asks a question"
    ],
-   "follows": "Famous name plus shock question; Annabelle haunted story pulled 14M.",
+   "follows": "Famous name with a scare hook like the Annabelle video (14M views); evidence laid beside the legend.",
    "viral": true,
    "allowed_sources": [
     "asi.nic.in",
@@ -918,21 +879,20 @@
   },
   "2026-12-17-arthvan-long": {
    "id": "wk-2026-12-17-arthvan-long",
-   "title": "Kamikaze, kya sach mein dewtaon ki hawa ne Japan ko bachaya?",
-   "summary": "1274 aur 1281 ke Mongol hamle, typhoon ki parampara. Takashima ke samudri khudai ke jahaz, Japanese scrolls (Moko Shurai Ekotoba) aur Mongol records. Aastha, itihas aur ship archaeology ko alag-alag dikhayein.",
+   "title": "Kohinoor ko shraapit kyon kaha jaata hai?",
+   "summary": "Trace the diamond from Golconda via Mughal, Persian, Afghan and Sikh owners to Queen Victoria in 1849. Check the 'male owners cursed' note in the 1850 Hindu text-based claim and what records say about the owners.",
    "hooks": [
-    "Mongol bede tufan se pehle bhi kamzor pad chuke the.",
-    "Kamikaze shabd ka matlab ek kudrati hawa tha, sena nahi."
+    "Kohinoor ka shraap koi purana lekh nahi hai.",
+    "Kohinoor ko shraap kisne kaha aur kab?"
    ],
    "weekly": true,
-   "topic_score": 7,
+   "topic_score": 2,
    "topic_score_why": [
-    "+2 a famous name",
+    "-2 no famous name",
     "+3 a shock question or a mystery",
-    "+1 an untold angle (in the summary)",
     "+1 asks a question"
    ],
-   "follows": "Japan outside India; strong visuals; Japan topic popular with Hindi viewers.",
+   "follows": "Famous name with a shock angle; an untold origin of the curse story.",
    "viral": true,
    "allowed_sources": [
     "asi.nic.in",
@@ -950,21 +910,21 @@
   },
   "2026-12-19-arthvan-long": {
    "id": "wk-2026-12-19-arthvan-long",
-   "title": "Gita yuddh ke beech sunayi gayi thi, ya baad mein judi?",
-   "summary": "Gita Jayanti 20 Dec. Katha: Kurukshetra mein Krishna ne Arjun ko upadesh diya. Paath: Bhishma Parva ke 18 adhyay, Sanjay ka vivaran, critical edition (BORI) ki bahas, ek hi shlok ka sthaan. Shraddha ke saath tathya.",
+   "title": "Gita sach mein yuddh ke maidan mein kahi gayi thi?",
+   "summary": "Told ahead of Gita Jayanti. Check the Bhishma Parva placement, the 700 verses, the time question around a battlefield conversation, and what scholars and traditional commentators (Shankara, Ramanuja) say about it. Respectful, text beside tradition.",
    "hooks": [
-    "Gita Mahabharat ke Bhishma Parva ka hi hissa hai.",
-    "Gita mein 700 shlok hain, par kitna samay laga, ye text nahi batata."
+    "Gita ek hi sawal se shuru hoti hai.",
+    "Gita ka sanvad yuddh ke maidan mein hi kyon hua?"
    ],
    "weekly": true,
-   "topic_score": 9,
+   "topic_score": 10,
    "topic_score_why": [
-    "+4 one of the most-watched names",
+    "+3 a widely held belief and its reason",
+    "+3 a shock question or a mystery",
     "+3 timely: Gita Jayanti",
-    "+1 a concrete number",
     "+1 asks a question"
    ],
-   "follows": "Gita Jayanti on 2026-12-20; fits the festival truly.",
+   "follows": "Gita Jayanti on 2026-12-20 truly fits; published the day before.",
    "viral": true,
    "allowed_sources": [
     "asi.nic.in",
@@ -979,30 +939,82 @@
     "smithsonianmag.com",
     "a university or museum page"
    ]
+  },
+  "2026-12-02-sglearning-long": {
+   "id": "wk-2026-12-02-sglearning-long",
+   "title": "Esports ka paisa kahan se aata hai? Prize pool, sponsor aur khiladi ki kamai",
+   "summary": "Where the money in esports comes from, with the PMGC and Free Fire world finals as the examples: how a prize pool is built (publisher funding, sponsors, ticket and viewer revenue), how a prize is split between team, players and organisers, what a pro player earns beyond the prize, and what happens to the teams that do not win. Check: the reported prize pools of PMGC 2026 and FFWS Global Finals, and how Indian tournaments pay tax on winnings. Explanation only; no advice to invest or play for money.",
+   "hooks": [
+    "Prize pool kaun deta hai, aur kyun?",
+    "Jeetne wale ko kitna milta hai, haarne wale ko kitna?",
+    "Khiladi ki asli kamai kahan se aati hai?"
+   ],
+   "weekly": true,
+   "topic_score": 0,
+   "topic_score_why": [
+    "+1 touches the viewer's own money (in the summary)",
+    "-2 company results or deals (in the summary)",
+    "+1 asks a question"
+   ],
+   "follows": "PMGC 2026 (5.1M views) and FFWS Global Finals (2.9M) are both on the India chart this week.",
+   "trend": true,
+   "locked": true
+  },
+  "2026-12-01-arthvan-long": {
+   "id": "wk-2026-11-29-arthvan-long",
+   "title": "Japan ne Ramayan Bollywood se pehle kaise banayi?",
+   "summary": "Told as people tell it: Japan made Ramayan first. Check the 1993 Japan-India anime Ramayana: The Legend of Prince Rama (Yugo Sako, Ram Mohan), the older Japanese Rama tales in Konjaku Monogatari, and how Rama travelled via Buddhist texts.",
+   "hooks": [
+    "Japan ne Bollywood se pehle Ramayan banayi thi, sach mein?",
+    "Japani Ram aur Sita kaise bane, kisne banaya?"
+   ],
+   "weekly": true,
+   "topic_score": 8,
+   "topic_score_why": [
+    "+4 one of the most-watched names",
+    "+3 a shock question or a mystery",
+    "+1 asks a question"
+   ],
+   "follows": "Japan Ramayana Short has 10M views; Ramayan stays popular, but this one is non-India framed and checkable.",
+   "viral": true,
+   "allowed_sources": [
+    "asi.nic.in",
+    "en.wikipedia.org",
+    "nio.res.in",
+    "britannica.com",
+    "the scripture or text named in the story",
+    "nasa.gov",
+    "who.int",
+    "nih.gov",
+    "nationalgeographic.com",
+    "smithsonianmag.com",
+    "a university or museum page"
+   ],
+   "locked": true
   }
  },
  "notes": [
-  "2026-12-06-sglearning-short: proposal 'Australia ne emu se jung kyun haari?' dropped (politics)",
-  "2026-12-07-sglearning-short: proposal 'Digital arrest scam mein log paisa kaise de dete h' dropped (repeat)",
-  "2026-12-11-sglearning-long: proposal 'No-Cost EMI sach mein free hota hai?' dropped (repeat)",
-  "2026-12-16-sglearning-long: proposal 'Health insurance claim 40% kyun kat jata hai?' dropped (repeat)",
-  "2026-12-05-arthvan-short: proposal 'Puri ke Jagannath mandir ke upar se panchhi kyun n' dropped (repeat)",
-  "29 Nov 2026: the founder's approved long-video topics are locked; the morning search replaced them at 05:33 UTC and they are restored"
+  "2026-12-03-sglearning-short: proposal 'Sansad mein baby ke saath aana kab se allowed hua?' dropped (politics)",
+  "2026-12-11-sglearning-short: proposal 'No-Cost EMI sach mein free hoti hai?' dropped (repeat)",
+  "2026-12-12-sglearning-short: proposal 'Gaane 3 minute ke hi kyun hote hain?' dropped (repeat)",
+  "2026-12-04-arthvan-short: proposal 'Konark ke Surya Mandir mein chumbak se murti hawa ' dropped (repeat)",
+  "2026-12-08-arthvan-long: proposal 'Atlantis sach mein tha, ya Plato ki kahani?' dropped (repeat)",
+  "2026-12-09-arthvan-short: proposal 'Puri ke Jagannath mandir ka jhanda hawa ke ulta ky' dropped (repeat)"
  ],
  "signals": {
   "sglearning": [
-   "73,326,218 Avengers: Doomsday | Final Trailer | In Theaters December 18",
-   "9,638,780 MY FIRST MISSION WITH LUCIA | GTA 6 GAMEPLAY #5",
-   "6,303,918 Alias Rukmini Trailer | Nani Presents Nithiin | Aafiya Sayed | Unanimo",
-   "5,833,943 Full Set (Official Music Video) | Dhanda Nyoliwala × Xvir Grewal",
-   "5,670,817 Decode : सोने की गिरावट पर सबसे बड़ा विश्लेषण | Sudhir Chaudhary | Why"
+   "77,761,978 Avengers: Doomsday | Final Trailer | In Theaters December 18",
+   "8,088,680 Full Set (Official Music Video) | Dhanda Nyoliwala × Xvir Grewal",
+   "7,575,099 50,000 Player Minecraft War: Nether VS Overworld",
+   "7,269,444 SUPERCAR RACING IN VICE CITY! | GTA 6 GAMEPLAY #6",
+   "7,229,448 Alias Rukmini Trailer | Nani Presents Nithiin | Aafiya Sayed | Unanimo"
   ],
   "arthvan": [
-   "16,596,848 इस दुनिया में होमवर्क की ड्राइंग आधी रात को सच बन जाती थी! 😱 लेकिन एक ",
-   "13,961,627 World’s Most HAUNTED Doll | Real Story of Annabelle | Dhruv Rathee",
-   "10,263,941 Japan Made Ramayana Before Bollywood! 😳",
-   "6,716,238 1920 की सर्दी में लोग रजाई के बिना कैसे सोते थे? 100 साल पहले की सर्दी",
-   "5,113,383 दुनिया में पालतू जानवर खरीदने नहीं, चुराने पड़ते थे! 🥚😱 लेकिन इस बार अ"
+   "16,670,518 इस दुनिया में होमवर्क की ड्राइंग आधी रात को सच बन जाती थी! 😱 लेकिन एक ",
+   "14,232,827 World’s Most HAUNTED Doll | Real Story of Annabelle | Dhruv Rathee",
+   "10,423,586 Japan Made Ramayana Before Bollywood! 😳",
+   "9,293,640 Ravana's 3 Final Lessons to Lakshman Before Death! | Ramayana Story",
+   "7,584,475 1920 की सर्दी में लोग रजाई के बिना कैसे सोते थे? 100 साल पहले की सर्दी"
   ]
  },
  "viral": {
@@ -1010,84 +1022,84 @@
    {
     "id": "Wb8Tq_HD4E8",
     "title": "Avengers: Doomsday | Final Trailer | In Theaters December 18",
-    "views": 73326218
-   },
-   {
-    "id": "TlQNohBQBnU",
-    "title": "MY FIRST MISSION WITH LUCIA | GTA 6 GAMEPLAY #5",
-    "views": 9638780
-   },
-   {
-    "id": "cRLn0QiWoxY",
-    "title": "Alias Rukmini Trailer | Nani Presents Nithiin | Aafiya Sayed | Unanimous Productions | December 4",
-    "views": 6303918
+    "views": 77761978
    },
    {
     "id": "DW9F2jELRd8",
     "title": "Full Set (Official Music Video) | Dhanda Nyoliwala × Xvir Grewal",
-    "views": 5833943
+    "views": 8088680
+   },
+   {
+    "id": "-YEo4K3UcRk",
+    "title": "50,000 Player Minecraft War: Nether VS Overworld",
+    "views": 7575099
+   },
+   {
+    "id": "vmUzrN1S4aY",
+    "title": "SUPERCAR RACING IN VICE CITY! | GTA 6 GAMEPLAY #6",
+    "views": 7269444
+   },
+   {
+    "id": "cRLn0QiWoxY",
+    "title": "Alias Rukmini Trailer | Nani Presents Nithiin | Aafiya Sayed | Unanimous Productions | December 4",
+    "views": 7229448
    },
    {
     "id": "Hlk24KkU8TQ",
     "title": "Decode : सोने की गिरावट पर सबसे बड़ा विश्लेषण | Sudhir Chaudhary | Why Gold Silver Crashing? | Rate",
-    "views": 5670817
-   },
-   {
-    "id": "HRab8doJNDQ",
-    "title": "PMGC 2026 | The Gauntlet Day 2 - WATCHPARTY WITH SNAX",
-    "views": 5287740
-   },
-   {
-    "id": "j9zK2cWrDKE",
-    "title": "Anuel AA ft Cosculluela, Chris Jedi | LOS DIABLOS ( Visualizer ) | R.H.L.M 2",
-    "views": 5279014
+    "views": 5698792
    },
    {
     "id": "bMgpJQryce8",
     "title": "Decode: इतनी तेजी से क्यों गिर रहे सोने के दाम? | Sudhir Chaudhary | Gold Silver Price Crash Today",
-    "views": 5211570
+    "views": 5234158
+   },
+   {
+    "id": "44kZ3o6oKHo",
+    "title": "FLYING A PLANE IS NOT THAT EASY!",
+    "views": 5082639
    }
   ],
   "arthvan": [
    {
     "id": "lqjBjFLGGJ0",
     "title": "इस दुनिया में होमवर्क की ड्राइंग आधी रात को सच बन जाती थी! 😱 लेकिन एक लड़के की गलती ने पूरे शहर को",
-    "views": 16596848
+    "views": 16670518
    },
    {
     "id": "X7utxgBSWS4",
     "title": "World’s Most HAUNTED Doll | Real Story of Annabelle | Dhruv Rathee",
-    "views": 13961627
+    "views": 14232827
    },
    {
     "id": "Vom8cEs3v78",
     "title": "Japan Made Ramayana Before Bollywood! 😳",
-    "views": 10263941
+    "views": 10423586
+   },
+   {
+    "id": "hXOEcGAR1Kg",
+    "title": "Ravana's 3 Final Lessons to Lakshman Before Death! | Ramayana Story",
+    "views": 9293640
    },
    {
     "id": "t7PObl9PSg8",
     "title": "1920 की सर्दी में लोग रजाई के बिना कैसे सोते थे? 100 साल पहले की सर्दी |",
-    "views": 6716238
+    "views": 7584475
    },
    {
     "id": "B3OnnVC7on0",
     "title": "दुनिया में पालतू जानवर खरीदने नहीं, चुराने पड़ते थे! 🥚😱 लेकिन इस बार अंडे से निकला एक भयानक रहस्य! 👀",
-    "views": 5113383
+    "views": 5120414
    },
    {
     "id": "lYaRjQvLPHI",
     "title": "Daant Mein Keeda Sach Mein Hota Hai?  #shorts #myth  #facts #ytshorts #science #viral",
-    "views": 3254055
+    "views": 3388978
    },
    {
     "id": "hGkd5_apCaQ",
     "title": "Untold Story of Dara Singh as Hanuman in Ramayan! 🚩#hanumanji #darasingh #ramayan #lokixyz",
-    "views": 2825800
-   },
-   {
-    "id": "5JnijHGFd6g",
-    "title": "सूरज🌞 ने जला दिए थे जिसके दोनों पंख!🪽 जटायु 🦅के बड़े भाई 'संपाती' का वो सच जो कोई नहीं जानता😱#facts|",
-    "views": 2774909
+    "views": 2879132
    }
   ]
  }
