@@ -24,6 +24,7 @@ EMAIL = re.compile(r"[\w.+-]+@[\w-]+\.[\w.]+")
 
 
 HOOK_WORDS_MAX_EN = 16           # English needs more small words for the same question (founder's English sample, 16 Nov 2026)
+HOOK_WORDS_PLAYBOOK = 24         # the opening one or two sentences as spoken (playbook, 30 Nov 2026)
 HOOK_WORDS_MAX = 12              # the first spoken line decides whether people stay (founder, 25 Oct 2026); Hinglish needs ke/ka/hai
 SLOW_OPENING = re.compile(r"^\W*(subah|raat|shaam|dopahar|aaj|kal|ek din|ek baar|budhvaar|somvaar|mangalvaar|guruvaar|shukravaar|shanivaar|"
                           r"ravivaar|january|february|march|april|may|june|july|august|september|october|november|december|"
@@ -40,12 +41,14 @@ def check_hook(piece: Piece) -> list:
         return ["hook: missing"]
     words = len(re.findall(r"\d[\d,.]*|[^\W\d_]+", hook))           # "5,000" is one word
     from . import lang
-    most = HOOK_WORDS_MAX_EN if lang.english(piece) else HOOK_WORDS_MAX
+    from .config import playbook
+    new = playbook(piece.id)          # 7 of 14 viral myth Shorts and all 4 longs open on a time, a place or a person: no longer turned down
+    most = HOOK_WORDS_PLAYBOOK if new else HOOK_WORDS_MAX_EN if lang.english(piece) else HOOK_WORDS_MAX
     if words > most:
         out.append(f"hook: {words} words, at most {most}")
-    if SLOW_OPENING.search(hook):
+    if not new and SLOW_OPENING.search(hook):
         out.append("hook: opens by setting a scene (a time, a day or a character); open on the claim or the question")
-    if not ("?" in hook or re.search(r"\d", hook) or re.search(r"\s[A-Z]", hook)):
+    if not new and not ("?" in hook or re.search(r"\d", hook) or re.search(r"\s[A-Z]", hook)):
         out.append("hook: needs a question, a number or a name")
     if first and re.findall(r"\w+", first.lower())[:4] != re.findall(r"\w+", hook.lower())[:4]:
         out.append("hook: the first spoken line must start with the hook")
@@ -72,12 +75,17 @@ def check_send(piece: Piece) -> list:
     last = str((scenes[-1] if scenes else {}).get("vo") or "")
     out = []
     from . import lang
+    from .config import playbook
     send = SEND_EN if lang.english(piece) else SEND
     if not send.search(line):
         out.append("send: the Short must end with who to send it to ('Send this to your ..., who ...')" if lang.english(piece)
                    else "send: the Short must end with who to send it to ('... ko bhejo, jo ...')")
     elif len(re.findall(r"\w+", line)) > SEND_WORDS_MAX:
         out.append(f"send: the send line is longer than {SEND_WORDS_MAX} words")
+    elif playbook(piece.id):          # 0 of 28 viral Shorts speak a send line; ours all did. It stays on the end card
+        if send.search(last):
+            out.append("send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in "
+                       "`end_question` only, it is shown on the end card and not spoken")
     elif not send.search(last):
         out.append("send: the last spoken scene must say the send line")
     return out
@@ -217,6 +225,9 @@ FACT_SCENES_SHARE = 0.5     # share of the scenes that must state a fact from th
 FACT_FIGURES_LONG, FACT_SCENES_SHARE_LONG = 12, 0.4    # a long (28 Nov 2026: today's gold long had 9 figures and 11 cited scenes of 66)
 
 
+PLAYBOOK_FIGURES, PLAYBOOK_FIGURES_LONG, PLAYBOOK_SCENES_SHARE = 2, 8, 0.3
+
+
 def fact_hits(piece: Piece) -> list:
     """A Learning with SG Short must carry the story's hard facts (founder, 28 Nov 2026, on the 2,000 note Short: 'where were the facts, worst
     script we uploaded ever'): its fact sheet held the 3.56 lakh crore in circulation, 97.26% returned and the 2016/2017 dates, and the script
@@ -228,6 +239,9 @@ def fact_hits(piece: Piece) -> list:
     cited = sum(1 for sc in scenes if sc.get("facts_used"))
     out = []
     need, share = (FACT_FIGURES_MIN, FACT_SCENES_SHARE) if piece.kind == "short" else (FACT_FIGURES_LONG, FACT_SCENES_SHARE_LONG)
+    from .config import playbook
+    if playbook(piece.id):            # the quotas turned scripts into lists of figures; the audit against the fact sheet still guards every claim
+        need, share = (PLAYBOOK_FIGURES, PLAYBOOK_SCENES_SHARE) if piece.kind == "short" else (PLAYBOOK_FIGURES_LONG, PLAYBOOK_SCENES_SHARE)
     if len(figures) < need:
         out.append(f"facts: only {len(figures)} different numbers or years spoken, need at least {need}; put the strongest figures and dates of the "
                    f"fact sheet in the hook and the middle lines, in digits")
@@ -284,12 +298,18 @@ def check_script(piece: Piece, banned: dict, prior_scripts: list) -> list:
             if sc.get("label") not in MYTH_LABELS and sc.get("facts_used"):      # a scene that states a fact must say what kind of evidence it is
                 reasons.append(f"label: scene {i} has no evidence label")
     from . import lang
+    from .config import playbook, PLAYBOOK_WORDS, STORY_WORDS, STORY_WORDS_BY_CHANNEL
     trend = bool((piece.topic or {}).get("trend"))                      # 24 Nov 2026: a viral subject is not a money video, so no investment disclaimer
     if piece.channel == "sglearning" and piece.kind == "short" and not trend and lang.disclaimer(piece).lower() not in text.lower():
         reasons.append("disclaimer: finance script must speak the disclaimer line")
+    elif piece.channel == "sglearning" and piece.kind == "short" and not trend and playbook(piece.id) and len(scenes) > 4 and \
+            lang.disclaimer(piece).lower() in " ".join(sc.get("vo", "") for sc in scenes[-2:]).lower():
+        reasons.append("disclaimer: say it once in the middle, at the end of the scene that names the risk, never in the last two scenes")
     words = len(re.findall(r"[\wऀ-ॿ]+", " ".join(sc.get("vo", "") for sc in scenes)))
     if piece.kind == "short":
         lo, hi = story_words(piece.channel, piece.topic) if is_story(piece.channel, piece.kind) else SHORT_WORDS
+        if playbook(piece.id) and is_story(piece.channel, piece.kind) and (lo, hi) in (STORY_WORDS, STORY_WORDS_BY_CHANNEL.get(piece.channel)):
+            lo, hi = PLAYBOOK_WORDS.get(piece.channel, (lo, hi))      # the ordinary Short only: a news item, an extra Reel and the Top 10 keep their own lengths
     else:
         target = int(piece.topic.get("target_minutes") or 15) * LONG_WORDS_PER_MIN
         lo, hi = int(target * 0.8), int(target * 1.2)

@@ -78,6 +78,7 @@ def cuts_on(piece, root: Path = None) -> bool:
 
 
 PICTURE_S = 1.5
+PILL_DELAY_FIRST_S = 3.0            # the first scene's pill waits: nothing but the picture and the captions in the first 3 seconds (playbook, 30 Nov 2026)
 
 
 def picture_first(piece, root: Path = None):
@@ -88,6 +89,8 @@ def picture_first(piece, root: Path = None):
     channel gets both and each day has one of each."""
     t = _config(root).get("picture_first") or {}
     day = str(piece.id)[:10]
+    if piece.kind == "short" and t.get("always_from") and day >= str(t["always_from"]):
+        return True                                               # playbook, 30 Nov 2026: 0 of 28 viral Shorts open on a presenter; every Short opens on the story's picture
     if piece.kind != "short" or not t.get("from") or not t["from"] <= day <= t.get("to", "9999-12-31"):
         return None
     from datetime import date
@@ -165,7 +168,10 @@ def frame_overlays(piece, i: int, dur: float, size: tuple, pills: dict, top: int
         out.append((pills["tag"], side, top, 0.0, dur))
     if i in pills:
         slide = f"'min({side},-{size[0]}+({size[0]}+{side})*(t-0.15)/{POP_S})'"
-        out.append((pills[i], slide, pill_y if pill_y is not None else top + logo_px + 18, 0.15, dur))
+        start = PILL_DELAY_FIRST_S if i == 0 and dur > PILL_DELAY_FIRST_S + 1.5 else 0.15
+        if start != 0.15:
+            slide = slide.replace("(t-0.15)", f"(t-{start})")
+        out.append((pills[i], slide, pill_y if pill_y is not None else top + logo_px + 18, start, dur))
     return out
 
 

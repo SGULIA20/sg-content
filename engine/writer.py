@@ -224,6 +224,10 @@ def claude_params(piece, sheet, library, hashtags, formula=None) -> dict:
         system += opening.addendum(piece.channel, kind=piece.kind)
     if (piece.topic or {}).get("trend"):                      # founder, 24 Nov 2026: any viral subject on Learning with SG Shorts
         system += (CONTENT_DIR / "prompts" / f"trend-{piece.channel}.txt").read_text()
+    playbook = CONTENT_DIR / "prompts" / f"playbook-{piece.channel}.txt"      # 30 Nov 2026: the last word on how a video is told
+    from .config import playbook as in_playbook
+    if playbook.exists() and in_playbook(piece.id) and not ((piece.topic or {}).get("news") or (piece.topic or {}).get("extra")) and piece.kind in ("short", "long"):
+        system += playbook.read_text()
     return {"model": model_for(piece), "max_tokens": MAX_TOKENS,
             "output_config": {"effort": "high", "format": {"type": "json_schema", "schema": schema.api_schema(schema.PIECE_SCHEMA)}},
             "system": [{"type": "text", "text": system, "cache_control": {"type": "ephemeral"}}],
