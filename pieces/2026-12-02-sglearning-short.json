@@ -280,12 +280,13 @@
   "try 1: length: 136 words, allowed 85-125",
   "review: redrawing 3 picture(s) before upload",
   "reset 30 Nov 2026: to be written again by the playbook (founder: 'yes, all ... just do best and best')",
-  "review: redrawing 3 picture(s) before upload"
+  "review: redrawing 3 picture(s) before upload",
+  "audit 30 Nov 2026: the claim that 39 of 43 player names were fake accounts rested on one unverifiable source about a real creator; the last two lines, captions and thumbnail now say only what the sheet reports (a scripted story on a staged server); lines 10-11 re-voiced"
  ],
  "script": {
   "captions": {
    "instagram": {
-    "caption": "Minecraft mein 50,000 players ek hi jung mein? Ek computer yeh kabhi nahi sambhaal sakta.\nBade server duniya ko tukdon mein baantte hain, har tukde ka apna dimaag.\nAur Parrot ki fauj ke 43 mein se 39 naam reportedly maujood hi nahi the.\nAapke ghar ka Minecraft khiladi yeh jaanta tha?\nUs dost ko bhejo jo Minecraft ki har badi jung sach maanta hai.",
+    "caption": "Minecraft mein 50,000 players ek hi jung mein? Ek computer yeh kabhi nahi sambhaal sakta.\nBade server duniya ko tukdon mein baantte hain, har tukde ka apna dimaag.\nAur Parrot ki viral jung reportedly pehle se likhi kahani hai, ek taiyaar kiye server par.\nAapke ghar ka Minecraft khiladi yeh jaanta tha?\nUs dost ko bhejo jo Minecraft ki har badi jung sach maanta hai.",
     "hashtags": [
      "#LearningWithSG",
      "#SeedhiBaat",
@@ -295,11 +296,11 @@
     ]
    },
    "threads": {
-    "text": "Minecraft mein 50,000 players ek saath? Ek computer yeh nahi sambhaal sakta. Bade server duniya ko kai computers mein baant dete hain, aur Parrot ki fauj ke 43 mein se 39 naam reportedly the hi nahi. Aapke ghar ka Minecraft khiladi yeh jaanta tha? #PaiseKiKhabar #MoneyTipsHindi"
+    "text": "Minecraft mein 50,000 players ek saath? Ek computer yeh nahi sambhaal sakta. Bade server duniya ko kai computers mein baant dete hain, aur Parrot ki viral jung reportedly pehle se likhi kahani hai. Aapke ghar ka Minecraft khiladi yeh jaanta tha? #PaiseKiKhabar #MoneyTipsHindi"
    },
    "youtube": {
     "chapters": [],
-    "description": "Minecraft mein 50,000 players ek hi jung mein, ek computer yeh sab kaise sambhaale? Asal mein bade Minecraft server apni duniya ko kai computers aur ilaakon mein baant dete hain. Aur Parrot ki viral jung ki fauj ke bare mein reportedly ek chaunkane wali baat saamne aayi. Us dost ko bhejo jo Minecraft ki har badi jung sach maanta hai.",
+    "description": "Minecraft mein 50,000 players ek hi jung mein, ek computer yeh sab kaise sambhaale? Asal mein bade Minecraft server apni duniya ko kai computers aur ilaakon mein baant dete hain. Aur Parrot ki viral jung reportedly pehle se likhi kahani hai, ek taiyaar kiye server par. Us dost ko bhejo jo Minecraft ki har badi jung sach maanta hai.",
     "tags": [
      "minecraft",
      "minecraft server",
@@ -449,20 +450,20 @@
    },
    {
     "facts_used": [
-     12
+     0
     ],
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic extreme close-up of an Indian hand holding a red pen, striking through line after line on a long printed list on a wooden table, only a few lines left untouched, bright desk lamp light, writing kept unreadable",
+     "prompt": "Photorealistic close-up of an Indian film director's hands holding a clapperboard in front of a small stage set of a miniature castle, crew members seen from behind adjusting lights, bright warm studio light, high contrast, no readable text",
      "type": "art"
     },
-    "vo": "Ek jaanch mein, screen par dikhe 43 naam Minecraft ki company Mojang ke record se milaaye gaye. Unmein se 39 accounts maujood hi nahi the."
+    "vo": "Yaani jo jung aap dekh rahe hain, woh ek film ki tarah bani hai: kahani pehle likhi gayi, server pehle taiyaar hua, aur ladaai usi ke hisaab se chali."
    },
    {
     "facts_used": [
      0,
-     12
+     5
     ],
     "label": "reported",
     "visual": {
@@ -470,7 +471,7 @@
      "prompt": "Photorealistic warm evening scene in an Indian living room, a teenage boy seen from behind holding a game controller on the sofa while his father sits beside him mid-conversation with a cup of chai, soft lamp light, no screen visible, no text",
      "type": "art"
     },
-    "vo": "Toh yeh fauj ek super computer ne nahi, reportedly script aur nakli accounts ne khadi ki. Aapke ghar ka Minecraft khiladi yeh jaanta tha?"
+    "vo": "Toh 50,000 ki fauj kisi ek super computer ka kamaal nahi, kahani sunane ka tareeka hai, aur asli bade server duniya ko kamron mein baantkar chalte hain. Aapke ghar ka Minecraft khiladi yeh jaanta tha?"
    }
   ],
   "thumbnail": {
@@ -478,40 +479,27 @@
    "name_hi": "माइनक्राफ्ट",
    "pack": {
     "chips": [
-     "50,000 PLAYERS",
-     "1 COMPUTER?"
+     "1 COMPUTER?",
+     "ASLI RAAZ"
     ],
     "l1": "MINECRAFT",
-    "l2": "39 OF 43",
-    "l3": "FAKE?"
+    "l2": "50,000 PLAYERS",
+    "l3": "KAISE?"
    },
    "scene": "LEFT: a single overloaded computer tower on a desk with smoke rising from its vents; RIGHT: a vast glowing data-centre hall with endless rows of blinking server racks splitting the load.",
    "words": [
-    "39 OF 43",
-    "FAKE?"
+    "50,000 PLAYERS",
+    "KAISE?"
    ],
    "words_hi": [
-    "43 में 39",
-    "नकली?"
+    "50,000 खिलाड़ी",
+    "कैसे?"
    ]
   },
   "title": "Minecraft mein 50,000 players *kaise*? 🎮"
  },
- "status": "voiced",
- "timings": [
-  0.0,
-  7.504,
-  13.693,
-  21.851,
-  29.034,
-  36.074,
-  42.983,
-  50.933,
-  58.134,
-  65.79,
-  72.251,
-  80.12
- ],
+ "status": "written",
+ "timings": [],
  "topic": {
   "follows": "Parrot's 50,000-player Minecraft war has 7.5M views and is on the US chart; gaming is a top theme worldwide.",
   "hooks": [

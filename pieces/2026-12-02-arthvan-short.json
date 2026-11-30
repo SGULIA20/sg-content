@@ -254,26 +254,7 @@
    "voice": 26
   },
   "drafts": 4,
-  "ig_story_id": "skipped: Reel over 60 s",
-  "intro_sent": "2026-11-30T14:50:52+00:00",
-  "music": {
-   "by": "Kevin MacLeod (incompetech.com)",
-   "licence": "CC BY 4.0",
-   "title": "Nerves"
-  },
-  "sound": "track",
-  "watch": {
-   "best_change": "Open on a split frame with Phalke's 1917 silent Lanka Dahan on one side and the Japanese anime Rama on the other, with a bold 'Pehle kaun?' text, so the clash is visible in the first second.",
-   "issues": 7,
-   "opening": 6,
-   "verdict": "fix"
-  },
-  "watch_redo": [
-   0,
-   6,
-   7,
-   10
-  ]
+  "ig_story_id": "skipped: Reel over 60 s"
  },
  "kind": "short",
  "publish_day": "2026-12-02",
@@ -283,226 +264,12 @@
   "reset 30 Nov 2026: to be written again by the playbook (founder: 'yes, all ... just do best and best')",
   "try 1: send: the last spoken scene must say the send line",
   "review: redrawing 4 picture(s) before upload",
-  "waiting for the founder's intro clip until 02 Dec 11:30 UTC"
+  "waiting for the founder's intro clip until 02 Dec 11:30 UTC",
+  "reset 30 Nov 2026 (second time): a build that began before the playbook was merged rewrote it by the old rules; to be written again by the playbook"
  ],
- "script": {
-  "captions": {
-   "instagram": {
-    "caption": "Japan ne Bollywood se pehle Ramayan banayi? Yeh aadha sach hai.\nBombay mein Lanka Dahan 1917 mein hi parde par thi.\nJapan ne duniya ka pehla Ramayan anime banaya, aur ek purani Japani kitaab mein Rani ko dragon raja le jaata hai.\nAapne yeh forward kitni baar dekha hai?\nUs dost ko bhejo jo yeh Japan wala forward bhejta hai.",
-    "hashtags": [
-     "#SabutKeSaath",
-     "#Ramayan",
-     "#IndianHistory",
-     "#Itihaas",
-     "#Rahasya",
-     "#HinduMythology",
-     "#SGMythWorld"
-    ]
-   },
-   "threads": {
-    "text": "Japan ne Bollywood se pehle Ramayan banayi? Aadha sach. Lanka Dahan 1917 mein Bombay ke parde par thi, Japan ne pehla Ramayan anime banaya. Aapko yeh forward kisne bheja tha? #SabutKeSaath #IndianHistory"
-   },
-   "youtube": {
-    "chapters": [],
-    "description": "Japan ne Bollywood se pehle Ramayan banayi? Yeh aadha sach hai. Lanka Dahan Bombay ke parde par 1917 mein aa chuki thi, aur Japan ki film duniya ki pehli animated Ramayan maani jaati hai. Aur Ram katha toh Japan ki purani kitaabon mein sadiyon pehle pahunch chuki thi. Us dost ko bhejo jo yeh Japan wala forward bhejta hai.",
-    "tags": [
-     "Ramayan",
-     "Ramayana anime",
-     "Lanka Dahan",
-     "Dadasaheb Phalke",
-     "Yugo Sako",
-     "Legend of Prince Rama",
-     "Japan Ramayana",
-     "Indian cinema history",
-     "Ram katha",
-     "Sabut ke saath"
-    ],
-    "title": "Ramayan ki pehli film Japan ki thi?"
-   }
-  },
-  "cards": [],
-  "carousel": false,
-  "end_question": "Us dost ko bhejo jo yeh Japan wala forward bhejta hai.",
-  "hook": "Japan ne Bollywood se pehle Ramayan banayi? Yeh aadha sach hai.",
-  "scenes": [
-   {
-    "facts_used": [
-     23
-    ],
-    "label": "disputed",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic interior of a packed early 1900s Bombay cinema hall at night, Indian men in dhotis, turbans and angavastram and women in sarees seen from behind, faces lit by a flickering orange glow of flames, a bright projector beam cutting through smoke, dramatic and full of awe, natural film grain, no text. Correction after review: Put a burning Lanka (or a Hanuman with flaming tail) on the movie screen so it fills more of the frame, and shorten the tag so it fits.",
-     "type": "art"
-    },
-    "vo": "Japan ne Bollywood se pehle Ramayan banayi? Yeh aadha sach hai. Parde par Lanka jal rahi hai."
-   },
-   {
-    "facts_used": [
-     16
-    ],
-    "label": "documented",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic close view of an old hand-cranked wooden film projector in a dim booth in 1917 Bombay, a projectionist in a white kurta and cap turning the crank, a nitrate film reel glowing in lamp light, documentary photograph feel, no text",
-     "type": "art"
-    },
-    "vo": "Bombay, saal 1917. Dadasaheb Phalke ki film, Lanka Dahan. Bina aawaz ki, silent film."
-   },
-   {
-    "facts_used": [
-     0
-    ],
-    "label": "documented",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic street scene outside a colonial-era stone cinema building in Bombay, 1917, a huge crowd of Indian men in dhotis and caps and women in sarees pushing towards the entrance, horse carriages, warm evening light, no signs or text",
-     "type": "art"
-    },
-    "vo": "Phir bhi cinema ke bahar bheed umad padti hai. Film zabardast hit. Par Japan wali kahani alag hai."
-   },
-   {
-    "facts_used": [
-     12
-    ],
-    "label": "documented",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic 1980s documentary photograph of a Japanese filmmaker with a film camera on a tripod at the edge of an archaeological trench in the north Indian plains, Indian labourers with baskets of earth, old brick walls exposed in the soil, hazy afternoon sun, no text",
-     "type": "art"
-    },
-    "vo": "Ek Japani filmmaker, Yugo Sako, India aata hai. Khudai par film banate hue, woh Ramayan sunta hai."
-   },
-   {
-    "facts_used": [
-     5
-    ],
-    "label": "documented",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic night interior of a small Tokyo study in the 1980s, a Japanese man seen from behind at a low wooden desk piled with open books, a single desk lamp, a small painting of an Indian prince with a bow on the wall seen at a distance, quiet and thoughtful mood, no readable text",
-     "type": "art"
-    },
-    "vo": "Woh Ramayan ke kai anuvaad padhta hai. Phir kehta hai, Ram Bhagwan hain. Koi actor unhe nibha nahi sakta."
-   },
-   {
-    "facts_used": [
-     7,
-     6
-    ],
-    "label": "documented",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic animation studio, Indian and Japanese artists side by side at lightboxes hand-painting transparent cels of a woman in a red saree with temple-style jewellery, brushes and paint pots, soft daylight from tall windows, no text or logos",
-     "type": "art"
-    },
-    "vo": "Toh rasta bacha, animation. India aur Japan ki team milti hai. Sita ki saari tak Indian rehti hai."
-   },
-   {
-    "facts_used": [
-     13,
-     23,
-     16
-    ],
-    "label": "documented",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic still life on a wooden table: an old rusted silent-era film can and a tangled nitrate reel on the left, a neat stack of colourful hand-painted animation cels on the right, warm side light showing dust and age, no text or numbers. Correction after review: Show anime-style cels of Rama and Sita on the desk, and shorten the tag.",
-     "type": "art"
-    },
-    "vo": "Film banti hai, The Legend of Prince Rama. Lekin Lanka Dahan lagbhag 75 saal pehle aa chuki thi."
-   },
-   {
-    "facts_used": [
-     23
-    ],
-    "label": "disputed",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic close view of a hand-painted animation cel held up against a window, showing a young Indian prince archer seen from behind facing a golden palace city, sunlight shining through the colours, sense of wonder, no text. Correction after review: Use a short tag that fits, such as 'BAHAS • VIRAL DAAVA'.",
-     "type": "art"
-    },
-    "vo": "Toh viral daava galat? Poora nahi. Itihaaskaar kehte hain, yeh pehli animated Ramayan film thi. Twist aage hai."
-   },
-   {
-    "facts_used": [
-     8
-    ],
-    "label": "scripture",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic interior of a 12th century Japanese Buddhist temple, a monk in grey robes kneeling at a low desk writing on a long paper scroll by an oil lamp, wooden pillars, misty mountain view through open screens, a painted sea dragon on a folding screen in the background, no readable text",
-     "type": "art"
-    },
-    "vo": "Ek sadiyon purani Japani kitaab mein bhi Ram katha hai. Wahan Rani ko le jaata hai dragon raja."
-   },
-   {
-    "facts_used": [
-     11,
-     9
-    ],
-    "label": "archaeology",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic ancient Chinese Buddhist monastery library, a monk in saffron and brown robes unrolling bundles of old scrolls beside stacked palm-leaf manuscripts, candlelight and incense smoke, a caravan of camels visible through the doorway on a mountain road, no readable text",
-     "type": "art"
-    },
-    "vo": "Yeh katha Sanskrit se seedhe nahi aayi. China ke bauddh granthon se hoti hui pahunchi."
-   },
-   {
-    "facts_used": [
-     16,
-     23
-    ],
-    "label": "documented",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic wide aerial view at dawn of an ancient sea route, a wooden sailing ship crossing a misty ocean between green Asian coastlines, golden light on the water, sense of a story travelling across lands, no text. Correction after review: Use a split image: a Phalke silent-film still on one side and an anime Rama on the other.",
-     "type": "art"
-    },
-    "vo": "Seedhi baat: film Bharat ne pehle banayi, anime Japan ne. Par yeh katha aur kahan kahan pahunchi?"
-   },
-   {
-    "facts_used": [],
-    "label": "documented",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic evening at a roadside chai stall in an Indian town, two friends seen from behind laughing and arguing over steaming glasses of tea, kettle steam, warm bulb light, no text or screens",
-     "type": "art"
-    },
-    "vo": "Us dost ko bhejo jo yeh Japan wala forward bhejta hai."
-   }
-  ],
-  "thumbnail": {
-   "name": "RAMAYAN",
-   "name_hi": "रामायण",
-   "scene": "LEFT: a packed 1917 Bombay silent cinema hall lit by flickering orange firelight from a projector beam, audience in dhotis and sarees seen from behind; RIGHT: a modern Japanese animation desk with glowing hand-painted cels of an Indian prince archer seen from behind facing a golden palace city.",
-   "words": [
-    "75 SAAL",
-    "PROOF"
-   ],
-   "words_hi": [
-    "75 साल",
-    "प्रूफ"
-   ]
-  },
-  "title": "Ramayan ki pehli film, *Japan* ki? 🤯"
- },
- "status": "intro-wait",
- "timings": [
-  0.0,
-  5.611,
-  12.219,
-  18.167,
-  23.756,
-  29.505,
-  34.876,
-  40.078,
-  46.501,
-  51.371,
-  56.379,
-  62.347
- ],
+ "script": null,
+ "status": "planned",
+ "timings": [],
  "topic": {
   "from_long": "2026-12-01-arthvan-long",
   "hook": "Japan ne Bollywood se pehle Ramayan banayi thi, sach mein?",
@@ -829,6 +596,7 @@
     "vo": "Yahi poora sach hai. Ramayan ki film, Bharat ne pehle banayi. Ramayan ka anime, Japan ne pehle banaya. Forward bas aadha sach sunata hai."
    }
   ],
+  "rewrite": "playbook: the earlier draft was written under the old rules (fragments, the answer given in the first line, a spoken send line). Write this same subject again from the fact sheet, wholly by THE PLAYBOOK: open inside a scene with Yugo Sako as the one person the story follows, flowing joined sentences, three rising beats from the recorded account, the record (Lanka Dahan of 1917, and what the Japanese film really was first at) as the last-third reveal, and the story's last line as the ending; the send line only in `end_question`",
   "target_minutes": null,
   "title": "Japan ne *Ramayan* Bollywood se pehle banayi? 🤯",
   "voice": "voice_7o0kddoq6q2z"
