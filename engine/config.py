@@ -90,6 +90,16 @@ NEWS_STORY_WORDS = (75, 105)                  # a breaking-news or extra Reel: 3
 ROUNDUP_WORDS = (125, 170)                    # the Top 10: twelve one-line scenes (31 Oct 2026: a good draft of 156 words was turned down)
 
 
+PLAYBOOK_FROM = "2026-12-02"                  # founder, 30 Nov 2026, on the comparison of 36 viral videos with ours: "yes, all ... just do best and best".
+PLAYBOOK_WORDS = {"sglearning": (200, 330), "arthvan": (170, 300)}     # Shorts of 75-120 s told in flowing sentences (in-field viral Shorts: 92-172 s; ours ran 47-91 s)
+
+
+def playbook(piece_id) -> bool:
+    """Whether a piece is written and checked by the playbook (content/prompts/playbook-<channel>.txt): every Short and long dated from
+    PLAYBOOK_FROM. Earlier pieces keep the rules they were written under, so a rebuild never turns down a script that already went out."""
+    return str(piece_id)[:10] >= PLAYBOOK_FROM
+
+
 def story_words(channel: str, topic: dict | None = None) -> tuple:
     t = {**((topic or {}).get("preset") or {}), **(topic or {})}
     if channel == "sglearning" and "TOP 10 ROUNDUP" in str(t.get("summary", "")):
