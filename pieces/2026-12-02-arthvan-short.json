@@ -249,12 +249,13 @@
    "drafts": 5
   },
   "cost": {
-   "inr": 117.0,
+   "inr": 123.0,
    "usd": 1.554316,
    "voice": 37
   },
   "drafts": 5,
   "ig_story_id": "skipped: Reel over 60 s",
+  "intro_sent": "2026-11-30T15:51:11+00:00",
   "music": {
    "by": "Kevin MacLeod (incompetech.com)",
    "licence": "CC BY 4.0",
@@ -282,7 +283,8 @@
   "review: redrawing 4 picture(s) before upload",
   "waiting for the founder's intro clip until 02 Dec 11:30 UTC",
   "reset 30 Nov 2026 (second time): a build that began before the playbook was merged rewrote it by the old rules; to be written again by the playbook",
-  "review: redrawing 2 picture(s) before upload"
+  "review: redrawing 2 picture(s) before upload",
+  "waiting for the founder's intro clip until 02 Dec 11:30 UTC"
  ],
  "script": {
   "captions": {
@@ -492,7 +494,7 @@
   },
   "title": "Japani ne banayi *Ramayan*, par pehle kaun? 🤯"
  },
- "status": "voiced",
+ "status": "intro-wait",
  "timings": [
   0.0,
   8.406,
@@ -836,6 +838,6 @@
   "title": "Japan ne *Ramayan* Bollywood se pehle banayi? 🤯",
   "voice": "voice_7o0kddoq6q2z"
  },
- "updated": "2026-11-30T15:20:54+00:00",
+ "updated": "2026-11-30T15:51:12+00:00",
  "writer": "claude"
 }
