@@ -1,0 +1,27 @@
+{
+ "score": 6,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 34,
+   "kind": "picture-words",
+   "what": "Visual depicts Superman poster while discussing Marvel's upcoming Avengers film.",
+   "fix": "Replace DC Superman imagery with Marvel or generic theater visual."
+  },
+  {
+   "at": 79,
+   "kind": "quality",
+   "what": "AI-generated studio backlot extras display minor morphological distortion.",
+   "fix": "Apply subtle motion blur or replace with clean stock footage."
+  },
+  {
+   "at": 140,
+   "kind": "captions",
+   "what": "Subtitle flashes slightly out of sync with the 750 million figure spoken.",
+   "fix": "Re-align subtitle timing to audio cue."
+  }
+ ],
+ "strongest": "Engaging breakdown of complex theatrical revenue splits explained through clear pacing and relatable analogies.",
+ "weakest": "Mismatched DC character visual during Marvel discussion distracts from credibility.",
+ "lines_heard": 64
+}

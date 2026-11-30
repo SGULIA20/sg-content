@@ -254,19 +254,32 @@
  ],
  "id": "2026-11-30-sglearning-long",
  "ids": {
+  "audit": {
+   "faults": 3,
+   "score": 6,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-11-28",
    "drafts": 6,
    "research": 1
   },
+  "captions": {
+   "en": "AUieDabN9axjUcrtPCm-v975Gs2vwMaIANCRotBFfq6rSxSMcav25BCN",
+   "gu": "AUieDaa1GRBqBtN46fOWlLVlsGbCmbIArtBfFO8XIpU5cuK8eJ0UuCPHPBNTK0KBh5BtkDnSHHE",
+   "hi": "AUieDaYWAcF7zHYlwwidkuC6KDQbDtbrAqTPUzosJK0iL8q47rlANvNd8PqCHf4QcekCyUM",
+   "mr": "AUieDabX_2oiOoWRGJus6UI2fjVzEigRqWzy9KYNPZcOB2bXoVgGFb2N7YbT0sTFx_s",
+   "ta": "AUieDabw15cPdpPGzJJpwVrpnoN7da3g7R4o5FCEVcYCJlqe2lBCi_JKOmetYBe5CQk"
+  },
   "cost": {
    "inr": 390.0,
-   "usd": 3.741126,
-   "voice": 121
+   "usd": 4.111694,
+   "voice": 126
   },
   "drafts": 5,
   "intro_overdue": "2026-11-30T10:35:25+00:00",
   "intro_sent": "2026-11-28T16:26:09+00:00",
+  "intro_skipped": "2026-11-30T12:46:40+00:00",
   "music": {
    "by": "Kevin MacLeod (incompetech.com)",
    "licence": "CC BY 4.0",
@@ -294,7 +307,8 @@
    0,
    3,
    43
-  ]
+  ],
+  "yt_id": "J3_sBM2kzYg"
  },
  "kind": "long",
  "publish_day": "2026-11-30",
@@ -1158,7 +1172,7 @@
   },
   "title": "Avengers jaisi film kitna kamati hai? Blockbuster ka poora hisaab"
  },
- "status": "intro-wait",
+ "status": "uploaded",
  "timings": [
   0.0,
   6.526,
@@ -1279,6 +1293,7 @@
    "text": "Ticket ka lagbhag aadha paisa gayab. Aap poora dete ho. Film banane walon tak pahunchta hi nahi. Toh kiske paas?",
    "words": 20
   },
+  "look": "claymation",
   "patch_tries": 2,
   "summary": "How a big film's money works, with Avengers: Doomsday as the example (founder-chosen trending subject): the budget and what it pays for, the marketing spend, why theatres keep a share of every ticket, OTT and satellite rights, and the break-even point that decides hit or flop. Check: the trailer's reported views and release date, the film's reported budget, and ticket-revenue sharing between producers and theatres in India. Explanation only; no advice to invest.",
   "target_minutes": 12,
@@ -1294,6 +1309,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-11-29T10:59:27+00:00",
+ "updated": "2026-11-30T12:48:32+00:00",
  "writer": "claude"
 }
