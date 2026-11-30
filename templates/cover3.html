@@ -1,0 +1,22 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+/* 30 Nov 2026 (founder: "Thumbnails of shorts could be more better", then "Yes covers" on three samples): the Short's cover. A bright
+   full-frame picture with one subject close (a frame of his own moving clip when the Short has clips), the video's QUESTION in plain
+   words with one word in the channel's colour, placed where the subject is not (pos: top or low), nothing else. It replaces the red
+   name band, the yellow number tag and the dark lower half of thumb2 for Shorts. Text stays inside the middle 3:4 the grid shows. */
+@font-face{font-family:Dev;src:url({{FONTS}}/NotoSansDevanagari.ttf)}
+@font-face{font-family:Inter;src:url({{FONTS}}/Inter.ttf)}
+html,body{margin:0;padding:0;background:#000}
+#root{position:relative;width:{{W}}px;height:{{H}}px;overflow:hidden;font-family:Inter,Dev,sans-serif;color:#fff}
+.panel{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(1.3) contrast(1.08) brightness(1.12)}
+.shade{position:absolute;inset:0}
+.top .shade{background:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.5) 16%,rgba(0,0,0,.42) 40%,rgba(0,0,0,0) 54%)}
+.low .shade{background:linear-gradient(180deg,rgba(0,0,0,0) 50%,rgba(0,0,0,.55) 62%,rgba(0,0,0,.5) 82%,rgba(0,0,0,.15) 100%)}
+.q{position:absolute;left:7%;right:7%;display:flex;align-items:center;justify-content:center;text-align:center}
+.top .q{top:15%;height:26%}.low .q{top:57%;height:23%}
+.t{font-weight:900;font-size:150px;line-height:1.1;letter-spacing:-2px;text-wrap:balance;-webkit-text-stroke:.075em #000;paint-order:stroke fill;text-shadow:0 8px 22px rgba(0,0,0,.85)}
+.t .k{color:#111;background:{{accent}};-webkit-text-stroke:0;text-shadow:none;padding:0 .16em .04em;border-radius:.14em;box-shadow:6px 6px 0 #000;display:inline-block;transform:rotate(-1.5deg)}
+.chip{position:absolute;left:50%;transform:translateX(-50%);top:9.5%;font-weight:800;font-size:34px;letter-spacing:3px;background:rgba(0,0,0,.6);border:2px solid {{accent}};color:#fff;padding:8px 22px;border-radius:40px;white-space:nowrap}
+</style></head><body><div id="root" class="{{pos}}"><img class="panel" src="{{panel_path}}"><div class="shade"></div>
+<div class="chip">{{chip}}</div><div class="q"><div class="t">{{title_html}}</div></div></div>
+<script>const t=document.querySelector(".t"),q=document.querySelector(".q");let f=150;while(f>64&&(t.scrollHeight>q.clientHeight||t.scrollWidth>q.clientWidth)){f-=4;t.style.fontSize=f+"px"}</script>
+</body></html>
