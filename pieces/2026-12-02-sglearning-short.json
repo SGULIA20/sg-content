@@ -1,0 +1,378 @@
+{
+ "channel": "sglearning",
+ "facts": [
+  {
+   "label": "reported",
+   "number": 50000.0,
+   "quote": "\"50,000 Player Minecraft War: Nether VS Overworld\" is scripted storytelling on a staged server, and this episode plays like a spy film.",
+   "source_date": "2026-11-29",
+   "source_name": "Trari",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHIRhUpehXm1dU--j4vIcgY1X46QV7roCWy9gRL0lbc34nbqf0Zo21s0HpOzXv2JfYuk2gapd8uB6h5C7kGeFFtRcwuNWDkL9h9vQW9F6ClWdFCxzm8XWew3I6b3JcVsA=",
+   "text": "YouTuber Parrot released an episode titled '50,000 Player Minecraft War: Nether VS Overworld' showcasing a massive conflict staged on the Unstable SMP server.",
+   "unit": "players"
+  },
+  {
+   "label": "reported",
+   "number": 3000000.0,
+   "quote": "The new Unstable SMP chapter drew about three million views in its first 12 hours, and the 10,000-player opener has now passed 30 million.",
+   "source_date": "2026-11-29",
+   "source_name": "Trari",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHIRhUpehXm1dU--j4vIcgY1X46QV7roCWy9gRL0lbc34nbqf0Zo21s0HpOzXv2JfYuk2gapd8uB6h5C7kGeFFtRcwuNWDkL9h9vQW9F6ClWdFCxzm8XWew3I6b3JcVsA=",
+   "text": "The 50,000-player war video accumulated approximately three million views within its first twelve hours online.",
+   "unit": "views"
+  },
+  {
+   "label": "reported",
+   "number": 34434.0,
+   "quote": "Mineplex won the Guinness World Records award on January 28, 2015, for having 34,434 concurrent players, the most on a Minecraft server at the time.",
+   "source_date": "2026-06-12",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/Mineplex",
+   "text": "Mineplex earned a Guinness World Record in January 2015 after peaking at 34,434 concurrent players on its server network.",
+   "unit": "players"
+  },
+  {
+   "label": "reported",
+   "number": 64533.0,
+   "quote": "The server grew into one of the largest Minecraft communities, and in 2017 Guinness World Records recognised it as the most popular Minecraft server network, with 64,533 people playing concurrently that July, as well as the most popular independently operated server for any video game.",
+   "source_date": "2026-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/Simon_Collins-Laflamme",
+   "text": "Guinness World Records recognised Hypixel in 2017 as the most popular Minecraft server network after it reached 64,533 concurrent players.",
+   "unit": "players"
+  },
+  {
+   "label": "official",
+   "number": 20.0,
+   "quote": "Each independent region has its own tick loop, which is ticked at the regular Minecraft tickrate (20TPS).",
+   "source_date": "2026-11-18",
+   "source_name": "PaperMC",
+   "source_url": "https://github.com/PaperMC/Folia",
+   "text": "Minecraft server game logic operates under a standard baseline tick rate of 20 ticks per second.",
+   "unit": "ticks per second"
+  },
+  {
+   "label": "official",
+   "number": null,
+   "quote": "Velocity is a high-performance, scalable Minecraft proxy server that allows players to connect to multiple Minecraft servers under the proxy.",
+   "source_date": "2026-11-15",
+   "source_name": "PaperMC",
+   "source_url": "https://papermc.io",
+   "text": "Minecraft server networks use proxy software like Velocity to direct connecting players to different backend server instances.",
+   "unit": null
+  },
+  {
+   "label": "official",
+   "number": null,
+   "quote": "Folia is a new fork of Paper that adds regionized multithreading to the server allowing for better performance and scalability.",
+   "source_date": "2026-11-15",
+   "source_name": "PaperMC",
+   "source_url": "https://papermc.io",
+   "text": "Server software developers created Folia to break the single-threaded CPU constraint of Minecraft by introducing regionized multithreading.",
+   "unit": null
+  },
+  {
+   "label": "official",
+   "number": null,
+   "quote": "For a server with many spread out players, Folia will create many spread out regions and tick them all in parallel on a configurable sized threadpool.",
+   "source_date": "2026-11-18",
+   "source_name": "PaperMC",
+   "source_url": "https://github.com/PaperMC/Folia",
+   "text": "Folia distributes distant regions across parallel processor threads to scale performance on heavily populated servers.",
+   "unit": null
+  },
+  {
+   "label": "official",
+   "number": 2622.0,
+   "quote": "Minecraft isn't really designed for supporting hundreds of players in a world at once, so when the popular YouTube Minecraft-specializing channel Yogscast squeezed 2,622 players together on 1 August 2011, it was hardly playable.",
+   "source_date": "2014-11-11",
+   "source_name": "Guinness World Records",
+   "source_url": "https://www.guinnessworldrecords.com/news/2014/11/minecraft-ten-of-the-best-block-busting-world-records-61750",
+   "text": "On August 1, 2011, gaming channel Yogscast gathered 2,622 players in a single Minecraft world to set a Guinness World Record, though the single-threaded server was barely functional.",
+   "unit": "players"
+  },
+  {
+   "label": "reported",
+   "number": 34434.0,
+   "quote": "Mineplex won the Guinness World Records award on January 28, 2015, for having 34,434 concurrent players, the most on a Minecraft server at the time.",
+   "source_date": "2026-02-26",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/Mineplex",
+   "text": "On January 28, 2015, Mineplex won the Guinness World Record for 34,434 concurrent players on a server network by distributing players across separate sub-servers behind a proxy.",
+   "unit": "players"
+  },
+  {
+   "label": "reported",
+   "number": 1024.0,
+   "quote": "The first attempt, as Roberts explains, was a proof-of-concept system that chopped up a Minecraft world into 1024 blocks which were each run by their own server: the border areas synchronised and servers transferred moving objects between one another.",
+   "source_date": "2021-09-06",
+   "source_name": "PC Gamer",
+   "source_url": "https://www.pcgamer.com/minecraft-mod-mammoth-will-allow-servers-to-host-thousands-of-players-without-keeling-over/",
+   "text": "In September 2021, PC Gamer reported on Mammoth, an experimental software designed to horizontally split a single Minecraft world into 1,024 blocks across multiple server processes to bypass single-core CPU bottlenecks.",
+   "unit": "blocks"
+  },
+  {
+   "label": "reported",
+   "number": 4.7,
+   "quote": "Parrot's 50000 Player Minecraft War got 4.7 million views in its first day.",
+   "source_date": "2026-11-29",
+   "source_name": "YouTube",
+   "source_url": "https://www.youtube.com/watch?v=-YEo4K3UcRk",
+   "text": "Parrot's video generated 4.7 million views within its first 24 hours of streaming on YouTube.",
+   "unit": "million views"
+  },
+  {
+   "label": "reported",
+   "number": 39.0,
+   "quote": "I read 43 names off the screen and checked every one with Mojang's own account lookup. 39 of them don't exist.",
+   "source_date": "2026-11-29",
+   "source_name": "YouTube",
+   "source_url": "https://www.youtube.com/watch?v=-YEo4K3UcRk",
+   "text": "An account verification check of 43 player names appearing on screen in the video found that 39 did not exist in Mojang's official player directory, indicating the army was populated with scripted bots.",
+   "unit": "accounts"
+  }
+ ],
+ "id": "2026-12-02-sglearning-short",
+ "ids": {
+  "budget": {
+   "day": "2026-11-30",
+   "drafts": 2,
+   "research": 1
+  },
+  "cost": {
+   "inr": 18.0,
+   "usd": 0.19413,
+   "voice": 9
+  },
+  "drafts": 2,
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Almost Bliss"
+  },
+  "sound": "track",
+  "watch": {
+   "best_change": "Put real Minecraft visuals on screen, starting with the first frame, so gamers instantly know this is about the 50,000-player war.",
+   "issues": 5,
+   "opening": 6,
+   "verdict": "fix"
+  },
+  "watch_redo": [
+   0,
+   1,
+   3
+  ]
+ },
+ "kind": "short",
+ "publish_day": "2026-12-02",
+ "reasons": [
+  "try 1: length: 136 words, allowed 85-125",
+  "review: redrawing 3 picture(s) before upload"
+ ],
+ "script": {
+  "captions": {
+   "instagram": {
+    "caption": "Minecraft mein 50,000 players, ek hi jung? 🎮\nEk computer itna bojh nahi utha sakta. Bade servers players ko kai computers mein baant dete hain.\nAur Parrot ki war? Ek viewer ne 43 naam check kiye, reportedly 39 mile hi nahi.\nAapko kya laga tha, sach ya script?\nUs dost ko bhejo jo maanta hai 50,000 log sach mein lade.",
+    "hashtags": [
+     "#LearningWithSG",
+     "#SeedhiBaat",
+     "#PaiseKiKhabar",
+     "#MoneyTipsHindi",
+     "#HinglishFinance"
+    ]
+   },
+   "threads": {
+    "text": "Minecraft mein 50,000 players ek hi jung mein? Minecraft server ek hi core par chalta hai, toh asli bade servers players ko kai computers mein baant dete hain. Parrot ki war ko ek review scripted kahani kehta hai. Aapko kya laga tha? #PaiseKiKhabar #MoneyTipsHindi"
+   },
+   "youtube": {
+    "chapters": [],
+    "description": "Minecraft mein 50,000 players ek hi jung mein? Server phata kyun nahi? Minecraft ka server ek hi core par chalta hai, isliye bade servers players ko kai computers mein baant dete hain. Aur Parrot ki war ko ek review scripted kahani kehta hai. Us dost ko bhejo jo maanta hai 50,000 log sach mein lade.",
+    "tags": [
+     "minecraft",
+     "parrot",
+     "unstable smp",
+     "minecraft server",
+     "50000 players",
+     "lag",
+     "mineplex",
+     "yogscast",
+     "velocity",
+     "guinness record",
+     "gaming hindi",
+     "learning with sg"
+    ],
+    "title": "Minecraft 50,000 players war: sach ya script?"
+   }
+  },
+  "cards": [],
+  "carousel": false,
+  "end_question": "Us dost ko bhejo jo maanta hai 50,000 log sach mein lade.",
+  "hook": "Minecraft mein 50,000 players, ek hi jung? Server phata kyun nahi?",
+  "scenes": [
+   {
+    "facts_used": [
+     0
+    ],
+    "label": "Hook",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of a single server machine filling the frame in a dim room at night, cooling fans spinning hard, a red warning light glowing, faint heat haze rising, no text or logos. Correction after review: Make this opening picture the most dramatic, close and high-contrast view of the subject, filling the frame: a viewer scrolling past must stop on it.",
+     "type": "art"
+    },
+    "vo": "Minecraft mein 50,000 players, ek hi jung? Server phata kyun nahi?"
+   },
+   {
+    "facts_used": [
+     11
+    ],
+    "label": "Setup",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic Indian teenage boy in a hostel room at night, seen from behind, wearing headphones, leaning forward excitedly, soft blue glow lighting the walls, posters out of focus, no screens visible. Correction after review: Show a YouTube-style thumbnail or a view counter climbing to 4.7M, or at least a brighter screen showing the video.",
+     "type": "art"
+    },
+    "vo": "Parrot ki video, pehle din 4.7 million views. Bojh kaun uthata hai?"
+   },
+   {
+    "facts_used": [
+     6
+    ],
+    "label": "Belief toota",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic single tired Indian labourer alone carrying a huge stack of bricks on his head across a vast construction site, harsh afternoon sun, dust in the air",
+     "type": "art"
+    },
+    "vo": "Sach: server ek hi core par chalta hai. Ek mazdoor, poori duniya."
+   },
+   {
+    "facts_used": [
+     4
+    ],
+    "label": "Lag",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic long jammed queue of hundreds of people at one ticket window of a busy Indian railway station in the morning, crowd pushing, a single overwhelmed clerk behind the grille. Correction after review: Regenerate or crop so the booth signage is clean or out of frame.",
+     "type": "art"
+    },
+    "vo": "Har second 20 baar update. Bheed badhi, game atka."
+   },
+   {
+    "facts_used": [
+     8
+    ],
+    "label": "Saboot",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic small hall packed wall to wall with young people standing shoulder to shoulder, nobody able to move, warm evening light from high windows, seen from above",
+     "type": "art"
+    },
+    "vo": "2011 mein Yogscast ne 2,622 players jode. Game mushkil se chala."
+   },
+   {
+    "facts_used": [
+     5
+    ],
+    "label": "Asli tareeka",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic security guard in uniform at the gate of a large Indian office campus, pointing visitors toward different buildings with his hand, morning light, people walking in separate directions",
+     "type": "art"
+    },
+    "vo": "Asli tareeka? Velocity naam ka darbaan, players ko alag servers bhejta hai."
+   },
+   {
+    "facts_used": [
+     9
+    ],
+    "label": "Record",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide angle of long rows of server racks in a bright cool data centre, small green lights blinking, cables neatly bundled, a technician walking far down the aisle, no text or logos",
+     "type": "art"
+    },
+    "vo": "Mineplex ne aise 34,434 players sambhale. Ek nahi, kai computer."
+   },
+   {
+    "facts_used": [
+     0,
+     12
+    ],
+    "label": "Twist",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic empty film set under dramatic studio lights, rows of identical mannequins dressed as soldiers standing in perfect lines, an empty director's chair in the foreground",
+     "type": "art"
+    },
+    "vo": "Aur Parrot ki war? Review kehta hai, scripted kahani. 43 naam check hue, 39 reportedly mile hi nahi."
+   },
+   {
+    "facts_used": [
+     0
+    ],
+    "label": "Send",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic two Indian college friends sitting on a hostel staircase in evening light, one laughing and nudging the other on the shoulder, relaxed and warm mood",
+     "type": "art"
+    },
+    "vo": "Us dost ko bhejo jo maanta hai 50,000 log sach mein lade."
+   }
+  ],
+  "thumbnail": {
+   "name": "MINECRAFT",
+   "name_hi": "माइनक्राफ्ट",
+   "pack": {
+    "chips": [
+     "50,000 players",
+     "20 ticks/sec",
+     "2,622 in 2011"
+    ]
+   },
+   "scene": "A huge dark server room where one overheating server glows red in the centre while a vast army of identical blocky toy soldiers stands in endless lines across the floor before it.",
+   "words": [
+    "39 NAAM",
+    "GAYAB?"
+   ],
+   "words_hi": [
+    "39 नाम",
+    "गायब?"
+   ]
+  },
+  "title": "Minecraft mein 50,000 players ka *sach* 🎮"
+ },
+ "status": "voiced",
+ "timings": [
+  0.0,
+  4.503,
+  9.302,
+  13.851,
+  17.807,
+  23.42,
+  27.896,
+  33.735,
+  39.581
+ ],
+ "topic": {
+  "follows": "Parrot's 50,000-player Minecraft war has 7.5M views and is on the US chart; gaming is a top theme worldwide.",
+  "hooks": [
+   "50,000 players ek hi server par, computer phat kyun nahi gaya?",
+   "Ek game mein 50,000 log: ye hota kaise hai?"
+  ],
+  "id": "wk-2026-12-02-sglearning-short",
+  "patch_tries": 1,
+  "summary": "Explains how huge Minecraft server wars work: server splitting, limits, lag. Check the Parrot 50,000-player event details, the server software used, and published player-cap numbers. Corrects the idea that one computer runs it all.",
+  "target_minutes": null,
+  "title": "Minecraft mein 50,000 players ek saath kaise khele?",
+  "topic_score": 2,
+  "topic_score_why": [
+   "+1 a concrete number",
+   "+1 asks a question"
+  ],
+  "trend": true,
+  "voice": "voice_7o0kddoq6q2z",
+  "weekly": true
+ },
+ "updated": "2026-11-30T12:24:41+00:00",
+ "writer": "claude"
+}

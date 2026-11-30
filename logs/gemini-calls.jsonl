@@ -1783,3 +1783,6 @@
 {"at": "2026-11-30T11:43:08+00:00", "model": "gemini-3.1-flash-lite-image", "caller": "art.paint", "status": 200, "attempt": 0, "in": 123, "out": 1587, "thought": 0, "search": false, "search_queries": 0, "modalities": ["IMAGE"]}
 {"at": "2026-11-30T11:43:12+00:00", "model": "gemini-3.1-flash-lite-image", "caller": "art.paint", "status": 200, "attempt": 0, "in": 172, "out": 1566, "thought": 0, "search": false, "search_queries": 0, "modalities": ["IMAGE"]}
 {"at": "2026-11-30T12:07:17+00:00", "model": "gemini-3.1-flash-lite-image", "caller": "art.paint", "status": 200, "attempt": 0, "in": 267, "out": 1557, "thought": 0, "search": false, "search_queries": 0, "modalities": ["IMAGE"]}
+{"at": "2026-11-30T12:11:28+00:00", "model": "gemini-3.8-flash", "caller": "research.fact_sheet", "status": 200, "attempt": 0, "in": 5070, "out": 1654, "thought": 6673, "search": true, "search_queries": 6, "modalities": []}
+{"at": "2026-11-30T12:12:27+00:00", "model": "gemini-3.8-flash", "caller": "research.fact_sheet", "status": 200, "attempt": 0, "in": 1842, "out": 2103, "thought": 5225, "search": true, "search_queries": 5, "modalities": []}
+{"at": "2026-11-30T12:22:32+00:00", "model": "gemini-3.1-flash-lite-image", "caller": "art.paint", "status": 200, "attempt": 0, "in": 233, "out": 1424, "thought": 0, "search": false, "search_queries": 0, "modalities": ["IMAGE"]}
