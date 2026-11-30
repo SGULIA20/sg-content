@@ -1,0 +1,27 @@
+{
+ "score": 8,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 17,
+   "kind": "captions",
+   "what": "Source tag pill incorrectly displays 'SARKARI • THE GUARDIAN' instead of 'REPORT' or 'SOURCE'.",
+   "fix": "Change 'SARKARI' to 'SOURCE' or 'REPORT' in the citation badge."
+  },
+  {
+   "at": 25,
+   "kind": "captions",
+   "what": "Source tag pill displays 'SARKARI • OPENAI' and gets partially truncated at 00:32 ('SARKARI • OPENAI HELP...').",
+   "fix": "Correct 'SARKARI' to 'SOURCE' and ensure citation text fits cleanly without truncation."
+  },
+  {
+   "at": 44,
+   "kind": "captions",
+   "what": "Caption for the final dialogue lingers on the end screen underneath the subscribe CTA card.",
+   "fix": "Clear the subtitle text when transitioning to the end subscribe card."
+  }
+ ],
+ "strongest": "The narrative pace, sound design, and contextual visuals align tightly with the storytelling to explain AI hallucination clearly.",
+ "weakest": "Template placeholder text ('SARKARI') in the source badge undermines editorial polish in the second half of the video.",
+ "lines_heard": 9
+}

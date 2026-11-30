@@ -1,0 +1,63 @@
+{
+ "score": 6,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 54,
+   "kind": "picture-words",
+   "what": "Narration references the 200 BCE railing at Bodh Gaya and Deo Mandir in Bihar, but the visual displays the 13th-century Konark Sun Temple chariot wheel from Odisha.",
+   "fix": "Replace with authentic historical imagery or reliefs of the Bodh Gaya railing Surya depiction and Deo Surya Temple."
+  },
+  {
+   "at": 45,
+   "kind": "picture-words",
+   "what": "The ghat crowd footage is an exact duplicate of the opening shot at 00:00.",
+   "fix": "Use a distinct visual representing eastern river ghats or devotees."
+  },
+  {
+   "at": 51,
+   "kind": "picture-words",
+   "what": "The shot of the grandmother and child is repeated directly from 00:23.",
+   "fix": "Insert fresh visual depicting nature, light, or community folk tradition to reflect 'nirakaar prakriti-shakti'."
+  },
+  {
+   "at": 19,
+   "kind": "picture-words",
+   "what": "The stone carved alcove with a diya is reused from 00:03.",
+   "fix": "Replace with footage of riverbanks or sun worship imagery."
+  },
+  {
+   "at": 58,
+   "kind": "picture-words",
+   "what": "Silhouetted devotees standing in the water reuses the exact shot from 00:32.",
+   "fix": "Use a new angle or shot of morning arghya ritual."
+  },
+  {
+   "at": 61,
+   "kind": "picture-words",
+   "what": "The Konark chariot wheel image is reused again, repeating twice within 10 seconds.",
+   "fix": "Replace with authentic imagery of Deo Sun temple architecture."
+  },
+  {
+   "at": 66,
+   "kind": "picture-words",
+   "what": "Floating diya clip is recycled from 00:12.",
+   "fix": "Insert fresh footage of sunrise on the river or morning mist."
+  },
+  {
+   "at": 29,
+   "kind": "quality",
+   "what": "The AI-generated hand lighting the diya on the soop shows unnatural, distorted fingers.",
+   "fix": "Use clean, real stock footage of a woman offering puja on a soop."
+  },
+  {
+   "at": 74,
+   "kind": "ending",
+   "what": "The subtitle text lingers awkwardly underneath the channel subscribe end-screen graphics.",
+   "fix": "Clear the subtitle text when the end card logo animation appears."
+  }
+ ],
+ "strongest": "The opening hook and voiceover delivery raise a compelling cultural question with clear pacing and engaging tone.",
+ "weakest": "Excessive recycling of earlier clips in the second half makes the video feel repetitive and low-effort.",
+ "lines_heard": 11
+}
