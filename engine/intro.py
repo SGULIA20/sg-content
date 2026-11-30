@@ -1008,7 +1008,9 @@ def compose(piece, clip: Path, out_dir: Path, size: tuple | None = None) -> Path
     part_b.unlink(missing_ok=True)                                  # an intermediate the size of the whole video: never kept (a 114 MB one sank run 10's push)
     if short:
         assemble.story_copy(plain, out_dir / "story.mp4")
-    _run(["-ss", "1.0", "-i", str(plain), "-frames:v", "1", "-q:v", "2", str(out_dir / "cover.jpg")])
+    from .config import playbook
+    if not (playbook(piece.id) and (out_dir / "cover.jpg").exists()):   # a playbook Short keeps its question cover (founder, 30 Nov 2026: "Yes covers")
+        _run(["-ss", "1.0", "-i", str(plain), "-frames:v", "1", "-q:v", "2", str(out_dir / "cover.jpg")])
     founder_thumb = out_dir.parent.parent / "inbox" / "thumb" / f"{piece.id}.jpg"
     if founder_thumb.exists():                                      # the founder's own thumbnail goes up with the upload (longs, 4 Nov 2026)
         shutil.copy2(founder_thumb, out_dir / "thumb.jpg")
