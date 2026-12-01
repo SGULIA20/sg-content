@@ -149,7 +149,8 @@
  "publish_day": "2026-12-03",
  "reasons": [
   "try 1: numbers without a source: 1e+07, 1e+07, 1e+07, 1e+07, 1e+07",
-  "voice synthesis failed (402): Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. "
+  "voice synthesis failed (402): Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ",
+  "1 Dec 2026, before voicing: the dollar figures are said the Indian way (20 lakh, 5 lakh) and the investment line is out of a video about a game's prize money"
  ],
  "script": {
   "captions": {
@@ -242,7 +243,7 @@
      "prompt": "Photorealistic wide shot of a huge indoor esports arena in Singapore, a packed crowd cheering, colourful stage lights sweeping over a giant empty stage, vivid blues and purples, no text, no logos, no screens.",
      "type": "art"
     },
-    "vo": "Asli misaal dekhiye, Singapore ka Free Fire World Series, saal 2021. Game banane wali company Garena ne poora inaam 2,000,000 dollar rakha."
+    "vo": "Asli misaal dekhiye, Singapore ka Free Fire World Series, saal 2021. Game banane wali company Garena ne poora inaam 20 lakh dollar rakha."
    },
    {
     "facts_used": [
@@ -291,7 +292,7 @@
      "prompt": "Photorealistic wide view from the back of an arena: one team standing in a single bright spotlight at the centre of the stage, while many other teams stand in rows in dimmer light around them, dramatic contrast, no text.",
      "type": "art"
     },
-    "vo": "Champion ke hisse aaye 500,000 dollar, yaani poore cake ka sirf chautha hissa. Baaki ka bada hissa baaki teams mein bat gaya."
+    "vo": "Champion ke hisse aaye 5 lakh dollar, yaani poore cake ka sirf chautha hissa. Baaki ka bada hissa baaki teams mein bat gaya."
    },
    {
     "facts_used": [
@@ -303,7 +304,7 @@
      "prompt": "Photorealistic close-up of five young Indian players' hands stacked together in a team huddle backstage, matching jersey sleeves, warm light, focused mood, no text or logos.",
      "type": "art"
     },
-    "vo": "Aur yeh 500,000 dollar bhi kisi ek khiladi ke nahi the. Inaam poori team ko mila, aur team ke andar hi batna tha."
+    "vo": "Aur yeh 5 lakh dollar bhi kisi ek khiladi ke nahi the. Inaam poori team ko mila, aur team ke andar hi batna tha."
    },
    {
     "facts_used": [
@@ -352,7 +353,7 @@
      "prompt": "Photorealistic view of an empty wooden trophy shelf in a quiet Indian gaming house, dust in a beam of afternoon light, players' jackets hanging on chairs, a sense of waiting, no text.",
      "type": "art"
     },
-    "vo": "Ab socho, jis saal team koi bada tournament nahi jeeti, inaam wala raasta khaali, lekin kharcha wahi ka wahi. Yeh investment advice nahi hai."
+    "vo": "Ab socho, jis saal team koi bada tournament nahi jeeti, inaam wala raasta khaali, lekin kharcha wahi ka wahi."
    },
    {
     "facts_used": [
