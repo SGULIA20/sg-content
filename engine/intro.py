@@ -1090,8 +1090,9 @@ def before_upload(piece, root: Path, out_dir: Path, notify=None, now: datetime |
         piece.ids["intro_rejected"] = _sha(clip)
         piece.ids["intro_rejected_why"] = "; ".join(problems)
         notify(f"🎬 {piece.id}: the intro clip was not used: " + "; ".join(problems) + f". Send a new one with the caption intro {piece.id}.")
-    if now >= plain_utc(piece):                                              # founder, 28 Nov 2026: it goes out without his opening
-        piece.ids["intro_skipped"] = now.isoformat(timespec="seconds")
+    from . import config
+    if now >= plain_utc(piece) or not config.INTRO_WAIT:                     # founder, 28 Nov 2026: it goes out without his opening;
+        piece.ids["intro_skipped"] = now.isoformat(timespec="seconds")       # 1 Dec 2026 ('do not wait for founder clip'): at once, nothing is asked
         return "plain"
     if now >= deadline_utc(piece) and not piece.ids.get("intro_overdue"):
         piece.ids["intro_overdue"] = now.isoformat(timespec="seconds")
@@ -1313,6 +1314,9 @@ def ask_scheduled(root: Path, notify, now: datetime | None = None, ask=_ask_clau
     """Sends the intro request for scheduled pieces due within ASK_AHEAD_DAYS that have not been asked; skips one whose clip is already in."""
     now = now or datetime.now(timezone.utc)
     asked = []
+    from . import config
+    if not config.INTRO_WAIT:                                           # 1 Dec 2026: no opening clip is asked for (and no hook options are written for one)
+        return asked
     for p in scheduled(root, now):
         if (p.publish_day - now.date()).days > ASK_AHEAD_DAYS or p.ids.get("intro_sent") or clip_path(root, p).exists():
             continue
