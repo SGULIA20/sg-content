@@ -295,6 +295,10 @@
    "voice": 66
   },
   "drafts": 1,
+  "intro": {
+   "adopted": "2026-12-01T12:15:37+00:00",
+   "clip": "2026-12-05-arthvan-long.mp4"
+  },
   "intro_sent": "2026-12-01T09:33:46+00:00",
   "music": {
    "by": "Kevin MacLeod (incompetech.com)",
@@ -308,12 +312,16 @@
    "opening": 7,
    "verdict": "fix"
   },
-  "watch_redo": []
+  "watch_redo": [],
+  "yt_duplicates_removed": [],
+  "yt_id": "-YG4TPpIPQk",
+  "yt_id_replaced": null
  },
  "kind": "long",
  "publish_day": "2026-12-05",
  "reasons": [
-  "waiting for the founder's intro clip until 05 Dec 10:30 UTC"
+  "waiting for the founder's intro clip until 05 Dec 10:30 UTC",
+  "intro merged; adopted the upload -YG4TPpIPQk an earlier run made"
  ],
  "script": {
   "captions": {
@@ -1240,7 +1248,7 @@
   },
   "title": "Qin Shi Huang ne amrit samajhkar *paara* piya? 🏺"
  },
- "status": "intro-wait",
+ "status": "uploaded",
  "timings": [
   0.0,
   12.463,
@@ -1390,6 +1398,6 @@
   "voice": "voice_1kn3blc2u13l",
   "weekly": true
  },
- "updated": "2026-12-01T09:34:52+00:00",
+ "updated": "2026-12-01T12:15:48+00:00",
  "writer": "claude"
 }

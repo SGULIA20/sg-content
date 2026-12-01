@@ -145,6 +145,10 @@
    "voice": 128
   },
   "drafts": 3,
+  "intro": {
+   "adopted": "2026-12-01T12:15:37+00:00",
+   "clip": "2026-12-02-sglearning-long.mp4"
+  },
   "intro_sent": "2026-12-01T08:21:14+00:00",
   "music": {
    "by": "Kevin MacLeod (incompetech.com)",
@@ -163,7 +167,10 @@
    22,
    26,
    49
-  ]
+  ],
+  "yt_duplicates_removed": [],
+  "yt_id": "c457XCebaZk",
+  "yt_id_replaced": null
  },
  "kind": "long",
  "publish_day": "2026-12-02",
@@ -171,7 +178,8 @@
   "try 1: facts: only 23 of 66 scenes state a fact from the sheet (facts_used); a scene with no fact must be a question, the send line or the disclaimer, never an invented event; numbers without a source: 31.2, 31.2, 31.2, 31.2",
   "try 2: numbers without a source: 1e+07, 1e+07, 1e+07",
   "review: redrawing 4 picture(s) before upload",
-  "waiting for the founder's intro clip until 02 Dec 10:30 UTC"
+  "waiting for the founder's intro clip until 02 Dec 10:30 UTC",
+  "intro merged; adopted the upload c457XCebaZk an earlier run made"
  ],
  "script": {
   "captions": {
@@ -1043,7 +1051,7 @@
   },
   "title": "Esports ka *paisa* kahan se aata hai? 🎮"
  },
- "status": "intro-wait",
+ "status": "uploaded",
  "timings": [
   0.0,
   6.971,
@@ -1179,6 +1187,6 @@
   "voice": "voice_1kn3blc2u13l",
   "weekly": true
  },
- "updated": "2026-12-01T08:22:13+00:00",
+ "updated": "2026-12-01T12:15:41+00:00",
  "writer": "claude"
 }

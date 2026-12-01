@@ -195,6 +195,10 @@
    "voice": 160
   },
   "drafts": 1,
+  "intro": {
+   "adopted": "2026-12-01T12:15:37+00:00",
+   "clip": "2026-12-03-arthvan-long.mp4"
+  },
   "intro_sent": "2026-12-01T08:41:43+00:00",
   "music": {
    "by": "Kevin MacLeod (incompetech.com)",
@@ -213,13 +217,17 @@
    8,
    13,
    51
-  ]
+  ],
+  "yt_duplicates_removed": [],
+  "yt_id": "jbbyo7ecTUQ",
+  "yt_id_replaced": null
  },
  "kind": "long",
  "publish_day": "2026-12-03",
  "reasons": [
   "review: redrawing 4 picture(s) before upload",
-  "waiting for the founder's intro clip until 03 Dec 10:30 UTC"
+  "waiting for the founder's intro clip until 03 Dec 10:30 UTC",
+  "intro merged; adopted the upload jbbyo7ecTUQ an earlier run made"
  ],
  "script": {
   "captions": {
@@ -1243,7 +1251,7 @@
   },
   "title": "Ekalavya ka angootha, Drona ne *kyun* manga? 🤯"
  },
- "status": "intro-wait",
+ "status": "uploaded",
  "timings": [
   0.0,
   5.068,
@@ -1406,6 +1414,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-01T08:42:38+00:00",
+ "updated": "2026-12-01T12:15:43+00:00",
  "writer": "claude"
 }
