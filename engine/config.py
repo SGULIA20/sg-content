@@ -90,6 +90,9 @@ NEWS_STORY_WORDS = (75, 105)                  # a breaking-news or extra Reel: 3
 ROUNDUP_WORDS = (125, 170)                    # the Top 10: twelve one-line scenes (31 Oct 2026: a good draft of 156 words was turned down)
 
 
+INTRO_WAIT = False            # founder, 1 Dec 2026: 'do not wait for founder clip'. No video waits for his opening clip and none is asked for:
+                              # a finished video is audited and scheduled at once. Until then every Short and long waited until 3 hours
+                              # before its slot (compulsory from 5 Nov, optional from late Nov). A clip he has already sent is still used.
 PLAYBOOK_FROM = "2026-12-02"                  # founder, 30 Nov 2026, on the comparison of 36 viral videos with ours: "yes, all ... just do best and best".
 PLAYBOOK_WORDS = {"sglearning": (200, 330), "arthvan": (170, 300)}     # Shorts of 75-120 s told in flowing sentences (in-field viral Shorts: 92-172 s; ours ran 47-91 s)
 

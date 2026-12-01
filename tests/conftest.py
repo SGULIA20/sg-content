@@ -57,3 +57,12 @@ def _clips_wait_is_over(monkeypatch):
     from datetime import datetime, timezone
     from engine import pipeline
     monkeypatch.setattr(pipeline, "_now", lambda: datetime(2100, 1, 1, tzinfo=timezone.utc))
+
+
+
+@pytest.fixture(autouse=True)
+def _intro_wait_of_the_tests(monkeypatch):
+    """The intro tests were written while every video waited for the founder's opening clip. He switched the wait off on 1 Dec 2026
+    ('do not wait for founder clip'); the machinery stays (a clip he sends is still used, and he may switch it back), so the tests
+    keep it on, and tests/test_nowait.py checks the live value and what 'off' does."""
+    monkeypatch.setattr(config, "INTRO_WAIT", True)
