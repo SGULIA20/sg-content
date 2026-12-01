@@ -65,3 +65,18 @@ def test_the_sweep_starts_for_a_waiting_piece_when_the_wait_is_off(tmp_path, mon
     assert not intro.needed(tmp_path, long_before)                      # the wait on: nothing to do two days ahead
     monkeypatch.setattr(config, "INTRO_WAIT", False)
     assert intro.needed(tmp_path, long_before)                          # the wait off: it goes up on the next sweep
+
+
+def test_a_sweep_starts_no_new_video_after_its_time_is_up(tmp_path, monkeypatch):
+    import time
+    for day in ("2026-12-05", "2026-12-06", "2026-12-07"):
+        pieces.save(P(day=day, status="intro-wait"), tmp_path)
+    clock = iter([0, 10, 10 + intro.SWEEP_BUDGET_S + 1, 99999, 99999, 99999])
+    monkeypatch.setattr(time, "monotonic", lambda: next(clock))
+    done = []
+    monkeypatch.setattr(intro, "collect", lambda p, *a, **k: (done.append(p.id) or "uploaded-plain", p))
+    monkeypatch.setattr(intro, "set_thumbs", lambda *a, **k: [])
+    monkeypatch.setattr(intro, "scheduled", lambda *a, **k: [])
+    got = dict(intro.sweep(tmp_path, None))
+    assert done == ["2026-12-05-arthvan-short"]
+    assert got["2026-12-06-arthvan-short"] == "next sweep" and got["2026-12-07-arthvan-short"] == "next sweep"

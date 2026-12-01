@@ -1339,6 +1339,11 @@ def needed(root: Path, now: datetime | None = None) -> bool:
     return any(_usable_clip(root, p) for p in scheduled(root, now)) or bool(pending_thumbs(root))
 
 
+SWEEP_BUDGET_S = 40 * 60     # 1 Dec 2026: seven videos were released at once (four long ones, each re-made from the caches in about
+                             # 35 minutes); one sweep would have run past the job's 120 minutes and its single commit at the end would
+                             # have been lost with every upload it had made. A sweep now starts no new video after 40 minutes.
+
+
 def sweep(root: Path, deps, now: datetime | None = None, notify=None, transcribe=None, compose_fn=None, env=None, delete=None, find=None,
           set_thumb=None, token_for=None) -> list:
     """Waiting pieces are collected; scheduled pieces whose clip has come are re-uploaded with it; founder thumbnails are set. Never raises."""
@@ -1350,7 +1355,12 @@ def sweep(root: Path, deps, now: datetime | None = None, notify=None, transcribe
     except Exception as e:
         if once.fresh("thumbs-error", type(e).__name__, root=root):                       # 24 Nov 2026: once a day, not every five minutes
             (notify or print)(f"🖼 thumbnails: {type(e).__name__}: {secrets.scrub(str(e))[:160]}")
+    import time
+    began = time.monotonic()
     for p in waiting(root):
+        if time.monotonic() - began > SWEEP_BUDGET_S:                # the rest go in the next sweep, five minutes later, after this one is committed
+            out.append((p.id, "next sweep"))
+            continue
         try:
             action, p = collect(p, deps, root, now, notify, transcribe, compose_fn)
         except Exception as e:
