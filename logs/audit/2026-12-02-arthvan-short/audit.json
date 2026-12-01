@@ -1,0 +1,27 @@
+{
+ "score": 7,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 15,
+   "kind": "quality",
+   "what": "Yugo Sako's visual appearance and age drastically change across scenes: young bearded man at 0:03, elderly gray-haired man with glasses at 0:15, middle-aged artist at 0:20, and a clean-cut man in a tailored suit at 1:05.",
+   "fix": "Maintain a consistent age, facial structure, and wardrobe for Yugo Sako across all generated shots."
+  },
+  {
+   "at": 0,
+   "kind": "captions",
+   "what": "The spoken words 'Saal 1983,' are missing from the opening on-screen caption, which starts abruptly with 'Allahabad ke paas ek khudai.'",
+   "fix": "Add 'Saal 1983,' to the first caption line so it matches the narration."
+  },
+  {
+   "at": 23,
+   "kind": "captions",
+   "what": "The spoken phrase 'Sako kehte hain' is omitted from the captions, jumping directly into the dialogue quote.",
+   "fix": "Include 'Sako kehte hain:' in the caption text before the quote."
+  }
+ ],
+ "strongest": "The narrative transition at 0:52 connecting modern internet claims to Dadasaheb Phalke's 1917 'Lanka Dahan' creates an informative, compelling counter-hook.",
+ "weakest": "The jarring character inconsistency of Yugo Sako across four different scenes breaks visual continuity and exposes obvious disparate AI generation prompts.",
+ "lines_heard": 11
+}

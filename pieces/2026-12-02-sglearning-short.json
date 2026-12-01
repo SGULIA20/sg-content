@@ -244,6 +244,11 @@
  ],
  "id": "2026-12-02-sglearning-short",
  "ids": {
+  "audit": {
+   "faults": 4,
+   "score": 7,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-11-30",
    "drafts": 3,
@@ -257,6 +262,7 @@
   "drafts": 3,
   "ig_story_id": "skipped: Reel over 60 s",
   "intro_sent": "2026-11-30T15:25:31+00:00",
+  "intro_skipped": "2026-12-01T14:19:25+00:00",
   "music": {
    "by": "Kevin MacLeod (incompetech.com)",
    "licence": "CC BY 4.0",
@@ -281,7 +287,8 @@
    0,
    1,
    2
-  ]
+  ],
+  "yt_id": "17wt7O1zZIg"
  },
  "kind": "short",
  "publish_day": "2026-12-02",
@@ -512,7 +519,7 @@
   },
   "title": "Minecraft mein 50,000 players *kaise*? 🎮"
  },
- "status": "intro-wait",
+ "status": "uploaded",
  "timings": [
   0.0,
   7.504,
@@ -580,6 +587,7 @@
    "text": "lagbhag painsath hazaar log Hypixel network par online the. Ek saath. Guinness World Records ne record maana. Ek hi computer par? Kaise?",
    "words": 22
   },
+  "look": "claymation",
   "summary": "Explains how huge Minecraft server wars work: server splitting, limits, lag. Check the Parrot 50,000-player event details, the server software used, and published player-cap numbers. Corrects the idea that one computer runs it all.",
   "target_minutes": null,
   "title": "Minecraft mein 50,000 players ek saath kaise khele?",
@@ -592,6 +600,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-11-30T17:35:43+00:00",
+ "updated": "2026-12-01T14:21:18+00:00",
  "writer": "claude"
 }
