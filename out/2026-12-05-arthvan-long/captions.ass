@@ -1,0 +1,415 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,86,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.40,Default,,0,0,0,,Saal 210 BCE,
+Dialogue: 0,0:00:01.40,0:00:01.96,Default,,0,0,0,,Shaqiu.
+Dialogue: 0,0:00:01.96,0:00:04.47,Default,,0,0,0,,China ke pehle samraat Qin Shi
+Dialogue: 0,0:00:04.47,0:00:05.87,Default,,0,0,0,,Huang ki laash ke saath,
+Dialogue: 0,0:00:05.87,0:00:08.66,Default,,0,0,0,,namak lagi machhliyon ki gaadi chal
+Dialogue: 0,0:00:08.66,0:00:09.50,Default,,0,0,0,,rahi hai.
+Dialogue: 0,0:00:09.50,0:00:09.78,Default,,0,0,0,,Kyun?
+Dialogue: 0,0:00:09.78,0:00:12.01,Default,,0,0,0,,Taaki ek badboo chhup sake.
+Dialogue: 0,0:00:12.46,0:00:14.06,Default,,0,0,0,,Sima Qian ke granth Shiji ke
+Dialogue: 0,0:00:14.06,0:00:14.66,Default,,0,0,0,,mutabiq,
+Dialogue: 0,0:00:14.66,0:00:16.47,Default,,0,0,0,,garmi mein samraat ki laash sadne
+Dialogue: 0,0:00:16.47,0:00:17.07,Default,,0,0,0,,lagi thi,
+Dialogue: 0,0:00:17.07,0:00:19.07,Default,,0,0,0,,toh afsaron ne machhliyon ki gaadi
+Dialogue: 0,0:00:19.07,0:00:20.67,Default,,0,0,0,,chupchap rath ke saath laga di.
+Dialogue: 0,0:00:21.12,0:00:23.54,Default,,0,0,0,,Aur yahi sabse bada ulta hai.
+Dialogue: 0,0:00:23.54,0:00:25.71,Default,,0,0,0,,Yeh woh samraat tha jisne amar
+Dialogue: 0,0:00:25.71,0:00:27.88,Default,,0,0,0,,hone ki dawa dhoondhne ke liye
+Dialogue: 0,0:00:27.88,0:00:30.30,Default,,0,0,0,,apne aadmi samundar paar tak bhej
+Dialogue: 0,0:00:30.30,0:00:30.78,Default,,0,0,0,,diye the.
+Dialogue: 0,0:00:31.23,0:00:34.47,Default,,0,0,0,,Mashhoor kahani hai ki amrit ke
+Dialogue: 0,0:00:34.47,0:00:37.38,Default,,0,0,0,,chakkar mein unhone paara piya,
+Dialogue: 0,0:00:37.38,0:00:38.67,Default,,0,0,0,,woh chamakta,
+Dialogue: 0,0:00:38.67,0:00:39.32,Default,,0,0,0,,behta,
+Dialogue: 0,0:00:39.32,0:00:40.94,Default,,0,0,0,,zehreela dhaatu.
+Dialogue: 0,0:00:40.94,0:00:42.55,Default,,0,0,0,,Lekin kya sach mein?
+Dialogue: 0,0:00:42.55,0:00:45.79,Default,,0,0,0,,Is kahani ki har kadi sabut
+Dialogue: 0,0:00:45.79,0:00:47.73,Default,,0,0,0,,ke saath parkhi jaayegi.
+Dialogue: 0,0:00:48.18,0:00:49.48,Default,,0,0,0,,Toh kya Qin Shi Huang ko
+Dialogue: 0,0:00:49.48,0:00:50.78,Default,,0,0,0,,amrit ne hi maara?
+Dialogue: 0,0:00:50.78,0:00:52.95,Default,,0,0,0,,Iska jawab aakhir mein milega,
+Dialogue: 0,0:00:52.95,0:00:54.69,Default,,0,0,0,,Shiji ki us ek line se,
+Dialogue: 0,0:00:54.69,0:00:57.07,Default,,0,0,0,,jo poori kahani ko palat deti
+Dialogue: 0,0:00:57.07,0:00:57.29,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:57.74,0:01:00.09,Default,,0,0,0,,Kahani shuru hoti hai darbar se.
+Dialogue: 0,0:01:00.09,0:01:02.01,Default,,0,0,0,,Samraat ke paas ek kimiyagar tha,
+Dialogue: 0,0:01:02.01,0:01:02.44,Default,,0,0,0,,Xu Fu,
+Dialogue: 0,0:01:02.44,0:01:04.58,Default,,0,0,0,,yaani aisa aadmi jo dhaatuon aur
+Dialogue: 0,0:01:04.58,0:01:07.36,Default,,0,0,0,,jadi-butiyon se jaadui dawa banane ka
+Dialogue: 0,0:01:07.36,0:01:08.43,Default,,0,0,0,,daawa karta tha.
+Dialogue: 0,0:01:08.88,0:01:10.75,Default,,0,0,0,,Shiji ke mutabiq Xu Fu ne
+Dialogue: 0,0:01:10.75,0:01:12.62,Default,,0,0,0,,samraat ke saamne arzi rakhi,
+Dialogue: 0,0:01:12.62,0:01:14.49,Default,,0,0,0,,ki poorab ke samundar ke beech
+Dialogue: 0,0:01:14.49,0:01:15.73,Default,,0,0,0,,kuch divya pahad hain,
+Dialogue: 0,0:01:15.73,0:01:17.40,Default,,0,0,0,,jahan amar log rehte hain.
+Dialogue: 0,0:01:17.85,0:01:19.83,Default,,0,0,0,,Unme sabse mashhoor pahad ka naam
+Dialogue: 0,0:01:19.83,0:01:20.42,Default,,0,0,0,,tha Penglai.
+Dialogue: 0,0:01:20.42,0:01:22.20,Default,,0,0,0,,Maana jaata tha ki wahan woh
+Dialogue: 0,0:01:22.20,0:01:22.80,Default,,0,0,0,,dawa hai,
+Dialogue: 0,0:01:22.80,0:01:24.58,Default,,0,0,0,,jo insaan ki umar ko khatam
+Dialogue: 0,0:01:24.58,0:01:25.97,Default,,0,0,0,,hi nahi hone deti.
+Dialogue: 0,0:01:26.42,0:01:28.15,Default,,0,0,0,,Samraat ne der nahi ki.
+Dialogue: 0,0:01:28.15,0:01:30.13,Default,,0,0,0,,Saal 219 BCE mein Xu Fu
+Dialogue: 0,0:01:30.13,0:01:32.36,Default,,0,0,0,,ko jahazon ka bedaa mila,
+Dialogue: 0,0:01:32.36,0:01:35.08,Default,,0,0,0,,aur saath mein hazaaron kunwaare ladke
+Dialogue: 0,0:01:35.08,0:01:36.57,Default,,0,0,0,,aur ladkiyan bheje gaye.
+Dialogue: 0,0:01:37.02,0:01:38.57,Default,,0,0,0,,Phir Shiji mein Xu Fu ka
+Dialogue: 0,0:01:38.57,0:01:40.11,Default,,0,0,0,,ek ajeeb daawa darj hai.
+Dialogue: 0,0:01:40.11,0:01:42.11,Default,,0,0,0,,Samundar ke ek devta ke paas
+Dialogue: 0,0:01:42.11,0:01:43.88,Default,,0,0,0,,lambi umar ki dawa thi,
+Dialogue: 0,0:01:43.88,0:01:45.86,Default,,0,0,0,,lekin woh use muft mein dene
+Dialogue: 0,0:01:45.86,0:01:46.97,Default,,0,0,0,,ko taiyaar nahi tha.
+Dialogue: 0,0:01:47.42,0:01:49.36,Default,,0,0,0,,Xu Fu ke mutabiq devta ne
+Dialogue: 0,0:01:49.36,0:01:49.79,Default,,0,0,0,,kaha:
+Dialogue: 0,0:01:49.79,0:01:51.30,Default,,0,0,0,,'Achhe gharon ke bete,
+Dialogue: 0,0:01:51.30,0:01:53.88,Default,,0,0,0,,sundar kanyayein aur apne kaarigaron ka
+Dialogue: 0,0:01:53.88,0:01:54.95,Default,,0,0,0,,banaya saamaan lao,
+Dialogue: 0,0:01:54.95,0:01:56.25,Default,,0,0,0,,tab dawa milegi.'
+Dialogue: 0,0:01:56.70,0:01:58.67,Default,,0,0,0,,Jis samraat ke qadmon mein poora
+Dialogue: 0,0:01:58.67,0:01:59.33,Default,,0,0,0,,China tha,
+Dialogue: 0,0:01:59.33,0:02:01.53,Default,,0,0,0,,woh ek kahani wale pahad ki
+Dialogue: 0,0:02:01.53,0:02:03.73,Default,,0,0,0,,dawa ke liye bachche aur kaarigar
+Dialogue: 0,0:02:03.73,0:02:05.71,Default,,0,0,0,,samundar mein utaar raha tha.
+Dialogue: 0,0:02:06.16,0:02:07.93,Default,,0,0,0,,Lekin kya yeh sab sirf ek
+Dialogue: 0,0:02:07.93,0:02:10.71,Default,,0,0,0,,itihaskaar ki likhi kahani thi?
+Dialogue: 0,0:02:10.71,0:02:12.48,Default,,0,0,0,,Ya amrit ki khoj sach mein
+Dialogue: 0,0:02:12.48,0:02:14.00,Default,,0,0,0,,ek sarkari kaam tha?
+Dialogue: 0,0:02:14.00,0:02:15.76,Default,,0,0,0,,Jawab ek kuen ki tah mein
+Dialogue: 0,0:02:15.76,0:02:16.52,Default,,0,0,0,,pada tha.
+Dialogue: 0,0:02:16.97,0:02:17.46,Default,,0,0,0,,Saal 2002,
+Dialogue: 0,0:02:17.46,0:02:19.18,Default,,0,0,0,,Hunan praant ka Liye kasba.
+Dialogue: 0,0:02:19.18,0:02:22.12,Default,,0,0,0,,Archaeologist ek purane kuen ki khudai
+Dialogue: 0,0:02:22.12,0:02:23.10,Default,,0,0,0,,kar rahe the,
+Dialogue: 0,0:02:23.10,0:02:25.06,Default,,0,0,0,,aur kuen ke andar se lakdi
+Dialogue: 0,0:02:25.06,0:02:27.51,Default,,0,0,0,,ki patli pattiyan nikalne lagin.
+Dialogue: 0,0:02:27.96,0:02:30.26,Default,,0,0,0,,Yeh pattiyan us zamane ka kagaz
+Dialogue: 0,0:02:30.26,0:02:30.49,Default,,0,0,0,,thin,
+Dialogue: 0,0:02:30.49,0:02:32.79,Default,,0,0,0,,jin par sarkari kaam likha jaata
+Dialogue: 0,0:02:32.79,0:02:33.02,Default,,0,0,0,,tha.
+Dialogue: 0,0:02:33.02,0:02:34.63,Default,,0,0,0,,Aur yahan thodi nahi,
+Dialogue: 0,0:02:34.63,0:02:36.47,Default,,0,0,0,,36,000 se zyada pattiyan mili,
+Dialogue: 0,0:02:36.47,0:02:37.39,Default,,0,0,0,,sab Qin daur ki.
+Dialogue: 0,0:02:37.84,0:02:40.68,Default,,0,0,0,,Hunan Provincial Institute of Archaeology ke
+Dialogue: 0,0:02:40.68,0:02:42.96,Default,,0,0,0,,vidwanon ne inhe dheere dheere padhna
+Dialogue: 0,0:02:42.96,0:02:43.53,Default,,0,0,0,,shuru kiya,
+Dialogue: 0,0:02:43.53,0:02:45.05,Default,,0,0,0,,aur kuch pattiyon par samraat ka
+Dialogue: 0,0:02:45.05,0:02:46.19,Default,,0,0,0,,ek seedha hukm mila.
+Dialogue: 0,0:02:46.64,0:02:48.36,Default,,0,0,0,,Hukm tha ki poore desh ke
+Dialogue: 0,0:02:48.36,0:02:50.33,Default,,0,0,0,,sthaniya daftar amrit dhoondhein,
+Dialogue: 0,0:02:50.33,0:02:52.54,Default,,0,0,0,,yaani woh dawa jo insaan ko
+Dialogue: 0,0:02:52.54,0:02:53.52,Default,,0,0,0,,amar kar de.
+Dialogue: 0,0:02:53.52,0:02:54.51,Default,,0,0,0,,Bilkul waise,
+Dialogue: 0,0:02:54.51,0:02:56.97,Default,,0,0,0,,jaise aaj sarkar ka koi circular
+Dialogue: 0,0:02:56.97,0:02:57.71,Default,,0,0,0,,jaata hai.
+Dialogue: 0,0:02:58.16,0:02:59.28,Default,,0,0,0,,Aur sirf hukm nahi,
+Dialogue: 0,0:02:59.28,0:03:01.97,Default,,0,0,0,,alag alag ilaakon ki sarkaron ke
+Dialogue: 0,0:03:01.97,0:03:03.99,Default,,0,0,0,,jawab bhi usi kuen se nikle.
+Dialogue: 0,0:03:03.99,0:03:06.01,Default,,0,0,0,,Yaani amrit ki khoj ek raja
+Dialogue: 0,0:03:06.01,0:03:06.91,Default,,0,0,0,,ka shauk nahi,
+Dialogue: 0,0:03:06.91,0:03:09.60,Default,,0,0,0,,poore samrajya ki sarkari file thi.
+Dialogue: 0,0:03:10.05,0:03:12.73,Default,,0,0,0,,Par ek sarkari daftar amrit dhoondhta
+Dialogue: 0,0:03:12.73,0:03:13.22,Default,,0,0,0,,kahan?
+Dialogue: 0,0:03:13.22,0:03:15.66,Default,,0,0,0,,Jawab us zamane ke ek vishwas
+Dialogue: 0,0:03:15.66,0:03:16.64,Default,,0,0,0,,mein chhupa tha,
+Dialogue: 0,0:03:16.64,0:03:19.08,Default,,0,0,0,,jismein ek gehra laal patthar sabse
+Dialogue: 0,0:03:19.08,0:03:20.78,Default,,0,0,0,,keemti maana jaata tha.
+Dialogue: 0,0:03:21.23,0:03:23.20,Default,,0,0,0,,Us patthar ka naam hai cinnabar,
+Dialogue: 0,0:03:23.20,0:03:25.39,Default,,0,0,0,,Hindi mein ise hingul kehte hain.
+Dialogue: 0,0:03:25.39,0:03:26.05,Default,,0,0,0,,Gehra laal,
+Dialogue: 0,0:03:26.05,0:03:26.48,Default,,0,0,0,,bhaari,
+Dialogue: 0,0:03:26.48,0:03:28.67,Default,,0,0,0,,aur iske andar chhupa hota hai
+Dialogue: 0,0:03:28.67,0:03:29.11,Default,,0,0,0,,paara.
+Dialogue: 0,0:03:29.56,0:03:31.91,Default,,0,0,0,,Cheeni kimiyagar ise aag par bhoonte
+Dialogue: 0,0:03:31.91,0:03:32.12,Default,,0,0,0,,the,
+Dialogue: 0,0:03:32.12,0:03:33.83,Default,,0,0,0,,aur garmi se ek chamakta,
+Dialogue: 0,0:03:33.83,0:03:35.76,Default,,0,0,0,,behta dhaatu nikal aata tha.
+Dialogue: 0,0:03:35.76,0:03:37.68,Default,,0,0,0,,Cheeni bhasha mein uska naam tha
+Dialogue: 0,0:03:37.68,0:03:37.90,Default,,0,0,0,,shuiyin,
+Dialogue: 0,0:03:37.90,0:03:39.61,Default,,0,0,0,,yaani paani jaisi chandi.
+Dialogue: 0,0:03:40.06,0:03:41.78,Default,,0,0,0,,Is vidya ko kehte the Waidan,
+Dialogue: 0,0:03:41.78,0:03:43.13,Default,,0,0,0,,yaani bahari kimiya.
+Dialogue: 0,0:03:43.13,0:03:45.05,Default,,0,0,0,,Isme patthar aur dhaatu mila kar
+Dialogue: 0,0:03:45.05,0:03:47.74,Default,,0,0,0,,zindagi lambi karne wali dawa banane
+Dialogue: 0,0:03:47.74,0:03:48.89,Default,,0,0,0,,ki koshish hoti thi.
+Dialogue: 0,0:03:49.34,0:03:50.76,Default,,0,0,0,,Unka tark seedha tha.
+Dialogue: 0,0:03:50.76,0:03:52.18,Default,,0,0,0,,Paara na sadta hai,
+Dialogue: 0,0:03:52.18,0:03:53.12,Default,,0,0,0,,na galta hai,
+Dialogue: 0,0:03:53.12,0:03:55.25,Default,,0,0,0,,aag mein bhi khatam nahi hota.
+Dialogue: 0,0:03:55.25,0:03:56.43,Default,,0,0,0,,Toh jo ise khaaye,
+Dialogue: 0,0:03:56.43,0:03:58.32,Default,,0,0,0,,shayad woh bhi kabhi na sade.
+Dialogue: 0,0:03:58.78,0:04:00.84,Default,,0,0,0,,Yeh vishwas sadiyon tak chala.
+Dialogue: 0,0:04:00.84,0:04:03.43,Default,,0,0,0,,Lagbhag 320 isvi mein Ge Hong
+Dialogue: 0,0:04:03.43,0:04:05.76,Default,,0,0,0,,naam ke Daoist vidwan ne Baopuzi
+Dialogue: 0,0:04:05.76,0:04:07.57,Default,,0,0,0,,naam ke granth mein ise saaf
+Dialogue: 0,0:04:07.57,0:04:08.86,Default,,0,0,0,,shabdon mein likha.
+Dialogue: 0,0:04:09.31,0:04:10.47,Default,,0,0,0,,Ge Hong likhte hain:
+Dialogue: 0,0:04:10.47,0:04:13.02,Default,,0,0,0,,'Cinnabar ko garam karo toh paara
+Dialogue: 0,0:04:13.02,0:04:13.72,Default,,0,0,0,,banta hai,
+Dialogue: 0,0:04:13.72,0:04:15.34,Default,,0,0,0,,kai badlaav ke baad woh phir
+Dialogue: 0,0:04:15.34,0:04:16.97,Default,,0,0,0,,cinnabar ban jaata hai,
+Dialogue: 0,0:04:16.97,0:04:18.59,Default,,0,0,0,,aur jo ise khaata hai,
+Dialogue: 0,0:04:18.59,0:04:20.68,Default,,0,0,0,,use lambi umar milti hai.'
+Dialogue: 0,0:04:21.13,0:04:22.10,Default,,0,0,0,,Par dhyan rahe,
+Dialogue: 0,0:04:22.10,0:04:24.03,Default,,0,0,0,,Ge Hong samraat ke sadiyon baad
+Dialogue: 0,0:04:24.03,0:04:24.27,Default,,0,0,0,,aaye.
+Dialogue: 0,0:04:24.27,0:04:26.68,Default,,0,0,0,,Unki kitaab batati hai ki log
+Dialogue: 0,0:04:26.68,0:04:27.65,Default,,0,0,0,,kya maante the,
+Dialogue: 0,0:04:27.65,0:04:29.58,Default,,0,0,0,,yeh nahi ki samraat ne khud
+Dialogue: 0,0:04:29.58,0:04:30.06,Default,,0,0,0,,kya piya.
+Dialogue: 0,0:04:30.51,0:04:31.61,Default,,0,0,0,,Toh vishwas tha,
+Dialogue: 0,0:04:31.61,0:04:32.15,Default,,0,0,0,,hukm tha,
+Dialogue: 0,0:04:32.15,0:04:34.07,Default,,0,0,0,,samundar paar ki khoj thi.
+Dialogue: 0,0:04:34.07,0:04:36.26,Default,,0,0,0,,Lekin samraat ki maut ka sach
+Dialogue: 0,0:04:36.26,0:04:39.00,Default,,0,0,0,,jaanne ke liye wapas chalna hoga
+Dialogue: 0,0:04:39.00,0:04:40.92,Default,,0,0,0,,unki aakhri yatra par.
+Dialogue: 0,0:04:41.37,0:04:42.79,Default,,0,0,0,,Saal 210 BCE.
+Dialogue: 0,0:04:42.79,0:04:46.48,Default,,0,0,0,,Samraat apne samrajya ke poorabi hisson
+Dialogue: 0,0:04:46.48,0:04:49.03,Default,,0,0,0,,ki lambi yatra par nikle the.
+Dialogue: 0,0:04:49.03,0:04:51.59,Default,,0,0,0,,Raste mein Shaqiu naam ki jagah
+Dialogue: 0,0:04:51.59,0:04:51.87,Default,,0,0,0,,par,
+Dialogue: 0,0:04:51.87,0:04:54.14,Default,,0,0,0,,woh achanak beemar pad gaye.
+Dialogue: 0,0:04:54.59,0:04:55.06,Default,,0,0,0,,Wahi,
+Dialogue: 0,0:04:55.06,0:04:55.76,Default,,0,0,0,,Shaqiu mein,
+Dialogue: 0,0:04:55.76,0:04:58.11,Default,,0,0,0,,China ke pehle samraat ki saansein
+Dialogue: 0,0:04:58.11,0:04:58.58,Default,,0,0,0,,ruk gayin.
+Dialogue: 0,0:04:58.58,0:05:00.22,Default,,0,0,0,,Umar sirf 49 saal thi,
+Dialogue: 0,0:05:00.22,0:05:02.80,Default,,0,0,0,,jo aadmi hamesha jeena chahta tha,
+Dialogue: 0,0:05:02.80,0:05:04.92,Default,,0,0,0,,woh budhapa bhi nahi dekh paaya.
+Dialogue: 0,0:05:05.37,0:05:06.60,Default,,0,0,0,,Garmi ka mausam tha,
+Dialogue: 0,0:05:06.60,0:05:07.82,Default,,0,0,0,,aur rajdhani door thi.
+Dialogue: 0,0:05:07.82,0:05:09.46,Default,,0,0,0,,Rath mein rakhi laash se badboo
+Dialogue: 0,0:05:09.46,0:05:10.28,Default,,0,0,0,,uthne lagi,
+Dialogue: 0,0:05:10.28,0:05:12.13,Default,,0,0,0,,toh afsaron ne ek gaadi bhar
+Dialogue: 0,0:05:12.13,0:05:14.18,Default,,0,0,0,,namak lagi machhli saath laga di.
+Dialogue: 0,0:05:14.63,0:05:16.15,Default,,0,0,0,,Shiji ke mutabiq,
+Dialogue: 0,0:05:16.15,0:05:17.93,Default,,0,0,0,,machhli ki gandh se rath ki
+Dialogue: 0,0:05:17.93,0:05:18.95,Default,,0,0,0,,gandh dhak di gayi,
+Dialogue: 0,0:05:18.95,0:05:21.49,Default,,0,0,0,,aur kafila aage badhta raha.
+Dialogue: 0,0:05:21.49,0:05:23.26,Default,,0,0,0,,Amar hone ka sapna,
+Dialogue: 0,0:05:23.26,0:05:25.55,Default,,0,0,0,,ek machhli ki gaadi ke peeche.
+Dialogue: 0,0:05:26.00,0:05:27.94,Default,,0,0,0,,Lekin jis samraat ki laash is
+Dialogue: 0,0:05:27.94,0:05:29.87,Default,,0,0,0,,tarah chupke se lautayi gayi,
+Dialogue: 0,0:05:29.87,0:05:32.29,Default,,0,0,0,,uski kabr ki pehli jhalak duniya
+Dialogue: 0,0:05:32.29,0:05:33.98,Default,,0,0,0,,ko bahut baad mein mili,
+Dialogue: 0,0:05:33.98,0:05:35.92,Default,,0,0,0,,kuch gaon walon ke faavde se.
+Dialogue: 0,0:05:36.37,0:05:36.84,Default,,0,0,0,,Saal 1974,
+Dialogue: 0,0:05:36.84,0:05:37.32,Default,,0,0,0,,Lintong.
+Dialogue: 0,0:05:37.32,0:05:39.22,Default,,0,0,0,,Kuch gaon wale paani ke liye
+Dialogue: 0,0:05:39.22,0:05:40.41,Default,,0,0,0,,kuan khod rahe the.
+Dialogue: 0,0:05:40.41,0:05:42.79,Default,,0,0,0,,Tabhi zameen ke neeche se pakki
+Dialogue: 0,0:05:42.79,0:05:45.16,Default,,0,0,0,,mitti ke tukde nikalne lage.
+Dialogue: 0,0:05:45.61,0:05:47.86,Default,,0,0,0,,Yeh tha Terracotta Army,
+Dialogue: 0,0:05:47.86,0:05:50.39,Default,,0,0,0,,yaani pakki mitti ki sena.
+Dialogue: 0,0:05:50.39,0:05:52.92,Default,,0,0,0,,Andaza hai lagbhag 8,000 sainik,
+Dialogue: 0,0:05:52.92,0:05:55.45,Default,,0,0,0,,sab samraat ki kabr ki hifazat
+Dialogue: 0,0:05:55.45,0:05:55.73,Default,,0,0,0,,mein,
+Dialogue: 0,0:05:55.73,0:05:57.14,Default,,0,0,0,,qatar mein khade.
+Dialogue: 0,0:05:57.59,0:06:00.07,Default,,0,0,0,,UNESCO ke mutabiq yeh sena samraat
+Dialogue: 0,0:06:00.07,0:06:01.72,Default,,0,0,0,,ke maqbare ka hissa hai,
+Dialogue: 0,0:06:01.72,0:06:03.58,Default,,0,0,0,,aur ise lagbhag unki maut ke
+Dialogue: 0,0:06:03.58,0:06:05.24,Default,,0,0,0,,daur mein hi zameen mein dafnaya
+Dialogue: 0,0:06:05.24,0:06:05.65,Default,,0,0,0,,gaya tha.
+Dialogue: 0,0:06:06.10,0:06:08.59,Default,,0,0,0,,Lekin yeh sena sirf pehredaar hai.
+Dialogue: 0,0:06:08.59,0:06:09.33,Default,,0,0,0,,Asli kabr,
+Dialogue: 0,0:06:09.33,0:06:11.32,Default,,0,0,0,,jahan samraat ka sharir hai,
+Dialogue: 0,0:06:11.32,0:06:13.56,Default,,0,0,0,,ek bada mitti ka teela hai,
+Dialogue: 0,0:06:13.56,0:06:15.80,Default,,0,0,0,,aur use aaj tak khola nahi
+Dialogue: 0,0:06:15.80,0:06:16.05,Default,,0,0,0,,gaya.
+Dialogue: 0,0:06:16.50,0:06:19.20,Default,,0,0,0,,China ke heritage adhikari isse door
+Dialogue: 0,0:06:19.20,0:06:19.78,Default,,0,0,0,,rehte hain.
+Dialogue: 0,0:06:19.78,0:06:21.90,Default,,0,0,0,,Andar ki naazuk cheezein hawa lagte
+Dialogue: 0,0:06:21.90,0:06:23.06,Default,,0,0,0,,hi bigad sakti hain,
+Dialogue: 0,0:06:23.06,0:06:25.18,Default,,0,0,0,,aur khudai karne walon par zehreele
+Dialogue: 0,0:06:25.18,0:06:26.72,Default,,0,0,0,,paare ki bhaap ka khatra hai.
+Dialogue: 0,0:06:27.17,0:06:28.24,Default,,0,0,0,,Zehreeli bhaap,
+Dialogue: 0,0:06:28.24,0:06:29.30,Default,,0,0,0,,ek band kabr se?
+Dialogue: 0,0:06:29.30,0:06:31.44,Default,,0,0,0,,Yeh baat seedha le jaati hai
+Dialogue: 0,0:06:31.44,0:06:33.57,Default,,0,0,0,,Sima Qian ke us varnan tak,
+Dialogue: 0,0:06:33.57,0:06:35.70,Default,,0,0,0,,jis par vidwan aaj bhi behas
+Dialogue: 0,0:06:35.70,0:06:36.50,Default,,0,0,0,,karte hain.
+Dialogue: 0,0:06:36.95,0:06:39.00,Default,,0,0,0,,Kya China ke pehle samraat Qin
+Dialogue: 0,0:06:39.00,0:06:40.37,Default,,0,0,0,,Shi Huang ki kabr mein sach
+Dialogue: 0,0:06:40.37,0:06:42.42,Default,,0,0,0,,mein paare ki nadiyan behti hain?
+Dialogue: 0,0:06:42.42,0:06:44.70,Default,,0,0,0,,Yeh daawa Han daur ke itihaskaar
+Dialogue: 0,0:06:44.70,0:06:46.75,Default,,0,0,0,,Sima Qian ki kitaab Shiji se
+Dialogue: 0,0:06:46.75,0:06:47.43,Default,,0,0,0,,aata hai.
+Dialogue: 0,0:06:47.88,0:06:50.19,Default,,0,0,0,,Sima Qian likhte hain ki zameen
+Dialogue: 0,0:06:50.19,0:06:52.77,Default,,0,0,0,,ke neeche mahal aur minaar banaye
+Dialogue: 0,0:06:52.77,0:06:53.02,Default,,0,0,0,,gaye,
+Dialogue: 0,0:06:53.02,0:06:55.08,Default,,0,0,0,,aur samraat ki kabr ko durlabh
+Dialogue: 0,0:06:55.08,0:06:57.39,Default,,0,0,0,,cheezon aur khazane se bhar diya
+Dialogue: 0,0:06:57.39,0:06:57.65,Default,,0,0,0,,gaya.
+Dialogue: 0,0:06:58.10,0:06:59.88,Default,,0,0,0,,Aur phir Shiji ki woh line
+Dialogue: 0,0:06:59.88,0:07:00.55,Default,,0,0,0,,aati hai:
+Dialogue: 0,0:07:00.55,0:07:02.99,Default,,0,0,0,,'Paare se 100 nadiyon ki nakal
+Dialogue: 0,0:07:02.99,0:07:03.65,Default,,0,0,0,,banayi gayi,
+Dialogue: 0,0:07:03.65,0:07:04.10,Default,,0,0,0,,Yangtze,
+Dialogue: 0,0:07:04.10,0:07:06.10,Default,,0,0,0,,Peeli Nadi aur mahasagar,
+Dialogue: 0,0:07:06.10,0:07:08.31,Default,,0,0,0,,aur unhe mashino se bahaya gaya.'
+Dialogue: 0,0:07:08.76,0:07:10.87,Default,,0,0,0,,Yaani samraat ke liye zameen ke
+Dialogue: 0,0:07:10.87,0:07:12.98,Default,,0,0,0,,neeche ek chhota China bana,
+Dialogue: 0,0:07:12.98,0:07:15.55,Default,,0,0,0,,chandi jaisi chamakti nadiyon ke saath.
+Dialogue: 0,0:07:15.55,0:07:17.89,Default,,0,0,0,,Lekin kya yeh sirf ek itihaskaar
+Dialogue: 0,0:07:17.89,0:07:19.06,Default,,0,0,0,,ki kalpana thi,
+Dialogue: 0,0:07:19.06,0:07:20.93,Default,,0,0,0,,ya mitti kuch aur kehti hai?
+Dialogue: 0,0:07:21.38,0:07:21.85,Default,,0,0,0,,Saal 1981,
+Dialogue: 0,0:07:21.85,0:07:22.56,Default,,0,0,0,,December.
+Dialogue: 0,0:07:22.56,0:07:25.16,Default,,0,0,0,,Cheeni vaigyanik samraat ke kabr wale
+Dialogue: 0,0:07:25.16,0:07:26.58,Default,,0,0,0,,teele par pahunche,
+Dialogue: 0,0:07:26.58,0:07:28.95,Default,,0,0,0,,aur alag alag jagah se mitti
+Dialogue: 0,0:07:28.95,0:07:30.13,Default,,0,0,0,,ke namoone liye,
+Dialogue: 0,0:07:30.13,0:07:32.02,Default,,0,0,0,,yeh naapne ke liye ki usme
+Dialogue: 0,0:07:32.02,0:07:33.20,Default,,0,0,0,,kitna paara hai.
+Dialogue: 0,0:07:33.65,0:07:36.62,Default,,0,0,0,,Teele ki choti wala namoona sabse
+Dialogue: 0,0:07:36.62,0:07:37.61,Default,,0,0,0,,aage nikla,
+Dialogue: 0,0:07:37.61,0:07:38.84,Default,,0,0,0,,1,440 parts per billion,
+Dialogue: 0,0:07:38.84,0:07:41.07,Default,,0,0,0,,yaani mitti ke har ek arab
+Dialogue: 0,0:07:41.07,0:07:43.29,Default,,0,0,0,,hisse mein paare ke 1,440 hisse.
+Dialogue: 0,0:07:43.29,0:07:45.52,Default,,0,0,0,,Aas-paas ki aam mitti se kahin
+Dialogue: 0,0:07:45.52,0:07:46.01,Default,,0,0,0,,zyada.
+Dialogue: 0,0:07:46.46,0:07:47.07,Default,,0,0,0,,Phir saal 2020.
+Dialogue: 0,0:07:47.07,0:07:49.28,Default,,0,0,0,,Sweden aur China ke vaigyanikon ne
+Dialogue: 0,0:07:49.28,0:07:51.30,Default,,0,0,0,,laser radar se teele ke upar
+Dialogue: 0,0:07:51.30,0:07:52.30,Default,,0,0,0,,ki hawa jaanchi,
+Dialogue: 0,0:07:52.30,0:07:54.32,Default,,0,0,0,,yaani laser ki roshni se hawa
+Dialogue: 0,0:07:54.32,0:07:55.93,Default,,0,0,0,,mein ghule paare ko naapa.
+Dialogue: 0,0:07:56.38,0:07:58.27,Default,,0,0,0,,Teele ke upar paare ki bhaap
+Dialogue: 0,0:07:58.27,0:08:00.59,Default,,0,0,0,,27 nanogram prati ghan metre tak
+Dialogue: 0,0:08:00.59,0:08:01.01,Default,,0,0,0,,mili,
+Dialogue: 0,0:08:01.01,0:08:03.12,Default,,0,0,0,,jabki ilaake ki aam hawa mein
+Dialogue: 0,0:08:03.12,0:08:04.80,Default,,0,0,0,,yeh lagbhag 5 se 10 ke
+Dialogue: 0,0:08:04.80,0:08:05.65,Default,,0,0,0,,beech rehti hai.
+Dialogue: 0,0:08:06.10,0:08:08.58,Default,,0,0,0,,Vaigyanikon ka andaza hai ki paara
+Dialogue: 0,0:08:08.58,0:08:10.45,Default,,0,0,0,,un daraaron se ris raha hai
+Dialogue: 0,0:08:10.45,0:08:11.90,Default,,0,0,0,,jo samay ke saath kabr mein
+Dialogue: 0,0:08:11.90,0:08:12.31,Default,,0,0,0,,pad gayin.
+Dialogue: 0,0:08:12.31,0:08:12.94,Default,,0,0,0,,Unke shabd:
+Dialogue: 0,0:08:12.94,0:08:15.21,Default,,0,0,0,,'humari jaanch kabr ke purane varnan
+Dialogue: 0,0:08:15.21,0:08:16.25,Default,,0,0,0,,ka saath deti hai.'
+Dialogue: 0,0:08:16.70,0:08:18.86,Default,,0,0,0,,Lekin yahin vidwan bant jaate hain.
+Dialogue: 0,0:08:18.86,0:08:20.80,Default,,0,0,0,,Kuch maante hain ki mashino se
+Dialogue: 0,0:08:20.80,0:08:22.96,Default,,0,0,0,,chalne wali paare ki nadiyan aaj
+Dialogue: 0,0:08:22.96,0:08:24.03,Default,,0,0,0,,bhi andar band hain,
+Dialogue: 0,0:08:24.03,0:08:26.19,Default,,0,0,0,,bilkul waise jaise Sima Qian ne
+Dialogue: 0,0:08:26.19,0:08:26.62,Default,,0,0,0,,likha.
+Dialogue: 0,0:08:27.07,0:08:29.45,Default,,0,0,0,,Doosre kehte hain ki paara shayad
+Dialogue: 0,0:08:29.45,0:08:30.76,Default,,0,0,0,,bhaap ban kar ud gaya,
+Dialogue: 0,0:08:30.76,0:08:31.82,Default,,0,0,0,,ya badal gaya,
+Dialogue: 0,0:08:31.82,0:08:33.93,Default,,0,0,0,,ya behti nadiyon mein nahi,
+Dialogue: 0,0:08:33.93,0:08:36.57,Default,,0,0,0,,sirf thehre hue taalaabon mein rakha
+Dialogue: 0,0:08:36.57,0:08:37.09,Default,,0,0,0,,gaya tha.
+Dialogue: 0,0:08:37.54,0:08:39.92,Default,,0,0,0,,Faisla wahi kabr karegi,
+Dialogue: 0,0:08:39.92,0:08:42.30,Default,,0,0,0,,jo aaj tak kholi nahi gayi.
+Dialogue: 0,0:08:42.30,0:08:44.08,Default,,0,0,0,,Paara mitti mein hai,
+Dialogue: 0,0:08:44.08,0:08:45.27,Default,,0,0,0,,hawa mein hai,
+Dialogue: 0,0:08:45.27,0:08:47.94,Default,,0,0,0,,par andar ka nazara ab bhi
+Dialogue: 0,0:08:47.94,0:08:49.73,Default,,0,0,0,,andhere mein band hai.
+Dialogue: 0,0:08:50.17,0:08:51.78,Default,,0,0,0,,Ab wapas us sawaal par,
+Dialogue: 0,0:08:51.78,0:08:53.84,Default,,0,0,0,,jisse yeh safar shuru hua tha.
+Dialogue: 0,0:08:53.84,0:08:55.45,Default,,0,0,0,,Kya Qin Shi Huang ne amrit
+Dialogue: 0,0:08:55.45,0:08:56.82,Default,,0,0,0,,samajh kar paara piya,
+Dialogue: 0,0:08:56.82,0:08:58.66,Default,,0,0,0,,aur usi ne unki jaan li?
+Dialogue: 0,0:08:59.11,0:09:01.50,Default,,0,0,0,,Aaj ke kai medical itihaskaar aur
+Dialogue: 0,0:09:01.50,0:09:02.60,Default,,0,0,0,,toxicologist,
+Dialogue: 0,0:09:02.60,0:09:04.12,Default,,0,0,0,,yaani zehar ke jaankar,
+Dialogue: 0,0:09:04.12,0:09:04.99,Default,,0,0,0,,kehte hain haan.
+Dialogue: 0,0:09:04.99,0:09:07.39,Default,,0,0,0,,Unke hisaab se cinnabar aur paare
+Dialogue: 0,0:09:07.39,0:09:09.57,Default,,0,0,0,,ki goliyon ne dheere dheere samraat
+Dialogue: 0,0:09:09.57,0:09:11.53,Default,,0,0,0,,ki nason ko nuksaan pahunchaya.
+Dialogue: 0,0:09:11.98,0:09:14.01,Default,,0,0,0,,Ek vishleshan ke shabdon mein:
+Dialogue: 0,0:09:14.01,0:09:16.29,Default,,0,0,0,,'maut ka asli kaaran shayad kabhi
+Dialogue: 0,0:09:16.29,0:09:17.56,Default,,0,0,0,,pata na chale,
+Dialogue: 0,0:09:17.56,0:09:19.85,Default,,0,0,0,,par sambhav hai iska rishta us
+Dialogue: 0,0:09:19.85,0:09:22.13,Default,,0,0,0,,paare se ho jo unhe vaidyon
+Dialogue: 0,0:09:22.13,0:09:22.89,Default,,0,0,0,,se mila.'
+Dialogue: 0,0:09:23.34,0:09:26.28,Default,,0,0,0,,Lekin doosre itihaskaar ulta sawaal poochhte
+Dialogue: 0,0:09:26.28,0:09:26.49,Default,,0,0,0,,hain.
+Dialogue: 0,0:09:26.49,0:09:28.17,Default,,0,0,0,,Agar paara hi kaaran tha,
+Dialogue: 0,0:09:28.17,0:09:29.85,Default,,0,0,0,,toh shuruaati Han daur ke granth
+Dialogue: 0,0:09:29.85,0:09:31.74,Default,,0,0,0,,samraat ke paara khaane ka zikr
+Dialogue: 0,0:09:31.74,0:09:32.79,Default,,0,0,0,,kyun nahi karte?
+Dialogue: 0,0:09:33.24,0:09:35.46,Default,,0,0,0,,Unke hisaab se garmi mein lambi
+Dialogue: 0,0:09:35.46,0:09:35.90,Default,,0,0,0,,yatra,
+Dialogue: 0,0:09:35.90,0:09:38.35,Default,,0,0,0,,thakaan aur koi achanak beemari hi
+Dialogue: 0,0:09:38.35,0:09:39.02,Default,,0,0,0,,kaafi thi,
+Dialogue: 0,0:09:39.02,0:09:40.79,Default,,0,0,0,,us aadmi ke liye jo saalon
+Dialogue: 0,0:09:40.79,0:09:42.35,Default,,0,0,0,,ke raaj ke bojh se pehle
+Dialogue: 0,0:09:42.35,0:09:43.46,Default,,0,0,0,,hi toot chuka tha.
+Dialogue: 0,0:09:43.91,0:09:45.85,Default,,0,0,0,,Aur ab woh line jo poori
+Dialogue: 0,0:09:45.85,0:09:47.78,Default,,0,0,0,,kahani palat deti hai.
+Dialogue: 0,0:09:47.78,0:09:49.24,Default,,0,0,0,,Shiji mein paara hai,
+Dialogue: 0,0:09:49.24,0:09:51.66,Default,,0,0,0,,lekin samraat ke pyaale mein nahi,
+Dialogue: 0,0:09:51.66,0:09:53.35,Default,,0,0,0,,unki kabr ki nadiyon mein.
+Dialogue: 0,0:09:53.80,0:09:55.63,Default,,0,0,0,,Sima Qian ne maut ke baare
+Dialogue: 0,0:09:55.63,0:09:57.00,Default,,0,0,0,,mein bas itna likha,
+Dialogue: 0,0:09:57.00,0:09:59.06,Default,,0,0,0,,ki samraat beemar hue aur Shaqiu
+Dialogue: 0,0:09:59.06,0:09:59.97,Default,,0,0,0,,mein chal base.
+Dialogue: 0,0:09:59.97,0:10:01.35,Default,,0,0,0,,Paara peene ki baat,
+Dialogue: 0,0:10:01.35,0:10:03.18,Default,,0,0,0,,us kitaab mein kahin naam se
+Dialogue: 0,0:10:03.18,0:10:03.86,Default,,0,0,0,,darj nahi.
+Dialogue: 0,0:10:04.31,0:10:06.79,Default,,0,0,0,,Toh paara peene ki kahani ek
+Dialogue: 0,0:10:06.79,0:10:07.79,Default,,0,0,0,,anumaan hai,
+Dialogue: 0,0:10:07.79,0:10:08.53,Default,,0,0,0,,jo vishwas,
+Dialogue: 0,0:10:08.53,0:10:10.76,Default,,0,0,0,,sarkari hukm aur kabr ke paare
+Dialogue: 0,0:10:10.76,0:10:12.00,Default,,0,0,0,,ko jod kar bani.
+Dialogue: 0,0:10:12.00,0:10:13.25,Default,,0,0,0,,Sach ho sakti hai,
+Dialogue: 0,0:10:13.25,0:10:15.48,Default,,0,0,0,,par sabut abhi adhoora hai.
+Dialogue: 0,0:10:15.93,0:10:17.92,Default,,0,0,0,,Kuch sawaal ab bhi khule hain.
+Dialogue: 0,0:10:17.92,0:10:19.41,Default,,0,0,0,,Shaanxi ke Xunyang mein,
+Dialogue: 0,0:10:19.41,0:10:22.90,Default,,0,0,0,,maqbare se lagbhag 100 kilometre door,
+Dialogue: 0,0:10:22.90,0:10:25.39,Default,,0,0,0,,Qin daur ki cinnabar khaanein mili
+Dialogue: 0,0:10:25.39,0:10:25.64,Default,,0,0,0,,hain,
+Dialogue: 0,0:10:25.64,0:10:27.63,Default,,0,0,0,,shayad yahi kabr ke paare ka
+Dialogue: 0,0:10:27.63,0:10:28.12,Default,,0,0,0,,srot thin.
+Dialogue: 0,0:10:28.58,0:10:31.21,Default,,0,0,0,,Lekin andar kitna paara pahuncha,
+Dialogue: 0,0:10:31.21,0:10:32.88,Default,,0,0,0,,kya woh aaj bhi behta hai,
+Dialogue: 0,0:10:32.88,0:10:34.79,Default,,0,0,0,,aur samraat ka sharir kis haal
+Dialogue: 0,0:10:34.79,0:10:35.27,Default,,0,0,0,,mein hai,
+Dialogue: 0,0:10:35.27,0:10:37.18,Default,,0,0,0,,yeh abhi koi nahi jaanta.
+Dialogue: 0,0:10:37.63,0:10:38.89,Default,,0,0,0,,Aur Xu Fu ka Penglai?
+Dialogue: 0,0:10:38.89,0:10:40.77,Default,,0,0,0,,Shiji mein uski yatra darj hai,
+Dialogue: 0,0:10:40.77,0:10:42.45,Default,,0,0,0,,lekin woh pahad aaj bhi ek
+Dialogue: 0,0:10:42.45,0:10:43.92,Default,,0,0,0,,kahani ka pahad hai,
+Dialogue: 0,0:10:43.92,0:10:45.39,Default,,0,0,0,,kisi naqshe ka nahi.
+Dialogue: 0,0:10:45.84,0:10:48.04,Default,,0,0,0,,Aaj Lintong mein Emperor Qin Shihuang's
+Dialogue: 0,0:10:48.04,0:10:49.80,Default,,0,0,0,,Mausoleum Site Museum hai.
+Dialogue: 0,0:10:49.80,0:10:52.00,Default,,0,0,0,,Wahan gaddhon mein qatar se khadi
+Dialogue: 0,0:10:52.00,0:10:54.21,Default,,0,0,0,,pakki mitti ki sena ko aamne
+Dialogue: 0,0:10:54.21,0:10:55.97,Default,,0,0,0,,saamne dekha ja sakta hai.
+Dialogue: 0,0:10:56.42,0:10:58.34,Default,,0,0,0,,Aur kuch doori par hai woh
+Dialogue: 0,0:10:58.34,0:10:59.43,Default,,0,0,0,,bada teela,
+Dialogue: 0,0:10:59.43,0:11:01.90,Default,,0,0,0,,jiske neeche samraat ki kabr hai.
+Dialogue: 0,0:11:01.90,0:11:03.27,Default,,0,0,0,,Upar sirf mitti,
+Dialogue: 0,0:11:03.27,0:11:06.01,Default,,0,0,0,,neeche shayad paare ka woh samundar
+Dialogue: 0,0:11:06.01,0:11:08.21,Default,,0,0,0,,jiska zikr Sima Qian ne kiya.
+Dialogue: 0,0:11:08.66,0:11:10.49,Default,,0,0,0,,UNESCO ne is jagah ko World
+Dialogue: 0,0:11:10.49,0:11:11.92,Default,,0,0,0,,Heritage maana hai,
+Dialogue: 0,0:11:11.92,0:11:13.96,Default,,0,0,0,,aur vaigyanik ab bhi bina khole,
+Dialogue: 0,0:11:13.96,0:11:15.79,Default,,0,0,0,,bahar ki mitti aur hawa se
+Dialogue: 0,0:11:15.79,0:11:17.63,Default,,0,0,0,,andar ka raaz padhne ki koshish
+Dialogue: 0,0:11:17.63,0:11:18.44,Default,,0,0,0,,kar rahe hain.
+Dialogue: 0,0:11:18.89,0:11:21.57,Default,,0,0,0,,Jo samraat kabhi marna nahi chahta
+Dialogue: 0,0:11:21.57,0:11:21.81,Default,,0,0,0,,tha,
+Dialogue: 0,0:11:21.81,0:11:24.00,Default,,0,0,0,,uski laash machhliyon ki gaadi ke
+Dialogue: 0,0:11:24.00,0:11:24.74,Default,,0,0,0,,saath lauti.
+Dialogue: 0,0:11:24.74,0:11:25.95,Default,,0,0,0,,Par uski sena,
+Dialogue: 0,0:11:25.95,0:11:27.65,Default,,0,0,0,,uski kabr aur uska raaz,
+Dialogue: 0,0:11:27.65,0:11:28.87,Default,,0,0,0,,aaj bhi zinda hain.
+Dialogue: 0,0:11:29.32,0:11:30.28,Default,,0,0,0,,Toh aap batao:
+Dialogue: 0,0:11:30.28,0:11:31.95,Default,,0,0,0,,Qin Shi Huang ko amrit ke
+Dialogue: 0,0:11:31.95,0:11:34.10,Default,,0,0,0,,naam par mile paare ne maara,
+Dialogue: 0,0:11:34.10,0:11:36.25,Default,,0,0,0,,ya garmi ki us aakhri yatra
+Dialogue: 0,0:11:36.25,0:11:36.49,Default,,0,0,0,,ne?
