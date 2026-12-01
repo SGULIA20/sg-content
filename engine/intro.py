@@ -1330,7 +1330,10 @@ def _usable_clip(root: Path, p) -> bool:
 def needed(root: Path, now: datetime | None = None) -> bool:
     """Cheap: does a waiting piece have a fresh clip, or has one passed its deadline?"""
     now = now or datetime.now(timezone.utc)
+    from . import config
     for p in waiting(root):
+        if not config.INTRO_WAIT:                                       # 1 Dec 2026: the wait is off, so a piece still waiting goes up now
+            return True                                                 # (without this the sweep never started and seven videos sat an hour)
         if _usable_clip(root, p) or (now >= deadline_utc(p) and not p.ids.get("intro_overdue")) or now >= plain_utc(p):
             return True
     return any(_usable_clip(root, p) for p in scheduled(root, now)) or bool(pending_thumbs(root))

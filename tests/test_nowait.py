@@ -56,3 +56,12 @@ def test_finished_and_waiting_videos_take_no_place_in_a_build(tmp_path):
     assert produce._nothing_to_do(tmp_path, day, "sglearning", "short")
     assert not produce._nothing_to_do(tmp_path, day, "arthvan", "long")                 # voiced: it still has to be assembled
     assert not produce._nothing_to_do(tmp_path, day, "sglearning", "long")              # not made yet
+
+
+def test_the_sweep_starts_for_a_waiting_piece_when_the_wait_is_off(tmp_path, monkeypatch):
+    p = P(status="intro-wait")
+    pieces.save(p, tmp_path)
+    long_before = intro.deadline_utc(p) - timedelta(days=2)
+    assert not intro.needed(tmp_path, long_before)                      # the wait on: nothing to do two days ahead
+    monkeypatch.setattr(config, "INTRO_WAIT", False)
+    assert intro.needed(tmp_path, long_before)                          # the wait off: it goes up on the next sweep
