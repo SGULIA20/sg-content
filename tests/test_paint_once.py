@@ -1,0 +1,87 @@
+"""Pictures are painted once, and never for a scene the founder's own clip covers (founder, 1 Dec 2026: 'Expenses are so much even
+we are not drawing images now ... do job perfectly in one time ... retrying again and again wasting money')."""
+import subprocess
+from datetime import date, datetime, timedelta, timezone
+
+from engine import intro, pipeline, storyframe, watch
+from engine.pieces import Piece
+
+
+def P(day="2026-12-05", channel="arthvan", kind="short", n=4, **topic):
+    scenes = [{"vo": f"line {i}", "label": "legend", "visual": {"type": "art", "prompt": f"picture {i}"}} for i in range(n)]
+    return Piece(id=f"{day}-{channel}-{kind}", channel=channel, kind=kind, publish_day=date.fromisoformat(day), topic=dict(topic),
+                 script={"hook": "h?", "title": "t", "scenes": scenes})
+
+
+def _clip(path):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "testsrc2=s=720x1280:d=3:r=30", "-pix_fmt", "yuv420p", str(path)], check=True)
+    return path
+
+
+def test_a_new_style_short_waits_for_his_clips_until_the_evening_before(tmp_path, monkeypatch):
+    monkeypatch.setattr(storyframe, "SCENE_CLIPS", tmp_path)
+    p = P()
+    slot = intro.earliest_slot_utc(p)
+    monkeypatch.setattr(pipeline, "_now", lambda: slot - timedelta(hours=30))
+    assert pipeline.clips_wait(p) == slot - timedelta(hours=pipeline.CLIPS_WAIT_HOURS)
+    monkeypatch.setattr(pipeline, "_now", lambda: slot - timedelta(hours=19))
+    assert pipeline.clips_wait(p) is None                                       # none came: it is painted now, once
+    monkeypatch.setattr(pipeline, "_now", lambda: slot - timedelta(hours=30))
+    _clip(tmp_path / p.id / "01.mp4")
+    assert pipeline.clips_wait(p) is None                                       # his clips are in: nothing to wait for
+
+
+def test_only_ordinary_new_style_shorts_wait(tmp_path, monkeypatch):
+    monkeypatch.setattr(storyframe, "SCENE_CLIPS", tmp_path)
+    monkeypatch.setattr(pipeline, "_now", lambda: datetime(2026, 12, 1, tzinfo=timezone.utc))
+    assert pipeline.clips_wait(P()) is not None
+    assert pipeline.clips_wait(P(kind="long")) is None
+    assert pipeline.clips_wait(P(day="2026-12-01")) is None                     # made before the playbook: as before
+    assert pipeline.clips_wait(P(channel="sglearning", news=True)) is None      # a news Short goes out the same day
+
+
+def test_no_picture_is_painted_for_a_scene_his_clip_covers(tmp_path, monkeypatch):
+    monkeypatch.setattr(storyframe, "SCENE_CLIPS", tmp_path / "scenes")
+    p = P()
+    _clip(tmp_path / "scenes" / p.id / "00.mp4")
+    _clip(tmp_path / "scenes" / p.id / "02.mp4")
+    assert pipeline.clip_scenes(p) == {0, 2}
+
+    class D:
+        cast_refs = None
+    jobs = pipeline.picture_jobs(p, D())
+    assert len(jobs) == 3 and "picture 1" in jobs[0][0] and "picture 3" in jobs[1][0]       # scenes 1 and 3, and the thumbnail picture
+    painted = []
+
+    class Deps:
+        cartoon = None
+        def paint(self, *a, **k):
+            painted.append(a)
+            raise AssertionError("a covered scene must not be painted")
+    out = tmp_path / "out"
+    out.mkdir()
+    still = pipeline._visual_for(p, 0, p.script["scenes"][0], Deps(), out, (1080, 1920))
+    assert still == out / "visual00.png" and still.stat().st_size > 5_000 and not painted
+
+
+def test_the_review_does_not_redraw_a_scene_his_clip_covers():
+    p = P()
+    p.ids["scene_clips"] = [0, 2]
+    r = {"issues": [{"frame": 0, "fix": "make the doll bigger"}, {"frame": 1, "fix": "show the crowd"}], "scene_of_frame": {0: 2, 1: 3}, "opening": 4}
+    assert watch.redraw(p, r) == [3]                                            # scene 2 and the weak opening (scene 0) are his clips
+    assert "show the crowd" in p.script["scenes"][3]["visual"]["prompt"] and p.script["scenes"][0]["visual"]["prompt"] == "picture 0"
+
+
+def test_a_short_waiting_for_clips_takes_no_place_in_a_run(tmp_path, monkeypatch):
+    from engine import pieces, produce
+    monkeypatch.setattr(storyframe, "SCENE_CLIPS", tmp_path / "scenes")
+    p = P()
+    p.status = "voiced"
+    pieces.save(p, tmp_path)
+    slot = intro.earliest_slot_utc(p)
+    monkeypatch.setattr(pipeline, "_now", lambda: slot - timedelta(hours=40))
+    assert produce._waits_for_clips(tmp_path, p.publish_day, "arthvan", "short")
+    assert not produce._waits_for_clips(tmp_path, p.publish_day, "arthvan", "long")
+    monkeypatch.setattr(pipeline, "_now", lambda: slot - timedelta(hours=10))
+    assert not produce._waits_for_clips(tmp_path, p.publish_day, "arthvan", "short")       # the wait is over: it is painted in this run

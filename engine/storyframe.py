@@ -268,6 +268,14 @@ def intro_background(piece, panels: list, size: tuple, out_dir: Path, title_png:
 SCENE_CLIPS = Path(__file__).resolve().parent.parent / "inbox" / "scenes"
 
 
+def clip_still(clip: Path, out: Path) -> Path | None:
+    """The first frame of one of the founder's scene clips, saved where that scene's painting would be: the scene needs a still for
+    the cover choice and the review, and it costs nothing. None when the clip cannot be read (the scene is then painted as before)."""
+    import subprocess
+    got = subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "0.5", "-i", str(clip), "-frames:v", "1", str(out)])
+    return Path(out) if not got.returncode and Path(out).exists() and Path(out).stat().st_size > 5_000 else None
+
+
 def scene_clips(piece, panels: list, root: Path = SCENE_CLIPS) -> list:
     """The founder's own moving clips in place of the painted stills (founder, 27 Nov 2026: "Moving clips I can provide ... let us
     make try now", after the study found no viral video relying on still pictures). A file inbox/scenes/<piece id>/<scene number>.mp4

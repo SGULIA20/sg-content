@@ -142,6 +142,8 @@ def redraw(piece, r: dict) -> list:
         v = scenes[i].setdefault("visual", {})
         if (v.get("type") or "art") != "art" or not v.get("prompt"):      # a card or a photo is not a painted picture
             continue
+        if i in (piece.ids.get("scene_clips") or []):                     # the founder's own clip plays here: a new painting would never be seen
+            continue
         v["prompt"] = f"{str(v['prompt']).rstrip('. ')}. {NOTE} {fix}"
         changed.append(i)
     piece.ids["watch_redo"] = changed
