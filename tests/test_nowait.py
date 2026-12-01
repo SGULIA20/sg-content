@@ -80,3 +80,23 @@ def test_a_sweep_starts_no_new_video_after_its_time_is_up(tmp_path, monkeypatch)
     got = dict(intro.sweep(tmp_path, None))
     assert done == ["2026-12-05-arthvan-short"]
     assert got["2026-12-06-arthvan-short"] == "next sweep" and got["2026-12-07-arthvan-short"] == "next sweep"
+
+
+def test_with_the_wait_off_a_finished_video_goes_out_plain_and_nothing_is_asked(tmp_path, monkeypatch):
+    """The third place the wait lived (1 Dec 2026: the switch and the sweep check were off, and Wednesday's two Shorts still said
+    'waiting' because this step went on asking for the clip until an hour before the slot)."""
+    p = P(status="intro-wait")
+    long_before = intro.deadline_utc(p) - timedelta(days=2)
+    asked = []
+    monkeypatch.setattr(intro, "request", lambda *a, **k: asked.append(1))
+    assert intro.before_upload(p, tmp_path, tmp_path, asked.append, long_before) == "wait" and asked
+    asked.clear()
+    monkeypatch.setattr(config, "INTRO_WAIT", False)
+    q = P(status="intro-wait")
+    assert intro.before_upload(q, tmp_path, tmp_path, asked.append, long_before) == "plain" and not asked and q.ids["intro_skipped"]
+
+
+def test_with_the_wait_off_scheduled_videos_are_not_asked_for_a_clip(tmp_path, monkeypatch):
+    monkeypatch.setattr(config, "INTRO_WAIT", False)
+    monkeypatch.setattr(intro, "scheduled", lambda *a, **k: (_ for _ in ()).throw(AssertionError("must not even look")))
+    assert intro.ask_scheduled(tmp_path, lambda t: None) == []
