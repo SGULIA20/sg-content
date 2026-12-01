@@ -53,6 +53,14 @@ FALLBACK_HOURS = 3           # a pack still waiting for clips this close to its 
 PACK_STATUSES = ("awaiting-clips", "awaiting-confirm")
 
 
+def _nothing_to_do(root: Path, day, channel: str, kind: str) -> bool:
+    """A video that is finished, or waits for the founder's intro (the Studio poll sweeps those): it must not use up one of the run's
+    places. Until 1 Dec 2026 the run took the first `max` entries of the plan and then skipped these, so with four such videos at the
+    head of the plan four runs in a row made nothing and Wednesday's long sat voiced for 18 hours."""
+    piece = pieces.load(slots.piece_id(day, channel, kind), root)
+    return bool(piece and (piece.status in buffer.DONE or piece.status == "intro-wait"))
+
+
 def _waits_for_clips(root: Path, day, channel: str, kind: str) -> bool:
     """A new-style Short that is written and voiced and waits for the founder's moving clips (pipeline.clips_wait): nothing is to be
     done for it until they come or the wait ends, so it must not use up one of the run's places (1 Dec 2026; the same fault as the
@@ -93,6 +101,7 @@ def run(root: Path = ROOT, today: date | None = None, max_pieces: int = MAX_DEFA
             made.append((pid, "intro asked"))
         plan_stale = _waits_for_todays_plan(root, now_utc)
         plan = [(d, c, k) for d, c, k in plan if not _waits_for_its_turn(root, d, c, k, today)]    # before the slice: far longs come first in the plan
+        plan = [(d, c, k) for d, c, k in plan if not _nothing_to_do(root, d, c, k)]               # 1 Dec 2026: four runs in a row made nothing
         plan = [(d, c, k) for d, c, k in plan if not _waits_for_clips(root, d, c, k)]             # a voiced Short waiting for his clips takes no place in the run
         for day, channel, kind in plan[:max_pieces]:
             pid = slots.piece_id(day, channel, kind)

@@ -121,6 +121,9 @@ def enabled(piece) -> bool:
     """Every Short and every long of both channels, the news and extra Reels included (founder, 5 Nov 2026: compulsory, nothing is
     scheduled without the 10-second intro)."""
     topic = piece.topic or {}
+    from . import config
+    if not config.INTRO_WAIT:
+        return False
     return piece.kind in ("short", "long") and piece.channel in CHANNELS and not topic.get("adopted") and not topic.get("no_intro")   # no_intro: the founder said not to wait for his clip for this one (28 Nov 2026, Napoleon)
 
 
@@ -1113,7 +1116,8 @@ def collect(piece, deps, root: Path, now: datetime | None = None, notify=None, t
     out_dir = Path(root) / "out" / piece.id
     video = out_dir / ("reel.mp4" if piece.kind == "short" else "long.mp4")
     thumb = out_dir / "thumb.jpg"
-    if not _usable_clip(root, piece) and now < plain_utc(piece):
+    from . import config
+    if not _usable_clip(root, piece) and now < plain_utc(piece) and config.INTRO_WAIT:      # INTRO_WAIT off: a piece already waiting goes up plain now
         if now >= deadline_utc(piece) and not piece.ids.get("intro_overdue"):
             before_upload(piece, root, out_dir, notify, now, transcribe, compose_fn)      # the one overdue reminder
             pieces.save(piece, root)
