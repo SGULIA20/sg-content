@@ -1,0 +1,567 @@
+{
+ "channel": "sglearning",
+ "facts": [
+  {
+   "label": "official",
+   "number": 1.2,
+   "quote": "The tournament will take place from 6 to 28 November in Bangkok, Thailand, with 24 of the world's best Free Fire teams battling for a total prize pool of USD 1.2 million.",
+   "source_date": "2026-11-03",
+   "source_name": "Garena",
+   "source_url": "https://ff.garena.com/en/article/1179",
+   "text": "The Free Fire World Series Global Finals 2026 in Bangkok features 24 teams competing for an announced prize pool of $1.2 million.",
+   "unit": "million USD"
+  },
+  {
+   "label": "official",
+   "number": 24.0,
+   "quote": "This is the first edition of the global finals to expand from 18 to 24 teams, with a total prize pool of USD 1.2 million.",
+   "source_date": "2026-11-03",
+   "source_name": "Garena",
+   "source_url": "https://ff.garena.com/en/article/1179",
+   "text": "The Free Fire World Series Global Finals expanded its tournament field from 18 to 24 teams for the first time in 2026.",
+   "unit": "teams"
+  },
+  {
+   "label": "reported",
+   "number": 2.5,
+   "quote": "This situation has led to discussions about capping player salaries at a maximum of 2.5 lakh rupees per month​​.",
+   "source_date": "2024-01-08",
+   "source_name": "Esportz",
+   "source_url": "https://esportz.in/indian-esports-organizations-set-to-implement-rs-2-5-lakh-salary-cap-for-players/",
+   "text": "Leading Indian esports companies discussed capping player salaries at ₹2.5 lakh per month to curb escalating operational expenses.",
+   "unit": "lakh INR"
+  },
+  {
+   "label": "reported",
+   "number": 20.0,
+   "quote": "The monthly expenditure for these companies, including player salaries, can soar up to 15 to 20 lakh rupees.",
+   "source_date": "2024-01-08",
+   "source_name": "Esportz",
+   "source_url": "https://esportz.in/indian-esports-organizations-set-to-implement-rs-2-5-lakh-salary-cap-for-players/",
+   "text": "Monthly running expenditures for top Indian esports clubs can reach between ₹15 lakh and ₹20 lakh when accounting for salaries and bootcamps.",
+   "unit": "lakh INR"
+  },
+  {
+   "label": "reported",
+   "number": 2.0,
+   "quote": "Despite these challenges, esports organizations in India have two primary revenue sources: tournament prize money and brand endorsements.",
+   "source_date": "2024-01-08",
+   "source_name": "Esportz",
+   "source_url": "https://esportz.in/indian-esports-organizations-set-to-implement-rs-2-5-lakh-salary-cap-for-players/",
+   "text": "Esports organizations in India depend on two primary revenue channels to stay afloat: tournament prize winnings and commercial brand endorsements.",
+   "unit": "channels"
+  },
+  {
+   "label": "reported",
+   "number": 400000.0,
+   "quote": "Free Fire World Series 2019 was held in November 2019 at Barra Olympic Park, Rio de Janeiro, and featured a prize pool of $400,000.",
+   "source_date": "2026-11-09",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/Free_Fire_World_Series",
+   "text": "In November 2019, Garena launched the inaugural Free Fire World Series in Rio de Janeiro with an initial prize pool of $400,000.",
+   "unit": "USD"
+  },
+  {
+   "label": "official",
+   "number": 2000000.0,
+   "quote": "Singapore, March 19, 2021 – Garena today announced the Free Fire World Series 2021 Singapore (FFWS 2021 SG), which will feature a US$2,000,000 prize pool – Free Fire's largest ever!",
+   "source_date": "2021-03-19",
+   "source_name": "Sea",
+   "source_url": "https://www.sea.com/news",
+   "text": "On March 19, 2021, Garena announced that the Free Fire World Series 2021 Singapore would scale up its prize pool to an unprecedented $2,000,000.",
+   "unit": "USD"
+  },
+  {
+   "label": "analyst-view",
+   "number": 40000.0,
+   "quote": "Top-tier VALORANT pros in North America have reportedly earned $35,000 to $40,000 per month, while full Counter-Strike 2 rosters at tier-one organizations can cost upward of $240,000 combined monthly.",
+   "source_date": "2026-05-15",
+   "source_name": "Dignitas",
+   "source_url": "https://dignitas.gg/articles/can-esports-players-actually-make-a-living-from-competing",
+   "text": "Elite professional esports competitors in premier franchise leagues earn baseline team salaries reaching up to 40,000 USD per month regardless of tournament results.",
+   "unit": "USD"
+  },
+  {
+   "label": "reported",
+   "number": 400000.0,
+   "quote": "Free Fire World Series 2019 was held in November 2019 at Barra Olympic Park, Rio de Janeiro, and featured a prize pool of $400,000.",
+   "source_date": "2026-11-18",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/Free_Fire_World_Series",
+   "text": "The inaugural Free Fire World Series held in Rio de Janeiro in November 2019 featured an initial prize pool of 400,000 USD.",
+   "unit": "USD"
+  },
+  {
+   "label": "official",
+   "number": 2000000.0,
+   "quote": "The FFWS 2021 SG brought to Singapore 18 teams from 11 regions as they competed for a US$2,000,000 prize pool – Free Fire's largest ever.",
+   "source_date": "2021-05-31",
+   "source_name": "Sea",
+   "source_url": "https://www.sea.com/news/detail?id=1026",
+   "text": "In May 2021, the Free Fire World Series Singapore scaled its tournament purse five-fold to a record 2,000,000 USD.",
+   "unit": "USD"
+  },
+  {
+   "label": "official",
+   "number": 5.4,
+   "quote": "The Finals of the Free Fire World Series 2021 Singapore (FFWS 2021 SG) hit a peak of 5.4 million concurrent viewers, excluding Chinese platforms, according to Esports Charts.",
+   "source_date": "2021-05-31",
+   "source_name": "Sea",
+   "source_url": "https://www.sea.com/news/detail?id=1026",
+   "text": "The Free Fire World Series 2021 Singapore set an all-time mobile esports peak of 5.4 million concurrent live viewers.",
+   "unit": "million viewers"
+  },
+  {
+   "label": "official",
+   "number": 500000.0,
+   "quote": "They took home the World Series title and US$500,000 in prize money after claiming 4 Booyahs and 48 kills en route to a staggering 113 points.",
+   "source_date": "2021-05-31",
+   "source_name": "Sea",
+   "source_url": "https://www.sea.com/news/detail?id=1026",
+   "text": "First-place champions Team Phoenix Force received 500,000 USD in prize money from the Free Fire World Series 2021 Singapore pool.",
+   "unit": "USD"
+  },
+  {
+   "label": "reported",
+   "number": 3000000.0,
+   "quote": "The championship featured a total prizepool of $3,000,000 USD.",
+   "source_date": "2024-12-08",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/PUBG_Mobile_Global_Championship_2024",
+   "text": "The 2024 PUBG Mobile Global Championship Grand Finals in London established a stabilized tournament prize pool of 3,000,000 USD.",
+   "unit": "USD"
+  }
+ ],
+ "id": "2026-12-03-sglearning-short",
+ "ids": {
+  "budget": {
+   "day": "2026-12-01",
+   "drafts": 2
+  },
+  "cost": {
+   "inr": 0.0,
+   "usd": 0.185858,
+   "voice": 1
+  },
+  "drafts": 2
+ },
+ "kind": "short",
+ "publish_day": "2026-12-03",
+ "reasons": [
+  "try 1: numbers without a source: 1e+07, 1e+07, 1e+07, 1e+07, 1e+07",
+  "voice synthesis failed (402): Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. "
+ ],
+ "script": {
+  "captions": {
+   "instagram": {
+    "caption": "World champion ko poora 2,000,000 dollar mila? Nahi.\nFree Fire World Series 2021 mein champion team ke hisse sirf chautha hissa aaya, aur woh bhi poori team mein batna tha.\nTeams ki kamai ke bas 2 raaste hain, kharcha har mahine.\nAapke mohalle mein kitne bachche game ko career maante hain?\nYeh investment advice nahi hai.\nUs dost ko bhejo jo kehta hai game khel kar ameer banunga.",
+    "hashtags": [
+     "#LearningWithSG",
+     "#PaiseKiKhabar",
+     "#SeedhiBaat",
+     "#HinglishFinance",
+     "#MoneyTipsHindi",
+     "#PersonalFinanceIndia"
+    ]
+   },
+   "threads": {
+    "text": "Free Fire World Series 2021 ka inaam 2,000,000 dollar tha, par champion team ko sirf chautha hissa mila, aur woh bhi poori team mein bata. Aapke ghar mein koi game ko career maanta hai? #PaiseKiKhabar #MoneyTipsHindi"
+   },
+   "youtube": {
+    "chapters": [],
+    "description": "World champion team ko asal mein kitna paisa milta hai? Free Fire World Series 2021 ka poora inaam 2,000,000 dollar tha, lekin champion ke hisse sirf chautha hissa aaya. Aur team ka mahine ka kharcha reportedly 20 lakh rupaye tak jaata hai, isliye game ko career banane se pehle paise ka poora hisaab samajhna zaroori hai. Us dost ko bhejo jo kehta hai game khel kar ameer banunga.",
+    "tags": [
+     "free fire",
+     "esports",
+     "free fire world series",
+     "prize pool",
+     "esports india",
+     "gaming career",
+     "esports salary",
+     "team phoenix force",
+     "learning with sg",
+     "paise ki khabar"
+    ],
+    "title": "Free Fire Champion ko kitna mila? $2M ka sach"
+   }
+  },
+  "cards": [
+   {
+    "big_number": "$2,000,000",
+    "line": "Poora inaam, Singapore 2021",
+    "source": "Sea / Garena"
+   },
+   {
+    "big_number": "$500,000",
+    "line": "Champion ka sirf chautha hissa",
+    "source": "Sea / Garena"
+   },
+   {
+    "big_number": "₹20 lakh",
+    "line": "Team ka mahine ka kharcha",
+    "source": "Esportz"
+   },
+   {
+    "big_number": "24 teams",
+    "line": "Bangkok mein inaam 1.2 million",
+    "source": "Garena"
+   }
+  ],
+  "carousel": false,
+  "end_question": "Us dost ko bhejo jo kehta hai game khel kar ameer banunga.",
+  "hook": "Aapke ghar mein bhi koi kehta hai ki game khel kar ameer banunga? Toh suniye, world champion team ko asal mein kitna mila.",
+  "scenes": [
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a gleaming silver esports trophy being lifted high by several young Indian hands on a dark stage, golden confetti bursting around it, bright spotlights, high contrast, saturated colours, no text or logos.",
+     "type": "art"
+    },
+    "vo": "Aapke ghar mein bhi koi kehta hai ki game khel kar ameer banunga? Toh suniye, world champion team ko asal mein kitna mila."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a teenage Indian boy's bedroom desk late at night, school textbooks shoved to the edge and half closed, a gaming headset on the table, his worried mother in the doorway holding a cup of milk, warm lamp light, no screens visible, no text.",
+     "type": "art"
+    },
+    "vo": "Socho, ek ladka board exam ki padhai chhod kar raat bhar practice karta hai. Daav par uska saal hai, World Series ke inaam ki ummeed mein."
+   },
+   {
+    "facts_used": [
+     6,
+     9
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide shot of a huge indoor esports arena in Singapore, a packed crowd cheering, colourful stage lights sweeping over a giant empty stage, vivid blues and purples, no text, no logos, no screens.",
+     "type": "art"
+    },
+    "vo": "Asli misaal dekhiye, Singapore ka Free Fire World Series, saal 2021. Game banane wali company Garena ne poora inaam 2,000,000 dollar rakha."
+   },
+   {
+    "facts_used": [
+     9
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic shot of many young esports teams in different coloured jerseys walking onto a bright stage in a line, determined faces, spotlights from above, energetic atmosphere, no text or logos.",
+     "type": "art"
+    },
+    "vo": "Us waqt tak yeh Free Fire ka sabse bada inaam tha, aur 18 teams isi ke liye ladne aayi."
+   },
+   {
+    "facts_used": [
+     11
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic moment of five young players in matching jerseys jumping and hugging on stage as streamers rain down, one holding a trophy, golden light, joyful chaos, no text or logos.",
+     "type": "art"
+    },
+    "vo": "Trophy uthayi Team Phoenix Force ne. Ab aap sochenge ki poora paisa unki jeb mein gaya, kyunki champion toh wohi the na?"
+   },
+   {
+    "facts_used": [
+     9
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a large round cake on a wooden table being cut by a knife into many unequal slices, one big quarter slice being pulled aside by a hand, the rest cut into smaller and smaller pieces, bright warm light, no text.",
+     "type": "art"
+    },
+    "vo": "Lekin is inaam ko ek bade cake ki tarah samjhiye, jo sab teams mein rank ke hisaab se katta hai."
+   },
+   {
+    "facts_used": [
+     11,
+     9
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide view from the back of an arena: one team standing in a single bright spotlight at the centre of the stage, while many other teams stand in rows in dimmer light around them, dramatic contrast, no text.",
+     "type": "art"
+    },
+    "vo": "Champion ke hisse aaye 500,000 dollar, yaani poore cake ka sirf chautha hissa. Baaki ka bada hissa baaki teams mein bat gaya."
+   },
+   {
+    "facts_used": [
+     11
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of five young Indian players' hands stacked together in a team huddle backstage, matching jersey sleeves, warm light, focused mood, no text or logos.",
+     "type": "art"
+    },
+    "vo": "Aur yeh 500,000 dollar bhi kisi ek khiladi ke nahi the. Inaam poori team ko mila, aur team ke andar hi batna tha."
+   },
+   {
+    "facts_used": [
+     4
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic shot of a team manager in a small Indian office-free bootcamp house handing a plain new sponsored jersey to a young player, other players watching from gaming chairs, bright daylight, no text, no logos, no screens.",
+     "type": "art"
+    },
+    "vo": "Toh team chalti kaise hai? Reportedly India ki esports companies ki kamai ke bas 2 raaste hain, tournament ka inaam aur brand sponsorship."
+   },
+   {
+    "facts_used": [
+     3
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of hands counting a thick pile of rupee notes on a kitchen table in a rented gaming house, a row of empty gaming chairs blurred in the background, warm evening light, no readable text.",
+     "type": "art"
+    },
+    "vo": "Aur kharcha? Badi Indian teams ka mahine ka kharcha, salary aur practice camp milakar, reportedly 20 lakh rupaye tak pahunch jaata hai."
+   },
+   {
+    "facts_used": [
+     2
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a hand pressing down firmly on a stack of plain salary envelopes on a desk, a rubber band being snapped around the stack, sharp side light, no text.",
+     "type": "art"
+    },
+    "vo": "Isiliye badi companies ne reportedly khiladiyon ki salary par 2.5 lakh rupaye mahine ki hadd lagane par baat ki thi."
+   },
+   {
+    "facts_used": [
+     4,
+     3
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of an empty wooden trophy shelf in a quiet Indian gaming house, dust in a beam of afternoon light, players' jackets hanging on chairs, a sense of waiting, no text.",
+     "type": "art"
+    },
+    "vo": "Ab socho, jis saal team koi bada tournament nahi jeeti, inaam wala raasta khaali, lekin kharcha wahi ka wahi. Yeh investment advice nahi hai."
+   },
+   {
+    "facts_used": [
+     0,
+     1
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide shot of a crowded arena in Bangkok at night, a much bigger line of teams in many jersey colours filling the stage edge to edge, neon lights, vibrant energy, no text or logos.",
+     "type": "art"
+    },
+    "vo": "Aur pichhle mahine Bangkok wale World Series mein poora inaam 1.2 million dollar tha. Saath hi teams pehli baar badh kar 24 ho gayi."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic street in a small Indian town at dusk, teenagers sitting on house steps talking excitedly while younger kids play cricket nearby, warm orange light, lived-in homes, no phones, no text.",
+     "type": "art"
+    },
+    "vo": "Yaani trophy ek team uthati hai, lekin cake poore maidan mein batta hai. Aapke mohalle mein kitne bachche game ko career maante hain?"
+   }
+  ],
+  "thumbnail": {
+   "name": "FREE FIRE",
+   "name_hi": "फ्री फायर",
+   "scene": "A giant gleaming esports trophy on a dark spotlit stage beside a huge cake cut into many unequal slices, only one quarter slice lit by the spotlight while the rest spread across the stage toward rows of other teams.",
+   "words": [
+    "$500,000",
+    "SIRF 1/4?"
+   ],
+   "words_hi": [
+    "$500,000",
+    "सिर्फ 1/4?"
+   ]
+  },
+  "title": "Free Fire champion ko *kitna* milta hai? 🎮"
+ },
+ "status": "failed-voice",
+ "timings": [],
+ "topic": {
+  "from_long": "2026-12-02-sglearning-long",
+  "hook": "Prize pool kaun deta hai, aur kyun?",
+  "id": "wk-2026-12-02-sglearning-long#short",
+  "long_facts": [
+   {
+    "label": "official",
+    "number": 1.2,
+    "quote": "The tournament will take place from 6 to 28 November in Bangkok, Thailand, with 24 of the world's best Free Fire teams battling for a total prize pool of USD 1.2 million.",
+    "source_date": "2026-11-03",
+    "source_name": "Garena",
+    "source_url": "https://ff.garena.com/en/article/1179",
+    "text": "The Free Fire World Series Global Finals 2026 in Bangkok features 24 teams competing for an announced prize pool of $1.2 million.",
+    "unit": "million USD"
+   },
+   {
+    "label": "official",
+    "number": 24.0,
+    "quote": "This is the first edition of the global finals to expand from 18 to 24 teams, with a total prize pool of USD 1.2 million.",
+    "source_date": "2026-11-03",
+    "source_name": "Garena",
+    "source_url": "https://ff.garena.com/en/article/1179",
+    "text": "The Free Fire World Series Global Finals expanded its tournament field from 18 to 24 teams for the first time in 2026.",
+    "unit": "teams"
+   },
+   {
+    "label": "reported",
+    "number": 2.5,
+    "quote": "This situation has led to discussions about capping player salaries at a maximum of 2.5 lakh rupees per month​​.",
+    "source_date": "2024-01-08",
+    "source_name": "Esportz",
+    "source_url": "https://esportz.in/indian-esports-organizations-set-to-implement-rs-2-5-lakh-salary-cap-for-players/",
+    "text": "Leading Indian esports companies discussed capping player salaries at ₹2.5 lakh per month to curb escalating operational expenses.",
+    "unit": "lakh INR"
+   },
+   {
+    "label": "reported",
+    "number": 20.0,
+    "quote": "The monthly expenditure for these companies, including player salaries, can soar up to 15 to 20 lakh rupees.",
+    "source_date": "2024-01-08",
+    "source_name": "Esportz",
+    "source_url": "https://esportz.in/indian-esports-organizations-set-to-implement-rs-2-5-lakh-salary-cap-for-players/",
+    "text": "Monthly running expenditures for top Indian esports clubs can reach between ₹15 lakh and ₹20 lakh when accounting for salaries and bootcamps.",
+    "unit": "lakh INR"
+   },
+   {
+    "label": "reported",
+    "number": 2.0,
+    "quote": "Despite these challenges, esports organizations in India have two primary revenue sources: tournament prize money and brand endorsements.",
+    "source_date": "2024-01-08",
+    "source_name": "Esportz",
+    "source_url": "https://esportz.in/indian-esports-organizations-set-to-implement-rs-2-5-lakh-salary-cap-for-players/",
+    "text": "Esports organizations in India depend on two primary revenue channels to stay afloat: tournament prize winnings and commercial brand endorsements.",
+    "unit": "channels"
+   },
+   {
+    "label": "reported",
+    "number": 400000.0,
+    "quote": "Free Fire World Series 2019 was held in November 2019 at Barra Olympic Park, Rio de Janeiro, and featured a prize pool of $400,000.",
+    "source_date": "2026-11-09",
+    "source_name": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Free_Fire_World_Series",
+    "text": "In November 2019, Garena launched the inaugural Free Fire World Series in Rio de Janeiro with an initial prize pool of $400,000.",
+    "unit": "USD"
+   },
+   {
+    "label": "official",
+    "number": 2000000.0,
+    "quote": "Singapore, March 19, 2021 – Garena today announced the Free Fire World Series 2021 Singapore (FFWS 2021 SG), which will feature a US$2,000,000 prize pool – Free Fire's largest ever!",
+    "source_date": "2021-03-19",
+    "source_name": "Sea",
+    "source_url": "https://www.sea.com/news",
+    "text": "On March 19, 2021, Garena announced that the Free Fire World Series 2021 Singapore would scale up its prize pool to an unprecedented $2,000,000.",
+    "unit": "USD"
+   },
+   {
+    "label": "analyst-view",
+    "number": 40000.0,
+    "quote": "Top-tier VALORANT pros in North America have reportedly earned $35,000 to $40,000 per month, while full Counter-Strike 2 rosters at tier-one organizations can cost upward of $240,000 combined monthly.",
+    "source_date": "2026-05-15",
+    "source_name": "Dignitas",
+    "source_url": "https://dignitas.gg/articles/can-esports-players-actually-make-a-living-from-competing",
+    "text": "Elite professional esports competitors in premier franchise leagues earn baseline team salaries reaching up to 40,000 USD per month regardless of tournament results.",
+    "unit": "USD"
+   },
+   {
+    "label": "reported",
+    "number": 400000.0,
+    "quote": "Free Fire World Series 2019 was held in November 2019 at Barra Olympic Park, Rio de Janeiro, and featured a prize pool of $400,000.",
+    "source_date": "2026-11-18",
+    "source_name": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Free_Fire_World_Series",
+    "text": "The inaugural Free Fire World Series held in Rio de Janeiro in November 2019 featured an initial prize pool of 400,000 USD.",
+    "unit": "USD"
+   },
+   {
+    "label": "official",
+    "number": 2000000.0,
+    "quote": "The FFWS 2021 SG brought to Singapore 18 teams from 11 regions as they competed for a US$2,000,000 prize pool – Free Fire's largest ever.",
+    "source_date": "2021-05-31",
+    "source_name": "Sea",
+    "source_url": "https://www.sea.com/news/detail?id=1026",
+    "text": "In May 2021, the Free Fire World Series Singapore scaled its tournament purse five-fold to a record 2,000,000 USD.",
+    "unit": "USD"
+   },
+   {
+    "label": "official",
+    "number": 5.4,
+    "quote": "The Finals of the Free Fire World Series 2021 Singapore (FFWS 2021 SG) hit a peak of 5.4 million concurrent viewers, excluding Chinese platforms, according to Esports Charts.",
+    "source_date": "2021-05-31",
+    "source_name": "Sea",
+    "source_url": "https://www.sea.com/news/detail?id=1026",
+    "text": "The Free Fire World Series 2021 Singapore set an all-time mobile esports peak of 5.4 million concurrent live viewers.",
+    "unit": "million viewers"
+   },
+   {
+    "label": "official",
+    "number": 500000.0,
+    "quote": "They took home the World Series title and US$500,000 in prize money after claiming 4 Booyahs and 48 kills en route to a staggering 113 points.",
+    "source_date": "2021-05-31",
+    "source_name": "Sea",
+    "source_url": "https://www.sea.com/news/detail?id=1026",
+    "text": "First-place champions Team Phoenix Force received 500,000 USD in prize money from the Free Fire World Series 2021 Singapore pool.",
+    "unit": "USD"
+   },
+   {
+    "label": "reported",
+    "number": 3000000.0,
+    "quote": "The championship featured a total prizepool of $3,000,000 USD.",
+    "source_date": "2024-12-08",
+    "source_name": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/PUBG_Mobile_Global_Championship_2024",
+    "text": "The 2024 PUBG Mobile Global Championship Grand Finals in London established a stabilized tournament prize pool of 3,000,000 USD.",
+    "unit": "USD"
+   }
+  ],
+  "long_scenes": [
+   {
+    "label": "official",
+    "vo": "Free Fire World Series jeetne wali team ko asal mein kitna milta hai? Ek asli misaal lijiye. Free Fire World Series 2021, Singapore."
+   },
+   {
+    "label": "official",
+    "vo": "Us final mein 11 ilaakon se 18 teams aayi thi. Inaam ka poora pool tha 2,000,000 dollar. Garena ke mutabik, us waqt tak Free Fire ka sabse bada pool."
+   },
+   {
+    "label": "official",
+    "vo": "Trophy uthayi Team Phoenix Force ne. Unhone 4 Booyah liye, Booyah yaani poora match jeetna, aakhir tak zinda rehna. Saath mein 48 kills, aur kul 113 points."
+   },
+   {
+    "label": "official",
+    "vo": "Inaam mila 500,000 dollar. Sunne mein bahut bada lagta hai. Lekin ek second rukiye. Pool tha 2,000,000 dollar. Champion ko poore pool ka sirf chautha hissa mila."
+   },
+   {
+    "label": "official",
+    "vo": "Baaki ka bada hissa kahan gaya? Woh baaki teams mein, unki rank ke hisaab se gaya. Yaani World Series jeet kar bhi, pool ka zyada paisa champion ke paas nahi aaya."
+   },
+   {
+    "label": "official",
+    "vo": "Aur yeh 500,000 dollar bhi kisi ek khiladi ke nahi the. Garena ke record mein inaam Team Phoenix Force ko mila. Ab woh rakam team ke andar bategi."
+   }
+  ],
+  "patch_tries": 1,
+  "target_minutes": null,
+  "title": "Esports ka *paisa* kahan se aata hai? 🎮",
+  "voice": "voice_7o0kddoq6q2z"
+ },
+ "updated": "2026-12-01T13:53:00+00:00",
+ "writer": "claude"
+}
