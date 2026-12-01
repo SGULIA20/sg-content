@@ -3,7 +3,7 @@ import json
 import re
 import shutil
 from dataclasses import dataclass, field
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Callable
 
@@ -292,6 +292,10 @@ def _visual_for(piece: Piece, i: int, scene: dict, deps: Deps, out_dir: Path, si
             return photo
     if is_story(piece):
         kind = "art"
+        if i in clip_scenes(piece):                                    # his clip is this scene's picture: its first frame stands in, nothing is painted
+            still = storyframe.clip_still(storyframe.SCENE_CLIPS / str(piece.id) / f"{i:02d}.mp4", out)
+            if still:
+                return still
     if kind == "avatar" and deps.cartoon and line is not None:
         wav, seconds = line
         return deps.cartoon(wav, seconds + assemble.PAD_S, size, out_dir / f"visual{i:02d}.mp4", v.get("prompt") or "explaining_front")
@@ -359,11 +363,46 @@ def _label_chips(piece: Piece, deps: Deps, out_dir: Path) -> dict:
     return {lab: deps.render_card("label", {"label": lab}, out_dir / f"label-{lab}.png", (400, 90)) for lab in lint.MYTH_LABELS}
 
 
+CLIPS_WAIT_HOURS = 20       # a Short's pictures are painted this long before its first slot at the latest (the evening before, about 19:00 WAT)
+
+
+def clip_scenes(piece: Piece) -> set:
+    """The scenes the founder's own moving clips cover (inbox/scenes/<piece id>/<scene>.mp4). No picture is painted or redrawn for them
+    (founder, 1 Dec 2026: 'Expenses are so much even we are not drawing images now': every scene was still painted, then hidden
+    under his clip)."""
+    folder = storyframe.SCENE_CLIPS / str(piece.id)
+    n = len((piece.script or {}).get("scenes") or [])
+    return {i for i in range(n) if (folder / f"{i:02d}.mp4").exists() and (folder / f"{i:02d}.mp4").stat().st_size > 50_000}
+
+
+def _now() -> datetime:
+    return datetime.now(timezone.utc)
+
+
+def clips_wait(piece: Piece) -> datetime | None:
+    """Until when a new-style Short waits, voiced but unpainted, for the founder's moving clips; None when it does not wait (founder,
+    1 Dec 2026: 'do job perfectly in one time ... retrying again and again wasting money'). Until 1 Dec every Short was painted and
+    assembled at once, then taken apart and assembled again when his clips came: Wednesday's Ramayana Short was put together five
+    times. Now the script and the voice are made first (the clip prompts need them), and the pictures for the scenes his clips do
+    not cover are painted ONCE: when his clips are in, or CLIPS_WAIT_HOURS before the first slot if none came."""
+    from .config import playbook
+    t = piece.topic or {}
+    if piece.kind != "short" or not playbook(piece.id) or not is_story(piece) or graphics(piece) or t.get("news") or t.get("extra"):
+        return None
+    if clip_scenes(piece):
+        return None
+    until = intro.earliest_slot_utc(piece) - timedelta(hours=CLIPS_WAIT_HOURS)
+    return until if _now() < until else None
+
+
 def picture_jobs(piece: Piece, deps: Deps) -> list:
     """[(prompt, refs, aspect)] for every drawn panel of a story piece plus its thumbnail picture, exactly as the per-scene calls build them."""
     from . import thumbs
     jobs = []
+    covered = clip_scenes(piece)
     for i, sc in enumerate((piece.script or {}).get("scenes", [])):
+        if i in covered:                                               # his clip is this scene's picture: nothing to paint
+            continue
         prompt = (sc.get("visual") or {}).get("prompt") or piece.script["hook"]
         hero = is_hero(piece, i)
         refs = [] if hero else (deps.cast_refs(prompt, channel=piece.channel) if deps.cast_refs else [])
@@ -607,6 +646,12 @@ def _make(piece: Piece, deps: Deps, root: Path = ROOT, dry_run: bool = False, pa
         pieces.save(pieces.transition(piece, "failed-voice", str(e)), root)
         return piece
     pieces.save(pieces.transition(piece, "voiced"), root)
+    until = None if dry_run else clips_wait(piece)
+    if until:                                                          # voiced, not painted: his clips decide which scenes need a picture at all
+        why = f"waiting for the founder's moving clips until {until:%d %b %H:%M} UTC; then the scenes without a clip are painted once"
+        if not (piece.reasons and piece.reasons[-1] == why):
+            pieces.save(pieces.transition(piece, "voiced", why), root)
+        return piece
     # 6-7: pictures and cards (every panel and the thumbnail go out as one half-price batch job first; the per-scene calls then hit the cache)
     try:
         if deps.art_batch and is_story(piece) and not graphics(piece):

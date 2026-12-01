@@ -48,3 +48,12 @@ def _no_music_downloads(monkeypatch):
     """Tests never fetch a real track from the internet (24 Nov 2026: a video build in the tests downloaded one)."""
     monkeypatch.setenv("SG_MUSIC", "0")
 
+
+
+@pytest.fixture(autouse=True)
+def _clips_wait_is_over(monkeypatch):
+    """The pipeline tests build a Short in one go. From 2 Dec 2026 a new-style Short waits, voiced and unpainted, for the founder's
+    moving clips until 20 hours before its slot (tests/test_paint_once.py tests that wait with its own clock); here the wait is over."""
+    from datetime import datetime, timezone
+    from engine import pipeline
+    monkeypatch.setattr(pipeline, "_now", lambda: datetime(2100, 1, 1, tzinfo=timezone.utc))
