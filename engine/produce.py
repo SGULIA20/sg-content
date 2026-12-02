@@ -61,6 +61,14 @@ def _nothing_to_do(root: Path, day, channel: str, kind: str) -> bool:
     return bool(piece and (piece.status in buffer.DONE or piece.status == "intro-wait"))
 
 
+def _waits_for_script_ok(root: Path, day, channel: str, kind: str) -> bool:
+    """A new-style long video that is written and waits for the founder's yes on its script (pipeline.script_wait)."""
+    if kind != "long":
+        return False
+    piece = pieces.load(slots.piece_id(day, channel, kind), root)
+    return bool(piece and piece.script and piece.status == "written" and pipeline.script_wait(piece))
+
+
 def _waits_for_clips(root: Path, day, channel: str, kind: str) -> bool:
     """A new-style Short that is written and voiced and waits for the founder's moving clips (pipeline.clips_wait): nothing is to be
     done for it until they come or the wait ends, so it must not use up one of the run's places (1 Dec 2026; the same fault as the
@@ -102,7 +110,8 @@ def run(root: Path = ROOT, today: date | None = None, max_pieces: int = MAX_DEFA
         plan_stale = _waits_for_todays_plan(root, now_utc)
         plan = [(d, c, k) for d, c, k in plan if not _waits_for_its_turn(root, d, c, k, today)]    # before the slice: far longs come first in the plan
         plan = [(d, c, k) for d, c, k in plan if not _nothing_to_do(root, d, c, k)]               # 1 Dec 2026: four runs in a row made nothing
-        plan = [(d, c, k) for d, c, k in plan if not _waits_for_clips(root, d, c, k)]             # a voiced Short waiting for his clips takes no place in the run
+        plan = [(d, c, k) for d, c, k in plan if not _waits_for_clips(root, d, c, k)]
+        plan = [(d, c, k) for d, c, k in plan if not _waits_for_script_ok(root, d, c, k)]         # a long whose script waits for his yes takes no place either             # a voiced Short waiting for his clips takes no place in the run
         for day, channel, kind in plan[:max_pieces]:
             pid = slots.piece_id(day, channel, kind)
             piece = pieces.load(pid, root) or pieces.Piece(id=pid, channel=channel, kind=kind, publish_day=day)
