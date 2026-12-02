@@ -405,6 +405,22 @@ def clips_wait(piece: Piece) -> datetime | None:
     return until if _now() < until else None
 
 
+SCRIPT_OK_HOURS = 30        # a long video's script waits for the founder's yes until this long before its slot (08:30 WAT the day before)
+
+
+def script_wait(piece: Piece) -> datetime | None:
+    """Until when a new-style long video waits, written but not voiced or painted, for the founder's yes on its script; None when it
+    does not wait (founder, 1 Dec 2026: 'do job perfectly in one time'; 2 Dec: 'send trojan horse script and thumbnail brief'). A long
+    costs about Rs 250 of pictures and 70 voice lines, and until now it was voiced and painted the moment it was written, so a script he
+    did not like was paid for twice. His yes is topic['script_ok'] (set by Claude when he says so). If no yes has come SCRIPT_OK_HOURS
+    before the slot, the video is made as written, so a day is never missed."""
+    from .config import playbook
+    if piece.kind != "long" or not playbook(piece.id) or (piece.topic or {}).get("script_ok"):
+        return None
+    until = intro.earliest_slot_utc(piece) - timedelta(hours=SCRIPT_OK_HOURS)
+    return until if _now() < until else None
+
+
 def picture_jobs(piece: Piece, deps: Deps) -> list:
     """[(prompt, refs, aspect)] for every drawn panel of a story piece plus its thumbnail picture, exactly as the per-scene calls build them."""
     from . import thumbs
@@ -631,6 +647,16 @@ def _make(piece: Piece, deps: Deps, root: Path = ROOT, dry_run: bool = False, pa
         (deps.pack_send or promptpack.send)(piece, text)
         if piece.status != "awaiting-clips":
             pieces.save(pieces.transition(piece, "awaiting-clips"), root)
+        return piece
+    until = None if dry_run else script_wait(piece)
+    if until:                                                          # written, not voiced or painted: the founder reads the script first
+        why = f"script written; waiting for the founder's yes until {until:%d %b %H:%M} UTC, then it is voiced and painted as written"
+        if not (piece.reasons and piece.reasons[-1] == why):
+            pieces.save(pieces.transition(piece, "written", why), root)
+            words = sum(len(str(sc.get("vo", "")).split()) for sc in script.get("scenes", []))
+            (deps.intro_notify or (lambda text: None))(
+                f"📝 {piece.id}: the script is written ({len(script.get('scenes', []))} scenes, {words} words): {str(script.get('title', ''))[:80]}. "
+                f"Nothing is voiced or painted until you say yes; without a yes it is made as written on {until:%d %b %H:%M} UTC.")
         return piece
     # 5: voice
     lines = []

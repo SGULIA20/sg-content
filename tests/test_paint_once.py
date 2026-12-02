@@ -85,3 +85,23 @@ def test_a_short_waiting_for_clips_takes_no_place_in_a_run(tmp_path, monkeypatch
     assert not produce._waits_for_clips(tmp_path, p.publish_day, "arthvan", "long")
     monkeypatch.setattr(pipeline, "_now", lambda: slot - timedelta(hours=10))
     assert not produce._waits_for_clips(tmp_path, p.publish_day, "arthvan", "short")       # the wait is over: it is painted in this run
+
+
+def test_a_new_style_long_waits_for_his_yes_on_the_script_until_30_hours_before_its_slot(tmp_path, monkeypatch):
+    """Founder, 2 Dec 2026: the script is sent to him as text before anything is voiced or painted."""
+    from engine import pieces, produce
+    p = P(kind="long", day="2026-12-08")
+    slot = intro.earliest_slot_utc(p)
+    monkeypatch.setattr(pipeline, "_now", lambda: slot - timedelta(hours=100))
+    assert pipeline.script_wait(p) == slot - timedelta(hours=pipeline.SCRIPT_OK_HOURS)
+    assert pipeline.script_wait(P(kind="long", day="2026-12-01")) is None            # made before the playbook: as before
+    assert pipeline.script_wait(P(kind="short", day="2026-12-08")) is None           # a Short waits for clips, not for this
+    p.status = "written"
+    pieces.save(p, tmp_path)
+    assert produce._waits_for_script_ok(tmp_path, p.publish_day, "arthvan", "long")
+    p.topic["script_ok"] = True                                                      # his yes
+    pieces.save(p, tmp_path)
+    assert pipeline.script_wait(p) is None and not produce._waits_for_script_ok(tmp_path, p.publish_day, "arthvan", "long")
+    q = P(kind="long", day="2026-12-08")
+    monkeypatch.setattr(pipeline, "_now", lambda: slot - timedelta(hours=29))
+    assert pipeline.script_wait(q) is None                                           # no yes came: it is made as written, the day is not missed
