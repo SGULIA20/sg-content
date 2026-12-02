@@ -195,8 +195,18 @@ def _pick_topic(piece: Piece, deps: Deps, root: Path, used: set) -> dict | None:
     planned = weekly.topic_for(root, piece, used)                    # 8 Nov 2026: the weekly YouTube research plan outranks a remake of our own weak Reel
     from . import themes
     # 19 Nov 2026: this early return skipped the day-to-day theme rule, so the 26 Nov SG-MYTH long was a Ramayan story two days after one
-    if planned and (planned.get("trend") or planned.get("viral") or themes.allowed(planned, themes.blocked(root, piece), piece.channel)):   # a viral subject does not wait its turn
+    if planned and (planned.get("locked") or planned.get("trend") or planned.get("viral") or themes.allowed(planned, themes.blocked(root, piece), piece.channel)):   # a viral subject does not wait its turn; the founder's own choice is never turned down by the theme rule
         return planned
+    own = (weekly.load(Path(root) / "content" / "weekly-plan.json").get("entries") or {}).get(piece.id) or {}
+    if own.get("locked"):
+        # founder, 2 Dec 2026, on his December chart: "do not change anything until not told by me; if any limitations then before
+        # change let me know clearly". His topic could not be made (its research found nothing): nothing is put in its place.
+        from . import once
+        if once.fresh(f"locked-topic-failed:{piece.id}", str(own.get("id")), root=root):
+            (deps.intro_notify or (lambda text: None))(
+                f"🔒 {piece.id}: your chosen topic could not be made ({str(own.get('title') or '')[:80]}). Nothing was put in its place. "
+                f"Tell me whether to try it again, change its angle, or give another topic.")
+        return None
     slot = piece.id == slots.piece_id(piece.publish_day, piece.channel, piece.kind)      # a daily slot, not an extra or a news Reel
     tell = deps.intro_notify or (lambda text: None)
     if slot:
