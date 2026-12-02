@@ -141,7 +141,7 @@
   "cost": {
    "inr": 0.0,
    "usd": 0.185858,
-   "voice": 1
+   "voice": 16
   },
   "drafts": 2
  },
@@ -150,7 +150,8 @@
  "reasons": [
   "try 1: numbers without a source: 1e+07, 1e+07, 1e+07, 1e+07, 1e+07",
   "voice synthesis failed (402): Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ",
-  "1 Dec 2026, before voicing: the dollar figures are said the Indian way (20 lakh, 5 lakh) and the investment line is out of a video about a game's prize money"
+  "1 Dec 2026, before voicing: the dollar figures are said the Indian way (20 lakh, 5 lakh) and the investment line is out of a video about a game's prize money",
+  "waiting for the founder's moving clips until 02 Dec 18:30 UTC; then the scenes without a clip are painted once"
  ],
  "script": {
   "captions": {
@@ -394,7 +395,7 @@
   },
   "title": "Free Fire champion ko *kitna* milta hai? 🎮"
  },
- "status": "failed-voice",
+ "status": "voiced",
  "timings": [],
  "topic": {
   "from_long": "2026-12-02-sglearning-long",
@@ -563,6 +564,6 @@
   "title": "Esports ka *paisa* kahan se aata hai? 🎮",
   "voice": "voice_7o0kddoq6q2z"
  },
- "updated": "2026-12-01T13:53:00+00:00",
+ "updated": "2026-12-02T04:24:10+00:00",
  "writer": "claude"
 }
