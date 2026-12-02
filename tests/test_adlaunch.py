@@ -214,3 +214,20 @@ def test_conversion_is_created_once_and_its_public_ids_are_printed():
     n = len(calls)
     assert adlaunch.conversion(CFG, {}, notify=sent.append, call=call, token="t", live=True) == 0   # already there: nothing created twice
     assert len(calls) == n
+
+
+def test_inspect_only_reads_and_a_refused_question_does_not_hide_the_rest():
+    """Founder, 2 Dec 2026: a look at the account before the ads' goal is changed to subscribers and views."""
+    asked, lines = [], []
+    def call(method, url, tok, json_body=None, headers=None):
+        assert url.endswith(":search"), "inspect must never change anything"
+        asked.append(json_body["query"])
+        if "product_link" in json_body["query"]:
+            return 400, {}, {"error": {"message": "unknown resource"}}
+        if "FROM conversion_action" in json_body["query"]:
+            return 200, {}, {"results": [{"conversionAction": {"name": "YouTube channel subscriptions", "type": "YOUTUBE_HOSTED"}}]}
+        return 200, {}, {"results": []}
+    assert adlaunch.inspect(CFG, {}, call=call, token="t", out=lines.append) == 0
+    assert len(asked) == len(adlaunch.INSPECT)
+    text = "\n".join(lines)
+    assert "YouTube channel subscriptions" in text and "refused:" in text and "(none)" in text
