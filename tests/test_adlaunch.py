@@ -156,6 +156,23 @@ def test_extend_moves_only_the_end_date():
     assert "was 2026-11-13" in sent[0] and "until 2027-01-31" in sent[0]
 
 
+def test_extend_can_be_kept_to_one_channel():
+    """Founder, 2 Dec 2026: December's ads for SG-MYTH-WORLD only; the Learning with SG campaign stays ended."""
+    calls, sent = [], []
+    def call(method, url, tok, json_body=None, headers=None):
+        if url.endswith(":search"):
+            return 200, {}, {"results": [
+                {"campaign": {"resourceName": "customers/1/campaigns/5", "name": "SG test 2026-10-31 Learning with SG", "endDateTime": "2026-11-30 23:59:59"}},
+                {"campaign": {"resourceName": "customers/1/campaigns/6", "name": "SG test 2026-10-31 SG-MYTH-WORLD", "endDateTime": "2026-11-30 23:59:59"}}]}
+        calls.append(json_body); return 200, {}, {}
+    cfg = {**CFG, "run_until": "2026-12-31", "run_only": ["SG-MYTH-WORLD"]}
+    assert adlaunch.extend(cfg, {}, notify=sent.append, call=call, token="t") == 0
+    ops = calls[0]["mutateOperations"]
+    assert len(ops) == 1 and ops[0]["campaignOperation"]["update"] == {"resourceName": "customers/1/campaigns/6", "endDateTime": "2026-12-31 23:59:59"}
+    assert "SG-MYTH-WORLD" in sent[0] and "Learning with SG" not in sent[0]
+    assert adlaunch.extend({**cfg, "run_only": ["nothing like it"]}, {}, notify=sent.append, call=call, token="t") == 1 and len(calls) == 1
+
+
 def test_no_cost_per_subscriber_pause_with_the_new_limits():
     from engine import ads
     cfg = {"limits": {"USD": {"monthly_cap": 330, "budget_per_channel": 70}}}
