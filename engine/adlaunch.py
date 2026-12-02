@@ -162,6 +162,9 @@ def set_budgets(cfg: dict | None = None, env=None, notify=telegram.send, call=ad
         return 1
     rows = ads.search(cid, "SELECT campaign.name, campaign.status, campaign_budget.resource_name, campaign_budget.amount_micros FROM campaign "
                            "WHERE campaign.name LIKE 'SG test %' AND campaign.status != 'REMOVED'", tok, cfg, call)
+    only = [str(x).lower() for x in (cfg.get("run_only") or [])]         # founder, 2 Dec 2026: December's ads for SG-MYTH-WORLD only
+    if only:
+        rows = [r for r in rows if any(x in r["campaign"]["name"].lower() for x in only)]
     ops = [{"campaignBudgetOperation": {"update": {"resourceName": r["campaignBudget"]["resourceName"], "amountMicros": daily_micros(budget)},
                                         "updateMask": "amount_micros"}} for r in rows]
     if not ops:

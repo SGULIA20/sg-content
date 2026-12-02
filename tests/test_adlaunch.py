@@ -95,6 +95,24 @@ def test_set_budgets_fixes_the_test_campaigns_and_never_resumes():
     assert "$1.50 a day" in sent[0] and "stay paused" in sent[0]
 
 
+def test_set_budgets_can_be_kept_to_one_channel():
+    """Founder, 2 Dec 2026: 'Change budget to USD 10 for SGmyth till 31st Dec'; the ended Learning with SG campaign is not touched."""
+    calls, sent = [], []
+    def call(method, url, tok, json_body=None, data=None, headers=None):
+        if url.endswith(":search") and "currency_code" in json_body["query"]:
+            return 200, {}, {"results": [{"customer": {"currencyCode": "USD"}}]}
+        if url.endswith(":search"):
+            return 200, {}, {"results": [
+                {"campaign": {"name": "SG test 2026-10-31 Learning with SG", "status": "ENABLED"}, "campaignBudget": {"resourceName": "customers/1/campaignBudgets/7"}},
+                {"campaign": {"name": "SG test 2026-10-31 SG-MYTH-WORLD", "status": "ENABLED"}, "campaignBudget": {"resourceName": "customers/1/campaignBudgets/8"}}]}
+        calls.append(json_body); return 200, {}, {}
+    cfg = {"customer_id": "601-481-4549", "limits": {"USD": {"budget_per_channel": 140}}, "run_only": ["SG-MYTH-WORLD"]}
+    assert adlaunch.set_budgets(cfg, {}, notify=sent.append, call=call, token="t", live=True) == 0
+    ops = calls[0]["mutateOperations"]
+    assert len(ops) == 1 and ops[0]["campaignBudgetOperation"]["update"] == {"resourceName": "customers/1/campaignBudgets/8", "amountMicros": "10000000"}
+    assert "$10 a day" in sent[0] and "Learning with SG" not in sent[0]
+
+
 def _resume_api(calls, budgets):
     def call(method, url, tok, json_body=None, data=None, headers=None):
         if url.endswith(":search") and "currency_code" in json_body["query"]:

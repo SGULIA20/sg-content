@@ -14,7 +14,7 @@
   },
   "USD": {
    "monthly_cap": 300,
-   "budget_per_channel": 70
+   "budget_per_channel": 140
   }
  },
  "_limits_note": "Founder, 1 Nov 2026: a 1-month trial without pausing, to 30 Nov 2026; December only if the founder says go after the review. $5 a day per channel (budget_per_channel 70 over the 14-day formula = $5/day), about $310 a month for both; monthly_cap 300: the founder's hard limit per month (1 Nov 2026); the watch pauses both campaigns if a month's spend reaches it. No cost-per-subscriber pause. Earlier: $1.50 a day refused by Google's $5 Demand Gen floor (31 Oct).",
@@ -36,5 +36,5 @@
  "run_only": [
   "SG-MYTH-WORLD"
  ],
- "_run_note": "Founder, 2 Dec 2026: 'can we do ad till 31st Dec for SGMYTHWORLD only?' Both campaigns ended on 30 Nov (their end date was never moved when he renewed) and views fell at once. December: SG-MYTH-WORLD only, to 31 Dec, same $5 a day (about $150 for the month); the Learning with SG campaign stays ended. run_only: the end date is moved only for campaigns whose name holds one of these words."
+ "_run_note": "Founder, 2 Dec 2026: 'can we do ad till 31st Dec for SGMYTHWORLD only?' Both campaigns ended on 30 Nov (their end date was never moved when he renewed) and views fell at once. December: SG-MYTH-WORLD only, to 31 Dec, same $5 a day (about $150 for the month); the Learning with SG campaign stays ended. run_only: the end date is moved only for campaigns whose name holds one of these words. Later the same day: 'Change budget to USD 10 for SGmyth till 31st Dec. Let us analyse what will going to happen': budget_per_channel 140 over the 14-day formula = $10 a day, about $300 for 2-31 Dec, which is the monthly cap (the watch pauses the campaign if the month's spend reaches it). The budget step also keeps to run_only, so the ended Learning with SG campaign is not touched."
 }
