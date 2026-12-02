@@ -159,6 +159,12 @@ def run(root: Path = ROOT, today: date | None = None, max_pieces: int = MAX_DEFA
                 gitsync.safe_commit(root, "produce: long-video Story cards")
         except Exception as e:
             print(f"teaser cards: {e}", flush=True)
+    if not dry_run and teaser_cards is not None:
+        try:                                                # the spoken Story trailer of an uploaded long that has none (2 Dec 2026)
+            if pipeline.backfill_trailers(root, deps, now_utc):
+                gitsync.safe_commit(root, "produce: long-video Story trailers")
+        except Exception as e:
+            print(f"story trailers: {e}", flush=True)
     _log_run(root, {"day": today.isoformat(), "at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "ok": ok,
                     "dry_run": dry_run, "made": made, "stopped": stopped})
     text = digest.run_summary(root, today)
