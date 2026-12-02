@@ -72,6 +72,8 @@ jobs:
           elif [ "${{ github.event.inputs.launch }}" = "status" ]; then python -m engine.ads --status
           elif [ "${{ github.event.inputs.launch }}" = "ypp" ]; then python -m engine.yppstatus
           elif [ "${{ github.event.inputs.launch }}" = "inspect" ]; then python -m engine.adlaunch --inspect
+          elif [ "${{ github.event.inputs.launch }}" = "goal-check" ]; then python -m engine.adlaunch --goal
+          elif [ "${{ github.event.inputs.launch }}" = "goal-live" ]; then python -m engine.adlaunch --goal --live
           elif [ "${{ github.event.inputs.launch }}" = "extend-check" ]; then python -m engine.adlaunch --extend
           elif [ "${{ github.event.inputs.launch }}" = "extend-live" ]; then python -m engine.adlaunch --extend --live
           elif [ "${{ github.event.inputs.launch }}" = "conversion-check" ]; then python -m engine.adlaunch --conversion
