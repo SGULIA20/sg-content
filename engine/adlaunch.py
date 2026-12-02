@@ -324,9 +324,54 @@ def conversion(cfg: dict | None = None, env=None, notify=telegram.send, call=ads
     return 0 if tag and send_to else 1
 
 
+INSPECT = [
+    ("campaigns: how each bids and what it is told to count",
+     "SELECT campaign.name, campaign.status, campaign.advertising_channel_type, campaign.bidding_strategy_type, campaign.end_date_time, "
+     "campaign.primary_status FROM campaign WHERE campaign.name LIKE 'SG test %' AND campaign.status != 'REMOVED'"),
+    ("conversion actions in the account (a linked YouTube channel adds subscription and follow-on view actions)",
+     "SELECT conversion_action.name, conversion_action.type, conversion_action.category, conversion_action.status, "
+     "conversion_action.primary_for_goal, conversion_action.origin FROM conversion_action WHERE conversion_action.status != 'REMOVED'"),
+    ("the goals each test campaign may bid for",
+     "SELECT campaign.name, campaign_conversion_goal.category, campaign_conversion_goal.origin, campaign_conversion_goal.biddable "
+     "FROM campaign_conversion_goal WHERE campaign.name LIKE 'SG test %'"),
+    ("the account's default goals",
+     "SELECT customer_conversion_goal.category, customer_conversion_goal.origin, customer_conversion_goal.biddable FROM customer_conversion_goal"),
+    ("links to other Google products (a YouTube channel link shows here)",
+     "SELECT product_link.resource_name, product_link.type FROM product_link"),
+    ("data links (YouTube videos or channels)",
+     "SELECT data_link.resource_name, data_link.type, data_link.status FROM data_link"),
+    ("the ads: where a click goes and which videos they show",
+     "SELECT campaign.name, ad_group_ad.ad.type, ad_group_ad.ad.final_urls, ad_group_ad.ad.name FROM ad_group_ad "
+     "WHERE campaign.name LIKE 'SG test %' AND ad_group_ad.status != 'REMOVED'"),
+]
+
+
+def inspect(cfg: dict | None = None, env=None, call=ads.call_full, token=None, out=print) -> int:
+    """Read-only (founder, 2 Dec 2026: 'Change goal to views and subscribers', then 'yes push' for this look first): what the account
+    holds that a subscribers-and-views goal needs. Each question is asked on its own, so one that Google refuses does not hide the
+    rest. Changes nothing; nothing is sent to Telegram."""
+    cfg = ads.settings() if cfg is None else cfg
+    cid = str(cfg.get("customer_id", "")).replace("-", "")
+    tok = token or ads.access_token(env)
+    for title, query in INSPECT:
+        out(f"== {title}")
+        try:
+            rows = ads.search(cid, query, tok, cfg, call)
+        except Exception as e:                                # noqa: BLE001  a refused question is itself an answer
+            out(f"   refused: {secrets.scrub(str(e))[:400]}")
+            continue
+        if not rows:
+            out("   (none)")
+        for r in rows[:60]:
+            out("   " + json.dumps(r, ensure_ascii=False, sort_keys=True)[:600])
+    return 0
+
+
 def main(argv=None) -> int:
     argv = sys.argv[1:] if argv is None else argv
     try:
+        if "--inspect" in argv:
+            return inspect()
         if "--conversion" in argv:
             return conversion(live="--live" in argv)
         if "--extend" in argv:
