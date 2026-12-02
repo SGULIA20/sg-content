@@ -369,6 +369,8 @@ def reserve_for(root: Path, piece, used: set, path: Path | None = None) -> dict 
     tail = f"-{piece.channel}-{piece.kind}"
     for pid in sorted(entries):
         e = entries[pid]
+        if e.get("locked"):                                          # the founder's own choice for that day is never lent to another
+            continue
         if pid > piece.id and pid.endswith(tail) and pid not in started and e.get("id") and e["id"] not in used:
             return {**e, "borrowed_from": pid}
     return None
@@ -407,7 +409,10 @@ def run(root: Path = ROOT, today: date | None = None, env=None, ask=_ask_claude,
     rows = rows if rows is not None else research(env)
     open_ids = {s[0] for s in open_slots(root, today)}
     old = (load(Path(root) / "content" / "weekly-plan.json").get("entries") or {})
-    keep = {k: v for k, v in old.items() if v.get("locked") and k in open_ids}          # the founder's approved topics for slots not started yet
+    # the founder's approved topics for slots not started yet. 2 Dec 2026: also those beyond the planner's 21 days (his December chart
+    # runs to the 31st; an entry outside the window was dropped at the next morning's search)
+    started = {p.id for p in pieces.list_all(root) if p.status in buffer.DONE or p.script or p.status in ("intro-wait", "writing", "researched")}
+    keep = {k: v for k, v in old.items() if v.get("locked") and k not in started and (k in open_ids or k[:10] >= today.isoformat())}
     plan = build(root, today, rows, ask, keep=keep)
     if not dry:
         save(plan, Path(root) / "content" / "weekly-plan.json")
