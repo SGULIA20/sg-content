@@ -324,6 +324,57 @@ def conversion(cfg: dict | None = None, env=None, notify=telegram.send, call=ads
     return 0 if tag and send_to else 1
 
 
+GOAL_KEEP = {("ENGAGEMENT", "YOUTUBE_HOSTED"), ("YOUTUBE_FOLLOW_ON_VIEWS", "YOUTUBE_HOSTED")}     # channel subscriptions and follow-on views
+
+
+def goal(cfg: dict | None = None, env=None, notify=telegram.send, call=ads.call_full, token=None, live: bool = False) -> int:
+    """Turns the run_only test campaign from 'Maximize clicks' to 'Maximize conversions' that counts ONLY YouTube channel
+    subscriptions and follow-on views (founder, 2 Dec 2026: 'Change goal to views and subscribers', after 80 clicks cost $0.16:
+    a fifth of a cent a click buys accidental taps, and in November 41,000 clicks gave 1,500 views). The campaign's other goals
+    (app installs, the ScoreMyBiz form) stop being bid for on this campaign only. Check-only unless live; budget, end date,
+    status and ads are untouched."""
+    sent = notify
+
+    def notify(text):                                         # also in the run log
+        print(text, flush=True)
+        sent(text)
+    cfg = ads.settings() if cfg is None else cfg
+    only = [str(x).lower() for x in (cfg.get("run_only") or [])]
+    if not only:
+        notify("📣 Ads goal: no run_only campaign named in content/ads.json; nothing changed.")
+        return 1
+    cid = str(cfg.get("customer_id", "")).replace("-", "")
+    tok = token or ads.access_token(env)
+    camps = [r["campaign"] for r in ads.search(cid, "SELECT campaign.resource_name, campaign.name, campaign.bidding_strategy_type FROM campaign "
+                                                    "WHERE campaign.name LIKE 'SG test %' AND campaign.status != 'REMOVED'", tok, cfg, call)
+             if any(x in r["campaign"]["name"].lower() for x in only)]
+    if len(camps) != 1:
+        notify(f"📣 Ads goal: expected one campaign for {', '.join(only)}, found {len(camps)}; nothing changed.")
+        return 1
+    camp = camps[0]
+    goals = [r["campaignConversionGoal"] for r in ads.search(
+        cid, "SELECT campaign.resource_name, campaign_conversion_goal.resource_name, campaign_conversion_goal.category, campaign_conversion_goal.origin, "
+             f"campaign_conversion_goal.biddable FROM campaign_conversion_goal WHERE campaign.resource_name = '{camp['resourceName']}'", tok, cfg, call)]
+    have = {(g.get("category"), g.get("origin")) for g in goals}
+    if not GOAL_KEEP <= have:
+        notify("📣 Ads goal: the account has no YouTube subscription and follow-on view goals for this campaign (is the channel linked to "
+               "Google Ads?); nothing changed.")
+        return 1
+    ops = [{"campaignConversionGoalOperation": {"update": {"resourceName": g["resourceName"], "biddable": (g.get("category"), g.get("origin")) in GOAL_KEEP},
+                                                "updateMask": "biddable"}} for g in goals]
+    ops.append({"campaignOperation": {"update": {"resourceName": camp["resourceName"], "maximizeConversions": {"targetCpaMicros": "0"}},
+                                      "updateMask": "maximize_conversions.target_cpa_micros"}})
+    status, _h, body = call("POST", f"{ads.API}/customers/{cid}/googleAds:mutate", tok,
+                            json_body={"mutateOperations": ops, "validateOnly": not live}, headers=ads._headers(cfg))
+    if status != 200:
+        notify(f"📣 Ads goal {'FAILED' if live else 'check found problems'} ({status}):\n{secrets.scrub(ads.errors_text(body))[:2000]}")
+        return 1
+    off = ", ".join(sorted(f"{c} ({o})".lower() for c, o in have - GOAL_KEEP)) or "none"
+    notify(f"📣 Ads goal {'set' if live else 'check passed'}: {camp['name']} goes from {camp.get('biddingStrategyType', '?')} to Maximize conversions, "
+           f"counting only YouTube channel subscriptions and follow-on views (no longer bid for on this campaign: {off}). Budget and end date unchanged.")
+    return 0
+
+
 INSPECT = [
     ("campaigns: how each bids and what it is told to count",
      "SELECT campaign.name, campaign.status, campaign.advertising_channel_type, campaign.bidding_strategy_type, campaign.end_date_time, "
@@ -372,6 +423,8 @@ def main(argv=None) -> int:
     try:
         if "--inspect" in argv:
             return inspect()
+        if "--goal" in argv:
+            return goal(live="--live" in argv)
         if "--conversion" in argv:
             return conversion(live="--live" in argv)
         if "--extend" in argv:

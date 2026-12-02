@@ -231,3 +231,41 @@ def test_inspect_only_reads_and_a_refused_question_does_not_hide_the_rest():
     assert len(asked) == len(adlaunch.INSPECT)
     text = "\n".join(lines)
     assert "YouTube channel subscriptions" in text and "refused:" in text and "(none)" in text
+
+
+def _goal_api(calls, goals=None):
+    goals = goals if goals is not None else [("DOWNLOAD", "APP"), ("SUBMIT_LEAD_FORM", "WEBSITE"), ("ENGAGEMENT", "YOUTUBE_HOSTED"), ("YOUTUBE_FOLLOW_ON_VIEWS", "YOUTUBE_HOSTED")]
+    def call(method, url, tok, json_body=None, headers=None):
+        if url.endswith(":search") and "FROM campaign_conversion_goal" in json_body["query"]:
+            return 200, {}, {"results": [{"campaignConversionGoal": {"resourceName": f"customers/1/campaignConversionGoals/6~{c}~{o}", "category": c, "origin": o, "biddable": True}} for c, o in goals]}
+        if url.endswith(":search"):
+            return 200, {}, {"results": [
+                {"campaign": {"resourceName": "customers/1/campaigns/5", "name": "SG test 2026-10-31 Learning with SG", "biddingStrategyType": "TARGET_CPA"}},
+                {"campaign": {"resourceName": "customers/1/campaigns/6", "name": "SG test 2026-10-31 SG-MYTH-WORLD", "biddingStrategyType": "TARGET_SPEND"}}]}
+        calls.append(json_body); return 200, {}, {}
+    return call
+
+
+def test_the_goal_becomes_subscribers_and_views_on_the_named_campaign_only():
+    """Founder, 2 Dec 2026: 'Change goal to views and subscribers' (80 clicks had cost $0.16)."""
+    calls, sent = [], []
+    cfg = {**CFG, "run_only": ["SG-MYTH-WORLD"]}
+    assert adlaunch.goal(cfg, {}, notify=sent.append, call=_goal_api(calls), token="t") == 0
+    body = calls[0]
+    assert body["validateOnly"] is True                                    # check-only unless live
+    goals = {o["campaignConversionGoalOperation"]["update"]["resourceName"].split("~", 1)[1]: o["campaignConversionGoalOperation"]["update"]["biddable"]
+             for o in body["mutateOperations"] if "campaignConversionGoalOperation" in o}
+    assert goals == {"DOWNLOAD~APP": False, "SUBMIT_LEAD_FORM~WEBSITE": False, "ENGAGEMENT~YOUTUBE_HOSTED": True, "YOUTUBE_FOLLOW_ON_VIEWS~YOUTUBE_HOSTED": True}
+    camp = [o["campaignOperation"] for o in body["mutateOperations"] if "campaignOperation" in o]
+    assert len(camp) == 1 and camp[0]["update"]["resourceName"] == "customers/1/campaigns/6" and "maximizeConversions" in camp[0]["update"]
+    assert set(camp[0]["update"]) == {"resourceName", "maximizeConversions"}            # budget, end date and status untouched
+    assert "check passed" in sent[0] and "SG-MYTH-WORLD" in sent[0] and "Learning with SG" not in sent[0]
+    assert adlaunch.goal(cfg, {}, notify=sent.append, call=_goal_api(calls), token="t", live=True) == 0 and calls[1]["validateOnly"] is False
+
+
+def test_the_goal_is_not_changed_without_a_named_campaign_or_without_the_youtube_goals():
+    calls, sent = [], []
+    assert adlaunch.goal(CFG, {}, notify=sent.append, call=_goal_api(calls), token="t", live=True) == 1 and not calls
+    cfg = {**CFG, "run_only": ["SG-MYTH-WORLD"]}
+    assert adlaunch.goal(cfg, {}, notify=sent.append, call=_goal_api(calls, [("DOWNLOAD", "APP")]), token="t", live=True) == 1 and not calls
+    assert "channel linked" in sent[-1]
