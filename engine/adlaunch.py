@@ -242,8 +242,9 @@ def youtube_only(cfg: dict | None = None, env=None, notify=telegram.send, call=a
 
 
 def extend(cfg: dict | None = None, env=None, notify=telegram.send, call=ads.call_full, token=None, live: bool = False) -> int:
-    """Moves every test campaign's end date to content/ads.json run_until (founder, 1 Nov 2026: "continue with ads, don't pause for
-    next 3 months"). Check-only unless live; never changes budget or status."""
+    """Moves the test campaigns' end date to content/ads.json run_until (founder, 1 Nov 2026: "continue with ads, don't pause for
+    next 3 months"); with run_only (a list of words), only the campaigns whose name holds one of them. Check-only unless live; never
+    changes budget or status."""
     sent = notify
 
     def notify(text):                                         # also in the run log
@@ -258,6 +259,9 @@ def extend(cfg: dict | None = None, env=None, notify=telegram.send, call=ads.cal
     tok = token or ads.access_token(env)
     rows = ads.search(cid, "SELECT campaign.resource_name, campaign.name, campaign.end_date_time FROM campaign "
                            "WHERE campaign.name LIKE 'SG test %' AND campaign.status != 'REMOVED'", tok, cfg, call)
+    only = [str(x).lower() for x in (cfg.get("run_only") or [])]         # founder, 2 Dec 2026: December's ads for SG-MYTH-WORLD only
+    if only:
+        rows = [r for r in rows if any(x in r["campaign"]["name"].lower() for x in only)]
     ops = [{"campaignOperation": {"update": {"resourceName": r["campaign"]["resourceName"], "endDateTime": f"{until} 23:59:59"},
                                   "updateMask": "end_date_time"}} for r in rows]
     if not ops:
