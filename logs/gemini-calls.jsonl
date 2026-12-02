@@ -2094,3 +2094,5 @@
 {"at": "2026-12-02T04:23:54+00:00", "model": "gemini-3.8-flash", "caller": "voice.transcribe", "status": 200, "attempt": 0, "in": 181, "out": 29, "thought": 0, "search": false, "search_queries": 0, "modalities": []}
 {"at": "2026-12-02T04:24:01+00:00", "model": "gemini-3.8-flash", "caller": "voice.transcribe", "status": 200, "attempt": 0, "in": 229, "out": 35, "thought": 145, "search": false, "search_queries": 0, "modalities": []}
 {"at": "2026-12-02T04:24:10+00:00", "model": "gemini-3.8-flash", "caller": "voice.transcribe", "status": 200, "attempt": 0, "in": 216, "out": 33, "thought": 395, "search": false, "search_queries": 0, "modalities": []}
+{"at": "2026-12-02T05:55:42+00:00", "model": "gemini-3.8-flash", "caller": "research.fact_sheet", "status": 200, "attempt": 0, "in": 2422, "out": 3066, "thought": 7988, "search": true, "search_queries": 0, "modalities": []}
+{"at": "2026-12-02T05:56:56+00:00", "model": "gemini-3.8-flash", "caller": "research.fact_sheet", "status": 200, "attempt": 0, "in": 1517, "out": 3720, "thought": 6249, "search": true, "search_queries": 3, "modalities": []}
