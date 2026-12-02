@@ -199,6 +199,8 @@ def suspense_trailer(piece, panels: list, out_dir: Path, ask=None, say=None, ren
     seconds = min(limit, round(total + 0.3, 2))
     step = max(1, len(panels) // len(lines))
     chosen = [panels[min(len(panels) - 1, (i * step) + step // 2)] for i in range(len(lines))]     # spread over the whole video, not its start
+    chosen[-1] = panels[0]                                               # the closing line sits on the video's opening picture (2 Dec 2026: the
+                                                                         # Ekalavya trailer closed on a modern meeting room from a late scene)
     en = lang.english(piece)
     base = {**storyframe.brand(piece.channel, piece), "logo_path": storyframe.logo(piece.channel, 320),
             "new": "NEW VIDEO" if en else "NAYA VIDEO", "full": "Full video on YouTube" if en else "Poora video YouTube par",

@@ -79,3 +79,39 @@ def test_jpeg_results_are_stored_as_png(tmp_path):
         {"response": {"candidates": [{"content": {"parts": [{"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(buf.getvalue()).decode()}}]}}]}}]}}}
     assert artbatch.collect(data, ["t1"], tmp_path, tmp_path / "s.json", date(2026, 10, 22)) == []
     assert (tmp_path / "t1.png").read_bytes()[:8] == b"\x89PNG\r\n\x1a\n"
+
+
+def test_a_lost_cache_is_refilled_from_the_earlier_order_and_nothing_is_ordered_or_counted_twice(tmp_path, monkeypatch):
+    """Founder, 2 Dec 2026: 'Why Rs 1000 for long video ... it suppose to be cheaper'. Three longs had their whole picture set ordered
+    twice because a stopped run lost its cache; the first order's pictures were still at Google."""
+    monkeypatch.setattr(artbatch, "LEDGER", tmp_path / "ledger.jsonl")
+    spend = tmp_path / "spend.json"
+    jobs = [("a street", [], "16:9"), ("a face", [], "16:9")]
+    posts = []
+    def post(url, body, key):
+        posts.append(body); return 200, {"name": f"batches/order{len(posts)}"}
+    kw = dict(key="k", spend=spend, today=date(2026, 12, 2), post=post, get=lambda name, key: _done(2), sleep=lambda s: None)
+    first = tmp_path / "cache1"
+    assert artbatch.paint_piece(_piece(), jobs, cache_dir=first, **kw) == "ready" and len(posts) == 1
+    paid = json.loads(spend.read_text())["2026-12-02"]["inr"]
+    second = tmp_path / "cache2"                                   # the run was stopped: the cache it filled is gone
+    assert artbatch.paint_piece(_piece(), jobs, cache_dir=second, **kw) == "ready"
+    assert len(posts) == 1, "no second order"
+    assert len(list(second.glob("*.png"))) == 2 and json.loads(spend.read_text())["2026-12-02"]["inr"] == paid
+
+
+def test_an_old_or_unreadable_earlier_order_does_not_stop_the_new_one(tmp_path, monkeypatch):
+    from datetime import datetime, timedelta, timezone
+    ledger = tmp_path / "ledger.jsonl"
+    monkeypatch.setattr(artbatch, "LEDGER", ledger)
+    tag = art.cache_tag("a street", [], "16:9", art.MODEL)
+    old = (datetime.now(timezone.utc) - timedelta(hours=60)).isoformat()
+    ledger.write_text(json.dumps({"at": old, "label": _piece().id, "name": "batches/old", "pictures": 1, "tags": [tag]}) + "\n")
+    asked, posts = [], []
+    def get(name, key):
+        asked.append(name); return _done(1)
+    def post(url, body, key):
+        posts.append(1); return 200, {"name": "batches/new"}
+    assert artbatch.paint_piece(_piece(), [("a street", [], "16:9")], key="k", cache_dir=tmp_path / "c", spend=tmp_path / "s.json",
+                                today=date(2026, 12, 2), post=post, get=get, sleep=lambda s: None) == "ready"
+    assert "batches/old" not in asked and len(posts) == 1          # too old to still be at Google: a new order is placed

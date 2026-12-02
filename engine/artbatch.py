@@ -45,8 +45,9 @@ def upload_ref(path: Path, key: str, opener=None) -> str:
     return uri
 
 
-def submit(jobs: list, label: str, key: str, model: str = art.MODEL, post=gemini._post, upload=upload_ref) -> str:
-    """jobs: [(prompt, refs, aspect)] -> batch name."""
+def submit(jobs: list, label: str, key: str, model: str = art.MODEL, post=gemini._post, upload=upload_ref, tags: list | None = None) -> str:
+    """jobs: [(prompt, refs, aspect)] -> batch name. `tags` (the cache names, in the jobs' order) go into the ledger so a later run
+    can fetch this order's pictures again instead of paying for a second one."""
     reqs = []
     for n, (prompt, refs, aspect) in enumerate(jobs):
         parts = [{"fileData": {"mimeType": art.MIME.get(Path(r).suffix.lower(), "image/png"), "fileUri": upload(Path(r), key)}} for r in refs]
@@ -57,7 +58,7 @@ def submit(jobs: list, label: str, key: str, model: str = art.MODEL, post=gemini
     status, data = post(BATCH_URL.format(model=model), body, key)
     if status != 200 or not data.get("name"):
         raise BatchError(f"batch submit failed ({status}): {secrets.scrub(json.dumps(data))[:200]}")
-    _log({"at": datetime.now(timezone.utc).isoformat(), "label": label, "name": data["name"], "pictures": len(jobs)})
+    _log({"at": datetime.now(timezone.utc).isoformat(), "label": label, "name": data["name"], "pictures": len(jobs), **({"tags": tags} if tags else {})})
     return data["name"]
 
 
@@ -87,8 +88,9 @@ def _png(blob: dict) -> bytes:
     return buf.getvalue()
 
 
-def collect(data: dict, tags: list, cache_dir: Path, spend: Path, today, model: str = art.MODEL) -> list:
-    """Writes every returned picture into the art cache under its tag; returns the indexes that came back without one."""
+def collect(data: dict, tags: list, cache_dir: Path, spend: Path, today, model: str = art.MODEL, record: bool = True) -> list:
+    """Writes every returned picture into the art cache under its tag; returns the indexes that came back without one. `record` off:
+    the pictures were paid for when the order was first collected (recover), so the spend is not counted again."""
     rows = ((data.get("response") or {}).get("inlinedResponses") or {}).get("inlinedResponses") or []
     by_key = {(r.get("metadata") or {}).get("key"): r for r in rows}
     missing, got = [], 0
@@ -101,9 +103,41 @@ def collect(data: dict, tags: list, cache_dir: Path, spend: Path, today, model: 
             continue
         (Path(cache_dir) / f"{tag}.png").write_bytes(_png(blob))
         got += 1
-    if got:
+    if got and record:
         art._record(spend, today, INR_PER_IMAGE * got)
     return missing
+
+
+RECOVER_HOURS = 44            # Google keeps a finished order's results for about two days
+RECOVER_ORDERS = 3
+
+
+def recover(label: str, wanted: dict, key: str, cache_dir: Path, spend: Path, today, model: str = art.MODEL, get=None, ledger: Path | None = None,
+            now: datetime | None = None) -> int:
+    """Before a NEW order is placed for a video: fetch again the pictures of its earlier finished orders that are missing from the cache
+    (founder, 2 Dec 2026: 'Why Rs 1000 for long video ... it suppose to be cheaper'; the full picture set of three long videos had been
+    ordered and paid for twice because a stopped run lost its cache). Free: nothing is painted. Returns how many pictures came back."""
+    now = now or datetime.now(timezone.utc)
+    try:
+        rows = [json.loads(x) for x in Path(ledger or LEDGER).read_text().splitlines() if x.strip()]
+    except (OSError, ValueError):
+        return 0
+    back = 0
+    for row in [r for r in reversed(rows) if r.get("label") == label and r.get("tags")][:RECOVER_ORDERS]:
+        try:
+            if (now - datetime.fromisoformat(row["at"])).total_seconds() > RECOVER_HOURS * 3600 or not set(row["tags"]) & set(wanted):
+                continue
+            state, data = poll(row["name"], key, get)
+            if state != "done":
+                continue
+            before = sum(1 for t in row["tags"] if (Path(cache_dir) / f"{t}.png").exists())
+            collect(data, row["tags"], cache_dir, spend, today, model, record=False)
+            back += sum(1 for t in row["tags"] if (Path(cache_dir) / f"{t}.png").exists()) - before
+        except Exception as e:                                # noqa: BLE001  a lost order is only an economy: the new order follows
+            print(f"art batch: an earlier order could not be read again ({type(e).__name__})", flush=True)
+    if back:
+        print(f"art batch: {back} picture(s) of {label} fetched again from an earlier order, nothing paid twice", flush=True)
+    return back
 
 
 def _log(row: dict) -> None:
@@ -130,6 +164,11 @@ def paint_piece(piece, jobs: list, *, key: str | None = None, model: str = art.M
             wanted.setdefault(tag, (prompt, list(refs), aspect))
     if not wanted:
         return "ready"
+    key = key or secrets.get("GEMINI_API_KEY")
+    if not (piece.ids.get("art_batch") or {}).get("name") and recover(piece.id, wanted, key, cache_dir, spend, today, model, get):
+        wanted = {t: v for t, v in wanted.items() if not (Path(cache_dir) / f"{t}.png").exists()}
+        if not wanted:
+            return "ready"
     if art.spent_today(spend, today) + INR_PER_IMAGE * len(wanted) > BUDGETS["image_inr_per_day"]:
         raise art.ImageBudget(f"image budget of ₹{BUDGETS['image_inr_per_day']} would be passed by {len(wanted)} batch pictures on {today}")
     if art.spent_month(spend, today) + INR_PER_IMAGE * len(wanted) > BUDGETS["image_inr_per_month"]:
@@ -138,7 +177,7 @@ def paint_piece(piece, jobs: list, *, key: str | None = None, model: str = art.M
     tags = list(wanted)
     job = piece.ids.get("art_batch") or {}
     if job.get("tags") != tags:
-        job = {"name": submit([wanted[t] for t in tags], piece.id, key, model, post, upload), "tags": tags, "tries": job.get("tries", 0) + 1}
+        job = {"name": submit([wanted[t] for t in tags], piece.id, key, model, post, upload, tags=tags), "tags": tags, "tries": job.get("tries", 0) + 1}
         piece.ids["art_batch"] = job
     start = clock()
     while True:
@@ -153,7 +192,7 @@ def paint_piece(piece, jobs: list, *, key: str | None = None, model: str = art.M
             piece.ids.pop("art_batch", None)
             if job["tries"] >= 2:
                 raise BatchError("picture batch failed twice")
-            job = {"name": submit([wanted[t] for t in tags], piece.id, key, model, post, upload), "tags": tags, "tries": job["tries"] + 1}
+            job = {"name": submit([wanted[t] for t in tags], piece.id, key, model, post, upload, tags=tags), "tags": tags, "tries": job["tries"] + 1}
             piece.ids["art_batch"] = job
             continue
         if clock() - start >= wait_s:
