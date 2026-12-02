@@ -136,3 +136,16 @@ def test_a_short_with_the_intro_gets_its_media_sha_recorded_again(tmp_path):
 def test_the_live_learning_slot():
     from tests.conftest import LIVE_LEARNING_SLOT
     assert LIVE_LEARNING_SLOT == "21:40"            # ten minutes after SG-MYTH-WORLD's 21:30 (founder, 16 Nov 2026)
+
+
+def test_the_build_saves_its_caches_even_when_it_fails_or_is_stopped():
+    """2 Dec 2026: a stopped run threw away the pictures and voice it had paid for, and the next run ordered them again."""
+    import yaml
+    from pathlib import Path
+    steps = yaml.safe_load((Path(__file__).resolve().parents[1] / ".github" / "workflows" / "produce.yml").read_text())["jobs"]
+    steps = next(iter(steps.values()))["steps"]
+    restore = [s for s in steps if "actions/cache/restore" in s.get("uses", "")]
+    save = [s for s in steps if "actions/cache/save" in s.get("uses", "")]
+    assert len(restore) == 1 and len(save) == 1 and save[0].get("if") == "always()" and save[0]["with"]["path"] == "cache"
+    assert steps[-1] is save[0], "the save is the last step, after everything that fills the cache"
+    assert not [s for s in steps if s.get("uses", "").startswith("actions/cache@")], "the single action saves only on success"

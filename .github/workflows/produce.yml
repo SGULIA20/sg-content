@@ -43,8 +43,11 @@ jobs:
         with:
           python-version: '3.12'
           cache: pip
+      # 2 Dec 2026: restore here, SAVE in the last step with `if: always()`. The single cache action saved only when the whole run
+      # succeeded, so a run that was stopped, timed out or failed threw away every picture and voice line it had paid for, and the
+      # next run ordered them again (Japan Ramayana 75 pictures twice in half an hour, Ekalavya 81 twice, Madoff 66 twice).
       - name: Restore the voice and picture caches
-        uses: actions/cache@v5
+        uses: actions/cache/restore@v5
         with:
           path: cache
           key: sg-cache-${{ github.run_id }}
@@ -98,3 +101,9 @@ jobs:
         run: |
           # also pushes any piece whose own push failed earlier; never leaves a stuck rebase
           python -m engine.gitsync "produce: $(date -u +%Y-%m-%dT%H:%M)"
+      - name: Save the voice and picture caches (also when the run failed or was stopped)
+        if: always()
+        uses: actions/cache/save@v5
+        with:
+          path: cache
+          key: sg-cache-${{ github.run_id }}-${{ github.run_attempt }}
