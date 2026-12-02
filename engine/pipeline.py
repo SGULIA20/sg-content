@@ -405,6 +405,47 @@ def clips_wait(piece: Piece) -> datetime | None:
     return until if _now() < until else None
 
 
+TRAILER_PICS = 6             # pictures taken from across the long for a trailer made afterwards (all are cache hits: nothing is painted anew)
+
+
+def backfill_trailers(root: Path, deps: "Deps", now: datetime | None = None, make=None) -> list:
+    """The Story trailer for every uploaded long video that has none and whose Story has not gone out (founder, 2 Dec 2026: 'It was
+    already there. Don't know how it got changed'). The trailer is made right after a normal upload; the five longs of 1-5 Dec were
+    uploaded by a sweep that was cut off and then adopted, a path that skips that step, so their Stories fell back to the card with
+    music. Each such long gets its trailer here from pictures it already has; tried once per video. Returns the ids made."""
+    from . import teaser
+    now = now or _now()
+    done = []
+    for p in pieces.list_all(root):
+        out = Path(root) / "out" / p.id
+        if not (p.kind == "long" and p.ids.get("yt_id") and not p.ids.get("ig_teaser_id") and p.script and not (out / "trailer.mp4").exists()):
+            continue
+        if p.ids.get("trailer_tried") or slots.publish_at(p.channel, "long", p.publish_day) < now - timedelta(hours=6):
+            continue                                                  # tried already, or its Story time has passed
+        scenes = p.script.get("scenes") or []
+        n = len(scenes)
+        work = out / "trailer-pics"
+        work.mkdir(parents=True, exist_ok=True)
+        panels = []
+        for i in sorted({int(n * k / TRAILER_PICS) for k in range(TRAILER_PICS)} if n else set()):
+            try:
+                panels.append(_visual_for(p, i, scenes[i], deps, work, VIDEO["long"]))
+            except Exception as e:                                    # noqa: BLE001  one picture missing never stops the trailer
+                print(f"{p.id}: trailer picture {i} skipped: {secrets.scrub(str(e))[:120]}", flush=True)
+        p.ids["trailer_tried"] = now.isoformat(timespec="seconds")
+        made = None
+        try:
+            made = (make or teaser.suspense_trailer)(p, panels, out)
+        except Exception as e:                                        # noqa: BLE001  the card Story still goes out
+            print(f"{p.id}: trailer failed: {secrets.scrub(str(e))[:200]}", flush=True)
+        shutil.rmtree(work, ignore_errors=True)
+        pieces.save(p, root)
+        if made:
+            done.append(p.id)
+            print(f"{p.id}: Story trailer made", flush=True)
+    return done
+
+
 SCRIPT_OK_HOURS = 30        # a long video's script waits for the founder's yes until this long before its slot (08:30 WAT the day before)
 
 
