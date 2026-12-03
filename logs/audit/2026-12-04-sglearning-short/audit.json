@@ -1,0 +1,33 @@
+{
+ "score": 7,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 76,
+   "kind": "captions",
+   "what": "A source citation badge reading 'KIPEDIA' is cut off at the left screen edge above 'REPORT • WIKIPEDIA'.",
+   "fix": "Remove or reposition the truncated Wikipedia citation tag so the full text is inside the frame."
+  },
+  {
+   "at": 27,
+   "kind": "picture quality",
+   "what": "The AI-generated hands in the handshake have unnatural skin folding and distorted fingers.",
+   "fix": "Replace with a cleaner AI generation or stock footage of two chess players shaking hands."
+  },
+  {
+   "at": 4,
+   "kind": "picture quality",
+   "what": "The analog chess clock dials and plungers warp and show nonsensical markers when pressed.",
+   "fix": "Use realistic chess clock footage or re-render without anatomical/mechanical distortions."
+  },
+  {
+   "at": 41,
+   "kind": "picture quality",
+   "what": "The hand picking up and placing the chess piece appears rubbery with morphing piece geometry.",
+   "fix": "Replace with clean live-action B-roll of hands moving chess pieces on a wooden board."
+  }
+ ],
+ "strongest": "The pacing and script explanation of why high-level chess leads to draws—using the exam guide analogy—is clear, engaging, and well-supported by sound design.",
+ "weakest": "AI-generated hands and chess accessories exhibit visible morphing and anatomical distortions in multiple close-up shots.",
+ "lines_heard": 14
+}

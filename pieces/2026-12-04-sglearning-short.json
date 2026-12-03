@@ -134,13 +134,18 @@
  ],
  "id": "2026-12-04-sglearning-short",
  "ids": {
+  "audit": {
+   "faults": 4,
+   "score": 7,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-12-01",
    "drafts": 1,
    "research": 1
   },
   "cost": {
-   "inr": 24.0,
+   "inr": 27.0,
    "usd": 0.210076,
    "voice": 14
   },
@@ -169,7 +174,8 @@
   },
   "watch_redo": [
    9
-  ]
+  ],
+  "yt_id": "gWHpBK36mws"
  },
  "kind": "short",
  "publish_day": "2026-12-04",
@@ -410,7 +416,7 @@
   },
   "title": "Chess champions itne *draw* kyun khelte hain? ♟️"
  },
- "status": "voiced",
+ "status": "uploaded",
  "timings": [
   0.0,
   9.843,
@@ -434,6 +440,7 @@
    "Draw ka matlab kya sach mein bore game hota hai?"
   ],
   "id": "wk-2026-12-04-sglearning-short",
+  "look": "claymation",
   "summary": "Explains why top-level classical chess games often end level, using the Gukesh vs Sindarov FIDE 2026 match as the example. Check the match format, game count, and results so far, plus how engines changed opening preparation.",
   "target_minutes": null,
   "title": "Chess world championship mein itne draw kyun hote hain?",
@@ -448,6 +455,6 @@
   "voice": "voice_1kn3blc2u13l",
   "weekly": true
  },
- "updated": "2026-12-03T16:18:18+00:00",
+ "updated": "2026-12-03T19:50:15+00:00",
  "writer": "claude"
 }
