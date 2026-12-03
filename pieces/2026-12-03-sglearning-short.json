@@ -139,11 +139,36 @@
    "drafts": 2
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.185858,
+   "inr": 27.0,
+   "usd": 0.245966,
    "voice": 16
   },
-  "drafts": 2
+  "drafts": 2,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Sunshine (version 2)"
+  },
+  "scene_clips": [
+   0,
+   1,
+   5,
+   6,
+   9,
+   13
+  ],
+  "sound": "track",
+  "watch": {
+   "best_change": "Put the payoff up front: show '$20 lakh prize → champion got only $5 lakh (~₹4 crore), split among 5' as text in the first 3 seconds so the title's 'kitna' is answered and teased immediately.",
+   "issues": 4,
+   "opening": 6,
+   "verdict": "fix"
+  },
+  "watch_redo": [
+   4,
+   12
+  ]
  },
  "kind": "short",
  "publish_day": "2026-12-03",
@@ -152,7 +177,8 @@
   "voice synthesis failed (402): Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ",
   "1 Dec 2026, before voicing: the dollar figures are said the Indian way (20 lakh, 5 lakh) and the investment line is out of a video about a game's prize money",
   "waiting for the founder's moving clips until 02 Dec 18:30 UTC; then the scenes without a clip are painted once",
-  "2 Dec 2026: the founder's three moving clips cut to lines 1, 2, 6, 7, 10 and 14; the other eight lines are painted once and the video assembled"
+  "2 Dec 2026: the founder's three moving clips cut to lines 1, 2, 6, 7, 10 and 14; the other eight lines are painted once and the video assembled",
+  "review: redrawing 2 picture(s) before upload"
  ],
  "script": {
   "captions": {
@@ -266,7 +292,7 @@
     "label": "official",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic moment of five young players in matching jerseys jumping and hugging on stage as streamers rain down, one holding a trophy, golden light, joyful chaos, no text or logos.",
+     "prompt": "Photorealistic moment of five young players in matching jerseys jumping and hugging on stage as streamers rain down, one holding a trophy, golden light, joyful chaos, no text or logos. Correction after review: Use an esports stage-win image: Asian players in team jerseys with headsets, the trophy on stage and screens behind.",
      "type": "art"
     },
     "vo": "Trophy uthayi Team Phoenix Force ne. Ab aap sochenge ki poora paisa unki jeb mein gaya, kyunki champion toh wohi the na?"
@@ -365,7 +391,7 @@
     "label": "official",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic wide shot of a crowded arena in Bangkok at night, a much bigger line of teams in many jersey colours filling the stage edge to edge, neon lights, vibrant energy, no text or logos.",
+     "prompt": "Photorealistic wide shot of a crowded arena in Bangkok at night, a much bigger line of teams in many jersey colours filling the stage edge to edge, neon lights, vibrant energy, no text or logos. Correction after review: Correct the tag and overlay '$1.2M • 24 teams' on the frame.",
      "type": "art"
     },
     "vo": "Aur pichhle mahine Bangkok wale World Series mein poora inaam 1.2 million dollar tha. Saath hi teams pehli baar badh kar 24 ho gayi."
@@ -397,7 +423,22 @@
   "title": "Free Fire champion ko *kitna* milta hai? 🎮"
  },
  "status": "voiced",
- "timings": [],
+ "timings": [
+  0.0,
+  5.9,
+  13.386,
+  21.924,
+  27.044,
+  33.32,
+  38.244,
+  45.387,
+  51.555,
+  59.111,
+  66.183,
+  72.261,
+  78.205,
+  85.733
+ ],
  "topic": {
   "from_long": "2026-12-02-sglearning-long",
   "hook": "Prize pool kaun deta hai, aur kyun?",
@@ -565,6 +606,6 @@
   "title": "Esports ka *paisa* kahan se aata hai? 🎮",
   "voice": "voice_7o0kddoq6q2z"
  },
- "updated": "2026-12-02T04:24:10+00:00",
+ "updated": "2026-12-03T07:23:29+00:00",
  "writer": "claude"
 }
