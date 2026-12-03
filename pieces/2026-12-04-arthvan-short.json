@@ -189,17 +189,45 @@
    "drafts": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.155868,
+   "inr": 21.0,
+   "usd": 0.2228,
    "voice": 14
   },
-  "drafts": 1
+  "drafts": 1,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Devastation and Revenge"
+  },
+  "scene_clips": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   11,
+   13
+  ],
+  "sound": "track",
+  "watch": {
+   "best_change": "Open on the thumb itself, a blade over Ekalavya's thumb or the thumb on a leaf before Drona's feet, with the 'kyun?' question on screen, so the shock lands in the first second instead of a dim forest shot.",
+   "issues": 6,
+   "opening": 7,
+   "verdict": "fix"
+  },
+  "watch_redo": [
+   9,
+   10
+  ]
  },
  "kind": "short",
  "publish_day": "2026-12-04",
  "reasons": [
   "waiting for the founder's moving clips until 03 Dec 18:30 UTC; then the scenes without a clip are painted once",
-  "3 Dec 2026: the founder's three moving clips cut to lines 1, 2, 3, 4, 5, 6, 12, 14; the other lines are painted once and the video assembled"
+  "3 Dec 2026: the founder's three moving clips cut to lines 1, 2, 3, 4, 5, 6, 12, 14; the other lines are painted once and the video assembled",
+  "review: redrawing 2 picture(s) before upload"
  ],
  "script": {
   "captions": {
@@ -354,7 +382,7 @@
     "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view of a royal weapons training ground in ancient India: princes in bronze armour practising archery inside a high stone wall, while outside the gate a forest archer with a bow stands watching, warm late sun",
+     "prompt": "Photorealistic view of a royal weapons training ground in ancient India: princes in bronze armour practising archery inside a high stone wall, while outside the gate a forest archer with a bow stands watching, warm late sun. Correction after review: Shorten it to 'BAHAS • BORI' and place it above the archers.",
      "type": "art"
     },
     "vo": "Toh Drona ne aisa kiya kyun? Kuch vidvaan kehte hain, yeh shastra-vidya ko kuch hi varnon tak rokne ki deewar thi."
@@ -367,7 +395,7 @@
     "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic medium-wide view of a carved stone palace courtyard in ancient India: an elderly teacher in white stands beside a young prince with a bow, an empty royal throne behind them under a canopy, guards with spears, golden afternoon light",
+     "prompt": "Photorealistic medium-wide view of a carved stone palace courtyard in ancient India: an elderly teacher in white stands beside a young prince with a bow, an empty royal throne behind them under a canopy, guards with spears, golden afternoon light. Correction after review: Regenerate Drona to match his earlier look, and shorten the tag.",
      "type": "art"
     },
     "vo": "Doosre kehte hain, Drona ne Arjun ko sabse bada dhanurdhar banane ka vaada kiya tha, aur unhe Kuru raj-gaddi ki suraksha ki chinta thi."
@@ -427,7 +455,22 @@
   "title": "Ekalavya ka angootha, Drona ne *kyun* manga? 🤯"
  },
  "status": "voiced",
- "timings": [],
+ "timings": [
+  0.0,
+  6.506,
+  12.704,
+  17.316,
+  23.229,
+  30.578,
+  38.082,
+  45.15,
+  52.598,
+  58.771,
+  64.828,
+  71.41,
+  78.346,
+  85.034
+ ],
  "topic": {
   "from_long": "2026-12-03-arthvan-long",
   "hook": "Ekalavya ka angootha Dronacharya ne kyun manga?",
@@ -652,6 +695,6 @@
   "title": "Ekalavya ka angootha, Drona ne *kyun* manga? 🤯",
   "voice": "voice_g8azc8xcwhlu"
  },
- "updated": "2026-12-02T05:53:57+00:00",
+ "updated": "2026-12-03T16:13:14+00:00",
  "writer": "claude"
 }
