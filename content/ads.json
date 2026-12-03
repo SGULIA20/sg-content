@@ -36,5 +36,21 @@
  "run_only": [
   "SG-MYTH-WORLD"
  ],
- "_run_note": "Founder, 2 Dec 2026: 'can we do ad till 31st Dec for SGMYTHWORLD only?' Both campaigns ended on 30 Nov (their end date was never moved when he renewed) and views fell at once. December: SG-MYTH-WORLD only, to 31 Dec, same $5 a day (about $150 for the month); the Learning with SG campaign stays ended. run_only: the end date is moved only for campaigns whose name holds one of these words. Later the same day: 'Change budget to USD 10 for SGmyth till 31st Dec. Let us analyse what will going to happen': budget_per_channel 140 over the 14-day formula = $10 a day, about $300 for 2-31 Dec, which is the monthly cap (the watch pauses the campaign if the month's spend reaches it). The budget step also keeps to run_only, so the ended Learning with SG campaign is not touched."
+ "_run_note": "Founder, 2 Dec 2026: 'can we do ad till 31st Dec for SGMYTHWORLD only?' Both campaigns ended on 30 Nov (their end date was never moved when he renewed) and views fell at once. December: SG-MYTH-WORLD only, to 31 Dec, same $5 a day (about $150 for the month); the Learning with SG campaign stays ended. run_only: the end date is moved only for campaigns whose name holds one of these words. Later the same day: 'Change budget to USD 10 for SGmyth till 31st Dec. Let us analyse what will going to happen': budget_per_channel 140 over the 14-day formula = $10 a day, about $300 for 2-31 Dec, which is the monthly cap (the watch pauses the campaign if the month's spend reaches it). The budget step also keeps to run_only, so the ended Learning with SG campaign is not touched.",
+ "ad_text": {
+  "arthvan": {
+   "headlines": [
+    "Kahani sach thi ya jhooth?",
+    "SG-MYTH-WORLD",
+    "Duniya ke rahasya, Hindi mein"
+   ],
+   "long": [
+    "Trojan Horse, Atlantis, Kedarnath: mashhoor kahaniyon ke peeche ka sabut, Hindi mein"
+   ],
+   "descriptions": [
+    "Har hafte teen nayi kahaniyan, sabut ke saath. Subscribe karo, free hai."
+   ]
+  }
+ },
+ "_ad_text_note": "Founder, 3 Dec 2026 ('do both 2 and 3'): the SG-MYTH ad still said 'Mahabharat, Dwarka aur Harappa' while December's chart is world myths (Trojan Horse, Atlantis...). These words go on the ad whenever its videos are set (engine/advideos.py set_videos). Limits: headline 40, long 90, description 90 characters."
 }
