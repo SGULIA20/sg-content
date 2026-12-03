@@ -184,12 +184,17 @@
  ],
  "id": "2026-12-04-arthvan-short",
  "ids": {
+  "audit": {
+   "faults": 1,
+   "score": 9,
+   "verdict": "publish"
+  },
   "budget": {
    "day": "2026-12-01",
    "drafts": 1
   },
   "cost": {
-   "inr": 21.0,
+   "inr": 27.0,
    "usd": 0.2228,
    "voice": 14
   },
@@ -220,7 +225,8 @@
   "watch_redo": [
    9,
    10
-  ]
+  ],
+  "yt_id": "X22Wh7ivzMI"
  },
  "kind": "short",
  "publish_day": "2026-12-04",
@@ -454,7 +460,7 @@
   },
   "title": "Ekalavya ka angootha, Drona ne *kyun* manga? 🤯"
  },
- "status": "voiced",
+ "status": "uploaded",
  "timings": [
   0.0,
   6.506,
@@ -691,10 +697,11 @@
     "vo": "Yaani Mahabharat ne Ekalavya ki kahani chhupayi nahi. Drona ki maang ko kroor kaha, aur Ekalavya ke tyaag ko ujaale mein rakha. Toh Drona ne aisa kiya kyun?"
    }
   ],
+  "look": "indian-comic",
   "target_minutes": null,
   "title": "Ekalavya ka angootha, Drona ne *kyun* manga? 🤯",
   "voice": "voice_g8azc8xcwhlu"
  },
- "updated": "2026-12-03T16:13:14+00:00",
+ "updated": "2026-12-03T19:42:40+00:00",
  "writer": "claude"
 }
