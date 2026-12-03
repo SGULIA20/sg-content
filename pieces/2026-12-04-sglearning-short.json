@@ -140,17 +140,43 @@
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.149276,
+   "inr": 24.0,
+   "usd": 0.210076,
    "voice": 14
   },
-  "drafts": 1
+  "drafts": 1,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Somewhere Sunny (ver 2)"
+  },
+  "scene_clips": [
+   0,
+   2,
+   3,
+   4,
+   6,
+   11,
+   12
+  ],
+  "sound": "track",
+  "watch": {
+   "best_change": "Open with the hook itself: put '4 games. 4 draws. Boring?' as big on-screen text over a tense close-up at the board in the first second, instead of the flat setup line.",
+   "issues": 3,
+   "opening": 5,
+   "verdict": "fix"
+  },
+  "watch_redo": [
+   9
+  ]
  },
  "kind": "short",
  "publish_day": "2026-12-04",
  "reasons": [
   "waiting for the founder's moving clips until 03 Dec 18:30 UTC; then the scenes without a clip are painted once",
-  "3 Dec 2026: the founder's three moving clips cut to lines 1, 3, 4, 5, 7, 12, 13; the other lines are painted once and the video assembled"
+  "3 Dec 2026: the founder's three moving clips cut to lines 1, 3, 4, 5, 7, 12, 13; the other lines are painted once and the video assembled",
+  "review: redrawing 1 picture(s) before upload"
  ],
  "script": {
   "captions": {
@@ -304,7 +330,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic wide shot of a long table holding a row of identical chessboards, each frozen in a balanced position, chess clocks stopped beside them, dramatic side lighting in an empty hall",
+     "prompt": "Photorealistic wide shot of a long table holding a row of identical chessboards, each frozen in a balanced position, chess clocks stopped beside them, dramatic side lighting in an empty hall. Correction after review: Show a single board with '12/12 DRAW' or a scoreline graphic (0.5–0.5 ×12) so the record lands visually.",
      "type": "art"
     },
     "vo": "Magnus Carlsen aur Fabiano Caruana ki championship mein saare 12 lambe game draw hue. Itihaas mein aisa kabhi aur nahi hua."
@@ -385,7 +411,22 @@
   "title": "Chess champions itne *draw* kyun khelte hain? ♟️"
  },
  "status": "voiced",
- "timings": [],
+ "timings": [
+  0.0,
+  9.843,
+  20.462,
+  26.303,
+  34.556,
+  43.833,
+  51.713,
+  60.028,
+  69.335,
+  76.205,
+  84.535,
+  94.413,
+  102.445,
+  110.884
+ ],
  "topic": {
   "follows": "Gukesh vs Sindarov World Championship games were among the most-watched videos in the 14-day Hindi list (2.6M views).",
   "hooks": [
@@ -407,6 +448,6 @@
   "voice": "voice_1kn3blc2u13l",
   "weekly": true
  },
- "updated": "2026-12-02T06:03:39+00:00",
+ "updated": "2026-12-03T16:18:18+00:00",
  "writer": "claude"
 }

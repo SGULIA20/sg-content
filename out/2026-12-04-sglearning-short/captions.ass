@@ -1,0 +1,87 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,422,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.66,Default,,0,0,0,,Chess ki world championship.
+Dialogue: 0,0:00:01.66,0:00:03.87,Default,,0,0,0,,Duniya ke do best khiladi.
+Dialogue: 0,0:00:03.87,0:00:05.25,Default,,0,0,0,,Pehle 4 game,
+Dialogue: 0,0:00:05.25,0:00:06.35,Default,,0,0,0,,aur chaaron draw.
+Dialogue: 0,0:00:06.35,0:00:08.29,Default,,0,0,0,,Kya draw ka matlab sach mein
+Dialogue: 0,0:00:08.29,0:00:09.39,Default,,0,0,0,,bore khel hai?
+Dialogue: 0,0:00:09.84,0:00:12.13,Default,,0,0,0,,Switzerland ke Geneva mein India ke
+Dialogue: 0,0:00:12.13,0:00:13.99,Default,,0,0,0,,Gukesh title bacha rahe hain.
+Dialogue: 0,0:00:13.99,0:00:16.48,Default,,0,0,0,,Saamne challenger Javokhir Sindarov hain.
+Dialogue: 0,0:00:16.48,0:00:17.94,Default,,0,0,0,,Dono sirf 20 saal ke,
+Dialogue: 0,0:00:17.94,0:00:20.01,Default,,0,0,0,,itihaas ka sabse young muqabla.
+Dialogue: 0,0:00:20.46,0:00:21.66,Default,,0,0,0,,Ghar par chess mein koi na
+Dialogue: 0,0:00:21.66,0:00:22.86,Default,,0,0,0,,koi galti karta hai,
+Dialogue: 0,0:00:22.86,0:00:23.86,Default,,0,0,0,,aur game khatam.
+Dialogue: 0,0:00:23.86,0:00:25.45,Default,,0,0,0,,Toh yeh champions jeet kyun nahi
+Dialogue: 0,0:00:25.45,0:00:25.85,Default,,0,0,0,,paate?
+Dialogue: 0,0:00:26.30,0:00:28.06,Default,,0,0,0,,Ek game mein Gukesh ko aage
+Dialogue: 0,0:00:28.06,0:00:30.01,Default,,0,0,0,,nikalne ka koi saaf raasta nahi
+Dialogue: 0,0:00:30.01,0:00:30.40,Default,,0,0,0,,mila.
+Dialogue: 0,0:00:30.40,0:00:32.35,Default,,0,0,0,,Wahi position dohraati rahi,
+Dialogue: 0,0:00:32.35,0:00:33.91,Default,,0,0,0,,aur sirf 20 chaalon mein draw.
+Dialogue: 0,0:00:33.91,0:00:34.11,Default,,0,0,0,,Kyun?
+Dialogue: 0,0:00:34.56,0:00:36.45,Default,,0,0,0,,Jawab hai computer engine,
+Dialogue: 0,0:00:36.45,0:00:38.34,Default,,0,0,0,,yaani chess ka super-smart program.
+Dialogue: 0,0:00:38.34,0:00:40.44,Default,,0,0,0,,Khiladi ghar par iske saath shuru
+Dialogue: 0,0:00:40.44,0:00:42.33,Default,,0,0,0,,ki chaalein pehle se gehraai tak
+Dialogue: 0,0:00:42.33,0:00:43.38,Default,,0,0,0,,check kar lete hain.
+Dialogue: 0,0:00:43.83,0:00:45.07,Default,,0,0,0,,Gukesh ne khud kaha,
+Dialogue: 0,0:00:45.07,0:00:47.14,Default,,0,0,0,,engines ki wajah se ab dono
+Dialogue: 0,0:00:47.14,0:00:48.79,Default,,0,0,0,,rang se lagbhag har shuruaat chal
+Dialogue: 0,0:00:48.79,0:00:49.41,Default,,0,0,0,,jaati hai,
+Dialogue: 0,0:00:49.41,0:00:51.26,Default,,0,0,0,,koi ek doosri se behtar nahi.
+Dialogue: 0,0:00:51.71,0:00:52.11,Default,,0,0,0,,Socho,
+Dialogue: 0,0:00:52.11,0:00:54.07,Default,,0,0,0,,exam se pehle dono students ke
+Dialogue: 0,0:00:54.07,0:00:55.25,Default,,0,0,0,,paas ek hi guide ho,
+Dialogue: 0,0:00:55.25,0:00:57.61,Default,,0,0,0,,jismein zyadatar sawaalon ka hal likha
+Dialogue: 0,0:00:57.61,0:00:57.81,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:57.81,0:00:59.58,Default,,0,0,0,,Toh koi aage kaise niklega?
+Dialogue: 0,0:01:00.03,0:01:02.24,Default,,0,0,0,,Aur jab engine engine se khelta
+Dialogue: 0,0:01:02.24,0:01:02.44,Default,,0,0,0,,hai?
+Dialogue: 0,0:01:02.44,0:01:04.66,Default,,0,0,0,,Laakhon computer games ki ek study
+Dialogue: 0,0:01:04.66,0:01:04.86,Default,,0,0,0,,mein,
+Dialogue: 0,0:01:04.86,0:01:07.27,Default,,0,0,0,,sabse taqatwar engines ke beech lagbhag
+Dialogue: 0,0:01:07.27,0:01:08.89,Default,,0,0,0,,90 percent game draw hue.
+Dialogue: 0,0:01:09.33,0:01:11.63,Default,,0,0,0,,Matlab chess jitna perfect khela jaaye,
+Dialogue: 0,0:01:11.63,0:01:13.69,Default,,0,0,0,,utna draw ki taraf jhukta hai.
+Dialogue: 0,0:01:13.69,0:01:14.84,Default,,0,0,0,,Toh kya yeh naya hai?
+Dialogue: 0,0:01:14.84,0:01:15.75,Default,,0,0,0,,Bilkul nahi.
+Dialogue: 0,0:01:16.20,0:01:18.69,Default,,0,0,0,,Magnus Carlsen aur Fabiano Caruana ki
+Dialogue: 0,0:01:18.69,0:01:21.18,Default,,0,0,0,,championship mein saare 12 lambe game
+Dialogue: 0,0:01:21.18,0:01:21.60,Default,,0,0,0,,draw hue.
+Dialogue: 0,0:01:21.60,0:01:23.88,Default,,0,0,0,,Itihaas mein aisa kabhi aur nahi
+Dialogue: 0,0:01:23.88,0:01:24.08,Default,,0,0,0,,hua.
+Dialogue: 0,0:01:24.53,0:01:27.77,Default,,0,0,0,,Poore itihaas ki world championship ginein,
+Dialogue: 0,0:01:27.77,0:01:30.19,Default,,0,0,0,,toh 56.6 percent game draw rahe,
+Dialogue: 0,0:01:30.19,0:01:32.35,Default,,0,0,0,,yaani aadhe se bhi zyada.
+Dialogue: 0,0:01:32.35,0:01:33.96,Default,,0,0,0,,Lekin ab asli twist.
+Dialogue: 0,0:01:34.41,0:01:36.15,Default,,0,0,0,,Draw ka matlab aaram nahi.
+Dialogue: 0,0:01:36.15,0:01:38.10,Default,,0,0,0,,Game 5 mein Gukesh ek mushkil
+Dialogue: 0,0:01:38.10,0:01:39.40,Default,,0,0,0,,endgame mein phans gaye,
+Dialogue: 0,0:01:39.40,0:01:41.13,Default,,0,0,0,,yaani jab board par thode hi
+Dialogue: 0,0:01:41.13,0:01:42.00,Default,,0,0,0,,mohre bache.
+Dialogue: 0,0:01:42.44,0:01:44.94,Default,,0,0,0,,Sindarov ne 47 chaalon mein woh
+Dialogue: 0,0:01:44.94,0:01:45.94,Default,,0,0,0,,game jeet liya.
+Dialogue: 0,0:01:45.94,0:01:47.94,Default,,0,0,0,,Lagaataar draw ke baad match ki
+Dialogue: 0,0:01:47.94,0:01:48.69,Default,,0,0,0,,pehli jeet.
+Dialogue: 0,0:01:48.69,0:01:49.44,Default,,0,0,0,,Ek galti,
+Dialogue: 0,0:01:49.44,0:01:50.43,Default,,0,0,0,,aur sab khatam.
+Dialogue: 0,0:01:50.88,0:01:52.14,Default,,0,0,0,,Toh draw darr se nahi,
+Dialogue: 0,0:01:52.14,0:01:54.43,Default,,0,0,0,,barabar ki gehri taiyari se hote
+Dialogue: 0,0:01:54.43,0:01:54.64,Default,,0,0,0,,hain.
+Dialogue: 0,0:01:54.64,0:01:56.31,Default,,0,0,0,,Aapke ghar mein chess kaun khelta
+Dialogue: 0,0:01:56.31,0:01:56.52,Default,,0,0,0,,hai,
+Dialogue: 0,0:01:56.52,0:01:58.19,Default,,0,0,0,,aur kitni baar draw hota hai?
