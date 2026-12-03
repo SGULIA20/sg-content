@@ -181,7 +181,8 @@
  "reasons": [
   "try 1: card: big_number '25.902 arab km' is 14 characters, max 12",
   "try 2: card: big_number '25.902 arab km' is 14 characters, max 12",
-  "try 3: card: big_number '25.902 arab km' is 14 characters, max 12"
+  "try 3: card: big_number '25.902 arab km' is 14 characters, max 12",
+  "no usable topic (for a mythology Short: its long is not made yet)"
  ],
  "script": {
   "captions": {
@@ -1051,7 +1052,7 @@
   },
   "title": "Voyager 1 se signal aane mein *24 ghante* kyun? 🛰️"
  },
- "status": "rejected",
+ "status": "failed-topic",
  "timings": [],
  "topic": {
   "follows": "Science and space explainers hold ten minutes. This is a worldwide curiosity topic that ties into the learn-anything brief.",
@@ -1073,6 +1074,6 @@
   "trend": true,
   "weekly": true
  },
- "updated": "2026-12-03T07:38:12+00:00",
+ "updated": "2026-12-03T09:02:59+00:00",
  "writer": "claude"
 }
