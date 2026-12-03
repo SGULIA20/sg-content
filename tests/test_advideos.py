@@ -102,3 +102,13 @@ def test_report_lists_each_video_and_the_newest_candidate():
 
 def test_parse_wanted():
     assert advideos.parse_wanted("sglearning=a,b arthvan=c") == {"sglearning": ["a", "b"], "arthvan": ["c"]}
+
+
+def test_the_ads_words_are_set_with_its_videos_when_the_settings_hold_them():
+    """3 Dec 2026: the ad's words follow the month's chart."""
+    calls, sent = [], []
+    cfg = dict(CFG, ad_text={"arthvan": {"headlines": ["H1", "H2"], "long": ["L"], "descriptions": ["D"]}})
+    assert advideos.set_videos({"arthvan": ["cur", "b"]}, cfg, {}, notify=sent.append, call=_ads2(calls), ads_token="t") == 0
+    op = [o for o in calls[0]["mutateOperations"] if "adOperation" in o][0]["adOperation"]
+    assert op["update"]["demandGenVideoResponsiveAd"]["headlines"] == [{"text": "H1"}, {"text": "H2"}]
+    assert "long_headlines" in op["updateMask"] and "videos" in op["updateMask"] and "words: H1 / H2" in sent[-1]

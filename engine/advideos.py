@@ -236,11 +236,19 @@ def set_videos(wanted: dict, cfg=None, env=None, live: bool = False, notify=tele
             ops.append({"assetOperation": {"create": {"resourceName": res, "name": f"{name} video {v}", "type": "YOUTUBE_VIDEO",
                                                       "youtubeVideoAsset": {"youtubeVideoId": v}}}})
             assets.append(res)
-        ops.append({"adOperation": {"update": {"resourceName": ad, "demandGenVideoResponsiveAd": {"videos": [{"asset": a} for a in assets]}},
-                                    "updateMask": "demand_gen_video_responsive_ad.videos"}})
+        body_ad, mask = {"videos": [{"asset": a} for a in assets]}, ["videos"]
+        words = (cfg.get("ad_text") or {}).get(channel)       # 3 Dec 2026: the ad's words follow the month's chart, set with its videos
+        if words:
+            as_text = lambda xs: [{"text": x} for x in xs]
+            body_ad.update(headlines=as_text(words["headlines"]), longHeadlines=as_text(words["long"]),
+                           descriptions=as_text(words["descriptions"]))
+            mask += ["headlines", "long_headlines", "descriptions"]
+        ops.append({"adOperation": {"update": {"resourceName": ad, "demandGenVideoResponsiveAd": body_ad},
+                                    "updateMask": ",".join(f"demand_gen_video_responsive_ad.{m}" for m in mask)}})
         old = [v for _a, v in vids]
         lines.append(f"{CHANNELS[channel].display_name}: out {', '.join(v for v in old if v not in ids) or '-'}; "
-                     f"in {', '.join(v for v in ids if v not in old) or '-'}; now {', '.join(ids)}")
+                     f"in {', '.join(v for v in ids if v not in old) or '-'}; now {', '.join(ids)}"
+                     + (f"; words: {' / '.join(words['headlines'])}" if words else ""))
     if not ops:
         notify("📣 Ad videos: nothing to change.")
         return 0
@@ -249,7 +257,7 @@ def set_videos(wanted: dict, cfg=None, env=None, live: bool = False, notify=tele
     if status != 200:
         notify(f"📣 Ad videos swap {'FAILED' if live else 'check found problems'} ({status}):\n{secrets.scrub(ads.errors_text(body))[:2000]}")
         return 1
-    notify(f"🔁 Ad videos {'swapped' if live else 'swap check passed (nothing changed)'}; same $5 a day:\n" + "\n".join(lines))
+    notify(f"🔁 Ad videos {'swapped' if live else 'swap check passed (nothing changed)'}; budget untouched:\n" + "\n".join(lines))
     return 0
 
 
