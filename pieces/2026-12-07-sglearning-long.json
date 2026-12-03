@@ -1,0 +1,1078 @@
+{
+ "channel": "sglearning",
+ "facts": [
+  {
+   "label": "official",
+   "number": 25.902,
+   "quote": "On Wednesday, Nov. 18, 2026, at 2:16:07 a.m. PST, NASA's Voyager 1 spacecraft will be 16.094 billion miles (25.902 billion kilometers) away from Earth — or, the distance light travels in 24 hours, also known as one light-day.",
+   "source_date": "2026-11-24",
+   "source_name": "NASA Science",
+   "source_url": "https://science.nasa.gov/mission/voyager/where-are-they-now/",
+   "text": "Voyager 1 reached an unprecedented interstellar milestone on November 18, 2026, traveling to a distance of 25.902 billion kilometers from Earth, equal to one full light-day.",
+   "unit": "billion km"
+  },
+  {
+   "label": "official",
+   "number": 24.0,
+   "quote": "One-Way Light Time. 24:01:35.",
+   "source_date": "2026-11-24",
+   "source_name": "NASA Science",
+   "source_url": "https://science.nasa.gov/mission/voyager/where-are-they-now/",
+   "text": "A radio signal traveling at the speed of light requires over 24 hours of one-way travel time to cross the gulf between Voyager 1 and Earth.",
+   "unit": "hours"
+  },
+  {
+   "label": "official",
+   "number": 3.7,
+   "quote": "All data are transmitted from and received at the spacecraft via the 3.7 meter high-gain antenna (HGA).",
+   "source_date": "2026-04-17",
+   "source_name": "NASA Science",
+   "source_url": "https://science.nasa.gov/mission/voyager/instruments/",
+   "text": "All scientific telemetry and instructions are transmitted to and received by Voyager 1 through a 3.7-meter diameter high-gain dish antenna.",
+   "unit": "meters"
+  },
+  {
+   "label": "official",
+   "number": 160.0,
+   "quote": "Uplink communications is via S-band (16-bits/sec command rate) while an X-band transmitter provides downlink telemetry at 160 bits/sec normally and 1.4 kbps for playback of high-rate plasma wave data.",
+   "source_date": "2026-04-17",
+   "source_name": "NASA Science",
+   "source_url": "https://science.nasa.gov/mission/voyager/instruments/",
+   "text": "Voyager 1 receives uplink commands from Earth at a rate of 16 bits per second and normally downlinks telemetry at 160 bits per second.",
+   "unit": "bits per second"
+  },
+  {
+   "label": "official",
+   "number": 3.0,
+   "quote": "Three of 11 science experiments remain active on each of the spacecraft.",
+   "source_date": "2026-04-17",
+   "source_name": "NASA Science",
+   "source_url": "https://science.nasa.gov/mission/voyager/instruments/",
+   "text": "Because electrical power produced by its decaying plutonium generators drops every year, only three of Voyager 1's original eleven science experiments remain active.",
+   "unit": "experiments"
+  },
+  {
+   "label": "reported",
+   "number": 70.0,
+   "quote": "The computers on Voyager 1 and its sister probe, Voyager 2, have less than 70 kilobytes of memory in total – the equivalent of a low-resolution computer image.",
+   "source_date": "2024-04-23",
+   "source_name": "The Guardian",
+   "source_url": "https://www.theguardian.com/science/2024/apr/23/voyager-1-transmitting-data-again-after-nasa-remotely-fixes-46-year-old-probe",
+   "text": "The entire computing setup onboard Voyager 1 holds less than 70 kilobytes of digital memory.",
+   "unit": "kilobytes"
+  },
+  {
+   "label": "official",
+   "number": 6.0,
+   "quote": "At a distance of about 4 billion miles (6 billion kilometers) from the sun, Voyager 1 takes the last images of the mission: the “Solar System Family Portrait.”",
+   "source_date": "2025-04-07",
+   "source_name": "NASA Science",
+   "source_url": "https://science.nasa.gov/mission/voyager/timeline/",
+   "text": "On February 14, 1990, Voyager 1 captured the iconic Pale Blue Dot portrait of Earth from 6 billion kilometres away before shutting off its cameras.",
+   "unit": "billion km"
+  },
+  {
+   "label": "official",
+   "number": 10.0,
+   "quote": "Voyager 1 passes the distance of Pioneer 10 to become the farthest human-made object from Earth in space.",
+   "source_date": "2025-04-07",
+   "source_name": "NASA Science",
+   "source_url": "https://science.nasa.gov/mission/voyager/timeline/",
+   "text": "On February 17, 1998, Voyager 1 surpassed Pioneer 10 to officially become the farthest human-made object in space.",
+   "unit": "Pioneer mission number"
+  },
+  {
+   "label": "reported",
+   "number": 20.0,
+   "quote": "They received confirmation that the strategy worked on April 20, when the first data on the spacecraft's health since November arrived on Earth.",
+   "source_date": "2024-04-23",
+   "source_name": "Smithsonian Magazine",
+   "source_url": "https://www.smithsonianmag.com/smart-news/voyager-1-sends-clear-data-to-nasa-for-the-first-time-in-five-months-180984210/",
+   "text": "On April 20, 2024, NASA successfully restored readable engineering communication after remotely reprogramming around a corrupted memory chip.",
+   "unit": "day of month"
+  },
+  {
+   "label": "official",
+   "number": 47.0,
+   "quote": "After 47 years, a fuel tube inside the thrusters has become clogged with silicon dioxide, a byproduct that appears with age from a rubber diaphragm in the spacecraft's fuel tank.",
+   "source_date": "2024-09-10",
+   "source_name": "NASA Science",
+   "source_url": "https://science.nasa.gov/missions/voyager-program/voyager-1-team-accomplishes-tricky-thruster-swap/",
+   "text": "In September 2024, NASA executed a delicate thruster swap after 47 years of spaceflight caused fuel line clogging from silicon dioxide.",
+   "unit": "years"
+  },
+  {
+   "label": "reported",
+   "number": 1981.0,
+   "quote": "It broke communication with NASA in mid-October, then restored contact in an unexpected way: a backup radio transmitter that had been inactive since 1981.",
+   "source_date": "2024-11-06",
+   "source_name": "Smithsonian Magazine",
+   "source_url": "https://www.smithsonianmag.com/smart-news/voyager-1-breaks-its-silence-with-nasa-via-a-radio-transmitter-not-used-since-1981-180985390/",
+   "text": "In late October 2024, Voyager 1 reconnected with Earth using an S-band backup radio transmitter that had been turned off since 1981.",
+   "unit": "year"
+  },
+  {
+   "label": "official",
+   "number": 47.0,
+   "quote": "After 47 years, a fuel tube inside the thrusters has become clogged with silicon dioxide, a byproduct that appears with age from a rubber diaphragm in the spacecraft's fuel tank.",
+   "source_date": "2024-09-10",
+   "source_name": "NASA Science",
+   "source_url": "https://science.nasa.gov/missions/voyager-program/voyager-1/voyager-1-team-accomplishes-tricky-thruster-swap/",
+   "text": "NASA confirmed that fuel tubes inside Voyager 1's thrusters clogged after 47 years because silicon dioxide leached from an aging rubber diaphragm inside the propellant tank.",
+   "unit": "years"
+  },
+  {
+   "label": "reported",
+   "number": 0.035,
+   "quote": "Where the tube opening was originally only 0.01 inches (0.25 millimeters) in diameter, the clogging has reduced it to 0.0015 inches (0.035 mm)—about half the width of a human hair.",
+   "source_date": "2024-12-09",
+   "source_name": "ASME",
+   "source_url": "https://www.asme.org/topics-resources/content/thruster-swap-keeps-voyager-1-mission-alive",
+   "text": "Propulsion engineers reported that silicon dioxide buildup narrowed the thruster tube opening diameter from 0.25 millimeters to 0.035 millimeters, about half the width of a human hair.",
+   "unit": "mm"
+  },
+  {
+   "label": "official",
+   "number": 40.0,
+   "quote": "If the clogged thruster were healthy it would need to conduct about 40 of these short pulses per day.",
+   "source_date": "2024-09-10",
+   "source_name": "NASA Science",
+   "source_url": "https://science.nasa.gov/missions/voyager-program/voyager-1/voyager-1-team-accomplishes-tricky-thruster-swap/",
+   "text": "NASA reported that an operational thruster must conduct roughly 40 short liquid hydrazine pulses per day to keep the spacecraft's high-gain antenna tilted precisely toward Earth.",
+   "unit": "pulses"
+  },
+  {
+   "label": "official",
+   "number": 4.0,
+   "quote": "The current rate of decay is approximately 4 watts per year.",
+   "source_date": "2026-01-14",
+   "source_name": "NASA Science",
+   "source_url": "https://science.nasa.gov/mission/voyager/voyager-1/",
+   "text": "NASA documented that electrical output from Voyager 1's radioisotope thermoelectric generators drops by approximately 4 watts each year because of the radioactive decay of its plutonium fuel.",
+   "unit": "watts"
+  },
+  {
+   "label": "official",
+   "number": 25.902,
+   "quote": "On Wednesday, Nov. 18, 2026, at 2:16:07 a.m. PST, NASA's Voyager 1 spacecraft will be 16.094 billion miles (25.902 billion kilometers) away from Earth — or, the distance light travels in 24 hours, also known as one light-day.",
+   "source_date": "2026-11-24",
+   "source_name": "NASA Science",
+   "source_url": "https://science.nasa.gov/mission/voyager/where-are-they-now/",
+   "text": "NASA confirmed that on November 18, 2026, Voyager 1 crossed a distance of 25.902 billion kilometers from Earth, reaching exactly one light-day of travel delay.",
+   "unit": "billion km"
+  }
+ ],
+ "id": "2026-12-07-sglearning-long",
+ "ids": {
+  "budget": {
+   "day": "2026-12-02",
+   "drafts": 3,
+   "research": 1
+  },
+  "cost": {
+   "inr": 0.0,
+   "usd": 0.496674,
+   "voice": 0
+  },
+  "drafts": 3
+ },
+ "kind": "long",
+ "publish_day": "2026-12-07",
+ "reasons": [
+  "try 1: card: big_number '25.902 arab km' is 14 characters, max 12",
+  "try 2: card: big_number '25.902 arab km' is 14 characters, max 12",
+  "try 3: card: big_number '25.902 arab km' is 14 characters, max 12"
+ ],
+ "script": {
+  "captions": {
+   "instagram": {
+    "caption": "Voyager 1 ki poori memory ek dhundhli photo jitni, phir bhi 25.902 arab km door se baat karta hai.\nRadio sirf 22 watt ka, fridge ke bulb jitna. Signal aane mein 24 ghante.\nNASA ne bina chhue kharaab chip aur jaam thruster kaise theek kiye?\nAapke ghar ki sabse purani chalti cheez kaunsi hai?\nUs dost ko bhejo jo kehta hai purani cheezein kisi kaam ki nahi.",
+    "hashtags": [
+     "#LearningWithSG",
+     "#SeedhiBaat",
+     "#HinglishFinance",
+     "#MoneyTipsHindi",
+     "#PaiseKiKhabar"
+    ]
+   },
+   "threads": {
+    "text": "Voyager 1 ka radio sirf 22 watt ka hai, fridge ke bulb jitna. Phir bhi 25.902 arab km door se dharti tak awaaz aati hai, 24 ghante mein. Itni kamzor awaaz itni door kaise pahunchti hai? #PaiseKiKhabar #MoneyTipsHindi"
+   },
+   "youtube": {
+    "chapters": [
+     "00:00 Phone ki photo jitni memory",
+     "00:00 Fridge ke bulb jitna radio",
+     "00:00 Jab Voyager ka dimaag bigda",
+     "00:00 Baal se patli fuel nali",
+     "00:00 1981 ka radio aur ghatti bijli"
+    ],
+    "description": "Voyager 1 ki poori memory aapke phone ki ek dhundhli photo jitni hai, phir bhi woh 25.902 arab km door se baat karta hai. Fridge ke bulb jitna 22 watt ka radio, 24 ghante ka intezaar, aur 1981 se soya pada radio: yeh hai uski poori kahani. Dekhiye NASA ne bina chhue kharaab chip aur jaam thruster kaise theek kiye. Us dost ko bhejo jo kehta hai purani cheezein kisi kaam ki nahi.",
+    "tags": [
+     "Voyager 1",
+     "NASA",
+     "Voyager 1 Hindi",
+     "space science Hindi",
+     "Deep Space Network",
+     "Pale Blue Dot",
+     "light day",
+     "interstellar space",
+     "Voyager 1 signal",
+     "Learning with SG"
+    ],
+    "title": "Voyager 1 se signal aane mein 24 ghante kyun?"
+   }
+  },
+  "cards": [
+   {
+    "big_number": "25.902 arab km",
+    "line": "Dharti se Voyager 1 ki doori",
+    "source": "NASA Science"
+   },
+   {
+    "big_number": "24 ghante",
+    "line": "Signal aane mein itna waqt",
+    "source": "NASA Science"
+   },
+   {
+    "big_number": "3 / 11",
+    "line": "Prayog jo aaj bhi chalu",
+    "source": "NASA Science"
+   }
+  ],
+  "carousel": false,
+  "end_question": "Us dost ko bhejo jo kehta hai purani cheezein kisi kaam ki nahi.",
+  "hook": "Voyager 1 ki poori memory? Aapke phone ki ek dhundhli si photo jitni.",
+  "scenes": [
+   {
+    "facts_used": [
+     5
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic extreme close-up of a 1970s spacecraft memory board with tiny copper wire coils and small amber indicator lamps flickering on, a modern smartphone lying face down beside it on a workbench, warm side light; lower fifth is plain dark bench surface.",
+     "type": "art"
+    },
+    "vo": "Voyager 1 ki poori memory? Aapke phone ki ek dhundhli si photo jitni."
+   },
+   {
+    "facts_used": [
+     0
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of the Voyager 1 spacecraft with its large white dish antenna drifting through black interstellar space, faint stars, the Sun a tiny bright point far behind; lower fifth empty black space.",
+     "type": "art"
+    },
+    "vo": "Lekin yahi yaan aaj dharti se 25.902 arab kilometre door hai. Aur ab bhi baat karta hai."
+   },
+   {
+    "facts_used": [
+     1
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic night view of a giant radio dish antenna in a dry valley pointing at a starry sky, long exposure with slow star trails showing time passing, deep blue night; lower fifth dark grass.",
+     "type": "art"
+    },
+    "vo": "Itna door, ki uski awaaz aap tak aane mein poora din lag jaata hai."
+   },
+   {
+    "facts_used": [
+     10
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of an old metal radio transmitter unit mounted inside a spacecraft body, dust on its edges, one small lamp dark, cold blue light from one side; lower fifth plain metal panel.",
+     "type": "art"
+    },
+    "vo": "Woh bolta kaise hai? Aur aakhir mein, ek radio jo 1981 se soya pada tha."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic 1977 rocket launch from a Florida launch pad at dawn, bright flame and billowing white smoke, spectators in 1970s clothes seen from behind; lower fifth flat sandy ground.",
+     "type": "art"
+    },
+    "vo": "Socho, aapka phone thoda purana hote hi hang hone lagta hai, lekin NASA ne Voyager 1 ko 1977 mein bheja tha, aur woh aaj bhi dharti ko message bhej raha hai."
+   },
+   {
+    "facts_used": [
+     2
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide view of a huge deep space radio dish at sunset in a desert valley, tilted up toward the sky, warm orange light on its white panels; lower fifth dusty ground.",
+     "type": "art"
+    },
+    "vo": "Iska jawab chhupa hai yaan ki chhatri jaisi dish antenna mein, uske bahut kamzor radio mein, aur dharti par lage un vishaal kaanon mein, jo uski phusphusahat tak sun lete hain."
+   },
+   {
+    "facts_used": [
+     1
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of an engineer's hands turning pages of a thick printed spacecraft manual on a wooden table beside a cup of tea, warm lamp light, no readable text; lower fifth table surface.",
+     "type": "art"
+    },
+    "vo": "Aur jab yeh yaan beemar padta hai, toh koi use haath nahi laga sakta, kyunki har ilaaj radio par bhejna padta hai, aur jawab ke liye poore din ka intezaar hota hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a small spacecraft with a large dish moving away from a blue Earth that shrinks into the distance, black space all around; lower fifth black space.",
+     "type": "art"
+    },
+    "vo": "Par pehle yeh samjhiye ki Voyager 1 itni door pahuncha kaise, kyunki iska safar seedha tha: dharti se door, aur door, bina kabhi ruke, bina kabhi laute."
+   },
+   {
+    "facts_used": [
+     6
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view from behind the Voyager spacecraft as its camera platform swings back toward a distant small Sun among scattered stars; lower fifth black.",
+     "type": "art"
+    },
+    "vo": "14 February 1990 ko usne peeche mudkar is mission ki aakhri tasveerein khinchi, apne poore suraj parivaar ki, jise NASA Solar System Family Portrait kehta hai."
+   },
+   {
+    "facts_used": [
+     6
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic deep-space view of a single tiny pale blue point of light caught inside a faint scattered beam of sunlight, vast darkness around it; lower fifth dark.",
+     "type": "art"
+    },
+    "vo": "Tab woh suraj se lagbhag 6 arab kilometre door tha, aur un tasveeron mein hamari dharti bas ek chhota sa neela dhabba dikhti thi, Pale Blue Dot."
+   },
+   {
+    "facts_used": [
+     6
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a spacecraft camera lens with its cover closing, faint reflections of stars on the metal, the craft gliding on in darkness; lower fifth dark.",
+     "type": "art"
+    },
+    "vo": "Uske baad uske camere hamesha ke liye band ho gaye, aur Voyager 1 andhere mein, bina kuch dekhe, sirf sunte aur bolte hue aage badhta raha."
+   },
+   {
+    "facts_used": [
+     7
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic deep-space scene: an older small spacecraft with a dish falling behind in the distance while Voyager 1 moves ahead into darkness in the foreground; lower fifth black.",
+     "type": "art"
+    },
+    "vo": "Phir 17 February 1998 ko usne Pioneer 10 naam ke ek purane yaan ko peeche chhod diya, aur insaan ki banayi sabse door ki cheez ban gaya."
+   },
+   {
+    "facts_used": [
+     15,
+     1
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a single ray of light crossing a vast black space from a tiny bright Sun toward a far, lonely spacecraft; lower fifth black.",
+     "type": "art"
+    },
+    "vo": "Aur 18 November 2026 ko woh ek naye nishaan tak pahuncha. Wahan tak roshni ko bhi pahunchne mein poore 24 ghante lagte hain. Par awaaz aati kaise hai?"
+   },
+   {
+    "facts_used": [
+     0
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of an open refrigerator at night in an Indian kitchen, the small inside bulb glowing warmly on milk packets and green vegetables; lower fifth kitchen floor tiles.",
+     "type": "art"
+    },
+    "vo": "Kya fridge ke bulb jitni bijli wala radio, 25.902 arab kilometre door se dharti tak awaaz bhej sakta hai? NASA ka Voyager 1 yaan har din yahi karta hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a small glowing refrigerator bulb held between two fingers in front of a dark night window, warm soft light; lower fifth dark.",
+     "type": "art"
+    },
+    "vo": "Voyager 1 ka radio sirf 22 watt ka hai, lagbhag fridge ke andar jalne wale bulb jitna. Toh itni kamzor awaaz itni lambi doori kaise paar karti hai?"
+   },
+   {
+    "facts_used": [
+     2
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of Voyager 1's white high-gain dish antenna, its curved surface catching faint sunlight, a thin instrument boom stretching out; lower fifth black space.",
+     "type": "art"
+    },
+    "vo": "Pehla raaz hai yaan par lagi 3.7 metre chaudi dish antenna. Voyager 1 ka har sandesh aur dharti ka har hukum, isi chhatri jaisi dish se aata aur jaata hai."
+   },
+   {
+    "facts_used": [
+     13
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of the spacecraft dish turned slightly away from a distant tiny blue Earth, showing how easily the aim can drift; lower fifth black.",
+     "type": "art"
+    },
+    "vo": "Lekin yeh dish tabhi kaam karti hai jab uska munh theek dharti ki taraf ho. Munh zara sa bhi hata, toh awaaz dharti tak nahi pahunchegi, khaali andhere mein jaayegi."
+   },
+   {
+    "facts_used": [
+     13
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic cut-away view of the Voyager spacecraft showing small thruster nozzles on its body releasing tiny white puffs that nudge the large dish back to point at a distant blue Earth; dark background; lower fifth black space.",
+     "type": "art"
+    },
+    "vo": "Isliye Voyager 1 ke chhote rocket, jinhe thruster kehte hain, din mein lagbhag 40 baar halka sa dhakka dete hain, taaki dish ka munh dharti par tika rahe."
+   },
+   {
+    "facts_used": [
+     3
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of an old reel-to-reel tape recorder turning very slowly in a dim room, warm lamp light on the metal reels; lower fifth wooden table.",
+     "type": "art"
+    },
+    "vo": "Doosra raaz hai dheemi lekin saaf baat. Voyager 1 dharti ko aam taur par sirf 160 bits har second bhejta hai, yaani ek second mein bas kuch akshar."
+   },
+   {
+    "facts_used": [
+     3
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic night view of a giant radio dish aimed at the stars, cold mist drifting around its base, a small red warning lamp on top; lower fifth misty ground.",
+     "type": "art"
+    },
+    "vo": "Aur dharti se jo hukum jaata hai, woh isse bhi dheema hai, sirf 16 bits har second. Isliye chhota sa naya program bhejne mein bhi kaafi waqt lagta hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic aerial view of a deep space antenna complex with one giant dish and several smaller dishes in a dry valley, clear morning light; lower fifth brown grassland.",
+     "type": "art"
+    },
+    "vo": "Teesra raaz dharti par hai. NASA ka Deep Space Network, yaani door antariksh se baat karne wale antenna, jinki vishaal dishein 70 metre chaudi hain, aur hamesha aasmaan ki taraf kaan lagaye rehti hain."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of the giant dish's metal surface panels, a technician seen from behind on a walkway for scale, bright daylight; lower fifth steel walkway.",
+     "type": "art"
+    },
+    "vo": "Jab Voyager 1 ka signal dharti tak pahunchta hai, tab tak woh itna kamzor ho chuka hota hai ki sirf yahi vishaal dishein use pakad paati hain."
+   },
+   {
+    "facts_used": [
+     1
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a thin line of light stretching across empty space from a lonely spacecraft toward a tiny blue Earth; lower fifth black.",
+     "type": "art"
+    },
+    "vo": "Aur yeh signal roshni ki raftaar se chalta hai, phir bhi Voyager 1 se dharti tak aane mein ise 24 ghante se zyada lag jaate hain."
+   },
+   {
+    "facts_used": [
+     1
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic time-lapse feel over a radio dish: sunset sky fading into night with long star trails, then the first blue of dawn; lower fifth dark ground.",
+     "type": "art"
+    },
+    "vo": "Matlab engineer aaj jo sawaal bhejte hain, woh yaan tak kal pahunchta hai, aur uska jawab dharti par parson aata hai. Beech ka saara waqt sirf intezaar."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic dramatic composition: a giant radio dish on Earth at dusk in the foreground, and high in the dark sky a faint point where the spacecraft would be, the dish aimed exactly at it; lower fifth calm ground.",
+     "type": "art"
+    },
+    "vo": "Toh Voyager 1 zor se nahi chillata. Woh kamzor awaaz mein, dheere aur saaf, ek seedhi disha mein bolta hai, aur dharti ke sabse bade kaan dhyan se sunte hain."
+   },
+   {
+    "facts_used": [
+     8
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of an aged spacecraft circuit board where one memory chip looks dull grey among clean bright ones, cold blue light; lower fifth board edge.",
+     "type": "art"
+    },
+    "vo": "Lekin socho, agar aise yaan ka dimaag hi gadbad karne lage? Voyager 1 dharti ko signal bhejta raha, par uske data ka koi matlab hi nahi nikal raha tha."
+   },
+   {
+    "facts_used": [
+     8
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a large radio dish under a heavy grey stormy sky, uneasy mood, wind in the grass; lower fifth wet ground.",
+     "type": "art"
+    },
+    "vo": "Mahino tak jo data aaya, woh padha nahi ja sakta tha. Yaan zinda tha, signal aa raha tha, lekin uski apni sehat ki koi saaf khabar nahi thi."
+   },
+   {
+    "facts_used": [
+     5
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic macro of a 1970s magnetic core memory grid, tiny rings threaded with fine copper wires, warm light, shallow depth of field; lower fifth soft blur.",
+     "type": "art"
+    },
+    "vo": "Aur yaad rakhiye, is yaan ki poori memory 70 kilobytes se bhi kam hai. Utni jagah mein aaj ek dhundhli si photo aati hai, aur isi mein uska poora dimaag chalta hai."
+   },
+   {
+    "facts_used": [
+     8
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic macro of a gloved hand holding tweezers pointing at one chip on a vintage spacecraft test board in a clean lab, bright white light; lower fifth board surface.",
+     "type": "art"
+    },
+    "vo": "Lambi khoj ke baad engineers ko pata chala ki gadbad ek memory chip mein hai. Woh chip kharaab ho chuki thi, aur yaan uske bharose theek se kaam nahi kar pa raha tha."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide view of Voyager 1 completely alone in deep space, impossibly far from anything, a few faint stars; lower fifth black.",
+     "type": "art"
+    },
+    "vo": "Ab sawaal tha, jis machine ko koi chhoo hi nahi sakta, use theek kaise karein? Wahan na koi mistri bheja ja sakta tha, na chip badli ja sakti thi."
+   },
+   {
+    "facts_used": [
+     8
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of gloved hands routing a new coloured wire around one chip on a vintage test board, showing a path that avoids it; lower fifth bench.",
+     "type": "art"
+    },
+    "vo": "Toh engineers ne kharaab chip ke aaspaas naya raasta bana diya. Jo zaroori code us chip par tha, use memory ki doosri jagahon par chalane ka program likha gaya."
+   },
+   {
+    "facts_used": [
+     3,
+     1
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic moonlit night view of a giant radio dish slowly turning toward the sky, silver light on its rim; lower fifth dark ground.",
+     "type": "art"
+    },
+    "vo": "Yeh naya program radio se bheja gaya, sirf 16 bits har second ki raftaar se, aur har hisse ka nateeja dekhne ke liye engineers ko poore din se zyada rukna pada."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic side view of a hand hovering over a large old metal switch on a vintage control panel, not yet pressed, tense mood, no lettering visible; lower fifth panel base.",
+     "type": "art"
+    },
+    "vo": "Yahan galti ki gunjaish bahut kam thi, kyunki koi bhi gadbad hoti toh use theek karne ke liye yaan tak koi haath nahi pahunch sakta tha."
+   },
+   {
+    "facts_used": [
+     8
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic sunrise over a desert deep space antenna complex, golden light flooding the giant dish, a hopeful mood; lower fifth sand.",
+     "type": "art"
+    },
+    "vo": "Phir 20 April 2024 ko intezaar khatam hua. November ke baad pehli baar, Voyager 1 ki apni sehat ka saaf, padha ja sakne wala data dharti par pahuncha."
+   },
+   {
+    "facts_used": [
+     5,
+     8
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of Voyager 1 in deep space with soft sunlight touching its body, dish aligned with a distant blue dot, calm and steady; lower fifth black.",
+     "type": "art"
+    },
+    "vo": "Socho, ek aisa computer jo photo jitni memory par chalta hai, use arabon kilometre door se bina chhue dobara likh diya gaya, aur woh phir se samajhdaar baatein karne laga."
+   },
+   {
+    "facts_used": [
+     9
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of a small spacecraft thruster nozzle with a faint pale residue around its mouth, cold light; lower fifth black.",
+     "type": "art"
+    },
+    "vo": "Lekin Voyager 1 ki mushkil sirf dimaag tak nahi thi. Uske chhote rocketon ki nason mein kuch jam raha tha, aur woh dish ka munh dharti se hata sakta tha."
+   },
+   {
+    "facts_used": [
+     13,
+     9
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic cut-away of a thin metal fuel pipe leading into a small thruster, a narrowing visible inside the pipe, dark background; lower fifth dark.",
+     "type": "art"
+    },
+    "vo": "Voyager 1 ke thruster, jo dish ko dharti ki taraf tika rakhte hain, unme fuel ek bahut patli nali se hokar jaata hai. Ab socho, wahi nali band hone lage."
+   },
+   {
+    "facts_used": [
+     9,
+     11
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic macro of fine white powdery deposit coating the inside of a cut metal tube cross-section, sharp side light; lower fifth dark.",
+     "type": "art"
+    },
+    "vo": "NASA ne bataya ki 47 saal ke safar ke baad yeh nali jamne lagi thi. Jamne wali cheez thi silicon dioxide, ek tarah ka mehin kachra jo umr ke saath banta hai."
+   },
+   {
+    "facts_used": [
+     11
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic cut-away of a spherical spacecraft fuel tank revealing a dark aged rubber diaphragm inside, its surface worn, dim light; lower fifth dark.",
+     "type": "art"
+    },
+    "vo": "Yeh kachra aaya kahan se? Fuel tank ke andar rubber ki ek jhilli lagi hai, aur umr ke saath usi rubber se yeh padarth nikal kar nali mein jamta gaya."
+   },
+   {
+    "facts_used": [
+     12
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic macro comparison on a black surface: a cut-open thin metal tube showing its tiny round opening, laid right beside a single human hair, sharp side light; lower fifth black.",
+     "type": "art"
+    },
+    "vo": "Shuru mein yeh nali sirf 0.25 millimetre chaudi thi, pehle se hi bahut patli, aur ab usi patli nali mein kachra dheere dheere jamne laga."
+   },
+   {
+    "facts_used": [
+     12
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic extreme macro of a human hair lying next to a much smaller clogged pinhole in metal, the pinhole visibly narrower than the hair; lower fifth black.",
+     "type": "art"
+    },
+    "vo": "Jamte jamte uska munh sirf 0.035 millimetre reh gaya, yaani insaan ke ek baal ki aadhi motai jitna. Ab itne chhote chhed se fuel kaise niklega?"
+   },
+   {
+    "facts_used": [
+     13
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of the spacecraft dish drifting off its aim, the distant Earth a faint dot well to one side of where it points; lower fifth black.",
+     "type": "art"
+    },
+    "vo": "Agar thruster theek se dhakka na de paaye, toh dish ka munh dharti se hat jaata. Aur tab 22 watt ki woh kamzor awaaz kisi tak nahi pahunchti."
+   },
+   {
+    "facts_used": [
+     9
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of a different cluster of thruster nozzles on the spacecraft body releasing a brief clean white puff; lower fifth black.",
+     "type": "art"
+    },
+    "vo": "Toh September 2024 mein engineers ne ek nazuk kaam kiya. Jaam hote thrusters se kaam hata kar, yaan ko thrusters ke doosre set par chala diya gaya."
+   },
+   {
+    "facts_used": [
+     1
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic night over a giant radio dish with clouds racing across the sky, a long anxious wait mood; lower fifth dark ground.",
+     "type": "art"
+    },
+    "vo": "Yeh aasaan nahi tha, kyunki har hukum ka nateeja dekhne ke liye ek din se zyada intezaar karna padta tha, aur beech mein yaan ka haal koi nahi jaanta tha."
+   },
+   {
+    "facts_used": [
+     9
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of Voyager 1 steady in space, its dish aligned precisely with a distant blue dot, calm light; lower fifth black.",
+     "type": "art"
+    },
+    "vo": "Lekin swap kaam kar gaya. Voyager 1 ki dish ka munh dharti par tika raha, aur uski dheemi awaaz pehle ki tarah dharti ke vishaal kaanon tak aati rahi."
+   },
+   {
+    "facts_used": [
+     10
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic giant radio dish standing in total stillness at night under thick cloud with no stars, silent mood; lower fifth dark ground.",
+     "type": "art"
+    },
+    "vo": "Par kuch hi hafton baad, Voyager 1 achanak chup ho gaya. Dharti par uska signal aana band ho gaya. Aur yahin se shuru hoti hai us purane radio ki kahani."
+   },
+   {
+    "facts_used": [
+     10
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide view of an empty desert antenna complex at dusk, no movement anywhere, lonely mood; lower fifth sand.",
+     "type": "art"
+    },
+    "vo": "October 2024 ke beech mein NASA ka Voyager 1 se rabta toot gaya. Jo yaan har din dharti se baat karta tha, woh achanak bilkul khamosh tha."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of an old radio speaker grille in a dark room, dust floating in a beam of warm lamp light; lower fifth table top.",
+     "type": "art"
+    },
+    "vo": "Engineers ke saamne sabse bada sawaal tha, kahin yeh khamoshi hamesha ki toh nahi? Itni door se koi awaaz na aaye, toh kaise pata chale ki yaan zinda hai?"
+   },
+   {
+    "facts_used": [
+     10
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a vintage spacecraft radio transmitter unit, a single small lamp flickering on for the first time in years; lower fifth metal casing.",
+     "type": "art"
+    },
+    "vo": "Phir signal aaya, lekin ek anjaane raaste se. Voyager 1 ne ek backup radio se baat ki, jise S-band transmitter kehte hain, aur jo 1981 se band pada tha."
+   },
+   {
+    "facts_used": [
+     10
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a dusty 1970s radio set on a wooden shelf in an Indian home, its dial lamp suddenly glowing warm; lower fifth shelf wood.",
+     "type": "art"
+    },
+    "vo": "Socho, ek radio jise barson se kisi ne on hi nahi kiya tha, wahi us waqt is yaan ki sabse badi umeed ban gaya, aur usne kaam bhi kiya."
+   },
+   {
+    "facts_used": [
+     10
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic giant radio dish at dawn, first sunlight striking its rim, mist lifting, hopeful mood; lower fifth green grass.",
+     "type": "art"
+    },
+    "vo": "October 2024 ke aakhir tak Voyager 1 ka dharti se rabta phir jud gaya. Yahi tha woh purana radio, jiska vaada humne is kahani ki shuruaat mein kiya tha."
+   },
+   {
+    "facts_used": [
+     4
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of a cylindrical finned power generator at the end of a long boom on the spacecraft, faint heat shimmer around it; lower fifth black.",
+     "type": "art"
+    },
+    "vo": "Lekin ab asli sawaal: yeh yaan aur kitna chalega? Iska jawab uski bijli mein hai, jo kisi battery se nahi, plutonium naam ke ek radioactive eendhan se banti hai."
+   },
+   {
+    "facts_used": [
+     14
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of an old filament bulb slowly dimming in a dark room, the glowing wire fading; lower fifth dark floor.",
+     "type": "art"
+    },
+    "vo": "Voyager 1 ke generator ka plutonium dheere dheere khatam ho raha hai, aur jaise jaise woh ghatta hai, bijli bhi kam hoti hai, har saal lagbhag 4 watt."
+   },
+   {
+    "facts_used": [
+     4
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of instrument booms on the spacecraft, small parts along them going dark one by one, distant starlight; lower fifth black.",
+     "type": "art"
+    },
+    "vo": "Isi ghatti bijli ki wajah se, ek ek karke uske vigyan ke prayog band kiye gaye, kyunki jab bijli hi kam ho, toh har machine ko nahi chalaya ja sakta."
+   },
+   {
+    "facts_used": [
+     4
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic row of eleven vintage brass instrument switches on an old panel, only three glowing amber, the rest dark, no lettering; lower fifth panel base.",
+     "type": "art"
+    },
+    "vo": "Shuru mein Voyager 1 par 11 vaigyanik prayog the. Aaj unme se sirf 3 hi chalu hain, aur baaki sab bijli ki kami ki wajah se chup ho chuke hain."
+   },
+   {
+    "facts_used": [
+     14
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a small refrigerator bulb glowing faintly beside a heavy metal power generator on a workbench, scale contrast, warm light; lower fifth bench.",
+     "type": "art"
+    },
+    "vo": "Har saal 4 watt kam, sunne mein chhota lagta hai. Lekin jab poora radio hi 22 watt ka ho, tab har ek watt ki keemat samajh aati hai."
+   },
+   {
+    "facts_used": [
+     14
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of Voyager 1 moving further into black space, the Sun only a small bright star far behind it; lower fifth black.",
+     "type": "art"
+    },
+    "vo": "Matlab Voyager 1 ki bijli har saal thodi kam ho rahi hai, lekin har din woh dharti se thoda aur door jaata hai, aur har din ek naya record banta hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of an Indian kitchen refrigerator door swinging open, the small inside bulb lighting up the shelves, warm home colours; lower fifth floor tiles.",
+     "type": "art"
+    },
+    "vo": "Zyadatar log sochte hain ki itni door baat karne ke liye koi bahut taaqatwar machine chahiye. Lekin sach ulta hai, kyunki Voyager 1 ka radio fridge ke bulb jitna hi hai."
+   },
+   {
+    "facts_used": [
+     2,
+     3
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide aerial of a giant deep space dish complex at golden hour, long shadows across the valley; lower fifth open fields.",
+     "type": "art"
+    },
+    "vo": "Taaqat yaan mein nahi, tareeke mein hai. Dish ka sahi munh, dheemi lekin saaf baat, dharti ki vishaal dishein, aur engineers ka sabr, jo din bhar jawab ka intezaar karte hain."
+   },
+   {
+    "facts_used": [
+     8,
+     9,
+     10
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of three objects side by side on a workbench: an old memory board, a small thruster nozzle and a vintage radio unit, warm light; lower fifth bench.",
+     "type": "art"
+    },
+    "vo": "Aur jab kuch tootta hai, toh woh naya yaan nahi bhejte. Woh purane code ko naye raaste se chalaate hain, thrusters badalte hain, aur soya hua radio jagaate hain."
+   },
+   {
+    "facts_used": [
+     15,
+     1
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a beam of light leaving a small blue Earth and crossing dark space toward a tiny distant spacecraft; lower fifth black.",
+     "type": "art"
+    },
+    "vo": "18 November 2026 ko Voyager 1 roshni ke poore ek din jitni doori par pahunch gaya. Ab dharti ka har hukum use 24 ghante se zyada baad milta hai."
+   },
+   {
+    "facts_used": [
+     1
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic night sky full of stars over an Indian village rooftop, a family seen from behind looking up together, warm lamp glow from a doorway; lower fifth flat rooftop.",
+     "type": "art"
+    },
+    "vo": "Aur ab jo bhi data woh bhejta hai, woh bhi ek din purani khabar hoti hai. Hum Voyager 1 ko kabhi aaj ka nahi, hamesha kal ka hi sunte hain."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic old transistor radio still playing on a windowsill in an Indian home at evening, warm golden light, curtains moving gently; lower fifth windowsill.",
+     "type": "art"
+    },
+    "vo": "Toh Voyager 1 taaqat se nahi, sahi disha aur sabr se baat karta hai. Aapke ghar mein sabse purani kaunsi cheez hai, jo aaj bhi roz chalti hai?"
+   }
+  ],
+  "short_section": [
+   14,
+   25
+  ],
+  "thumbnail": {
+   "name": "VOYAGER 1",
+   "name_hi": "वॉयेजर 1",
+   "pack": {
+    "chips": [
+     "1977 का कंप्यूटर कैसे चलता है",
+     "NASA ने दूर से कैसे ठीक किया",
+     "बिजली हर साल कम, फिर क्या?"
+    ],
+    "doc": {
+     "rows": [
+      [
+       "Distance",
+       "25.902 bn km"
+      ],
+      [
+       "Signal delay",
+       "24 hours"
+      ],
+      [
+       "Memory",
+       "< 70 KB"
+      ],
+      [
+       "Radio",
+       "22 watt"
+      ]
+     ],
+     "title": "VOYAGER 1 STATUS",
+     "total": [
+      "Experiments on",
+      "3 of 11"
+     ]
+    },
+    "inset": [
+     {
+      "label": "शुरू में\nप्रयोग",
+      "value": 11
+     },
+     {
+      "label": "आज\nचालू",
+      "value": 3
+     }
+    ],
+    "l1": "1977 का यान **ज़िंदा**",
+    "l2": "सिग्नल आने में **24 घंटे**",
+    "l3": "इतनी दूर से **बात कैसे?**"
+   },
+   "scene": "LEFT: the gleaming new Voyager spacecraft rising on a rocket in 1977 under a bright dawn sky; RIGHT: the same small craft today, alone and tiny in black interstellar space with a faint pale blue dot far behind it.",
+   "words": [
+    "70 KB",
+    "ZINDA?"
+   ],
+   "words_hi": [
+    "70 KB",
+    "ज़िंदा?"
+   ]
+  },
+  "title": "Voyager 1 se signal aane mein *24 ghante* kyun? 🛰️"
+ },
+ "status": "rejected",
+ "timings": [],
+ "topic": {
+  "follows": "Science and space explainers hold ten minutes. This is a worldwide curiosity topic that ties into the learn-anything brief.",
+  "hooks": [
+   "Ek 1977 ka computer jisme aapke phone se lakh guna kam memory hai, aaj bhi space se message bhej raha hai.",
+   "NASA ke engineers ne 2024 mein 24 arab km door kharaab computer kaise theek kiya?"
+  ],
+  "id": "wk-2026-12-07-sglearning-long",
+  "patch_tries": 2,
+  "summary": "Voyager 1, launched in 1977, is the most distant human-made object. Covers its radio signal and the roughly 23-hour one-way delay, plus how NASA fixed faults remotely and how its power is running down. Check current distance and the instruments still on.",
+  "target_minutes": 12,
+  "title": "Voyager 1 25 arab km door se aaj bhi baat kaise karta hai?",
+  "topic_score": 3,
+  "topic_score_why": [
+   "+1 touches the viewer's own money (in the summary)",
+   "+1 a concrete number",
+   "+1 asks a question"
+  ],
+  "trend": true,
+  "weekly": true
+ },
+ "updated": "2026-12-03T07:38:12+00:00",
+ "writer": "claude"
+}
