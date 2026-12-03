@@ -1,0 +1,405 @@
+{
+ "channel": "sglearning",
+ "facts": [
+  {
+   "label": "official",
+   "number": 3.0,
+   "quote": "Friehling & Horowitz, which only had three employees. Of these three, one was a secretary; another was Jerome Horowitz, an 80-year-old, semi-retired partner, living in Florida, and the third was David Friehling",
+   "source_date": "2009-09-10",
+   "source_name": "GovInfo",
+   "source_url": "https://www.govinfo.gov/content/pkg/CHRG-111shrg53213/html/CHRG-111shrg53213.htm",
+   "text": "Oversight hearings revealed a glaring red flag in Madoff's operation: an accounting firm with only three employees, consisting of one active accountant, an 80-year-old partner living in Florida, and a secretary.",
+   "unit": "employees"
+  },
+  {
+   "label": "official",
+   "number": 86.0,
+   "quote": "Schapiro before the United States Senate Committee on Banking, Housing and Urban Affairs, March 26, 2009 (noting 86 percent of SEC registered investment advisers were unexamined in 2008).",
+   "source_date": "2009-03-26",
+   "source_name": "GovInfo",
+   "source_url": "https://www.govinfo.gov/content/pkg/CHRG-111shrg53213/html/CHRG-111shrg53213.htm",
+   "text": "SEC Chairman Mary Schapiro acknowledged a massive regulatory gap, disclosing that 86 percent of registered investment advisers went unexamined by the agency in 2008.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 50.0,
+   "quote": "He promised clients a 50% profit within 45 days or 100% profit within 90 days, by buying discounted postal reply coupons in other countries and redeeming them at face value in the U.S. as a form of arbitrage.",
+   "source_date": "2026-03-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHopvdGEBg_-qeWUE08df3T_iomuH32byA8YLcjOdV2jINgQnKguOtc-NgcAcew3eX9suOyWnKnRmaaQ7QDi2laBvQrEiqp9c-5CLCSckuIU38fEwsLmk05-dJEzGbrWBS2",
+   "text": "Charles Ponzi launched the infamous 1920 fraud by guaranteeing investors a 50 percent return within 45 days through postal reply coupon arbitrage.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 30.0,
+   "quote": "Years after Charles Ponzi was imprisoned for a fraud that cost victims millions of dollars in 1920, the state of Massachusetts determined it had recovered all the assets it could, and began to distribute them to victims, who stood to receive less than 30 cents for each dollar they invested.",
+   "source_date": "2010-03-12",
+   "source_name": "The New York Times",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKAs6m2r19WLwPFvj-F4HlyJ5eOwbK9LnFNAotjrlvU1akanNcC0H1ORbDCNAeOwXaWPkXzGo2IElCpVJ8ZJwGwyef4gBZzD0VfHglbQdiySOErBymeg25GckHOjMUGsOUWsLZlNe0cY5GYLogOBzqKof-XyltcSKUL-lCZtk3QrWo",
+   "text": "Eleven years after Charles Ponzi's scheme collapsed, victims received less than 30 cents per dollar invested when Massachusetts distributed recovered assets in 1931.",
+   "unit": "cents"
+  },
+  {
+   "label": "official",
+   "number": 7.0,
+   "quote": "R. Allen Stanford, the former board of directors chairman of Stanford International Bank (SIB), was sentenced today in Houston to a total of 110 years in prison for orchestrating a 20-year investment fraud scheme in which he misappropriated $7 billion from SIB to finance his personal businesses.",
+   "source_date": "2012-06-14",
+   "source_name": "United States Department of Justice",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfBhD8kNKh-uEf61vTTn4tK1_kye8kIZJXonvWLc_2vFaS4I-qb6gouEC6jI80_zra9e2FcIQBXhboh-dS6v6IYz3UmMTwo-9665hgku3mA_Lws6lhesgJdg-R5ty8SlJ45JT0_gd9vxYf4IL721AOzG1GDaaBrzENgpcYubZ6qYfuoP5B0yJFjzHs1bKLr2a19TewOb5APRmFxnsio9jiOlCIY--bp_uzHoYss5kXl9rtVXFj6bzQ",
+   "text": "Allen Stanford misappropriated $7 billion from Stanford International Bank over 20 years to fund personal operations before receiving a 110-year prison sentence.",
+   "unit": "billion USD"
+  },
+  {
+   "label": "reported",
+   "number": 2.5,
+   "quote": "The judge also deemed billions of dollars owed by various Stanford entities satisfied by court-appointed receiver Ralph Janvey's recovery of over $2.5 billion for fraud victims, including $1.2 billion from Toronto-Dominion Bank.",
+   "source_date": "2025-01-30",
+   "source_name": "Legal Era",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTtJbAh1sB8y0LfMRnTOCE-KxsOqgXOHPWJVLDb54pTAmmniOGfVat5bLhBK6TQvkR7e81020d_6t-RiJPY878GXIOf0bFSFimCrpXR_jmU8LpxR-MU3NBT4qpHr4sD_qp-O_PML5Ck6zcMeq2Jm27tF-qqVtZnkemPQn5IjXKH-sKTO0J28QFjhmikvDqkCXmPZsBuzXpyX6FvnUWuugUMrEStbK35WRa7g==",
+   "text": "A court-appointed receiver recovered more than $2.5 billion for victims over a 16-year liquidation following the shutdown of Allen Stanford's Ponzi scheme.",
+   "unit": "billion USD"
+  },
+  {
+   "label": "reported",
+   "number": 20.3,
+   "quote": "Those statements combined to a total balance of approximately $64 billion, while the admitted claims amount to $20.3 billion.",
+   "source_date": "2026-03-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXdkG8XGSvedtdcLVcny5WE2XXKRW2lTVMReexKG3YkJio5E4RHk7lpFNXfpOcDr-UGuxnN-b-CUEljKHO5DBYBUzFBvpJ2HgJpEVd8XyW8Z1ViIVyWmisZkZ647Gl1v-4jR0_tpAytoEJBlAZopDwENYSw7ehcHDNZrOKLCwXbv2O8BwRInSL",
+   "text": "Bernie Madoff issued account statements showing a fictional balance of $64 billion, while admitted net loss claims stood at $20.3 billion.",
+   "unit": "billion USD"
+  }
+ ],
+ "id": "2026-12-05-sglearning-short",
+ "ids": {
+  "budget": {
+   "day": "2026-12-03",
+   "drafts": 1
+  },
+  "cost": {
+   "inr": 0.0,
+   "usd": 0.088782,
+   "voice": 13
+  },
+  "drafts": 1
+ },
+ "kind": "short",
+ "publish_day": "2026-12-05",
+ "reasons": [
+  "waiting for the founder's moving clips until 04 Dec 18:30 UTC; then the scenes without a clip are painted once"
+ ],
+ "script": {
+  "captions": {
+   "instagram": {
+    "caption": "Statement mein paisa badhta dikhe, toh kya woh sach mein hai?\nMadoff ke clients ke statements mein lagbhag 64 arab dollar the, par court ne nuksaan ke daave lagbhag 20.3 arab dollar maane.\nAur uska hisaab check karne wali firm mein sirf 3 log the.\nAapke mohalle mein kabhi koi aisi scheme aayi hai?\nYeh investment advice nahi hai.\nUs dost ko bhejo jo har mahine fix munafa wali scheme dhoondhta hai.",
+    "hashtags": [
+     "#PaiseKiKhabar",
+     "#SeedhiBaat",
+     "#MoneyTipsHindi",
+     "#HinglishFinance",
+     "#PersonalFinanceIndia",
+     "#InvestingIndia",
+     "#LearningWithSG"
+    ]
+   },
+   "threads": {
+    "text": "Madoff ke statements mein lagbhag 64 arab dollar, par court ne nuksaan ke daave lagbhag 20.3 arab dollar maane. Kaagaz ka number aur asli paisa alag cheezein hain. Aapke mohalle mein kabhi koi har mahine munafa wali scheme aayi hai? #PaiseKiKhabar #MoneyTipsHindi"
+   },
+   "youtube": {
+    "chapters": [],
+    "description": "Statement mein lagbhag 64 arab dollar, lekin court ne nuksaan ke daave lagbhag 20.3 arab dollar maane. Kaagaz ki daulat aur asli paise ka farak samjhiye, aur yeh bhi ki itne bade jaal ko kisi ne pakda kyun nahi. Madoff ke hisaab check karne wali firm mein sirf 3 log the. Us dost ko bhejo jo har mahine fix munafa wali scheme dhoondhta hai.",
+    "tags": [
+     "Bernie Madoff",
+     "Ponzi scheme",
+     "fraud",
+     "investment fraud",
+     "statement",
+     "paisa",
+     "finance hindi",
+     "hinglish finance",
+     "scam explained",
+     "Learning with SG"
+    ],
+    "title": "Madoff Ponzi scheme: asli nuksaan kitna tha?"
+   }
+  },
+  "cards": [],
+  "carousel": false,
+  "end_question": "Us dost ko bhejo, jo har mahine fix munafa wali scheme dhoondhta hai.",
+  "hook": "Socho, aapke haath mein ek statement hai, jisme aapka paisa har baar badha hua dikhta hai. Agar woh number hi jhootha nikle toh?",
+  "scenes": [
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of an Indian man's hands unfolding a thick printed account statement at a warm-lit dining table, the pages lifting as he opens them, morning sunlight, print blurred and unreadable, no text or numbers visible",
+     "type": "art"
+    },
+    "vo": "Socho, aapke haath mein ek statement hai, jisme aapka paisa har baar badha hua dikhta hai. Agar woh number hi jhootha nikle toh?"
+   },
+   {
+    "facts_used": [
+     6
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide shot of tall stacks of printed account statements piled on a polished wooden desk in a grand old office, golden lamp light making the paper glow like treasure, no readable text",
+     "type": "art"
+    },
+    "vo": "Bernie Madoff ke clients ke saath yahi hua. Unke saare statements jodo, toh kaagaz par lagbhag 64 arab dollar ki daulat dikh rahi thi."
+   },
+   {
+    "facts_used": [
+     6
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of hands passing an envelope of cash from one person to another across a table, a third hand reaching in from the side with a new envelope, warm indoor light, faces out of frame",
+     "type": "art"
+    },
+    "vo": "Lekin yeh daulat asal mein thi kahan? Madoff ka dhandha ek Ponzi scheme tha, yaani naye logon ka paisa purane logon ko munafa bana kar diya jaata."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic cut-away view of a steel bucket in an Indian courtyard, water pouring in from a tap above while a steady stream leaks out of a hole at the bottom, bright daylight, splashes frozen mid-air",
+     "type": "art"
+    },
+    "vo": "Ise ek ched wali balti samjho. Upar se naya paani aata raha, isliye balti bhari dikhti rahi, jabki neeche se paani lagataar beh raha tha."
+   },
+   {
+    "facts_used": [
+     6
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a single sheet of paper slowly crumpling in a man's fist, shallow depth of field, dramatic side light, no readable text",
+     "type": "art"
+    },
+    "vo": "Toh statement mein jo munafa chhapa tha, uska bada hissa kabhi kamaya hi nahi gaya. Woh bas kaagaz par likha hua ek number tha."
+   },
+   {
+    "facts_used": [
+     6
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide shot of an old wood-panelled courtroom, a wooden gavel resting beside thick file folders on the bench, cool daylight from tall windows, empty seats",
+     "type": "art"
+    },
+    "vo": "Phir jab sab khula, toh court ne logon ke nuksaan ke jo daave maane, woh the lagbhag 20.3 arab dollar."
+   },
+   {
+    "facts_used": [
+     6
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of an elderly Indian couple's hands holding an old savings passbook at a kitchen table, the woman's hand resting on the man's, soft evening light, no readable text",
+     "type": "art"
+    },
+    "vo": "Matlab kaagaz ki daulat ka bada hissa hawa tha. Lekin bacha hua nuksaan asli logon ki asli bachat thi, jo poori tarah doob gayi."
+   },
+   {
+    "facts_used": [
+     0
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a tiny cramped office in a strip-mall building, three empty chairs around one small desk with a single lamp and a few folders, afternoon light through blinds, no text",
+     "type": "art"
+    },
+    "vo": "Ab sawaal yeh hai, itne saal kisi ne pakda kyun nahi? Madoff ka hisaab check karne wali accounting firm mein sirf 3 log kaam karte the."
+   },
+   {
+    "facts_used": [
+     0
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic shot of an empty reception desk with a telephone and a lone office chair, beside a window showing palm trees in bright sunshine, quiet and deserted mood",
+     "type": "art"
+    },
+    "vo": "Unmein ek secretary thi, ek 80 saal ke partner door Florida mein rehte the, aur asli kaam karne wala bas ek accountant tha."
+   },
+   {
+    "facts_used": [
+     1
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a row of sealed file boxes on dusty metal shelves in a government archive, cobwebs on the corners, cold fluorescent light, no labels or text",
+     "type": "art"
+    },
+    "vo": "Aur sarkaari nigraani ka kya? America ke regulator ne khud maana ki 86 percent investment advisers ko ek poore saal kisi ne check hi nahi kiya."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a padlock hanging open on a rusty iron gate of an office building at dusk, long shadows, high contrast",
+     "type": "art"
+    },
+    "vo": "Toh khatra yahan chhupa hai, jab munafa hamesha badhta hi dikhe aur koi bahar wala uska hisaab na jaanche. Yeh investment advice nahi hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic medium shot of a young Indian woman at a bank counter leaning forward to ask a question, a clerk listening behind the glass, bright daytime branch, no signs or text",
+     "type": "art"
+    },
+    "vo": "Isliye apna paisa jahan bhi rakho, poochiye ki hisaab kaun check karta hai, aur woh firm sach mein kitni badi hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide shot of a busy Indian neighbourhood street at evening, small shops with warm lights, people chatting outside a tea stall, a printed pamphlet lying on the ground in the foreground with no readable text",
+     "type": "art"
+    },
+    "vo": "Madoff ka jaal kisi jaadu ne nahi, jhoothe statement aur adhoori jaanch ne chalaya. Aapke mohalle mein kabhi koi har mahine munafa wali scheme aayi hai?"
+   }
+  ],
+  "thumbnail": {
+   "name": "MADOFF",
+   "name_hi": "मैडॉफ",
+   "scene": "LEFT: a towering stack of account statements glowing gold on a polished desk; RIGHT: the same stack opened to reveal an empty steel bucket with a hole, water draining out onto the floor.",
+   "words": [
+    "64 ARAB",
+    "TRAP"
+   ],
+   "words_hi": [
+    "64 अरब",
+    "ट्रैप"
+   ]
+  },
+  "title": "Madoff ke *statement* mein kitna sach? 🧾"
+ },
+ "status": "voiced",
+ "timings": [],
+ "topic": {
+  "from_long": "2026-12-04-sglearning-long",
+  "hook": "Ek aadmi ne dashakon tak sabko kaise bewakoof banaya?",
+  "id": "wk-2026-12-04-sglearning-long#short",
+  "long_facts": [
+   {
+    "label": "official",
+    "number": 3.0,
+    "quote": "Friehling & Horowitz, which only had three employees. Of these three, one was a secretary; another was Jerome Horowitz, an 80-year-old, semi-retired partner, living in Florida, and the third was David Friehling",
+    "source_date": "2009-09-10",
+    "source_name": "GovInfo",
+    "source_url": "https://www.govinfo.gov/content/pkg/CHRG-111shrg53213/html/CHRG-111shrg53213.htm",
+    "text": "Oversight hearings revealed a glaring red flag in Madoff's operation: an accounting firm with only three employees, consisting of one active accountant, an 80-year-old partner living in Florida, and a secretary.",
+    "unit": "employees"
+   },
+   {
+    "label": "official",
+    "number": 86.0,
+    "quote": "Schapiro before the United States Senate Committee on Banking, Housing and Urban Affairs, March 26, 2009 (noting 86 percent of SEC registered investment advisers were unexamined in 2008).",
+    "source_date": "2009-03-26",
+    "source_name": "GovInfo",
+    "source_url": "https://www.govinfo.gov/content/pkg/CHRG-111shrg53213/html/CHRG-111shrg53213.htm",
+    "text": "SEC Chairman Mary Schapiro acknowledged a massive regulatory gap, disclosing that 86 percent of registered investment advisers went unexamined by the agency in 2008.",
+    "unit": "pct"
+   },
+   {
+    "label": "reported",
+    "number": 50.0,
+    "quote": "He promised clients a 50% profit within 45 days or 100% profit within 90 days, by buying discounted postal reply coupons in other countries and redeeming them at face value in the U.S. as a form of arbitrage.",
+    "source_date": "2026-03-01",
+    "source_name": "Wikipedia",
+    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHopvdGEBg_-qeWUE08df3T_iomuH32byA8YLcjOdV2jINgQnKguOtc-NgcAcew3eX9suOyWnKnRmaaQ7QDi2laBvQrEiqp9c-5CLCSckuIU38fEwsLmk05-dJEzGbrWBS2",
+    "text": "Charles Ponzi launched the infamous 1920 fraud by guaranteeing investors a 50 percent return within 45 days through postal reply coupon arbitrage.",
+    "unit": "pct"
+   },
+   {
+    "label": "reported",
+    "number": 30.0,
+    "quote": "Years after Charles Ponzi was imprisoned for a fraud that cost victims millions of dollars in 1920, the state of Massachusetts determined it had recovered all the assets it could, and began to distribute them to victims, who stood to receive less than 30 cents for each dollar they invested.",
+    "source_date": "2010-03-12",
+    "source_name": "The New York Times",
+    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKAs6m2r19WLwPFvj-F4HlyJ5eOwbK9LnFNAotjrlvU1akanNcC0H1ORbDCNAeOwXaWPkXzGo2IElCpVJ8ZJwGwyef4gBZzD0VfHglbQdiySOErBymeg25GckHOjMUGsOUWsLZlNe0cY5GYLogOBzqKof-XyltcSKUL-lCZtk3QrWo",
+    "text": "Eleven years after Charles Ponzi's scheme collapsed, victims received less than 30 cents per dollar invested when Massachusetts distributed recovered assets in 1931.",
+    "unit": "cents"
+   },
+   {
+    "label": "official",
+    "number": 7.0,
+    "quote": "R. Allen Stanford, the former board of directors chairman of Stanford International Bank (SIB), was sentenced today in Houston to a total of 110 years in prison for orchestrating a 20-year investment fraud scheme in which he misappropriated $7 billion from SIB to finance his personal businesses.",
+    "source_date": "2012-06-14",
+    "source_name": "United States Department of Justice",
+    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfBhD8kNKh-uEf61vTTn4tK1_kye8kIZJXonvWLc_2vFaS4I-qb6gouEC6jI80_zra9e2FcIQBXhboh-dS6v6IYz3UmMTwo-9665hgku3mA_Lws6lhesgJdg-R5ty8SlJ45JT0_gd9vxYf4IL721AOzG1GDaaBrzENgpcYubZ6qYfuoP5B0yJFjzHs1bKLr2a19TewOb5APRmFxnsio9jiOlCIY--bp_uzHoYss5kXl9rtVXFj6bzQ",
+    "text": "Allen Stanford misappropriated $7 billion from Stanford International Bank over 20 years to fund personal operations before receiving a 110-year prison sentence.",
+    "unit": "billion USD"
+   },
+   {
+    "label": "reported",
+    "number": 2.5,
+    "quote": "The judge also deemed billions of dollars owed by various Stanford entities satisfied by court-appointed receiver Ralph Janvey's recovery of over $2.5 billion for fraud victims, including $1.2 billion from Toronto-Dominion Bank.",
+    "source_date": "2025-01-30",
+    "source_name": "Legal Era",
+    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTtJbAh1sB8y0LfMRnTOCE-KxsOqgXOHPWJVLDb54pTAmmniOGfVat5bLhBK6TQvkR7e81020d_6t-RiJPY878GXIOf0bFSFimCrpXR_jmU8LpxR-MU3NBT4qpHr4sD_qp-O_PML5Ck6zcMeq2Jm27tF-qqVtZnkemPQn5IjXKH-sKTO0J28QFjhmikvDqkCXmPZsBuzXpyX6FvnUWuugUMrEStbK35WRa7g==",
+    "text": "A court-appointed receiver recovered more than $2.5 billion for victims over a 16-year liquidation following the shutdown of Allen Stanford's Ponzi scheme.",
+    "unit": "billion USD"
+   },
+   {
+    "label": "reported",
+    "number": 20.3,
+    "quote": "Those statements combined to a total balance of approximately $64 billion, while the admitted claims amount to $20.3 billion.",
+    "source_date": "2026-03-01",
+    "source_name": "Wikipedia",
+    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXdkG8XGSvedtdcLVcny5WE2XXKRW2lTVMReexKG3YkJio5E4RHk7lpFNXfpOcDr-UGuxnN-b-CUEljKHO5DBYBUzFBvpJ2HgJpEVd8XyW8Z1ViIVyWmisZkZ647Gl1v-4jR0_tpAytoEJBlAZopDwENYSw7ehcHDNZrOKLCwXbv2O8BwRInSL",
+    "text": "Bernie Madoff issued account statements showing a fictional balance of $64 billion, while admitted net loss claims stood at $20.3 billion.",
+    "unit": "billion USD"
+   }
+  ],
+  "long_scenes": [
+   {
+    "label": "reported",
+    "vo": "Kya Bernie Madoff ne sach mein 64 arab dollar churaye? Madoff, New York ke woh investment manager, jinka Ponzi scheme 2008 mein toota. Zyaadatar log kehte hain, haan."
+   },
+   {
+    "label": "reported",
+    "vo": "Ponzi scheme yaani naye logon ke paise se purane logon ko munafa dena. Madoff ke clients ko har mahine statement milta tha. Aur har statement mein munafa chhapa hota tha."
+   },
+   {
+    "label": "reported",
+    "vo": "Un sab statements ka total balance tha lagbhag 64 arab dollar. Lekin is balance ka bada hissa woh munafa tha, jo kabhi kamaya hi nahi gaya. Toh asli kitna?"
+   },
+   {
+    "label": "reported",
+    "vo": "Yeh thi kaagazi daulat. Number har mahine badhta raha, par utna paisa kabhi aaya hi nahi. Isliye asli sawaal yeh hai. Court ne nuksaan ke kitne daave maane?"
+   },
+   {
+    "label": "reported",
+    "vo": "Jawab: 20.3 arab dollar. Court mein maane gaye daave, yaani admitted claims. Yaad rakhiye, 64 nahi, 20.3. Kaagaz aur asliyat ke beech itna bada farak tha."
+   },
+   {
+    "label": "reported",
+    "vo": "Phir bhi 20.3 arab dollar chhota nuksaan nahi. Har dollar ke peeche ek asli bachat thi. Bernie Madoff ka sabak seedha hai. Statement ka number, tijori ka paisa nahi hota."
+   }
+  ],
+  "target_minutes": null,
+  "title": "Bernie Madoff ka 64 arab dollar ka jaal kaise chala?",
+  "voice": "voice_1kn3blc2u13l"
+ },
+ "updated": "2026-12-03T09:07:49+00:00",
+ "writer": "claude"
+}
