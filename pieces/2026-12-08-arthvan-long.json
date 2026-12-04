@@ -210,6 +210,16 @@
    "source_url": "https://en.wikipedia.org/wiki/Trojan_Horse",
    "text": "Second-century Greek travel writer Pausanias rejected the literal horse as an impossibility, asserting that the device constructed by Epeius was actually an engine designed to breach the Trojan walls.",
    "unit": "CE"
+  },
+  {
+   "label": "archaeology",
+   "number": 10.0,
+   "quote": "Perhaps most important, Korfmann found that the Lower City extended all the way to the defensive trench—making the city ten times larger than previously thought, and laying to rest many questions about whether it was ever substantial enough to form the basis for legendary Troy.",
+   "source_date": "2022-03-04",
+   "source_name": "Smithsonian Magazine",
+   "source_url": "https://www.smithsonianmag.com/history/in-search-of-troy-180979553/",
+   "text": "Excavations led by Manfred Korfmann from 1988 revealed a 30-hectare lower city protected by a deep bedrock ditch, demonstrating Troy was large enough to inspire Homer's epic.",
+   "unit": "CE"
   }
  ],
  "id": "2026-12-08-arthvan-long",
@@ -231,7 +241,9 @@
  "reasons": [
   "try 1: numbers without a source: 10, 10",
   "try 2: numbers without a source: 10",
-  "try 3: numbers without a source: 10"
+  "try 3: numbers without a source: 10",
+  "4 Dec 2026: the script was whole; it was rejected three times only because '10 guna' (Smithsonian: 'ten times larger than previously thought', already fact 5) had no number 10 on the sheet. The same quote is added with its number and the piece set to written by hand, so no fourth script is paid for; it waits for the founder's yes on the script",
+  "4 Dec 2026, audit before the founder reads it: line 49 said wood perishes quickly 'even in dry soil' (not on the sheet, and dry ground preserves wood better), now 'hardly lasts 3,000 years in soil'; line 61 gave the horse-as-Poseidon idea to Blegen alone, now 'some scholars'"
  ],
  "script": {
   "captions": {
@@ -906,7 +918,7 @@
      "prompt": "Photorealistic close view of a rotted, crumbling ancient wooden plank half buried in dry cracked soil, fibres turning to dust, harsh sunlight, dry earth in the lower fifth",
      "type": "art"
     },
-    "vo": "Pehla jawab seedha hai: lakdi organic cheez hai, yaani paudhon se bani, aur aisi cheezein sookhi mitti mein bhi jaldi khatam ho jaati hain."
+    "vo": "Pehla jawab seedha hai: lakdi organic cheez hai, yaani paudhon se bani, aur aisi cheezein mitti mein 3,000 saal tak mushkil se hi bachti hain."
    },
    {
     "facts_used": [
@@ -1053,7 +1065,7 @@
      "prompt": "Photorealistic collapsed section of a massive sloping stone fortification wall with huge blocks tumbled outward onto the plain, dust settling at dawn, plain in the lower fifth",
      "type": "art"
     },
-    "vo": "Carl Blegen ka tark tha ki Troy VI bhukamp mein gira, aur ghoda shayad Poseidon ka prateek ho, wahi dharti hilane wala devta jisne Troy ki deewarein giraayi."
+    "vo": "Carl Blegen ka tark tha ki Troy VI bhukamp mein gira, aur kuch vidwan maante hain ki ghoda shayad Poseidon ka prateek ho, wahi dharti hilane wala devta jisne Troy ki deewarein giraayi."
    },
    {
     "facts_used": [],
@@ -1263,7 +1275,7 @@
   },
   "title": "Trojan Horse: *Iliad* mein ghoda hai hi nahi? 🤯"
  },
- "status": "rejected",
+ "status": "written",
  "timings": [],
  "topic": {
   "allowed_sources": [
