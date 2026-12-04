@@ -128,3 +128,11 @@ def test_every_trailer_line_is_a_question_and_a_statement_is_asked_again(tmp_pat
     assert len(asked) == 2 and "not questions" in asked[1] and "EVERY line is a question" in asked[0]
     assert teaser.suspense_lines(p, lambda prompt: '["A statement.", "Another one.", "Third."]') == []   # never a statement on screen
 
+
+
+def test_trailer_pictures_of_two_sizes_are_joined_with_one_pixel_shape():
+    # 4 Dec 2026: Voyager's suspense trailer failed ("Input link in0:v0 parameters (SAR 0:1) do not match ... SAR 9728:9729"): the long's
+    # pictures came in two sizes and each kept its own pixel shape into concat. Every picture is forced to square pixels before the join.
+    import inspect
+    src = inspect.getsource(teaser.suspense_trailer)
+    assert "fps=30,setsar=1[c{i}]" in src
