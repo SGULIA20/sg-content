@@ -1,0 +1,33 @@
+{
+ "score": 6,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 27,
+   "kind": "picture-words",
+   "what": "Shows a Saturn V/Apollo launch instead of the Titan IIIE rocket that launched Voyager 1.",
+   "fix": "Replace with authentic Titan IIIE/Centaur launch footage."
+  },
+  {
+   "at": 93,
+   "kind": "narration",
+   "what": "Refers to November 18, 2026 in the past tense ('pahuncha'), which is either a typo in the script year or incorrect tense.",
+   "fix": "Correct the year or tense in narration and captions."
+  },
+  {
+   "at": 235,
+   "kind": "picture-words",
+   "what": "Visual depicts a modern consumer motherboard with tweezers instead of Voyager's vintage command computer flight hardware.",
+   "fix": "Use historically accurate imagery or vintage diagrams of Voyager's flight data subsystem."
+  },
+  {
+   "at": 427,
+   "kind": "picture-words",
+   "what": "Thruster visuals depict modern jet/rocket engine exhaust rather than hydrazine attitude thrusters in vacuum.",
+   "fix": "Use accurate attitude control thruster CGI."
+  }
+ ],
+ "strongest": "The pacing and emotional tone match the compelling narrative of deep space exploration effectively.",
+ "weakest": "Anachronistic and inaccurate B-roll visuals undermine the technical credibility of the historical mission.",
+ "lines_heard": 54
+}
