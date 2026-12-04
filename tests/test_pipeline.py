@@ -144,6 +144,18 @@ def test_a_short_two_days_after_a_long_keeps_its_own_topic(tmp_path):
     assert "from_long" not in p.topic and calls["topics"] == 1 and calls["research"] == 1
 
 
+def test_a_topic_the_founder_locked_for_the_slot_outranks_the_short_cut_from_the_long(tmp_path):
+    """4 Dec 2026: Sunday's locked Char Dham Short was written as the Qin Shi Huang long's Short."""
+    import json
+    _long_with_section(tmp_path)
+    short = _piece("short", "sglearning", date(2026, 10, 22))
+    (tmp_path / "content").mkdir(exist_ok=True)
+    (tmp_path / "content" / "weekly-plan.json").write_text(json.dumps({"week_of": "2026-10-19", "entries": {
+        short.id: {"id": "wk-fixed", "title": "Char Dham kaise tay hue?", "summary": "s", "hooks": ["h"], "weekly": True, "locked": True}}}))
+    got = pipeline._pick_topic(short, deps(tmp_path)[0], tmp_path, set())
+    assert got and got["id"] == "wk-fixed" and "from_long" not in got
+
+
 def test_short_from_long_gives_way_when_the_long_is_not_ready_or_already_used(tmp_path):
     short = _piece("short", "sglearning", date(2026, 10, 22))
     assert pipeline.short_from_long(short, tmp_path) is None                              # no long yet
