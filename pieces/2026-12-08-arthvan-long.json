@@ -243,7 +243,8 @@
   "try 2: numbers without a source: 10",
   "try 3: numbers without a source: 10",
   "4 Dec 2026: the script was whole; it was rejected three times only because '10 guna' (Smithsonian: 'ten times larger than previously thought', already fact 5) had no number 10 on the sheet. The same quote is added with its number and the piece set to written by hand, so no fourth script is paid for; it waits for the founder's yes on the script",
-  "4 Dec 2026, audit before the founder reads it: line 49 said wood perishes quickly 'even in dry soil' (not on the sheet, and dry ground preserves wood better), now 'hardly lasts 3,000 years in soil'; line 61 gave the horse-as-Poseidon idea to Blegen alone, now 'some scholars'"
+  "4 Dec 2026, audit before the founder reads it: line 49 said wood perishes quickly 'even in dry soil' (not on the sheet, and dry ground preserves wood better), now 'hardly lasts 3,000 years in soil'; line 61 gave the horse-as-Poseidon idea to Blegen alone, now 'some scholars'",
+  "4 Dec 2026, the founder's notes on the script: the Helen scene told three times (opening and full telling kept, the last now a one-line callback); eleven lines of literary sources cut to six (Iliad ends on Hector's funeral, the Odyssey has the oldest surviving account, Virgil adds Laocoön, the Mykonos jar); the conclusion of lines 67-74 cut from eight lines to four that set what archaeology knows beside what the myth tells. Rewritten by hand, 76 lines to 67."
  ],
  "script": {
   "captions": {
@@ -534,36 +535,10 @@
     "label": "scripture",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic old library reading room, a heavy leather-bound volume of an ancient Greek epic lying open under a window beam of light, dust in the air, wooden floor in the lower fifth",
-     "type": "art"
-    },
-    "vo": "Trojan Horse ki kahani poori duniya jaanti hai, lekin Homer ki Iliad, Troy ki sabse mashhoor mahakavya, usmein yeh ghoda hai hi nahi, toh yeh kahani aayi kahan se?"
-   },
-   {
-    "facts_used": [
-     0,
-     6
-    ],
-    "label": "scripture",
-    "visual": {
-     "card": null,
      "prompt": "Photorealistic Bronze Age funeral pyre being built of logs outside a walled city at dusk, mourners in dark draped robes seen from behind, smoke beginning to rise, open ground in the lower fifth",
      "type": "art"
     },
-    "vo": "Iliad Troy ke yuddh ki mahakavya hai, lekin uski aakhri kitaab, Book 24, kisi sheher ke girne par nahi, ek antim sanskar par khatam hoti hai."
-   },
-   {
-    "facts_used": [
-     0,
-     6
-    ],
-    "label": "scripture",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic tall funeral pyre blazing at night before the walls of Troy, a bronze helmet and shield resting on a stone at its foot, a crowd of Trojans in silhouette, dark earth in the lower fifth",
-     "type": "art"
-    },
-    "vo": "Yeh antim sanskar hai Troy ke yoddha Hector ka, aur Iliad ki aakhri line bas itna kehti hai: 'Is tarah unhone ghodon ko saadhne wale Hector ka antim sanskar kiya.'"
+    "vo": "Iliad Troy ke yuddh ki mahakavya hai, lekin uski aakhri kitaab, Book 24, sheher ke girne par nahi, yoddha Hector ke antim sanskar par khatam hoti hai: 'Is tarah unhone ghodon ko saadhne wale Hector ka antim sanskar kiya.'"
    },
    {
     "facts_used": [
@@ -579,9 +554,9 @@
    },
    {
     "facts_used": [
-     19,
      1,
-     7
+     7,
+     19
     ],
     "label": "scripture",
     "visual": {
@@ -589,20 +564,7 @@
      "prompt": "Photorealistic Bronze Age Greek palace hall with painted columns and a central hearth, a weathered traveller in a cloak seated among feasting nobles, firelight on his face, stone floor in the lower fifth",
      "type": "art"
     },
-    "vo": "Ghode ka sabse purana likha zikr Homer ki doosri mahakavya Odyssey mein milta hai, jahan nayak Odysseus ek raja ke darbar mein baitha apne hi yuddh ka geet sunta hai."
-   },
-   {
-    "facts_used": [
-     1,
-     7
-    ],
-    "label": "scripture",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic elderly bard in a plain robe holding a lyre beside the palace hearth, fingers on the strings, listeners leaning in, warm firelight, polished stone floor in the lower fifth",
-     "type": "art"
-    },
-    "vo": "Woh darbari gaayak Demodocus se kehta hai: 'Ab apna geet badlo, aur hamein us lakdi ke ghode ki kahani sunao jo Epeius ne banaya tha.'"
+    "vo": "Ghode ka sabse purana bacha hua likhit zikr Homer ki doosri mahakavya Odyssey mein milta hai, jahan Odysseus darbari gaayak Demodocus se kehta hai: 'Hamein us lakdi ke ghode ki kahani sunao jo Epeius ne banaya tha.'"
    },
    {
     "facts_used": [
@@ -614,12 +576,12 @@
      "prompt": "Photorealistic Roman-era writing room with a wax tablet, a stylus and rolled scrolls on a marble table beside a window overlooking Italian cypress hills, soft afternoon light, marble floor in the lower fifth",
      "type": "art"
     },
-    "vo": "Baad mein Roman kavi Virgil apni Aeneid mein Trojan Horse ki kahani aage badhata hai, aur wahan pujari Laocoön ki chetavani judti hai, Greek ke tohfon se savdhaan."
+    "vo": "Sadiyon baad Roman kavi Virgil ne apni Aeneid mein isi kahani mein pujari Laocoön ki woh mashhoor chetavani jodi, Greek ke tohfon se savdhaan."
    },
    {
     "facts_used": [
-     12,
-     3
+     3,
+     12
     ],
     "label": "archaeology",
     "visual": {
@@ -627,33 +589,7 @@
      "prompt": "Photorealistic museum close view of a huge ancient Greek clay storage jar with relief decoration of a horse on wheels and small figures, lit by a single spotlight in a dim gallery, plain floor in the lower fifth",
      "type": "art"
     },
-    "vo": "Aur kahani sirf shabdon mein nahi bachi; Mykonos dweep se ek bada mitti ka matka mila, jise Mykonos Vase kehte hain, jis par ghode ki sabse purani tasveeron mein se ek hai."
-   },
-   {
-    "facts_used": [
-     12,
-     3
-    ],
-    "label": "archaeology",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic close detail of raised clay relief panels on an ancient Greek pithos showing small warrior figures and scenes of battle, rough terracotta texture, shallow light raking across, dark base in the lower fifth",
-     "type": "art"
-    },
-    "vo": "Archaeologists is matke ko lagbhag isa purv 675 ka maante hain, aur is par ghode ke saath Troy ki loot ke drishya ubhre hue bane hain."
-   },
-   {
-    "facts_used": [
-     12,
-     19
-    ],
-    "label": "archaeology",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic Greek island harbour village at dusk, an old man telling a story to children on whitewashed steps, the sea behind them, calm water in the lower fifth",
-     "type": "art"
-    },
-    "vo": "Matlab Trojan Horse ki kahani bahut pehle se Greek logon ki yaadon mein thi; Iliad ne use nahi gaaya, Odyssey ne use ek geet ki tarah yaad kiya."
+    "vo": "Aur kahani sirf shabdon mein nahi bachi: Mykonos dweep se mila ek bada mitti ka matka, lagbhag isa purv 675 ka, jis par ghode aur Troy ki loot ke drishya ubhre hue hain."
    },
    {
     "facts_used": [],
@@ -1139,7 +1075,7 @@
      "prompt": "Photorealistic aerial view of the ruins of Troy at golden hour, rings of stone walls on the hill and the lower town traced in the fields below, long shadows, fields in the lower fifth",
      "type": "art"
     },
-    "vo": "Toh ab tak kya pata hai? Troy sach mein tha, ummeed se kahin bada tha, aur ek daur mein aag aur gherabandi mein haara, bilkul kahani ki tarah."
+    "vo": "Toh ek taraf archaeology hai: Hisarlik ki mitti kehti hai ki Troy sach mein tha, ummeed se kahin bada tha, aur ek daur mein aag aur gherabandi mein haara."
    },
    {
     "facts_used": [],
@@ -1149,7 +1085,7 @@
      "prompt": "Photorealistic old bard with a lyre seated on a stone wall at twilight overlooking ancient ruins, villagers gathered below listening, the sky deep blue, stone ground in the lower fifth",
      "type": "art"
     },
-    "vo": "Aur kya nahi pata? Ki gaayakon ne kisi asli yuddh ki chaal ko yaad rakha, ya ek kahani ka dhaaga sadiyon baad ek asli yuddh ki yaad mein bun diya gaya."
+    "vo": "Doosri taraf katha hai: ek lakdi ka ghoda, uske andar chhupe yoddha, aur ek raat mein gira hua sheher. Mitti ne sheher de diya, par ghoda sirf geeton mein mila."
    },
    {
     "facts_used": [
@@ -1161,24 +1097,12 @@
      "prompt": "Photorealistic ancient Greek village square at night, several storytellers at different fires each surrounded by listeners, sparks rising, packed earth in the lower fifth",
      "type": "art"
     },
-    "vo": "Kyunki yeh kahaniyan pehle likhi nahi, gaayi jaati thin, munh se munh tak, aur gaane mein kahani badalti bhi hai, jaise andar ke yoddhaon ki ginti har kitaab mein badal gayi."
+    "vo": "Kyunki yeh kahaniyan pehle likhi nahi, gaayi jaati thin, munh se munh tak, aur gaane mein kahani badalti hai. Isliye sach aur katha ke beech ki lakeer aaj bhi dhundhli hai."
    },
    {
     "facts_used": [
-     0,
-     1,
-     9
-    ],
-    "label": "scripture",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic three ancient scrolls lying on a stone ledge in a temple niche, one tied shut, two partly unrolled, lit by a shaft of morning light, stone ledge in the lower fifth",
-     "type": "art"
-    },
-    "vo": "Shayad isiliye Iliad is ghode par chup hai, Odyssey use ek geet ki tarah yaad karti hai, aur Virgil use Laocoön ki chetavani ke saath aage badhata hai."
-   },
-   {
-    "facts_used": [
+     3,
+     12,
      16
     ],
     "label": "archaeology",
@@ -1187,47 +1111,7 @@
      "prompt": "Troy ancient city ruins walls Hisarlik Canakkale",
      "type": "photo"
     },
-    "vo": "Aaj Turkey mein Hisarlik ki pahadi par Troy ke khandahar khade hain, UNESCO ki World Heritage list mein, jahan Tübingen ki team ne khudai ke saath bachaav aur marammat ka kaam bhi kiya."
-   },
-   {
-    "facts_used": [
-     13,
-     4,
-     17
-    ],
-    "label": "archaeology",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic modern visitors seen from behind walking along a gravel path beside massive ancient sloping stone walls at Troy, afternoon sun, gravel path in the lower fifth",
-     "type": "art"
-    },
-    "vo": "Wahan khade ho kar woh parat dar parat sheher samajh aata hai, jise Blegen aur Korfmann ne kholna shuru kiya, aur jiske upar Troy VIIa ki jali hui kahani dabbi thi."
-   },
-   {
-    "facts_used": [
-     12,
-     3
-    ],
-    "label": "archaeology",
-    "visual": {
-     "card": null,
-     "prompt": "Mykonos vase pithos Trojan Horse Archaeological Museum of Mykonos",
-     "type": "photo"
-    },
-    "vo": "Aur Greece ke Mykonos dweep ke Archaeological Museum mein woh bada matka rakha hai, jis par Trojan Horse ki sabse purani tasveeron mein se ek ubhri hui hai."
-   },
-   {
-    "facts_used": [
-     0,
-     1
-    ],
-    "label": "scripture",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic two old books lying open on a wooden desk by a window at evening, a cup of tea beside them, warm lamp light, desk surface in the lower fifth",
-     "type": "art"
-    },
-    "vo": "Aur sabse aasaan safar ghar baithe: Iliad ki aakhri line padhiye, phir Odyssey mein Demodocus ka geet, aur khud dekhiye ki lakdi ka ghoda pehli baar kahan aata hai."
+    "vo": "Aaj Turkey mein Hisarlik ki pahadi par Troy ke khandahar khade hain, UNESCO ki World Heritage list mein, aur Mykonos ke museum mein woh matka rakha hai, jis par ghode ki sabse purani tasveeron mein se ek hai."
    },
    {
     "facts_used": [
@@ -1239,7 +1123,7 @@
      "prompt": "Photorealistic night courtyard of a Bronze Age citadel, a woman in a draped robe seen from behind walking away from the dark wooden horse with her lamp, its shadow huge on the wall, stone paving in the lower fifth",
      "type": "art"
     },
-    "vo": "Toh laut chalte hain Troy ki usi raat par, jab Helen ghode ke chaaron taraf ghoomi, har sardar ko naam se pukaara, aur andar ke yoddha chup rahe."
+    "vo": "Toh laut chalte hain Troy ki usi raat par, jab Helen us ghode ke chaaron taraf ghoom rahi thi, aur andar ke yoddha chup the."
    },
    {
     "facts_used": [
@@ -1257,8 +1141,8 @@
    }
   ],
   "short_section": [
-   18,
-   27
+   17,
+   22
   ],
   "thumbnail": {
    "name": "TROJAN HORSE",
