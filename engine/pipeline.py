@@ -188,10 +188,13 @@ def short_from_long(piece: Piece, root: Path, used: set = frozenset()) -> dict |
 def _pick_topic(piece: Piece, deps: Deps, root: Path, used: set) -> dict | None:
     if piece.topic.get("preset"):                                     # a topic chosen up front (the news Short, an extra Reel)
         return piece.topic["preset"]
-    own_long = short_from_long(piece, root, used)                     # 28 Nov 2026: the day after a long, its Short; it outranks the plan
+    from . import weekly
+    fixed = (weekly.load(Path(root) / "content" / "weekly-plan.json").get("entries") or {}).get(piece.id) or {}
+    # founder, 3 Dec 2026 ("whole Dec is complete and fixed for shorts and long"): a topic he locked for this very slot outranks the
+    # Short cut from yesterday's long. 4 Dec: Sunday's locked Char Dham Short was written as the Qin Shi Huang long's Short instead.
+    own_long = None if fixed.get("locked") else short_from_long(piece, root, used)   # 28 Nov 2026: the day after a long, its Short; it outranks the plan
     if own_long:
         return own_long
-    from . import weekly
     planned = weekly.topic_for(root, piece, used)                    # 8 Nov 2026: the weekly YouTube research plan outranks a remake of our own weak Reel
     from . import themes
     # 19 Nov 2026: this early return skipped the day-to-day theme rule, so the 26 Nov SG-MYTH long was a Ramayan story two days after one
