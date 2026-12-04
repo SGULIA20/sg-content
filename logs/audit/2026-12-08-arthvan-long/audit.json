@@ -1,0 +1,27 @@
+{
+ "score": 7,
+ "verdict": "publish",
+ "faults": [
+  {
+   "at": 208,
+   "kind": "quality",
+   "what": "Soldiers' feet clip through ladder rungs unnaturally.",
+   "fix": "Regenerate frame with clean contact between feet and ladder."
+  },
+  {
+   "at": 431,
+   "kind": "quality",
+   "what": "Battering ram visual features warped, melting textures on the hide cover.",
+   "fix": "Replace with a clearer, historically grounded siege engine image."
+  },
+  {
+   "at": 9,
+   "kind": "quality",
+   "what": "Close-up hand touching the wooden surface shows distorted finger anatomy.",
+   "fix": "Regenerate close-up ensuring natural hand structure."
+  }
+ ],
+ "strongest": "Atmospheric lighting and consistent tone sustain engagement across archaeological and mythological explanations.",
+ "weakest": "Occasional AI-generated anatomical distortions disrupt visual immersion in close-up sequences.",
+ "lines_heard": 67
+}

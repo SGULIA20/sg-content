@@ -224,15 +224,20 @@
  ],
  "id": "2026-12-08-arthvan-long",
  "ids": {
+  "audit": {
+   "faults": 3,
+   "score": 7,
+   "verdict": "publish"
+  },
   "budget": {
    "day": "2026-12-04",
    "drafts": 3,
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.563494,
-   "voice": 0
+   "inr": 3.0,
+   "usd": 0.68601,
+   "voice": 4
   },
   "drafts": 3,
   "music": {
@@ -256,7 +261,8 @@
   "watch_redo": [
    4,
    35
-  ]
+  ],
+  "yt_id": "ezQfHM7SXIQ"
  },
  "kind": "long",
  "publish_day": "2026-12-08",
@@ -1183,7 +1189,7 @@
   },
   "title": "Trojan Horse: *Iliad* mein ghoda hai hi nahi? 🤯"
  },
- "status": "voiced",
+ "status": "uploaded",
  "timings": [
   0.0,
   8.193,
@@ -1274,6 +1280,7 @@
   ],
   "id": "wk-2026-12-08-arthvan-long",
   "locked": true,
+  "look": "indian-comic",
   "patch_tries": 2,
   "script_ok": true,
   "summary": "Tells the Greek story of the wooden horse as the Iliad cycle tells it. Then checks the sources: Homer does not describe the fall of Troy in the Iliad, the Odyssey and Virgil do. Check Hisarlik digs and the burned Troy VIIa layer.",
@@ -1283,6 +1290,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-04T16:13:27+00:00",
+ "updated": "2026-12-04T16:38:03+00:00",
  "writer": "claude"
 }
