@@ -88,3 +88,11 @@ def test_every_short_opens_on_the_picture_and_the_first_pill_waits(tmp_path):
     assert first[-1][3] == opening.PILL_DELAY_FIRST_S and "(t-3.0)" in first[-1][1]
     assert later[-1][3] == 0.15 and "(t-0.15)" in later[-1][1]
     assert opening.frame_overlays(p, 0, 4.0, (1080, 1920), {0: "pill.png"}, 170, 120, 150)[-1][3] == 0.15     # a very short first scene keeps its pill
+
+
+def test_the_founders_rules_for_long_scripts_are_in_both_playbooks():
+    """4 Dec 2026: 'Yes playbook' after his notes on the Voyager and Trojan Horse scripts."""
+    for ch in ("sglearning", "arthvan"):
+        text = (config.CONTENT_DIR / "prompts" / f"playbook-{ch}.txt").read_text()
+        for rule in ("ONE REAL STORY", "AN IDEA IS EXPLAINED ONCE", "REACH THE SUBJECT FAST", "SPOKEN WORDS", "THE ENDING PAYS MORE"):
+            assert rule in text
