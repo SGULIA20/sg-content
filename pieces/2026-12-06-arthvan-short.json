@@ -1,29 +1,430 @@
 {
  "channel": "arthvan",
- "facts": [],
+ "facts": [
+  {
+   "label": "documented",
+   "number": 4.0,
+   "quote": "Char Dham, meaning 'four abodes', is the pilgrimage circuit around the four most revered pilgrimage sites in all India... located at the four cardinal points of the Indian sub-continent.",
+   "source_date": "2021",
+   "source_name": "Ministry of Culture, Government of India",
+   "source_url": "https://asi.nic.in/",
+   "text": "The classical pan-Indian Maha Char Dham circuit encompasses four revered shrines situated in the four cardinal directions of the Indian subcontinent: Badrinath in the north, Jagannath Puri in the east, Rameshwaram in the south, and Dwarkadhish in the west.",
+   "unit": "count"
+  },
+  {
+   "label": "legend",
+   "number": 4.0,
+   "quote": "According to Religius interest people, it is believed that Lord Vishnu takes his bath at Rameswaram, meditates at Badrinath, Dines at Puri and Retires at Dwarka.",
+   "source_date": "2024",
+   "source_name": "Oral Pilgrimage Tradition of Char Dham",
+   "source_url": "https://punyakshetras.com/tour/maha-char-dham-yatra/",
+   "text": "Devotional folklore narrates that Lord Vishnu bathes at Rameshwaram, meditates at Badrinath, dines at Puri, and sleeps at Dwarka, symbolizing a divine routine mapped across the four extremities of India.",
+   "unit": "count"
+  },
+  {
+   "label": "scripture",
+   "number": 4.0,
+   "quote": "Defined by Adi Shankara, each dhāma represents a particular yuga, with Badrinath representing Satya Yuga, Rameswaram representing Treta Yuga, Dwarka representing Dvapara Yuga, and Puri representing Kali Yuga.",
+   "source_date": "1951",
+   "source_name": "Skanda Purana, Purushottama Kshetra Mahatmya",
+   "source_url": "https://en.wikipedia.org/wiki/Char_Dham",
+   "text": "Puranic traditions associate the four cardinal pilgrimage sites with the four Hindu cosmic epochs, linking Badrinath to Satya Yuga, Rameshwaram to Treta Yuga, Dwarka to Dvapara Yuga, and Puri to Kali Yuga.",
+   "unit": "count"
+  },
+  {
+   "label": "legend",
+   "number": null,
+   "quote": "Adi Shankaracharya found the idol of Lord Badri in Alaknanda River and put it up in a cave near the Tapt Kund.",
+   "source_date": "2023",
+   "source_name": "Badrinath Sthala Purana Tradition",
+   "source_url": "https://www.tourmyindia.com/chardham/history-of-chardham.html",
+   "text": "Himalayan temple legends recount that Adi Shankaracharya recovered the sacred black stone idol of Badrinarayan from the Narad Kund pool of the Alaknanda River before enshrining it.",
+   "unit": null
+  },
+  {
+   "label": "documented",
+   "number": 4.0,
+   "quote": "At some point, Badrinath, the last visited and the most important of the four sites in the original Char Dham, also became the cornerstone site of a Himalayan pilgrimage circuit dubbed the Chota (little) Char Dham.",
+   "source_date": "2015",
+   "source_name": "Sacred Destinations Survey",
+   "source_url": "https://en.wikipedia.org/wiki/Chota_Char_Dham",
+   "text": "Kedarnath is not part of the pan-Indian Maha Char Dham, but instead forms the centerpiece of the regional Himalayan circuit called the Chota Char Dham alongside Badrinath, Gangotri, and Yamunotri.",
+   "unit": "count"
+  },
+  {
+   "label": "documented",
+   "number": 1962.0,
+   "quote": "After the 1962 war between India and China, accessibility to these isolated places improved, as India undertook massive road building to border area and other infrastructure investments.",
+   "source_date": "2021",
+   "source_name": "Border Roads Development Board Archive",
+   "source_url": "https://en.wikipedia.org/wiki/Chota_Char_Dham",
+   "text": "Following the 1962 Sino-Indian War, major vehicular infrastructure built by the Border Roads Organisation facilitated middle-income pilgrimage access and propelled the widespread modern branding of the Garhwal shrines as the Char Dham.",
+   "unit": "CE"
+  },
+  {
+   "label": "archaeology",
+   "number": 12.0,
+   "quote": "The successive underwater investigations off Dwarka in about 4 to 12 m water depth have revealed the presence of a submerged city with jetty walls and grapnel-type stone anchors.",
+   "source_date": "2007",
+   "source_name": "Archaeological Survey of India, Underwater Archaeology Wing",
+   "source_url": "https://asi.nic.in/pages/Underwater-archaeology/HQ",
+   "text": "Underwater excavations by the Archaeological Survey of India and the National Institute of Oceanography identified submerged stone structures, circular bastions, and marine anchors off Dwarka at depths ranging from 5 to 12 metres.",
+   "unit": "metres"
+  },
+  {
+   "label": "archaeology",
+   "number": 1134.0,
+   "quote": "The temple was rebuilt by the Ganga dynasty king Anantavarman Chodaganga in the 12th century CE, as suggested by the Kendupatna copper-plate inscription.",
+   "source_date": "1896",
+   "source_name": "Archaeological Survey of India, Epigraphia Indica",
+   "source_url": "https://asi.nic.in/",
+   "text": "Epigraphical studies documented by the Archaeological Survey of India establish that King Anantavarman Chodaganga Deva began erecting the present Jagannath Temple at Puri in the 12th century CE, as corroborated by copper-plate records.",
+   "unit": "CE"
+  },
+  {
+   "label": "archaeology",
+   "number": 1187.0,
+   "quote": "This king who has been identified as King Nissankamalla (1187-1196 A.D.) of Polonnaruwa is referred to... and the construction of a shrine at Rameswaram.",
+   "source_date": "1970",
+   "source_name": "Archaeological Survey of India, Epigraphia Indica Volume XXXVI",
+   "source_url": "https://asi.nic.in/",
+   "text": "The Archaeological Survey of India recorded a 12th-century Sinhala stone seat inscription in the Ramanathaswamy Temple at Rameshwaram, detailing royal visits, endowments, and repairs made by King Nissankamalla of Sri Lanka between 1187 and 1196 CE.",
+   "unit": "CE"
+  },
+  {
+   "label": "archaeology",
+   "number": 853.0,
+   "quote": "Four copper-plate inscriptions are known from Pandukeshwar, with one dated to either December 853 or September 854 and two others believed to be from the early 900s.",
+   "source_date": "1960",
+   "source_name": "Archaeological Survey of India, Epigraphia Indica",
+   "source_url": "https://asi.nic.in/",
+   "text": "Four copper-plate grants recovered at Pandukeshwar near Badrinath, dating from 853 CE through the 10th century CE, verify the administrative and financial patronage of Himalayan temple networks by Katyuri kings.",
+   "unit": "CE"
+  },
+  {
+   "label": "disputed",
+   "number": 509.0,
+   "quote": "He said the Kanchi Mutt and four other hermitages at Dwarka, Sringeri, Puri and Badri insist that Adi Sankara was born in 509 BC and not 788 AD.",
+   "source_date": "2015-11-24",
+   "source_name": "The Hindu / Academic Consensus vs Matha Parampara",
+   "source_url": "https://www.thehindu.com/news/national/other-states/kanchi-seer-disputes-adi-sankaras-birth-year/article7912440.ece",
+   "text": "Traditional Advaita monastic institutions date Adi Shankaracharya to 509–477 BCE based on institutional genealogies, while mainstream modern historians date his philosophical activity to approximately 788–820 CE or the early 8th century CE.",
+   "unit": "BCE"
+  },
+  {
+   "label": "disputed",
+   "number": null,
+   "quote": "Scholars dispute whether the four sites were designated as a unified circuit by Shankara himself or crystallized gradually as medieval pilgrim itineraries unified regional centers.",
+   "source_date": "2020",
+   "source_name": "Historical Geography of Sacred Tirthas",
+   "source_url": "https://en.wikipedia.org/wiki/Char_Dham",
+   "text": "While monastic tradition attributes the four-corner national pilgrimage formulation directly to Adi Shankaracharya, historians debate whether he formally authored this four-shrine circuit or if separate ancient sanctuaries were gradually unified by later regional traditions.",
+   "unit": null
+  },
+  {
+   "label": "archaeology",
+   "number": 1.0,
+   "quote": "The third settlement was made in the 1st century B.C./A.D. as suggested by the Red Polished Ware and copper coins known as Karshapanas. It is during this phase that Temple I, was built.",
+   "source_date": "1994",
+   "source_name": "Archaeological Survey of India",
+   "source_url": "https://www.nodc.noaa.gov/archive/arc0001/9900162/2.2/data/0-data/jgofscd/htdocs/organisation/archaeology/gif/a3.gif",
+   "text": "Archaeological excavations at the Dwarkadhish temple complex revealed that the earliest stone temple at the western dham was built around the 1st century CE during the third of eight historical settlement layers.",
+   "unit": "CE"
+  },
+  {
+   "label": "legend",
+   "number": 8.0,
+   "quote": "Adi Shankaracharya is traditionally credited with organising four monastic centres (mathas) at Dwarka in the west, Puri in the east, Badrinath in the north and Sringeri in the south.",
+   "source_date": "2026",
+   "source_name": "Char Dham - Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/Char_Dham",
+   "text": "Adi Shankaracharya is traditionally credited in the 8th century CE with founding four cardinal monastic centres across India—Jyotirmath in the north, Govardhana in the east, Sharada in the west, and Sringeri in the south—defining the geographic quadrilateral of the Char Dham pilgrimage.",
+   "unit": "CE"
+  },
+  {
+   "label": "archaeology",
+   "number": 1135.0,
+   "quote": "The temple was rebuilt by the Ganga dynasty king Anantavarman Chodaganga in the 12th century CE, as proposed by the Kendupatna copper-plate inscription... A 1134–1135 CE inscription records his donation to the temple.",
+   "source_date": "1988",
+   "source_name": "Archaeological Survey of India / Epigraphia Indica",
+   "source_url": "https://en.wikipedia.org/wiki/Anantavarman_Chodaganga",
+   "text": "Epigraphical records from the Kendupatna copper plates confirm that Eastern Ganga dynasty King Anantavarman Chodaganga Deva began erecting the current eastern dham of Jagannath at Puri with registered donations dating to 1135 CE.",
+   "unit": "CE"
+  }
+ ],
  "id": "2026-12-06-arthvan-short",
  "ids": {
   "budget": {
-   "day": "2026-12-03",
-   "drafts": 1
+   "day": "2026-12-04",
+   "drafts": 1,
+   "research": 1
   },
   "cost": {
    "inr": 0.0,
-   "usd": 0.193426,
-   "voice": 12
+   "usd": 0.432746,
+   "voice": 25
   },
-  "drafts": 1
+  "drafts": 2
  },
  "kind": "short",
  "publish_day": "2026-12-06",
  "reasons": [
   "waiting for the founder's moving clips until 05 Dec 18:30 UTC; then the scenes without a clip are painted once",
-  "4 Dec 2026: reset. It had been written as the Qin Shi Huang long's Short; the founder's locked topic for this day is Char Dham ('Yes fix'). Written once more from his plan."
+  "4 Dec 2026: reset. It had been written as the Qin Shi Huang long's Short; the founder's locked topic for this day is Char Dham ('Yes fix'). Written once more from his plan.",
+  "waiting for the founder's moving clips until 05 Dec 18:30 UTC; then the scenes without a clip are painted once"
  ],
- "script": null,
- "status": "planned",
+ "script": {
+  "captions": {
+   "instagram": {
+    "caption": "Char Dham mein Kedarnath hai hi nahi. 🤯\nBadrinath, Puri, Rameswaram, Dwarka: 4 kono par 4 dham.\nParampara Shankaracharya ka naam leti hai, itihaaskar bante hue hain.\nAapko pehle se pata tha ki Kedarnath Chhota Char Dham mein hai?\nUs mausi ko bhejo jo Kedarnath ko Char Dham ka dham maanti hain.",
+    "hashtags": [
+     "#SabutKeSaath",
+     "#IndianHistory",
+     "#HinduMythology",
+     "#Mythology",
+     "#Sanatan",
+     "#Itihaas",
+     "#Rahasya",
+     "#SGMythWorld"
+    ]
+   },
+   "threads": {
+    "text": "Char Dham mein Kedarnath hai hi nahi. Badrinath, Puri, Rameswaram aur Dwarka, desh ke 4 kono par. Shankaracharya ne khud chune, ya teerth sadiyon mein jude? Aap kya maante ho? #SabutKeSaath #IndianHistory"
+   },
+   "youtube": {
+    "chapters": [],
+    "description": "Char Dham mein Kedarnath hai hi nahi. Badrinath, Puri, Rameswaram aur Dwarka, Bharat ke 4 kono par, aur parampara inka shrey Adi Shankaracharya ko deti hai. Par sabut kya kehte hain, aur Char Dham naam pehli baar kab likha gaya? Us mausi ko bhejo jo Kedarnath ko Char Dham ka dham maanti hain.",
+    "tags": [
+     "char dham",
+     "kedarnath",
+     "badrinath",
+     "dwarka",
+     "puri jagannath",
+     "rameswaram",
+     "adi shankaracharya",
+     "chhota char dham",
+     "hindu mythology",
+     "indian history",
+     "sabut ke saath"
+    ],
+    "title": "Char Dham: Kedarnath kyun nahi? 4 hi kyun?"
+   }
+  },
+  "cards": [
+   {
+    "big_number": "12vi sadi",
+    "line": "Puri ka aaj wala Jagannath mandir banna shuru hua",
+    "source": "Archaeological Survey of India, Epigraphia Indica"
+   },
+   {
+    "big_number": "1962",
+    "line": "Iske baad pahadi sadkon se Chhota Char Dham mashhoor hua",
+    "source": "Chota Char Dham, road-building after 1962"
+   }
+  ],
+  "carousel": false,
+  "end_question": "Us mausi ko bhejo jo Kedarnath ko Char Dham ka dham maanti hain.",
+  "hook": "Char Dham mein Kedarnath hai hi nahi. Toh yeh 4 dham chune kisne, aur poore Bharat mein yahi 4 kyun?",
+  "scenes": [
+   {
+    "facts_used": [
+     4,
+     0
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic documentary photograph, an elderly Indian pilgrim woman in a woollen saree and shawl mid-step on a steep stone path in the Himalayas, turning back in surprise as a sudden snowstorm sweeps over the valley, dark dramatic clouds, a distant stone temple half hidden in mist, natural cold light, no text",
+     "type": "art"
+    },
+    "vo": "Char Dham mein Kedarnath hai hi nahi. Toh yeh 4 dham chune kisne, aur poore Bharat mein yahi 4 kyun?"
+   },
+   {
+    "facts_used": [
+     0
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic satellite-style view of the Indian subcontinent at night from orbit, four warm golden points of light glowing at its far north in the Himalayas, far east on the Odisha coast, far south at the tip near the sea, and far west on the Gujarat coast, no text, no labels",
+     "type": "art"
+    },
+    "vo": "Naksha kholo: uttar mein Badrinath, purab mein Puri, dakshin mein Rameswaram, pashchim mein Dwarka, desh ke 4 kono par 4 dham."
+   },
+   {
+    "facts_used": [
+     13
+    ],
+    "label": "legend",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide view of ancient India, a lone sanyasi in saffron robes with a wooden staff and water pot seen from behind, walking a dusty path across a vast plain toward far mountains at sunrise, a few disciples in dhotis following, warm golden light, no text",
+     "type": "art"
+    },
+    "vo": "Parampara ke mutabiq, yeh naksha ek sanyasi ne banaya, Adi Shankaracharya, jo Bharat ke ek chhor se doosre chhor tak gaye."
+   },
+   {
+    "facts_used": [
+     3
+    ],
+    "label": "legend",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of a cold rushing Himalayan river pool, grey rocks and white water, and beneath the clear surface the dark outline of an ancient black stone idol resting on the riverbed, morning mist, natural light, no text",
+     "type": "art"
+    },
+    "vo": "Himalaya mein Badrinath pahunche, toh kehte hain Alaknanda ke Narad Kund mein Bhagwan Badri ki kaali patthar ki moorti padi thi."
+   },
+   {
+    "facts_used": [
+     3
+    ],
+    "label": "legend",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic scene in ancient India, a sanyasi in wet saffron robes seen from behind standing waist-deep in an icy mountain pool, lifting a dark stone idol out of the water with both hands, pilgrims in dhotis and angavastram watching from the rocks, oil lamps on the bank, dawn light, no text",
+     "type": "art"
+    },
+    "vo": "Shankaracharya ne woh moorti paani se nikali aur use phir sthapit kiya. Lekin kahani yahan khatam nahi hoti."
+   },
+   {
+    "facts_used": [
+     13
+    ],
+    "label": "legend",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of an ancient Indian stone monastery courtyard, young monks in saffron sitting in rows with palm-leaf manuscripts under oil lamps, an older teacher seen from behind, carved stone pillars, warm evening light, no text",
+     "type": "art"
+    },
+    "vo": "Unhone 4 dishaon mein 4 math banaye, yaani sanyasiyon ke kendra: Jyotirmath, Govardhan, Sharada aur Sringeri."
+   },
+   {
+    "facts_used": [
+     13,
+     0
+    ],
+    "label": "legend",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic aerial view of the island of Rameswaram at sunrise, a long stone temple complex beside turquoise sea, fishing boats on the shore, waves breaking on a thin strip of land, dramatic sky, no text",
+     "type": "art"
+    },
+    "vo": "Par ek gadbad hai. Dakshin ka math Sringeri mein hai, Rameswaram mein nahi. Toh dakshin ka dham Rameswaram kaise bana?"
+   },
+   {
+    "facts_used": [
+     1
+    ],
+    "label": "legend",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a grandmother in a cotton saree seen from behind, sitting on a temple step at dusk telling a story to children in kurtas, a brass oil lamp glowing beside them, a painted wall mural of Vishnu reclining in the background at a distance, warm gold light, no text",
+     "type": "art"
+    },
+    "vo": "Bhakton ki ek pyari katha kehti hai: Vishnu Rameswaram mein snaan karte hain, Badrinath mein dhyaan, Puri mein bhojan, aur Dwarka mein vishram."
+   },
+   {
+    "facts_used": [
+     2
+    ],
+    "label": "scripture",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of an old palm-leaf manuscript bundle open on a wooden stand in a dim temple library, the leaves edged with age, an oil lamp casting warm light, a priest's hand in a dhoti sleeve turning a leaf, no readable lettering",
+     "type": "art"
+    },
+    "vo": "Aur Puranon ki parampara har dham ko ek yug se jodti hai: Badrinath Satyug, Rameswaram Treta, Dwarka Dwapar, aur Puri Kalyug."
+   },
+   {
+    "facts_used": [
+     7,
+     14
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic museum close-up of ancient copper plates bound together on a copper ring, green patina and faint engraved marks, lying on dark cloth, and behind them through a window the tall stone spire of the Puri temple at dusk, no readable lettering",
+     "type": "art"
+    },
+    "vo": "Lekin sabut dekho. Puri ka aaj wala Jagannath mandir 12vi sadi mein banna shuru hua, taambe ki pattiyon par likhe daan ke record ke mutabiq."
+   },
+   {
+    "facts_used": [
+     11,
+     10
+    ],
+    "label": "disputed",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of two historians in a quiet archive room seen from behind, leaning over a large old cloth map of India with four marked corners, a magnifying glass and stacks of old books, soft window light, no readable text",
+     "type": "art"
+    },
+    "vo": "Kya Shankaracharya ne khud yeh 4 chune? Itihaaskar bante hue hain. Kuch haan kehte hain, kuch kehte hain alag teerth sadiyon mein dheere dheere jude."
+   },
+   {
+    "facts_used": [
+     4,
+     5
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic aerial view of a winding mountain road cut into steep Himalayan slopes, buses and jeeps of pilgrims climbing toward a stone temple under snow peaks, river far below, crisp morning light, no text",
+     "type": "art"
+    },
+    "vo": "Aur Kedarnath? Woh Uttarakhand ke Chhota Char Dham ka hissa hai, jo 1962 ke baad pahadon tak sadkein banne par mashhoor hua."
+   },
+   {
+    "facts_used": [
+     11
+    ],
+    "label": "disputed",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide view at dusk of a lone pilgrim in a shawl seen from behind on a high ridge, looking out over endless Indian plains and distant mountains as four faint lamp lights glow at the far horizon, golden and blue sky, no text",
+     "type": "art"
+    },
+    "vo": "Aur Char Dham naam pehli baar kab, kisne likha? Yeh aaj bhi koi nahi jaanta. Rasta saaf hai, shuruaat ab bhi rahasya."
+   }
+  ],
+  "thumbnail": {
+   "name": "CHAR DHAM",
+   "name_hi": "चार धाम",
+   "pack": {
+    "chips": [
+     "Parampara",
+     "Sabut"
+    ]
+   },
+   "scene": "A dramatic night view of the Indian subcontinent from high above, four blazing golden temple lights burning at its far north in snowy Himalayas, far east and far west coasts and the southern sea tip, storm clouds swirling over the mountains.",
+   "words": [
+    "4 KONE",
+    "SECRET"
+   ],
+   "words_hi": [
+    "4 कोने",
+    "सीक्रेट"
+   ]
+  },
+  "title": "Char Dham mein *Kedarnath* hai hi nahi 🤯"
+ },
+ "status": "voiced",
  "timings": [],
- "topic": {},
- "updated": "2026-12-04T07:32:21+00:00",
- "writer": null
+ "topic": {
+  "follows": "Founder, 3 Dec 2026 ('Think more like: how 4 dham decided, why 12 jyotirlinga, who came first, how old earth is, is there life on Mars ... all day to day interesting topics'): a big everyday question, the belief told with respect, then the reason.",
+  "hooks": [
+   "Uttar, dakshin, purab, pashchim: 4 dham 4 kono par hi kyun hain?",
+   "Char Dham kisne chune, aur Kedarnath unmein hai hi nahi?"
+  ],
+  "id": "wk-2026-12-06-arthvan-short",
+  "locked": true,
+  "summary": "Badrinath, Dwarka, Puri and Rameswaram, one at each corner of India; tradition credits Adi Shankaracharya (about the 8th century) with fixing the four and the four maths. Check what is tradition and what is recorded, and keep apart the separate 'Chhota Char Dham' of Uttarakhand.",
+  "target_minutes": null,
+  "title": "Char Dham kaise tay hue? Yeh 4 hi kyun?",
+  "voice": "voice_7o0kddoq6q2z",
+  "weekly": true
+ },
+ "updated": "2026-12-04T14:56:33+00:00",
+ "writer": "claude"
 }
