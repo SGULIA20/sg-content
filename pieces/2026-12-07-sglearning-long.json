@@ -170,11 +170,29 @@
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.496674,
-   "voice": 0
+   "inr": 82.5,
+   "usd": 0.572118,
+   "voice": 54
   },
-  "drafts": 3
+  "drafts": 3,
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Inspired"
+  },
+  "sound": "track",
+  "watch": {
+   "best_change": "Swap the repeated ground dishes and near-Earth stock spacecraft for real Voyager imagery and simple diagrams (Pale Blue Dot, antenna aim, fuel-line clog, memory reroute) so every picture shows exactly what the narration says.",
+   "issues": 8,
+   "opening": 7,
+   "verdict": "fix"
+  },
+  "watch_redo": [
+   4,
+   7,
+   10,
+   13
+  ]
  },
  "kind": "long",
  "publish_day": "2026-12-07",
@@ -188,7 +206,8 @@
   "no usable topic (for a mythology Short: its long is not made yet)",
   "3 Dec 2026: the script was whole; it failed three times only because the card's number '25.902 arab km' was two characters over the limit. Shortened to '25.9 arab km' by hand and set to written, so it is not written and paid for again; it waits for the founder's yes on the script",
   "4 Dec 2026, the founder's notes on the script ('too much repetition', 'the first 13 lines take too long', spoken wording, 'the ending repeats the opening'; 'the real story: how does humanity repair a 49-year-old machine nobody can reach, with a signal that takes a day'): rewritten by hand from 63 to 54 lines. Repeats of the memory, the 24-hour delay, the 22 watts and 'cannot be touched' are cut or merged; the journey is shorter; his wordings are used (badi dish antenna, signal, thrusters, asli haalat, fuel ki patli nali, software door se badal diya gaya); one line reminds that it is a radio signal, not sound; the ending is his.",
-  "4 Dec 2026: founder approved the rewritten script ('Yes voyager'); it is voiced and painted once"
+  "4 Dec 2026: founder approved the rewritten script ('Yes voyager'); it is voiced and painted once",
+  "review: redrawing 4 picture(s) before upload"
  ],
  "script": {
   "captions": {
@@ -303,7 +322,7 @@
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "Photorealistic 1977 rocket launch from a Florida launch pad at dawn, bright flame and billowing white smoke, spectators in 1970s clothes seen from behind; lower fifth flat sandy ground.",
+     "prompt": "Photorealistic 1977 rocket launch from a Florida launch pad at dawn, bright flame and billowing white smoke, spectators in 1970s clothes seen from behind; lower fifth flat sandy ground. Correction after review: Show a lagging phone for the first half of the line, then the real 1977 Titan IIIE/Voyager launch footage.",
      "type": "art"
     },
     "vo": "Socho, aapka phone thoda purana hote hi hang hone lagta hai, lekin NASA ne Voyager 1 ko 1977 mein bheja tha, aur woh aaj bhi dharti ko message bhej raha hai."
@@ -339,7 +358,7 @@
     "label": "official",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic deep-space view of a single tiny pale blue point of light caught inside a faint scattered beam of sunlight, vast darkness around it; lower fifth dark.",
+     "prompt": "Photorealistic deep-space view of a single tiny pale blue point of light caught inside a faint scattered beam of sunlight, vast darkness around it; lower fifth dark. Correction after review: Use NASA's actual Pale Blue Dot photo with the tiny Earth speck circled.",
      "type": "art"
     },
     "vo": "Tab woh suraj se lagbhag 6 arab kilometre door tha, aur un tasveeron mein hamari dharti bas ek chhota sa neela dhabba dikhti thi, Pale Blue Dot."
@@ -376,7 +395,7 @@
     "label": "official",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view of a single ray of light crossing a vast black space from a tiny bright Sun toward a far, lonely spacecraft; lower fifth black.",
+     "prompt": "Photorealistic view of a single ray of light crossing a vast black space from a tiny bright Sun toward a far, lonely spacecraft; lower fifth black. Correction after review: Use a consistent Voyager 1 render with a light beam toward a distant Sun/Earth.",
      "type": "art"
     },
     "vo": "Aur 18 November 2026 ko woh ek naye nishaan tak pahuncha. Wahan tak roshni ko bhi pahunchne mein poore 24 ghante lagte hain. Par itni door se signal aata kaise hai?"
@@ -410,7 +429,7 @@
     "label": "official",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view of the spacecraft dish turned slightly away from a distant tiny blue Earth, showing how easily the aim can drift; lower fifth black.",
+     "prompt": "Photorealistic view of the spacecraft dish turned slightly away from a distant tiny blue Earth, showing how easily the aim can drift; lower fifth black. Correction after review: Show Voyager's high-gain antenna with an arrow/beam aimed at a tiny Earth, and a missed beam going into darkness.",
      "type": "art"
     },
     "vo": "Lekin yeh dish tabhi kaam karti hai jab uska munh theek dharti ki taraf ho. Munh zara sa bhi hata, toh signal dharti tak nahi pahunchega, khaali andhere mein jaayega."
@@ -951,8 +970,63 @@
   },
   "title": "Voyager 1: 25 arab km door, NASA ne *theek* kaise kiya? 🛰️"
  },
- "status": "written",
- "timings": [],
+ "status": "voiced",
+ "timings": [
+  0.0,
+  4.766,
+  11.623,
+  17.413,
+  27.258,
+  39.375,
+  51.734,
+  63.803,
+  74.492,
+  84.131,
+  92.953,
+  103.407,
+  117.337,
+  128.348,
+  138.741,
+  147.16,
+  159.507,
+  169.429,
+  183.51,
+  193.946,
+  204.764,
+  214.758,
+  224.376,
+  234.554,
+  244.002,
+  253.785,
+  262.495,
+  273.172,
+  284.15,
+  295.992,
+  308.509,
+  319.126,
+  330.491,
+  340.337,
+  355.765,
+  363.857,
+  373.206,
+  384.376,
+  395.279,
+  406.438,
+  416.619,
+  427.172,
+  438.806,
+  449.097,
+  459.651,
+  469.999,
+  480.314,
+  489.53,
+  501.13,
+  512.151,
+  524.62,
+  534.038,
+  544.83,
+  552.917
+ ],
  "topic": {
   "follows": "Science and space explainers hold ten minutes. This is a worldwide curiosity topic that ties into the learn-anything brief.",
   "hooks": [
@@ -961,6 +1035,7 @@
   ],
   "id": "wk-2026-12-07-sglearning-long",
   "patch_tries": 2,
+  "script_ok": true,
   "summary": "Voyager 1, launched in 1977, is the most distant human-made object. Covers its radio signal and the roughly 23-hour one-way delay, plus how NASA fixed faults remotely and how its power is running down. Check current distance and the instruments still on.",
   "target_minutes": 12,
   "title": "Voyager 1 25 arab km door se aaj bhi baat kaise karta hai?",
@@ -971,9 +1046,9 @@
    "+1 asks a question"
   ],
   "trend": true,
-  "weekly": true,
-  "script_ok": true
+  "voice": "voice_1kn3blc2u13l",
+  "weekly": true
  },
- "updated": "2026-12-03T11:33:46+00:00",
+ "updated": "2026-12-04T14:50:26+00:00",
  "writer": "claude"
 }
