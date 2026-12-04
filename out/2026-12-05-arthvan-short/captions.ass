@@ -1,0 +1,71 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,422,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.63,Default,,0,0,0,,Einstein maths mein kabhi fail nahi
+Dialogue: 0,0:00:02.63,0:00:02.92,Default,,0,0,0,,hue.
+Dialogue: 0,0:00:02.92,0:00:03.51,Default,,0,0,0,,Saal 1895,
+Dialogue: 0,0:00:03.51,0:00:04.09,Default,,0,0,0,,Zurich,
+Dialogue: 0,0:00:04.09,0:00:06.72,Default,,0,0,0,,ek ladka exam hall mein baitha
+Dialogue: 0,0:00:06.72,0:00:07.02,Default,,0,0,0,,hai,
+Dialogue: 0,0:00:07.02,0:00:09.94,Default,,0,0,0,,aur uske paas school diploma nahi.
+Dialogue: 0,0:00:10.39,0:00:11.83,Default,,0,0,0,,Woh exam ki umar se bhi
+Dialogue: 0,0:00:11.83,0:00:12.38,Default,,0,0,0,,chhota hai,
+Dialogue: 0,0:00:12.38,0:00:13.64,Default,,0,0,0,,phir bhi maths ke sawaal ek
+Dialogue: 0,0:00:13.64,0:00:15.08,Default,,0,0,0,,ke baad ek hal hote jaate
+Dialogue: 0,0:00:15.08,0:00:15.26,Default,,0,0,0,,hain.
+Dialogue: 0,0:00:15.71,0:00:17.17,Default,,0,0,0,,Yeh ladka aaya kahan se?
+Dialogue: 0,0:00:17.17,0:00:17.79,Default,,0,0,0,,Munich mein,
+Dialogue: 0,0:00:17.79,0:00:20.07,Default,,0,0,0,,uski maa Pauline apni behen ko
+Dialogue: 0,0:00:20.07,0:00:21.11,Default,,0,0,0,,chitthi likhti hain.
+Dialogue: 0,0:00:21.56,0:00:23.62,Default,,0,0,0,,'Kal Albert ko report card mila,
+Dialogue: 0,0:00:23.62,0:00:25.22,Default,,0,0,0,,woh phir number one aaya,
+Dialogue: 0,0:00:25.22,0:00:26.82,Default,,0,0,0,,aur report card shandaar tha.'
+Dialogue: 0,0:00:27.27,0:00:29.30,Default,,0,0,0,,Phir yeh bachcha khud kitaabein kholta
+Dialogue: 0,0:00:29.30,0:00:29.51,Default,,0,0,0,,hai,
+Dialogue: 0,0:00:29.51,0:00:31.34,Default,,0,0,0,,aur 14 saal tak calculus seekh
+Dialogue: 0,0:00:31.34,0:00:31.95,Default,,0,0,0,,leta hai,
+Dialogue: 0,0:00:31.95,0:00:33.98,Default,,0,0,0,,yaani badalti cheezon ka hisaab.
+Dialogue: 0,0:00:34.43,0:00:35.28,Default,,0,0,0,,Wapas Zurich.
+Dialogue: 0,0:00:35.28,0:00:36.35,Default,,0,0,0,,Result aata hai,
+Dialogue: 0,0:00:36.35,0:00:38.27,Default,,0,0,0,,aur kahani palat jaati hai:
+Dialogue: 0,0:00:38.27,0:00:40.61,Default,,0,0,0,,Einstein entrance exam fail ho jaate
+Dialogue: 0,0:00:40.61,0:00:40.83,Default,,0,0,0,,hain.
+Dialogue: 0,0:00:41.28,0:00:42.61,Default,,0,0,0,,Lekin record kholo,
+Dialogue: 0,0:00:42.61,0:00:44.39,Default,,0,0,0,,toh maths aur physics mein unke
+Dialogue: 0,0:00:44.39,0:00:45.95,Default,,0,0,0,,number sabse best nikle.
+Dialogue: 0,0:00:46.40,0:00:48.59,Default,,0,0,0,,Gadbad hui language aur history mein,
+Dialogue: 0,0:00:48.59,0:00:50.37,Default,,0,0,0,,aur wahin se poora exam haath
+Dialogue: 0,0:00:50.37,0:00:51.17,Default,,0,0,0,,se nikal gaya.
+Dialogue: 0,0:00:51.62,0:00:53.30,Default,,0,0,0,,Phir bhi Einstein ruke nahi,
+Dialogue: 0,0:00:53.30,0:00:55.83,Default,,0,0,0,,usi Polytechnic mein padhne pahunche.
+Dialogue: 0,0:00:55.83,0:00:57.72,Default,,0,0,0,,Par wahan ek aur fail intezaar
+Dialogue: 0,0:00:57.72,0:00:58.56,Default,,0,0,0,,kar raha tha.
+Dialogue: 0,0:00:59.01,0:01:02.23,Default,,0,0,0,,Professor Pernet ki physics practical class
+Dialogue: 0,0:01:02.23,0:01:04.11,Default,,0,0,0,,mein Einstein ki seat baar baar
+Dialogue: 0,0:01:04.11,0:01:04.65,Default,,0,0,0,,khaali,
+Dialogue: 0,0:01:04.65,0:01:07.33,Default,,0,0,0,,aur number milta hai sabse neecha,
+Dialogue: 0,0:01:07.33,0:01:07.87,Default,,0,0,0,,sirf 1.
+Dialogue: 0,0:01:08.32,0:01:09.84,Default,,0,0,0,,Zurich ke record saaf hain:
+Dialogue: 0,0:01:09.84,0:01:12.02,Default,,0,0,0,,maths mein Einstein kabhi peeche nahi
+Dialogue: 0,0:01:12.02,0:01:12.23,Default,,0,0,0,,the,
+Dialogue: 0,0:01:12.23,0:01:13.97,Default,,0,0,0,,fail mila toh class bunk karne
+Dialogue: 0,0:01:13.97,0:01:14.19,Default,,0,0,0,,ka.
+Dialogue: 0,0:01:14.64,0:01:16.36,Default,,0,0,0,,Toh yeh kahani aayi kahan se?
+Dialogue: 0,0:01:16.36,0:01:18.86,Default,,0,0,0,,Kuch historian ek American akhbaar cartoon
+Dialogue: 0,0:01:18.86,0:01:19.81,Default,,0,0,0,,ko dosh dete hain,
+Dialogue: 0,0:01:19.81,0:01:21.54,Default,,0,0,0,,kuch Swiss system ke ulte number
+Dialogue: 0,0:01:21.54,0:01:21.73,Default,,0,0,0,,ko.
+Dialogue: 0,0:01:22.18,0:01:24.28,Default,,0,0,0,,Kehte hain Einstein khud yeh padhkar
+Dialogue: 0,0:01:24.28,0:01:25.44,Default,,0,0,0,,zor se hans pade.
+Dialogue: 0,0:01:25.44,0:01:27.54,Default,,0,0,0,,Par yeh jhooth pehle kisne gadha,
+Dialogue: 0,0:01:27.54,0:01:29.17,Default,,0,0,0,,aaj tak koi nahi jaanta.

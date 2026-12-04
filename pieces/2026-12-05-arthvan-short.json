@@ -70,18 +70,44 @@
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.119022,
+   "inr": 21.0,
+   "usd": 0.179934,
    "voice": 13
   },
-  "drafts": 2
+  "drafts": 2,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "The Descent"
+  },
+  "scene_clips": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   8,
+   9
+  ],
+  "sound": "track",
+  "watch": {
+   "best_change": "Open on a close-up of Einstein's face with the myth itself, e.g. 'Sab kehte hain Einstein maths mein fail hue the... record kuch aur kehta hai', instead of giving away the answer in the first second.",
+   "issues": 4,
+   "opening": 5,
+   "verdict": "fix"
+  },
+  "watch_redo": [
+   7
+  ]
  },
  "kind": "short",
  "publish_day": "2026-12-05",
  "reasons": [
   "try 1: length: 317 words, allowed 170-300",
   "waiting for the founder's moving clips until 04 Dec 18:30 UTC; then the scenes without a clip are painted once",
-  "3 Dec 2026: the founder's three moving clips cut to lines 1, 2, 3, 5, 6, 9, 10; the other lines are painted once and the video assembled"
+  "3 Dec 2026: the founder's three moving clips cut to lines 1, 2, 3, 5, 6, 9, 10; the other lines are painted once and the video assembled",
+  "review: redrawing 1 picture(s) before upload"
  ],
  "script": {
   "captions": {
@@ -215,7 +241,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic scene, the teenage boy seen from behind walking alone along a cobbled Zurich street beside the river in autumn, shoulders slumped, a bundle of books under his arm, church towers in the mist",
+     "prompt": "Photorealistic scene, the teenage boy seen from behind walking alone along a cobbled Zurich street beside the river in autumn, shoulders slumped, a bundle of books under his arm, church towers in the mist. Correction after review: Regenerate the shot with a period coat and satchel on a 19th-century Zurich street.",
      "type": "art"
     },
     "vo": "Gadbad hui language aur history mein, aur wahin se poora exam haath se nikal gaya."
@@ -296,7 +322,21 @@
   "title": "Einstein maths mein *fail*? Record kya kehta hai 🤯"
  },
  "status": "voiced",
- "timings": [],
+ "timings": [
+  0.0,
+  10.39,
+  15.713,
+  21.559,
+  27.271,
+  34.428,
+  41.276,
+  46.402,
+  51.617,
+  59.013,
+  68.317,
+  74.64,
+  82.18
+ ],
  "topic": {
   "allowed_sources": [
    "asi.nic.in",
@@ -331,6 +371,6 @@
   "voice": "voice_1kn3blc2u13l",
   "weekly": true
  },
- "updated": "2026-12-03T07:46:53+00:00",
+ "updated": "2026-12-04T07:21:29+00:00",
  "writer": "claude"
 }
