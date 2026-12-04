@@ -1,0 +1,436 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,86,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.77,Default,,0,0,0,,Troy ki ek raat,
+Dialogue: 0,0:00:00.77,0:00:02.90,Default,,0,0,0,,qile ke andar Trojan Horse khada
+Dialogue: 0,0:00:02.90,0:00:03.10,Default,,0,0,0,,hai,
+Dialogue: 0,0:00:03.10,0:00:05.23,Default,,0,0,0,,aur Helen uske chaaron taraf ghoomti
+Dialogue: 0,0:00:05.23,0:00:05.42,Default,,0,0,0,,hai,
+Dialogue: 0,0:00:05.42,0:00:05.81,Default,,0,0,0,,baar baar,
+Dialogue: 0,0:00:05.81,0:00:07.74,Default,,0,0,0,,haath se uski lakdi tatolti hui.
+Dialogue: 0,0:00:08.19,0:00:09.87,Default,,0,0,0,,Woh andar chhupe har Greek sardar
+Dialogue: 0,0:00:09.87,0:00:11.18,Default,,0,0,0,,ko naam se pukarti hai,
+Dialogue: 0,0:00:11.18,0:00:13.24,Default,,0,0,0,,unki apni patniyon jaisi awaaz mein,
+Dialogue: 0,0:00:13.24,0:00:14.73,Default,,0,0,0,,aur yeh baat King Menelaus khud
+Dialogue: 0,0:00:14.73,0:00:16.79,Default,,0,0,0,,Homer ki Odyssey mein sunata hai.
+Dialogue: 0,0:00:17.24,0:00:19.54,Default,,0,0,0,,Lekin Homer ki doosri mahakavya Iliad,
+Dialogue: 0,0:00:19.54,0:00:20.78,Default,,0,0,0,,jise log Troy ke yuddh ki
+Dialogue: 0,0:00:20.78,0:00:22.20,Default,,0,0,0,,asli kahani maante hain,
+Dialogue: 0,0:00:22.20,0:00:23.79,Default,,0,0,0,,usmein yeh lakdi ka ghoda ek
+Dialogue: 0,0:00:23.79,0:00:24.86,Default,,0,0,0,,baar bhi nahi aata.
+Dialogue: 0,0:00:25.30,0:00:27.14,Default,,0,0,0,,Toh jo ghoda sadiyon se kahaniyon
+Dialogue: 0,0:00:27.14,0:00:28.06,Default,,0,0,0,,mein chal raha hai,
+Dialogue: 0,0:00:28.06,0:00:29.35,Default,,0,0,0,,woh pehli baar kahan aaya,
+Dialogue: 0,0:00:29.35,0:00:30.82,Default,,0,0,0,,aur Troy ki zameen ke neeche
+Dialogue: 0,0:00:30.82,0:00:32.10,Default,,0,0,0,,se asal mein kya nikla?
+Dialogue: 0,0:00:32.55,0:00:33.88,Default,,0,0,0,,Troy sheher sach mein mila,
+Dialogue: 0,0:00:33.88,0:00:34.83,Default,,0,0,0,,jala hua mila,
+Dialogue: 0,0:00:34.83,0:00:35.77,Default,,0,0,0,,haara hua mila,
+Dialogue: 0,0:00:35.77,0:00:37.09,Default,,0,0,0,,par ghoda nahi mila.
+Dialogue: 0,0:00:37.09,0:00:37.85,Default,,0,0,0,,Aur aakhir mein,
+Dialogue: 0,0:00:37.85,0:00:39.36,Default,,0,0,0,,2017 ki woh study,
+Dialogue: 0,0:00:39.36,0:00:40.88,Default,,0,0,0,,jo kehti hai ki ghoda shayad
+Dialogue: 0,0:00:40.88,0:00:42.01,Default,,0,0,0,,ghoda tha hi nahi.
+Dialogue: 0,0:00:42.46,0:00:43.99,Default,,0,0,0,,Kahani yun chalti hai ki Greek
+Dialogue: 0,0:00:43.99,0:00:45.51,Default,,0,0,0,,fauj Troy ki deewaron ke bahar
+Dialogue: 0,0:00:45.51,0:00:46.02,Default,,0,0,0,,adi hai,
+Dialogue: 0,0:00:46.02,0:00:47.21,Default,,0,0,0,,aur tabhi ek karigar,
+Dialogue: 0,0:00:47.21,0:00:47.55,Default,,0,0,0,,Epeius,
+Dialogue: 0,0:00:47.55,0:00:49.41,Default,,0,0,0,,ek vishal lakdi ka ghoda banana
+Dialogue: 0,0:00:49.41,0:00:50.26,Default,,0,0,0,,shuru karta hai.
+Dialogue: 0,0:00:50.71,0:00:52.76,Default,,0,0,0,,Odyssey ke mutabiq yeh ghoda Epeius
+Dialogue: 0,0:00:52.76,0:00:54.46,Default,,0,0,0,,ne devi Athena ki madad se
+Dialogue: 0,0:00:54.46,0:00:54.80,Default,,0,0,0,,banaya,
+Dialogue: 0,0:00:54.80,0:00:55.66,Default,,0,0,0,,andar se khokhla,
+Dialogue: 0,0:00:55.66,0:00:57.19,Default,,0,0,0,,itna bada ki Greek ke sabse
+Dialogue: 0,0:00:57.19,0:00:58.90,Default,,0,0,0,,bahadur yoddha usmein chhup saken.
+Dialogue: 0,0:00:59.35,0:01:00.85,Default,,0,0,0,,Parampara kehti hai ki Greek yeh
+Dialogue: 0,0:01:00.85,0:01:02.20,Default,,0,0,0,,ghoda Athena ke naam ek bhent
+Dialogue: 0,0:01:02.20,0:01:02.94,Default,,0,0,0,,bana kar chhod gaye,
+Dialogue: 0,0:01:02.94,0:01:04.59,Default,,0,0,0,,jaise jaate jaate devi ko shukriya
+Dialogue: 0,0:01:04.59,0:01:05.19,Default,,0,0,0,,keh rahe hon.
+Dialogue: 0,0:01:05.64,0:01:07.51,Default,,0,0,0,,Tabhi Roman kavi Virgil ki Aeneid
+Dialogue: 0,0:01:07.51,0:01:09.21,Default,,0,0,0,,mein ek pujari aage aata hai,
+Dialogue: 0,0:01:09.21,0:01:09.55,Default,,0,0,0,,Laocoön,
+Dialogue: 0,0:01:09.55,0:01:10.91,Default,,0,0,0,,jo is lakdi ke dhaanche ko
+Dialogue: 0,0:01:10.91,0:01:12.27,Default,,0,0,0,,dekh kar Troy walon ko rokne
+Dialogue: 0,0:01:12.27,0:01:12.78,Default,,0,0,0,,daudta hai.
+Dialogue: 0,0:01:13.23,0:01:14.76,Default,,0,0,0,,Uske shabd aaj tak mashhoor hain:
+Dialogue: 0,0:01:14.76,0:01:16.49,Default,,0,0,0,,'Ghode par bharosa mat karo,
+Dialogue: 0,0:01:16.49,0:01:16.87,Default,,0,0,0,,Trojans!
+Dialogue: 0,0:01:16.87,0:01:17.44,Default,,0,0,0,,Jo bhi ho,
+Dialogue: 0,0:01:17.44,0:01:18.98,Default,,0,0,0,,mujhe Greek se darr lagta hai,
+Dialogue: 0,0:01:18.98,0:01:20.51,Default,,0,0,0,,tab bhi jab woh tohfa laate
+Dialogue: 0,0:01:20.51,0:01:20.70,Default,,0,0,0,,hain.'
+Dialogue: 0,0:01:21.15,0:01:23.10,Default,,0,0,0,,Lekin uski chetavani bekaar jaati hai,
+Dialogue: 0,0:01:23.10,0:01:24.45,Default,,0,0,0,,aur yahi Troy ki sabse badi
+Dialogue: 0,0:01:24.45,0:01:25.36,Default,,0,0,0,,galti ban jaati hai,
+Dialogue: 0,0:01:25.36,0:01:26.86,Default,,0,0,0,,kyunki ab yeh ghoda dheere dheere
+Dialogue: 0,0:01:26.86,0:01:28.21,Default,,0,0,0,,qile ki taraf badh raha hai.
+Dialogue: 0,0:01:28.66,0:01:30.63,Default,,0,0,0,,Odyssey mein Demodocus naam ka gaayak
+Dialogue: 0,0:01:30.63,0:01:32.24,Default,,0,0,0,,gaata hai ki Odysseus ne chaal
+Dialogue: 0,0:01:32.24,0:01:33.49,Default,,0,0,0,,se is ghode ko Troy ke
+Dialogue: 0,0:01:33.49,0:01:34.57,Default,,0,0,0,,qile tak pahunchaya,
+Dialogue: 0,0:01:34.57,0:01:35.82,Default,,0,0,0,,andar yoddhaon se bhar kar.
+Dialogue: 0,0:01:36.27,0:01:37.32,Default,,0,0,0,,Aur qile ke andar,
+Dialogue: 0,0:01:37.32,0:01:37.67,Default,,0,0,0,,raat ko,
+Dialogue: 0,0:01:37.67,0:01:38.71,Default,,0,0,0,,wahi pal aata hai:
+Dialogue: 0,0:01:38.71,0:01:40.28,Default,,0,0,0,,Helen ghode ke paas aati hai,
+Dialogue: 0,0:01:40.28,0:01:41.68,Default,,0,0,0,,use haath se tatolti hai,
+Dialogue: 0,0:01:41.68,0:01:43.60,Default,,0,0,0,,aur uske chaaron taraf ghoomne lagti
+Dialogue: 0,0:01:43.60,0:01:43.78,Default,,0,0,0,,hai.
+Dialogue: 0,0:01:44.23,0:01:45.37,Default,,0,0,0,,Woh har Greek sardar ka naam
+Dialogue: 0,0:01:45.37,0:01:45.86,Default,,0,0,0,,leti hai,
+Dialogue: 0,0:01:45.86,0:01:47.67,Default,,0,0,0,,aur awaaz aisi nikaalti hai jaise
+Dialogue: 0,0:01:47.67,0:01:49.63,Default,,0,0,0,,uski apni patni use pukaar rahi
+Dialogue: 0,0:01:49.63,0:01:49.80,Default,,0,0,0,,ho,
+Dialogue: 0,0:01:49.80,0:01:51.27,Default,,0,0,0,,taaki koi andar se jawab de
+Dialogue: 0,0:01:51.27,0:01:51.60,Default,,0,0,0,,baithe.
+Dialogue: 0,0:01:52.05,0:01:53.33,Default,,0,0,0,,Andar ke yoddhaon ke liye yeh
+Dialogue: 0,0:01:53.33,0:01:54.61,Default,,0,0,0,,sabse bada imtihaan hai,
+Dialogue: 0,0:01:54.61,0:01:56.06,Default,,0,0,0,,aur Menelaus baad mein yaad karta
+Dialogue: 0,0:01:56.06,0:01:57.50,Default,,0,0,0,,hai ki Odysseus ne us ghode
+Dialogue: 0,0:01:57.50,0:01:58.95,Default,,0,0,0,,ke andar kitna sabr aur himmat
+Dialogue: 0,0:01:58.95,0:01:59.27,Default,,0,0,0,,dikhayi.
+Dialogue: 0,0:01:59.72,0:02:01.17,Default,,0,0,0,,Aur phir wahi hota hai jiske
+Dialogue: 0,0:02:01.17,0:02:02.13,Default,,0,0,0,,liye ghoda bana tha:
+Dialogue: 0,0:02:02.13,0:02:03.26,Default,,0,0,0,,Odyssey ke shabdon mein,
+Dialogue: 0,0:02:03.26,0:02:04.71,Default,,0,0,0,,andar chhupe yahi log Troy ko
+Dialogue: 0,0:02:04.71,0:02:05.35,Default,,0,0,0,,loot lete hain,
+Dialogue: 0,0:02:05.35,0:02:06.80,Default,,0,0,0,,Trojans par maut aur tabahi le
+Dialogue: 0,0:02:06.80,0:02:07.29,Default,,0,0,0,,aate hain.
+Dialogue: 0,0:02:07.74,0:02:09.28,Default,,0,0,0,,Ek lakdi ke ghode ne poora
+Dialogue: 0,0:02:09.28,0:02:10.14,Default,,0,0,0,,sheher gira diya.
+Dialogue: 0,0:02:10.14,0:02:11.69,Default,,0,0,0,,Lekin yahan ek ajeeb baat hai,
+Dialogue: 0,0:02:11.69,0:02:13.24,Default,,0,0,0,,jo Troy ki sabse mashhoor kitaab
+Dialogue: 0,0:02:13.24,0:02:14.79,Default,,0,0,0,,kholte hi pakad mein aati hai.
+Dialogue: 0,0:02:15.24,0:02:17.19,Default,,0,0,0,,Iliad Troy ke yuddh ki mahakavya
+Dialogue: 0,0:02:17.19,0:02:17.38,Default,,0,0,0,,hai,
+Dialogue: 0,0:02:17.38,0:02:18.94,Default,,0,0,0,,lekin uski aakhri kitaab,
+Dialogue: 0,0:02:18.94,0:02:19.33,Default,,0,0,0,,Book 24,
+Dialogue: 0,0:02:19.33,0:02:20.89,Default,,0,0,0,,sheher ke girne par nahi,
+Dialogue: 0,0:02:20.89,0:02:22.84,Default,,0,0,0,,yoddha Hector ke antim sanskar par
+Dialogue: 0,0:02:22.84,0:02:23.81,Default,,0,0,0,,khatam hoti hai:
+Dialogue: 0,0:02:23.81,0:02:25.96,Default,,0,0,0,,'Is tarah unhone ghodon ko saadhne
+Dialogue: 0,0:02:25.96,0:02:27.91,Default,,0,0,0,,wale Hector ka antim sanskar kiya.'
+Dialogue: 0,0:02:28.36,0:02:29.66,Default,,0,0,0,,Na koi lakdi ka ghoda,
+Dialogue: 0,0:02:29.66,0:02:30.40,Default,,0,0,0,,na Troy ki loot,
+Dialogue: 0,0:02:30.40,0:02:31.51,Default,,0,0,0,,na jalti deewarein;
+Dialogue: 0,0:02:31.51,0:02:33.18,Default,,0,0,0,,jis kahani ke liye Troy mashhoor
+Dialogue: 0,0:02:33.18,0:02:33.37,Default,,0,0,0,,hai,
+Dialogue: 0,0:02:33.37,0:02:35.04,Default,,0,0,0,,woh Iliad mein shuru hi nahi
+Dialogue: 0,0:02:35.04,0:02:35.41,Default,,0,0,0,,hoti.
+Dialogue: 0,0:02:35.86,0:02:37.70,Default,,0,0,0,,Ghode ka sabse purana bacha hua
+Dialogue: 0,0:02:37.70,0:02:39.72,Default,,0,0,0,,likhit zikr Homer ki doosri mahakavya
+Dialogue: 0,0:02:39.72,0:02:40.89,Default,,0,0,0,,Odyssey mein milta hai,
+Dialogue: 0,0:02:40.89,0:02:43.24,Default,,0,0,0,,jahan Odysseus darbari gaayak Demodocus se
+Dialogue: 0,0:02:43.24,0:02:43.74,Default,,0,0,0,,kehta hai:
+Dialogue: 0,0:02:43.74,0:02:45.25,Default,,0,0,0,,'Hamein us lakdi ke ghode ki
+Dialogue: 0,0:02:45.25,0:02:47.10,Default,,0,0,0,,kahani sunao jo Epeius ne banaya
+Dialogue: 0,0:02:47.10,0:02:47.27,Default,,0,0,0,,tha.'
+Dialogue: 0,0:02:47.72,0:02:49.58,Default,,0,0,0,,Sadiyon baad Roman kavi Virgil ne
+Dialogue: 0,0:02:49.58,0:02:51.63,Default,,0,0,0,,apni Aeneid mein isi kahani mein
+Dialogue: 0,0:02:51.63,0:02:54.06,Default,,0,0,0,,pujari Laocoön ki woh mashhoor chetavani
+Dialogue: 0,0:02:54.06,0:02:54.43,Default,,0,0,0,,jodi,
+Dialogue: 0,0:02:54.43,0:02:55.73,Default,,0,0,0,,Greek ke tohfon se savdhaan.
+Dialogue: 0,0:02:56.18,0:02:58.06,Default,,0,0,0,,Aur kahani sirf shabdon mein nahi
+Dialogue: 0,0:02:58.06,0:02:58.43,Default,,0,0,0,,bachi:
+Dialogue: 0,0:02:58.43,0:03:00.30,Default,,0,0,0,,Mykonos dweep se mila ek bada
+Dialogue: 0,0:03:00.30,0:03:01.24,Default,,0,0,0,,mitti ka matka,
+Dialogue: 0,0:03:01.24,0:03:02.92,Default,,0,0,0,,lagbhag isa purv 675 ka,
+Dialogue: 0,0:03:02.92,0:03:04.23,Default,,0,0,0,,jis par ghode aur Troy ki
+Dialogue: 0,0:03:04.23,0:03:05.73,Default,,0,0,0,,loot ke drishya ubhre hue hain.
+Dialogue: 0,0:03:06.18,0:03:08.10,Default,,0,0,0,,Lekin asli sawaal ab shuru hota
+Dialogue: 0,0:03:08.10,0:03:08.28,Default,,0,0,0,,hai:
+Dialogue: 0,0:03:08.28,0:03:09.50,Default,,0,0,0,,kya yeh kisi sach mein hue
+Dialogue: 0,0:03:09.50,0:03:10.20,Default,,0,0,0,,yuddh ki yaad hai,
+Dialogue: 0,0:03:10.20,0:03:11.60,Default,,0,0,0,,ya kaviyon ki gadhi hui chaal?
+Dialogue: 0,0:03:11.60,0:03:13.53,Default,,0,0,0,,Jawab ka pehla sira kahaniyon ke
+Dialogue: 0,0:03:13.53,0:03:14.58,Default,,0,0,0,,andar hi chhupa tha.
+Dialogue: 0,0:03:15.03,0:03:16.06,Default,,0,0,0,,Agar ghoda sach tha,
+Dialogue: 0,0:03:16.06,0:03:17.95,Default,,0,0,0,,toh kahani sunane wale kam se
+Dialogue: 0,0:03:17.95,0:03:19.49,Default,,0,0,0,,kam ginti par toh sehmat honge?
+Dialogue: 0,0:03:19.49,0:03:19.84,Default,,0,0,0,,Nahi.
+Dialogue: 0,0:03:19.84,0:03:21.04,Default,,0,0,0,,Andar kitne yoddha the,
+Dialogue: 0,0:03:21.04,0:03:22.76,Default,,0,0,0,,is par puraane lekhak aapas mein
+Dialogue: 0,0:03:22.76,0:03:23.62,Default,,0,0,0,,ulajh jaate hain.
+Dialogue: 0,0:03:24.07,0:03:26.31,Default,,0,0,0,,Lekhak Hyginus 9 Greek sardaron ke
+Dialogue: 0,0:03:26.31,0:03:27.33,Default,,0,0,0,,naam gin deta hai,
+Dialogue: 0,0:03:27.33,0:03:27.94,Default,,0,0,0,,Odysseus,
+Dialogue: 0,0:03:27.94,0:03:28.55,Default,,0,0,0,,Diomedes,
+Dialogue: 0,0:03:28.55,0:03:29.16,Default,,0,0,0,,Menelaus,
+Dialogue: 0,0:03:29.16,0:03:29.98,Default,,0,0,0,,Neoptolemus,
+Dialogue: 0,0:03:29.98,0:03:31.41,Default,,0,0,0,,Philoctetes aur baaki,
+Dialogue: 0,0:03:31.41,0:03:32.83,Default,,0,0,0,,aur saath mein likhta hai ki
+Dialogue: 0,0:03:32.83,0:03:34.46,Default,,0,0,0,,inke alawa aur bhi the.
+Dialogue: 0,0:03:34.91,0:03:36.80,Default,,0,0,0,,Kavi Quintus Smyrnaeus usse kahin zyada
+Dialogue: 0,0:03:36.80,0:03:38.38,Default,,0,0,0,,yoddhaon ko ghode mein bitha deta
+Dialogue: 0,0:03:38.38,0:03:38.53,Default,,0,0,0,,hai,
+Dialogue: 0,0:03:38.53,0:03:40.74,Default,,0,0,0,,aur Apollodorus aisi paramparaon ka zikr
+Dialogue: 0,0:03:40.74,0:03:42.16,Default,,0,0,0,,karta hai jahan ginti aur bhi
+Dialogue: 0,0:03:42.16,0:03:43.10,Default,,0,0,0,,badi ho jaati hai.
+Dialogue: 0,0:03:43.55,0:03:44.22,Default,,0,0,0,,Ek hi ghoda,
+Dialogue: 0,0:03:44.22,0:03:45.73,Default,,0,0,0,,aur har kitaab mein alag ginti.
+Dialogue: 0,0:03:45.73,0:03:46.90,Default,,0,0,0,,Toh kya Troy naam ka sheher
+Dialogue: 0,0:03:46.90,0:03:48.07,Default,,0,0,0,,bhi sirf kahaniyon mein tha,
+Dialogue: 0,0:03:48.07,0:03:49.41,Default,,0,0,0,,ya woh sach mein kahin zameen
+Dialogue: 0,0:03:49.41,0:03:50.58,Default,,0,0,0,,ke neeche dabba mila?
+Dialogue: 0,0:03:51.03,0:03:52.60,Default,,0,0,0,,Turkey mein Hisarlik naam ki ek
+Dialogue: 0,0:03:52.60,0:03:53.30,Default,,0,0,0,,pahadi hai,
+Dialogue: 0,0:03:53.30,0:03:55.39,Default,,0,0,0,,aur wahi jagah hai jise archaeologists
+Dialogue: 0,0:03:55.39,0:03:56.09,Default,,0,0,0,,Troy maante hain,
+Dialogue: 0,0:03:56.09,0:03:56.96,Default,,0,0,0,,parat dar parat,
+Dialogue: 0,0:03:56.96,0:03:58.88,Default,,0,0,0,,ek purane sheher ke upar bana
+Dialogue: 0,0:03:58.88,0:03:59.58,Default,,0,0,0,,doosra sheher.
+Dialogue: 0,0:04:00.03,0:04:02.80,Default,,0,0,0,,Wahan University of Cincinnati ke archaeologist
+Dialogue: 0,0:04:02.80,0:04:04.11,Default,,0,0,0,,Carl Blegen apni team ke saath
+Dialogue: 0,0:04:04.11,0:04:04.76,Default,,0,0,0,,utarte hain,
+Dialogue: 0,0:04:04.76,0:04:06.06,Default,,0,0,0,,aur kai saal tak Hisarlik ki
+Dialogue: 0,0:04:06.06,0:04:07.70,Default,,0,0,0,,mitti mein parat dar parat khudai
+Dialogue: 0,0:04:07.70,0:04:08.19,Default,,0,0,0,,karte hain.
+Dialogue: 0,0:04:08.63,0:04:10.70,Default,,0,0,0,,Archaeology mein har parat ko ek
+Dialogue: 0,0:04:10.70,0:04:11.52,Default,,0,0,0,,naam milta hai,
+Dialogue: 0,0:04:11.52,0:04:11.94,Default,,0,0,0,,Troy VI,
+Dialogue: 0,0:04:11.94,0:04:12.35,Default,,0,0,0,,Troy VII,
+Dialogue: 0,0:04:12.35,0:04:14.41,Default,,0,0,0,,yaani ek ke upar bana agla
+Dialogue: 0,0:04:14.41,0:04:14.82,Default,,0,0,0,,sheher,
+Dialogue: 0,0:04:14.82,0:04:16.68,Default,,0,0,0,,aur Blegen ki nazar ek parat
+Dialogue: 0,0:04:16.68,0:04:17.71,Default,,0,0,0,,par tik jaati hai:
+Dialogue: 0,0:04:17.71,0:04:18.12,Default,,0,0,0,,Troy VIIa.
+Dialogue: 0,0:04:18.57,0:04:20.30,Default,,0,0,0,,Troy VIIa ek qilebandh basti thi,
+Dialogue: 0,0:04:20.30,0:04:22.03,Default,,0,0,0,,aur Blegen ko wahan saaf dikhta
+Dialogue: 0,0:04:22.03,0:04:24.14,Default,,0,0,0,,hai ki use ek hinsak gherabandi
+Dialogue: 0,0:04:24.14,0:04:25.48,Default,,0,0,0,,aur aag ne tabah kiya tha.
+Dialogue: 0,0:04:25.93,0:04:28.11,Default,,0,0,0,,Gherabandi yaani dushman ka sheher ko
+Dialogue: 0,0:04:28.11,0:04:29.57,Default,,0,0,0,,chaaron taraf se gher kar baith
+Dialogue: 0,0:04:29.57,0:04:29.93,Default,,0,0,0,,jaana,
+Dialogue: 0,0:04:29.93,0:04:31.02,Default,,0,0,0,,khana paani rok kar,
+Dialogue: 0,0:04:31.02,0:04:32.47,Default,,0,0,0,,aur kahani mein Greek fauj Troy
+Dialogue: 0,0:04:32.47,0:04:34.11,Default,,0,0,0,,ke saath bilkul yahi karti hai.
+Dialogue: 0,0:04:34.56,0:04:36.28,Default,,0,0,0,,Blegen is tabahi ko lagbhag isa
+Dialogue: 0,0:04:36.28,0:04:37.84,Default,,0,0,0,,purv 1180 ke aas paas rakhte
+Dialogue: 0,0:04:37.84,0:04:37.99,Default,,0,0,0,,hain,
+Dialogue: 0,0:04:37.99,0:04:39.09,Default,,0,0,0,,yaani ek asli sheher,
+Dialogue: 0,0:04:39.09,0:04:40.02,Default,,0,0,0,,jo sach mein jala tha,
+Dialogue: 0,0:04:40.02,0:04:40.96,Default,,0,0,0,,aur sach mein haara tha.
+Dialogue: 0,0:04:41.41,0:04:42.97,Default,,0,0,0,,Lekin is jali hui mitti mein
+Dialogue: 0,0:04:42.97,0:04:44.36,Default,,0,0,0,,jo cheez sab sabse zyada dhoondh
+Dialogue: 0,0:04:44.36,0:04:44.88,Default,,0,0,0,,rahe the,
+Dialogue: 0,0:04:44.88,0:04:46.44,Default,,0,0,0,,uska koi nishaan nahi mila:
+Dialogue: 0,0:04:46.44,0:04:47.99,Default,,0,0,0,,lakdi ke ghode ka ek tukda
+Dialogue: 0,0:04:47.99,0:04:48.51,Default,,0,0,0,,bhi nahi.
+Dialogue: 0,0:04:48.96,0:04:50.09,Default,,0,0,0,,Aur tab bhi ek shak bacha
+Dialogue: 0,0:04:50.09,0:04:50.25,Default,,0,0,0,,tha:
+Dialogue: 0,0:04:50.25,0:04:51.70,Default,,0,0,0,,kya yeh basti itni badi thi
+Dialogue: 0,0:04:51.70,0:04:53.47,Default,,0,0,0,,ki Homer jaisi mahakavya ka Troy
+Dialogue: 0,0:04:53.47,0:04:53.95,Default,,0,0,0,,ban sake,
+Dialogue: 0,0:04:53.95,0:04:55.24,Default,,0,0,0,,ya bas ek chhota sa qila
+Dialogue: 0,0:04:55.24,0:04:55.39,Default,,0,0,0,,tha?
+Dialogue: 0,0:04:55.85,0:04:56.23,Default,,0,0,0,,Saal 1988,
+Dialogue: 0,0:04:56.23,0:04:58.72,Default,,0,0,0,,University of Tübingen ke Manfred Korfmann
+Dialogue: 0,0:04:58.72,0:05:01.02,Default,,0,0,0,,ek international team ke saath Hisarlik
+Dialogue: 0,0:05:01.02,0:05:01.78,Default,,0,0,0,,pahunchte hain,
+Dialogue: 0,0:05:01.78,0:05:03.32,Default,,0,0,0,,aur is baar zameen ke neeche
+Dialogue: 0,0:05:03.32,0:05:05.42,Default,,0,0,0,,jhaankne wali machine bhi saath aati
+Dialogue: 0,0:05:05.42,0:05:05.61,Default,,0,0,0,,hai.
+Dialogue: 0,0:05:06.06,0:05:08.50,Default,,0,0,0,,Magnetometer survey yaani aisi jaanch jo
+Dialogue: 0,0:05:08.50,0:05:10.38,Default,,0,0,0,,mitti ke magnetic nishaan padh kar
+Dialogue: 0,0:05:10.38,0:05:12.07,Default,,0,0,0,,batati hai ki neeche deewar,
+Dialogue: 0,0:05:12.07,0:05:13.19,Default,,0,0,0,,khaai ya ghar dabbe hain,
+Dialogue: 0,0:05:13.19,0:05:14.32,Default,,0,0,0,,woh bhi bina khode.
+Dialogue: 0,0:05:14.77,0:05:16.51,Default,,0,0,0,,Aur qile ke bahar ek poora
+Dialogue: 0,0:05:16.51,0:05:18.06,Default,,0,0,0,,nichla sheher nikalta hai,
+Dialogue: 0,0:05:18.06,0:05:19.02,Default,,0,0,0,,Bronze Age ka,
+Dialogue: 0,0:05:19.02,0:05:20.57,Default,,0,0,0,,yaani woh daur jab auzaar aur
+Dialogue: 0,0:05:20.57,0:05:22.12,Default,,0,0,0,,hathiyar kaanse se bante the,
+Dialogue: 0,0:05:22.12,0:05:23.09,Default,,0,0,0,,door tak faila hua.
+Dialogue: 0,0:05:23.54,0:05:25.47,Default,,0,0,0,,Is nichle sheher ke chaaron taraf
+Dialogue: 0,0:05:25.47,0:05:27.02,Default,,0,0,0,,chattan kaat kar banayi gayi ek
+Dialogue: 0,0:05:27.02,0:05:27.79,Default,,0,0,0,,gehri khaai thi,
+Dialogue: 0,0:05:27.79,0:05:28.75,Default,,0,0,0,,hifaazat ke liye,
+Dialogue: 0,0:05:28.75,0:05:30.30,Default,,0,0,0,,aur sheher us khaai tak faila
+Dialogue: 0,0:05:30.30,0:05:30.69,Default,,0,0,0,,hua tha.
+Dialogue: 0,0:05:31.14,0:05:32.91,Default,,0,0,0,,Matlab Troy pehle ke andaaze se
+Dialogue: 0,0:05:32.91,0:05:34.32,Default,,0,0,0,,kahin zyada bada nikla,
+Dialogue: 0,0:05:34.32,0:05:36.45,Default,,0,0,0,,itna bada ki Homer jaisi kahani
+Dialogue: 0,0:05:36.45,0:05:37.33,Default,,0,0,0,,ki neenv ban sake.
+Dialogue: 0,0:05:37.33,0:05:39.45,Default,,0,0,0,,Lekin asli gawahi abhi baaki thi.
+Dialogue: 0,0:05:39.90,0:05:41.58,Default,,0,0,0,,Korfmann ki team usi jale hue
+Dialogue: 0,0:05:41.58,0:05:41.77,Default,,0,0,0,,daur,
+Dialogue: 0,0:05:41.77,0:05:42.14,Default,,0,0,0,,Troy VIIa,
+Dialogue: 0,0:05:42.14,0:05:43.63,Default,,0,0,0,,ki parat mein utarti hai,
+Dialogue: 0,0:05:43.63,0:05:45.13,Default,,0,0,0,,aur wahan woh milta hai jo
+Dialogue: 0,0:05:45.13,0:05:46.62,Default,,0,0,0,,kisi bhi haare hue yuddh ki
+Dialogue: 0,0:05:46.62,0:05:47.74,Default,,0,0,0,,gawahi deta hai.
+Dialogue: 0,0:05:48.19,0:05:49.04,Default,,0,0,0,,Aag ke nishaan,
+Dialogue: 0,0:05:49.04,0:05:50.75,Default,,0,0,0,,maare gaye logon ke kankaal,
+Dialogue: 0,0:05:50.75,0:05:52.68,Default,,0,0,0,,aur gulel ke pattharon ke dher,
+Dialogue: 0,0:05:52.68,0:05:54.60,Default,,0,0,0,,jo kabhi chalaye hi nahi gaye;
+Dialogue: 0,0:05:54.60,0:05:55.25,Default,,0,0,0,,ek sheher,
+Dialogue: 0,0:05:55.25,0:05:56.31,Default,,0,0,0,,jo shayad yuddh haar gaya.
+Dialogue: 0,0:05:56.76,0:05:57.43,Default,,0,0,0,,Yuddh mila,
+Dialogue: 0,0:05:57.43,0:05:58.09,Default,,0,0,0,,aag mili,
+Dialogue: 0,0:05:58.09,0:05:58.75,Default,,0,0,0,,haar mili.
+Dialogue: 0,0:05:58.75,0:06:00.97,Default,,0,0,0,,Par ab sabse chubhne wala sawaal:
+Dialogue: 0,0:06:00.97,0:06:02.29,Default,,0,0,0,,jab itna kuch mila,
+Dialogue: 0,0:06:02.29,0:06:04.28,Default,,0,0,0,,toh woh lakdi ka ghoda kahan
+Dialogue: 0,0:06:04.28,0:06:04.50,Default,,0,0,0,,gaya?
+Dialogue: 0,0:06:04.95,0:06:06.26,Default,,0,0,0,,Pehla jawab seedha hai:
+Dialogue: 0,0:06:06.26,0:06:07.57,Default,,0,0,0,,lakdi organic cheez hai,
+Dialogue: 0,0:06:07.57,0:06:08.87,Default,,0,0,0,,yaani paudhon se bani,
+Dialogue: 0,0:06:08.87,0:06:10.55,Default,,0,0,0,,aur aisi cheezein mitti mein 3,000
+Dialogue: 0,0:06:10.55,0:06:12.05,Default,,0,0,0,,saal tak mushkil se hi bachti
+Dialogue: 0,0:06:12.05,0:06:12.23,Default,,0,0,0,,hain.
+Dialogue: 0,0:06:12.68,0:06:14.20,Default,,0,0,0,,Isliye agar Troy ke andar sach
+Dialogue: 0,0:06:14.20,0:06:15.71,Default,,0,0,0,,mein koi lakdi ka ghoda khada
+Dialogue: 0,0:06:15.71,0:06:16.21,Default,,0,0,0,,bhi hua tha,
+Dialogue: 0,0:06:16.21,0:06:17.56,Default,,0,0,0,,toh uska aaj tak bach paana
+Dialogue: 0,0:06:17.56,0:06:18.57,Default,,0,0,0,,lagbhag namumkin hai.
+Dialogue: 0,0:06:19.02,0:06:20.52,Default,,0,0,0,,Lekin yahan ulti baat bhi sach
+Dialogue: 0,0:06:20.52,0:06:20.69,Default,,0,0,0,,hai:
+Dialogue: 0,0:06:20.69,0:06:22.36,Default,,0,0,0,,ghoda na milna yeh saabit nahi
+Dialogue: 0,0:06:22.36,0:06:23.19,Default,,0,0,0,,karta ki woh tha,
+Dialogue: 0,0:06:23.19,0:06:24.69,Default,,0,0,0,,aur yeh bhi saabit nahi karta
+Dialogue: 0,0:06:24.69,0:06:25.52,Default,,0,0,0,,ki woh nahi tha.
+Dialogue: 0,0:06:25.97,0:06:27.30,Default,,0,0,0,,Aur mazedaar baat yeh hai ki
+Dialogue: 0,0:06:27.30,0:06:28.79,Default,,0,0,0,,is ghode par sabse pehle shak
+Dialogue: 0,0:06:28.79,0:06:30.44,Default,,0,0,0,,karne wala koi aaj ka professor
+Dialogue: 0,0:06:30.44,0:06:30.93,Default,,0,0,0,,nahi tha,
+Dialogue: 0,0:06:30.93,0:06:32.59,Default,,0,0,0,,balki ek purana Greek yatri tha.
+Dialogue: 0,0:06:33.04,0:06:34.35,Default,,0,0,0,,Uska naam tha Pausanias,
+Dialogue: 0,0:06:34.35,0:06:36.03,Default,,0,0,0,,2nd century CE ka Greek yatri
+Dialogue: 0,0:06:36.03,0:06:36.97,Default,,0,0,0,,aur bhoogol-lekhak,
+Dialogue: 0,0:06:36.97,0:06:38.65,Default,,0,0,0,,jo Greece mein jagah jagah ghoom
+Dialogue: 0,0:06:38.65,0:06:40.71,Default,,0,0,0,,kar apni kitaab Description of Greece
+Dialogue: 0,0:06:40.71,0:06:41.46,Default,,0,0,0,,likh raha tha.
+Dialogue: 0,0:06:41.91,0:06:42.97,Default,,0,0,0,,Pausanias likhta hai:
+Dialogue: 0,0:06:42.97,0:06:44.39,Default,,0,0,0,,'Epeius ka kaam asal mein Troy
+Dialogue: 0,0:06:44.39,0:06:45.98,Default,,0,0,0,,ki deewar mein darar daalne ki
+Dialogue: 0,0:06:45.98,0:06:46.69,Default,,0,0,0,,ek mashin thi,
+Dialogue: 0,0:06:46.69,0:06:48.11,Default,,0,0,0,,yeh har woh insaan jaanta hai
+Dialogue: 0,0:06:48.11,0:06:49.70,Default,,0,0,0,,jo Phrygians ko bilkul moorkh nahi
+Dialogue: 0,0:06:49.70,0:06:50.23,Default,,0,0,0,,samajhta.'
+Dialogue: 0,0:06:50.68,0:06:52.28,Default,,0,0,0,,Phrygians yaani yahan Troy ke log;
+Dialogue: 0,0:06:52.28,0:06:54.06,Default,,0,0,0,,aur Pausanias ke hisaab se lakdi
+Dialogue: 0,0:06:54.06,0:06:55.84,Default,,0,0,0,,ke ghode wali baat bharose laayak
+Dialogue: 0,0:06:55.84,0:06:56.55,Default,,0,0,0,,hi nahi thi,
+Dialogue: 0,0:06:56.55,0:06:58.51,Default,,0,0,0,,chahe kahani mein ghode ki shakal
+Dialogue: 0,0:06:58.51,0:06:59.40,Default,,0,0,0,,chalti rahi ho.
+Dialogue: 0,0:06:59.85,0:07:01.19,Default,,0,0,0,,Kuch historians aaj bhi yeh soch
+Dialogue: 0,0:07:01.19,0:07:02.70,Default,,0,0,0,,aage badhaate hain ki shayad yeh
+Dialogue: 0,0:07:02.70,0:07:03.54,Default,,0,0,0,,battering ram tha,
+Dialogue: 0,0:07:03.54,0:07:05.39,Default,,0,0,0,,yaani deewar todne ka bhaari lakdi
+Dialogue: 0,0:07:05.39,0:07:05.89,Default,,0,0,0,,ka yantra,
+Dialogue: 0,0:07:05.89,0:07:07.40,Default,,0,0,0,,Assyria ki shaili mein khaal se
+Dialogue: 0,0:07:07.40,0:07:07.90,Default,,0,0,0,,dhaka hua.
+Dialogue: 0,0:07:08.35,0:07:09.72,Default,,0,0,0,,Is soch mein ghoda koi moorti
+Dialogue: 0,0:07:09.72,0:07:10.40,Default,,0,0,0,,nahi rehta,
+Dialogue: 0,0:07:10.40,0:07:12.28,Default,,0,0,0,,balki deewar tak pahunchne wala ek
+Dialogue: 0,0:07:12.28,0:07:13.81,Default,,0,0,0,,bhaari yuddh-yantra ban jaata hai,
+Dialogue: 0,0:07:13.81,0:07:15.18,Default,,0,0,0,,jo dhool mein ek bade janwar
+Dialogue: 0,0:07:15.18,0:07:16.20,Default,,0,0,0,,jaisa dikhta hoga.
+Dialogue: 0,0:07:16.65,0:07:18.60,Default,,0,0,0,,Lekin doosre vidwan kehte hain ki
+Dialogue: 0,0:07:18.60,0:07:19.97,Default,,0,0,0,,yeh bhi sirf andaaza hai,
+Dialogue: 0,0:07:19.97,0:07:21.72,Default,,0,0,0,,aur Troy ki kahani mein ghode
+Dialogue: 0,0:07:21.72,0:07:23.28,Default,,0,0,0,,ka matlab kuch aur gehra ho
+Dialogue: 0,0:07:23.28,0:07:23.86,Default,,0,0,0,,sakta hai,
+Dialogue: 0,0:07:23.86,0:07:25.42,Default,,0,0,0,,zameen ke andar se aaya hua.
+Dialogue: 0,0:07:25.87,0:07:27.66,Default,,0,0,0,,Hisarlik ki ek purani parat,
+Dialogue: 0,0:07:27.66,0:07:28.02,Default,,0,0,0,,Troy VI,
+Dialogue: 0,0:07:28.02,0:07:29.98,Default,,0,0,0,,lagbhag isa purv 1250 ke aas
+Dialogue: 0,0:07:29.98,0:07:31.41,Default,,0,0,0,,paas ek tez bhukamp mein buri
+Dialogue: 0,0:07:31.41,0:07:32.30,Default,,0,0,0,,tarah tooti thi,
+Dialogue: 0,0:07:32.30,0:07:33.55,Default,,0,0,0,,deewarein khisak gayi thin.
+Dialogue: 0,0:07:34.00,0:07:35.51,Default,,0,0,0,,Aur Greek kathaon mein ghoda Poseidon
+Dialogue: 0,0:07:35.51,0:07:36.56,Default,,0,0,0,,ka pavitra janwar hai,
+Dialogue: 0,0:07:36.56,0:07:38.52,Default,,0,0,0,,wahi devta jinhe dharti hilane wala
+Dialogue: 0,0:07:38.52,0:07:39.28,Default,,0,0,0,,kaha jaata hai.
+Dialogue: 0,0:07:39.73,0:07:41.05,Default,,0,0,0,,Carl Blegen ka tark tha ki
+Dialogue: 0,0:07:41.05,0:07:42.37,Default,,0,0,0,,Troy VI bhukamp mein gira,
+Dialogue: 0,0:07:42.37,0:07:43.88,Default,,0,0,0,,aur kuch vidwan maante hain ki
+Dialogue: 0,0:07:43.88,0:07:45.77,Default,,0,0,0,,ghoda shayad Poseidon ka prateek ho,
+Dialogue: 0,0:07:45.77,0:07:48.22,Default,,0,0,0,,wahi dharti hilane wala devta jisne
+Dialogue: 0,0:07:48.22,0:07:49.54,Default,,0,0,0,,Troy ki deewarein giraayi.
+Dialogue: 0,0:07:49.99,0:07:51.89,Default,,0,0,0,,Matlab ek soch kehti hai ghoda
+Dialogue: 0,0:07:51.89,0:07:52.31,Default,,0,0,0,,chaal thi,
+Dialogue: 0,0:07:52.31,0:07:54.43,Default,,0,0,0,,doosri kehti hai ghoda ek bhukamp
+Dialogue: 0,0:07:54.43,0:07:55.06,Default,,0,0,0,,ki yaad thi.
+Dialogue: 0,0:07:55.06,0:07:57.17,Default,,0,0,0,,Aur phir aata hai sabse anokha
+Dialogue: 0,0:07:57.17,0:07:57.59,Default,,0,0,0,,jawab,
+Dialogue: 0,0:07:57.59,0:07:59.07,Default,,0,0,0,,samundar ki taraf se.
+Dialogue: 0,0:07:59.52,0:07:59.91,Default,,0,0,0,,Saal 2017,
+Dialogue: 0,0:07:59.91,0:08:02.66,Default,,0,0,0,,samundari archaeologist Francesco Tiboni,
+Dialogue: 0,0:08:02.66,0:08:05.20,Default,,0,0,0,,yaani jahazon ke puraane avshesh padhne
+Dialogue: 0,0:08:05.20,0:08:05.99,Default,,0,0,0,,wale vidwan,
+Dialogue: 0,0:08:05.99,0:08:07.16,Default,,0,0,0,,ek study chhapte hain,
+Dialogue: 0,0:08:07.16,0:08:08.73,Default,,0,0,0,,aur kehte hain ki saara raaz
+Dialogue: 0,0:08:08.73,0:08:09.51,Default,,0,0,0,,ek shabd mein hai:
+Dialogue: 0,0:08:09.51,0:08:09.91,Default,,0,0,0,,'hippos'.
+Dialogue: 0,0:08:10.36,0:08:11.91,Default,,0,0,0,,Greek mein hippos ka matlab ghoda
+Dialogue: 0,0:08:11.91,0:08:12.43,Default,,0,0,0,,hota hai,
+Dialogue: 0,0:08:12.43,0:08:14.32,Default,,0,0,0,,lekin Tiboni ke mutabiq yeh ek
+Dialogue: 0,0:08:14.32,0:08:15.87,Default,,0,0,0,,Phoenician jahaz ka naam bhi tha,
+Dialogue: 0,0:08:15.87,0:08:17.60,Default,,0,0,0,,jiske aage ghode ka sir laga
+Dialogue: 0,0:08:17.60,0:08:18.11,Default,,0,0,0,,hota tha.
+Dialogue: 0,0:08:18.56,0:08:20.55,Default,,0,0,0,,Unke hisaab se aisa jahaz nazrana
+Dialogue: 0,0:08:20.55,0:08:21.70,Default,,0,0,0,,dene ke kaam aata tha,
+Dialogue: 0,0:08:21.70,0:08:22.53,Default,,0,0,0,,aur baad ke kavi,
+Dialogue: 0,0:08:22.53,0:08:24.34,Default,,0,0,0,,jo jahazon ki bhasha nahi jaante
+Dialogue: 0,0:08:24.34,0:08:24.51,Default,,0,0,0,,the,
+Dialogue: 0,0:08:24.51,0:08:26.00,Default,,0,0,0,,'hippos' padh kar lakdi ka ghoda
+Dialogue: 0,0:08:26.00,0:08:26.65,Default,,0,0,0,,samajh baithe.
+Dialogue: 0,0:08:27.11,0:08:28.60,Default,,0,0,0,,Lekin yeh ek study ka daawa
+Dialogue: 0,0:08:28.60,0:08:28.77,Default,,0,0,0,,hai,
+Dialogue: 0,0:08:28.77,0:08:30.10,Default,,0,0,0,,sabka maana hua sach nahi;
+Dialogue: 0,0:08:30.10,0:08:31.60,Default,,0,0,0,,har vidwan isse sehmat nahi,
+Dialogue: 0,0:08:31.60,0:08:32.76,Default,,0,0,0,,aur Troy ki mitti ne ab
+Dialogue: 0,0:08:32.76,0:08:34.09,Default,,0,0,0,,tak kisi bhi soch ko pakka
+Dialogue: 0,0:08:34.09,0:08:34.59,Default,,0,0,0,,nahi kiya.
+Dialogue: 0,0:08:35.04,0:08:36.63,Default,,0,0,0,,Toh ek taraf archaeology hai:
+Dialogue: 0,0:08:36.63,0:08:38.38,Default,,0,0,0,,Hisarlik ki mitti kehti hai ki
+Dialogue: 0,0:08:38.38,0:08:39.09,Default,,0,0,0,,Troy sach mein tha,
+Dialogue: 0,0:08:39.09,0:08:40.50,Default,,0,0,0,,ummeed se kahin bada tha,
+Dialogue: 0,0:08:40.50,0:08:41.55,Default,,0,0,0,,aur ek daur mein aag aur
+Dialogue: 0,0:08:41.55,0:08:42.78,Default,,0,0,0,,gherabandi mein haara.
+Dialogue: 0,0:08:43.23,0:08:44.64,Default,,0,0,0,,Doosri taraf katha hai:
+Dialogue: 0,0:08:44.64,0:08:45.85,Default,,0,0,0,,ek lakdi ka ghoda,
+Dialogue: 0,0:08:45.85,0:08:47.46,Default,,0,0,0,,uske andar chhupe yoddha,
+Dialogue: 0,0:08:47.46,0:08:48.87,Default,,0,0,0,,aur ek raat mein gira hua
+Dialogue: 0,0:08:48.87,0:08:49.28,Default,,0,0,0,,sheher.
+Dialogue: 0,0:08:49.28,0:08:50.69,Default,,0,0,0,,Mitti ne sheher de diya,
+Dialogue: 0,0:08:50.69,0:08:52.50,Default,,0,0,0,,par ghoda sirf geeton mein mila.
+Dialogue: 0,0:08:52.95,0:08:55.50,Default,,0,0,0,,Kyunki yeh kahaniyan pehle likhi nahi,
+Dialogue: 0,0:08:55.50,0:08:56.35,Default,,0,0,0,,gaayi jaati thin,
+Dialogue: 0,0:08:56.35,0:08:57.20,Default,,0,0,0,,munh se munh tak,
+Dialogue: 0,0:08:57.20,0:08:59.53,Default,,0,0,0,,aur gaane mein kahani badalti hai.
+Dialogue: 0,0:08:59.53,0:09:01.23,Default,,0,0,0,,Isliye sach aur katha ke beech
+Dialogue: 0,0:09:01.23,0:09:02.93,Default,,0,0,0,,ki lakeer aaj bhi dhundhli hai.
+Dialogue: 0,0:09:03.38,0:09:05.09,Default,,0,0,0,,Aaj Turkey mein Hisarlik ki pahadi
+Dialogue: 0,0:09:05.09,0:09:06.48,Default,,0,0,0,,par Troy ke khandahar khade hain,
+Dialogue: 0,0:09:06.48,0:09:08.18,Default,,0,0,0,,UNESCO ki World Heritage list mein,
+Dialogue: 0,0:09:08.18,0:09:09.57,Default,,0,0,0,,aur Mykonos ke museum mein woh
+Dialogue: 0,0:09:09.57,0:09:10.35,Default,,0,0,0,,matka rakha hai,
+Dialogue: 0,0:09:10.35,0:09:11.90,Default,,0,0,0,,jis par ghode ki sabse purani
+Dialogue: 0,0:09:11.90,0:09:12.98,Default,,0,0,0,,tasveeron mein se ek hai.
+Dialogue: 0,0:09:13.43,0:09:14.94,Default,,0,0,0,,Toh laut chalte hain Troy ki
+Dialogue: 0,0:09:14.94,0:09:15.80,Default,,0,0,0,,usi raat par,
+Dialogue: 0,0:09:15.80,0:09:17.75,Default,,0,0,0,,jab Helen us ghode ke chaaron
+Dialogue: 0,0:09:17.75,0:09:19.04,Default,,0,0,0,,taraf ghoom rahi thi,
+Dialogue: 0,0:09:19.04,0:09:20.77,Default,,0,0,0,,aur andar ke yoddha chup the.
+Dialogue: 0,0:09:21.22,0:09:22.63,Default,,0,0,0,,Woh ghoda lakdi ka tha,
+Dialogue: 0,0:09:22.63,0:09:23.43,Default,,0,0,0,,ek jahaz tha,
+Dialogue: 0,0:09:23.43,0:09:25.03,Default,,0,0,0,,deewar todne ki mashin tha,
+Dialogue: 0,0:09:25.03,0:09:26.43,Default,,0,0,0,,ya Poseidon ka bhukamp?
+Dialogue: 0,0:09:26.43,0:09:27.64,Default,,0,0,0,,Aapko kya lagta hai,
+Dialogue: 0,0:09:27.64,0:09:29.24,Default,,0,0,0,,Troy ke andar asal mein kya
+Dialogue: 0,0:09:29.24,0:09:29.64,Default,,0,0,0,,gaya tha?
