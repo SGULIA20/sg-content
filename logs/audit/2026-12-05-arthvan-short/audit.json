@@ -1,0 +1,21 @@
+{
+ "score": 9,
+ "verdict": "publish",
+ "faults": [
+  {
+   "at": 1,
+   "kind": "captions",
+   "what": "Caption displays 'Einstein maths mein kabhi fail nahi' omitting the spoken word 'hue'",
+   "fix": "Update caption to include 'hue' to match narration"
+  },
+  {
+   "at": 64,
+   "kind": "quality",
+   "what": "Professor's hand holding the quill pen exhibits minor AI artifacting and rigid finger articulation",
+   "fix": "Regenerate the clip or slightly crop to soften the unnatural quill grip"
+  }
+ ],
+ "strongest": "Compelling visual storytelling with seamless period-accurate aesthetic transitions that perfectly synchronize with the script's debunking narrative.",
+ "weakest": "The minor caption truncation on the very first hook sentence at 0:01 where 'hue' is omitted from the on-screen text.",
+ "lines_heard": 13
+}
