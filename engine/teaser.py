@@ -213,7 +213,7 @@ def suspense_trailer(piece, panels: list, out_dir: Path, ask=None, say=None, ren
         inputs += ["-i", str(pic)]                                       # one still: zoompan turns it into exactly `frames` frames
         z = f"min(1.05+{0.18 / frames:.6f}*on,1.23)" if i % 2 == 0 else f"max(1.23-{0.18 / frames:.6f}*on,1.05)"
         chain += (f"[{i}:v]scale={w * 2}:{CLIP_H * 2}:force_original_aspect_ratio=increase,crop={w * 2}:{CLIP_H * 2},"
-                  f"zoompan=z='{z}':d={frames}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={w}x{CLIP_H}:fps=30[c{i}];")
+                  f"zoompan=z='{z}':d={frames}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={w}x{CLIP_H}:fps=30,setsar=1[c{i}];")   # 4 Dec 2026: Voyager's trailer failed, pictures of two sizes gave concat two pixel shapes
     n = len(chosen)
     chain += "".join(f"[c{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=0,split[fa][fb];"
     chain += (f"[fa]scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},boxblur=24:4,eq=brightness=-0.25[bg];"
