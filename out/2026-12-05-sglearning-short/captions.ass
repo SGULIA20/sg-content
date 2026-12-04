@@ -1,0 +1,83 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,422,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.32,Default,,0,0,0,,Socho,
+Dialogue: 0,0:00:00.32,0:00:01.75,Default,,0,0,0,,aapke haath mein ek statement hai,
+Dialogue: 0,0:00:01.75,0:00:03.35,Default,,0,0,0,,jisme aapka paisa har baar badha
+Dialogue: 0,0:00:03.35,0:00:03.98,Default,,0,0,0,,hua dikhta hai.
+Dialogue: 0,0:00:03.98,0:00:05.58,Default,,0,0,0,,Agar woh number hi jhootha nikle
+Dialogue: 0,0:00:05.58,0:00:05.74,Default,,0,0,0,,toh?
+Dialogue: 0,0:00:06.19,0:00:07.58,Default,,0,0,0,,Bernie Madoff ke clients ke saath
+Dialogue: 0,0:00:07.58,0:00:08.11,Default,,0,0,0,,yahi hua.
+Dialogue: 0,0:00:08.11,0:00:09.68,Default,,0,0,0,,Unke saare statements jodo,
+Dialogue: 0,0:00:09.68,0:00:11.42,Default,,0,0,0,,toh kaagaz par lagbhag 64 arab
+Dialogue: 0,0:00:11.42,0:00:12.99,Default,,0,0,0,,dollar ki daulat dikh rahi thi.
+Dialogue: 0,0:00:13.44,0:00:15.49,Default,,0,0,0,,Lekin yeh daulat asal mein thi
+Dialogue: 0,0:00:15.49,0:00:15.95,Default,,0,0,0,,kahan?
+Dialogue: 0,0:00:15.95,0:00:18.23,Default,,0,0,0,,Madoff ka dhandha ek Ponzi scheme
+Dialogue: 0,0:00:18.23,0:00:18.46,Default,,0,0,0,,tha,
+Dialogue: 0,0:00:18.46,0:00:20.96,Default,,0,0,0,,yaani naye logon ka paisa purane
+Dialogue: 0,0:00:20.96,0:00:23.25,Default,,0,0,0,,logon ko munafa bana kar diya
+Dialogue: 0,0:00:23.25,0:00:23.70,Default,,0,0,0,,jaata.
+Dialogue: 0,0:00:24.15,0:00:26.44,Default,,0,0,0,,Ise ek ched wali balti samjho.
+Dialogue: 0,0:00:26.44,0:00:28.72,Default,,0,0,0,,Upar se naya paani aata raha,
+Dialogue: 0,0:00:28.72,0:00:31.01,Default,,0,0,0,,isliye balti bhari dikhti rahi,
+Dialogue: 0,0:00:31.01,0:00:33.53,Default,,0,0,0,,jabki neeche se paani lagataar beh
+Dialogue: 0,0:00:33.53,0:00:34.21,Default,,0,0,0,,raha tha.
+Dialogue: 0,0:00:34.66,0:00:36.71,Default,,0,0,0,,Toh statement mein jo munafa chhapa
+Dialogue: 0,0:00:36.71,0:00:36.89,Default,,0,0,0,,tha,
+Dialogue: 0,0:00:36.89,0:00:38.94,Default,,0,0,0,,uska bada hissa kabhi kamaya hi
+Dialogue: 0,0:00:38.94,0:00:39.50,Default,,0,0,0,,nahi gaya.
+Dialogue: 0,0:00:39.50,0:00:40.99,Default,,0,0,0,,Woh bas kaagaz par likha hua
+Dialogue: 0,0:00:40.99,0:00:41.73,Default,,0,0,0,,ek number tha.
+Dialogue: 0,0:00:42.18,0:00:43.42,Default,,0,0,0,,Phir jab sab khula,
+Dialogue: 0,0:00:43.42,0:00:45.41,Default,,0,0,0,,toh court ne logon ke nuksaan
+Dialogue: 0,0:00:45.41,0:00:46.89,Default,,0,0,0,,ke jo daave maane,
+Dialogue: 0,0:00:46.89,0:00:49.12,Default,,0,0,0,,woh the lagbhag 20.3 arab dollar.
+Dialogue: 0,0:00:49.58,0:00:51.95,Default,,0,0,0,,Matlab kaagaz ki daulat ka bada
+Dialogue: 0,0:00:51.95,0:00:53.13,Default,,0,0,0,,hissa hawa tha.
+Dialogue: 0,0:00:53.13,0:00:55.74,Default,,0,0,0,,Lekin bacha hua nuksaan asli logon
+Dialogue: 0,0:00:55.74,0:00:57.16,Default,,0,0,0,,ki asli bachat thi,
+Dialogue: 0,0:00:57.16,0:00:58.82,Default,,0,0,0,,jo poori tarah doob gayi.
+Dialogue: 0,0:00:59.27,0:01:00.38,Default,,0,0,0,,Ab sawaal yeh hai,
+Dialogue: 0,0:01:00.38,0:01:02.38,Default,,0,0,0,,itne saal kisi ne pakda kyun
+Dialogue: 0,0:01:02.38,0:01:02.82,Default,,0,0,0,,nahi?
+Dialogue: 0,0:01:02.82,0:01:05.04,Default,,0,0,0,,Madoff ka hisaab check karne wali
+Dialogue: 0,0:01:05.04,0:01:06.81,Default,,0,0,0,,accounting firm mein sirf 3 log
+Dialogue: 0,0:01:06.81,0:01:07.70,Default,,0,0,0,,kaam karte the.
+Dialogue: 0,0:01:08.15,0:01:09.78,Default,,0,0,0,,Unmein ek secretary thi,
+Dialogue: 0,0:01:09.78,0:01:11.40,Default,,0,0,0,,ek 80 saal ke partner door
+Dialogue: 0,0:01:11.40,0:01:12.82,Default,,0,0,0,,Florida mein rehte the,
+Dialogue: 0,0:01:12.82,0:01:14.65,Default,,0,0,0,,aur asli kaam karne wala bas
+Dialogue: 0,0:01:14.65,0:01:15.66,Default,,0,0,0,,ek accountant tha.
+Dialogue: 0,0:01:16.11,0:01:17.79,Default,,0,0,0,,Aur sarkaari nigraani ka kya?
+Dialogue: 0,0:01:17.79,0:01:20.21,Default,,0,0,0,,America ke regulator ne khud maana
+Dialogue: 0,0:01:20.21,0:01:22.44,Default,,0,0,0,,ki 86 percent investment advisers ko
+Dialogue: 0,0:01:22.44,0:01:23.93,Default,,0,0,0,,ek poore saal kisi ne check
+Dialogue: 0,0:01:23.93,0:01:24.67,Default,,0,0,0,,hi nahi kiya.
+Dialogue: 0,0:01:25.12,0:01:26.51,Default,,0,0,0,,Toh khatra yahan chhupa hai,
+Dialogue: 0,0:01:26.51,0:01:28.61,Default,,0,0,0,,jab munafa hamesha badhta hi dikhe
+Dialogue: 0,0:01:28.61,0:01:30.35,Default,,0,0,0,,aur koi bahar wala uska hisaab
+Dialogue: 0,0:01:30.35,0:01:30.88,Default,,0,0,0,,na jaanche.
+Dialogue: 0,0:01:30.88,0:01:32.62,Default,,0,0,0,,Yeh investment advice nahi hai.
+Dialogue: 0,0:01:33.07,0:01:35.49,Default,,0,0,0,,Isliye apna paisa jahan bhi rakho,
+Dialogue: 0,0:01:35.49,0:01:37.47,Default,,0,0,0,,poochiye ki hisaab kaun check karta
+Dialogue: 0,0:01:37.47,0:01:37.69,Default,,0,0,0,,hai,
+Dialogue: 0,0:01:37.69,0:01:39.23,Default,,0,0,0,,aur woh firm sach mein kitni
+Dialogue: 0,0:01:39.23,0:01:39.89,Default,,0,0,0,,badi hai.
+Dialogue: 0,0:01:40.34,0:01:42.22,Default,,0,0,0,,Madoff ka jaal kisi jaadu ne
+Dialogue: 0,0:01:42.22,0:01:42.64,Default,,0,0,0,,nahi,
+Dialogue: 0,0:01:42.64,0:01:44.94,Default,,0,0,0,,jhoothe statement aur adhoori jaanch ne
+Dialogue: 0,0:01:44.94,0:01:45.35,Default,,0,0,0,,chalaya.
+Dialogue: 0,0:01:45.35,0:01:47.44,Default,,0,0,0,,Aapke mohalle mein kabhi koi har
+Dialogue: 0,0:01:47.44,0:01:49.94,Default,,0,0,0,,mahine munafa wali scheme aayi hai?

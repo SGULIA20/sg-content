@@ -74,16 +74,44 @@
  ],
  "id": "2026-12-05-sglearning-short",
  "ids": {
+  "audit": {
+   "faults": 2,
+   "score": 9,
+   "verdict": "publish"
+  },
   "budget": {
    "day": "2026-12-03",
    "drafts": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.088782,
+   "inr": 24.0,
+   "usd": 0.147714,
    "voice": 13
   },
-  "drafts": 1
+  "drafts": 1,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Inspired"
+  },
+  "scene_clips": [
+   0,
+   2,
+   3,
+   6,
+   7,
+   8
+  ],
+  "sound": "track",
+  "watch": {
+   "best_change": "Replace the blank envelope opener with a striking statement showing a huge, ever-rising balance, so the first second visually asks 'is this number real?'",
+   "issues": 4,
+   "opening": 5,
+   "verdict": "fix"
+  },
+  "watch_redo": [],
+  "yt_id": "AeUQKVY9G_M"
  },
  "kind": "short",
  "publish_day": "2026-12-05",
@@ -293,8 +321,22 @@
   },
   "title": "Madoff ke *statement* mein kitna sach? 🧾"
  },
- "status": "voiced",
- "timings": [],
+ "status": "uploaded",
+ "timings": [
+  0.0,
+  6.187,
+  13.442,
+  24.151,
+  34.662,
+  42.181,
+  49.575,
+  59.267,
+  68.152,
+  76.114,
+  85.119,
+  93.07,
+  100.345
+ ],
  "topic": {
   "from_long": "2026-12-04-sglearning-long",
   "hook": "Ek aadmi ne dashakon tak sabko kaise bewakoof banaya?",
@@ -397,10 +439,11 @@
     "vo": "Phir bhi 20.3 arab dollar chhota nuksaan nahi. Har dollar ke peeche ek asli bachat thi. Bernie Madoff ka sabak seedha hai. Statement ka number, tijori ka paisa nahi hota."
    }
   ],
+  "look": "claymation",
   "target_minutes": null,
   "title": "Bernie Madoff ka 64 arab dollar ka jaal kaise chala?",
   "voice": "voice_1kn3blc2u13l"
  },
- "updated": "2026-12-03T09:07:49+00:00",
+ "updated": "2026-12-04T07:26:02+00:00",
  "writer": "claude"
 }
