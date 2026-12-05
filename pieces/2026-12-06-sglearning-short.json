@@ -74,13 +74,18 @@
  ],
  "id": "2026-12-06-sglearning-short",
  "ids": {
+  "audit": {
+   "faults": 2,
+   "score": 9,
+   "verdict": "publish"
+  },
   "budget": {
    "day": "2026-12-04",
    "drafts": 1,
    "research": 1
   },
   "cost": {
-   "inr": 27.0,
+   "inr": 33.0,
    "usd": 0.204038,
    "voice": 14
   },
@@ -110,7 +115,8 @@
   "watch_redo": [
    9,
    11
-  ]
+  ],
+  "yt_id": "XMhTjrTJidE"
  },
  "kind": "short",
  "publish_day": "2026-12-06",
@@ -342,7 +348,7 @@
   },
   "title": "No-Cost EMI mein *byaaj* kahan chhupa hai? 🤔"
  },
- "status": "voiced",
+ "status": "uploaded",
  "timings": [
   0.0,
   8.034,
@@ -366,6 +372,7 @@
    "Dukaan kehti hai byaaj zero, par bill mein GST on interest kyun aata hai?"
   ],
   "id": "wk-2026-12-06-sglearning-short",
+  "look": "claymation",
   "summary": "Explains how a 'no-cost' EMI can still carry a processing fee, GST on the interest portion, and a lost cash discount. Check RBI's guidance on zero-interest EMI and a real bank's EMI terms.",
   "target_minutes": null,
   "title": "No-Cost EMI mein cost sach mein zero hai?",
@@ -379,6 +386,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-05T07:25:05+00:00",
+ "updated": "2026-12-05T13:58:43+00:00",
  "writer": "claude"
 }
