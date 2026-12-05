@@ -1,0 +1,1240 @@
+{
+ "channel": "sglearning",
+ "facts": [
+  {
+   "label": "reported",
+   "number": null,
+   "quote": "India's Gukesh Dommaraju is defending his world chess championship against fast-rising Uzbek grandmaster Javokhir Sindarov in the youngest world title match in chess history.",
+   "source_date": "2026-12-04",
+   "source_name": "The Guardian",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIOVOdDxraG7C1qfEOISaF8DuBFQQ6x9o_oOeLs1ZJfC_c_C5RxkE2_yaB38t_Rj-fV4Dx7BKRZgD4-_beLwZbvu8S8htk4lipEdlMIzkAyjNBVQRmHCtzFrxBo269Vgz9VF__4ZWuD7iDFaD20dy58Uj-CgWsT3SGRscQ9iQR-j3KGoMpCNuvsyP4IEyM1p1b8Eg9qCLyDcuvpNKU",
+   "text": "India's reigning champion D Gukesh is defending his world title against Uzbek grandmaster Javokhir Sindarov in Geneva in the youngest title match in chess history.",
+   "unit": null
+  },
+  {
+   "label": "official",
+   "number": 14.0,
+   "quote": "The match will consist of 14 classical games.",
+   "source_date": "2024-09-02",
+   "source_name": "International Chess Federation",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBXWyYnVYpiLpHesTq6wRJUVh3XFxcJanVTpank4StQOwdaJUUdSp7xwQDgBB2onq1X2CI5L3S5Td-ZFywVoefjPYrHvTDagcTubJBw9qNhjrIP-w2oIER_TnAb0ypzD21erdElsSi-FjYqoFgCzkzQ2JgPWDrzU5PX_SddqdEa0vGm3o=",
+   "text": "The World Chess Championship contest is structured as a best-of-14 classical games match.",
+   "unit": "games"
+  },
+  {
+   "label": "official",
+   "number": 7.5,
+   "quote": "The player who scores 7.5 points or more wins the World Championship Match.",
+   "source_date": "2024-09-02",
+   "source_name": "International Chess Federation",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBXWyYnVYpiLpHesTq6wRJUVh3XFxcJanVTpank4StQOwdaJUUdSp7xwQDgBB2onq1X2CI5L3S5Td-ZFywVoefjPYrHvTDagcTubJBw9qNhjrIP-w2oIER_TnAb0ypzD21erdElsSi-FjYqoFgCzkzQ2JgPWDrzU5PX_SddqdEa0vGm3o=",
+   "text": "A competitor wins the match and secures the world crown as soon as they reach 7.5 points.",
+   "unit": "points"
+  },
+  {
+   "label": "reported",
+   "number": 5.5,
+   "quote": "Sindarov is leading 5.5-3.5 after nine games.",
+   "source_date": "2026-12-04",
+   "source_name": "The Hindu",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGqiiPwSGqPpY2O3jK0qECpgtx_zzS_VUQVkIU-iyDYeJqVhqENfY6n_IlUNG23BnT_xThdw1ZHSajSkBUAF1UvVsljJD2e9SXhcKovlNHv_4kLnHzpLnRYLfhY-pxVdNuxt1wv5a0fIhFSyZMRQADsVGU_KwlRI0WL33rEw9rQ9cnfo8I-izVaEmWGIwlf2uxpGPEr6Z8ssz_AFfX1ZB6ea2yTNdeDUZnNxuovm3szqA8nJdhsU3vfUEE6Fa3eAZxWPzuaCrBnIJZ2TR4XWo=",
+   "text": "Following a 41-move draw in game nine, challenger Javokhir Sindarov leads defending champion D Gukesh 5.5 to 3.5.",
+   "unit": "points"
+  },
+  {
+   "label": "official",
+   "number": 120.0,
+   "quote": "Each game will follow the time control of 120 minutes for the first 40 moves, followed by 30 minutes for the rest of the game, with a 30-second increment starting from move 41.",
+   "source_date": "2024-09-02",
+   "source_name": "International Chess Federation",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBXWyYnVYpiLpHesTq6wRJUVh3XFxcJanVTpank4StQOwdaJUUdSp7xwQDgBB2onq1X2CI5L3S5Td-ZFywVoefjPYrHvTDagcTubJBw9qNhjrIP-w2oIER_TnAb0ypzD21erdElsSi-FjYqoFgCzkzQ2JgPWDrzU5PX_SddqdEa0vGm3o=",
+   "text": "The classical time control allocates 120 minutes for the opening 40 moves, followed by 30 minutes and a 30-second increment per move beginning at move 41.",
+   "unit": "minutes"
+  },
+  {
+   "label": "official",
+   "number": 40.0,
+   "quote": "The players cannot agree a draw before Black has completed move 40.",
+   "source_date": "2026-11-24",
+   "source_name": "International Chess Federation",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAXZ--M_ru6DJ5vrbPvJ-BXRxpPetccIT-ZjzhbEJLcBr-yN4s8dzoTjsEW6DKtp7a8jl1S80RrRQSR3LNMnUJG5Tlquc03E17p9o_S8nq9nx82c0ZewKMsZBq1H11q6SRSflS",
+   "text": "Under official FIDE rules, players are barred from offering or agreeing to a draw before Black has completed 40 moves.",
+   "unit": "moves"
+  },
+  {
+   "label": "official",
+   "number": 7.0,
+   "quote": "If the score is 7–7 after fourteen games, the title is decided the same day by tie-break games at progressively faster time controls.",
+   "source_date": "2026-11-24",
+   "source_name": "International Chess Federation",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAXZ--M_ru6DJ5vrbPvJ-BXRxpPetccIT-ZjzhbEJLcBr-yN4s8dzoTjsEW6DKtp7a8jl1S80RrRQSR3LNMnUJG5Tlquc03E17p9o_S8nq9nx82c0ZewKMsZBq1H11q6SRSflS",
+   "text": "If the match remains level at 7–7 after 14 classical games, the crown is determined on the same day via tie-break games with progressively faster time controls.",
+   "unit": "points"
+  },
+  {
+   "label": "official",
+   "number": 2.5,
+   "quote": "The total prize fund for the match is $2.5 million, with specific distributions based on game outcomes.",
+   "source_date": "2024-09-02",
+   "source_name": "International Chess Federation",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBXWyYnVYpiLpHesTq6wRJUVh3XFxcJanVTpank4StQOwdaJUUdSp7xwQDgBB2onq1X2CI5L3S5Td-ZFywVoefjPYrHvTDagcTubJBw9qNhjrIP-w2oIER_TnAb0ypzD21erdElsSi-FjYqoFgCzkzQ2JgPWDrzU5PX_SddqdEa0vGm3o=",
+   "text": "The total prize purse set aside by the organizers for the championship match is 2.5 million US dollars.",
+   "unit": "million USD"
+  },
+  {
+   "label": "official",
+   "number": 200000.0,
+   "quote": "Each player will receive $200,000 for each game they win.",
+   "source_date": "2024-09-02",
+   "source_name": "International Chess Federation",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBXWyYnVYpiLpHesTq6wRJUVh3XFxcJanVTpank4StQOwdaJUUdSp7xwQDgBB2onq1X2CI5L3S5Td-ZFywVoefjPYrHvTDagcTubJBw9qNhjrIP-w2oIER_TnAb0ypzD21erdElsSi-FjYqoFgCzkzQ2JgPWDrzU5PX_SddqdEa0vGm3o=",
+   "text": "To incentivize aggressive play and prevent dull draws, FIDE pays each participant 200,000 US dollars for every individual game won.",
+   "unit": "USD"
+  },
+  {
+   "label": "official",
+   "number": 1.3,
+   "quote": "If the winner is decided on a tie-break, the prize money will be divided as follows: the winner receives $1,300,000, and the runner-up receives $1,200,000.",
+   "source_date": "2024-09-02",
+   "source_name": "International Chess Federation",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBXWyYnVYpiLpHesTq6wRJUVh3XFxcJanVTpank4StQOwdaJUUdSp7xwQDgBB2onq1X2CI5L3S5Td-ZFywVoefjPYrHvTDagcTubJBw9qNhjrIP-w2oIER_TnAb0ypzD21erdElsSi-FjYqoFgCzkzQ2JgPWDrzU5PX_SddqdEa0vGm3o=",
+   "text": "If the title goes to tie-breaks, the match winner receives 1.3 million US dollars while the runner-up earns 1.2 million US dollars.",
+   "unit": "million USD"
+  },
+  {
+   "label": "official",
+   "number": 2.5,
+   "quote": "The prize fund is USD 2.5 million, net of any applicable local taxes.",
+   "source_date": "2026-09-14",
+   "source_name": "FIDE",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqhXly5M3v6cyV8Qrjwn8GabsMHutzvyrfNSiN0cCoDmR1D4gwsmsb1el_Azxm0vUc4PF55jdLaFOBIyI-Tmp28Q1D6WkbXEqY3qwd0pi2HeZC8nZZcPt7T8WUsWWitdNFgulPTtHgvsy1QuOiGfZb-lrh51JzXLLwACezJxntX-gAzU_wmjBYzFbbhhtHtd2b025O7CTyAap4rlKBd_3qztU=",
+   "text": "FIDE announced the match regulations confirming an overall prize fund of 2.5 million US dollars for the 2026 World Championship.",
+   "unit": "million USD"
+  },
+  {
+   "label": "official",
+   "number": 7.5,
+   "quote": "The first player to score 7.5 points or more will be crowned World Champion and claim the larger share of the total prize fund of USD 2.5 million.",
+   "source_date": "2026-11-19",
+   "source_name": "FIDE",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0aWFgX7hjC8CrZw77r57V4ZMft_zBttkjdujQK2ufFx4OSknmsOkZv-gOtiyQdP-OMZkphmrgigguuvsdcZWpBbNRe_46ijnw4TT_uwjcwBaRuwiMSggdKe5w2sIMyTpCHY8-52yFWM3Qk1vWYBQ_SDHbJeuh7oybmtGe9Sbp8i2B3w==",
+   "text": "FIDE confirmed that the first competitor to accumulate 7.5 points across the maximum 14 classical games will be declared World Champion.",
+   "unit": "points"
+  },
+  {
+   "label": "reported",
+   "number": 10.0,
+   "quote": "Sindarov earned his place by winning the FIDE Candidates Tournament near Paphos in April, unbeaten, with 10 points from 14 games.",
+   "source_date": "2026-11-23",
+   "source_name": "Cyprus Business News",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZ8KMxNaDF60zV9RfzeTrZzRqIi1WLhV2OYo7qsJsK5TzlHgPSNIS5tN00A5OCmJ0i7X0IDoRm5cbmEz8fyEofwTXkyxOBGSY0JNZzDW-pQBk93TkZ4P4jIdFUgFxiSl-tj_QTi202JQldcZV4FD_NsBx75hphKzvrCrgr_bDKNS2LY2K0hdch5Y49BRAxMFoX_f-813MC1qPEgtr9hp9KXI6fC3XSQUIhn_WefKT0TgYjuUwj4U0QHEQdRKQHYMNiwAcZDw==",
+   "text": "Challenger Javokhir Sindarov qualified for the championship after scoring 10 points out of 14 undefeated at the Candidates Tournament in April 2026.",
+   "unit": "points"
+  },
+  {
+   "label": "reported",
+   "number": 38.0,
+   "quote": "Game 1, ½, 38 move draw, ½.",
+   "source_date": "2026-11-24",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTruD1IjeNYk09-Fzlo6ZFJlWwgLQTO7GTgsOZM9ynd_8GTVKsCSBpuWZgbFeDjEht6AUd9xdcwPISrnE4PzteDEKQXt1TEz_a658Uy1fbHky0wpGPUjr8QirY4zYsD57KSwi13DqCqTxSZKdHl5w42w==",
+   "text": "The championship match opened in Geneva with Game 1 ending in a 38-move draw between Sindarov and Gukesh.",
+   "unit": "moves"
+  },
+  {
+   "label": "reported",
+   "number": 47.0,
+   "quote": "Sindarov won with White in 47 moves.",
+   "source_date": "2026-11-29",
+   "source_name": "ChessEnrich",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlS670__9J2zKBpkFRdDD6H6U7--9t9jMcxQgNYXspaIBS3jW2ws9oE4N3dMdD-K7szxQMWYdF4XWE3IYkigGm66pSN1yuNUG4R-oFAmdrwO170Tunwd0DT_VnDOVgltI=",
+   "text": "Sindarov broke the sequence of draws in Game 5 by converting a win with the white pieces in 47 moves against Gukesh.",
+   "unit": "moves"
+  },
+  {
+   "label": "reported",
+   "number": 25.0,
+   "quote": "Game 6, 0, 25 moves →, 1.",
+   "source_date": "2026-11-30",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTruD1IjeNYk09-Fzlo6ZFJlWwgLQTO7GTgsOZM9ynd_8GTVKsCSBpuWZgbFeDjEht6AUd9xdcwPISrnE4PzteDEKQXt1TEz_a658Uy1fbHky0wpGPUjr8QirY4zYsD57KSwi13DqCqTxSZKdHl5w42w==",
+   "text": "Sindarov secured a second consecutive win in Game 6 after defeating Gukesh in only 25 moves.",
+   "unit": "moves"
+  },
+  {
+   "label": "reported",
+   "number": 48.0,
+   "quote": "Game 7, ½, 48 move draw, ½.",
+   "source_date": "2026-12-02",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTruD1IjeNYk09-Fzlo6ZFJlWwgLQTO7GTgsOZM9ynd_8GTVKsCSBpuWZgbFeDjEht6AUd9xdcwPISrnE4PzteDEKQXt1TEz_a658Uy1fbHky0wpGPUjr8QirY4zYsD57KSwi13DqCqTxSZKdHl5w42w==",
+   "text": "Game 7 concluded in a 48-move draw, bringing Sindarov's score to 4.5 points against Gukesh's 2.5 points.",
+   "unit": "moves"
+  },
+  {
+   "label": "reported",
+   "number": 41.0,
+   "quote": "Javokhir Sindarov comfortably held a 41-move draw with the black pieces in game eight of the World Chess Championship in Geneva.",
+   "source_date": "2026-12-04",
+   "source_name": "ChessBase",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzPdMIHrDEJQ6eInO0dTynwy32gcfnYCdMpC_gMD5Qj_W4iBKcohgQMkVBRty9HemMioZCChgxKvl3-Fgil8yXYQvTl1MfdLFNBqiFGAR9_IbVYvB6zvnjlFPmHZLREBqwW9_QwotyzV4FZyaW",
+   "text": "In Game 8, Sindarov held Gukesh to a 41-move draw with Black to maintain a two-point cushion heading into the final stages.",
+   "unit": "moves"
+  },
+  {
+   "label": "reported",
+   "number": 5.5,
+   "quote": "Challenger Javokhir Sindarov of Uzbekistan moved a step closer to the crown following another draw after 41 moves with defending champion D Gukesh of India in the ninth game of the World Chess Championship in Geneva on Friday (December 4, 2026).",
+   "source_date": "2026-12-04",
+   "source_name": "The Hindu",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWfmA_zR_A7zA5PFbwJJtlh8iXbM-CZr6oZpqOVNazpYuxOS_SZ9Okt8M5c9RcYvkO34njSQYeT4Bk1KG-6sa1eGpUh_1YOYXVicDK8swBGRgzeX0XMVaHC-lXKwv7q-5qDoYnWdop26mEVFw68eQGhpPYro8Acn1AZxuriOECR02Pj8nRXy-JEScaYuz7lX39eMUv8Zzn6-7DEilGATVpKunEoYTOj7hGl0-SwKxX7Pi-1VKVKSWSfKJ7oUvHreKljfOU8qyrqC9_mnZu3Zk=",
+   "text": "Sindarov advanced his total match score to 5.5 points after Game 9 concluded in another 41-move draw against Gukesh.",
+   "unit": "points"
+  },
+  {
+   "label": "reported",
+   "number": 2.0,
+   "quote": "With this, Sindarov is leading 5.5-3.5 and will need two more points to be the champion when the match resumes after a day's rest.",
+   "source_date": "2026-12-04",
+   "source_name": "The Hindu",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWfmA_zR_A7zA5PFbwJJtlh8iXbM-CZr6oZpqOVNazpYuxOS_SZ9Okt8M5c9RcYvkO34njSQYeT4Bk1KG-6sa1eGpUh_1YOYXVicDK8swBGRgzeX0XMVaHC-lXKwv7q-5qDoYnWdop26mEVFw68eQGhpPYro8Acn1AZxuriOECR02Pj8nRXy-JEScaYuz7lX39eMUv8Zzn6-7DEilGATVpKunEoYTOj7hGl0-SwKxX7Pi-1VKVKSWSfKJ7oUvHreKljfOU8qyrqC9_mnZu3Zk=",
+   "text": "Following Game 9, challenger Sindarov requires only 2.0 additional points across the remaining five games to capture the world title.",
+   "unit": "points"
+  },
+  {
+   "label": "official",
+   "number": 7.5,
+   "quote": "The first player to 7½ points wins the match, and play stops the moment that score is reached — a match can therefore end before game fourteen.",
+   "source_date": "2026-09-14",
+   "source_name": "International Chess Federation",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiVciXMZH2A6xiqXX94xh0CNU-4040NbI0SbFQONylqIB-cbZoq54nt8xP3nXYGcJe5MW9gDUXR3VkQ8ntpDLr7iFMz9k3SMNjt1HCjkKbfvD1XbVsEqZ7eL4NT5KXaDZgWZq_",
+   "text": "The FIDE World Chess Championship is decided over a maximum of 14 classical games, where the first competitor to reach 7.5 points claims the world title outright.",
+   "unit": "points"
+  },
+  {
+   "label": "reported",
+   "number": 5.5,
+   "quote": "Sindarov retains two-point lead with five games left.",
+   "source_date": "2026-12-04",
+   "source_name": "The Guardian",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4YxJlgY0XS4he5ANmhtzCLJkFa4mY-JB93qjGe3gcEexjypHyRD_p7fYmE1v9EtAzkzP_ZPwZWNW53MSgWDXsK6BMabT3v-l5Fmlrz1ux1HMlfKvRmxb-m4H2eujvL4_3VACChXuV23MkTgp5i8Xdie1fABqmxwg_bbxc2CHxWyrcg1ChLE8s1__J8ETagOaeN-SjmaOn8UcNGaA=",
+   "text": "Uzbek challenger Javokhir Sindarov holds a 5.5 to 3.5 point lead over defending champion Gukesh Dommaraju heading into the final five classical rounds.",
+   "unit": "points"
+  },
+  {
+   "label": "official",
+   "number": 40.0,
+   "quote": "The players cannot agree a draw before Black has completed move 40.",
+   "source_date": "2026-09-14",
+   "source_name": "International Chess Federation",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiVciXMZH2A6xiqXX94xh0CNU-4040NbI0SbFQONylqIB-cbZoq54nt8xP3nXYGcJe5MW9gDUXR3VkQ8ntpDLr7iFMz9k3SMNjt1HCjkKbfvD1XbVsEqZ7eL4NT5KXaDZgWZq_",
+   "text": "Contestants cannot agree to a draw by mutual consent before Black has completed 40 moves on the board.",
+   "unit": "moves"
+  },
+  {
+   "label": "official",
+   "number": 4.0,
+   "quote": "Stage, Games, Time control. 1, Four, 15 minutes + 10 seconds per move from move 1.",
+   "source_date": "2026-09-14",
+   "source_name": "International Chess Federation",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiVciXMZH2A6xiqXX94xh0CNU-4040NbI0SbFQONylqIB-cbZoq54nt8xP3nXYGcJe5MW9gDUXR3VkQ8ntpDLr7iFMz9k3SMNjt1HCjkKbfvD1XbVsEqZ7eL4NT5KXaDZgWZq_",
+   "text": "In the event of a 7–7 tie after 14 games, the championship moves to tie-break day beginning with a 4-game rapid playoff at 15 minutes plus 10 seconds per move.",
+   "unit": "games"
+  },
+  {
+   "label": "official",
+   "number": 3.0,
+   "quote": "4, Single games, repeated until one is decisive, 3 minutes + 2 seconds.",
+   "source_date": "2026-09-14",
+   "source_name": "International Chess Federation",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiVciXMZH2A6xiqXX94xh0CNU-4040NbI0SbFQONylqIB-cbZoq54nt8xP3nXYGcJe5MW9gDUXR3VkQ8ntpDLr7iFMz9k3SMNjt1HCjkKbfvD1XbVsEqZ7eL4NT5KXaDZgWZq_",
+   "text": "If deadlocked after rapid stages, the match culminates in sudden-death 3-minute blitz games with a 2-second increment repeated until a decisive victory occurs.",
+   "unit": "minutes"
+  },
+  {
+   "label": "official",
+   "number": 1.3,
+   "quote": "However, if the match is decided in tie-breaks, or if the classical score finishes 7½-6½ with 13 decisive games or 8-6 with 14 decisive games, the winner receives $1.3 million and the runner-up $1.2 million.",
+   "source_date": "2026-09-14",
+   "source_name": "International Chess Federation",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiVciXMZH2A6xiqXX94xh0CNU-4040NbI0SbFQONylqIB-cbZoq54nt8xP3nXYGcJe5MW9gDUXR3VkQ8ntpDLr7iFMz9k3SMNjt1HCjkKbfvD1XbVsEqZ7eL4NT5KXaDZgWZq_",
+   "text": "If the championship is determined during tie-breaks, the winner is awarded 1.3 million US dollars while the runner-up receives 1.2 million US dollars.",
+   "unit": "million USD"
+  },
+  {
+   "label": "analyst-view",
+   "number": 4.0,
+   "quote": "Only four times has a player erased a deficit of two points or more to win a world championship match: Steinitz in 1886 and 1892, Max Euwe in 1935 and Fischer – who only went two down after the infamous Game 2 forfeit that sparked his epochal fightback against Boris Spassky in 1972.",
+   "source_date": "2026-12-02",
+   "source_name": "The Guardian",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLpJkJ6hwAgd-nz1Xcp2rQYU6mBc5ru_iX-QNkQqMUFRFwYBn-Zw2GjLn1gPQRDRK_XvKTKD9tWK3ddqBw9vrbzWhVy6UcY-CF1BJYjAPC_Gbct2bdtc7XBAp829rJBsBxHJR1ZWyxpOzlRut9_MWukujL2cj-Ea6dALdckwBzTgdPPTvxns9dgnvQBjG_yHQj1hIY",
+   "text": "Historical chess match records indicate that only 4 players have ever overcome a two-point or greater deficit to win a World Chess Championship.",
+   "unit": "people"
+  },
+  {
+   "label": "reported",
+   "number": 20.0,
+   "quote": "The timing is particularly striking: Gukesh and Sindarov, both 20, are meeting in the youngest ever world title match against the backdrop of an accelerating generational shift at the top of the sport.",
+   "source_date": "2026-12-02",
+   "source_name": "The Guardian",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLpJkJ6hwAgd-nz1Xcp2rQYU6mBc5ru_iX-QNkQqMUFRFwYBn-Zw2GjLn1gPQRDRK_XvKTKD9tWK3ddqBw9vrbzWhVy6UcY-CF1BJYjAPC_Gbct2bdtc7XBAp829rJBsBxHJR1ZWyxpOzlRut9_MWukujL2cj-Ea6dALdckwBzTgdPPTvxns9dgnvQBjG_yHQj1hIY",
+   "text": "Both Gukesh and Sindarov entered this match at 20 years old, setting the record for the youngest World Chess Championship contest ever played.",
+   "unit": "years"
+  },
+  {
+   "label": "reported",
+   "number": 12.0,
+   "quote": "The classical time-control portion of the match ended with 12 consecutive draws, the only time in the history of the world chess championship that all classical games have been drawn.",
+   "source_date": "2018-11-28",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2018",
+   "text": "In the 2018 World Chess Championship, all 12 classical games ended in draws, marking the only time in the tournament's history that every classical game was drawn.",
+   "unit": "games"
+  },
+  {
+   "label": "official",
+   "number": 14.0,
+   "quote": "The match took place in Astana, Kazakhstan, from 9 April to 30 April 2023, and was a best of 14 games, with rapid tiebreaks played if necessary.",
+   "source_date": "2023-04-30",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2023",
+   "text": "The 2023 World Chess Championship in Astana was scheduled as a best-of-14 classical match before any tie-breaks.",
+   "unit": "games"
+  },
+  {
+   "label": "reported",
+   "number": 7.0,
+   "quote": "After a 7–7 tie in the classical games, the match proceeded to rapid tiebreaks.",
+   "source_date": "2023-04-30",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2023",
+   "text": "The classical portion of the 2023 World Chess Championship concluded in a 7-7 deadlock between Ian Nepomniachtchi and Ding Liren.",
+   "unit": "points"
+  },
+  {
+   "label": "reported",
+   "number": 17.0,
+   "quote": "After draws in the first three games, Ding boldly declined a draw by repetition in the final rapid game, and won with black to become the 17th World Champion.",
+   "source_date": "2023-04-30",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2023",
+   "text": "Ding Liren became the 17th world champion after refusing a three-fold repetition draw and winning the fourth rapid game with Black.",
+   "unit": "ordinal"
+  },
+  {
+   "label": "reported",
+   "number": 6.0,
+   "quote": "By the end of the twelve games, however, the match was tied at 6 points each, so four rapid games were played in order to produce a result.",
+   "source_date": "2012-05-30",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2012",
+   "text": "In the 2012 World Chess Championship in Moscow, Viswanathan Anand and Boris Gelfand tied 6-6 after 12 classical games.",
+   "unit": "points"
+  },
+  {
+   "label": "reported",
+   "number": 2.0,
+   "quote": "Anand won the rapid-game playoff with a win in the second game and draws in the other three games.",
+   "source_date": "2012-05-30",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2012",
+   "text": "Viswanathan Anand retained his title in the 2012 playoff by winning the second rapid game while drawing the other three.",
+   "unit": "game"
+  }
+ ],
+ "id": "2026-12-09-sglearning-long",
+ "ids": {
+  "budget": {
+   "day": "2026-12-05",
+   "drafts": 1,
+   "research": 1
+  },
+  "cost": {
+   "inr": 0.0,
+   "usd": 0.512144,
+   "voice": 0
+  },
+  "drafts": 1
+ },
+ "kind": "long",
+ "publish_day": "2026-12-09",
+ "reasons": [
+  "script written; waiting for the founder's yes until 08 Dec 07:30 UTC, then it is voiced and painted as written"
+ ],
+ "script": {
+  "captions": {
+   "instagram": {
+    "caption": "Chess world championship ka crown 3 minute ke game se bhi tay ho sakta hai.\nGukesh Geneva mein Sindarov se 2 point peeche hain. Point ka hisaab, 7-7 par tie-break, aur har jeet ka 200,000 dollar bonus, sab ek video mein.\nAap Gukesh ki jagah hote, toh safe draw lete ya sab daav par lagate?\nUs dost ko bhejo jo Gukesh ka har game dekhta hai.",
+    "hashtags": [
+     "#LearningWithSG",
+     "#SeedhiBaat",
+     "#PaiseKiKhabar",
+     "#MoneyTipsHindi",
+     "#HinglishFinance"
+    ]
+   },
+   "threads": {
+    "text": "Chess world championship ka crown 3 minute ke game se bhi tay ho sakta hai. Gukesh 2 point peeche hain, aur rulebook mein har raasta likha hai. Aap unki jagah hote, toh safe draw lete ya sab daav par lagate? #PaiseKiKhabar #MoneyTipsHindi"
+   },
+   "youtube": {
+    "chapters": [
+     "00:00 Geneva ka scoreboard",
+     "00:00 9 game, 2 jhatke",
+     "00:00 7-7 hua toh?",
+     "00:00 Har jeet ki keemat",
+     "00:00 Kya wapsi mumkin hai?"
+    ],
+    "description": "Chess world championship ka crown 3 minute ke game se bhi tay ho sakta hai. Geneva mein Gukesh, Sindarov se 2 point peeche hain, aur rulebook mein unke har raaste ka hisaab likha hai. Is video mein point ka seedha hisaab, 7-7 hone par tie-break ki poori seedhi, aur har jeet ke 200,000 dollar ka sach. Us dost ko bhejo jo kehta hai chess mein bas draw hi hote hain.",
+    "tags": [
+     "chess",
+     "Gukesh",
+     "Sindarov",
+     "World Chess Championship",
+     "FIDE",
+     "chess rules hindi",
+     "tie-break",
+     "rapid chess",
+     "blitz chess",
+     "Geneva",
+     "Viswanathan Anand",
+     "Ding Liren",
+     "Learning with SG"
+    ],
+    "title": "Gukesh vs Sindarov: 7-7 hua toh champion kaun?"
+   }
+  },
+  "cards": [],
+  "carousel": false,
+  "end_question": "Aap Gukesh ki jagah hote, toh safe draw lete ya sab daav par lagate?",
+  "hook": "Chess world championship. Ek game ghanton chalta hai. Par crown 3 minute ke game se bhi tay ho sakta hai.",
+  "scenes": [
+   {
+    "facts_used": [
+     4,
+     24
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic extreme close-up of a hand slamming the button of a classic wooden analog chess clock beside a chessboard, the clock faces turned away, a white knight sharp in the foreground, bright tournament spotlights, high contrast, polished dark table calm in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Chess world championship. Ek game ghanton chalta hai. Par crown 3 minute ke game se bhi tay ho sakta hai."
+   },
+   {
+    "facts_used": [
+     0,
+     17
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide view of Geneva at dusk, the lake calm and dark in the lower fifth, city lights glowing on the far shore, a modern event hall lit up by the water.",
+     "type": "art"
+    },
+    "vo": "Lekin Geneva mein abhi kahani ulti hai. India ke champion Gukesh 2 point peeche hain."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic low-angle close view of a chessboard mid-game, black pieces crowding a lone white king, a soft spotlight from above, dark wooden table calm in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Aap match dekh rahe hain. Score bhi dekh rahe hain. Par asli hisaab rulebook mein chhupa hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic shot of an empty tournament chair pushed back from a chess table in a hushed hall, warm light falling on the board, polished floor calm in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Gukesh ke paas kaun se raaste bache hain? Aur aakhir mein, woh khilaadi jo isi haal se lauta tha."
+   },
+   {
+    "facts_used": [
+     0,
+     27
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of two young players seen from behind, seated at a single chessboard on a raised stage, a large dark hall around them with spectators in silhouette, carpet calm in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Saamne hain Uzbekistan ke Javokhir Sindarov. Dono khilaadi 20 saal ke hain, aur yeh chess itihaas ka sabse jawaan title match hai, Switzerland ke shehar Geneva mein."
+   },
+   {
+    "facts_used": [
+     3
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a thick printed rulebook lying open beside chess pieces on a wooden table, the pages out of focus, a hand turning a page, warm desk lamp light.",
+     "type": "art"
+    },
+    "vo": "Toh is video ka sawaal seedha hai. Gukesh peeche hain, aur rulebook mein unke har raaste ka hisaab likha hai: kitne point, kitne game, aur barabari hui toh kya."
+   },
+   {
+    "facts_used": [
+     3,
+     21
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic overhead view of a chessboard just after a game, pieces scattered, an arbiter's hand collecting a captured bishop, soft daylight on a pale table.",
+     "type": "art"
+    },
+    "vo": "Jab yeh video bana, tab 9 game ho chuke the. Sindarov ke paas 5.5 point the. Gukesh ke paas 3.5. Aapke dekhne tak shayad aur game ho chuke honge."
+   },
+   {
+    "facts_used": [
+     13
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a hand placing a captured black queen at the edge of the board, the remaining pieces blurred, bright side light, wooden table calm at the bottom.",
+     "type": "art"
+    },
+    "vo": "Ab yeh point aate kahan se hain? Niyam bilkul seedha hai. Game jeeto toh pura point, draw ho toh dono ko aadha aadha, aur haar par kuch nahi."
+   },
+   {
+    "facts_used": [
+     2,
+     11
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic tabletop shot of two tall clear glass jars side by side, water being poured from a glass into the left jar, a single painted red line high on both jars, the left jar fuller than the right, bright studio light, plain white table calm in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Isko do kaanch ke jaar samjhiye. Har jeet ek jaar mein poora glass paani daalti hai, har draw dono mein aadha aadha. Jiska jaar pehle 7.5 ki line chhuye, woh champion."
+   },
+   {
+    "facts_used": [
+     1,
+     2
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic shot of fourteen chessboards lined up on tables in a long row across an empty hall, receding into the distance, morning light through tall windows, calm floor in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Kyunki match 14 game ka hai, toh kul milakar 14 point hi bante hain. Aur 7.5 ka matlab hai aadhe se zyada. Aadhe se zyada wale ko doosra pakad hi nahi sakta."
+   },
+   {
+    "facts_used": [
+     20
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a finger tipping a white king over onto the board, the piece mid-fall, dramatic spotlight against a dark background.",
+     "type": "art"
+    },
+    "vo": "Isi liye match ka 14 game tak chalna zaroori nahi. Jaise hi koi us line ko chhuta hai, khel wahin ruk jaata hai, chahe aur game baaki hi kyun na hon."
+   },
+   {
+    "facts_used": [
+     19,
+     21
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a quiet hotel corridor in Geneva at night, a young man seen from behind walking away with a small bag over his shoulder, soft wall lamps, carpet calm in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Toh Sindarov ko bas 2 point aur chahiye. Game kitne bache hain? Sirf 5. Lekin Gukesh ka hisaab kahin zyada mushkil hai, aur woh hum abhi kholenge."
+   },
+   {
+    "facts_used": [
+     13,
+     14
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide shot of a hushed playing hall in the afternoon, arbiters standing still at the edge, a single board lit on stage, polished floor calm in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Shuruaat bilkul shaant thi. Pehla game sirf 38 chaalon mein draw hua. Uske baad agle 3 game bhi draw. Lagta tha yeh match bhi dheere dheere barabari ki taraf jaayega."
+   },
+   {
+    "facts_used": [
+     4
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of an analog chess clock on a table with its faces angled away from the camera, a player's hand hovering just above the button, shallow depth of field, warm light.",
+     "type": "art"
+    },
+    "vo": "Lekin ek game itna lamba kyun chalta hai? Kyunki ghadi mein har khilaadi ko 120 minute milte hain. Aur yeh waqt sirf pehli 40 chaalon ke liye hota hai."
+   },
+   {
+    "facts_used": [
+     4
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic macro shot of the small red flag on an analog chess clock beginning to lift, the dial out of focus, tense warm light, dark table at the bottom.",
+     "type": "art"
+    },
+    "vo": "Uske baad har khilaadi ko 30 minute aur milte hain. Aur 41vi chaal se ek bonus shuru hota hai. Har chaal chalne par ghadi mein 30 second jud jaate hain."
+   },
+   {
+    "facts_used": [
+     5,
+     22
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of two hands over a chessboard, one reaching across to shake and the other held back, the pieces between them, soft overhead light.",
+     "type": "art"
+    },
+    "vo": "Ek aur niyam, jo bahut kam log jaante hain. Kaale mohron wala khilaadi jab tak 40 chaalein poori na kar le, dono aapas mein draw tay hi nahi kar sakte."
+   },
+   {
+    "facts_used": [
+     5
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic shot of a young player seen from behind leaning over the board in deep concentration, white pieces on his side, a spotlight from above, dark stage floor calm in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Matlab sirf haath milakar jaldi khel khatam karne ka raasta band hai. Aur phir aaya Game 5, jisne is match ka rukh hi badal diya."
+   },
+   {
+    "facts_used": [
+     14
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a white rook sliding forward across the board to trap a black king, slight motion blur on the rook, bright spotlight, dark background.",
+     "type": "art"
+    },
+    "vo": "Game 5 mein Sindarov ke paas safed mohre the. Draw ka silsila tuta, aur unhone 47 chaalon mein Gukesh ko hara diya. Pehli baar score mein farq aaya."
+   },
+   {
+    "facts_used": [
+     15
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic top-down shot of a black king lying on its side on the board, a player's hands resting still beside it, cold blue-white light.",
+     "type": "art"
+    },
+    "vo": "Aur phir turant doosra jhatka. Agle hi game mein Gukesh sirf 25 chaalon mein haar gaye. Lagatar 2 haar, woh bhi world title ke match mein."
+   },
+   {
+    "facts_used": [
+     12
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic coastal view of Paphos in Cyprus in spring sunshine, a seaside resort above a blue Mediterranean bay, waves rolling gently, calm water in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Yeh achanak nahi tha. April 2026 mein Cyprus mein Candidates tournament hua, jahan ka vijeta hi champion ko chunauti deta hai. Sindarov wahi jeet kar aaye the."
+   },
+   {
+    "facts_used": [
+     12
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic interior of a bright tournament hall in Cyprus, several boards in a row, players seen from behind mid-move, large windows showing the sea, pale floor calm at the bottom.",
+     "type": "art"
+    },
+    "vo": "Wahan 14 game hue. Sindarov ne 10 point banaye, aur poore tournament mein ek bhi game nahi haare. Yaani Geneva mein woh poori taiyaari se utre."
+   },
+   {
+    "facts_used": [
+     16,
+     17,
+     18
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a crowded chessboard locked in a balanced position, a hand slowly withdrawing after a quiet move, soft overhead light.",
+     "type": "art"
+    },
+    "vo": "2 haar ke baad Gukesh ne match sambhala, lekin jeet nahi aayi. Agle 3 game draw hue. Aur har draw ke saath, waqt unke haath se phisalta gaya."
+   },
+   {
+    "facts_used": [
+     17
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic shot of an old brass balance scale on a wooden table, a hand placing one chess pawn on each pan so they stay level, warm side light.",
+     "type": "art"
+    },
+    "vo": "Kyunki draw mein dono ko aadha point milta hai. Aage wala bhi aadha le, toh farq wahi ka wahi rehta hai. Aur match ka ek game kam ho jaata hai."
+   },
+   {
+    "facts_used": [
+     11,
+     21
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a pencil moving across a notepad on a hotel desk at night, the writing blurred, a small travel chessboard beside it, lamp light.",
+     "type": "art"
+    },
+    "vo": "Ab Gukesh ka hisaab dekhiye. Crown seedha bachane ke liye unhe bhi wahi line chhooni hai. Yaani 4 point aur. Aur jab yeh video bana, game bache the sirf 5."
+   },
+   {
+    "facts_used": [
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a steep rocky path in the Swiss Alps, a lone climber seen from behind far below the summit, clear sky, stony ground calm in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Matlab kam se kam 3 game jeetne honge, aur baaki draw. Aur yeh us khilaadi ke liye, jo is match mein abhi tak ek bhi game nahi jeet paaya."
+   },
+   {
+    "facts_used": [
+     6,
+     21
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of two clear glass jars filled to exactly the same level with water, side by side, a red line painted just above both, bright light, white table calm at the bottom.",
+     "type": "art"
+    },
+    "vo": "Lekin ek doosra raasta bhi hai: barabari. Uske liye bhi Gukesh ko kam se kam 2 jeet chahiye. Aur agar saare game ke baad score 7-7 ho gaya, toh?"
+   },
+   {
+    "facts_used": [
+     1,
+     6
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide view of a grand championship stage with a single chessboard under a spotlight, two empty chairs, the audience in darkness, stage floor calm in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Chess ki world championship mein 14 lambe game hote hain. Lekin socho, saare game khatam ho gaye aur score 7-7 hai. Tab crown kiske sar jaayega?"
+   },
+   {
+    "facts_used": [
+     6
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic shot of an arbiter's hands resetting a fresh chessboard on stage, pieces being lined up quickly, faces out of frame, bright stage light.",
+     "type": "art"
+    },
+    "vo": "FIDE, yaani chess ki antarrashtriya sanstha, ka niyam saaf hai. Faisla usi din hoga, tie-break game se, aur har agla daur pichhle se tez hoga."
+   },
+   {
+    "facts_used": [
+     23
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of fast hands moving pieces in a rapid chess game, slight motion blur, a chess clock in the background turned away, energetic bright lighting.",
+     "type": "art"
+    },
+    "vo": "Pehla daur rapid ka hai, yaani tez chess. Isme 4 game hote hain. Har khilaadi ko ghadi mein sirf 15 minute milte hain. Upar se har chaal par 10 second."
+   },
+   {
+    "facts_used": [
+     4,
+     23
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a glass sand hourglass standing on a chessboard, sand pouring through fast, pieces around it, dramatic side light.",
+     "type": "art"
+    },
+    "vo": "Socho, lambe game mein pehli chaalon ke liye 120 minute milte hain. Yahan poore game ke liye bas 15. Dimaag wahi hai, lekin sochne ka waqt bahut chhota."
+   },
+   {
+    "facts_used": [
+     32
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view across a cobbled square in central Moscow on an early summer evening, onion domes in the distance, people walking, cobblestones calm in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Yeh pehle bhi ho chuka hai. Saal 2012, Moscow. India ke Viswanathan Anand ke saamne the Boris Gelfand. Saare lambe game khatam hue, aur score tha 6-6."
+   },
+   {
+    "facts_used": [
+     33
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic shot of a chess player seen from behind rising from the board after a rapid game, a crowd applauding in soft focus, warm stage light, dark floor at the bottom.",
+     "type": "art"
+    },
+    "vo": "Phir 4 rapid game khele gaye. Anand ne doosra game jeeta, aur baaki 3 draw rakhe. Bas usi ek jeet ke farq se, Anand ne apna title bacha liya."
+   },
+   {
+    "facts_used": [
+     29,
+     30
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic spring view of Astana, Kazakhstan, modern towers above a wide river embankment under a pale sky, calm water in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Ab saal 2023, Kazakhstan ka shehar Astana. Ian Nepomniachtchi aur Ding Liren aamne saamne the. Lambe game khatam hue, toh score phir barabar, 7-7."
+   },
+   {
+    "facts_used": [
+     31
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a black knight hopping back and forth between the same two squares, a faint motion trail showing the repetition, a hand hovering above, spotlight.",
+     "type": "art"
+    },
+    "vo": "Rapid ke pehle 3 game draw hue. Chauthe game mein Ding ke paas kaale mohre the. Aur board par ek aasaan draw saamne tha: wahi chaalein dohrao, aur game khatam."
+   },
+   {
+    "facts_used": [
+     31
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic shot of a player seen from behind standing up from the board, black pieces on his side, photographers' flashes bursting in a dark hall, stage floor calm at the bottom.",
+     "type": "art"
+    },
+    "vo": "Lekin Ding ne woh draw thukra diya. Woh khelte rahe, chautha game jeet gaye, aur chess ke 17ve world champion ban gaye. Ek inkaar ne itihaas likh diya."
+   },
+   {
+    "facts_used": [
+     6,
+     24
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a lightning-fast hand slapping a chess clock, a pawn toppling from the speed, intense white light, dark table at the bottom.",
+     "type": "art"
+    },
+    "vo": "Aur agar rapid ke baad bhi barabari rahe? Tab aur tez daur aate hain. Aakhri seedhi hai blitz: har khilaadi ko sirf 3 minute. Har chaal par bonus bas 2 second."
+   },
+   {
+    "facts_used": [
+     24
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic shot of an arbiter's hands sweeping pieces off a board and setting them up again at speed, a second board waiting beside it, bright stage light.",
+     "type": "art"
+    },
+    "vo": "Aur yeh blitz game ek ke baad ek chalte rehte hain, tab tak jab tak koi ek jeet na jaaye. Yahan draw se kuch tay nahi hota, bas agla game shuru."
+   },
+   {
+    "facts_used": [
+     24
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a single white pawn standing alone on a nearly empty board under a hard spotlight, long deep shadows around it.",
+     "type": "art"
+    },
+    "vo": "Toh jo crown ghanton lambe game se shuru hua tha, woh aakhir mein ek chhote se blitz game par aa sakta hai. Ek chook, aur poora match haath se gaya."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a silver chess king on a velvet stand inside a glass case, a hand lifting the glass lid, warm museum light.",
+     "type": "art"
+    },
+    "vo": "Ab ek sawaal jo bahut kam log poochte hain. Is match mein paisa kitna hai, aur woh baanta kaise jaata hai? Yahan bhi rulebook ek chaal chalta hai."
+   },
+   {
+    "facts_used": [
+     7,
+     10
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a cashier's hands counting US dollar notes into neat bundles on a wooden counter, denominations not visible, warm light.",
+     "type": "art"
+    },
+    "vo": "Poore match ka inaam 2.5 million dollar hai. Lekin yeh ek saath champion ko nahi milta. Iska ek hissa har game ke saath khulta hai."
+   },
+   {
+    "facts_used": [
+     8
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a thick sealed envelope sliding across a dark table toward a player's open hand, a white chess piece resting on top, spotlight.",
+     "type": "art"
+    },
+    "vo": "Har jeeta hua game, alag se 200,000 dollar ka. Yeh paisa seedha jeetne wale ko jaata hai. Draw par yeh bonus kisi ko nahi milta."
+   },
+   {
+    "facts_used": [
+     8
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic shot from the last row of a packed dark hall, the audience leaning forward toward a brightly lit stage with one chessboard, floor calm in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Kyun? Taaki khilaadi aaram se draw karke din na nikaalein. FIDE chahta hai ki har game mein koi jeet ke liye jokhim uthaye, aur dekhne walon ko asli ladaai mile."
+   },
+   {
+    "facts_used": [
+     8,
+     14,
+     15
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic overhead shot of two simple wooden boxes on a table, a hand dropping a sealed envelope into the left box, the right box empty, warm light.",
+     "type": "art"
+    },
+    "vo": "Scoreboard ko paise mein padhiye. Sindarov 2 game jeet chuke hain, toh 2 bonus unke naam ho chuke. Gukesh ne abhi koi game nahi jeeta, toh unke naam koi bonus nahi."
+   },
+   {
+    "facts_used": [
+     7,
+     8
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a large round cake on a wooden table, a knife lifting out slices one by one, the remaining cake shrinking, bright warm kitchen light.",
+     "type": "art"
+    },
+    "vo": "Aur yeh bonus kahin bahar se nahi aata. Yeh usi 2.5 million ke andar se katta hai. Matlab jitni zyada jeet, utna kam paisa aakhri batwaare ke liye bachta hai."
+   },
+   {
+    "facts_used": [
+     9,
+     25
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic shot of two sealed envelopes laid side by side on a dark table, one only slightly thicker, a hand pushing them apart, spotlight from above.",
+     "type": "art"
+    },
+    "vo": "Ab socho, agar faisla tie-break mein hua? Tab jeetne wale ko 1.3 million dollar milte hain. Aur haarne wale ko 1.2 million dollar."
+   },
+   {
+    "facts_used": [
+     9
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of an old brass scale settling almost level, one pan dipping just a little lower, warm side light, wooden table calm at the bottom.",
+     "type": "art"
+    },
+    "vo": "Dekhiye, farq kitna chhota hai. Crown sirf ek ke sar jaata hai, lekin paisa lagbhag barabar bant jaata hai. Kyunki barabari ka matlab hai, dono ne barabar khela."
+   },
+   {
+    "facts_used": [
+     11
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic shot of a young player seen from behind walking toward the bright open doorway of a hall after a game, applause blurred behind him, polished floor calm in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Aur agar match lambe game mein hi khatam ho gaya, toh champion ko inaam ka bada hissa milta hai. Yaani paisa bhi wahi kehta hai: jeet kar khatam karo."
+   },
+   {
+    "facts_used": [
+     17
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view down a long dim corridor lined with framed old black-and-white chess photographs, a single warm light glowing at the far end, floor calm at the bottom.",
+     "type": "art"
+    },
+    "vo": "Toh niyam bhi jeet ke peeche khada hai, aur paisa bhi. Lekin asli sawaal ab bhi baaki hai. Kya itna peeche reh kar koi kabhi wapas aaya hai?"
+   },
+   {
+    "facts_used": [
+     26
+    ],
+    "label": "analyst-view",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of an antique wooden chess set on an old table in a dim nineteenth-century room, a candle flame flickering beside it.",
+     "type": "art"
+    },
+    "vo": "Jawab hai haan, lekin bahut kam. World championship ke itihaas mein, 2 point ya usse zyada peeche reh kar jeetna? Yeh sirf 4 baar hua hai."
+   },
+   {
+    "facts_used": [
+     26
+    ],
+    "label": "analyst-view",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic late nineteenth-century scene: two bearded men in Victorian suits seen from behind at a chessboard, gas lamps glowing, a wooden floor calm in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "2 baar yeh ek hi khilaadi ne kiya: Steinitz. Pehli baar 1886 mein. Aur phir dobara 1892 mein. Yaani ek hi insaan ne haari hui baazi 2 baar palti."
+   },
+   {
+    "facts_used": [
+     26
+    ],
+    "label": "analyst-view",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic 1930s European chess match in a wood-panelled hall, players in 1930s suits seen from behind, warm lamplight, a canal visible through the window.",
+     "type": "art"
+    },
+    "vo": "Teesri baar 1935 mein, Max Euwe ne yeh kar dikhaya. Aur chautha naam sabse mashhoor hai, jiski kahani chess khelne wale aaj bhi sunate hain: Fischer."
+   },
+   {
+    "facts_used": [
+     26
+    ],
+    "label": "analyst-view",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic early-1970s championship hall, a chessboard set up on a wide stage, one chair empty and one occupied by a man seen from behind, audience in period clothes, dim light.",
+     "type": "art"
+    },
+    "vo": "Saal 1972. Fischer ke saamne the Boris Spassky. Match shuru hua, aur jaldi hi Fischer musibat mein the. Game 2 unke khaate mein bina khele haar ban kar gaya."
+   },
+   {
+    "facts_used": [
+     26
+    ],
+    "label": "analyst-view",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of an untouched chessboard in starting position beside a stopped chess clock turned away from the camera, an empty chair behind it, 1970s stage light.",
+     "type": "art"
+    },
+    "vo": "Ise forfeit kehte hain, yaani khele bina haar maan li jaati hai. Aur isi ke baad Fischer 2 point peeche the, bilkul Gukesh jaise haal mein."
+   },
+   {
+    "facts_used": [
+     26
+    ],
+    "label": "analyst-view",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic 1970s night scene of a crowd outside a hall, people in period coats seen from behind, cheering, warm street lamps reflecting on wet ground in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Lekin wahin se shuru hui woh wapsi, jise chess ki sabse badi kahaniyon mein gina jaata hai. Fischer ne match palta, aur world champion bane."
+   },
+   {
+    "facts_used": [
+     26,
+     20
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a hand lifting a fallen white king back upright on the board, warm light, wooden table calm at the bottom.",
+     "type": "art"
+    },
+    "vo": "Toh 4 baar yeh hua hai. Kam hai, lekin zero nahi. Rulebook ka seedha matlab hai: jab tak koi line na chhu le, crown kisi ka nahi."
+   },
+   {
+    "facts_used": [
+     19
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic morning view of the tall lakeside water jet in Geneva rising into a clear sky, the city behind, calm lake water in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Ab Geneva mein har chaal ka wazan badal gaya hai. Sindarov ke liye har draw manzil ke aur paas le jaata hai. Unke liye draw bhi ek kadam aage hai."
+   },
+   {
+    "facts_used": [
+     31
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a hand pushing a white pawn boldly forward into the centre of a crowded board, the clock behind turned away, strong spotlight.",
+     "type": "art"
+    },
+    "vo": "Gukesh ke liye draw kaafi nahi. Unhe wahi karna padega jo 2023 mein Ding ne kiya tha: aasaan raasta chhod kar, aakhri chaal tak jeet ke liye khelna."
+   },
+   {
+    "facts_used": [
+     27
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide shot from the back of a packed hall, two young players at a lit board in the far distance, rows of spectators between, warm light, floor calm in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Aur yaad rakhiye, board ke dono taraf 20 saal ke ladke baithe hain. Jo bhi jeete, yeh chess ki nayi peedhi ka match hai, jise poori duniya dekh rahi hai."
+   },
+   {
+    "facts_used": [
+     2,
+     6,
+     24
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of the two clear glass jars, water poured into one until it reaches the red line and spills over the rim, bright light, white table calm at the bottom.",
+     "type": "art"
+    },
+    "vo": "Toh crown ghadi ya kismat se nahi milta. Jo pehle 7.5 chhuye, wahi champion. Barabari ho, toh usi din tez game, aakhir mein 3 minute tak."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic warm Indian living room at evening, a father and his young daughter playing chess on a floor mat, seen from the side mid-move, a cup of chai beside the board, soft lamp light, floor calm in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Ab aap batao. Aap Gukesh ki jagah hote, toh agle game mein safe draw lete, ya sab daav par lagate? Aur aapke ghar mein chess sabse achha kaun khelta hai?"
+   }
+  ],
+  "short_section": [
+   27,
+   38
+  ],
+  "thumbnail": {
+   "name": "GUKESH",
+   "name_hi": "गुकेश",
+   "pack": {
+    "chips": [
+     "7-7 हुआ तो क्या होगा?",
+     "हर जीत के $200,000",
+     "2 पॉइंट पीछे से वापसी?"
+    ],
+    "doc": {
+     "rows": [
+      [
+       "Classical games",
+       "14"
+      ],
+      [
+       "Points to win",
+       "7.5"
+      ],
+      [
+       "Bonus per win",
+       "$200,000"
+      ],
+      [
+       "Prize fund",
+       "$2.5 million"
+      ]
+     ],
+     "title": "WORLD CHAMPIONSHIP 2026",
+     "total": [
+      "Score after Game 9",
+      "5.5 - 3.5"
+     ]
+    },
+    "inset": [
+     {
+      "label": "Sindarov",
+      "value": 5.5
+     },
+     {
+      "label": "Gukesh",
+      "value": 3.5
+     }
+    ],
+    "l1": "गुकेश **2 पॉइंट** पीछे",
+    "l2": "बराबरी हुई तो **3 मिनट** का खेल?",
+    "l3": "चैंपियन **कैसे तय** होता है?"
+   },
+   "scene": "A lone white king standing on a chessboard, surrounded by advancing black pieces, under a single hard spotlight in a vast dark championship hall.",
+   "words": [
+    "2 POINT",
+    "KHATRA"
+   ],
+   "words_hi": [
+    "2 पॉइंट",
+    "खतरा"
+   ]
+  },
+  "title": "Chess World Championship ka crown asal mein kaise tay hota hai?"
+ },
+ "status": "written",
+ "timings": [],
+ "topic": {
+  "follows": "ChessBase India Game 9 stream at 2.58M views. Chess is our proven opener, here from the rules angle.",
+  "hooks": [
+   "Chess ki world championship mein 14 game ke baad bhi barabari ho jaye to?",
+   "Armageddon game mein draw ka matlab kisi ek ki jeet kyun hota hai?"
+  ],
+  "id": "wk-2026-12-09-sglearning-long",
+  "summary": "Deep dive into the Gukesh vs Sindarov FIDE World Championship 2026: match format, points, tie-breaks (rapid, blitz, Armageddon), prize fund and Candidates route. Check the FIDE regulations and the current score. Do not repeat the draws video.",
+  "target_minutes": 12,
+  "title": "World Chess Championship ka champion asal mein kaise tay hota hai?",
+  "topic_score": 3,
+  "topic_score_why": [
+   "+1 touches the viewer's own money (in the summary)",
+   "+1 a concrete number",
+   "+1 asks a question"
+  ],
+  "trend": true,
+  "weekly": true
+ },
+ "updated": "2026-12-05T14:11:40+00:00",
+ "writer": "claude"
+}
