@@ -1,0 +1,27 @@
+{
+ "score": 9,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 16,
+   "kind": "captions",
+   "what": "The category pill tag reads 'KAHANI • BADRINATH ST...' with text clipped by ellipsis; similar clipping occurs at 1:07 ('KHOJ • ARCHAEOLOGIC...') and 1:14 ('BAHAS • HISTORICAL G...').",
+   "fix": "Adjust pill container width or font size so the complete reference labels display without truncation."
+  },
+  {
+   "at": 76,
+   "kind": "captions",
+   "what": "Caption displays 'bante hue hain' while the narrator speaks 'bate hue hain' (divided).",
+   "fix": "Correct caption spelling to 'bate hue hain' to accurately reflect the spoken Hindi word."
+  },
+  {
+   "at": 26,
+   "kind": "quality",
+   "what": "Slight AI morphing around the fingers holding the submerged idol in the water.",
+   "fix": "Clean up the hand generation or re-render the frame sequence to maintain consistent finger geometry."
+  }
+ ],
+ "strongest": "Every narrative beat is matched with historically and geographically precise visuals, from the 4 cardinal temples to the vintage 1962 bus on mountain roads.",
+ "weakest": "Metadata tag pills repeatedly truncate source citations with ellipses across multiple scenes.",
+ "lines_heard": 13
+}

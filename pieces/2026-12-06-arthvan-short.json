@@ -154,13 +154,18 @@
  ],
  "id": "2026-12-06-arthvan-short",
  "ids": {
+  "audit": {
+   "faults": 3,
+   "score": 9,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-12-04",
    "drafts": 1,
    "research": 1
   },
   "cost": {
-   "inr": 12.0,
+   "inr": 15.0,
    "usd": 0.50511,
    "voice": 25
   },
@@ -192,7 +197,8 @@
   },
   "watch_redo": [
    10
-  ]
+  ],
+  "yt_id": "1KcUrOywvYY"
  },
  "kind": "short",
  "publish_day": "2026-12-06",
@@ -438,7 +444,7 @@
   },
   "title": "Char Dham mein *Kedarnath* hai hi nahi 🤯"
  },
- "status": "voiced",
+ "status": "uploaded",
  "timings": [
   0.0,
   6.613,
@@ -462,12 +468,13 @@
   ],
   "id": "wk-2026-12-06-arthvan-short",
   "locked": true,
+  "look": "indian-comic",
   "summary": "Badrinath, Dwarka, Puri and Rameswaram, one at each corner of India; tradition credits Adi Shankaracharya (about the 8th century) with fixing the four and the four maths. Check what is tradition and what is recorded, and keep apart the separate 'Chhota Char Dham' of Uttarakhand.",
   "target_minutes": null,
   "title": "Char Dham kaise tay hue? Yeh 4 hi kyun?",
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-05T07:21:30+00:00",
+ "updated": "2026-12-05T13:53:38+00:00",
  "writer": "claude"
 }
