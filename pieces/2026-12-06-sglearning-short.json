@@ -91,6 +91,31 @@
   },
   "drafts": 1,
   "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.07,
+    "luma": 83.5
+   },
+   "cuts_per_10s": 1.9,
+   "dark_share": 0.03,
+   "lifted": 1.299,
+   "luma": 103.1,
+   "seconds": 99,
+   "slow": [
+    [
+     1,
+     0.5
+    ],
+    [
+     7,
+     0.47
+    ],
+    [
+     13,
+     0.4
+    ]
+   ]
+  },
   "music": {
    "by": "Kevin MacLeod (incompetech.com)",
    "licence": "CC BY 4.0",
@@ -117,6 +142,7 @@
    9,
    11
   ],
+  "yt_id": "u9MXRTWySPc",
   "yt_id_replaced": "XMhTjrTJidE"
  },
  "kind": "short",
@@ -350,7 +376,7 @@
   },
   "title": "No-Cost EMI mein *byaaj* kahan chhupa hai? 🤔"
  },
- "status": "voiced",
+ "status": "uploaded",
  "timings": [
   0.0,
   8.034,
@@ -388,6 +414,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-05T13:58:43+00:00",
+ "updated": "2026-12-05T19:21:45+00:00",
  "writer": "claude"
 }
