@@ -160,18 +160,47 @@
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.432746,
+   "inr": 12.0,
+   "usd": 0.50511,
    "voice": 25
   },
-  "drafts": 2
+  "drafts": 2,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Nerves"
+  },
+  "scene_clips": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   9,
+   11,
+   12
+  ],
+  "sound": "track",
+  "watch": {
+   "best_change": "Make frame 2 a map that lights up the four dhams as they are named, so the 'four corners of India' payoff is instantly visual right after the hook.",
+   "issues": 5,
+   "opening": 8,
+   "verdict": "fix"
+  },
+  "watch_redo": [
+   10
+  ]
  },
  "kind": "short",
  "publish_day": "2026-12-06",
  "reasons": [
   "waiting for the founder's moving clips until 05 Dec 18:30 UTC; then the scenes without a clip are painted once",
   "4 Dec 2026: reset. It had been written as the Qin Shi Huang long's Short; the founder's locked topic for this day is Char Dham ('Yes fix'). Written once more from his plan.",
-  "waiting for the founder's moving clips until 05 Dec 18:30 UTC; then the scenes without a clip are painted once"
+  "waiting for the founder's moving clips until 05 Dec 18:30 UTC; then the scenes without a clip are painted once",
+  "review: redrawing 1 picture(s) before upload"
  ],
  "script": {
   "captions": {
@@ -357,7 +386,7 @@
     "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view of two historians in a quiet archive room seen from behind, leaning over a large old cloth map of India with four marked corners, a magnifying glass and stacks of old books, soft window light, no readable text",
+     "prompt": "Photorealistic view of two historians in a quiet archive room seen from behind, leaning over a large old cloth map of India with four marked corners, a magnifying glass and stacks of old books, soft window light, no readable text. Correction after review: Show Indian scholars or an Indian archive or library setting, or an animated map of the dhams being added over centuries.",
      "type": "art"
     },
     "vo": "Kya Shankaracharya ne khud yeh 4 chune? Itihaaskar bante hue hain. Kuch haan kehte hain, kuch kehte hain alag teerth sadiyon mein dheere dheere jude."
@@ -410,7 +439,21 @@
   "title": "Char Dham mein *Kedarnath* hai hi nahi 🤯"
  },
  "status": "voiced",
- "timings": [],
+ "timings": [
+  0.0,
+  6.613,
+  14.733,
+  21.438,
+  28.089,
+  34.225,
+  42.049,
+  48.33,
+  55.995,
+  66.404,
+  73.45,
+  81.374,
+  88.836
+ ],
  "topic": {
   "follows": "Founder, 3 Dec 2026 ('Think more like: how 4 dham decided, why 12 jyotirlinga, who came first, how old earth is, is there life on Mars ... all day to day interesting topics'): a big everyday question, the belief told with respect, then the reason.",
   "hooks": [
@@ -425,6 +468,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-04T14:56:33+00:00",
+ "updated": "2026-12-05T07:21:30+00:00",
  "writer": "claude"
 }

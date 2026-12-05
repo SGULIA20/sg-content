@@ -1,0 +1,82 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,422,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.76,Default,,0,0,0,,Char Dham mein Kedarnath hai hi
+Dialogue: 0,0:00:01.76,0:00:02.20,Default,,0,0,0,,nahi.
+Dialogue: 0,0:00:02.20,0:00:03.96,Default,,0,0,0,,Toh yeh 4 dham chune kisne,
+Dialogue: 0,0:00:03.96,0:00:05.94,Default,,0,0,0,,aur poore Bharat mein yahi 4
+Dialogue: 0,0:00:05.94,0:00:06.16,Default,,0,0,0,,kyun?
+Dialogue: 0,0:00:06.61,0:00:07.49,Default,,0,0,0,,Naksha kholo:
+Dialogue: 0,0:00:07.49,0:00:08.80,Default,,0,0,0,,uttar mein Badrinath,
+Dialogue: 0,0:00:08.80,0:00:09.90,Default,,0,0,0,,purab mein Puri,
+Dialogue: 0,0:00:09.90,0:00:11.43,Default,,0,0,0,,dakshin mein Rameswaram,
+Dialogue: 0,0:00:11.43,0:00:12.53,Default,,0,0,0,,pashchim mein Dwarka,
+Dialogue: 0,0:00:12.53,0:00:14.06,Default,,0,0,0,,desh ke 4 kono par 4
+Dialogue: 0,0:00:14.06,0:00:14.28,Default,,0,0,0,,dham.
+Dialogue: 0,0:00:14.73,0:00:16.09,Default,,0,0,0,,Parampara ke mutabiq,
+Dialogue: 0,0:00:16.09,0:00:17.78,Default,,0,0,0,,yeh naksha ek sanyasi ne banaya,
+Dialogue: 0,0:00:17.78,0:00:18.96,Default,,0,0,0,,Adi Shankaracharya,
+Dialogue: 0,0:00:18.96,0:00:20.14,Default,,0,0,0,,jo Bharat ke ek chhor se
+Dialogue: 0,0:00:20.14,0:00:20.99,Default,,0,0,0,,doosre chhor tak gaye.
+Dialogue: 0,0:00:21.44,0:00:23.07,Default,,0,0,0,,Himalaya mein Badrinath pahunche,
+Dialogue: 0,0:00:23.07,0:00:24.86,Default,,0,0,0,,toh kehte hain Alaknanda ke Narad
+Dialogue: 0,0:00:24.86,0:00:26.33,Default,,0,0,0,,Kund mein Bhagwan Badri ki kaali
+Dialogue: 0,0:00:26.33,0:00:27.64,Default,,0,0,0,,patthar ki moorti padi thi.
+Dialogue: 0,0:00:28.09,0:00:30.04,Default,,0,0,0,,Shankaracharya ne woh moorti paani se
+Dialogue: 0,0:00:30.04,0:00:31.66,Default,,0,0,0,,nikali aur use phir sthapit kiya.
+Dialogue: 0,0:00:31.66,0:00:33.77,Default,,0,0,0,,Lekin kahani yahan khatam nahi hoti.
+Dialogue: 0,0:00:34.23,0:00:36.30,Default,,0,0,0,,Unhone 4 dishaon mein 4 math
+Dialogue: 0,0:00:36.30,0:00:36.76,Default,,0,0,0,,banaye,
+Dialogue: 0,0:00:36.76,0:00:38.60,Default,,0,0,0,,yaani sanyasiyon ke kendra:
+Dialogue: 0,0:00:38.60,0:00:39.29,Default,,0,0,0,,Jyotirmath,
+Dialogue: 0,0:00:39.29,0:00:39.99,Default,,0,0,0,,Govardhan,
+Dialogue: 0,0:00:39.99,0:00:41.60,Default,,0,0,0,,Sharada aur Sringeri.
+Dialogue: 0,0:00:42.05,0:00:42.91,Default,,0,0,0,,Par ek gadbad hai.
+Dialogue: 0,0:00:42.91,0:00:44.45,Default,,0,0,0,,Dakshin ka math Sringeri mein hai,
+Dialogue: 0,0:00:44.45,0:00:45.65,Default,,0,0,0,,Rameswaram mein nahi.
+Dialogue: 0,0:00:45.65,0:00:47.54,Default,,0,0,0,,Toh dakshin ka dham Rameswaram kaise
+Dialogue: 0,0:00:47.54,0:00:47.88,Default,,0,0,0,,bana?
+Dialogue: 0,0:00:48.33,0:00:50.23,Default,,0,0,0,,Bhakton ki ek pyari katha kehti
+Dialogue: 0,0:00:50.23,0:00:50.42,Default,,0,0,0,,hai:
+Dialogue: 0,0:00:50.42,0:00:52.51,Default,,0,0,0,,Vishnu Rameswaram mein snaan karte hain,
+Dialogue: 0,0:00:52.51,0:00:53.46,Default,,0,0,0,,Badrinath mein dhyaan,
+Dialogue: 0,0:00:53.46,0:00:54.41,Default,,0,0,0,,Puri mein bhojan,
+Dialogue: 0,0:00:54.41,0:00:55.55,Default,,0,0,0,,aur Dwarka mein vishram.
+Dialogue: 0,0:00:55.99,0:00:58.88,Default,,0,0,0,,Aur Puranon ki parampara har dham
+Dialogue: 0,0:00:58.88,0:01:00.71,Default,,0,0,0,,ko ek yug se jodti hai:
+Dialogue: 0,0:01:00.71,0:01:02.02,Default,,0,0,0,,Badrinath Satyug,
+Dialogue: 0,0:01:02.02,0:01:03.59,Default,,0,0,0,,Rameswaram Treta,
+Dialogue: 0,0:01:03.59,0:01:04.64,Default,,0,0,0,,Dwarka Dwapar,
+Dialogue: 0,0:01:04.64,0:01:05.95,Default,,0,0,0,,aur Puri Kalyug.
+Dialogue: 0,0:01:06.40,0:01:07.35,Default,,0,0,0,,Lekin sabut dekho.
+Dialogue: 0,0:01:07.35,0:01:09.07,Default,,0,0,0,,Puri ka aaj wala Jagannath mandir
+Dialogue: 0,0:01:09.07,0:01:10.49,Default,,0,0,0,,12vi sadi mein banna shuru hua,
+Dialogue: 0,0:01:10.49,0:01:11.90,Default,,0,0,0,,taambe ki pattiyon par likhe daan
+Dialogue: 0,0:01:11.90,0:01:13.00,Default,,0,0,0,,ke record ke mutabiq.
+Dialogue: 0,0:01:13.45,0:01:15.27,Default,,0,0,0,,Kya Shankaracharya ne khud yeh 4
+Dialogue: 0,0:01:15.27,0:01:15.64,Default,,0,0,0,,chune?
+Dialogue: 0,0:01:15.64,0:01:17.10,Default,,0,0,0,,Itihaaskar bante hue hain.
+Dialogue: 0,0:01:17.10,0:01:18.01,Default,,0,0,0,,Kuch haan kehte hain,
+Dialogue: 0,0:01:18.01,0:01:19.65,Default,,0,0,0,,kuch kehte hain alag teerth sadiyon
+Dialogue: 0,0:01:19.65,0:01:20.92,Default,,0,0,0,,mein dheere dheere jude.
+Dialogue: 0,0:01:21.37,0:01:22.13,Default,,0,0,0,,Aur Kedarnath?
+Dialogue: 0,0:01:22.13,0:01:24.03,Default,,0,0,0,,Woh Uttarakhand ke Chhota Char Dham
+Dialogue: 0,0:01:24.03,0:01:24.78,Default,,0,0,0,,ka hissa hai,
+Dialogue: 0,0:01:24.78,0:01:26.87,Default,,0,0,0,,jo 1962 ke baad pahadon tak
+Dialogue: 0,0:01:26.87,0:01:28.39,Default,,0,0,0,,sadkein banne par mashhoor hua.
+Dialogue: 0,0:01:28.84,0:01:30.29,Default,,0,0,0,,Aur Char Dham naam pehli baar
+Dialogue: 0,0:01:30.29,0:01:30.50,Default,,0,0,0,,kab,
+Dialogue: 0,0:01:30.50,0:01:31.33,Default,,0,0,0,,kisne likha?
+Dialogue: 0,0:01:31.33,0:01:33.00,Default,,0,0,0,,Yeh aaj bhi koi nahi jaanta.
+Dialogue: 0,0:01:33.00,0:01:33.83,Default,,0,0,0,,Rasta saaf hai,
+Dialogue: 0,0:01:33.83,0:01:35.29,Default,,0,0,0,,shuruaat ab bhi rahasya.
