@@ -80,16 +80,43 @@
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.138622,
+   "inr": 27.0,
+   "usd": 0.204038,
    "voice": 14
   },
-  "drafts": 1
+  "drafts": 1,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Clear Air"
+  },
+  "scene_clips": [
+   0,
+   1,
+   5,
+   6,
+   7,
+   8,
+   12
+  ],
+  "sound": "track",
+  "watch": {
+   "best_change": "Open on the hard numbers (cash ₹57,000 vs 'no-cost' EMI ₹60,500+) shown big on screen in the first second, instead of a generic smiling stock shot.",
+   "issues": 5,
+   "opening": 6,
+   "verdict": "fix"
+  },
+  "watch_redo": [
+   9,
+   11
+  ]
  },
  "kind": "short",
  "publish_day": "2026-12-06",
  "reasons": [
-  "waiting for the founder's moving clips until 05 Dec 18:30 UTC; then the scenes without a clip are painted once"
+  "waiting for the founder's moving clips until 05 Dec 18:30 UTC; then the scenes without a clip are painted once",
+  "review: redrawing 2 picture(s) before upload"
  ],
  "script": {
   "captions": {
@@ -245,7 +272,7 @@
     "label": "The Hindu",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic overhead shot of two neat piles of rupee notes side by side on a wooden shop counter, the right pile noticeably taller as a hand adds more notes to it, saturated warm light",
+     "prompt": "Photorealistic overhead shot of two neat piles of rupee notes side by side on a wooden shop counter, the right pile noticeably taller as a hand adds more notes to it, saturated warm light. Correction after review: Replace the image with a clean side-by-side graphic: 'Cash ₹57,000' vs 'No-Cost EMI ₹60,500+'.",
      "type": "art"
     },
     "vo": "Maan lo koi cheez cash mein 57,000 ki mil rahi hai. Fee aur GST jodo, toh EMI waala 60,500 se zyada de deta hai."
@@ -269,7 +296,7 @@
     "label": "RBI",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic close-up of a young Indian man at a shop counter holding a printed charge slip up to the light and running his finger down it line by line, concentrated expression from the side, warm evening light, no readable text",
+     "prompt": "Photorealistic close-up of a young Indian man at a shop counter holding a printed charge slip up to the light and running his finger down it line by line, concentrated expression from the side, warm evening light, no readable text. Correction after review: Show a phone or checkout screen with the EMI breakdown: price, interest, discount.",
      "type": "art"
     },
     "vo": "Toh EMI chunne se pehle woh screen padho. RBI ka niyam hai, card company ko asli daam, byaaj aur discount alag alag dikhana padega."
@@ -316,7 +343,22 @@
   "title": "No-Cost EMI mein *byaaj* kahan chhupa hai? 🤔"
  },
  "status": "voiced",
- "timings": [],
+ "timings": [
+  0.0,
+  8.034,
+  15.255,
+  23.565,
+  29.472,
+  35.833,
+  42.898,
+  51.32,
+  56.803,
+  62.182,
+  70.175,
+  76.597,
+  83.553,
+  89.922
+ ],
  "topic": {
   "follows": "Founder's Studio hints: a direct consumer saving or trap opens best (68% stayed vs 26% for vague premises). The topic has not been covered yet.",
   "hooks": [
@@ -337,6 +379,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-04T09:27:12+00:00",
+ "updated": "2026-12-05T07:25:05+00:00",
  "writer": "claude"
 }
