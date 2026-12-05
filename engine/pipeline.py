@@ -56,6 +56,7 @@ class Deps:
     audit: Callable = None       # (piece, video) -> the full audit of the finished file, with its sound (engine/audit.py); report only
     intro_notify: Callable = None  # (text) -> None: set, the founder's 10-second avatar intro is asked for before every upload (engine/intro.py, 4 Nov 2026)
     watch: Callable = None         # (piece, video, out_dir) -> None: Claude looks at the finished video before upload, report only (engine/watch.py, 24 Nov 2026)
+    look: Callable = None          # (piece, video) -> None: brightness, dark seconds, cuts and slow motion measured before upload; a dark Short is lifted (engine/look.py, 5 Dec 2026)
 
 
 def _jsonable(d: dict) -> dict:
@@ -803,6 +804,11 @@ def _make(piece: Piece, deps: Deps, root: Path = ROOT, dry_run: bool = False, pa
                 return piece
         except Exception as e:                                           # a bonus check: it never stops a video
             print(f"watch skipped for {piece.id}: {secrets.scrub(str(e))[:200]}", flush=True)
+    if deps.look is not None:                                            # 5 Dec 2026: the look is measured, not only the content
+        try:
+            deps.look(piece, video)
+        except Exception as e:                                           # a bonus check: it never stops a video
+            print(f"look skipped for {piece.id}: {secrets.scrub(str(e))[:200]}", flush=True)
     # 10: the founder's intro first (engine/intro.py: his clip composed in, or ask and wait, or plain at the deadline), then the upload
     if deps.intro_notify is not None and intro.enabled(piece):
         action = intro.before_upload(piece, root, out_dir, deps.intro_notify)
@@ -940,6 +946,7 @@ def real_deps(root: Path = ROOT, env=None) -> Deps:
                 voice_batch=lambda piece, texts, vid: "now" if due_soon(piece) else voicebatch.voice_piece(piece, texts, vid),
                 art_batch=lambda piece, jobs: "now" if due_soon(piece) else artbatch.paint_piece(piece, jobs), voice_check=voice.transcribe,
                 animate_card=newscard.animate, intro_notify=telegram.send, slot_holders=slot_holders_fn,
+                look=lambda piece, video: __import__("engine.look", fromlist=["check"]).check(piece, video, root, notify=telegram.send),
                 watch=lambda piece, video, out_dir: __import__("engine.watch", fromlist=["look"]).look(piece, video, out_dir, notify=telegram.send),
                 audit=lambda piece, video: audit_and_share(piece, video, root))
     # voice.batched (several scenes per TTS request) stays unwired: on 22 Oct 2026 the model's paragraph pauses were not distinct enough
