@@ -1,0 +1,84 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,422,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.50,Default,,0,0,0,,Health insurance claim mein bill ka
+Dialogue: 0,0:00:01.50,0:00:03.00,Default,,0,0,0,,bada hissa kyun kat jaata hai?
+Dialogue: 0,0:00:03.00,0:00:03.33,Default,,0,0,0,,Socho,
+Dialogue: 0,0:00:03.33,0:00:04.00,Default,,0,0,0,,policy thi,
+Dialogue: 0,0:00:04.00,0:00:05.50,Default,,0,0,0,,phir bhi counter pe lakhon maange
+Dialogue: 0,0:00:05.50,0:00:05.67,Default,,0,0,0,,gaye.
+Dialogue: 0,0:00:06.12,0:00:07.56,Default,,0,0,0,,Yeh sab policy ki ek chhoti
+Dialogue: 0,0:00:07.56,0:00:08.69,Default,,0,0,0,,si line se hota hai,
+Dialogue: 0,0:00:08.69,0:00:10.13,Default,,0,0,0,,jise room rent ki limit kehte
+Dialogue: 0,0:00:10.13,0:00:10.29,Default,,0,0,0,,hain,
+Dialogue: 0,0:00:10.29,0:00:11.90,Default,,0,0,0,,aur zyaadatar log ise padhte hi
+Dialogue: 0,0:00:11.90,0:00:12.22,Default,,0,0,0,,nahi.
+Dialogue: 0,0:00:12.67,0:00:14.79,Default,,0,0,0,,Room rent limit yaani insurance company
+Dialogue: 0,0:00:14.79,0:00:15.94,Default,,0,0,0,,sirf ek tay kiraye tak ka
+Dialogue: 0,0:00:15.94,0:00:16.59,Default,,0,0,0,,kamra degi.
+Dialogue: 0,0:00:16.59,0:00:17.90,Default,,0,0,0,,Usse mehenga kamra liya,
+Dialogue: 0,0:00:17.90,0:00:19.04,Default,,0,0,0,,toh farak aapki jeb se.
+Dialogue: 0,0:00:19.49,0:00:20.43,Default,,0,0,0,,Ab ghar wale sochte hain,
+Dialogue: 0,0:00:20.43,0:00:21.77,Default,,0,0,0,,chalo deluxe room le lete hain,
+Dialogue: 0,0:00:21.77,0:00:23.12,Default,,0,0,0,,thoda zyada kiraya hi toh bharna
+Dialogue: 0,0:00:23.12,0:00:23.52,Default,,0,0,0,,padega,
+Dialogue: 0,0:00:23.52,0:00:24.60,Default,,0,0,0,,papa aaram se rahenge.
+Dialogue: 0,0:00:25.05,0:00:26.11,Default,,0,0,0,,Logic seedha lagta hai,
+Dialogue: 0,0:00:26.11,0:00:27.77,Default,,0,0,0,,kyunki kiraye ka farak chhota hota
+Dialogue: 0,0:00:27.77,0:00:27.92,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:27.92,0:00:29.13,Default,,0,0,0,,Lekin yahan asli twist hai,
+Dialogue: 0,0:00:29.13,0:00:30.49,Default,,0,0,0,,jo hospital ka bill likhte waqt
+Dialogue: 0,0:00:30.49,0:00:31.25,Default,,0,0,0,,chhupa rehta hai.
+Dialogue: 0,0:00:31.70,0:00:33.38,Default,,0,0,0,,Private hospital mein kamra badla,
+Dialogue: 0,0:00:33.38,0:00:34.91,Default,,0,0,0,,toh surgeon ki fees aur operation
+Dialogue: 0,0:00:34.91,0:00:36.45,Default,,0,0,0,,theatre ka kharcha bhi badal jaata
+Dialogue: 0,0:00:36.45,0:00:36.60,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:36.60,0:00:37.67,Default,,0,0,0,,Har cheez room ke hisaab se
+Dialogue: 0,0:00:37.67,0:00:38.13,Default,,0,0,0,,lagti hai.
+Dialogue: 0,0:00:38.58,0:00:40.29,Default,,0,0,0,,Mehenge kamre ke saath ilaaj ka
+Dialogue: 0,0:00:40.29,0:00:41.83,Default,,0,0,0,,kharcha aam taur par 20 percent
+Dialogue: 0,0:00:41.83,0:00:42.51,Default,,0,0,0,,badh jaata hai.
+Dialogue: 0,0:00:42.51,0:00:44.22,Default,,0,0,0,,Kai hospitals mein yeh 30 percent
+Dialogue: 0,0:00:44.22,0:00:44.91,Default,,0,0,0,,tak jaata hai.
+Dialogue: 0,0:00:45.35,0:00:46.88,Default,,0,0,0,,Maan lo limit se double kamra
+Dialogue: 0,0:00:46.88,0:00:47.05,Default,,0,0,0,,liya.
+Dialogue: 0,0:00:47.05,0:00:48.07,Default,,0,0,0,,Toh company doctor,
+Dialogue: 0,0:00:48.07,0:00:48.75,Default,,0,0,0,,operation,
+Dialogue: 0,0:00:48.75,0:00:49.94,Default,,0,0,0,,sab ka bill bhi aadha hi
+Dialogue: 0,0:00:49.94,0:00:50.28,Default,,0,0,0,,degi.
+Dialogue: 0,0:00:50.73,0:00:52.90,Default,,0,0,0,,Ise proportionate deduction kehte hain:
+Dialogue: 0,0:00:52.90,0:00:54.41,Default,,0,0,0,,kamre ka jitna hissa kata,
+Dialogue: 0,0:00:54.41,0:00:55.58,Default,,0,0,0,,utna hi poore bill se,
+Dialogue: 0,0:00:55.58,0:00:56.75,Default,,0,0,0,,aur baaki aapki jeb se.
+Dialogue: 0,0:00:56.75,0:00:58.42,Default,,0,0,0,,Yeh investment advice nahi hai.
+Dialogue: 0,0:00:58.87,0:01:00.50,Default,,0,0,0,,Lekin har cheez nahi kat sakti.
+Dialogue: 0,0:01:00.50,0:01:00.87,Default,,0,0,0,,IRDAI,
+Dialogue: 0,0:01:00.87,0:01:02.87,Default,,0,0,0,,yaani insurance ka regulator,
+Dialogue: 0,0:01:02.87,0:01:03.77,Default,,0,0,0,,kehta hai dawaiyan,
+Dialogue: 0,0:01:03.77,0:01:04.50,Default,,0,0,0,,consumables,
+Dialogue: 0,0:01:04.50,0:01:05.77,Default,,0,0,0,,implants aur jaanch ke test is
+Dialogue: 0,0:01:05.77,0:01:07.05,Default,,0,0,0,,katauti se bahar hain.
+Dialogue: 0,0:01:07.50,0:01:08.82,Default,,0,0,0,,ICU ka bill bhi aise nahi
+Dialogue: 0,0:01:08.82,0:01:09.27,Default,,0,0,0,,kat sakta,
+Dialogue: 0,0:01:09.27,0:01:10.60,Default,,0,0,0,,kyunki ICU mein room ki alag
+Dialogue: 0,0:01:10.60,0:01:11.93,Default,,0,0,0,,category hoti hi nahi.
+Dialogue: 0,0:01:12.38,0:01:13.80,Default,,0,0,0,,Jo hospital har kamre ke liye
+Dialogue: 0,0:01:13.80,0:01:14.90,Default,,0,0,0,,ek hi rate leta hai,
+Dialogue: 0,0:01:14.90,0:01:16.32,Default,,0,0,0,,wahan yeh katauti mana hai.
+Dialogue: 0,0:01:16.32,0:01:17.90,Default,,0,0,0,,Aur policy ki non-payable list bhi
+Dialogue: 0,0:01:17.90,0:01:18.53,Default,,0,0,0,,ek baar padhiye.
+Dialogue: 0,0:01:18.98,0:01:19.97,Default,,0,0,0,,Claim kiraye ne nahi,
+Dialogue: 0,0:01:19.97,0:01:21.44,Default,,0,0,0,,kamre se jude poore bill ne
+Dialogue: 0,0:01:21.44,0:01:21.77,Default,,0,0,0,,kaata.
+Dialogue: 0,0:01:21.77,0:01:23.25,Default,,0,0,0,,Aapke ghar ki policy mein room
+Dialogue: 0,0:01:23.25,0:01:24.56,Default,,0,0,0,,rent limit kitni likhi hai?

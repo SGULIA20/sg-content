@@ -54,17 +54,71 @@
  ],
  "id": "2026-12-07-sglearning-short",
  "ids": {
+  "audit": {
+   "faults": 1,
+   "score": 9,
+   "verdict": "publish"
+  },
   "budget": {
    "day": "2026-12-05",
    "drafts": 1,
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.19396,
+   "inr": 21.0,
+   "usd": 0.254024,
    "voice": 13
   },
-  "drafts": 1
+  "drafts": 1,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.12,
+    "luma": 92.4
+   },
+   "cuts_per_10s": 2.5,
+   "dark_share": 0.1,
+   "lifted": 1.182,
+   "luma": 104.6,
+   "seconds": 88,
+   "slow": [
+    [
+     2,
+     0.61
+    ],
+    [
+     3,
+     0.59
+    ],
+    [
+     6,
+     0.58
+    ]
+   ]
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Jellyfish in Space"
+  },
+  "scene_clips": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   7,
+   12
+  ],
+  "sound": "track",
+  "watch": {
+   "best_change": "Open with the actual rupee shock on screen (a bill showing a lakhs-level deduction) and visualise the double-room math, so viewers see the twist instead of only hearing it.",
+   "issues": 4,
+   "opening": 6,
+   "verdict": "fix"
+  },
+  "watch_redo": [],
+  "yt_id": "hOIF7Ivei0M"
  },
  "kind": "short",
  "publish_day": "2026-12-07",
@@ -278,8 +332,22 @@
   },
   "title": "Health *claim* mein bill kyun kat gaya? 🏥"
  },
- "status": "voiced",
- "timings": [],
+ "status": "uploaded",
+ "timings": [
+  0.0,
+  6.117,
+  12.667,
+  19.489,
+  25.047,
+  31.698,
+  38.582,
+  45.355,
+  50.728,
+  58.868,
+  67.495,
+  72.376,
+  78.985
+ ],
  "topic": {
   "follows": "Founder's Studio hints: consumer-saving hooks held viewers and health-claim cuts were suggested. A direct money scare for India.",
   "hooks": [
@@ -287,6 +355,7 @@
    "Room rent ki ek line poore claim ko kitna kaat deti hai?"
   ],
   "id": "wk-2026-12-07-sglearning-short",
+  "look": "claymation",
   "summary": "Explains room-rent capping and proportionate deduction, plus non-payable consumables. Check IRDAI rules, a worked example with a Rs 5,000 room cap, and the list of consumables in the policy wording.",
   "target_minutes": null,
   "title": "Health insurance claim mein 40% kaat kyun jaata hai?",
@@ -300,6 +369,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-05T16:35:14+00:00",
+ "updated": "2026-12-06T07:28:41+00:00",
  "writer": "claude"
 }
