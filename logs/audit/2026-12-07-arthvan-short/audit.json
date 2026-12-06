@@ -1,0 +1,33 @@
+{
+ "score": 7,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 42,
+   "kind": "narration",
+   "what": "There is an audio editing artifact where the narrator starts saying 'Dharm pan...' before being cut off by the next sentence.",
+   "fix": "Trim the audio track to remove the aborted take snippet ('Dharm pan...') before 'Valmiki Ramayan ke'."
+  },
+  {
+   "at": 36,
+   "kind": "captions",
+   "what": "The source attribution pill text is cut off with an ellipsis as 'PARAMPARA • VALMIKI RAMA...'.",
+   "fix": "Adjust pill width or text size so 'VALMIKI RAMAYAN' displays completely."
+  },
+  {
+   "at": 29,
+   "kind": "quality",
+   "what": "Style inconsistency: character model switches abruptly to a modern dark-fantasy CGI aesthetic with an unrecognizable modern outfit.",
+   "fix": "Use visuals that maintain consistent costume and artistic depiction matching the earlier classical Ramayana scenes."
+  },
+  {
+   "at": 46,
+   "kind": "quality",
+   "what": "The hand pointing at the manuscript displays warped, unnatural AI finger anatomy.",
+   "fix": "Replace or regenerate the B-roll shot with clean hand anatomy."
+  }
+ ],
+ "strongest": "The hook immediately challenges a widespread mythological misconception with clear pacing and engaging source-based inquiry.",
+ "weakest": "The stray voice artifact at 0:42 breaks narrative immersion and signals an uncleaned cut in post-production.",
+ "lines_heard": 12
+}
