@@ -1,14 +1,83 @@
 {
- "week_of": "2026-12-05",
- "generated": "2026-12-05T05:34:11+00:00",
+ "week_of": "2026-12-06",
+ "generated": "2026-12-06T05:30:47+00:00",
  "entries": {
-  "2026-12-07-sglearning-short": {
-   "id": "wk-2026-12-07-sglearning-short",
-   "title": "Health insurance claim mein 40% kaat kyun jaata hai?",
-   "summary": "Explains room-rent capping and proportionate deduction, plus non-payable consumables. Check IRDAI rules, a worked example with a Rs 5,000 room cap, and the list of consumables in the policy wording.",
+  "2026-12-08-sglearning-short": {
+   "id": "wk-2026-12-08-sglearning-short",
+   "title": "GTA jaisa game banane mein kitne arab lagte hain?",
+   "summary": "Why a top game costs hundreds of millions of dollars. Check the reported GTA V cost (about 265 million dollars with marketing), the team sizes, and the budget figures for Rockstar's GTA 6, which are reported but not official.",
    "hooks": [
-    "Hospital bill 5 lakh ka tha, insurance ne 3 lakh hi diye. Kaise?",
-    "Room rent ki ek line poore claim ko kitna kaat deti hai?"
+    "GTA banane mein 265 million dollar lage.",
+    "Ek game film se mehnga kyun hai?"
+   ],
+   "weekly": true,
+   "topic_score": 2,
+   "topic_score_why": [
+    "+1 a concrete number",
+    "+1 asks a question"
+   ],
+   "follows": "GTA 6 videos are on top of the India chart (MrBeast Gaming 11.5M views). Worldwide topic, with the cost angle that suits our explainer style.",
+   "trend": true
+  },
+  "2026-12-09-sglearning-short": {
+   "id": "wk-2026-12-09-sglearning-short",
+   "title": "Antibiotic aadha chhod diya to kya hota hai?",
+   "summary": "Why stopping a course early can help resistant bacteria survive. Check the WHO and CDC statements on antimicrobial resistance, plus the recent debate over whether the 'finish the course' rule needs to change.",
+   "hooks": [
+    "Antibiotic aadha chhodna kitna khatarnak hai?",
+    "Doctor ka course poora karne ka rule sach hai?"
+   ],
+   "weekly": true,
+   "topic_score": 2,
+   "topic_score_why": [
+    "+1 a choice the viewer faces",
+    "+1 asks a question"
+   ],
+   "follows": "A direct consumer-health hook, in line with the Gemini tip that direct personal questions hold viewers. It is not about India alone.",
+   "trend": true
+  },
+  "2026-12-10-sglearning-short": {
+   "id": "wk-2026-12-10-sglearning-short",
+   "title": "Tsunami se pehle samundar peeche kyun hat jata hai?",
+   "summary": "Why the sea draws back before a tsunami wave and why people walk toward the shore. Check the drawdown mechanism (the wave trough arrives first) and the 2004 Indian Ocean tsunami warning signs from NOAA or UNESCO.",
+   "hooks": [
+    "Samundar achanak peeche gaya, ab kya?",
+    "Tsunami se pehle pani kahan jaata hai?"
+   ],
+   "weekly": true,
+   "topic_score": 1,
+   "topic_score_why": [
+    "+1 asks a question"
+   ],
+   "follows": "A tsunami survival game video is trending (Tyro Gaming 1.75M views). We take the real science behind it.",
+   "trend": true
+  },
+  "2026-12-11-sglearning-long": {
+   "id": "wk-2026-12-11-sglearning-long",
+   "title": "Marvel kabhi diwaliya tha: Iron Man ne company kaise bachayi?",
+   "summary": "Marvel filed for bankruptcy in 1996, sold off film rights, and bet on Iron Man in 2008. Disney bought it in 2009 for about 4 billion dollars. Check the dates, the Chapter 11 filing, the budget, and the box office of Iron Man (2008).",
+   "hooks": [
+    "Marvel 1996 mein diwaliya ho gaya tha.",
+    "Iron Man ko koi star lene ko taiyaar nahi tha, phir kya hua?"
+   ],
+   "weekly": true,
+   "topic_score": 4,
+   "topic_score_why": [
+    "+1 touches the viewer's own money (in the summary)",
+    "+1 a choice the viewer faces",
+    "+1 a concrete number",
+    "+1 asks a question"
+   ],
+   "follows": "The Iron Man reveal trailer is the top chart item (19.3M views). Our Avengers long opened on a famous name plus a big number and held viewers.",
+   "trend": true
+  },
+  "2026-12-11-sglearning-short": {
+   "id": "wk-2026-12-11-sglearning-short",
+   "title": "Credit card ka minimum due bharne par byaaj kitna lagta hai?",
+   "summary": "What happens to interest when only the minimum due is paid: the loss of the interest-free period and the interest on the whole balance. Check RBI rules and typical Indian card rates of about 36-42% a year, with a worked example.",
+   "hooks": [
+    "Minimum due bhara, 40 percent byaaj laga.",
+    "Bill kam dikhta hai, kharcha kitna badhta hai?"
    ],
    "weekly": true,
    "topic_score": 5,
@@ -17,16 +86,34 @@
     "+1 a concrete number",
     "+1 asks a question"
    ],
-   "follows": "Founder's Studio hints: consumer-saving hooks held viewers and health-claim cuts were suggested. A direct money scare for India.",
+   "follows": "The minimum-due long was our best performer. The Gemini notes ask for one direct consumer question per title.",
    "trend": true
   },
-  "2026-12-08-sglearning-short": {
-   "id": "wk-2026-12-08-sglearning-short",
-   "title": "Marvel ko Iron Man ko wapas lana kyun pada?",
-   "summary": "Covers the Marvel Iron Man official reveal trailer, the most-watched item on the India chart. Explains why studios revive famous characters. Check the trailer date, the views, and the character's role in the earlier films.",
+  "2026-12-12-sglearning-short": {
+   "id": "wk-2026-12-12-sglearning-short",
+   "title": "Cricket ki gend hawa mein swing kaise karti hai?",
+   "summary": "The physics of swing: the seam, one polished side, boundary-layer airflow, and reverse swing. Check the explanations from a physics source and the ICC rules on ball condition.",
    "hooks": [
-    "Marvel ka Iron Man trailer 1.7 crore views par, aakhir kyun?",
-    "Tony Stark ke baad Marvel ne Iron Man ko phir kyun nikala?"
+    "Gend 10 inch mudti hai, kaise?",
+    "Reverse swing ka raaz kya hai?"
+   ],
+   "weekly": true,
+   "topic_score": 3,
+   "topic_score_why": [
+    "+1 a choice the viewer faces",
+    "+1 a concrete number",
+    "+1 asks a question"
+   ],
+   "follows": "Cricket is a sports subject viewers worldwide recognise, and the chess and esports demand on the charts shows our audience likes sport. It is a plain science an",
+   "trend": true
+  },
+  "2026-12-13-sglearning-short": {
+   "id": "wk-2026-12-13-sglearning-short",
+   "title": "Australia ne emu se jung kyun haari thi?",
+   "summary": "The 1932 Emu War in Western Australia: soldiers with machine guns against about 20,000 emus. Check the dates, the ammunition used, the official count, and why the operation was called off.",
+   "hooks": [
+    "Fauj emu se haar gayi, sach mein.",
+    "Machine gun vs 20,000 emu, kaun jeeta?"
    ],
    "weekly": true,
    "topic_score": 2,
@@ -34,16 +121,50 @@
     "+1 a concrete number",
     "+1 asks a question"
    ],
-   "follows": "Top of the India trending chart at 17.8M views. Film business, worldwide appeal.",
+   "follows": "A strange but true story, which the founder's brief for the channel allows. It is a worldwide subject and shareable.",
    "trend": true
   },
-  "2026-12-09-sglearning-long": {
-   "id": "wk-2026-12-09-sglearning-long",
-   "title": "World Chess Championship ka champion asal mein kaise tay hota hai?",
-   "summary": "Deep dive into the Gukesh vs Sindarov FIDE World Championship 2026: match format, points, tie-breaks (rapid, blitz, Armageddon), prize fund and Candidates route. Check the FIDE regulations and the current score. Do not repeat the draws video.",
+  "2026-12-14-sglearning-long": {
+   "id": "wk-2026-12-14-sglearning-long",
+   "title": "Apollo 13: chaand ke raaste mein kharab hua yaan wapas kaise aaya?",
+   "summary": "The April 1970 oxygen tank explosion, the lunar module used as a lifeboat, and the carbon dioxide filter fix. Check the dates, the crew, the time to splashdown, and the NASA mission report.",
    "hooks": [
-    "Chess ki world championship mein 14 game ke baad bhi barabari ho jaye to?",
-    "Armageddon game mein draw ka matlab kisi ek ki jeet kyun hota hai?"
+    "Apollo 13 mein oxygen tank phat gaya.",
+    "Teen astronaut 4 din bina ghar ke raaste, kaise bache?"
+   ],
+   "weekly": true,
+   "topic_score": 2,
+   "topic_score_why": [
+    "+1 a concrete number",
+    "+1 asks a question"
+   ],
+   "follows": "Our Voyager video was already done, so this is a different story from the same space field. Big-story long format. Space is a recurring winner for us.",
+   "trend": true
+  },
+  "2026-12-14-sglearning-short": {
+   "id": "wk-2026-12-14-sglearning-short",
+   "title": "Aapka password kitne second mein toot sakta hai?",
+   "summary": "How long it takes to crack passwords by length and type, using the published hardware benchmarks. Check the most common passwords (for example 123456) in NordPass-type annual lists and the rules of thumb from NIST.",
+   "hooks": [
+    "123456 password 1 second mein khula.",
+    "Aapka password kitne second ka hai?"
+   ],
+   "weekly": true,
+   "topic_score": 2,
+   "topic_score_why": [
+    "+1 a concrete number",
+    "+1 asks a question"
+   ],
+   "follows": "Short, direct consumer security question, in line with the advice to avoid vague premises.",
+   "trend": true
+  },
+  "2026-12-15-sglearning-short": {
+   "id": "wk-2026-12-15-sglearning-short",
+   "title": "Train ticket ka asli kharcha kitna hai, aap kitna dete hain?",
+   "summary": "Indian Railways recovers only part of the cost of carrying a passenger. Check the latest Railway Ministry or CAG figures (cost per 100 rupees earned for passenger service) and which classes are subsidised.",
+   "hooks": [
+    "100 rupaye kamane mein railway 100 se zyada lagati hai.",
+    "Aapke ticket par kitna subsidy hai?"
    ],
    "weekly": true,
    "topic_score": 3,
@@ -52,190 +173,52 @@
     "+1 a concrete number",
     "+1 asks a question"
    ],
-   "follows": "ChessBase India Game 9 stream at 2.58M views. Chess is our proven opener, here from the rules angle.",
-   "trend": true
-  },
-  "2026-12-09-sglearning-short": {
-   "id": "wk-2026-12-09-sglearning-short",
-   "title": "Digital arrest scam mein log lakhon kaise gawa dete hain?",
-   "summary": "Explains the fake CBI or police video-call scam script step by step and why victims comply. Check I4C and MHA loss figures and the official line that no agency arrests anyone over video call.",
-   "hooks": [
-    "Video call par koi bole 'aap digital arrest hain', to asli sach kya hai?",
-    "Ek phone call mein 50 lakh kaise chale jaate hain?"
-   ],
-   "weekly": true,
-   "topic_score": 6,
-   "topic_score_why": [
-    "+3 a scare or a crash",
-    "+1 a choice the viewer faces",
-    "+1 a concrete number",
-    "+1 asks a question"
-   ],
-   "follows": "Scam is a named world and India theme; a consumer scare. Checkable against government advisories.",
-   "trend": true
-  },
-  "2026-12-10-sglearning-short": {
-   "id": "wk-2026-12-10-sglearning-short",
-   "title": "Skibidi Toilet ke 83 episode ne YouTube ko kaise hila diya?",
-   "summary": "Explains how a YouTube animated series made with Source Filmmaker became a global kids' phenomenon. Check the creator, the launch year, the episode count and the views.",
-   "hooks": [
-    "Skibidi toilet 83 ko 46 lakh views, ek toilet wale cartoon ko?",
-    "Ye series bachchon mein itni viral kaise hui?"
-   ],
-   "weekly": true,
-   "topic_score": 2,
-   "topic_score_why": [
-    "+1 a concrete number",
-    "+1 asks a question"
-   ],
-   "follows": "Skibidi toilet 83 at 4.6M views on the US chart. Internet culture explained plainly.",
-   "trend": true
-  },
-  "2026-12-11-sglearning-long": {
-   "id": "wk-2026-12-11-sglearning-long",
-   "title": "Gold loan lene se pehle RBI ke naye niyam kya kehte hain?",
-   "summary": "Explains how a gold loan works: loan-to-value cap, bullet repayment, interest, auction risk. Check the RBI directions on gold loans, the LTV for small loans, and an EMI vs bullet cost example. Not a gold price video.",
-   "hooks": [
-    "Gold loan mein 100 gram sone par kitna paisa milta hai?",
-    "Sone ki keemat girne par bank aapka sona bech sakta hai?"
-   ],
-   "weekly": true,
-   "topic_score": 6,
-   "topic_score_why": [
-    "+3 touches the viewer's own money",
-    "+1 a choice the viewer faces",
-    "+1 a concrete number",
-    "+1 asks a question"
-   ],
-   "follows": "Gold loan video at 1.76M views in the Hindi list. Fresh angle, since gold price falls are already covered.",
-   "trend": true
-  },
-  "2026-12-11-sglearning-short": {
-   "id": "wk-2026-12-11-sglearning-short",
-   "title": "Chocolate itni mehengi kyun hui?",
-   "summary": "Explains the cocoa price spike from West African crop losses to the retail price of a bar. Check ICE cocoa futures peaks, Ivory Coast and Ghana output shares, and the latest prices.",
-   "hooks": [
-    "Cocoa ka bhav ek saal mein kai guna kaise hua?",
-    "Aapki chocolate bar mein cocoa ka kharcha kitna hota hai?"
-   ],
-   "weekly": true,
-   "topic_score": 1,
-   "topic_score_why": [
-    "+1 asks a question"
-   ],
-   "follows": "Price-shock subject seen worldwide. Counterintuitive-question format.",
-   "trend": true
-  },
-  "2026-12-12-sglearning-short": {
-   "id": "wk-2026-12-12-sglearning-short",
-   "title": "Roz 10,000 kadam ka rule kahan se aaya?",
-   "summary": "The 10,000-step goal came from a 1960s Japanese pedometer campaign, not from medical research. Check the Manpo-kei story and newer studies, such as the Lancet Public Health 2025 analysis, showing benefits well below 10,000.",
-   "hooks": [
-    "10,000 steps ka rule ek company ke naam se aaya, sach?",
-    "Kitne kadam chalna asal mein kaafi hai?"
-   ],
-   "weekly": true,
-   "topic_score": 2,
-   "topic_score_why": [
-    "+1 a concrete number",
-    "+1 asks a question"
-   ],
-   "follows": "Health myth, counterintuitive hook. Worldwide appeal.",
-   "trend": true
-  },
-  "2026-12-13-sglearning-short": {
-   "id": "wk-2026-12-13-sglearning-short",
-   "title": "Australia ek jung emu se kaise haar gayi?",
-   "summary": "The 1932 Emu War in Western Australia: soldiers with machine guns, little success against emus. Check dates, rounds fired, kill estimates and the Hansard record.",
-   "hooks": [
-    "Fauj ne machine gun se emu par hamla kiya, jeet kiski hui?",
-    "1932 mein Australia ne paaltu panchhiyon se jung kyun ladi?"
-   ],
-   "weekly": true,
-   "topic_score": 2,
-   "topic_score_why": [
-    "+1 a concrete number",
-    "+1 asks a question"
-   ],
-   "follows": "Strange true story slot. Verifiable history, a worldwide audience.",
-   "trend": true
-  },
-  "2026-12-14-sglearning-long": {
-   "id": "wk-2026-12-14-sglearning-long",
-   "title": "AI chatbot ke data centre kitni bijli kha rahe hain?",
-   "summary": "Explains the electricity and water demand of AI data centres and why it is growing. Check IEA Energy and AI report figures (about 415 TWh in 2024), the country shares and projections to 2030.",
-   "hooks": [
-    "Ek AI sawal par kitni bijli lagti hai?",
-    "Data centre ki bijli ka bill poori duniya mein kitna hai?"
-   ],
-   "weekly": true,
-   "topic_score": 2,
-   "topic_score_why": [
-    "+1 a choice the viewer faces",
-    "+1 asks a question"
-   ],
-   "follows": "Follows our ChatGPT video and the tech interest. A big story worldwide, enough for ten minutes.",
-   "trend": true
-  },
-  "2026-12-14-sglearning-short": {
-   "id": "wk-2026-12-14-sglearning-short",
-   "title": "Mutual fund ka return index se kam kyun aata hai?",
-   "summary": "Explains expense ratio, cash drag and tracking error with a Nifty 50 index fund example. Check an AMC factsheet and the SEBI expense limits.",
-   "hooks": [
-    "Nifty 12% bola, mera fund 11% kyun?",
-    "Index fund mein 1% ka fark 20 saal mein kitna hota hai?"
-   ],
-   "weekly": true,
-   "topic_score": 5,
-   "topic_score_why": [
-    "+3 touches the viewer's own money",
-    "+1 a concrete number",
-    "+1 asks a question"
-   ],
-   "follows": "Studio suggestion on mutual fund returns; direct consumer saving.",
-   "trend": true
-  },
-  "2026-12-15-sglearning-short": {
-   "id": "wk-2026-12-15-sglearning-short",
-   "title": "Cricket ki ball swing kaise hoti hai?",
-   "summary": "Physics of conventional and reverse swing: seam, shiny and rough sides, airflow, humidity. Check an aerodynamic explanation and the laws on ball condition.",
-   "hooks": [
-    "Ek ball hawa mein mud kaise jaati hai bina haath lagaye?",
-    "Reverse swing mein purani ball nayi se zyada kaise ghoomti hai?"
-   ],
-   "weekly": true,
-   "topic_score": 1,
-   "topic_score_why": [
-    "+1 asks a question"
-   ],
-   "follows": "Cricket is a mass-world subject; Panchayat/Pietersen cricket buzz in the Shorts list.",
+   "follows": "An India-focused, consumer-first slot for the mix (India stays under half). It is a plain, numbers-first question.",
    "trend": true
   },
   "2026-12-16-sglearning-long": {
    "id": "wk-2026-12-16-sglearning-long",
-   "title": "GPS Einstein ke bina sahi jagah kyun nahi bata paata?",
-   "summary": "Explains how satellites find your location and why relativity corrections are needed (about 38 microseconds a day). Check the clock numbers, the satellite count and the accuracy claims from official GPS sources.",
+   "title": "Insulin ki khoj: 1 dollar mein patent kyun becha gaya?",
+   "summary": "Banting, Best and Collip in 1921-23, the University of Toronto patent sold for 1 dollar each, and today's insulin prices. Check the Nobel Prize 1923, the first patient (Leonard Thompson), and current US price data.",
    "hooks": [
-    "GPS ki ghadi roz 38 microsecond aage kyun chalti hai?",
-    "Agar Einstein galat hota to Google Maps kitna bhatakta?"
+    "Insulin ka patent sirf 1 dollar mein bika.",
+    "Jis dawai ne jaan bachayi, woh aaj mehngi kyun?"
    ],
    "weekly": true,
-   "topic_score": 3,
+   "topic_score": 1,
    "topic_score_why": [
-    "+1 a choice the viewer faces",
+    "+1 touches the viewer's own money (in the summary)",
+    "-2 a roundup, not one story (in the summary)",
     "+1 a concrete number",
     "+1 asks a question"
    ],
-   "follows": "Science explainer for the 'learn anything' mission. A broad audience in every country.",
+   "follows": "A big health story with a shock number, and the health theme is wanted across countries. A worldwide topic with an untold angle.",
    "trend": true
   },
   "2026-12-16-sglearning-short": {
    "id": "wk-2026-12-16-sglearning-short",
-   "title": "Cheque bounce par jail kab hoti hai?",
-   "summary": "Section 138 of the Negotiable Instruments Act: notice within 30 days, 15 days to pay, penalty up to twice the amount or 2 years' jail. Check timelines on the official text.",
+   "title": "YouTube par 10 lakh views par kitna paisa milta hai?",
+   "summary": "How YouTube pays: RPM versus CPM, the 55% creator share on long videos, and why Shorts pay much less. Check YouTube's Partner Programme terms and a published range of RPM by country.",
    "hooks": [
-    "Cheque bounce hua to kitne din mein notice bhejna zaroori hai?",
-    "Ek bounce cheque se jail tak kaise pahunchte hain?"
+    "10 lakh views, kamai sirf itni?",
+    "Same views, alag desh, alag paisa, kyun?"
+   ],
+   "weekly": true,
+   "topic_score": 2,
+   "topic_score_why": [
+    "+1 a concrete number",
+    "+1 asks a question"
+   ],
+   "follows": "Creators and viral videos fill the Shorts list (Satishh 'fastest growing creators' 5.6M views). A numbers-first angle.",
+   "trend": true
+  },
+  "2026-12-17-sglearning-short": {
+   "id": "wk-2026-12-17-sglearning-short",
+   "title": "Plane ki khidki ke kone gol kyun hote hain?",
+   "summary": "Why aircraft windows are rounded: the 1950s de Havilland Comet crashes, metal fatigue and stress concentration at square corners. Check the Comet accident investigation findings.",
+   "hooks": [
+    "Square khidki ne jahaaz tod diye.",
+    "Plane ki khidki gol kyun hai?"
    ],
    "weekly": true,
    "topic_score": 2,
@@ -243,34 +226,35 @@
     "+1 a scare or a crash (in the summary)",
     "+1 asks a question"
    ],
-   "follows": "Court and law item. A consumer scare in a clear, checkable format.",
-   "trend": true
-  },
-  "2026-12-17-sglearning-short": {
-   "id": "wk-2026-12-17-sglearning-short",
-   "title": "AQI 400 ka matlab aapke phephdon ke liye kya hai?",
-   "summary": "Explains how AQI is calculated, the CPCB category bands, PM2.5 and the health effects. Check CPCB bands and WHO guideline values.",
-   "hooks": [
-    "AQI 400 mein ek din saans lena kitni cigarette ke barabar hai?",
-    "AQI ka number kaise banta hai?"
-   ],
-   "weekly": true,
-   "topic_score": 3,
-   "topic_score_why": [
-    "+1 a choice the viewer faces",
-    "+1 a concrete number",
-    "+1 asks a question"
-   ],
-   "follows": "Winter air-quality concern in North India. Health plus environment.",
+   "follows": "A counterintuitive question hook, as the Gemini advice suggests. A worldwide topic from the technology of travel.",
    "trend": true
   },
   "2026-12-18-sglearning-long": {
    "id": "wk-2026-12-18-sglearning-long",
-   "title": "Ek video game banane mein 1 arab dollar tak kyun lag jaate hain?",
-   "summary": "Breaks down the cost of an AAA game: development years, teams, marketing, platform cuts. Check GTA 6 release status and reported budgets, the Rockstar sales history, and label estimates as estimates.",
+   "title": "Mutual fund ka return index se kam kyun? Poora hisaab",
+   "summary": "A full walk-through of expense ratio, cash drag, tracking error and direct versus regular plans. Check SEBI rules and compare one index fund with its index over five years.",
    "hooks": [
-    "GTA 6 ka intezaar itna lamba kyun khinch gaya?",
-    "Game ka budget Hollywood film se bhi zyada kaise?"
+    "Index fund bhi index se peeche kyun rehta hai?",
+    "1 percent kharcha 20 saal mein kitna khata hai?"
+   ],
+   "weekly": true,
+   "topic_score": 5,
+   "topic_score_why": [
+    "+3 touches the viewer's own money",
+    "+1 a concrete number",
+    "+1 asks a question"
+   ],
+   "follows": "A suggestion from the Gemini notes plus our proven long-form finance audience (FD and credit card longs did best).",
+   "spare": true,
+   "trend": true
+  },
+  "2026-12-18-sglearning-short": {
+   "id": "wk-2026-12-18-sglearning-short",
+   "title": "Skibidi Toilet kisne banaya, aur itna viral kyun hua?",
+   "summary": "The origin of Skibidi Toilet (Alexey Gerasimov's DaFuq!?Boom! channel, 2023), the Source Filmmaker animation, and the later deal with Michael Bay. Check the dates, the episode count, and the view claims.",
+   "hooks": [
+    "Ek aadmi ne toilet se 60 arab views banaye?",
+    "Skibidi Toilet ko bachche kyun dekhte hain?"
    ],
    "weekly": true,
    "topic_score": 2,
@@ -278,71 +262,50 @@
     "+1 a concrete number",
     "+1 asks a question"
    ],
-   "follows": "GTA 6 gameplay videos at 3.7M views and PGL and PMGC esports in the lists. Gaming is a strong area.",
+   "follows": "Skibidi toilet 83 is on the chart (6.79M views). A culture question that adults ask.",
    "trend": true
   },
-  "2026-12-18-sglearning-short": {
-   "id": "wk-2026-12-18-sglearning-short",
-   "title": "Plane ka black box orange kyun hota hai?",
-   "summary": "Explains flight recorders: the flight data recorder and cockpit voice recorder, the orange colour for visibility, the underwater locator beacon and crash survival tests. Check the ICAO and FAA specs.",
+  "2026-12-19-sglearning-short": {
+   "id": "wk-2026-12-19-sglearning-short",
+   "title": "Phone ko 100 percent charge karna nuksan karta hai?",
+   "summary": "What the lithium-ion battery research says on charging to 100% and keeping it plugged in overnight. Check the guidance from Apple, Samsung and battery research (for example Battery University) and the optimised charging features.",
    "hooks": [
-    "Black box ka rang kaala nahi, to naam black box kyun?",
-    "Samundar mein gira black box kaise milta hai?"
+    "Raat bhar charging par lagana galat hai?",
+    "80 percent ka rule sach hai?"
    ],
    "weekly": true,
-   "topic_score": 4,
+   "topic_score": 2,
    "topic_score_why": [
-    "+3 a scare or a crash",
+    "+1 a concrete number",
     "+1 asks a question"
    ],
-   "follows": "Everyday-science question with worldwide appeal.",
+   "follows": "A direct consumer-saving hook of the type that held viewers (68% stayed). A phone question that applies in any country.",
    "trend": true
   },
   "2026-12-21-sglearning-long": {
    "id": "wk-2026-12-21-sglearning-long",
-   "title": "Antibiotic kaam karna band kar de to kya hoga?",
-   "summary": "Explains antimicrobial resistance: how bacteria adapt, misuse of antibiotics, and the burden. Check Lancet 2024 GRAM study (1.14M attributable deaths in 2021, 39M projected by 2050) and the WHO guidance.",
+   "title": "1983 World Cup: India ne West Indies ko kaise haraya?",
+   "summary": "India's win at Lord's on 25 June 1983 as 66-1 underdogs. Check the scores (India 183, West Indies 140), Kapil Dev's 175 against Zimbabwe, the BBC strike gap, and the prize money story.",
    "hooks": [
-    "Ek aam infection se marna phir se kaise mumkin ho sakta hai?",
-    "Antibiotic adhoori khane se bacteria ko kya sikhate hain?"
+    "1983 mein India 183 par out, phir bhi jeeta.",
+    "Kapil Dev ki 175 ki pari ka video kyun nahi hai?"
    ],
    "weekly": true,
-   "topic_score": 5,
+   "topic_score": 2,
    "topic_score_why": [
-    "+3 a scare or a crash",
-    "+1 a choice the viewer faces",
+    "+1 a concrete number",
     "+1 asks a question"
    ],
-   "follows": "Health is a leading world subject and a strong long-form story.",
+   "follows": "A big sports story with a famous name and a shock number, which holds more viewers than an abstract topic. Counts as an India slot, and cricket has global fans.",
    "trend": true
   },
   "2026-12-23-sglearning-long": {
    "id": "wk-2026-12-23-sglearning-long",
-   "title": "Kodak ne digital camera banaya, phir bhi doob kyun gaya?",
-   "summary": "Kodak engineer Steve Sasson built the first digital camera in 1975. The film business, the 2012 bankruptcy filing, and the lessons for companies. Check dates, sales figures and the Fujifilm comparison.",
+   "title": "Chernobyl mein 1986 mein asal mein kya hua tha?",
+   "summary": "The 26 April 1986 reactor explosion: the safety test, the RBMK design flaw, the cover-up, evacuation of Pripyat, and the death-toll estimates. Check UN and IAEA reports, and the common myths such as the 'mutant' stories.",
    "hooks": [
-    "Kodak ne digital camera khud banaya, phir bhi 2012 mein diwaliya kyun?",
-    "Ek company apni hi invention se kaise haar gayi?"
-   ],
-   "weekly": true,
-   "topic_score": 7,
-   "topic_score_why": [
-    "+1 touches the viewer's own money (in the summary)",
-    "+3 a scare or a crash",
-    "+1 a choice the viewer faces",
-    "+1 a concrete number",
-    "+1 asks a question"
-   ],
-   "follows": "Business history story like our Nokia hit, a named giant with a how question.",
-   "trend": true
-  },
-  "2026-12-25-sglearning-long": {
-   "id": "wk-2026-12-25-sglearning-long",
-   "title": "Chernobyl mein 1986 ki raat asal mein kya hua tha?",
-   "summary": "The Chernobyl accident: the reactor test, design flaws, the response, the exclusion zone today. Check IAEA and UNSCEAR reports on deaths and radiation, and separate fact from TV drama.",
-   "hooks": [
-    "Ek safety test ne poora reactor kaise uda diya?",
-    "Chernobyl ke aas paas ab kitna radiation hai?"
+    "Chernobyl mein ek test ne 1986 badal diya.",
+    "Chernobyl ke baare mein sabse badi galatfehmi kya hai?"
    ],
    "weekly": true,
    "topic_score": 3,
@@ -351,21 +314,25 @@
     "+1 a concrete number",
     "+1 asks a question"
    ],
-   "follows": "Strange true story and science disaster, a strong ten-minute narrative.",
+   "follows": "A big world story that can fill ten minutes, with a 'what most people got wrong' angle. The history theme appears only twice this week.",
    "trend": true
   },
-  "2026-12-07-arthvan-short": {
-   "id": "wk-2026-12-07-arthvan-short",
-   "title": "Ravan ne marte waqt Lakshman ko kya sikhaya tha?",
-   "summary": "The popular story says the dying Ravana gave Lakshmana three lessons on Rama's instruction. Tell the scene, then show where it actually comes from. Check whether Valmiki Ramayana's Yuddha Kanda has it at all or whether it comes from later retellings, and name the source.",
+  "2026-12-25-sglearning-long": {
+   "id": "wk-2026-12-25-sglearning-long",
+   "title": "Santa ka laal coat Coca-Cola ne banaya tha, sach ya jhooth?",
+   "summary": "The myth that Coca-Cola invented the red Santa, against the real history of Santa in Thomas Nast drawings and 1930s Haddon Sundblom ads. Check the dates and the sources. Treat it as a marketing and culture story, not a religious one.",
    "hooks": [
-    "Ravan mar raha hai, aur Ram Lakshman ko uske pairon ke paas bhejte hain. Kyun?",
-    "Ravan ki 3 seekh Valmiki Ramayan mein hain bhi ya nahi?"
+    "Santa ka laal coat kisne diya?",
+    "Coca-Cola ne Santa nahi banaya, phir kisne?"
    ],
    "weekly": true,
-   "locked": true,
-   "trend": true,
-   "follows": "Founder, 3 Dec 2026 ('Use this list only for shorts'): 11.4M views in 14 days on this exact story (Stack Bhakti, 3 Dec 2026 search)."
+   "topic_score": 2,
+   "topic_score_why": [
+    "+1 a choice the viewer faces",
+    "+1 asks a question"
+   ],
+   "follows": "25 Dec fits the date as a global festival and the myth angle matches 'what most people got wrong'. It is kept to marketing and not to religion.",
+   "trend": true
   },
   "2026-12-08-arthvan-short": {
    "id": "wk-2026-12-08-arthvan-short",
@@ -987,21 +954,23 @@
    "locked": true
   }
  },
- "notes": [],
+ "notes": [
+  "2026-12-18-sglearning-long: proposal 'Zimbabwe ka 100 trillion ka note: paisa kaagaz kai' dropped (repeat)"
+ ],
  "signals": {
   "sglearning": [
-   "17,829,548 Marvel’s Iron Man | Official Reveal Trailer",
-   "7,106,033 Alaakaa Loova (Tamil) Video Song | OM | Dhanush | Mammootty | Sai Pall",
-   "4,595,507 skibidi toilet 83 (part 3)",
-   "3,747,713 I STARTED ROBBING THE CITY | GTA 6 GAMEPLAY #9",
-   "3,710,008 GTA 5 LIVE  #gta5 #gtav #gaming"
+   "19,356,756 Marvel’s Iron Man | Official Reveal Trailer",
+   "11,572,028 GTA 6 Without Breaking Any Laws!",
+   "8,744,527 Alaakaa Loova (Tamil) Video Song | OM | Dhanush | Mammootty | Sai Pall",
+   "6,825,668 I STARTED ROBBING THE CITY | GTA 6 GAMEPLAY #9",
+   "6,791,579 skibidi toilet 83 (part 3)"
   ],
   "arthvan": [
-   "12,590,710 Ravana's 3 Final Lessons to Lakshman Before Death! | Ramayana Story",
-   "11,643,398 1920 की सर्दी में लोग रजाई के बिना कैसे सोते थे? 100 साल पहले की सर्दी",
-   "3,032,266 Inside Real Mysterious Mahabharat Places! 😨 (SHOCKING TRUTH)",
-   "3,026,344 Untold Story of Dara Singh as Hanuman in Ramayan! 🚩#hanumanji #darasin",
-   "2,704,099 इस दुनिया में चॉक से बनाई हर चीज़ ज़िंदा हो जाती थी! 😱 लेकिन आसमान में"
+   "4,132,231 भगवान जगन्नाथ का शरीर बदलता है, हृदय नहीं! 😲 | Nabakalebara Mystery #s",
+   "3,095,965 Inside Abandoned Places of Mahabharat! 😮 (SHOCKING)",
+   "2,708,317 इस दुनिया में चॉक से बनाई हर चीज़ ज़िंदा हो जाती थी! 😱 लेकिन आसमान में",
+   "2,420,315 8 साल बाद मंदिर की सीढ़ियों पर भिखारिन बनी पत्नी को देखकर DM के उड़ गए",
+   "2,207,469 धृतराष्ट्र को क्यों मिला 100 पुत्रों के वियोग का श्राप? 😱 | कर्मों का "
   ]
  },
  "viral": {
@@ -1009,84 +978,84 @@
    {
     "id": "qb2ngsLuFd8",
     "title": "Marvel’s Iron Man | Official Reveal Trailer",
-    "views": 17829548
+    "views": 19356756
+   },
+   {
+    "id": "YJ6MBae2ODE",
+    "title": "GTA 6 Without Breaking Any Laws!",
+    "views": 11572028
    },
    {
     "id": "srSGDJOz4BM",
     "title": "Alaakaa Loova (Tamil) Video Song | OM | Dhanush | Mammootty | Sai Pallavi | Rajkumar | Sai",
-    "views": 7106033
-   },
-   {
-    "id": "e07HktRsbKk",
-    "title": "skibidi toilet 83 (part 3)",
-    "views": 4595507
+    "views": 8744527
    },
    {
     "id": "oGzY5wIbEvA",
     "title": "I STARTED ROBBING THE CITY | GTA 6 GAMEPLAY #9",
-    "views": 3747713
+    "views": 6825668
    },
    {
-    "id": "RXXakrbpDgU",
-    "title": "GTA 5 LIVE  #gta5 #gtav #gaming",
-    "views": 3710008
-   },
-   {
-    "id": "7eamY1a0BnU",
-    "title": "Rajan Vagaiyaraa Title Announcement | Vetri Maaran | Ken | Sai Abhyankkar | Kalaippuli S Thanu",
-    "views": 3495420
+    "id": "e07HktRsbKk",
+    "title": "skibidi toilet 83 (part 3)",
+    "views": 6791579
    },
    {
     "id": "FC1m0rEJgXc",
     "title": "#Video | गवानावा ना जाईब रे | #Shilpi Raj का आ गया लगन का सबसे ब्लास्ट | Gawanawa Na Jaib Re | #Song",
-    "views": 3486791
+    "views": 5174007
    },
    {
-    "id": "v30M6fCcQV8",
-    "title": "बारात लेके | #Ritesh_Pandey & #Priyanka Singh | Barat Leke | #Hema Sharma | New Bhojpuri Song 2026",
-    "views": 2950716
+    "id": "rRcSULCJcAI",
+    "title": "I Explored Beyond the Minecraft Nether",
+    "views": 4817295
+   },
+   {
+    "id": "cE1zx0k8PTE",
+    "title": "Ye Kya Baat Hui (Music Video) | Bintu Pabra, Shiva Choudhary, Khushi Verma | New Haryanvi Songs 2026",
+    "views": 4227615
    }
   ],
   "arthvan": [
    {
-    "id": "hXOEcGAR1Kg",
-    "title": "Ravana's 3 Final Lessons to Lakshman Before Death! | Ramayana Story",
-    "views": 12590710
-   },
-   {
-    "id": "t7PObl9PSg8",
-    "title": "1920 की सर्दी में लोग रजाई के बिना कैसे सोते थे? 100 साल पहले की सर्दी |",
-    "views": 11643398
+    "id": "nc-oU4uzuKQ",
+    "title": "भगवान जगन्नाथ का शरीर बदलता है, हृदय नहीं! 😲 | Nabakalebara Mystery #shorts",
+    "views": 4132231
    },
    {
     "id": "XLMnaWlLYUw",
-    "title": "Inside Real Mysterious Mahabharat Places! 😨 (SHOCKING TRUTH)",
-    "views": 3032266
-   },
-   {
-    "id": "hGkd5_apCaQ",
-    "title": "Untold Story of Dara Singh as Hanuman in Ramayan! 🚩#hanumanji #darasingh #ramayan #lokixyz",
-    "views": 3026344
+    "title": "Inside Abandoned Places of Mahabharat! 😮 (SHOCKING)",
+    "views": 3095965
    },
    {
     "id": "YXyjkfVuFcA",
     "title": "इस दुनिया में चॉक से बनाई हर चीज़ ज़िंदा हो जाती थी! 😱 लेकिन आसमान में छिपा था एक भयानक राज़! 🎨",
-    "views": 2704099
+    "views": 2708317
    },
    {
     "id": "NDu-J2dl0IU",
     "title": "8 साल बाद मंदिर की सीढ़ियों पर भिखारिन बनी पत्नी को देखकर DM के उड़ गए होश! 😱💔 | Emotional Story",
-    "views": 2337725
+    "views": 2420315
    },
    {
     "id": "r1gC0HMe8e0",
     "title": "धृतराष्ट्र को क्यों मिला 100 पुत्रों के वियोग का श्राप? 😱 | कर्मों का फल 🙏 #shrikrishna",
-    "views": 2014717
+    "views": 2207469
    },
    {
     "id": "sW7TzC_UcLE",
     "title": "दुनिया की 20 सबसे अजीबोगरीब प्राकृतिक जगहें",
-    "views": 1884233
+    "views": 2101203
+   },
+   {
+    "id": "5pT_bS5M_oI",
+    "title": "इस दुनिया में पानी छूते ही इंसान मछली बन जाता था! 🐟😱 लेकिन एक बच्चे ने 50 साल पुराना रहस्य खोल दिया!",
+    "views": 1860435
+   },
+   {
+    "id": "Dh0rnBirk3Q",
+    "title": "1926 की कड़ाके की ठंड में बिना रजाई कैसे कटती थीं रातें? | 100 साल पहले की सर्दी",
+    "views": 1754324
    }
   ]
  }
