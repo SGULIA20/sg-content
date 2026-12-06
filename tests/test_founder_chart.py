@@ -69,3 +69,17 @@ def test_the_morning_search_keeps_locked_topics_beyond_its_21_days(tmp_path, mon
     monkeypatch.setattr(weekly, "open_slots", lambda root, today: [])                    # nothing of the 31st is inside the window
     plan = weekly.run(tmp_path, today=date(2026, 12, 3), rows={}, notify=lambda t: None, dry=True)
     assert list(seen) == [far] and list(plan["entries"]) == [far]
+
+
+def test_while_the_founder_chooses_topics_a_slot_without_his_topic_drafts_nothing_and_asks_once(tmp_path):
+    (tmp_path / "content").mkdir(exist_ok=True)
+    (tmp_path / "content" / "founder-topics.json").write_text('{"only": true}')
+    (tmp_path / "content" / "weekly-plan.json").write_text(json.dumps({"entries": {
+        "2026-12-15-arthvan-long": {"id": "wk-x", "title": "Planner's own pick", "trend": True}}}))
+    told = []
+    deps = SimpleNamespace(intro_notify=told.append, topic=lambda p, u: {"id": "bank"})
+    assert pipeline._pick_topic(_long("2026-12-15"), deps, tmp_path, set()) is None
+    assert pipeline._pick_topic(_long("2026-12-15"), deps, tmp_path, set()) is None and len(told) == 1 and "Send me the topic" in told[0]
+    (tmp_path / "content" / "weekly-plan.json").write_text(json.dumps({"entries": {
+        "2026-12-15-arthvan-long": {"id": "founder-y", "title": "His topic", "locked": True}}}))
+    assert pipeline._pick_topic(_long("2026-12-15"), deps, tmp_path, set())["id"] == "founder-y"

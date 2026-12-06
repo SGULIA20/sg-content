@@ -186,6 +186,14 @@ def short_from_long(piece: Piece, root: Path, used: set = frozenset()) -> dict |
             "long_scenes": [{k: sc.get(k) for k in ("vo", "label") if sc.get(k)} for sc in scenes], "long_facts": long_p.facts}
 
 
+def founder_topics_only(root: Path) -> bool:
+    """True while content/founder-topics.json says the founder chooses every topic himself (6 Dec 2026)."""
+    try:
+        return bool(json.loads((Path(root) / "content" / "founder-topics.json").read_text()).get("only"))
+    except (OSError, ValueError):
+        return False
+
+
 def _pick_topic(piece: Piece, deps: Deps, root: Path, used: set) -> dict | None:
     if piece.topic.get("preset"):                                     # a topic chosen up front (the news Short, an extra Reel)
         return piece.topic["preset"]
@@ -196,6 +204,14 @@ def _pick_topic(piece: Piece, deps: Deps, root: Path, used: set) -> dict | None:
     own_long = None if fixed.get("locked") else short_from_long(piece, root, used)   # 28 Nov 2026: the day after a long, its Short; it outranks the plan
     if own_long:
         return own_long
+    if founder_topics_only(root) and not fixed.get("locked"):
+        # founder, 6 Dec 2026: "Ask me topics before draft any short or any long for both channels. Will search myself and share you
+        # the topics". A slot holds only a topic he gave (locked in the plan) or the Short cut from his long; nothing else is drafted.
+        from . import once
+        if once.fresh(f"needs-founder-topic:{piece.id}", piece.id, hours=24, root=root):
+            (deps.intro_notify or (lambda text: None))(
+                f"📝 {piece.id} ({piece.publish_day}): no topic from you yet, so nothing is drafted. Send me the topic for this slot.")
+        return None
     planned = weekly.topic_for(root, piece, used)                    # 8 Nov 2026: the weekly YouTube research plan outranks a remake of our own weak Reel
     from . import themes
     # 19 Nov 2026: this early return skipped the day-to-day theme rule, so the 26 Nov SG-MYTH long was a Ramayan story two days after one
