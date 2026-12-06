@@ -450,17 +450,34 @@
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.517936,
-   "voice": 0
+   "inr": 94.5,
+   "usd": 0.571036,
+   "voice": 62
   },
-  "drafts": 1
+  "drafts": 1,
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Clear Air"
+  },
+  "sound": "track",
+  "watch": {
+   "best_change": "Make the first second hit the contrast in the title: show the 37.5-billion-barrel number on screen right away and cut fast to the poverty shot, so the 'rich land, poor people' hook lands before the thumb moves.",
+   "issues": 3,
+   "opening": 6,
+   "verdict": "fix"
+  },
+  "watch_redo": [
+   0,
+   29
+  ]
  },
  "kind": "long",
  "publish_day": "2026-12-09",
  "reasons": [
   "script written; waiting for the founder's yes until 08 Dec 07:30 UTC, then it is voiced and painted as written",
-  "founder approved the script on 6 Dec 2026 ('Yes Nigeria') with three edits: India stretch cut to three lines, gold and lithium added, the 1.5 million barrels figure sourced to EIA"
+  "founder approved the script on 6 Dec 2026 ('Yes Nigeria') with three edits: India stretch cut to three lines, gold and lithium added, the 1.5 million barrels figure sourced to EIA",
+  "review: redrawing 2 picture(s) before upload"
  ],
  "script": {
   "captions": {
@@ -543,7 +560,7 @@
     "label": "official",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic extreme close-up: thick black crude oil slowly bubbling up through wet dark mud at the edge of a mangrove creek in the Niger Delta, a bubble bursting, bright morning sun glinting on the oily surface, calm brown water filling the lower fifth, no text.",
+     "prompt": "Photorealistic extreme close-up: thick black crude oil slowly bubbling up through wet dark mud at the edge of a mangrove creek in the Niger Delta, a bubble bursting, bright morning sun glinting on the oily surface, calm brown water filling the lower fifth, no text. Correction after review: Make this opening picture the most dramatic, close and high-contrast view of the subject, filling the frame: a viewer scrolling past must stop on it.",
      "type": "art"
     },
     "vo": "Nigeria ki zameen ke neeche lagbhag 37.5 billion barrel kachcha tel dabaa hai."
@@ -855,8 +872,8 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "type": "art",
-     "prompt": "Photorealistic close-up of molten gold being poured from a crucible into a bar mould inside a modern mine gold room in Nigeria, a worker in heat-proof gloves and visor, bright orange glow, sparks, concrete floor calm in the lower fifth."
+     "prompt": "Photorealistic close-up of molten gold being poured from a crucible into a bar mould inside a modern mine gold room in Nigeria, a worker in heat-proof gloves and visor, bright orange glow, sparks, concrete floor calm in the lower fifth.",
+     "type": "art"
     },
     "vo": "Sona bhi hai. Osun rajya ki Segilola khaan Nigeria ki pehli badi sone ki khaan hai. Usne 2021 mein pehla sona nikala, aur 2022 mein lagbhag 98,000 ounce sona diya."
    },
@@ -867,8 +884,8 @@
     "label": "official",
     "visual": {
      "card": null,
-     "type": "art",
-     "prompt": "Photorealistic wide view of a new lithium ore processing plant in the green hills of Nasarawa, Nigeria, in bright daylight: conveyor belts, grey ore piles, tall steel towers, workers in helmets walking in the foreground, red earth calm in the lower fifth."
+     "prompt": "Photorealistic wide view of a new lithium ore processing plant in the green hills of Nasarawa, Nigeria, in bright daylight: conveyor belts, grey ore piles, tall steel towers, workers in helmets walking in the foreground, red earth calm in the lower fifth.",
+     "type": "art"
     },
     "vo": "Aur ab lithium, wahi dhaatu jo phone aur electric gaadi ki battery mein lagti hai. 2026 mein Nasarawa rajya mein ek kaarkhana khula, jo roz 6,000 tonne lithium ka patthar saaf kar sakta hai."
    },
@@ -877,7 +894,7 @@
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view of a boy seen from behind walking barefoot along a dirt path beside a huge rusting oil pipeline that runs through green swamp, late afternoon light, still swamp water in the lower fifth.",
+     "prompt": "Photorealistic view of a boy seen from behind walking barefoot along a dirt path beside a huge rusting oil pipeline that runs through green swamp, late afternoon light, still swamp water in the lower fifth. Correction after review: Use a recognisably Nigerian scene, or a quick montage of the listed resources.",
      "type": "art"
     },
     "vo": "Toh zameen ne apna kaam kar diya tha: tel, gas, koyla, tin, bitumen, sona aur lithium. Par asli sawaal ab shuru hota hai, is daulat ka paisa gaya kahan?"
@@ -1324,8 +1341,71 @@
   },
   "title": "Nigeria ki zameen itni *keemti* kyun hai? 🌍"
  },
- "status": "written",
- "timings": [],
+ "status": "voiced",
+ "timings": [
+  0.0,
+  5.151,
+  9.969,
+  16.541,
+  23.749,
+  33.94,
+  40.561,
+  47.444,
+  55.597,
+  64.271,
+  72.121,
+  80.902,
+  88.167,
+  95.74,
+  104.13,
+  111.911,
+  121.219,
+  129.428,
+  139.332,
+  147.951,
+  156.476,
+  163.183,
+  170.891,
+  178.902,
+  186.475,
+  196.329,
+  204.899,
+  214.215,
+  224.044,
+  234.646,
+  244.462,
+  252.281,
+  260.174,
+  267.746,
+  276.424,
+  284.699,
+  292.69,
+  299.483,
+  307.573,
+  314.628,
+  321.337,
+  329.767,
+  336.136,
+  342.779,
+  349.457,
+  359.57,
+  366.819,
+  374.525,
+  383.718,
+  390.929,
+  398.335,
+  407.061,
+  415.915,
+  425.211,
+  430.671,
+  438.352,
+  445.626,
+  452.899,
+  460.021,
+  468.0,
+  475.98,
+  484.234
+ ],
  "topic": {
   "allowed_sources": [
    "opec.org",
@@ -1344,13 +1424,14 @@
   "hooks": [],
   "id": "founder-2026-12-09-sglearning-long",
   "locked": true,
+  "script_ok": true,
   "summary": "Why Nigeria sits on some of the most valuable land on Earth, told from the ground up: how the ancient continents split and left the Benue Trough rift, how the Niger Delta's sediments became oil and gas, the Jurassic 'Younger Granite' ring complexes of the Jos Plateau and their tin and columbite, and the gold, coal, lithium, limestone, iron ore and bitumen belts. Then the money: proven oil and gas reserves and where Nigeria ranks, what is mined today against what lies unused, and why this wealth has not reached most Nigerians. Our own research and telling; check every reserve figure and ranking against OPEC, NUPRC, the Nigerian Geological Survey Agency, NEITI, USGS and the World Bank. 'Most valuable in human history' is a claim, not a fact: say what the records show and what is only estimated.",
   "target_minutes": 12,
   "title": "Nigeria ki zameen duniya ki sabse keemti zameenon mein kyun gini jaati hai?",
   "viral": true,
-  "weekly": true,
-  "script_ok": true
+  "voice": "voice_7o0kddoq6q2z",
+  "weekly": true
  },
- "updated": "2026-12-06T17:45:23+00:00",
+ "updated": "2026-12-06T23:03:20+00:00",
  "writer": "claude"
 }
