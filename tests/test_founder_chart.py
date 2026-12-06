@@ -22,29 +22,29 @@ def test_the_live_plan_holds_his_eleven_december_topics_locked():
     e = json.loads((ROOT / "content" / "weekly-plan.json").read_text())["entries"]
     locked = {k[:10]: v["title"] for k, v in e.items() if v.get("locked") and k.endswith("-arthvan-long") and k.startswith("2026-12")}
     made = {p.id[:10] for p in pieces.list_all(ROOT) if p.channel == "arthvan" and p.kind == "long" and p.script}
-    want = {"2026-12-08": "Trojan Horse", "2026-12-10": "Tutankhamun", "2026-12-12": "Noah's Ark", "2026-12-15": "Medusa", "2026-12-17": "Atlantis",
-            "2026-12-19": "Bhagavad Gita", "2026-12-22": "Great Zimbabwe", "2026-12-24": "Book of Enoch", "2026-12-26": "Baba Yaga",
-            "2026-12-29": "Gilgamesh", "2026-12-31": "Bermuda Triangle"}
+    want = {"2026-12-08": "Trojan Horse", "2026-12-10": "Purane insaan", "2026-12-12": "Noah's Ark", "2026-12-15": "sabse purana mandir", "2026-12-17": "Punarjanm",
+            "2026-12-19": "Bhagavad Gita", "2026-12-22": "Great Zimbabwe", "2026-12-24": "Rashiyan", "2026-12-26": "13 din",
+            "2026-12-29": "12 mahine", "2026-12-31": "Bermuda Triangle"}
     for day, word in want.items():
         assert day in made or word in locked.get(day, ""), f"{day}: {word} is neither locked in the plan nor already made"
 
 
 def test_a_locked_topic_is_taken_even_when_the_theme_rule_would_turn_it_down(tmp_path, monkeypatch):
     from engine import themes
-    _plan(tmp_path, {"2026-12-15-arthvan-long": {"id": "founder-x", "title": "Medusa", "summary": "s", "locked": True}})
+    _plan(tmp_path, {"2026-12-15-arthvan-long": {"id": "founder-x", "title": "sabse purana mandir", "summary": "s", "locked": True}})
     monkeypatch.setattr(themes, "allowed", lambda *a, **k: False)
     monkeypatch.setattr(themes, "blocked", lambda *a, **k: set())
     got = pipeline._pick_topic(_long("2026-12-15"), SimpleNamespace(intro_notify=None, topic=lambda p, u: {"id": "bank"}), tmp_path, set())
-    assert got["title"] == "Medusa"
+    assert got["title"] == "sabse purana mandir"
 
 
 def test_a_locked_topic_that_cannot_be_made_is_not_replaced_and_he_is_told(tmp_path, monkeypatch):
-    _plan(tmp_path, {"2026-12-15-arthvan-long": {"id": "founder-x", "title": "Medusa", "summary": "s", "locked": True},
+    _plan(tmp_path, {"2026-12-15-arthvan-long": {"id": "founder-x", "title": "sabse purana mandir", "summary": "s", "locked": True},
                      "2026-12-17-arthvan-long": {"id": "wk-y", "title": "Another", "summary": "s"}})
     told = []
     deps = SimpleNamespace(intro_notify=told.append, topic=lambda p, u: {"id": "bank", "title": "from the old bank"})
     got = pipeline._pick_topic(_long("2026-12-15"), deps, tmp_path, {"founder-x"})        # its research found nothing earlier
-    assert got is None and len(told) == 1 and "Medusa" in told[0] and "Nothing was put in its place" in told[0]
+    assert got is None and len(told) == 1 and "sabse purana mandir" in told[0] and "Nothing was put in its place" in told[0]
     assert pipeline._pick_topic(_long("2026-12-15"), deps, tmp_path, {"founder-x"}) is None and len(told) == 1      # told once
 
 
