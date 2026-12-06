@@ -120,11 +120,38 @@
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.0,
+   "inr": 12.0,
+   "usd": 0.06404,
    "voice": 12
   },
-  "drafts": 2
+  "drafts": 2,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Crusade"
+  },
+  "scene_clips": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   7,
+   8,
+   10,
+   11
+  ],
+  "sound": "track",
+  "watch": {
+   "best_change": "Open on the wounded Ravan with Lakshman and lead with the twist, 'Ravan ki yeh famous seekh Ramayan mein hai hi nahi!', instead of a static manuscript and a generic 'hairan reh jayenge' line.",
+   "issues": 6,
+   "opening": 5,
+   "verdict": "fix"
+  },
+  "watch_redo": [
+   5
+  ]
  },
  "kind": "short",
  "publish_day": "2026-12-07",
@@ -132,7 +159,8 @@
   "claude failed: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/sg-content/sg-content/content/prompts/trend-arthvan.txt'",
   "try 1: length: 154 words, allowed 170-300; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken",
   "claude failed: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/sg-content/sg-content/content/prompts/trend-arthvan.txt'",
-  "waiting for the founder's moving clips until 06 Dec 18:30 UTC; then the scenes without a clip are painted once"
+  "waiting for the founder's moving clips until 06 Dec 18:30 UTC; then the scenes without a clip are painted once",
+  "review: redrawing 1 picture(s) before upload"
  ],
  "script": {
   "captions": {
@@ -241,7 +269,7 @@
     "label": "legend",
     "visual": {
      "card": null,
-     "prompt": "Silhouette of the dying king gesturing weakly, surrounded by broken armor and ancient shields on the bloodstained earth.",
+     "prompt": "Silhouette of the dying king gesturing weakly, surrounded by broken armor and ancient shields on the bloodstained earth. Correction after review: Replace it with the same wounded Ravan from frames 2 and 5, gesturing as he speaks to Lakshman.",
      "type": "art"
     },
     "vo": "Usne yeh bhi sikhaya, dushman ko kabhi kamzor mat samjho. Aur apna sabse bada raaz kisi ko mat batao."
@@ -342,7 +370,20 @@
   "title": "Ravan ki aakhiri *seekh* ka sach? 🤯"
  },
  "status": "voiced",
- "timings": [],
+ "timings": [
+  0.0,
+  4.854,
+  11.241,
+  16.209,
+  22.942,
+  29.127,
+  35.222,
+  43.414,
+  49.276,
+  55.219,
+  61.546,
+  68.375
+ ],
  "topic": {
   "follows": "Founder, 3 Dec 2026 ('Use this list only for shorts'): 11.4M views in 14 days on this exact story (Stack Bhakti, 3 Dec 2026 search).",
   "hooks": [
@@ -358,6 +399,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-05T16:29:50+00:00",
+ "updated": "2026-12-06T07:22:59+00:00",
  "writer": "gemini"
 }
