@@ -1,0 +1,607 @@
+{
+ "channel": "sglearning",
+ "facts": [
+  {
+   "label": "official",
+   "number": 25.902,
+   "quote": "On Wednesday, Nov. 18, 2026, at 2:16:07 a.m. PST, NASA's Voyager 1 spacecraft will be 16.094 billion miles (25.902 billion kilometers) away from Earth — or, the distance light travels in 24 hours, also known as one light-day.",
+   "source_date": "2026-11-24",
+   "source_name": "NASA Science",
+   "source_url": "https://science.nasa.gov/mission/voyager/where-are-they-now/",
+   "text": "Voyager 1 reached an unprecedented interstellar milestone on November 18, 2026, traveling to a distance of 25.902 billion kilometers from Earth, equal to one full light-day.",
+   "unit": "billion km"
+  },
+  {
+   "label": "official",
+   "number": 24.0,
+   "quote": "One-Way Light Time. 24:01:35.",
+   "source_date": "2026-11-24",
+   "source_name": "NASA Science",
+   "source_url": "https://science.nasa.gov/mission/voyager/where-are-they-now/",
+   "text": "A radio signal traveling at the speed of light requires over 24 hours of one-way travel time to cross the gulf between Voyager 1 and Earth.",
+   "unit": "hours"
+  },
+  {
+   "label": "official",
+   "number": 3.7,
+   "quote": "All data are transmitted from and received at the spacecraft via the 3.7 meter high-gain antenna (HGA).",
+   "source_date": "2026-04-17",
+   "source_name": "NASA Science",
+   "source_url": "https://science.nasa.gov/mission/voyager/instruments/",
+   "text": "All scientific telemetry and instructions are transmitted to and received by Voyager 1 through a 3.7-meter diameter high-gain dish antenna.",
+   "unit": "meters"
+  },
+  {
+   "label": "official",
+   "number": 160.0,
+   "quote": "Uplink communications is via S-band (16-bits/sec command rate) while an X-band transmitter provides downlink telemetry at 160 bits/sec normally and 1.4 kbps for playback of high-rate plasma wave data.",
+   "source_date": "2026-04-17",
+   "source_name": "NASA Science",
+   "source_url": "https://science.nasa.gov/mission/voyager/instruments/",
+   "text": "Voyager 1 receives uplink commands from Earth at a rate of 16 bits per second and normally downlinks telemetry at 160 bits per second.",
+   "unit": "bits per second"
+  },
+  {
+   "label": "official",
+   "number": 3.0,
+   "quote": "Three of 11 science experiments remain active on each of the spacecraft.",
+   "source_date": "2026-04-17",
+   "source_name": "NASA Science",
+   "source_url": "https://science.nasa.gov/mission/voyager/instruments/",
+   "text": "Because electrical power produced by its decaying plutonium generators drops every year, only three of Voyager 1's original eleven science experiments remain active.",
+   "unit": "experiments"
+  },
+  {
+   "label": "reported",
+   "number": 70.0,
+   "quote": "The computers on Voyager 1 and its sister probe, Voyager 2, have less than 70 kilobytes of memory in total – the equivalent of a low-resolution computer image.",
+   "source_date": "2024-04-23",
+   "source_name": "The Guardian",
+   "source_url": "https://www.theguardian.com/science/2024/apr/23/voyager-1-transmitting-data-again-after-nasa-remotely-fixes-46-year-old-probe",
+   "text": "The entire computing setup onboard Voyager 1 holds less than 70 kilobytes of digital memory.",
+   "unit": "kilobytes"
+  },
+  {
+   "label": "official",
+   "number": 6.0,
+   "quote": "At a distance of about 4 billion miles (6 billion kilometers) from the sun, Voyager 1 takes the last images of the mission: the “Solar System Family Portrait.”",
+   "source_date": "2025-04-07",
+   "source_name": "NASA Science",
+   "source_url": "https://science.nasa.gov/mission/voyager/timeline/",
+   "text": "On February 14, 1990, Voyager 1 captured the iconic Pale Blue Dot portrait of Earth from 6 billion kilometres away before shutting off its cameras.",
+   "unit": "billion km"
+  },
+  {
+   "label": "official",
+   "number": 10.0,
+   "quote": "Voyager 1 passes the distance of Pioneer 10 to become the farthest human-made object from Earth in space.",
+   "source_date": "2025-04-07",
+   "source_name": "NASA Science",
+   "source_url": "https://science.nasa.gov/mission/voyager/timeline/",
+   "text": "On February 17, 1998, Voyager 1 surpassed Pioneer 10 to officially become the farthest human-made object in space.",
+   "unit": "Pioneer mission number"
+  },
+  {
+   "label": "reported",
+   "number": 20.0,
+   "quote": "They received confirmation that the strategy worked on April 20, when the first data on the spacecraft's health since November arrived on Earth.",
+   "source_date": "2024-04-23",
+   "source_name": "Smithsonian Magazine",
+   "source_url": "https://www.smithsonianmag.com/smart-news/voyager-1-sends-clear-data-to-nasa-for-the-first-time-in-five-months-180984210/",
+   "text": "On April 20, 2024, NASA successfully restored readable engineering communication after remotely reprogramming around a corrupted memory chip.",
+   "unit": "day of month"
+  },
+  {
+   "label": "official",
+   "number": 47.0,
+   "quote": "After 47 years, a fuel tube inside the thrusters has become clogged with silicon dioxide, a byproduct that appears with age from a rubber diaphragm in the spacecraft's fuel tank.",
+   "source_date": "2024-09-10",
+   "source_name": "NASA Science",
+   "source_url": "https://science.nasa.gov/missions/voyager-program/voyager-1-team-accomplishes-tricky-thruster-swap/",
+   "text": "In September 2024, NASA executed a delicate thruster swap after 47 years of spaceflight caused fuel line clogging from silicon dioxide.",
+   "unit": "years"
+  },
+  {
+   "label": "reported",
+   "number": 1981.0,
+   "quote": "It broke communication with NASA in mid-October, then restored contact in an unexpected way: a backup radio transmitter that had been inactive since 1981.",
+   "source_date": "2024-11-06",
+   "source_name": "Smithsonian Magazine",
+   "source_url": "https://www.smithsonianmag.com/smart-news/voyager-1-breaks-its-silence-with-nasa-via-a-radio-transmitter-not-used-since-1981-180985390/",
+   "text": "In late October 2024, Voyager 1 reconnected with Earth using an S-band backup radio transmitter that had been turned off since 1981.",
+   "unit": "year"
+  },
+  {
+   "label": "official",
+   "number": 47.0,
+   "quote": "After 47 years, a fuel tube inside the thrusters has become clogged with silicon dioxide, a byproduct that appears with age from a rubber diaphragm in the spacecraft's fuel tank.",
+   "source_date": "2024-09-10",
+   "source_name": "NASA Science",
+   "source_url": "https://science.nasa.gov/missions/voyager-program/voyager-1/voyager-1-team-accomplishes-tricky-thruster-swap/",
+   "text": "NASA confirmed that fuel tubes inside Voyager 1's thrusters clogged after 47 years because silicon dioxide leached from an aging rubber diaphragm inside the propellant tank.",
+   "unit": "years"
+  },
+  {
+   "label": "reported",
+   "number": 0.035,
+   "quote": "Where the tube opening was originally only 0.01 inches (0.25 millimeters) in diameter, the clogging has reduced it to 0.0015 inches (0.035 mm)—about half the width of a human hair.",
+   "source_date": "2024-12-09",
+   "source_name": "ASME",
+   "source_url": "https://www.asme.org/topics-resources/content/thruster-swap-keeps-voyager-1-mission-alive",
+   "text": "Propulsion engineers reported that silicon dioxide buildup narrowed the thruster tube opening diameter from 0.25 millimeters to 0.035 millimeters, about half the width of a human hair.",
+   "unit": "mm"
+  },
+  {
+   "label": "official",
+   "number": 40.0,
+   "quote": "If the clogged thruster were healthy it would need to conduct about 40 of these short pulses per day.",
+   "source_date": "2024-09-10",
+   "source_name": "NASA Science",
+   "source_url": "https://science.nasa.gov/missions/voyager-program/voyager-1/voyager-1-team-accomplishes-tricky-thruster-swap/",
+   "text": "NASA reported that an operational thruster must conduct roughly 40 short liquid hydrazine pulses per day to keep the spacecraft's high-gain antenna tilted precisely toward Earth.",
+   "unit": "pulses"
+  },
+  {
+   "label": "official",
+   "number": 4.0,
+   "quote": "The current rate of decay is approximately 4 watts per year.",
+   "source_date": "2026-01-14",
+   "source_name": "NASA Science",
+   "source_url": "https://science.nasa.gov/mission/voyager/voyager-1/",
+   "text": "NASA documented that electrical output from Voyager 1's radioisotope thermoelectric generators drops by approximately 4 watts each year because of the radioactive decay of its plutonium fuel.",
+   "unit": "watts"
+  },
+  {
+   "label": "official",
+   "number": 25.902,
+   "quote": "On Wednesday, Nov. 18, 2026, at 2:16:07 a.m. PST, NASA's Voyager 1 spacecraft will be 16.094 billion miles (25.902 billion kilometers) away from Earth — or, the distance light travels in 24 hours, also known as one light-day.",
+   "source_date": "2026-11-24",
+   "source_name": "NASA Science",
+   "source_url": "https://science.nasa.gov/mission/voyager/where-are-they-now/",
+   "text": "NASA confirmed that on November 18, 2026, Voyager 1 crossed a distance of 25.902 billion kilometers from Earth, reaching exactly one light-day of travel delay.",
+   "unit": "billion km"
+  }
+ ],
+ "id": "2026-12-08-sglearning-short",
+ "ids": {
+  "budget": {
+   "day": "2026-12-06",
+   "drafts": 2
+  },
+  "cost": {
+   "inr": 0.0,
+   "usd": 0.299354,
+   "voice": 13
+  },
+  "drafts": 2
+ },
+ "kind": "short",
+ "publish_day": "2026-12-08",
+ "reasons": [
+  "try 1: disclaimer: finance script must speak the disclaimer line; disclaimer: Instagram caption must carry the disclaimer",
+  "waiting for the founder's moving clips until 07 Dec 18:30 UTC; then the scenes without a clip are painted once"
+ ],
+ "script": {
+  "captions": {
+   "instagram": {
+    "caption": "Voyager 1 dharti se lagbhag 25.9 arab km door hai. Koi chhoo nahi sakta, phir bhi NASA use theek karta hai.\nMemory 70 KB se kam, signal ek taraf 24 ghante.\nAapke ghar ki sabse purani chalti cheez kaunsi hai?\nYeh investment advice nahi hai.\nYeh us bhai ko bhejo jo purana phone turant phenk deta hai.",
+    "hashtags": [
+     "#LearningWithSG",
+     "#SeedhiBaat",
+     "#HinglishFinance",
+     "#PaiseKiKhabar",
+     "#MoneyTipsHindi"
+    ]
+   },
+   "threads": {
+    "text": "Voyager 1 dharti se lagbhag 25.9 arab km door hai, memory 70 KB se kam. Phir bhi NASA ne use door se theek kiya, aur 1981 se band backup radio jaga diya. Aapke ghar ki sabse purani chalti cheez kaunsi hai? #PaiseKiKhabar #MoneyTipsHindi"
+   },
+   "youtube": {
+    "chapters": [],
+    "description": "Voyager 1 dharti se lagbhag 25.9 arab kilometre door hai, phir bhi NASA use theek karta hai. Memory 70 kilobyte se kam, signal ek taraf 24 ghante leta hai. Dekhiye kaise ek phata panna, ek band nali aur 1981 ka backup radio is yaan ko zinda rakhe hue hain. Yeh us bhai ko bhejo jo purana phone turant phenk deta hai.",
+    "tags": [
+     "Voyager 1",
+     "NASA",
+     "space",
+     "Voyager repair",
+     "deep space",
+     "Hinglish",
+     "science Hindi",
+     "jugaad",
+     "Learning with SG"
+    ],
+    "title": "Voyager 1 repair kaise, 25.9 arab km door?"
+   }
+  },
+  "cards": [],
+  "carousel": false,
+  "end_question": "Yeh us bhai ko bhejo, jo purana phone turant phenk deta hai.",
+  "hook": "Voyager 1 dharti se lagbhag 25.9 arab kilometre door hai. Koi use chhoo bhi nahi sakta, toh NASA theek kaise karta hai?",
+  "scenes": [
+   {
+    "facts_used": [
+     0
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of an old gold-foil wrapped space probe with a large white dish antenna slowly turning in deep black space, sunlight glinting off its edge, distant stars, high contrast",
+     "type": "art"
+    },
+    "vo": "Voyager 1 dharti se lagbhag 25.9 arab kilometre door hai. Koi use chhoo bhi nahi sakta, toh NASA theek kaise karta hai?"
+   },
+   {
+    "facts_used": [
+     1
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide shot of a giant white radio dish antenna on a hilltop at dusk, tilting up toward a darkening sky full of first stars, warm orange horizon",
+     "type": "art"
+    },
+    "vo": "Wahan tak roshni ki raftaar wala signal bhi 24 ghante leta hai. Aaj bheja sawaal kal pahunchta hai, jawab parson."
+   },
+   {
+    "facts_used": [
+     5
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic extreme close-up of an old green circuit board with chunky vintage chips and copper wires, a hand-held magnifying glass hovering over one small chip, warm desk lamp light",
+     "type": "art"
+    },
+    "vo": "Aur jis computer ko theek karna hai, uski poori memory 70 kilobyte se bhi kam hai, aapke phone ki ek dhundhli photo jitni."
+   },
+   {
+    "facts_used": [
+     8
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic macro shot of a single old memory chip on a circuit board with a thin crack running across it, a faint wisp of dust lifting off, cold blue light",
+     "type": "art"
+    },
+    "vo": "Phir ek memory chip kharab hui. Voyager bolta raha, lekin uski baatein samajh se bahar ho gayi."
+   },
+   {
+    "facts_used": [
+     8
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of an Indian school notebook on a wooden table, one page torn in the middle, a hand with a pen skipping the torn page and continuing writing on the next clean page, warm afternoon light",
+     "type": "art"
+    },
+    "vo": "Socho, copy ka ek panna phat gaya. Engineers ne door baithe us panne ko chhod kar, likhai aage ke panno par shift kar di."
+   },
+   {
+    "facts_used": [
+     8
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic night scene of a huge radio dish antenna lit by floodlights, a small group of Indian-looking engineers outside it hugging and clapping in relief, cool night air",
+     "type": "art"
+    },
+    "vo": "Aur 20 April 2024 ko, mahino baad, Voyager ki asli haalat ka saaf data dharti par aa gaya. Jugaad chal gaya."
+   },
+   {
+    "facts_used": [
+     2
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic shot of a torch beam in a dark Indian village field at night, the beam swinging slightly off a distant house and vanishing into empty darkness, high contrast",
+     "type": "art"
+    },
+    "vo": "Lekin agla khatra bada tha. Dish ka munh dharti se hata, toh signal khaali andhere mein jaata hai. Yeh investment advice nahi hai."
+   },
+   {
+    "facts_used": [
+     13
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a small metal nozzle on a spacecraft releasing a short white puff of gas into black space, the probe body nudging slightly, crisp sunlight",
+     "type": "art"
+    },
+    "vo": "Isliye chhote thrusters, yaani gas ki pichkari, din mein lagbhag 40 baar yaan ko halka dhakka dete hain."
+   },
+   {
+    "facts_used": [
+     9,
+     11
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic macro cut-open view of a thin metal tube with fine white sand-like grains building up inside it, an aged cracked rubber sheet beside it, dramatic side light",
+     "type": "art"
+    },
+    "vo": "Par 47 saal baad, fuel tank ki purani rubber se ret jaisi parat jhadne lagi, aur thruster ki patli nali band hone lagi."
+   },
+   {
+    "facts_used": [
+     12,
+     9
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic extreme macro of a single human hair lying beside a tiny clogged metal pipe opening, both lit by a bright white lab lamp, showing the opening is narrower than the hair",
+     "type": "art"
+    },
+    "vo": "Nali ka chhed ghat kar insaan ke baal ki aadhi motai jitna reh gaya. Toh NASA ne thrusters ka doosra set chalu kar diya."
+   },
+   {
+    "facts_used": [
+     10
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a dusty vintage metal radio unit on a workbench, a hand flipping its old toggle switch, a small warm indicator lamp glowing on for the first time",
+     "type": "art"
+    },
+    "vo": "Phir 2024 mein contact achanak toot gaya. NASA ne ek backup radio jagaya, jo 1981 se band pada tha, aur signal laut aaya."
+   },
+   {
+    "facts_used": [
+     14,
+     4
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up in an Indian home of a row of small bulbs on a wooden board, most switched off and dark, only a few still glowing as one more dims, warm evening light",
+     "type": "art"
+    },
+    "vo": "Bijli har saal lagbhag 4 watt ghat rahi hai. Isi wajah se shuru ke instruments mein se ab sirf 3 chalu hain."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide shot of an Indian family terrace at night, a father and young son standing with their backs to camera looking up at a clear star-filled sky, an old transistor radio on the parapet",
+     "type": "art"
+    },
+    "vo": "Voyager ko taakat ne nahi, sabr aur jugaad ne zinda rakha. Aapke ghar mein sabse purani chalti cheez kaunsi hai, aur use kaun sambhaalta hai?"
+   }
+  ],
+  "thumbnail": {
+   "name": "VOYAGER 1",
+   "name_hi": "वॉयेजर 1",
+   "scene": "A lone gold-foil space probe with a big white dish antenna drifting in pitch-black space, a tiny blue dot of Earth far behind it and a thin beam of signal stretching between them.",
+   "words": [
+    "70 KB",
+    "SACH?"
+   ],
+   "words_hi": [
+    "70 KB",
+    "सच?"
+   ]
+  },
+  "title": "Voyager 1 ko *theek* kaise karte hain? 🛰️"
+ },
+ "status": "voiced",
+ "timings": [],
+ "topic": {
+  "from_long": "2026-12-07-sglearning-long",
+  "hook": "Ek 1977 ka computer jisme aapke phone se lakh guna kam memory hai, aaj bhi space se message bhej raha hai.",
+  "id": "wk-2026-12-07-sglearning-long#short",
+  "long_facts": [
+   {
+    "label": "official",
+    "number": 25.902,
+    "quote": "On Wednesday, Nov. 18, 2026, at 2:16:07 a.m. PST, NASA's Voyager 1 spacecraft will be 16.094 billion miles (25.902 billion kilometers) away from Earth — or, the distance light travels in 24 hours, also known as one light-day.",
+    "source_date": "2026-11-24",
+    "source_name": "NASA Science",
+    "source_url": "https://science.nasa.gov/mission/voyager/where-are-they-now/",
+    "text": "Voyager 1 reached an unprecedented interstellar milestone on November 18, 2026, traveling to a distance of 25.902 billion kilometers from Earth, equal to one full light-day.",
+    "unit": "billion km"
+   },
+   {
+    "label": "official",
+    "number": 24.0,
+    "quote": "One-Way Light Time. 24:01:35.",
+    "source_date": "2026-11-24",
+    "source_name": "NASA Science",
+    "source_url": "https://science.nasa.gov/mission/voyager/where-are-they-now/",
+    "text": "A radio signal traveling at the speed of light requires over 24 hours of one-way travel time to cross the gulf between Voyager 1 and Earth.",
+    "unit": "hours"
+   },
+   {
+    "label": "official",
+    "number": 3.7,
+    "quote": "All data are transmitted from and received at the spacecraft via the 3.7 meter high-gain antenna (HGA).",
+    "source_date": "2026-04-17",
+    "source_name": "NASA Science",
+    "source_url": "https://science.nasa.gov/mission/voyager/instruments/",
+    "text": "All scientific telemetry and instructions are transmitted to and received by Voyager 1 through a 3.7-meter diameter high-gain dish antenna.",
+    "unit": "meters"
+   },
+   {
+    "label": "official",
+    "number": 160.0,
+    "quote": "Uplink communications is via S-band (16-bits/sec command rate) while an X-band transmitter provides downlink telemetry at 160 bits/sec normally and 1.4 kbps for playback of high-rate plasma wave data.",
+    "source_date": "2026-04-17",
+    "source_name": "NASA Science",
+    "source_url": "https://science.nasa.gov/mission/voyager/instruments/",
+    "text": "Voyager 1 receives uplink commands from Earth at a rate of 16 bits per second and normally downlinks telemetry at 160 bits per second.",
+    "unit": "bits per second"
+   },
+   {
+    "label": "official",
+    "number": 3.0,
+    "quote": "Three of 11 science experiments remain active on each of the spacecraft.",
+    "source_date": "2026-04-17",
+    "source_name": "NASA Science",
+    "source_url": "https://science.nasa.gov/mission/voyager/instruments/",
+    "text": "Because electrical power produced by its decaying plutonium generators drops every year, only three of Voyager 1's original eleven science experiments remain active.",
+    "unit": "experiments"
+   },
+   {
+    "label": "reported",
+    "number": 70.0,
+    "quote": "The computers on Voyager 1 and its sister probe, Voyager 2, have less than 70 kilobytes of memory in total – the equivalent of a low-resolution computer image.",
+    "source_date": "2024-04-23",
+    "source_name": "The Guardian",
+    "source_url": "https://www.theguardian.com/science/2024/apr/23/voyager-1-transmitting-data-again-after-nasa-remotely-fixes-46-year-old-probe",
+    "text": "The entire computing setup onboard Voyager 1 holds less than 70 kilobytes of digital memory.",
+    "unit": "kilobytes"
+   },
+   {
+    "label": "official",
+    "number": 6.0,
+    "quote": "At a distance of about 4 billion miles (6 billion kilometers) from the sun, Voyager 1 takes the last images of the mission: the “Solar System Family Portrait.”",
+    "source_date": "2025-04-07",
+    "source_name": "NASA Science",
+    "source_url": "https://science.nasa.gov/mission/voyager/timeline/",
+    "text": "On February 14, 1990, Voyager 1 captured the iconic Pale Blue Dot portrait of Earth from 6 billion kilometres away before shutting off its cameras.",
+    "unit": "billion km"
+   },
+   {
+    "label": "official",
+    "number": 10.0,
+    "quote": "Voyager 1 passes the distance of Pioneer 10 to become the farthest human-made object from Earth in space.",
+    "source_date": "2025-04-07",
+    "source_name": "NASA Science",
+    "source_url": "https://science.nasa.gov/mission/voyager/timeline/",
+    "text": "On February 17, 1998, Voyager 1 surpassed Pioneer 10 to officially become the farthest human-made object in space.",
+    "unit": "Pioneer mission number"
+   },
+   {
+    "label": "reported",
+    "number": 20.0,
+    "quote": "They received confirmation that the strategy worked on April 20, when the first data on the spacecraft's health since November arrived on Earth.",
+    "source_date": "2024-04-23",
+    "source_name": "Smithsonian Magazine",
+    "source_url": "https://www.smithsonianmag.com/smart-news/voyager-1-sends-clear-data-to-nasa-for-the-first-time-in-five-months-180984210/",
+    "text": "On April 20, 2024, NASA successfully restored readable engineering communication after remotely reprogramming around a corrupted memory chip.",
+    "unit": "day of month"
+   },
+   {
+    "label": "official",
+    "number": 47.0,
+    "quote": "After 47 years, a fuel tube inside the thrusters has become clogged with silicon dioxide, a byproduct that appears with age from a rubber diaphragm in the spacecraft's fuel tank.",
+    "source_date": "2024-09-10",
+    "source_name": "NASA Science",
+    "source_url": "https://science.nasa.gov/missions/voyager-program/voyager-1-team-accomplishes-tricky-thruster-swap/",
+    "text": "In September 2024, NASA executed a delicate thruster swap after 47 years of spaceflight caused fuel line clogging from silicon dioxide.",
+    "unit": "years"
+   },
+   {
+    "label": "reported",
+    "number": 1981.0,
+    "quote": "It broke communication with NASA in mid-October, then restored contact in an unexpected way: a backup radio transmitter that had been inactive since 1981.",
+    "source_date": "2024-11-06",
+    "source_name": "Smithsonian Magazine",
+    "source_url": "https://www.smithsonianmag.com/smart-news/voyager-1-breaks-its-silence-with-nasa-via-a-radio-transmitter-not-used-since-1981-180985390/",
+    "text": "In late October 2024, Voyager 1 reconnected with Earth using an S-band backup radio transmitter that had been turned off since 1981.",
+    "unit": "year"
+   },
+   {
+    "label": "official",
+    "number": 47.0,
+    "quote": "After 47 years, a fuel tube inside the thrusters has become clogged with silicon dioxide, a byproduct that appears with age from a rubber diaphragm in the spacecraft's fuel tank.",
+    "source_date": "2024-09-10",
+    "source_name": "NASA Science",
+    "source_url": "https://science.nasa.gov/missions/voyager-program/voyager-1/voyager-1-team-accomplishes-tricky-thruster-swap/",
+    "text": "NASA confirmed that fuel tubes inside Voyager 1's thrusters clogged after 47 years because silicon dioxide leached from an aging rubber diaphragm inside the propellant tank.",
+    "unit": "years"
+   },
+   {
+    "label": "reported",
+    "number": 0.035,
+    "quote": "Where the tube opening was originally only 0.01 inches (0.25 millimeters) in diameter, the clogging has reduced it to 0.0015 inches (0.035 mm)—about half the width of a human hair.",
+    "source_date": "2024-12-09",
+    "source_name": "ASME",
+    "source_url": "https://www.asme.org/topics-resources/content/thruster-swap-keeps-voyager-1-mission-alive",
+    "text": "Propulsion engineers reported that silicon dioxide buildup narrowed the thruster tube opening diameter from 0.25 millimeters to 0.035 millimeters, about half the width of a human hair.",
+    "unit": "mm"
+   },
+   {
+    "label": "official",
+    "number": 40.0,
+    "quote": "If the clogged thruster were healthy it would need to conduct about 40 of these short pulses per day.",
+    "source_date": "2024-09-10",
+    "source_name": "NASA Science",
+    "source_url": "https://science.nasa.gov/missions/voyager-program/voyager-1/voyager-1-team-accomplishes-tricky-thruster-swap/",
+    "text": "NASA reported that an operational thruster must conduct roughly 40 short liquid hydrazine pulses per day to keep the spacecraft's high-gain antenna tilted precisely toward Earth.",
+    "unit": "pulses"
+   },
+   {
+    "label": "official",
+    "number": 4.0,
+    "quote": "The current rate of decay is approximately 4 watts per year.",
+    "source_date": "2026-01-14",
+    "source_name": "NASA Science",
+    "source_url": "https://science.nasa.gov/mission/voyager/voyager-1/",
+    "text": "NASA documented that electrical output from Voyager 1's radioisotope thermoelectric generators drops by approximately 4 watts each year because of the radioactive decay of its plutonium fuel.",
+    "unit": "watts"
+   },
+   {
+    "label": "official",
+    "number": 25.902,
+    "quote": "On Wednesday, Nov. 18, 2026, at 2:16:07 a.m. PST, NASA's Voyager 1 spacecraft will be 16.094 billion miles (25.902 billion kilometers) away from Earth — or, the distance light travels in 24 hours, also known as one light-day.",
+    "source_date": "2026-11-24",
+    "source_name": "NASA Science",
+    "source_url": "https://science.nasa.gov/mission/voyager/where-are-they-now/",
+    "text": "NASA confirmed that on November 18, 2026, Voyager 1 crossed a distance of 25.902 billion kilometers from Earth, reaching exactly one light-day of travel delay.",
+    "unit": "billion km"
+   }
+  ],
+  "long_scenes": [
+   {
+    "label": "official",
+    "vo": "Aur 18 November 2026 ko woh ek naye nishaan tak pahuncha. Wahan tak roshni ko bhi pahunchne mein poore 24 ghante lagte hain. Par itni door se signal aata kaise hai?"
+   },
+   {
+    "vo": "Voyager 1 ka radio sirf 22 watt ka hai, lagbhag fridge ke andar jalne wale bulb jitna. Aur yaad rakhiye, yeh sach ki awaaz nahi, radio signal hai. Toh itna kamzor signal itni lambi doori kaise paar karta hai?"
+   },
+   {
+    "label": "official",
+    "vo": "Pehla raaz hai yaan ki 3.7 metre chaudi badi dish antenna. Voyager 1 ka har sandesh aur dharti ka har hukum, isi dish se aata aur jaata hai."
+   },
+   {
+    "label": "official",
+    "vo": "Lekin yeh dish tabhi kaam karti hai jab uska munh theek dharti ki taraf ho. Munh zara sa bhi hata, toh signal dharti tak nahi pahunchega, khaali andhere mein jaayega."
+   },
+   {
+    "label": "official",
+    "vo": "Isliye Voyager 1 ke chhote thrusters din mein lagbhag 40 baar halka sa dhakka dete hain, taaki dish ka munh dharti par tika rahe."
+   },
+   {
+    "label": "official",
+    "vo": "Doosra raaz hai dheemi lekin saaf baat. Voyager 1 dharti ko aam taur par sirf 160 bits har second bhejta hai, yaani ek second mein bas kuch akshar."
+   },
+   {
+    "label": "official",
+    "vo": "Aur dharti se jo hukum jaata hai, woh isse bhi dheema hai, sirf 16 bits har second. Isliye chhota sa naya program bhejne mein bhi kaafi waqt lagta hai."
+   },
+   {
+    "vo": "Teesra raaz dharti par hai. NASA ka Deep Space Network, yaani door antariksh se baat karne wale antenna, jinki vishaal dishein 70 metre chaudi hain, aur hamesha aasmaan ki taraf kaan lagaye rehti hain."
+   },
+   {
+    "label": "official",
+    "vo": "Aur yeh signal roshni ki raftaar se chalta hai, phir bhi engineer aaj jo sawaal bhejte hain, woh yaan tak kal pahunchta hai, aur uska jawab dharti par parson aata hai."
+   },
+   {
+    "vo": "Toh Voyager 1 zor se nahi chillata. Woh kamzor awaaz mein, dheere aur saaf, ek seedhi disha mein bolta hai, aur dharti ke sabse bade kaan dhyan se sunte hain."
+   }
+  ],
+  "target_minutes": null,
+  "title": "Voyager 1: 25 arab km door, NASA ne *theek* kaise kiya? 🛰️",
+  "voice": "voice_7o0kddoq6q2z"
+ },
+ "updated": "2026-12-06T14:10:42+00:00",
+ "writer": "claude"
+}
