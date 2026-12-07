@@ -271,25 +271,1005 @@
  "id": "2026-12-10-arthvan-long",
  "ids": {
   "budget": {
-   "day": "2026-12-06",
-   "drafts": 1,
-   "research": 1
+   "day": "2026-12-07",
+   "drafts": 1
   },
-  "write_batch": {
-   "at": 1796630160.9284973,
-   "id": "msgbatch_01Xhij1DZNfYeASqA6HVUt1r",
-   "key": "3ad9483034dd68e8",
-   "patch": false,
-   "tries": 1
-  }
+  "cost": {
+   "inr": 0.0,
+   "usd": 0.596458,
+   "voice": 0
+  },
+  "drafts": 2
  },
  "kind": "long",
  "publish_day": "2026-12-10",
  "reasons": [
-  "draft cooking in Claude's batch lane; the next run collects it"
+  "draft cooking in Claude's batch lane; the next run collects it",
+  "try 1: label: scene 70 has no evidence label; label: scene 72 has no evidence label; numbers without a source: 1.5",
+  "script written; waiting for the founder's yes until 09 Dec 07:30 UTC, then it is voiced and painted as written"
  ],
- "script": null,
- "status": "writing",
+ "script": {
+  "captions": {
+   "instagram": {
+    "caption": "Kalahari ke shikari hafte mein sirf 17.1 ghante khana jutate the.\nKheti aayi toh Agta logon ka kaam 20 se 30 ghante ho gaya.\n1870 ka mazdoor saal mein 3,000 ghante se zyada khatta tha.\nAgar hafte mein sirf 15 ghante kaam ho, toh aap kya karoge?\nUs dost ko bhejo jo har weekend bhi office ka kaam karta hai.",
+    "hashtags": [
+     "#SabutKeSaath",
+     "#Archaeology",
+     "#Itihaas",
+     "#Rahasya",
+     "#Mythology",
+     "#SGMythWorld"
+    ]
+   },
+   "threads": {
+    "text": "1968, Kalahari: shikari hafte mein sirf 17.1 ghante khana jutate the. Kheti aayi, factory aayi, aur ghante badhte gaye. 1930 mein Keynes ne 2030 tak 15 ghante ka hafta bataya tha. Aap bache hue waqt mein kya karoge? #SabutKeSaath #IndianHistory"
+   },
+   "youtube": {
+    "chapters": [
+     "00:00 Kalahari ki ghadi",
+     "00:00 Granthon ka sone ka yug",
+     "00:00 Shikari ka din, ghante dar ghante",
+     "00:00 Bina bijli ki neend",
+     "00:00 Kheti aayi, fursat gayi",
+     "00:00 Ghadi par bahas",
+     "00:00 Factory ki ghadi",
+     "00:00 Aaj ka Bharatiya din",
+     "00:00 Keynes ki shart, 2030",
+     "00:00 Din kiska hai?"
+    ],
+    "description": "Saal 1968, Kalahari: shikari hafte mein sirf 17.1 ghante khana jutate the. Phir kheti aayi, factory aayi, aur insaan ka din kaam se bharta gaya. Granth, field study aur sarkari survey ke sabut ke saath dekhiye ki kal ka din kaisa ho sakta hai. Us dost ko bhejo jo kehta hai aadimanav din bhar bas shikaar ke peeche bhaagta tha.",
+    "tags": [
+     "aadimanav",
+     "hunter gatherer",
+     "ancient humans",
+     "working hours",
+     "Richard Lee",
+     "Hadza",
+     "Agta",
+     "Keynes 15 hour week",
+     "time use survey India",
+     "history of work",
+     "sleep science",
+     "Arthashastra",
+     "sabut ke saath"
+    ],
+    "title": "Aadimanav aapse kam kaam karte the? 1968 ka sach"
+   }
+  },
+  "cards": [
+   {
+    "big_number": "17.1 ghante",
+    "line": "Kung San: hafte mein khana jutane ka kaam",
+    "source": "Richard Lee, 1968"
+   },
+   {
+    "big_number": "20 vs 30",
+    "line": "Agta: shikari vs kisaan, hafte ke kaam ke ghante",
+    "source": "Nature Human Behaviour, 2019"
+   },
+   {
+    "big_number": "6.4 ghante",
+    "line": "Bina bijli wale samaajon ki ausat neend",
+    "source": "Current Biology, 2015"
+   },
+   {
+    "big_number": "3,000+",
+    "line": "1870 ke mazdoor ke saal bhar ke kaam ke ghante",
+    "source": "Our World in Data"
+   },
+   {
+    "big_number": "421 min",
+    "line": "Bharat: kamaane wale aadmi ka roz ka kamai wala kaam",
+    "source": "MoSPI Time Use Survey"
+   },
+   {
+    "big_number": "16.9%",
+    "line": "Aurton ka din, ghar ke bina tankhwah kaam mein",
+    "source": "MoSPI Time Use Survey"
+   },
+   {
+    "big_number": "15 ghante",
+    "line": "Keynes ka 2030 wala hafta, 1930 ki bhavishyavani",
+    "source": "J. M. Keynes, 1930"
+   }
+  ],
+  "carousel": false,
+  "end_question": "Toh aap batao, agar kal sach mein hafte mein sirf 15 ghante kaam bache, toh bache hue ghanton mein aap sabse pehle kya karoge?",
+  "hook": "Saal 1968, Botswana ka Kalahari registan. Richard Lee naam ka ek anthropologist Kung San shikariyon ke peeche-peeche chal raha hai.",
+  "scenes": [
+   {
+    "facts_used": [
+     16
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic documentary photograph, Kalahari desert in Botswana, late 1960s, early morning: a San woman in a leather cape kneels mid-motion digging up a root with a wooden stick, her face readable in warm side light; far behind her, seen from behind, a researcher in a khaki shirt holds a notebook; red sand and low thorn bushes, the lower fifth plain sand.",
+     "type": "art"
+    },
+    "vo": "Saal 1968, Botswana ka Kalahari registan. Richard Lee naam ka ek anthropologist Kung San shikariyon ke peeche-peeche chal raha hai. Anthropologist, yaani insaanon ke rehen-sehen ka vigyaani."
+   },
+   {
+    "facts_used": [
+     16
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide shot, Kalahari grassland at midday, three San hunters with small bows and quivers walking in single file mid-stride across dry golden grass, heat haze, the lower fifth plain grass.",
+     "type": "art"
+    },
+    "vo": "Woh din-raat ek hi cheez gin raha hai: yeh log khana jutane mein, kand-mool khodne aur shikaar karne mein, hafte ke kitne ghante lagate hain?"
+   },
+   {
+    "facts_used": [],
+    "label": "legend",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic dramatic scene of a prehistoric African hunter in animal hide sprinting through tall dry grass at dusk with a wooden spear, dust flying, sun low and red, the lower fifth trampled grass.",
+     "type": "art"
+    },
+    "vo": "Kyunki hum sab yahi maante aaye hain ki purana insaan subah se raat tak, bhookha, haath mein bhaala liye, bas khane ke peeche bhaagta rehta tha, aaraam ka waqt hi nahi."
+   },
+   {
+    "facts_used": [
+     16
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic documentary photograph, a San family group sitting together in the shade of a large acacia tree in the Kalahari afternoon, a man laughing, a child playing with a small toy bow, the lower fifth calm sand.",
+     "type": "art"
+    },
+    "vo": "Lekin Lee ka hisaab kuch aur nikla. Kung San ke bade log khana jutane mein hafte ke sirf 17.1 ghante lagate the, aur baaki waqt aaraam, baatein aur mel-jol."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic evening rush in Mumbai, a crowded suburban railway platform, a tired office worker in a creased shirt stepping into a packed local train, warm station lights, the lower fifth plain platform floor.",
+     "type": "art"
+    },
+    "vo": "Ab aap apna hafta sochiye, office, dukaan, khet, ghar ka kaam aur raaste ka safar. Bijli, machines aur phone ke baad bhi aapke paas waqt itna kam kyun hai?"
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic misty dawn over a flooded rice field, a farmer bent over pressing seedlings into the mud, distant hills, soft gold light, the lower fifth still water.",
+     "type": "art"
+    },
+    "vo": "Yahi is video ki asli kahani hai: shikari se kisaan, kisaan se factory ka mazdoor, aur phir aaj ka insaan. Har kadam par insaan ka din kaise bharta gaya, aur kyun?"
+   },
+   {
+    "facts_used": [
+     15
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic 1930s English study at night, a fountain pen resting on blank handwritten-looking sheets beside a wooden mantel clock with no readable numerals, warm lamp light, the lower fifth dark polished desk.",
+     "type": "art"
+    },
+    "vo": "Aur aakhir mein, 1930 ki woh ek bhavishyavani jisne aapke pote-potiyon ke hafte ke ghante pehle hi gin diye the. Uski deadline hai 2030, aur ghadi chal rahi hai."
+   },
+   {
+    "facts_used": [
+     9
+    ],
+    "label": "scripture",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic ancient Greece, an elderly poet in a wool cloak seen from behind sitting on a hillside above olive groves, writing on a wax tablet, rolling Boeotian hills in warm golden light, the lower fifth grassy slope.",
+     "type": "art"
+    },
+    "vo": "Lekin fursat ka yeh sapna naya nahi. Purane Greece ke kavi Hesiod ne apni kavita Works and Days mein ek aise beete zamane ka zikr kiya jab mehnat ki zaroorat hi nahi thi."
+   },
+   {
+    "facts_used": [
+     9
+    ],
+    "label": "scripture",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic golden-age idyll in ancient Greece, people in simple linen tunics resting under fruit-laden trees beside a clear stream, baskets of figs and grapes, saturated warm gold light, the lower fifth calm water.",
+     "type": "art"
+    },
+    "vo": "Hesiod ke us sone ke yug mein log, unke shabdon mein, 'apni zameen par aaraam aur shanti se, bahut saari achhi cheezon ke saath' rehte the, devtaon jaisi zindagi."
+   },
+   {
+    "facts_used": [
+     9
+    ],
+    "label": "scripture",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic ancient Greek farmer driving two oxen and a wooden plough with an iron share through stony soil under a heavy grey sky, sweat on his back, the lower fifth dark furrowed earth.",
+     "type": "art"
+    },
+    "vo": "Phir Hesiod apne zamane par aata hai aur likhta hai, 'ab sach mein lohe ki nasl hai, insaan din mein mehnat aur dukh se kabhi chain nahi paata.'"
+   },
+   {
+    "facts_used": [
+     7
+    ],
+    "label": "scripture",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic ancient Indian palace courtyard at dusk, a copper water-clock bowl floating in a large bronze vessel, attendants in white dhotis watching it closely, oil lamps on stone pillars, the lower fifth plain stone floor.",
+     "type": "art"
+    },
+    "vo": "Bharat mein Kautilya ka Arthashastra, yaani raajya chalane ki kitaab, raja ka din ghadi se baandh deta hai. Granth kehta hai, din aur raat, dono ko 8-8 barabar hisson mein baanto."
+   },
+   {
+    "facts_used": [
+     7
+    ],
+    "label": "scripture",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic ancient Indian palace terrace at night, two trumpeters in white dhotis blowing long curved brass horns toward a royal chamber, inside a king seen from behind rising from a low carved wooden bed, flickering oil lamps, the lower fifth dark terrace floor.",
+     "type": "art"
+    },
+    "vo": "Raat ke chhathe hisse mein turhi ki awaaz se raja ko jagaya jaata, aur granth kehta hai ki uthte hi woh shaastron ki seekh aur din ke kaam yaad kare."
+   },
+   {
+    "facts_used": [
+     8
+    ],
+    "label": "scripture",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic ancient Indian village before dawn, a man in a dhoti stepping out of a thatched mud hut holding a brass water pot, last stars fading in a deep blue sky, the lower fifth packed earth yard.",
+     "type": "art"
+    },
+    "vo": "Aur aam insaan ke liye Ayurveda ka granth Ashtanga Hridaya kehta hai, 'Brahme muhurte uttishthet', yaani swasth insaan apni umar ki raksha ke liye Brahma Muhurta, bhor se pehle, bistar chhode."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic aerial view of an African savanna at sunrise, a thin line of smoke rising from a small forager camp among acacia trees, long shadows, the lower fifth open grassland.",
+     "type": "art"
+    },
+    "vo": "Toh ek taraf sone ke yug ka aaraam, doosri taraf ghadi se bandha raja ka din. Lekin asli sawaal yeh hai ki jangal ka insaan sach mein din bhar karta kya tha?"
+   },
+   {
+    "facts_used": [
+     16,
+     10
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic 1970s university study room, stacks of worn field notebooks and an open typewriter on a wooden desk by a window, afternoon light and dust in the air, no readable text, the lower fifth plain desk surface.",
+     "type": "art"
+    },
+    "vo": "Lee ke Kalahari wale aankdon ko pakadkar ek doosre anthropologist ne aisa daawa kiya jo aaj tak bahas mein hai, aur jisne shikariyon ko garib se ameer bana diya."
+   },
+   {
+    "facts_used": [
+     10
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of a thick hardbound book lying open on a wooden desk beside a stone hand-axe and a coffee cup, pages blurred with no readable text, soft window light, the lower fifth plain wood.",
+     "type": "art"
+    },
+    "vo": "Saal 1972, Marshall Sahlins ki kitaab Stone Age Economics. Usmein ek naam diya gaya, 'original affluent society', yaani shikariyon ka samaaj, duniya ka pehla asli ameer samaaj."
+   },
+   {
+    "facts_used": [
+     10
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic Kalahari camp at midday, a San hunter arriving with a small antelope over his shoulder, women by grass shelters turning to greet him, bright sun, the lower fifth plain sand.",
+     "type": "art"
+    },
+    "vo": "Sahlins ka tark tha ki shikari zyada se zyada din mein 3 se 5 ghante khana jutata hai, aur unke shabdon mein, 'logon ki saari zarooratein aasaani se poori ho jaati hain.'"
+   },
+   {
+    "facts_used": [
+     10
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic late afternoon in a forager camp of grass-domed shelters, children playing a throwing game in the sand, adults resting and talking in the shade, the lower fifth calm sand.",
+     "type": "art"
+    },
+    "vo": "Ameer, paise se nahi, is baat se ki zaroorat kam thi aur waqt zyada. Toh chaliye, ek shikari ka din waise dekhte hain jaise vigyaaniyon ne use naapa."
+   },
+   {
+    "facts_used": [
+     12
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic documentary photograph in northern Tanzania, Hadza men walking single file mid-stride through dry bush, bows over their shoulders, morning light over a distant lake, the lower fifth dry ground.",
+     "type": "art"
+    },
+    "vo": "Tanzania ke Hadza shikari. 2012 mein Duke University se jude researchers ki ek study ne inke din ko naapa, jiska bada hissa ghanton ki lambi paidal chaal mein guzarta hai."
+   },
+   {
+    "facts_used": [
+     12
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic Tanzanian scrubland under harsh sun, a Hadza woman with a baby in a cloth sling and a digging stick pushing through thorny bushes, heat shimmer, the lower fifth dusty path.",
+     "type": "art"
+    },
+    "vo": "Khane ki talaash mein roz ghanton tak chalna, tez dhoop mein, kaante wali jhaadiyon ke beech, aur phir thake pairon se waapas camp tak, yahi Hadza ka aam din hai."
+   },
+   {
+    "facts_used": [
+     2
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic field camp in the Tanzanian bush, a researcher seen from behind handing a small sample bottle to a Hadza man seated on a rock, an open equipment case beside them, afternoon light, the lower fifth plain ground.",
+     "type": "art"
+    },
+    "vo": "Toh vigyaaniyon ne socha, itna chalne wala shareer zaroor bahut zyada calories jalata hoga. Unhone Hadza logon ki roz kharch hone wali kul urja naapi, yaani shareer ka roz ka eendhan."
+   },
+   {
+    "facts_used": [
+     2
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic quiet modern office in a Western city, a man seen from the side sitting still at a desk by a large window, morning light, papers and a mug, the lower fifth plain carpet.",
+     "type": "art"
+    },
+    "vo": "Lekin nateeja ulta tha. Shareer ke size ka hisaab lagaane ke baad, Hadza ki roz ki kul urja, kursi par baithe ek Western insaan jitni hi nikli, na zyada, na kam."
+   },
+   {
+    "facts_used": [
+     2
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic Hadza camp at sunset, a man sitting by a small fire straightening an arrow shaft over the flames, glowing orange sky behind acacias, the lower fifth dark earth.",
+     "type": "art"
+    },
+    "vo": "Matlab din bhar jangal mein chalne wala shikari aur kursi par baitha office wala, dono ka shareer roz ki kul urja barabar hi jalata hai. Yeh is study ka sabse ajeeb sach tha."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic night sky crowded with stars over a dark African savanna, the faint orange glow of a camp fire among trees, wide shot, the lower fifth black grassland.",
+     "type": "art"
+    },
+    "vo": "Lekin din ka sabse bada hissa toh kaam nahi, neend hai. Aur yahan purane insaan ke baare mein humara ek aur bharosa tootne wala hai."
+   },
+   {
+    "facts_used": [
+     1
+    ],
+    "label": "legend",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic modern Indian bedroom at night, a young man lying awake on his back in bed, moonlight through a window, a ceiling fan turning, the lower fifth plain bedsheet and floor.",
+     "type": "art"
+    },
+    "vo": "Hum aksar sunte hain ki bijli aur phone aane se pehle insaan aaram se 8 ghante se bhi zyada sota tha, aur aaj ki screen hi humari neend chura rahi hai."
+   },
+   {
+    "facts_used": [
+     18
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic village in the Bolivian lowland forest at dusk, thatched houses on stilts, small cooking fires, a river behind, people in simple cotton clothes, the lower fifth calm river water.",
+     "type": "art"
+    },
+    "vo": "Saal 2015, UCLA ke neuroscientists, yaani dimaag aur neend ke vigyaani, 3 aise samaajon tak pahunche jahan bijli nahi thi: Tanzania, Namibia aur Bolivia."
+   },
+   {
+    "facts_used": [
+     18
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic forager camp in the Namibian bush at night, people lying on mats around glowing embers, a researcher's dim lantern at the edge of the camp seen from a distance, the lower fifth dark sand.",
+     "type": "art"
+    },
+    "vo": "Unhone 94 logon ki neend ko raat-dar-raat track kiya, yaani har raat ka hisaab rakha ki yeh log kab sote hain, kab jaagte hain, aur kitna sote hain."
+   },
+   {
+    "facts_used": [
+     18,
+     1
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic cold blue dawn in a Hadza camp, a woman already awake stirring the embers while others still lie under blankets, mist among the bushes, the lower fifth plain ground.",
+     "type": "art"
+    },
+    "vo": "Nateeja chaunkane wala tha. Inki ausat neend sirf 6.4 ghante nikli, alag-alag samaajon mein 5.7 se 7.1 ghante ke beech, aur din mein jhapki bhi kam hi lete the."
+   },
+   {
+    "facts_used": [
+     18
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic winter sunrise in the Kalahari, frost on dry grass, people wrapped in blankets huddled around a fire, breath visible in the cold air, the lower fifth frosted grass.",
+     "type": "art"
+    },
+    "vo": "Aur sardiyon mein yeh log garmiyon ke mukable lagbhag 1 ghanta zyada sote the. Yaani neend mausam ke saath badalti thi."
+   },
+   {
+    "facts_used": [
+     19
+    ],
+    "label": "disputed",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic 17th-century European cottage at night, a woman in a linen nightgown sitting up awake in a wooden bed by a single candle while her husband sleeps, timber beams, the lower fifth plain wooden floor.",
+     "type": "art"
+    },
+    "vo": "Par yahan ek itihaaskar beech mein aate hain, A. Roger Ekirch. Unka kehna tha ki purane Europe mein log tukdon mein sote the, pehli neend, beech raat jaagna, phir doosri neend."
+   },
+   {
+    "facts_used": [
+     19
+    ],
+    "label": "disputed",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic old study at night, a printed journal lying open beside handwritten notes and an antique brass candleholder under a desk lamp, no readable text, the lower fifth plain desk.",
+     "type": "art"
+    },
+    "vo": "Lekin is study ko padhkar Ekirch ne khud likha ki woh hairaan hue, kyunki in samaajon ke log, unke shabdon mein, 'beech raat lambe samay ke liye regularly nahi jaagte the.'"
+   },
+   {
+    "facts_used": [
+     19
+    ],
+    "label": "disputed",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic equatorial forest at night under a full moon, a stilted hut with a hammock in the doorway and a sleeping figure, fireflies, the lower fifth still dark river.",
+     "type": "art"
+    },
+    "vo": "Toh purane Europe ki tukdon wali neend aur bhoomadhya rekha, yaani dharti ki garm beech wali patti, ke shikariyon ki lagatar neend, dono ka rishta kya hai? Yeh sawaal abhi khula hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of a weathered hand pressing a green rice seedling into wet mud, water rippling outward, early morning light, the lower fifth still muddy water.",
+     "type": "art"
+    },
+    "vo": "Shikari kam ghante kaam karta tha, aur hamari soch se kam sota bhi tha. Lekin phir insaan ne beej boya, aur ghadi ki sui palat gayi."
+   },
+   {
+    "facts_used": [
+     11
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic tropical forest edge in Southeast Asia at morning, a group of forest foragers in simple shorts and shirts walking out of the trees onto a riverbank carrying bows, mist over the water, the lower fifth calm river.",
+     "type": "art"
+    },
+    "vo": "Kya kheti ne insaan ko aaraam diya, ya uski fursat chheen li? Is sawaal ka jawab dhoondhne Cambridge University ke researchers ek jeete-jaagte samudaay ke paas pahunche, Agta shikari."
+   },
+   {
+    "facts_used": [
+     0
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic forest camp of simple leaf-roofed shelters at the jungle edge, a family cleaning wild greens and fish beside a small fire, dappled light, the lower fifth leaf-covered ground.",
+     "type": "art"
+    },
+    "vo": "Agta ki khaas baat yeh thi ki ek hi samudaay mein kuch parivaar ab bhi sirf jangal se shikaar aur khana jutakar jeete the, aur kuch parivaar kheti karne lage the."
+   },
+   {
+    "facts_used": [
+     23
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic small rice paddies cut into a tropical forest edge, a woman bent over planting rice in knee-deep mud under a heavy cloudy sky, the lower fifth flat water.",
+     "type": "art"
+    },
+    "vo": "Yeh kheti thi dhaan ki. Toh vigyaaniyon ke saamne ek hi log, ek hi jangal, bas jeene ka tareeka alag, jaise kudrat ne khud ek prayog saja diya ho."
+   },
+   {
+    "facts_used": [
+     17
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic field researcher seen from behind sitting on a fallen log with a notebook at the edge of a forest settlement, watching villagers work and rest, afternoon light, the lower fifth plain forest floor.",
+     "type": "art"
+    },
+    "vo": "Researchers din bhar dekhte aur likhte rahe ki kaun kab kya kar raha hai. Phir har insaan ke hafte bhar ke kaam ke ghante jode gaye."
+   },
+   {
+    "facts_used": [
+     0
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic late afternoon by a forest stream, a forager family resting in hammocks under tall trees, a man mending a bow string, a child splashing in the shallows, the lower fifth calm stream.",
+     "type": "art"
+    },
+    "vo": "Pehla nateeja aaya. Jo Agta sirf shikaar aur jangal se khana jutate the, woh hafte mein lagbhag 20 ghante kaam karte the, aur hafte ka baaki waqt unka apna tha."
+   },
+   {
+    "facts_used": [
+     11,
+     23
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic muddy path beside rice fields, farmers carrying heavy bundles of harvested rice on their backs, bent and tired, grey evening light, the lower fifth wet path.",
+     "type": "art"
+    },
+    "vo": "Aur jo Agta dhaan ki kheti mein lag gaye the, unka kaam badhkar lagbhag 30 ghante ho gaya. Yaani anaaj aaya, lekin hafte ke kaam ke ghante bhi badh gaye."
+   },
+   {
+    "facts_used": [
+     24
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of a young forest-community woman in a rice field straightening her aching back, face tired and readable, mud to her knees, overcast light, the lower fifth muddy water.",
+     "type": "art"
+    },
+    "vo": "Lekin sabse bada jhatka aurton ke aankdon mein tha. Jo aurtein kheti mein sabse zyada lagi bastiyon mein rehti thi, unke paas fursat, shikari aurton ke mukable, aadhi reh gayi."
+   },
+   {
+    "facts_used": [
+     24
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic riverbank in a tropical forest, a group of forager women sitting together in the shade laughing and talking, baskets beside them, warm afternoon light, the lower fifth calm river.",
+     "type": "art"
+    },
+    "vo": "Aadhi fursat, matlab baithne, baatein karne aur apne liye jeene ka aadha waqt, sirf kheti apnaane se haath se chala gaya."
+   },
+   {
+    "facts_used": [
+     11,
+     24
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic aerial view at evening where dense green jungle meets neat rice paddies, a thin footpath running between them, smoke from a few houses, the lower fifth flat paddies.",
+     "type": "art"
+    },
+    "vo": "Hum kheti ko sabhyata ki shuruaat kehte hain, anaaj, ghar, gaon. Lekin Agta ki yeh kahani batati hai ki is tarakki ki keemat fursat ke ghanton mein chukani padi."
+   },
+   {
+    "facts_used": [
+     13
+    ],
+    "label": "disputed",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic 1980s university lecture hall, scholars seated in rows listening intently, a speaker at a wooden lectern seen from behind, slides of a desert landscape on the wall without text, the lower fifth plain floor.",
+     "type": "art"
+    },
+    "vo": "Toh kya shikari sach mein ameer the aur kisaan garib? Itna seedha nahi, kyunki kai vigyaani maante hain ki Lee aur Sahlins ka hisaab hi adhoora tha."
+   },
+   {
+    "facts_used": [
+     13
+    ],
+    "label": "disputed",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic Kalahari evening, a San woman roasting roots in hot ashes while holding a toddler on her hip, firelight on her face, the lower fifth plain sand.",
+     "type": "art"
+    },
+    "vo": "Critics ka sawaal seedha tha. Jab shikariyon ke ghante gine gaye, toh kya bachchon ki dekhbhaal, khana pakana aur auzaar banana bhi gina gaya?"
+   },
+   {
+    "facts_used": [
+     13
+    ],
+    "label": "disputed",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of skilled hands binding a stone arrowhead to a wooden shaft with sinew, tools laid on an animal hide, soft daylight, the lower fifth plain hide.",
+     "type": "art"
+    },
+    "vo": "Unka kehna hai ki yeh sab chhoot gaya tha. Agar ghar ka yeh saara kaam jod diya jaaye, toh shikari ka kaam hafte mein 40 ghante se bhi upar chala jaata hai."
+   },
+   {
+    "facts_used": [
+     25
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic dense subtropical forest in Paraguay, men with long bows moving carefully through thick undergrowth, filtered green light, the lower fifth leafy forest floor.",
+     "type": "art"
+    },
+    "vo": "Aur doosre jangal se alag tasveer aayi. Paraguay ke Ache shikariyon par Kim Hill aur saathiyon ki study mein, wahan ke aadmi roz lagbhag 7 ghante sirf khana jutane mein lagate the."
+   },
+   {
+    "facts_used": [
+     25
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic forest hunter climbing a tall tree trunk with a vine loop around his feet, canopy above, sunlight breaking through leaves, the lower fifth shaded ground.",
+     "type": "art"
+    },
+    "vo": "Study ke shabdon mein, khana jutana hi wahan 'din ka sabse bada kaam' tha. Yaani har shikari Kalahari jaisa fursat wala nahi tha, jangal badla toh din badal gaya."
+   },
+   {
+    "facts_used": [
+     13,
+     10
+    ],
+    "label": "disputed",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic high view of a forager camp at noon, in one part people resting under a tree, in the other women pounding seeds and cooking, clear dividing shadow line, the lower fifth plain sand.",
+     "type": "art"
+    },
+    "vo": "Toh ek taraf Sahlins ke samarthak, jo kehte hain shikari hafte mein 20 ghante se kam kaam karte the. Doosri taraf critics, jo ghar ka kaam jodkar 40 se upar pahunchte hain."
+   },
+   {
+    "facts_used": [],
+    "label": "disputed",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic 19th-century English industrial town at grey dawn, tall factory chimneys pouring black smoke, workers in caps and shawls walking toward the mill gates, the lower fifth wet cobblestones.",
+     "type": "art"
+    },
+    "vo": "Asli jhagda shayad ghanton ka nahi, is baat ka hai ki kaam kise kahein. Lekin phir ek daur aaya jab is sawaal ki gunjaish hi nahi bachi."
+   },
+   {
+    "facts_used": [
+     20
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic 1870s textile mill interior, rows of roaring power looms, women and young workers in period dress tending the machines, light through high dusty windows, the lower fifth plain wooden floor.",
+     "type": "art"
+    },
+    "vo": "Saal 1870, industrial desh, kaarkhanon ki chimniyan. Our World in Data ke aankdon ke mutabiq, ek poore samay ka mazdoor saal mein 3,000 ghante se bhi zyada kaam karta tha."
+   },
+   {
+    "facts_used": [
+     20
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic factory gate at night in the 1870s, gas lamps glowing, exhausted workers streaming out into a rain-wet cobbled street, the lower fifth shining cobblestones.",
+     "type": "art"
+    },
+    "vo": "3,000 ghante ka matlab, saal ke 50 hafte, aur har hafte 60 se 70 ghante. Yaani har din subah se raat, machine ke saath khade rehna."
+   },
+   {
+    "facts_used": [
+     3
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic large iron wall clock with a blank face above a 19th-century mill floor, a foreman in a waistcoat beneath it checking a pocket watch, workers at looms, the lower fifth plain floor.",
+     "type": "art"
+    },
+    "vo": "Kheti mein mausam tha aur shikaar mein jangal, lekin factory mein din ko ek hi cheez chalati thi, ghadi. Kab aana hai, kab jaana hai, sab ghante tay karte the."
+   },
+   {
+    "facts_used": [
+     14
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic modern German factory at the afternoon shift end, workers in clean overalls walking out to rows of bicycles under a bright sky, the lower fifth plain pavement.",
+     "type": "art"
+    },
+    "vo": "Phir dheere-dheere tasveer badli. Aaj ke industrial deshon mein woh lambe ghante lagbhag aadhe reh gaye hain, aur Germany mein toh saal ke 1,500 ghante se bhi kam."
+   },
+   {
+    "facts_used": [
+     4
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic aerial view of an Indian city street at morning rush, scooters, buses and pedestrians, a roadside tea stall with steam rising, the lower fifth plain road surface.",
+     "type": "art"
+    },
+    "vo": "Lekin yeh kahani Germany ki hai. Aaj ke Bharat mein ek aam aadmi aur aurat ka din kaisa dikhta hai, yeh bhi sarkar ne ghante-ghante ginkar dekha hai."
+   },
+   {
+    "facts_used": [
+     4
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic Indian village afternoon, a survey worker with a clipboard sitting on a charpai outside a mud-and-brick house, talking with a family, the lower fifth plain earth courtyard.",
+     "type": "art"
+    },
+    "vo": "Bharat sarkar ke statistics mantralaya ne Time Use Survey kiya, yaani logon se poocha ki unke din ka ek-ek ghanta aakhir kahan jaata hai."
+   },
+   {
+    "facts_used": [
+     4
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic busy Indian wholesale market at midday, porters carrying heavy sacks on their heads, shopkeepers at stalls, harsh sunlight, the lower fifth plain stone street.",
+     "type": "art"
+    },
+    "vo": "15 se 59 saal ke jo aadmi kamai wala kaam karte hain, woh din mein ausat 421 minute, yaani lagbhag 7 ghante, usi kaam mein lagate hain."
+   },
+   {
+    "facts_used": [
+     4
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic Indian garment workshop, women in sarees and salwar kameez working at sewing machines in rows, daylight from tall windows, the lower fifth plain concrete floor.",
+     "type": "art"
+    },
+    "vo": "Lekin isi umar ki sirf 24.9 pratishat aurtein kamai wale kaam mein dikhti hain, aur jo dikhti hain, woh din mein ausat 305 minute dete hain."
+   },
+   {
+    "facts_used": [
+     5
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic Indian kitchen at early morning, a woman rolling and cooking rotis on an iron tawa while a child waits beside her, steam and warm light, the lower fifth plain tiled floor.",
+     "type": "art"
+    },
+    "vo": "Toh kya aurtein kam kaam karti hain? Bilkul nahi. Ghar ka bina tankhwah wala kaam, khana, safai, parivaar ki dekhbhaal, kisi kamai ki ginti mein aata hi nahi."
+   },
+   {
+    "facts_used": [
+     5
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic courtyard of an Indian house in morning sun, a woman washing clothes by hand beside buckets, wet laundry on a line, the lower fifth plain wet stone floor.",
+     "type": "art"
+    },
+    "vo": "Isi survey ke mutabiq aurtein apne poore din ka 16.9 pratishat ghar ke bina tankhwah wale kaam mein lagati hain, aur aadmi sirf 1.7 pratishat."
+   },
+   {
+    "facts_used": [
+     13,
+     5
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic Indian rooftop terrace at dusk, a grandmother and a granddaughter folding dried laundry together, city lights coming on, the lower fifth plain terrace floor.",
+     "type": "art"
+    },
+    "vo": "Kalahari ke hisaab par critics ka bhi yahi aitraaz tha, ghar ka kaam chhoot gaya. Aur aaj ke Bharat mein bhi, woh kaam kamai ki ginti se bahar hi rehta hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic modern automated warehouse, orange robotic arms lifting boxes onto conveyor belts, a lone worker in a safety vest watching from a walkway, cool light, the lower fifth plain concrete floor.",
+     "type": "art"
+    },
+    "vo": "Aur ab is din mein ek naya mehmaan aa chuka hai, machine jo sochti bhi hai. Toh sawaal yeh ki kal ka insaan din bhar kya karega?"
+   },
+   {
+    "facts_used": [
+     6,
+     15
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic 1930s English university town on a rainy day, a man in a dark overcoat and hat seen from behind walking past old stone college walls, wet street, the lower fifth plain wet pavement.",
+     "type": "art"
+    },
+    "vo": "Saal 1930, England. Arthshastri John Maynard Keynes ek nibandh likhte hain, 'Economic Possibilities for our Grandchildren', yaani pote-potiyon ke liye arthik sambhavnayein, aur usmein ek bada daawa karte hain."
+   },
+   {
+    "facts_used": [
+     15
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic 1930s English factory floor with new electric machines running and only a few workers, bright light through glass roof, the lower fifth plain polished floor.",
+     "type": "art"
+    },
+    "vo": "Keynes ke hisaab se machines aur poonji badhti rahi, toh 2030 tak pet bharne ki samasya hal ho jayegi, aur insaan ko hafte mein bas 15 ghante kaam karna padega."
+   },
+   {
+    "facts_used": [
+     6
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic 1930s writing desk by a rain-streaked window, an ink pen, stacked blank papers and a tobacco pipe under a warm lamp, no readable text, the lower fifth plain desk.",
+     "type": "art"
+    },
+    "vo": "Unhone likha, 'din ke 3 ghante kaafi hain, hum mein se zyadatar ke andar baithe purane Adam ko santusht karne ke liye', yaani insaan ki kaam karne ki purani aadat."
+   },
+   {
+    "facts_used": [
+     21
+    ],
+    "label": "disputed",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic modern office tower at night with most windows still lit, figures working late at desks visible inside, city glow, the lower fifth dark plaza.",
+     "type": "art"
+    },
+    "vo": "Keynes kitne sahi nikle? Our World in Data kehta hai, technology ki raftaar ka andaaza lagbhag sahi tha, par 2030 tak kahin bhi 15 ghante ka hafta mushkil lagta hai."
+   },
+   {
+    "facts_used": [
+     21
+    ],
+    "label": "disputed",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic busy modern shopping street at night, crowds carrying shopping bags past bright shop windows without readable signs, the lower fifth plain pavement.",
+     "type": "art"
+    },
+    "vo": "Kuch arthshastri wajah batate hain: logon ki badhti zarooratein aur aamdani ki gehri asamanta. Isliye machine aayi, lekin ghante Keynes ki soch se kahin zyada hi rahe."
+   },
+   {
+    "facts_used": [
+     22
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic modern car factory, rows of robotic arms welding car bodies with bright sparks, no people nearby, the lower fifth plain factory floor.",
+     "type": "art"
+    },
+    "vo": "Aaj ki machines? World Economic Forum ki 2023 ki report ne duniya bhar ki 803 companiyon se poocha, aur paaya ki kaam ka 34 pratishat hissa machines aur software kar rahe hain."
+   },
+   {
+    "facts_used": [
+     22
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic warehouse packing line, a human worker and a robotic arm side by side placing items into cardboard boxes, natural light from skylights, the lower fifth plain conveyor and floor.",
+     "type": "art"
+    },
+    "vo": "Lekin chaunkane wali baat yeh ki 2020 ke mukable yeh hissa sirf 1 pratishat zyada tha. Yaani machines ne kaam ka bas thoda sa aur hissa liya."
+   },
+   {
+    "facts_used": [
+     22,
+     21
+    ],
+    "label": "disputed",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic misty dawn over an Indian farm, a farmer in a turban standing beside a tractor at the field edge looking at the horizon, the lower fifth plain ploughed soil.",
+     "type": "art"
+    },
+    "vo": "Yaad rahe, aage ki yeh saari baatein andaaze hain, sach nahi. Machine aage chalkar insaan ka kaam kitna ghatayegi, ya badlegi, iska jawab abhi koi nahi jaanta."
+   },
+   {
+    "facts_used": [
+     9,
+     16,
+     0
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic Kalahari golden evening, a forager family walking home along a dune crest silhouetted against a huge setting sun, the lower fifth calm sand.",
+     "type": "art"
+    },
+    "vo": "Hesiod ne fursat ka sone ka yug beete zamane ki kahani mein dhoondha tha. Lekin Kalahari se Agta tak, vigyaaniyon ko us fursat ke nishaan ghadi ke aankdon mein mile."
+   },
+   {
+    "facts_used": [
+     7,
+     20
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic modern Indian apartment at dawn, a young man pulling open a curtain to reveal a city waking up under a pink sky, the lower fifth plain floor.",
+     "type": "art"
+    },
+    "vo": "Arthashastra ka raja turhi se jaagta tha, 1870 ka mazdoor factory ki ghadi se, aur aaj ka insaan alarm se. Har daur mein sawaal ek hi raha: mera din kiska hai?"
+   },
+   {
+    "facts_used": [
+     16,
+     0
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic Indian village at sunset, an old man and a boy sitting on a low mud wall watching cattle walk home in golden dust, the lower fifth plain dirt road.",
+     "type": "art"
+    },
+    "vo": "Sabse purani ghadi yeh nahi sikhati ki pehle sab achha tha. Woh bas itna dikhati hai ki itne lambe ghante hamesha se insaan ki kismat nahi the."
+   },
+   {
+    "facts_used": [
+     15
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic Indian family on a rooftop at golden evening, children flying a kite while parents laugh beside them, warm sky, the lower fifth plain rooftop floor.",
+     "type": "art"
+    },
+    "vo": "Toh aap batao, agar kal sach mein hafte mein sirf 15 ghante kaam bache, toh bache hue ghanton mein aap sabse pehle kya karoge?"
+   }
+  ],
+  "short_section": [
+   34,
+   42
+  ],
+  "thumbnail": {
+   "name": "AADIMANAV",
+   "name_hi": "आदिमानव",
+   "scene": "LEFT: a small group of hunter-gatherers resting under an acacia tree beside a low fire in the golden Kalahari evening; RIGHT: a packed 1870s factory floor with rows of workers bent over roaring machines under smoky skylights.",
+   "words": [
+    "20 GHANTE",
+    "SIRF?"
+   ],
+   "words_hi": [
+    "20 घंटे",
+    "सिर्फ?"
+   ]
+  },
+  "title": "Aadimanav poora din kya karte the? Aaj hum kya karte hain, aur kal kya karenge?"
+ },
+ "status": "written",
  "timings": [],
  "topic": {
   "allowed_sources": [
@@ -311,283 +1291,13 @@
   "hooks": [],
   "id": "founder-2026-12-10-arthvan-long-day",
   "locked": true,
-  "sheet": {
-   "facts": [
-    {
-     "label": "archaeology",
-     "number": 20.0,
-     "quote": "On average, the team estimate that Agta engaged primarily in farming work around 30 hours per week while foragers only do so for 20 hours.",
-     "source_date": "2019-05-20",
-     "source_name": "Nature Human Behaviour",
-     "source_url": "https://doi.org/10.1038/s41562-019-0614-6",
-     "text": "A field study published in Nature Human Behaviour found that Agta hunter-gatherers spent an average of 20 hours per week in subsistence work, whereas members of the community who shifted to agriculture worked approximately 30 hours per week.",
-     "unit": null
-    },
-    {
-     "label": "archaeology",
-     "number": 6.4,
-     "quote": "Yetish et al. (2015) examined three preindustrial societies (Hadza, San, Tsimane) and reported average sleep durations of 5.7-7.1 h with seasonal variations of around 1 h between summer and winter.",
-     "source_date": "2015-10-17",
-     "source_name": "Current Biology",
-     "source_url": "https://doi.org/10.1016/j.cub.2015.09.046",
-     "text": "A 2015 study of traditional pre-industrial communities found that adults sleep an average of only 5.7 to 7.1 hours per night, refuting the belief that humans routinely slept eight to nine hours before modern electrification.",
-     "unit": null
-    },
-    {
-     "label": "archaeology",
-     "number": null,
-     "quote": "average daily energy expenditure of traditional Hadza foragers was no different than that of Westerners after controlling for body size.",
-     "source_date": "2012-07-25",
-     "source_name": "PLOS ONE",
-     "source_url": "https://doi.org/10.1371/journal.pone.0040503",
-     "text": "Metabolic measurements of Hadza hunter-gatherers revealed that despite their high daily physical activity, their total daily energy expenditure was not significantly different from that of sedentary Western adults when controlling for body size.",
-     "unit": null
-    },
-    {
-     "label": "documented",
-     "number": 3000.0,
-     "quote": "In the mid-19th century, workers in many industrialized nations worked over 60 hours per week, amounting to more than 3,000 hours per year.",
-     "source_date": "2020-12-01",
-     "source_url": "https://ourworldindata.org/working-hours",
-     "text": "Historical labor data compiled by Our World in Data shows that during the peak of the Industrial Revolution in the 19th century, factory workers in Western nations worked over 3,000 hours per year.",
-     "unit": null
-    },
-    {
-     "label": "documented",
-     "number": 421.0,
-     "quote": "In the population of age 15-59 years, 74.5% male and 24.9% female participated in paid activities spending on an average 421 minutes and 305 minutes respectively in such activities in a day.",
-     "source_date": "2025-03-28",
-     "source_url": "https://mospi.gov.in",
-     "text": "India's Ministry of Statistics and Programme Implementation reported that working-age men who participated in paid employment spent an average of 421 minutes per day on paid activities.",
-     "unit": null
-    },
-    {
-     "label": "documented",
-     "number": 16.9,
-     "quote": "Unpaid domestic services for household members: male 1.7, female 16.9.",
-     "source_date": "2020-09-29",
-     "source_url": "https://mospi.gov.in",
-     "text": "The all-India Time Use Survey published by the Ministry of Statistics and Programme Implementation showed that women spend approximately 16.9 percent of their daily time on unpaid domestic household services compared to 1.7 percent for men.",
-     "unit": null
-    },
-    {
-     "label": "documented",
-     "number": 1930.0,
-     "quote": "Three-hour shifts or a fifteen-hour week may put off the problem for a great while. For three hours a day is quite enough to satisfy the old Adam in most of us!",
-     "source_date": "1930",
-     "source_url": "https://ourworldindata.org/working-hours",
-     "text": "In 1930, economist John Maynard Keynes predicted that continuing technological improvements would solve basic scarcity and reduce the typical human workweek to 15 hours within a century.",
-     "unit": "CE"
-    },
-    {
-     "label": "scripture",
-     "number": 8.0,
-     "quote": "He shall divide both the day and the night into eight nalikas... having been awakened by the sound of trumpets during the sixth part, he shall recall to his mind the injunctions of sciences as well as the day's duties.",
-     "source_date": "1915",
-     "source_name": "Kautilya Arthashastra, Book 1, Chapter 19",
-     "source_url": "https://www.wisdomlib.org/hinduism/book/kautilya-arthashastra/d/doc365448.html",
-     "text": "Kautilya's Arthashastra instructs that the day and night must each be divided into eight equal segments of one and a half hours to maintain a strict daily schedule of governance, study, and defense.",
-     "unit": "count"
-    },
-    {
-     "label": "scripture",
-     "number": 48.0,
-     "quote": "Brahme muhurte uttisthet svastho rakshartham ayushah (A healthy person should get up from bed during Brahma Muhurta to protect his life).",
-     "source_date": "1991",
-     "source_name": "Ashtanga Hridaya, Sutrasthana, Chapter 2",
-     "source_url": "https://www.wisdomlib.org/hinduism/book/ashtanga-hridaya-sutrasthana/d/doc628174.html",
-     "text": "The classical Ayurvedic treatise Ashtanga Hridaya establishes that an individual's daily regimen should begin by waking during Brahma Muhurta to maintain physical balance and preserve longevity.",
-     "unit": "count"
-    },
-    {
-     "label": "scripture",
-     "number": 112.0,
-     "quote": "They dwelt in ease and peace upon their lands with many good things... For now truly is a race of iron, and men never rest from labour and sorrow by day, and from perishing by night.",
-     "source_date": "1914",
-     "source_name": "Hesiod, Works and Days",
-     "source_url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0132:card=109",
-     "text": "Hesiod's Works and Days contrasts an ancestral Golden Age in which humans lived like gods without work against the current Iron Age where mortals endure unending toil by day.",
-     "unit": "count"
-    },
-    {
-     "label": "documented",
-     "number": 3.0,
-     "quote": "A hunter-gatherer works, even at maximum, less than three to five hours per diem in food production... all the people's wants are easily satisfied.",
-     "source_date": "1972",
-     "source_name": "Marshall Sahlins, Stone Age Economics",
-     "source_url": "https://en.wikipedia.org/wiki/Original_affluent_society",
-     "text": "Anthropologist Marshall Sahlins formulated the original affluent society thesis in 1972, proposing that hunter-gatherers met all their material needs by working only three to five hours per day.",
-     "unit": "count"
-    },
-    {
-     "label": "archaeology",
-     "number": 30.0,
-     "quote": "Engagement in agricultural work is associated with decreased leisure time among Agta hunter-gatherers, with individuals involved in farming working an average of 30 hours per week compared to 20 hours for pure foragers.",
-     "source_date": "2019-05-20",
-     "source_name": "Nature Human Behaviour, University of Cambridge",
-     "source_url": "https://www.nature.com/articles/s41562-019-0614-6",
-     "text": "A 2019 Cambridge University anthropological study published in Nature Human Behaviour found that Agta foragers adopting agriculture worked thirty hours per week, compared to only twenty hours per week for traditional hunter-gatherers.",
-     "unit": "count"
-    },
-    {
-     "label": "archaeology",
-     "number": 2012.0,
-     "quote": "Average daily energy expenditure of traditional Hadza foragers was no different than that of Westerners after controlling for body size.",
-     "source_date": "2012-07-25",
-     "source_name": "PLoS ONE, Duke University",
-     "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0040503",
-     "text": "A 2012 field measurement published in PLoS ONE showed that Hadza hunter-gatherers in Tanzania engaged in hours of daily physical trekking yet expended total daily calories equivalent to sedentary Westerners.",
-     "unit": "CE"
-    },
-    {
-     "label": "disputed",
-     "number": 40.0,
-     "quote": "Critics argue that Lee and Sahlins excluded domestic labor, food processing, tool manufacture, and child rearing, which pushed actual work time well over 40 hours per week.",
-     "source_date": "1989",
-     "source_name": "American Anthropological Association",
-     "source_url": "https://en.wikipedia.org/wiki/Original_affluent_society",
-     "text": "Anthropologists remain divided over the original affluent society thesis, with proponents asserting foragers worked under twenty hours weekly while critics argue that including child care, cooking, and tool manufacturing increases total labor past forty hours per week.",
-     "unit": "count"
-    },
-    {
-     "label": "archaeology",
-     "number": 3000.0,
-     "quote": "In 1870, workers in most of these countries worked more than 3,000 hours annually... today those extreme working hours have been roughly cut in half, falling to less than 1,500 hours in Germany.",
-     "source_date": "2020-12-16",
-     "source_name": "Our World in Data / Economic History Review",
-     "source_url": "https://ourworldindata.org/working-hours",
-     "text": "Historical records analyzed by Our World in Data show that 19th-century industrial laborers worked more than 3,000 hours per year before working time fell by roughly fifty percent in modern industrialized economies.",
-     "unit": "count"
-    },
-    {
-     "label": "documented",
-     "number": 15.0,
-     "quote": "For three hours a day is quite enough to satisfy the old Adam in most of us... fifteen-hour weeks may put off the problem for a great while.",
-     "source_date": "1930",
-     "source_name": "John Maynard Keynes, Economic Possibilities for our Grandchildren",
-     "source_url": "https://en.wikipedia.org/wiki/Economic_abundance",
-     "text": "Economist John Maynard Keynes projected in 1930 that compounding capital and technological innovation would solve humanity's subsistence problem and reduce future work to a fifteen-hour work week by 2030.",
-     "unit": "count"
-    },
-    {
-     "label": "archaeology",
-     "number": 17.1,
-     "quote": "Anthropologist Richard Lee's landmark 1960s study of the !Kung Bushmen found they spent just 15–20 hours per week on food procurement, with the rest devoted to leisure, socializing, and rest.",
-     "source_date": "2019-05-20",
-     "source_name": "University of Cambridge / Nature Human Behaviour",
-     "source_url": "https://doi.org/10.1038/s41562-019-0614-6",
-     "text": "In a 1968 anthropological field study of the !Kung San in Botswana, researcher Richard B. Lee measured that adult foragers spent an average of 17.1 hours per week gathering and hunting for subsistence.",
-     "unit": "count"
-    },
-    {
-     "label": "archaeology",
-     "number": 20.0,
-     "quote": "On average, the team estimate that Agta engaged primarily in farming work around 30 hours per week while foragers only do so for 20 hours.",
-     "source_date": "2019-05-20",
-     "source_name": "University of Cambridge / Nature Human Behaviour",
-     "source_url": "https://doi.org/10.1038/s41562-019-0614-6",
-     "text": "A 2019 observational study led by University of Cambridge researchers found that Agta hunter-gatherers engaged exclusively in foraging worked about 20 hours per week, whereas Agta groups engaged in agriculture worked 30 hours per week.",
-     "unit": "count"
-    },
-    {
-     "label": "archaeology",
-     "number": 6.4,
-     "quote": "Yetish et al. find that hunter-gatherers/ horticulturalists sleep 6.4 hr/day, 1 hr more in winter than in summer.",
-     "source_date": "2015-11-02",
-     "source_name": "University of California, Los Angeles / Current Biology",
-     "source_url": "https://doi.org/10.1016/j.cub.2015.09.046",
-     "text": "A 2015 study by UCLA neuroscientists tracking 94 individuals across three pre-industrial societies in Tanzania, Namibia, and Bolivia found that participants slept an average of 6.4 hours per day and rarely took naps.",
-     "unit": "count"
-    },
-    {
-     "label": "disputed",
-     "number": null,
-     "quote": "Having written on the predominance of 'segmented sleep' in preindustrial Europe, I was particularly surprised by the discovery reported by Yetish et al. that the members of all three of these equatorial societies did not regularly awaken for extended periods in the middle of the night.",
-     "source_date": "2016-03-01",
-     "source_name": "Current Biology / Sleep",
-     "source_url": "https://doi.org/10.1016/j.cub.2015.09.046",
-     "text": "Historian A. Roger Ekirch argues that pre-industrial societies slept in two distinct segmented phases separated by nighttime wakefulness, while sleep biologists studying contemporary non-electrified societies find that equatorial hunter-gatherers experience consolidated and unbroken sleep.",
-     "unit": null
-    },
-    {
-     "label": "archaeology",
-     "number": 3000.0,
-     "quote": "In 1870, workers in most of these countries worked more than 3,000 hours annually — equivalent to a grueling 60–70 hours each week for 50 weeks per year.",
-     "source_date": "2020-12-16",
-     "source_name": "Our World in Data / Penn World Table",
-     "source_url": "https://ourworldindata.org/working-hours",
-     "text": "Historical labor records compiled by economic historians indicate that in 1870, full-time workers in early-industrialized economies worked an average of over 3,000 hours annually.",
-     "unit": "count"
-    },
-    {
-     "label": "documented",
-     "number": 15.0,
-     "quote": "What he called 'the economic problem, the struggle for subsistence' would be solved, and we would not need to work more than 15 hours per week to satisfy our economic needs.",
-     "source_date": "1930-10-01",
-     "source_name": "Essays in Persuasion / CORE Econ",
-     "source_url": "https://ourworldindata.org/working-hours",
-     "text": "In a 1930 economic essay, British economist John Maynard Keynes projected that rapid technological productivity gains would reduce human working hours to a 15-hour workweek by 2030.",
-     "unit": "count"
-    },
-    {
-     "label": "disputed",
-     "number": 15.0,
-     "quote": "Keynes's prediction for the rate of technological progress in countries such as the UK and the US has been approximately right... although much less than he expected—it seems unlikely that average working hours in any country will be 15 hours per week by 2030.",
-     "source_date": "2020-12-16",
-     "source_name": "Our World in Data",
-     "source_url": "https://ourworldindata.org/working-hours",
-     "text": "While John Maynard Keynes predicted in 1930 that technology would inevitably contract the workweek to 15 hours by 2030, contemporary economists dispute this trajectory, noting that rising material expectations and systemic inequality have kept annual working hours far higher than Keynes anticipated.",
-     "unit": "count"
-    },
-    {
-     "label": "archaeology",
-     "number": 34.0,
-     "quote": "About a third of tasks (34%) are currently automated, just 1% above the 2020 figure.",
-     "source_date": "2023-04-30",
-     "source_name": "World Economic Forum",
-     "source_url": "https://www.weforum.org/reports/the-future-of-jobs-report-2023/",
-     "text": "In its Future of Jobs Report 2023 surveying 803 global enterprises, the World Economic Forum measured that 34 percent of all existing business tasks were automated by machines and algorithms.",
-     "unit": "count"
-    },
-    {
-     "label": "archaeology",
-     "number": 30.0,
-     "quote": "On average, the team estimate that Agta engaged primarily in farming work around 30 hours per week while foragers only do so for 20 hours.",
-     "source_date": "2019-05-20",
-     "source_name": "Nature Human Behaviour",
-     "source_url": "https://www.nature.com/articles/s41562-019-0614-6",
-     "text": "A time-allocation study by University of Cambridge researchers found that Agta foragers who adopted rice farming worked approximately thirty hours per week, compared to twenty hours per week for full-time foragers.",
-     "unit": "count"
-    },
-    {
-     "label": "archaeology",
-     "number": 50.0,
-     "quote": "The study found that women living in the communities most involved in farming had half as much leisure time as those in communities which only foraged.",
-     "source_date": "2019-05-20",
-     "source_name": "Nature Human Behaviour",
-     "source_url": "https://www.nature.com/articles/s41562-019-0614-6",
-     "text": "An anthropological study of Agta communities revealed that women living in settlements actively engaged in farming had half as much leisure time as women who only practiced hunting and gathering.",
-     "unit": "count"
-    },
-    {
-     "label": "archaeology",
-     "number": 7.0,
-     "quote": "The data indicate that Ache men work almost 7 hours daily in direct food acquisition, which is the major daily activity.",
-     "source_date": "1985-03-01",
-     "source_name": "Human Ecology",
-     "source_url": "https://doi.org/10.1007/BF01531087",
-     "text": "Fieldwork by anthropologists Kim Hill and colleagues revealed that Ache hunter-gatherer men in Paraguay spent an average of nearly seven hours per day engaged directly in acquiring subsistence food.",
-     "unit": "count"
-    }
-   ],
-   "summary": "Popular myths often depict our prehistoric ancestors as either living in an effortless Eden of total leisure or enduring an unbroken, 24-hour struggle for survival. Scientific measurements of modern forager communities show that early humans worked roughly twenty hours a week for sustenance, slept six to seven hours a night, and shared hunting duties across sexes. Anthropologists and economists disagree over whether uncounted domestic chores disprove the 'affluent forager' thesis, just as they contest whether emerging automation will finally produce a 15-hour workweek. What remains unknown is how future human cultures will choose to balance ever-increasing material wants against the pursuit of free time."
-  },
+  "patch_tries": 1,
   "summary": "What humans actually did all day, then, now and next. A hunter-gatherer's day as the studies measured it (Richard Lee's !Kung work-time study and later corrections, the Hadza: hours spent getting food, walking, sleeping, sitting together, play and story by the fire); a farmer's day after agriculture (longer work, the seasons, the skeleton evidence of harder labour); the factory day of the 1800s (12 to 14 hours) and how the 8-hour day was won; today's day from time-use surveys (work, travel, sleep, screens and phone hours); then what researchers expect when machines do more of the work, told plainly as forecasts and not facts, in two or three lines. One day followed hour by hour in each age so the viewer can compare with their own. Our own research and telling. Say where scholars disagree (the 'original affluent society' claim and its critics) and check every hour-count against the study or survey named.",
   "target_minutes": 14,
   "title": "Purane insaan poora din kya karte the? Aaj hum kya karte hain, aur kal kya karenge?",
   "viral": true,
   "weekly": true
  },
- "updated": "2026-12-07T08:06:08+00:00",
- "writer": ""
+ "updated": "2026-12-07T13:53:21+00:00",
+ "writer": "claude"
 }
