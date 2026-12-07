@@ -275,11 +275,29 @@
    "drafts": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.596458,
-   "voice": 0
+   "inr": 111.0,
+   "usd": 0.658418,
+   "voice": 73
   },
-  "drafts": 2
+  "drafts": 2,
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Serpentine Trek"
+  },
+  "sound": "track",
+  "watch": {
+   "best_change": "Open on the 17.1-hours fact as a direct challenge, e.g. 'Aadimanav hafte mein sirf 17 ghante kaam karta tha, aap kitne karte hain?', and move the 1964 and Richard Lee setup after it.",
+   "issues": 4,
+   "opening": 6,
+   "verdict": "fix"
+  },
+  "watch_redo": [
+   0,
+   1,
+   12,
+   68
+  ]
  },
  "kind": "long",
  "publish_day": "2026-12-10",
@@ -287,7 +305,8 @@
   "draft cooking in Claude's batch lane; the next run collects it",
   "try 1: label: scene 70 has no evidence label; label: scene 72 has no evidence label; numbers without a source: 1.5",
   "script written; waiting for the founder's yes until 09 Dec 07:30 UTC, then it is voiced and painted as written",
-  "released on the founder's advance yes of 6 Dec 2026 ('Yes on the script') after Claude's check: Lee's field count was in 1964 (1968 is when it was published), one verb corrected"
+  "released on the founder's advance yes of 6 Dec 2026 ('Yes on the script') after Claude's check: Lee's field count was in 1964 (1968 is when it was published), one verb corrected",
+  "review: redrawing 4 picture(s) before upload"
  ],
  "script": {
   "captions": {
@@ -385,7 +404,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic documentary photograph, Kalahari desert in Botswana, late 1960s, early morning: a San woman in a leather cape kneels mid-motion digging up a root with a wooden stick, her face readable in warm side light; far behind her, seen from behind, a researcher in a khaki shirt holds a notebook; red sand and low thorn bushes, the lower fifth plain sand.",
+     "prompt": "Photorealistic documentary photograph, Kalahari desert in Botswana, late 1960s, early morning: a San woman in a leather cape kneels mid-motion digging up a root with a wooden stick, her face readable in warm side light; far behind her, seen from behind, a researcher in a khaki shirt holds a notebook; red sand and low thorn bushes, the lower fifth plain sand. Correction after review: Make this opening picture the most dramatic, close and high-contrast view of the subject, filling the frame: a viewer scrolling past must stop on it.",
      "type": "art"
     },
     "vo": "Saal 1964, Botswana ka Kalahari registan. Richard Lee naam ka ek anthropologist Kung San shikariyon ke peeche-peeche chal raha hai. Anthropologist, yaani insaanon ke rehen-sehen ka vigyaani."
@@ -397,7 +416,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic wide shot, Kalahari grassland at midday, three San hunters with small bows and quivers walking in single file mid-stride across dry golden grass, heat haze, the lower fifth plain grass.",
+     "prompt": "Photorealistic wide shot, Kalahari grassland at midday, three San hunters with small bows and quivers walking in single file mid-stride across dry golden grass, heat haze, the lower fifth plain grass. Correction after review: Remove the leftover overlay or re-render the frame clean.",
      "type": "art"
     },
     "vo": "Woh din-raat ek hi cheez gin raha hai: yeh log khana jutane mein, kand-mool khodne aur shikaar karne mein, hafte ke kitne ghante lagate hain?"
@@ -523,7 +542,7 @@
     "label": "scripture",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic ancient Indian village before dawn, a man in a dhoti stepping out of a thatched mud hut holding a brass water pot, last stars fading in a deep blue sky, the lower fifth packed earth yard.",
+     "prompt": "Photorealistic ancient Indian village before dawn, a man in a dhoti stepping out of a thatched mud hut holding a brass water pot, last stars fading in a deep blue sky, the lower fifth packed earth yard. Correction after review: Remove the overlay artifact from this frame.",
      "type": "art"
     },
     "vo": "Aur aam insaan ke liye Ayurveda ka granth Ashtanga Hridaya kehta hai, 'Brahme muhurte uttishthet', yaani swasth insaan apni umar ki raksha ke liye Brahma Muhurta, bhor se pehle, bistar chhode."
@@ -1193,7 +1212,7 @@
     "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic misty dawn over an Indian farm, a farmer in a turban standing beside a tractor at the field edge looking at the horizon, the lower fifth plain ploughed soil.",
+     "prompt": "Photorealistic misty dawn over an Indian farm, a farmer in a turban standing beside a tractor at the field edge looking at the horizon, the lower fifth plain ploughed soil. Correction after review: Remove the overlay artifact from this frame.",
      "type": "art"
     },
     "vo": "Yaad rahe, aage ki yeh saari baatein andaaze hain, sach nahi. Machine aage chalkar insaan ka kaam kitna ghatayegi, ya badlegi, iska jawab abhi koi nahi jaanta."
@@ -1270,8 +1289,82 @@
   },
   "title": "Aadimanav poora din kya karte the? Aaj hum kya karte hain, aur kal kya karenge?"
  },
- "status": "written",
- "timings": [],
+ "status": "voiced",
+ "timings": [
+  0.0,
+  12.376,
+  21.311,
+  31.566,
+  45.348,
+  57.015,
+  68.238,
+  79.341,
+  91.243,
+  102.62,
+  112.889,
+  124.453,
+  134.329,
+  147.256,
+  158.561,
+  169.68,
+  183.383,
+  193.87,
+  204.597,
+  215.692,
+  228.022,
+  239.075,
+  250.355,
+  262.662,
+  271.74,
+  280.924,
+  293.451,
+  303.258,
+  315.906,
+  323.272,
+  335.998,
+  347.596,
+  360.578,
+  372.125,
+  384.203,
+  394.688,
+  405.667,
+  412.896,
+  423.202,
+  433.077,
+  443.15,
+  453.023,
+  465.693,
+  474.584,
+  483.001,
+  491.686,
+  504.104,
+  514.767,
+  526.017,
+  535.006,
+  546.994,
+  559.162,
+  570.13,
+  579.852,
+  588.818,
+  597.452,
+  606.799,
+  616.109,
+  627.227,
+  637.213,
+  646.333,
+  654.993,
+  669.06,
+  679.602,
+  690.411,
+  700.567,
+  713.14,
+  725.882,
+  735.459,
+  747.132,
+  758.27,
+  770.063,
+  779.59
+ ],
  "topic": {
   "allowed_sources": [
    "nature.com",
@@ -1293,13 +1386,14 @@
   "id": "founder-2026-12-10-arthvan-long-day",
   "locked": true,
   "patch_tries": 1,
+  "script_ok": true,
   "summary": "What humans actually did all day, then, now and next. A hunter-gatherer's day as the studies measured it (Richard Lee's !Kung work-time study and later corrections, the Hadza: hours spent getting food, walking, sleeping, sitting together, play and story by the fire); a farmer's day after agriculture (longer work, the seasons, the skeleton evidence of harder labour); the factory day of the 1800s (12 to 14 hours) and how the 8-hour day was won; today's day from time-use surveys (work, travel, sleep, screens and phone hours); then what researchers expect when machines do more of the work, told plainly as forecasts and not facts, in two or three lines. One day followed hour by hour in each age so the viewer can compare with their own. Our own research and telling. Say where scholars disagree (the 'original affluent society' claim and its critics) and check every hour-count against the study or survey named.",
   "target_minutes": 14,
   "title": "Purane insaan poora din kya karte the? Aaj hum kya karte hain, aur kal kya karenge?",
   "viral": true,
-  "weekly": true,
-  "script_ok": true
+  "voice": "voice_1kn3blc2u13l",
+  "weekly": true
  },
- "updated": "2026-12-07T13:53:21+00:00",
+ "updated": "2026-12-07T21:30:41+00:00",
  "writer": "claude"
 }
