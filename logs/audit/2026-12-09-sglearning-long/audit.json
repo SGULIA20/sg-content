@@ -1,0 +1,27 @@
+{
+ "score": 9,
+ "verdict": "publish",
+ "faults": [
+  {
+   "at": 228,
+   "kind": "narration",
+   "what": "Narration says '2026 mein Nasarawa rajya mein ek kaarkhana khula', referring to a future year in past tense.",
+   "fix": "Correct the year to 2024 or adjust grammar if referring to an upcoming opening."
+  },
+  {
+   "at": 253,
+   "kind": "quality",
+   "what": "The AI-generated hands holding the cocoa pod exhibit unnatural finger count/distortion while cutting.",
+   "fix": "Replace with authentic b-roll footage of cocoa harvesting."
+  },
+  {
+   "at": 57,
+   "kind": "quality",
+   "what": "The clay demonstration shows AI-generated morphing hands with warped finger geometry.",
+   "fix": "Use real stock footage of hands stretching clay or dough."
+  }
+ ],
+ "strongest": "The pacing, crisp audio delivery, and clear thematic flow between geological formation, economic history (Dutch disease), and modern geopolitical ties keep the narrative exceptionally engaging throughout.",
+ "weakest": "Occasional AI-generated imagery exhibiting subtle anatomy flaws in hand close-ups slightly breaks documentary immersion.",
+ "lines_heard": 62
+}

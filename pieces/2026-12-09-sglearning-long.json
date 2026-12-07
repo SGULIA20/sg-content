@@ -444,17 +444,29 @@
  ],
  "id": "2026-12-09-sglearning-long",
  "ids": {
+  "audit": {
+   "faults": 3,
+   "score": 9,
+   "verdict": "publish"
+  },
   "budget": {
    "day": "2026-12-06",
    "drafts": 1,
    "research": 1
   },
   "cost": {
-   "inr": 94.5,
-   "usd": 0.571036,
-   "voice": 62
+   "inr": 97.5,
+   "usd": 0.952234,
+   "voice": 66
   },
   "drafts": 1,
+  "look": {
+   "cuts_per_10s": 1.6,
+   "dark_share": 0.08,
+   "luma": 86.0,
+   "seconds": 498,
+   "slow": []
+  },
   "music": {
    "by": "Kevin MacLeod (incompetech.com)",
    "licence": "CC BY 4.0",
@@ -470,7 +482,8 @@
   "watch_redo": [
    0,
    29
-  ]
+  ],
+  "yt_id": "Fp-bvS_0S5Y"
  },
  "kind": "long",
  "publish_day": "2026-12-09",
@@ -1341,7 +1354,7 @@
   },
   "title": "Nigeria ki zameen itni *keemti* kyun hai? 🌍"
  },
- "status": "voiced",
+ "status": "uploaded",
  "timings": [
   0.0,
   5.151,
@@ -1424,6 +1437,7 @@
   "hooks": [],
   "id": "founder-2026-12-09-sglearning-long",
   "locked": true,
+  "look": "claymation",
   "script_ok": true,
   "summary": "Why Nigeria sits on some of the most valuable land on Earth, told from the ground up: how the ancient continents split and left the Benue Trough rift, how the Niger Delta's sediments became oil and gas, the Jurassic 'Younger Granite' ring complexes of the Jos Plateau and their tin and columbite, and the gold, coal, lithium, limestone, iron ore and bitumen belts. Then the money: proven oil and gas reserves and where Nigeria ranks, what is mined today against what lies unused, and why this wealth has not reached most Nigerians. Our own research and telling; check every reserve figure and ranking against OPEC, NUPRC, the Nigerian Geological Survey Agency, NEITI, USGS and the World Bank. 'Most valuable in human history' is a claim, not a fact: say what the records show and what is only estimated.",
   "target_minutes": 12,
@@ -1432,6 +1446,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-06T23:03:20+00:00",
+ "updated": "2026-12-07T07:35:19+00:00",
  "writer": "claude"
 }
