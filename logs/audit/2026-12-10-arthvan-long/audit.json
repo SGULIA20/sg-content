@@ -1,0 +1,27 @@
+{
+ "score": 8,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 423,
+   "kind": "narration",
+   "what": "Narrator mispronounces the tribal group name 'Agta' as 'Akarta', which is also reflected in the caption text",
+   "fix": "Re-record narration to say 'Agta' and correct caption spelling to 'Agta'"
+  },
+  {
+   "at": 3,
+   "kind": "captions",
+   "what": "Source attribution badge pill on the middle-left consistently truncates source citations throughout the video with ellipsis (e.g., 'UNIVERSITY O...', 'HESIOD, WORK...', 'CURRENT BIOL...')",
+   "fix": "Expand pill container width or allow text wrapping so reference source titles are not clipped"
+  },
+  {
+   "at": 336,
+   "kind": "captions",
+   "what": "Narrator pronounces 'Ekirch' as 'Erich', and the caption reads 'Erich' instead of 'Ekirch'",
+   "fix": "Correct caption spelling to 'Ekirch' and re-record voiceover to say 'Ekirch'"
+  }
+ ],
+ "strongest": "The transition and data comparison between Hadza foragers and sedentary office workers provides a compelling and counterintuitive narrative anchor.",
+ "weakest": "Persistent text truncation across all citation tags makes scholarly attributions appear unfinished.",
+ "lines_heard": 73
+}
