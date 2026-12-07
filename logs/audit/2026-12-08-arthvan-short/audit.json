@@ -1,0 +1,27 @@
+{
+ "score": 6,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 81,
+   "kind": "picture-words",
+   "what": "Murdeshwar Shiva statue in Karnataka is shown while narrating Nageshwar dispute (Dwarka, Aundha Nagnath, Jageshwar).",
+   "fix": "Replace with visuals depicting Nageshwar, Aundha Nagnath, or Jageshwar."
+  },
+  {
+   "at": 63,
+   "kind": "picture-words",
+   "what": "Fantasy AI temple island shown instead of authentic Omkareshwar Mandhata island topology.",
+   "fix": "Use aerial or landscape imagery representative of Omkareshwar on the Narmada."
+  },
+  {
+   "at": 45,
+   "kind": "quality",
+   "what": "Zodiac wheel on temple facade shows muddy AI generation and distorted architectural symmetries.",
+   "fix": "Refine composite or replace with clean illustration."
+  }
+ ],
+ "strongest": "The opening visual and sound mix effectively establish the mythological premise immediately.",
+ "weakest": "Mismatched temple imagery at 1:21 distracts from the specific regional debate being narrated.",
+ "lines_heard": 14
+}

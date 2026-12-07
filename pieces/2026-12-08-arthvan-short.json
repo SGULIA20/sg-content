@@ -64,18 +64,35 @@
  ],
  "id": "2026-12-08-arthvan-short",
  "ids": {
+  "audit": {
+   "faults": 3,
+   "score": 6,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-12-05",
    "drafts": 1,
    "research": 1
   },
   "cost": {
-   "inr": 48.0,
+   "inr": 60.0,
    "usd": 0.23536,
    "voice": 14
   },
   "drafts": 1,
   "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.34,
+    "luma": 75.2
+   },
+   "cuts_per_10s": 1.0,
+   "dark_share": 0.03,
+   "lifted": 1.35,
+   "luma": 97.7,
+   "seconds": 116,
+   "slow": []
+  },
   "music": {
    "by": "Kevin MacLeod (incompetech.com)",
    "licence": "CC BY 4.0",
@@ -93,7 +110,8 @@
    2,
    6,
    9
-  ]
+  ],
+  "yt_id": "0RAKabANDHc"
  },
  "kind": "short",
  "publish_day": "2026-12-08",
@@ -328,7 +346,7 @@
   },
   "title": "Shiv ke *Jyotirlinga* sirf 12 kyun? 🤯"
  },
- "status": "voiced",
+ "status": "uploaded",
  "timings": [
   0.0,
   6.87,
@@ -353,12 +371,13 @@
   ],
   "id": "wk-2026-12-08-arthvan-short",
   "locked": true,
+  "look": "indian-comic",
   "summary": "The twelve Jyotirlingas and the story of the endless pillar of light in the Shiva Purana; the Dwadasha Jyotirlinga stotra that lists them. Check the text and chapter, the list, and the places where two temples claim the same name.",
   "target_minutes": null,
   "title": "Jyotirlinga 12 hi kyun hain?",
   "voice": "voice_1kn3blc2u13l",
   "weekly": true
  },
- "updated": "2026-12-07T20:55:30+00:00",
+ "updated": "2026-12-07T21:50:25+00:00",
  "writer": "claude"
 }
