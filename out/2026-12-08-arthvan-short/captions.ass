@@ -1,0 +1,77 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,422,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.07,Default,,0,0,0,,Brahma aur Vishnu mein behes chhidi
+Dialogue: 0,0:00:02.07,0:00:02.28,Default,,0,0,0,,hai,
+Dialogue: 0,0:00:02.28,0:00:03.31,Default,,0,0,0,,sabse bada kaun?
+Dialogue: 0,0:00:03.31,0:00:04.97,Default,,0,0,0,,Tabhi dono ke beech aag ka
+Dialogue: 0,0:00:04.97,0:00:06.42,Default,,0,0,0,,ek khamba phoot padta hai.
+Dialogue: 0,0:00:06.87,0:00:09.05,Default,,0,0,0,,Shiv Puran ke mutabiq,
+Dialogue: 0,0:00:09.05,0:00:11.55,Default,,0,0,0,,is khambe ki na koi shuruaat
+Dialogue: 0,0:00:11.55,0:00:11.86,Default,,0,0,0,,hai,
+Dialogue: 0,0:00:11.86,0:00:12.80,Default,,0,0,0,,na koi ant,
+Dialogue: 0,0:00:12.80,0:00:14.67,Default,,0,0,0,,bas roshni hi roshni.
+Dialogue: 0,0:00:15.12,0:00:16.61,Default,,0,0,0,,Yeh roshni Shiv khud hain,
+Dialogue: 0,0:00:16.61,0:00:19.09,Default,,0,0,0,,aur behes wahin khatam ho jaati
+Dialogue: 0,0:00:19.09,0:00:19.33,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:19.33,0:00:22.06,Default,,0,0,0,,Lekin kahani yahan rukti nahi.
+Dialogue: 0,0:00:22.51,0:00:24.55,Default,,0,0,0,,Par agar Shiv har jagah hain,
+Dialogue: 0,0:00:24.55,0:00:27.10,Default,,0,0,0,,toh sirf kuch mandir hi jyotirlinga
+Dialogue: 0,0:00:27.10,0:00:28.37,Default,,0,0,0,,kyun kehlaate hain?
+Dialogue: 0,0:00:28.82,0:00:30.85,Default,,0,0,0,,Isi granth mein Shiv jawab dete
+Dialogue: 0,0:00:30.85,0:00:31.08,Default,,0,0,0,,hain:
+Dialogue: 0,0:00:31.08,0:00:32.21,Default,,0,0,0,,'Main har jagah hoon,
+Dialogue: 0,0:00:32.21,0:00:33.56,Default,,0,0,0,,par 12 roopon mein,
+Dialogue: 0,0:00:33.56,0:00:35.81,Default,,0,0,0,,12 jagah vishesh roop se rehta
+Dialogue: 0,0:00:35.81,0:00:36.04,Default,,0,0,0,,hoon.'
+Dialogue: 0,0:00:36.49,0:00:39.27,Default,,0,0,0,,Yahi woh 12 jagah hain jahan
+Dialogue: 0,0:00:39.27,0:00:40.66,Default,,0,0,0,,roshni thahar gayi,
+Dialogue: 0,0:00:40.66,0:00:42.88,Default,,0,0,0,,isiliye naam jyotirlinga,
+Dialogue: 0,0:00:42.88,0:00:44.55,Default,,0,0,0,,yaani roshni ka roop.
+Dialogue: 0,0:00:45.00,0:00:46.29,Default,,0,0,0,,Par 12 hi kyun?
+Dialogue: 0,0:00:46.29,0:00:48.10,Default,,0,0,0,,Parampara kehti hai:
+Dialogue: 0,0:00:48.10,0:00:49.13,Default,,0,0,0,,12 rashiyan,
+Dialogue: 0,0:00:49.13,0:00:50.42,Default,,0,0,0,,12 Aditya,
+Dialogue: 0,0:00:50.42,0:00:52.74,Default,,0,0,0,,yaani suraj ka poora chakkar,
+Dialogue: 0,0:00:52.74,0:00:53.77,Default,,0,0,0,,poora samay.
+Dialogue: 0,0:00:54.22,0:00:55.78,Default,,0,0,0,,Phir in jagahon ke naam ek
+Dialogue: 0,0:00:55.78,0:00:56.95,Default,,0,0,0,,stuti mein piroye gaye,
+Dialogue: 0,0:00:56.95,0:00:59.50,Default,,0,0,0,,jo Adi Shankaracharya ki maani jaati
+Dialogue: 0,0:00:59.50,0:00:59.69,Default,,0,0,0,,hai:
+Dialogue: 0,0:00:59.69,0:01:02.82,Default,,0,0,0,,'Saurashtre Somanatham cha, Srisaile Mallikarjunam.'
+Dialogue: 0,0:01:03.27,0:01:04.87,Default,,0,0,0,,Lekin list dhyaan se padho,
+Dialogue: 0,0:01:04.87,0:01:06.01,Default,,0,0,0,,toh pehla jhatka.
+Dialogue: 0,0:01:06.01,0:01:09.22,Default,,0,0,0,,Omkareshwar ka jyotirlinga 2 mandiron mein
+Dialogue: 0,0:01:09.22,0:01:09.90,Default,,0,0,0,,bata hai.
+Dialogue: 0,0:01:10.35,0:01:12.34,Default,,0,0,0,,Mandhata dweep par Omkareshwar,
+Dialogue: 0,0:01:12.34,0:01:13.89,Default,,0,0,0,,kinare par Mamleshwar,
+Dialogue: 0,0:01:13.89,0:01:16.55,Default,,0,0,0,,aur shraddhalu dono ko milakar poora
+Dialogue: 0,0:01:16.55,0:01:18.10,Default,,0,0,0,,jyotirlinga maante hain.
+Dialogue: 0,0:01:18.10,0:01:20.09,Default,,0,0,0,,Par asli ulajhan baaki hai.
+Dialogue: 0,0:01:20.54,0:01:23.35,Default,,0,0,0,,Nageshwar jyotirlinga par Dwarka ka mandir,
+Dialogue: 0,0:01:23.35,0:01:26.38,Default,,0,0,0,,Maharashtra ka Aundha Nagnath aur Uttarakhand
+Dialogue: 0,0:01:26.38,0:01:27.24,Default,,0,0,0,,ka Jageshwar,
+Dialogue: 0,0:01:27.24,0:01:28.54,Default,,0,0,0,,sab daawa karte hain.
+Dialogue: 0,0:01:28.99,0:01:31.23,Default,,0,0,0,,Wajah hai ek purana jungle,
+Dialogue: 0,0:01:31.23,0:01:32.47,Default,,0,0,0,,Darukavana.
+Dialogue: 0,0:01:32.47,0:01:33.47,Default,,0,0,0,,Woh tha kahan,
+Dialogue: 0,0:01:33.47,0:01:37.20,Default,,0,0,0,,ispar itihaaskaar aur bhugolvid alag-alag raay
+Dialogue: 0,0:01:37.20,0:01:37.95,Default,,0,0,0,,rakhte hain.
+Dialogue: 0,0:01:38.40,0:01:39.23,Default,,0,0,0,,Sach yeh hai:
+Dialogue: 0,0:01:39.23,0:01:41.44,Default,,0,0,0,,12 ki sankhya granth mein hai,
+Dialogue: 0,0:01:41.44,0:01:43.10,Default,,0,0,0,,par list kab pakki hui,
+Dialogue: 0,0:01:43.10,0:01:45.31,Default,,0,0,0,,yeh aaj bhi koi nahi jaanta.
+Dialogue: 0,0:01:45.76,0:01:47.86,Default,,0,0,0,,Jis roshni ka na shuru tha,
+Dialogue: 0,0:01:47.86,0:01:48.39,Default,,0,0,0,,na ant,
+Dialogue: 0,0:01:48.39,0:01:50.49,Default,,0,0,0,,kya use sach mein sirf 12
+Dialogue: 0,0:01:50.49,0:01:52.59,Default,,0,0,0,,jagah baandha ja sakta hai?

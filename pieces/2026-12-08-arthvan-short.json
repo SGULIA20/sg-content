@@ -70,16 +70,36 @@
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.15342,
+   "inr": 48.0,
+   "usd": 0.23536,
    "voice": 14
   },
-  "drafts": 1
+  "drafts": 1,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Impending Boom"
+  },
+  "sound": "track",
+  "watch": {
+   "best_change": "Open with the title question itself, e.g. 'Shiv har jagah hain, toh jyotirlinga sirf 12 kyun?', over the fire pillar, and pay off the rashi/Aditya answer with a clear visual instead of waiting 46 seconds.",
+   "issues": 7,
+   "opening": 6,
+   "verdict": "fix"
+  },
+  "watch_redo": [
+   0,
+   2,
+   6,
+   9
+  ]
  },
  "kind": "short",
  "publish_day": "2026-12-08",
  "reasons": [
-  "waiting for the founder's moving clips until 07 Dec 18:30 UTC; then the scenes without a clip are painted once"
+  "waiting for the founder's moving clips until 07 Dec 18:30 UTC; then the scenes without a clip are painted once",
+  "review: redrawing 4 picture(s) before upload"
  ],
  "script": {
   "captions": {
@@ -129,7 +149,7 @@
     "label": "scripture",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, warm saturated gold light: two divine figures seen from behind on a vast dark cosmic plain, one in saffron robes, one blue-skinned in yellow silk, turning toward each other mid-argument as a colossal column of fire bursts out of the ground between them, sparks and dust flying outward, no text",
+     "prompt": "Photorealistic, warm saturated gold light: two divine figures seen from behind on a vast dark cosmic plain, one in saffron robes, one blue-skinned in yellow silk, turning toward each other mid-argument as a colossal column of fire bursts out of the ground between them, sparks and dust flying outward, no text. Correction after review: Show Brahma clearly, with four heads, a beard and a lotus, opposite a blue-skinned Vishnu.",
      "type": "art"
     },
     "vo": "Brahma aur Vishnu mein behes chhidi hai, sabse bada kaun? Tabhi dono ke beech aag ka ek khamba phoot padta hai."
@@ -153,7 +173,7 @@
     "label": "scripture",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: the two divine figures seen from behind, bowing their heads before the blazing pillar, golden light washing over the dark plain and their silk garments, calm after the storm, no text",
+     "prompt": "Photorealistic: the two divine figures seen from behind, bowing their heads before the blazing pillar, golden light washing over the dark plain and their silk garments, calm after the storm, no text. Correction after review: Regenerate with recognizable Brahma and Vishnu bowing to the pillar, styled consistently with frame 1.",
      "type": "art"
     },
     "vo": "Yeh roshni Shiv khud hain, aur behes wahin khatam ho jaati hai. Lekin kahani yahan rukti nahi."
@@ -201,7 +221,7 @@
     "label": "legend",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: the sun rising over a carved stone temple spire, a priest in angavastram on the steps pouring water toward the sun from a copper pot, faint constellations still visible in the fading twilight sky, no text",
+     "prompt": "Photorealistic: the sun rising over a carved stone temple spire, a priest in angavastram on the steps pouring water toward the sun from a copper pot, faint constellations still visible in the fading twilight sky, no text. Correction after review: Show a zodiac wheel or 12 suns circling a jyotirlinga, so the key reveal is something viewers can see.",
      "type": "art"
     },
     "vo": "Par 12 hi kyun? Parampara kehti hai: 12 rashiyan, 12 Aditya, yaani suraj ka poora chakkar, poora samay."
@@ -237,7 +257,7 @@
     "label": "scripture",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic documentary view: pilgrims in sarees and dhotis carrying flowers and brass pots, crossing from the island toward a temple on the riverbank, ghats crowded, warm evening light, faces turned away, no text",
+     "prompt": "Photorealistic documentary view: pilgrims in sarees and dhotis carrying flowers and brass pots, crossing from the island toward a temple on the riverbank, ghats crowded, warm evening light, faces turned away, no text. Correction after review: Use an image of the Omkareshwar island in the Narmada with its temple.",
      "type": "art"
     },
     "vo": "Mandhata dweep par Omkareshwar, kinare par Mamleshwar, aur shraddhalu dono ko milakar poora jyotirlinga maante hain. Par asli ulajhan baaki hai."
@@ -309,7 +329,22 @@
   "title": "Shiv ke *Jyotirlinga* sirf 12 kyun? 🤯"
  },
  "status": "voiced",
- "timings": [],
+ "timings": [
+  0.0,
+  6.87,
+  15.119,
+  22.511,
+  28.824,
+  36.491,
+  45.002,
+  54.218,
+  63.269,
+  70.353,
+  80.537,
+  88.987,
+  98.4,
+  105.759
+ ],
  "topic": {
   "follows": "Founder, 3 Dec 2026 ('Think more like: how 4 dham decided, why 12 jyotirlinga, who came first, how old earth is, is there life on Mars ... all day to day interesting topics'): a big everyday question, the belief told with respect, then the reason.",
   "hooks": [
@@ -324,6 +359,6 @@
   "voice": "voice_1kn3blc2u13l",
   "weekly": true
  },
- "updated": "2026-12-06T07:34:52+00:00",
+ "updated": "2026-12-07T20:55:30+00:00",
  "writer": "claude"
 }
