@@ -9,6 +9,24 @@ from .config import CONTENT_DIR, is_story, story_words
 from .pieces import Piece
 
 DISCLAIMER = "Yeh investment advice nahi hai"
+# The investment disclaimer belongs to money videos only (founder, 24 Nov 2026; fixed 7 Dec 2026 on his "Yes fix disclaimer" after it was
+# spoken in a Voyager Short and printed under the Nigeria long). A piece is a money video when its topic names an investment or a money
+# product; topic["money"] true or false settles it by hand.
+MONEY = re.compile(r"\b(invest\w*|nivesh|share market|shares?|stocks?|mutual funds?|sip|ipo|bonds?|fd|fixed deposit|crypto\w*|bitcoin|dividend|"
+                   r"portfolio|ppf|nps|epf|demat|trading|sensex|nifty|sona|chandi|gold|silver|returns?|insurance|bima|policy|premium|loans?|emi|"
+                   r"tax|gst|byaaj|interest|rbi|sebi|ponzi|credit card|pension|rupee|dollar)\b", re.I)
+
+
+def money(piece) -> bool:
+    """True when this Learning with SG piece is about money, so it speaks and prints the investment disclaimer."""
+    if piece.channel != "sglearning":
+        return False
+    topic = piece.topic or {}
+    if "money" in topic:
+        return bool(topic["money"])
+    return bool(MONEY.search(str(topic.get("title") or "")))
+
+
 MYTH_LABELS = {"scripture", "archaeology", "disputed", "legend", "documented"}
 FINANCE_LABELS = {"reported", "official", "analyst-view"}
 SHORT_WORDS = (90, 135)          # measured 20 Oct 2026: the clone speaks Hinglish at ~2.5 words/s; 135 words + pads ≈ 58 s
@@ -299,10 +317,11 @@ def check_script(piece: Piece, banned: dict, prior_scripts: list) -> list:
                 reasons.append(f"label: scene {i} has no evidence label")
     from . import lang
     from .config import playbook, PLAYBOOK_WORDS, STORY_WORDS, STORY_WORDS_BY_CHANNEL
-    trend = bool((piece.topic or {}).get("trend"))                      # 24 Nov 2026: a viral subject is not a money video, so no investment disclaimer
-    if piece.channel == "sglearning" and piece.kind == "short" and not trend and lang.disclaimer(piece).lower() not in text.lower():
+    if piece.kind == "short" and money(piece) and lang.disclaimer(piece).lower() not in text.lower():
         reasons.append("disclaimer: finance script must speak the disclaimer line")
-    elif piece.channel == "sglearning" and piece.kind == "short" and not trend and playbook(piece.id) and len(scenes) > 4 and \
+    elif piece.channel == "sglearning" and not money(piece) and lang.disclaimer(piece).lower() in text.lower():
+        reasons.append("disclaimer: this is not a money video, so take the investment disclaimer out of the spoken lines")
+    elif piece.kind == "short" and money(piece) and playbook(piece.id) and len(scenes) > 4 and \
             lang.disclaimer(piece).lower() in " ".join(sc.get("vo", "") for sc in scenes[-2:]).lower():
         reasons.append("disclaimer: say it once in the middle, at the end of the scene that names the risk, never in the last two scenes")
     words = len(re.findall(r"[\wऀ-ॿ]+", " ".join(sc.get("vo", "") for sc in scenes)))
@@ -341,8 +360,10 @@ def check_captions(piece: Piece, hashtags: dict) -> list:
     if len(ig.get("caption", "")) > IG_CAPTION_MAX:
         reasons.append("instagram: caption too long")
     from . import lang
-    if piece.channel == "sglearning" and not (piece.topic or {}).get("trend") and lang.disclaimer(piece).lower() not in ig.get("caption", "").lower():
+    if money(piece) and lang.disclaimer(piece).lower() not in ig.get("caption", "").lower():
         reasons.append("disclaimer: Instagram caption must carry the disclaimer")
+    if piece.channel == "sglearning" and not money(piece) and lang.disclaimer(piece).lower() in ig.get("caption", "").lower():
+        reasons.append("disclaimer: this is not a money video, so take the investment disclaimer out of the Instagram caption")
     if not SHARE.search(ig.get("caption", "")):
         reasons.append("share: Instagram caption needs one share line (share karo / bhejo) naming who to send it to")
     tags = ig.get("hashtags", [])

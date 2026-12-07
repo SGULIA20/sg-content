@@ -9,6 +9,7 @@ DISCLAIMER = "Yeh investment advice nahi hai"
 
 def _piece(kind="short", channel="sglearning"):
     p = pieces.Piece(id=f"2026-10-20-{channel}-{kind}", channel=channel, kind=kind, publish_day=date(2026, 10, 20))
+    p.topic = {"title": "Crude 100 dollar: EMI par asar hoga?"}       # a money topic
     p.facts = [{"source_name": "Economic Times", "source_date": "2026-10-19", "source_url": "https://et.example/a"},
                {"source_name": "PPAC", "source_date": "2025-04-30", "source_url": "https://ppac.gov.in/x"}]
     p.script = {"hook": "Crude 100 dollar ke paar", "scenes": [{"vo": "a", "facts_used": [0]}, {"vo": "b", "facts_used": [1]}],

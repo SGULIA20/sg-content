@@ -130,7 +130,8 @@ def metadata(piece: Piece, publish_at_utc: datetime, env=None) -> dict:
     sources = _sources(piece)
     if sources:
         parts.append("Sources:\n" + "\n".join(sources))
-    if piece.channel == "sglearning":
+    from .lint import money
+    if money(piece):
         from . import lang
         parts.append("This is not investment advice. This video is only an explanation; please check with your own advisor before any decision."
                      if lang.english(piece) else

@@ -59,9 +59,9 @@ def test_a_playbook_short_runs_200_to_330_words_and_news_keeps_its_own_length():
 def test_the_disclaimer_is_spoken_in_the_middle_not_at_the_end():
     line = lint.DISCLAIMER
     body = [{"vo": " ".join(["shabd"] * 25)} for _ in range(9)]
-    end = P(topic={}, script={"hook": "shabd?", "scenes": body + [{"vo": "Udhaar lekar khareedna bhaari pad sakta hai. " + line + "."}]})
+    end = P(topic={"money": True}, script={"hook": "shabd?", "scenes": body + [{"vo": "Udhaar lekar khareedna bhaari pad sakta hai. " + line + "."}]})
     assert any(r.startswith("disclaimer: say it once in the middle") for r in lint.check_script(end, {}, []))
-    mid = P(topic={}, script={"hook": "shabd?", "scenes": body[:4] + [{"vo": "Udhaar lekar khareedna bhaari pad sakta hai. " + line + "."}] + body[4:]})
+    mid = P(topic={"money": True}, script={"hook": "shabd?", "scenes": body[:4] + [{"vo": "Udhaar lekar khareedna bhaari pad sakta hai. " + line + "."}] + body[4:]})
     assert not any(r.startswith("disclaimer") for r in lint.check_script(mid, {}, []))
 
 

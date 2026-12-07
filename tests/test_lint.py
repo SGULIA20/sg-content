@@ -25,6 +25,7 @@ def _words(n):
 
 def piece_with(vo: str, channel="sglearning", kind="short", scenes=None, label="reported"):
     p = pieces.Piece(id=f"2026-10-20-{channel}-{kind}", channel=channel, kind=kind, publish_day=date(2026, 10, 20))
+    p.topic = {"title": "Oil 100 dollar hua to petrol kitna mehnga?"}       # a money topic, so the disclaimer rules apply
     p.script = {
         "hook": (" ".join(vo.split()[:6]) + "?") if vo else "Oil 100 dollar?",     # the first spoken line starts with the hook
         "scenes": scenes or [{"vo": vo, "visual": {"type": "art", "prompt": "oil"}, "facts_used": [0], "label": label}],
@@ -286,3 +287,19 @@ def test_a_learning_long_needs_twelve_figures_and_four_in_ten_scenes_citing_a_fa
     assert any(r.startswith("facts: only 2") and "need at least 12" in r for r in got) and any("0 of 20 scenes" in r for r in got)
     rich = [{"vo": f"Din {i + 1} par {100 + i} dollar ka bhaav.", "visual": {"type": "art", "prompt": "a"}, "facts_used": [0], "label": "reported"} for i in range(20)]
     assert lint.fact_hits(piece_with("", kind="long", scenes=rich)) == []
+
+
+def test_the_disclaimer_is_for_money_videos_only():
+    """Founder, 24 Nov and 7 Dec 2026: a Learning video that is not about money neither speaks nor prints the investment disclaimer."""
+    space = piece_with("Voyager 1 25 arab km door hai. " + _words(100) + " " + DISCLAIMER)
+    space.topic = {"title": "Voyager 1 25 arab km door se aaj bhi baat kaise karta hai?"}
+    assert not lint.money(space)
+    assert any("not a money video" in r for r in lint.check_script(space, BANNED, []))
+    assert any("not a money video" in r for r in lint.check_captions(space, HASHTAGS))
+    for sc in space.script["scenes"]:
+        sc["vo"] = sc["vo"].replace(DISCLAIMER, "paisa")
+    space.script["captions"]["instagram"]["caption"] = "Voyager 1. Share karo us dost ko jo space pasand karta hai."
+    assert not any(r.startswith("disclaimer") for r in lint.check_script(space, BANNED, []) + lint.check_captions(space, HASHTAGS))
+    assert lint.money(piece_with("x")) and not lint.money(piece_with("x", channel="arthvan"))
+    space.topic["money"] = True
+    assert lint.money(space)
