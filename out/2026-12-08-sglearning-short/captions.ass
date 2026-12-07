@@ -1,0 +1,75 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,422,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.73,Default,,0,0,0,,Voyager 1 dharti se lagbhag 25.9
+Dialogue: 0,0:00:01.73,0:00:03.26,Default,,0,0,0,,arab kilometre door hai.
+Dialogue: 0,0:00:03.26,0:00:04.99,Default,,0,0,0,,Koi use chhoo bhi nahi sakta,
+Dialogue: 0,0:00:04.99,0:00:06.72,Default,,0,0,0,,toh NASA theek kaise karta hai?
+Dialogue: 0,0:00:07.17,0:00:09.24,Default,,0,0,0,,Wahan tak roshni ki raftaar wala
+Dialogue: 0,0:00:09.24,0:00:11.32,Default,,0,0,0,,signal bhi 24 ghante leta hai.
+Dialogue: 0,0:00:11.32,0:00:13.40,Default,,0,0,0,,Aaj bheja sawaal kal pahunchta hai,
+Dialogue: 0,0:00:13.40,0:00:14.23,Default,,0,0,0,,jawab parson.
+Dialogue: 0,0:00:14.68,0:00:16.20,Default,,0,0,0,,Aur jis computer ko theek karna
+Dialogue: 0,0:00:16.20,0:00:16.37,Default,,0,0,0,,hai,
+Dialogue: 0,0:00:16.37,0:00:18.74,Default,,0,0,0,,uski poori memory 70 kilobyte se
+Dialogue: 0,0:00:18.74,0:00:19.24,Default,,0,0,0,,bhi kam hai,
+Dialogue: 0,0:00:19.24,0:00:20.93,Default,,0,0,0,,aapke phone ki ek dhundhli photo
+Dialogue: 0,0:00:20.93,0:00:21.27,Default,,0,0,0,,jitni.
+Dialogue: 0,0:00:21.72,0:00:23.32,Default,,0,0,0,,Phir ek memory chip kharab hui.
+Dialogue: 0,0:00:23.32,0:00:24.39,Default,,0,0,0,,Voyager bolta raha,
+Dialogue: 0,0:00:24.39,0:00:26.36,Default,,0,0,0,,lekin uski baatein samajh se bahar
+Dialogue: 0,0:00:26.36,0:00:26.71,Default,,0,0,0,,ho gayi.
+Dialogue: 0,0:00:27.16,0:00:27.52,Default,,0,0,0,,Socho,
+Dialogue: 0,0:00:27.52,0:00:28.96,Default,,0,0,0,,copy ka ek panna phat gaya.
+Dialogue: 0,0:00:28.96,0:00:30.75,Default,,0,0,0,,Engineers ne door baithe us panne
+Dialogue: 0,0:00:30.75,0:00:31.29,Default,,0,0,0,,ko chhod kar,
+Dialogue: 0,0:00:31.29,0:00:32.90,Default,,0,0,0,,likhai aage ke panno par shift
+Dialogue: 0,0:00:32.90,0:00:33.26,Default,,0,0,0,,kar di.
+Dialogue: 0,0:00:33.71,0:00:36.11,Default,,0,0,0,,Aur 20 April 2024 ko,
+Dialogue: 0,0:00:36.11,0:00:37.07,Default,,0,0,0,,mahino baad,
+Dialogue: 0,0:00:37.07,0:00:39.23,Default,,0,0,0,,Voyager ki asli haalat ka saaf
+Dialogue: 0,0:00:39.23,0:00:40.91,Default,,0,0,0,,data dharti par aa gaya.
+Dialogue: 0,0:00:40.91,0:00:41.87,Default,,0,0,0,,Jugaad chal gaya.
+Dialogue: 0,0:00:42.32,0:00:44.03,Default,,0,0,0,,Lekin agla khatra bada tha.
+Dialogue: 0,0:00:44.03,0:00:45.54,Default,,0,0,0,,Dish ka munh dharti se hata,
+Dialogue: 0,0:00:45.54,0:00:47.63,Default,,0,0,0,,toh signal khaali andhere mein jaata
+Dialogue: 0,0:00:47.63,0:00:47.82,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:48.27,0:00:49.48,Default,,0,0,0,,Isliye chhote thrusters,
+Dialogue: 0,0:00:49.48,0:00:50.90,Default,,0,0,0,,yaani gas ki pichkari,
+Dialogue: 0,0:00:50.90,0:00:52.52,Default,,0,0,0,,din mein lagbhag 40 baar yaan
+Dialogue: 0,0:00:52.52,0:00:54.13,Default,,0,0,0,,ko halka dhakka dete hain.
+Dialogue: 0,0:00:54.58,0:00:55.44,Default,,0,0,0,,Par 47 saal baad,
+Dialogue: 0,0:00:55.44,0:00:56.97,Default,,0,0,0,,fuel tank ki purani rubber se
+Dialogue: 0,0:00:56.97,0:00:58.51,Default,,0,0,0,,ret jaisi parat jhadne lagi,
+Dialogue: 0,0:00:58.51,0:01:00.05,Default,,0,0,0,,aur thruster ki patli nali band
+Dialogue: 0,0:01:00.05,0:01:00.73,Default,,0,0,0,,hone lagi.
+Dialogue: 0,0:01:01.18,0:01:02.54,Default,,0,0,0,,Nali ka chhed ghat kar insaan
+Dialogue: 0,0:01:02.54,0:01:04.07,Default,,0,0,0,,ke baal ki aadhi motai jitna
+Dialogue: 0,0:01:04.07,0:01:04.41,Default,,0,0,0,,reh gaya.
+Dialogue: 0,0:01:04.41,0:01:05.94,Default,,0,0,0,,Toh NASA ne thrusters ka doosra
+Dialogue: 0,0:01:05.94,0:01:06.78,Default,,0,0,0,,set chalu kar diya.
+Dialogue: 0,0:01:07.23,0:01:09.65,Default,,0,0,0,,Phir 2024 mein contact achanak toot
+Dialogue: 0,0:01:09.65,0:01:09.85,Default,,0,0,0,,gaya.
+Dialogue: 0,0:01:09.85,0:01:11.86,Default,,0,0,0,,NASA ne ek backup radio jagaya,
+Dialogue: 0,0:01:11.86,0:01:13.88,Default,,0,0,0,,jo 1981 se band pada tha,
+Dialogue: 0,0:01:13.88,0:01:14.89,Default,,0,0,0,,aur signal laut aaya.
+Dialogue: 0,0:01:15.34,0:01:16.72,Default,,0,0,0,,Bijli har saal lagbhag 4 watt
+Dialogue: 0,0:01:16.72,0:01:17.42,Default,,0,0,0,,ghat rahi hai.
+Dialogue: 0,0:01:17.42,0:01:19.32,Default,,0,0,0,,Isi wajah se shuru ke instruments
+Dialogue: 0,0:01:19.32,0:01:20.54,Default,,0,0,0,,mein se ab sirf 3 chalu
+Dialogue: 0,0:01:20.54,0:01:20.71,Default,,0,0,0,,hain.
+Dialogue: 0,0:01:21.16,0:01:22.52,Default,,0,0,0,,Voyager ko taakat ne nahi,
+Dialogue: 0,0:01:22.52,0:01:24.05,Default,,0,0,0,,sabr aur jugaad ne zinda rakha.
+Dialogue: 0,0:01:24.05,0:01:25.91,Default,,0,0,0,,Aapke ghar mein sabse purani chalti
+Dialogue: 0,0:01:25.91,0:01:26.59,Default,,0,0,0,,cheez kaunsi hai,
+Dialogue: 0,0:01:26.59,0:01:27.95,Default,,0,0,0,,aur use kaun sambhaalta hai?

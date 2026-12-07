@@ -1,0 +1,21 @@
+{
+ "score": 9,
+ "verdict": "publish",
+ "faults": [
+  {
+   "at": 34,
+   "kind": "picture-words",
+   "what": "The dish antenna prominently displays 'GMRT ARRAY - NATIONAL CENTRE FOR RADIO ASTROPHYSICS' (India), while the script discusses NASA's operations receiving Voyager telemetry.",
+   "fix": "Replace with footage of NASA's Deep Space Network (DSN) antennas (Goldstone, Canberra, or Madrid) or crop out the specific facility text."
+  },
+  {
+   "at": 75,
+   "kind": "quality",
+   "what": "A stylized 3D cartoon/claymation visual style abruptly appears for the dimming bulb metaphor, clashing with the realistic photographic style maintained across the rest of the video.",
+   "fix": "Use a realistic shot of failing filament bulbs or spacecraft power dials to maintain visual coherence."
+  }
+ ],
+ "strongest": "The pacing and storytelling translate complex space engineering challenges into intuitive everyday analogies without losing accuracy.",
+ "weakest": "The shift to a 3D animated cartoon family at 1:15 momentarily breaks the grounded, realistic visual immersion established by the rest of the footage.",
+ "lines_heard": 13
+}
