@@ -286,7 +286,8 @@
  "reasons": [
   "draft cooking in Claude's batch lane; the next run collects it",
   "try 1: label: scene 70 has no evidence label; label: scene 72 has no evidence label; numbers without a source: 1.5",
-  "script written; waiting for the founder's yes until 09 Dec 07:30 UTC, then it is voiced and painted as written"
+  "script written; waiting for the founder's yes until 09 Dec 07:30 UTC, then it is voiced and painted as written",
+  "released on the founder's advance yes of 6 Dec 2026 ('Yes on the script') after Claude's check: Lee's field count was in 1964 (1968 is when it was published), one verb corrected"
  ],
  "script": {
   "captions": {
@@ -302,7 +303,7 @@
     ]
    },
    "threads": {
-    "text": "1968, Kalahari: shikari hafte mein sirf 17.1 ghante khana jutate the. Kheti aayi, factory aayi, aur ghante badhte gaye. 1930 mein Keynes ne 2030 tak 15 ghante ka hafta bataya tha. Aap bache hue waqt mein kya karoge? #SabutKeSaath #IndianHistory"
+    "text": "1964, Kalahari: shikari hafte mein sirf 17.1 ghante khana jutate the. Kheti aayi, factory aayi, aur ghante badhte gaye. 1930 mein Keynes ne 2030 tak 15 ghante ka hafta bataya tha. Aap bache hue waqt mein kya karoge? #SabutKeSaath #IndianHistory"
    },
    "youtube": {
     "chapters": [
@@ -317,7 +318,7 @@
      "00:00 Keynes ki shart, 2030",
      "00:00 Din kiska hai?"
     ],
-    "description": "Saal 1968, Kalahari: shikari hafte mein sirf 17.1 ghante khana jutate the. Phir kheti aayi, factory aayi, aur insaan ka din kaam se bharta gaya. Granth, field study aur sarkari survey ke sabut ke saath dekhiye ki kal ka din kaisa ho sakta hai. Us dost ko bhejo jo kehta hai aadimanav din bhar bas shikaar ke peeche bhaagta tha.",
+    "description": "Saal 1964, Kalahari: shikari hafte mein sirf 17.1 ghante khana jutate the. Phir kheti aayi, factory aayi, aur insaan ka din kaam se bharta gaya. Granth, field study aur sarkari survey ke sabut ke saath dekhiye ki kal ka din kaisa ho sakta hai. Us dost ko bhejo jo kehta hai aadimanav din bhar bas shikaar ke peeche bhaagta tha.",
     "tags": [
      "aadimanav",
      "hunter gatherer",
@@ -333,7 +334,7 @@
      "Arthashastra",
      "sabut ke saath"
     ],
-    "title": "Aadimanav aapse kam kaam karte the? 1968 ka sach"
+    "title": "Aadimanav aapse kam kaam karte the? 1964 ka hisaab"
    }
   },
   "cards": [
@@ -375,7 +376,7 @@
   ],
   "carousel": false,
   "end_question": "Toh aap batao, agar kal sach mein hafte mein sirf 15 ghante kaam bache, toh bache hue ghanton mein aap sabse pehle kya karoge?",
-  "hook": "Saal 1968, Botswana ka Kalahari registan. Richard Lee naam ka ek anthropologist Kung San shikariyon ke peeche-peeche chal raha hai.",
+  "hook": "Saal 1964, Botswana ka Kalahari registan. Richard Lee naam ka ek anthropologist Kung San shikariyon ke peeche-peeche chal raha hai.",
   "scenes": [
    {
     "facts_used": [
@@ -387,7 +388,7 @@
      "prompt": "Photorealistic documentary photograph, Kalahari desert in Botswana, late 1960s, early morning: a San woman in a leather cape kneels mid-motion digging up a root with a wooden stick, her face readable in warm side light; far behind her, seen from behind, a researcher in a khaki shirt holds a notebook; red sand and low thorn bushes, the lower fifth plain sand.",
      "type": "art"
     },
-    "vo": "Saal 1968, Botswana ka Kalahari registan. Richard Lee naam ka ek anthropologist Kung San shikariyon ke peeche-peeche chal raha hai. Anthropologist, yaani insaanon ke rehen-sehen ka vigyaani."
+    "vo": "Saal 1964, Botswana ka Kalahari registan. Richard Lee naam ka ek anthropologist Kung San shikariyon ke peeche-peeche chal raha hai. Anthropologist, yaani insaanon ke rehen-sehen ka vigyaani."
    },
    {
     "facts_used": [
@@ -1050,7 +1051,7 @@
      "prompt": "Photorealistic Indian garment workshop, women in sarees and salwar kameez working at sewing machines in rows, daylight from tall windows, the lower fifth plain concrete floor.",
      "type": "art"
     },
-    "vo": "Lekin isi umar ki sirf 24.9 pratishat aurtein kamai wale kaam mein dikhti hain, aur jo dikhti hain, woh din mein ausat 305 minute dete hain."
+    "vo": "Lekin isi umar ki sirf 24.9 pratishat aurtein kamai wale kaam mein dikhti hain, aur jo dikhti hain, woh din mein ausat 305 minute deti hain."
    },
    {
     "facts_used": [
@@ -1296,7 +1297,8 @@
   "target_minutes": 14,
   "title": "Purane insaan poora din kya karte the? Aaj hum kya karte hain, aur kal kya karenge?",
   "viral": true,
-  "weekly": true
+  "weekly": true,
+  "script_ok": true
  },
  "updated": "2026-12-07T13:53:21+00:00",
  "writer": "claude"
