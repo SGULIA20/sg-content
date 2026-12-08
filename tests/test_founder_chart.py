@@ -23,8 +23,8 @@ def test_the_live_plan_holds_his_eleven_december_topics_locked():
     locked = {k[:10]: v["title"] for k, v in e.items() if v.get("locked") and k.endswith("-arthvan-long") and k.startswith("2026-12")}
     made = {p.id[:10] for p in pieces.list_all(ROOT) if p.channel == "arthvan" and p.kind == "long" and p.script}
     want = {"2026-12-08": "Trojan Horse", "2026-12-10": "Purane insaan", "2026-12-12": "Noah's Ark", "2026-12-15": "sabse purana mandir", "2026-12-17": "Punarjanm",
-            "2026-12-19": "Bhagavad Gita", "2026-12-22": "Great Zimbabwe", "2026-12-24": "Rashiyan", "2026-12-26": "13 din",
-            "2026-12-29": "12 mahine", "2026-12-31": "Bermuda Triangle"}
+            "2026-12-19": "Bhagavad Gita", "2026-12-22": "Great Zimbabwe", "2026-12-24": "Rashiyan", "2026-12-26": "sardi",
+            "2026-12-29": "Bina bijli", "2026-12-31": "Bermuda Triangle"}
     for day, word in want.items():
         assert day in made or word in locked.get(day, ""), f"{day}: {word} is neither locked in the plan nor already made"
 
