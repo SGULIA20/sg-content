@@ -1,0 +1,84 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,422,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.54,Default,,0,0,0,,Socho,
+Dialogue: 0,0:00:00.54,0:00:03.23,Default,,0,0,0,,khaane ke baad Papa ne ubaasi
+Dialogue: 0,0:00:03.23,0:00:03.50,Default,,0,0,0,,li,
+Dialogue: 0,0:00:03.50,0:00:05.65,Default,,0,0,0,,aur agle hi pal aapka muh
+Dialogue: 0,0:00:05.65,0:00:06.46,Default,,0,0,0,,bhi khul gaya.
+Dialogue: 0,0:00:06.46,0:00:08.61,Default,,0,0,0,,Aapne chaha bhi nahi tha.
+Dialogue: 0,0:00:08.61,0:00:09.96,Default,,0,0,0,,Yeh hota kyun hai?
+Dialogue: 0,0:00:10.41,0:00:11.72,Default,,0,0,0,,Yeh koi nayi baat nahi.
+Dialogue: 0,0:00:11.72,0:00:14.80,Default,,0,0,0,,Saal 1508 mein Dutch philosopher Erasmus
+Dialogue: 0,0:00:14.80,0:00:15.68,Default,,0,0,0,,ne likha tha,
+Dialogue: 0,0:00:15.68,0:00:17.87,Default,,0,0,0,,ek aadmi ki ubaasi doosre ko
+Dialogue: 0,0:00:17.87,0:00:19.41,Default,,0,0,0,,ubaasi dilaati hai.
+Dialogue: 0,0:00:19.86,0:00:21.47,Default,,0,0,0,,Lekin ghar ka chhota bachcha yeh
+Dialogue: 0,0:00:21.47,0:00:23.44,Default,,0,0,0,,ubaasi aksar pakadta hi nahi.
+Dialogue: 0,0:00:23.44,0:00:24.88,Default,,0,0,0,,6 saal se chhote bachchon mein
+Dialogue: 0,0:00:24.88,0:00:26.67,Default,,0,0,0,,yeh bharose se dikhti hi nahi.
+Dialogue: 0,0:00:27.12,0:00:29.20,Default,,0,0,0,,Jo cheez chhote bachche mein nahi,
+Dialogue: 0,0:00:29.20,0:00:30.58,Default,,0,0,0,,woh badon mein kya hai?
+Dialogue: 0,0:00:30.58,0:00:32.66,Default,,0,0,0,,Iska ek bada clue kutton se
+Dialogue: 0,0:00:32.66,0:00:33.12,Default,,0,0,0,,mila.
+Dialogue: 0,0:00:33.56,0:00:35.57,Default,,0,0,0,,London ki ek university mein ek
+Dialogue: 0,0:00:35.57,0:00:37.58,Default,,0,0,0,,anjaan aadmi 29 kutton ke saamne
+Dialogue: 0,0:00:37.58,0:00:37.94,Default,,0,0,0,,baitha,
+Dialogue: 0,0:00:37.94,0:00:40.13,Default,,0,0,0,,aur usne unke saamne asli ubaasi
+Dialogue: 0,0:00:40.13,0:00:40.31,Default,,0,0,0,,li.
+Dialogue: 0,0:00:40.76,0:00:42.66,Default,,0,0,0,,Unmein se 21 kutton ne bhi
+Dialogue: 0,0:00:42.66,0:00:43.72,Default,,0,0,0,,ubaasi le li.
+Dialogue: 0,0:00:43.72,0:00:45.62,Default,,0,0,0,,Lekin jab usne sirf muh khola,
+Dialogue: 0,0:00:45.62,0:00:46.89,Default,,0,0,0,,bina ubaasi ke,
+Dialogue: 0,0:00:46.89,0:00:48.58,Default,,0,0,0,,toh kutton ne kuch nahi kiya.
+Dialogue: 0,0:00:49.03,0:00:50.91,Default,,0,0,0,,Matlab kutte khula muh copy nahi
+Dialogue: 0,0:00:50.91,0:00:51.59,Default,,0,0,0,,kar rahe the,
+Dialogue: 0,0:00:51.59,0:00:53.47,Default,,0,0,0,,woh asli ubaasi ko pehchaan rahe
+Dialogue: 0,0:00:53.47,0:00:53.64,Default,,0,0,0,,the.
+Dialogue: 0,0:00:54.09,0:00:55.73,Default,,0,0,0,,Aur 7 mahine se bade kutte
+Dialogue: 0,0:00:55.73,0:00:57.52,Default,,0,0,0,,hi insaan ki ubaasi pakadte hain.
+Dialogue: 0,0:00:57.52,0:00:59.16,Default,,0,0,0,,Chhote pille par iska koi asar
+Dialogue: 0,0:00:59.16,0:00:59.81,Default,,0,0,0,,nahi hota,
+Dialogue: 0,0:00:59.81,0:01:01.28,Default,,0,0,0,,bilkul chhote bachchon ki tarah.
+Dialogue: 0,0:01:01.73,0:01:04.31,Default,,0,0,0,,Isiliye ek bada idea hai empathy,
+Dialogue: 0,0:01:04.31,0:01:06.47,Default,,0,0,0,,yaani saamne wale ki feeling ko
+Dialogue: 0,0:01:06.47,0:01:08.19,Default,,0,0,0,,apne andar mehsoos karna.
+Dialogue: 0,0:01:08.19,0:01:10.35,Default,,0,0,0,,Ubaasi shayad usi ka chhota sa
+Dialogue: 0,0:01:10.35,0:01:10.99,Default,,0,0,0,,nishaan hai.
+Dialogue: 0,0:01:11.44,0:01:13.64,Default,,0,0,0,,Italy mein 2011 ki ek study
+Dialogue: 0,0:01:13.64,0:01:14.18,Default,,0,0,0,,ne dekha,
+Dialogue: 0,0:01:14.18,0:01:16.01,Default,,0,0,0,,jo log aapke jitne kareeb hote
+Dialogue: 0,0:01:16.01,0:01:16.19,Default,,0,0,0,,hain,
+Dialogue: 0,0:01:16.19,0:01:18.20,Default,,0,0,0,,unki ubaasi aap tak utni zyada
+Dialogue: 0,0:01:18.20,0:01:18.93,Default,,0,0,0,,pahunchti hai.
+Dialogue: 0,0:01:19.38,0:01:22.25,Default,,0,0,0,,Sabse zyada ubaasi un logon mein
+Dialogue: 0,0:01:22.25,0:01:24.35,Default,,0,0,0,,failti hai jo khoon ke rishte
+Dialogue: 0,0:01:24.35,0:01:25.39,Default,,0,0,0,,mein kareeb hain,
+Dialogue: 0,0:01:25.39,0:01:26.44,Default,,0,0,0,,jaise maa-baap,
+Dialogue: 0,0:01:26.44,0:01:28.53,Default,,0,0,0,,bhai-behen ya dada-dadi.
+Dialogue: 0,0:01:28.98,0:01:31.29,Default,,0,0,0,,Par kahani yahin khatam nahi hoti.
+Dialogue: 0,0:01:31.29,0:01:33.98,Default,,0,0,0,,2007 mein America ke kuch researchers
+Dialogue: 0,0:01:33.98,0:01:34.56,Default,,0,0,0,,ne kaha,
+Dialogue: 0,0:01:34.56,0:01:36.68,Default,,0,0,0,,ubaasi shayad dimaag ko thanda rakhne
+Dialogue: 0,0:01:36.68,0:01:37.64,Default,,0,0,0,,ka tareeka hai.
+Dialogue: 0,0:01:38.09,0:01:39.83,Default,,0,0,0,,Sach yeh hai ki scientists ubaasi
+Dialogue: 0,0:01:39.83,0:01:42.16,Default,,0,0,0,,ki lagbhag 20 wajahein gina chuke
+Dialogue: 0,0:01:42.16,0:01:42.35,Default,,0,0,0,,hain,
+Dialogue: 0,0:01:42.35,0:01:43.90,Default,,0,0,0,,aur kisi ek par abhi tak
+Dialogue: 0,0:01:43.90,0:01:45.07,Default,,0,0,0,,sab sehmat nahi hain.
+Dialogue: 0,0:01:45.52,0:01:47.09,Default,,0,0,0,,Jo clue ab tak mile hain,
+Dialogue: 0,0:01:47.09,0:01:49.57,Default,,0,0,0,,woh ishaara karte hain ki ubaasi
+Dialogue: 0,0:01:49.57,0:01:50.92,Default,,0,0,0,,muh ki nakal nahi,
+Dialogue: 0,0:01:50.92,0:01:52.04,Default,,0,0,0,,rishte ki dor hai.
+Dialogue: 0,0:01:52.04,0:01:54.52,Default,,0,0,0,,Aapke ghar mein ubaasi sabse pehle
+Dialogue: 0,0:01:54.52,0:01:55.64,Default,,0,0,0,,kisse failti hai?

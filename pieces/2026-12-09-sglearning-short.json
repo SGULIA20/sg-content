@@ -164,17 +164,59 @@
  ],
  "id": "2026-12-09-sglearning-short",
  "ids": {
+  "audit": {
+   "faults": 2,
+   "score": 9,
+   "verdict": "publish"
+  },
   "budget": {
    "day": "2026-12-07",
    "drafts": 1,
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.213764,
+   "inr": 39.0,
+   "usd": 0.271976,
    "voice": 14
   },
-  "drafts": 1
+  "drafts": 1,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.15,
+    "luma": 78.8
+   },
+   "cuts_per_10s": 1.8,
+   "dark_share": 0.03,
+   "lifted": 1.35,
+   "luma": 101.3,
+   "seconds": 119,
+   "slow": [
+    [
+     4,
+     0.62
+    ]
+   ]
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Sunshine (version 2)"
+  },
+  "scene_clips": [
+   0,
+   2,
+   3
+  ],
+  "sound": "track",
+  "watch": {
+   "best_change": "Make the first second an unmistakable close-up yawn with an on-screen dare like 'Ubaasi aayi? Dekhte hain' so viewers feel the effect instantly and stay.",
+   "issues": 3,
+   "opening": 4,
+   "verdict": "fix"
+  },
+  "watch_redo": [],
+  "yt_id": "nAtn8GyyMpE"
  },
  "kind": "short",
  "publish_day": "2026-12-09",
@@ -411,8 +453,23 @@
   },
   "title": "Ubaasi dekhkar *ubaasi* kyun aati hai? 🥱"
  },
- "status": "voiced",
- "timings": [],
+ "status": "uploaded",
+ "timings": [
+  0.0,
+  10.407,
+  19.859,
+  27.121,
+  33.565,
+  40.763,
+  49.027,
+  54.091,
+  61.729,
+  71.444,
+  79.381,
+  88.977,
+  98.088,
+  105.517
+ ],
  "topic": {
   "allowed_sources": [
    "nih.gov",
@@ -431,6 +488,7 @@
   "hooks": [],
   "id": "founder-2026-12-09-sglearning-short-why",
   "locked": true,
+  "look": "claymation",
   "summary": "Contagious yawning: who catches it and who does not (young children, some animals), the empathy and brain-cooling ideas, and what studies found. Our own research; check each claim against the study or record named, and say where the answer is not settled.",
   "target_minutes": null,
   "title": "Ubaasi dekhkar ubaasi kyun aati hai?",
@@ -438,6 +496,6 @@
   "voice": "voice_1kn3blc2u13l",
   "weekly": true
  },
- "updated": "2026-12-08T07:27:12+00:00",
+ "updated": "2026-12-08T20:24:34+00:00",
  "writer": "claude"
 }
