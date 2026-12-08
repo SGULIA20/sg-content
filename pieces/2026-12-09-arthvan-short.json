@@ -74,6 +74,11 @@
  ],
  "id": "2026-12-09-arthvan-short",
  "ids": {
+  "audit": {
+   "faults": 5,
+   "score": 6,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-12-06",
    "drafts": 1,
@@ -153,7 +158,8 @@
  "reasons": [
   "waiting for the founder's moving clips until 08 Dec 18:30 UTC; then the scenes without a clip are painted once",
   "audit 6/10, publish: held, not uploaded (it is your approved script or uses your clips). Faults: picture-words: The artisan shown working on the bell appears Western rather than a traditional Indian craftsman. -> Replace footage with an Indian artisan casting bronze bells.; quality: Minor AI morphing artifacts on hands holding the crucible. -> Re-render the metal pouring scene for cleaner anatomy.",
-  "8 Dec 2026: held at audit 6/10 for a Western-looking artisan and warped hands; those two shots of his clip 4 are cut out of lines 8 and 11 (the pour and the bell close-up stay), and it is assembled and audited again"
+  "8 Dec 2026: held at audit 6/10 for a Western-looking artisan and warped hands; those two shots of his clip 4 are cut out of lines 8 and 11 (the pour and the bell close-up stay), and it is assembled and audited again",
+  "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: quality: AI artifacting on boy's fingers while reaching for the bell rope. -> Regenerate shot to keep hand anatomy consistent.; quality: Unnatural facial distortions and morphing on the schoolboys during speech. -> Re-render characters with cleaner facial consistency.; quality: Hand touching the bell exhibits unnatural skin smoothing and morphing. -> Use a cleaner generated clip of the hand touching metal.; quality: Fingers turning the manuscript pages warp and blend into paper. -> Clean up hand interaction with palm leaf manuscript.; quality: Minor AI jitter around the subject wearing the EEG cap. -> Stabilize generation artifacts on the subject's face and cap."
  ],
  "script": {
   "captions": {
@@ -349,7 +355,7 @@
   },
   "title": "Mandir ki *ghanti* ka asli raaz 🤯"
  },
- "status": "voiced",
+ "status": "held",
  "timings": [
   0.0,
   7.713,
@@ -386,6 +392,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-08T20:16:47+00:00",
+ "updated": "2026-12-08T21:29:52+00:00",
  "writer": "claude"
 }

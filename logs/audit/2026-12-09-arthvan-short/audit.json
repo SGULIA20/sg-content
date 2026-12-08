@@ -1,21 +1,39 @@
 {
  "score": 6,
- "verdict": "publish",
+ "verdict": "fix first",
  "faults": [
   {
-   "at": 79,
-   "kind": "picture-words",
-   "what": "The artisan shown working on the bell appears Western rather than a traditional Indian craftsman.",
-   "fix": "Replace footage with an Indian artisan casting bronze bells."
+   "at": 4,
+   "kind": "quality",
+   "what": "AI artifacting on boy's fingers while reaching for the bell rope.",
+   "fix": "Regenerate shot to keep hand anatomy consistent."
   },
   {
-   "at": 56,
+   "at": 18,
    "kind": "quality",
-   "what": "Minor AI morphing artifacts on hands holding the crucible.",
-   "fix": "Re-render the metal pouring scene for cleaner anatomy."
+   "what": "Unnatural facial distortions and morphing on the schoolboys during speech.",
+   "fix": "Re-render characters with cleaner facial consistency."
+  },
+  {
+   "at": 38,
+   "kind": "quality",
+   "what": "Hand touching the bell exhibits unnatural skin smoothing and morphing.",
+   "fix": "Use a cleaner generated clip of the hand touching metal."
+  },
+  {
+   "at": 45,
+   "kind": "quality",
+   "what": "Fingers turning the manuscript pages warp and blend into paper.",
+   "fix": "Clean up hand interaction with palm leaf manuscript."
+  },
+  {
+   "at": 100,
+   "kind": "quality",
+   "what": "Minor AI jitter around the subject wearing the EEG cap.",
+   "fix": "Stabilize generation artifacts on the subject's face and cap."
   }
  ],
- "strongest": "Smooth pacing and storytelling that effectively transitions from myth to scientific explanation.",
- "weakest": "Visual inconsistency in the artisan scene at the conclusion.",
+ "strongest": "Clear pacing and logical visual progression matching the script's scientific inquiry.",
+ "weakest": "Noticeable AI motion warping on hands and faces during key dialogue moments.",
  "lines_heard": 11
 }
