@@ -5,23 +5,35 @@
   {
    "at": 423,
    "kind": "narration",
-   "what": "Narrator mispronounces the tribal group name 'Agta' as 'Akarta', which is also reflected in the caption text",
-   "fix": "Re-record narration to say 'Agta' and correct caption spelling to 'Agta'"
+   "what": "Narrator misreads 'Agta' as 'akarta' ('Aur jo akarta dhaan ki kheti...'), and caption also prints 'akarta'.",
+   "fix": "Re-record or correct voiceover to say 'Agta' and update caption."
   },
   {
-   "at": 3,
+   "at": 458,
    "kind": "captions",
-   "what": "Source attribution badge pill on the middle-left consistently truncates source citations throughout the video with ellipsis (e.g., 'UNIVERSITY O...', 'HESIOD, WORK...', 'CURRENT BIOL...')",
-   "fix": "Expand pill container width or allow text wrapping so reference source titles are not clipped"
+   "what": "Caption displays 'Agatta' instead of 'Agta' ('Lekin Agatta ki yeh kahani batati hai').",
+   "fix": "Correct spelling in caption to 'Agta'."
   },
   {
-   "at": 336,
-   "kind": "captions",
-   "what": "Narrator pronounces 'Ekirch' as 'Erich', and the caption reads 'Erich' instead of 'Ekirch'",
-   "fix": "Correct caption spelling to 'Ekirch' and re-record voiceover to say 'Ekirch'"
+   "at": 787,
+   "kind": "ending",
+   "what": "The final question caption remains plastered over the outro subscribe end card after audio finishes.",
+   "fix": "Trim the last caption to disappear when speech ends at 13:06 before the end card."
+  },
+  {
+   "at": 433,
+   "kind": "quality",
+   "what": "AI artifacting on the woman farmer's hand and fingers resting on her hip.",
+   "fix": "Regenerate or replace image with cleaner anatomy."
+  },
+  {
+   "at": 483,
+   "kind": "quality",
+   "what": "Close-up hand knapping stone arrowhead has noticeable morphing AI fingers.",
+   "fix": "Regenerate shot with clean hands."
   }
  ],
- "strongest": "The transition and data comparison between Hadza foragers and sedentary office workers provides a compelling and counterintuitive narrative anchor.",
- "weakest": "Persistent text truncation across all citation tags makes scholarly attributions appear unfinished.",
+ "strongest": "The documentary-style pacing, research citations on screen, and thematic narrative flow smoothly connect ancient hunter-gatherers to modern industrial and AI realities.",
+ "weakest": "The slip at 07:03 where the tribe name 'Agta' is misread as 'akarta' undermines the credibility of the research segment.",
  "lines_heard": 73
 }

@@ -270,13 +270,18 @@
  ],
  "id": "2026-12-10-arthvan-long",
  "ids": {
+  "audit": {
+   "faults": 5,
+   "score": 8,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-12-07",
    "drafts": 1
   },
   "cost": {
    "inr": 117.0,
-   "usd": 1.031218,
+   "usd": 1.157136,
    "voice": 73
   },
   "drafts": 2,
@@ -292,6 +297,14 @@
    "licence": "CC BY 4.0",
    "title": "Serpentine Trek"
   },
+  "scene_clips": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
   "sound": "track",
   "teaser_thumb": "b48d4a0f75a81b41",
   "thumb_sha": "06bacaa1e384f136",
@@ -307,6 +320,7 @@
    12,
    68
   ],
+  "yt_id": "N9e9pY1hXGs",
   "yt_id_replaced": "42h6pu9A5Ao"
  },
  "kind": "long",
@@ -1300,7 +1314,7 @@
   },
   "title": "Aadimanav poora din kya karte the? Aaj hum kya karte hain, aur kal kya karenge?"
  },
- "status": "voiced",
+ "status": "uploaded",
  "timings": [
   0.0,
   12.376,
@@ -1406,6 +1420,6 @@
   "voice": "voice_1kn3blc2u13l",
   "weekly": true
  },
- "updated": "2026-12-07T22:22:24+00:00",
+ "updated": "2026-12-08T21:57:13+00:00",
  "writer": "claude"
 }
