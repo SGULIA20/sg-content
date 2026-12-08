@@ -164,6 +164,11 @@
  ],
  "id": "2026-12-09-sglearning-short",
  "ids": {
+  "audit": {
+   "faults": 3,
+   "score": 8,
+   "verdict": "publish"
+  },
   "budget": {
    "day": "2026-12-07",
    "drafts": 1,
@@ -202,7 +207,12 @@
   "scene_clips": [
    0,
    2,
-   3
+   3,
+   4,
+   5,
+   9,
+   10,
+   13
   ],
   "sound": "track",
   "watch": {
@@ -212,6 +222,7 @@
    "verdict": "fix"
   },
   "watch_redo": [],
+  "yt_id": "cv7TE-lHTVQ",
   "yt_id_replaced": "nAtn8GyyMpE"
  },
  "kind": "short",
@@ -450,7 +461,7 @@
   },
   "title": "Ubaasi dekhkar *ubaasi* kyun aati hai? 🥱"
  },
- "status": "voiced",
+ "status": "uploaded",
  "timings": [
   0.0,
   10.407,
@@ -493,6 +504,6 @@
   "voice": "voice_1kn3blc2u13l",
   "weekly": true
  },
- "updated": "2026-12-08T20:24:34+00:00",
+ "updated": "2026-12-08T21:35:01+00:00",
  "writer": "claude"
 }
