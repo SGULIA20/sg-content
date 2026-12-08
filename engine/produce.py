@@ -117,6 +117,9 @@ def run(root: Path = ROOT, today: date | None = None, max_pieces: int = MAX_DEFA
             piece = pieces.load(pid, root) or pieces.Piece(id=pid, channel=channel, kind=kind, publish_day=day)
             if piece.status in buffer.DONE or piece.status == "intro-wait":      # a waiting piece was swept above
                 continue
+            if piece.status == "held":                                             # 8 Dec 2026: a weak audit holds the video for the founder; it is
+                print(f"{pid}: held after a weak audit, waits for the founder", flush=True)      # never remade or uploaded by a later run
+                continue
             if not piece.script and plan_stale:
                 print(f"{pid}: waits for today's topic plan", flush=True)
                 continue

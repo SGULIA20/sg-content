@@ -816,3 +816,45 @@ def test_a_review_that_redraws_sends_the_piece_back_to_drawing_once_and_then_it_
     assert p.status == "voiced" and calls["upload"] == 0 and "redrawing 1 picture" in p.reasons[-1]
     p = pipeline.make(pieces.load(p.id, tmp_path), d, tmp_path)   # the next run picks it up, draws, builds and uploads
     assert p.status == "uploaded" and calls["upload"] == 1 and seen == [p.id]
+
+
+def _weak(score=6, verdict="fix first"):
+    return {"score": score, "verdict": verdict, "faults": [{"kind": "opening", "what": "the answer waits 46 seconds", "fix": "answer early"}]}
+
+
+def test_a_weak_audit_rewrites_an_engine_short_once_then_holds_it(tmp_path):
+    """Founder, 8 Dec 2026: 'yes hold weak, even you suppose to imporve the video'. The 12 Jyotirlinga Short went out at 6/10."""
+    told = []
+    d, calls = deps(tmp_path, audit=lambda piece, video: _weak(), intro_notify=told.append)
+    p = pipeline.make(_piece(), d, tmp_path)
+    assert calls["upload"] == 0 and p.status == "qa_failed" and p.script is None and "answer early" in p.topic["rewrite"]
+    assert p.ids["audit_redo"] == 1 and "audit" not in p.ids and "rewritten once" in told[-1]
+    p = pipeline.make(p, d, tmp_path)                                   # the rewrite is voiced, drawn and audited again: still weak
+    assert calls["write"] == 2 and calls["upload"] == 0 and p.status == "held" and "HELD" in told[-1]
+    assert "held" in pieces.STATUSES and "held" not in pipeline.RESUMABLE
+
+
+def test_a_rewrite_that_passes_the_audit_is_uploaded(tmp_path):
+    marks = iter([_weak(), {"score": 8, "verdict": "publish", "faults": []}])
+    d, calls = deps(tmp_path, audit=lambda piece, video: next(marks))
+    p = pipeline.make(pipeline.make(_piece(), d, tmp_path), d, tmp_path)
+    assert calls["upload"] == 1 and p.status == "uploaded" and p.ids["audit"]["score"] == 8
+
+
+def test_his_own_video_is_held_not_rewritten_and_his_word_releases_it(tmp_path):
+    def audit_fn(piece, video):
+        piece.topic["script_ok"] = True                                 # his approved script is never rewritten behind his back
+        return _weak(5, "remake")
+    d, calls = deps(tmp_path, audit=audit_fn)
+    p = pipeline.make(_piece(), d, tmp_path)
+    assert calls["write"] == 1 and calls["upload"] == 0 and p.status == "held" and p.script
+    p.ids["audit_ok"] = True                                            # "release it as it is"
+    p.status = "voiced"
+    p = pipeline.make(p, d, tmp_path)
+    assert calls["upload"] == 1 and p.status == "uploaded"
+
+
+def test_a_fix_first_of_seven_or_more_still_goes_out(tmp_path):
+    d, calls = deps(tmp_path, audit=lambda piece, video: _weak(8, "fix first"))
+    assert pipeline.make(_piece(), d, tmp_path).status == "uploaded" and calls["upload"] == 1
+    assert pipeline.audit_weak(_weak(6)) and pipeline.audit_weak(_weak(9, "remake")) and not pipeline.audit_weak(_weak(7)) and not pipeline.audit_weak({})

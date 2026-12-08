@@ -855,15 +855,52 @@ def audit_and_share(piece: Piece, video: Path, root: Path) -> dict | None:
     return r
 
 
+AUDIT_HOLD_BELOW = 7      # founder, 8 Dec 2026: "yes hold weak, even you suppose to imporve the video"
+
+
+def audit_weak(r: dict) -> bool:
+    """True when the audit says this video should not go out as it is: a 'remake', or a score under AUDIT_HOLD_BELOW."""
+    score = (r or {}).get("score")
+    return (r or {}).get("verdict") == "remake" or (isinstance(score, (int, float)) and score < AUDIT_HOLD_BELOW)
+
+
+def after_weak_audit(piece: Piece, r: dict, deps: Deps, root: Path) -> Piece:
+    """A weak video is improved, not uploaded (founder, 8 Dec 2026, after the 12 Jyotirlinga Short went out at 6/10 'fix first' with
+    its answer 46 seconds in). A Short written by the engine is rewritten ONCE with the audit's faults in front of the writer, then
+    voiced, drawn and audited again. A video that is his own in some way (his approved script, his clips cut to its lines), a long, or
+    a video still weak after its one rewrite, is HELD: nothing is uploaded, he is told the faults, and it waits for him. He releases
+    it by saying so (ids["audit_ok"])."""
+    tell = getattr(deps, "intro_notify", None) or (lambda text: None)
+    faults = "; ".join(f"{f.get('kind', '')}: {f.get('what', '')} -> {f.get('fix', '')}" for f in (r.get("faults") or [])[:8])
+    mark = f"audit {r.get('score', '?')}/10, {r.get('verdict', '?')}"
+    own = bool(piece.ids.get("scene_clips") or (piece.topic or {}).get("script_ok"))
+    if piece.kind == "short" and not own and not piece.ids.get("audit_redo"):
+        piece.ids["audit_redo"] = 1
+        piece.ids.pop("audit", None)
+        piece.topic["rewrite"] = (f"{mark}. Tell the same story again and fix these faults a viewer found in the finished video: {faults[:1600]}. "
+                                  "Answer the title's question early, not at the end.")
+        piece.script = None
+        pieces.save(pieces.transition(piece, "qa_failed", f"{mark}: rewritten once with the faults before any upload"), root)
+        tell(f"🔧 {piece.id}: {mark}. Not uploaded. It is being rewritten once with the faults and audited again.")
+        return piece
+    why = "it is your approved script or uses your clips" if own else ("it is a long" if piece.kind == "long" else "it is still weak after its one rewrite")
+    pieces.save(pieces.transition(piece, "held", f"{mark}: held, not uploaded ({why}). Faults: {faults[:900]}"), root)
+    tell(f"✋ {piece.id}: {mark}. HELD, not uploaded, because {why}. Tell Claude: fix it, or release it as it is.\n{faults[:1500]}")
+    return piece
+
+
 def finish_upload(piece: Piece, deps: Deps, root: Path, video: Path, thumb: Path, out_dir: Path) -> Piece:
     """The scheduled upload and the long's caption tracks; shared by the plain path and the intro path."""
     if getattr(deps, "audit", None) is not None and not piece.ids.get("audit"):          # founder, 27 Nov 2026: "Before uploading we need to do audit"
+        r = None
         try:
             r = deps.audit(piece, video)                               # the finished file is watched with its sound, against the script
             if r:
                 piece.ids["audit"] = {"score": r.get("score"), "verdict": r.get("verdict"), "faults": len(r.get("faults") or [])}
-        except Exception as e:                                         # report only: it never stops a video
+        except Exception as e:                                         # an audit that cannot run never stops a video
             print(f"audit skipped for {piece.id}: {secrets.scrub(str(e))[:200]}", flush=True)
+        if r and audit_weak(r) and not piece.ids.get("audit_ok"):
+            return after_weak_audit(piece, r, deps, root)
     piece.ids["yt_id"] = deps.upload(piece, video, thumb)
     piece.topic["look"] = art.look(piece.channel)                     # which picture style this piece was drawn in (weekly report)
     pieces.save(pieces.transition(piece, "uploaded"), root)

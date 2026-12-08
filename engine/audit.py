@@ -8,7 +8,7 @@ hero stay the same person, does the opening earn the first three seconds, does i
 of faults with their time and a fix. A contact sheet of the video (one frame every two seconds, time printed on each) is saved beside
 the report so a person can check the same things by eye.
 
-Report only: it never changes or stops a video by itself.
+The audit itself only reports. What is done with a weak result is in pipeline.after_weak_audit (8 Dec 2026): rewritten once, or held.
 """
 import json
 import re
