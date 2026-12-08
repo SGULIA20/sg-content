@@ -103,15 +103,20 @@ def collect_scenes(root: Path = ROOT, token: str = "", get=_get) -> list:
 
 THUMB_DIR = "inbox/thumb"
 SEEN = "logs/handover.json"                 # {piece id: the id of the bot's thumbnail last taken}
+PAST_DAYS = 30                              # a long this many days past its day can still get a new thumbnail from the bot
 
 
 def collect_thumbs(root: Path = ROOT, token: str = "", get=_get, today=None) -> list:
     """Thumbnails the founder sent to the Arthvan bot (22 Nov 2026: one sat there untaken). A bot thumbnail is taken once per upload
     to the bot: the id of the last one taken is remembered, so a thumbnail saved later from the Claude chat is not put back to the
-    bot's older one. Only long pieces not yet past their day are looked at; the studio sweep sets the picture on YouTube."""
+    bot's older one. The studio sweep sets the picture on YouTube. A long already past its day is looked at for PAST_DAYS more
+    (founder, 8 Dec 2026: 'yes set thumbnails', after his new Madoff and Qin Shi Huang thumbnails sat in the bot four and three days
+    after their videos went out), but only a thumbnail he sends AFTER the first look is taken: what the bot held at the first look
+    is only noted, so an old bot file never replaces the thumbnail the video already has."""
+    from datetime import timedelta
     from .config import today_ist
     today = today or today_ist()
-    longs = {p.id: p for p in pieces.list_all(root) if p.kind == "long" and p.publish_day >= today}
+    longs = {p.id: p for p in pieces.list_all(root) if p.kind == "long" and p.publish_day >= today - timedelta(days=PAST_DAYS)}
     if not longs:
         return []
     try:
@@ -125,11 +130,15 @@ def collect_thumbs(root: Path = ROOT, token: str = "", get=_get, today=None) -> 
         seen = json.loads(seen_file.read_text())
     except (FileNotFoundError, ValueError):
         seen = {}
-    taken = []
+    taken, noted = [], False
     for entry in listing:
         name = str(entry.get("name", ""))
         pid = name[:-4] if name.endswith(".jpg") else ""
         if pid not in longs or seen.get(pid) == entry.get("sha") or not 0 < int(entry.get("size") or 0) <= 4_000_000:
+            continue
+        if longs[pid].publish_day < today and pid not in seen:      # past its day, first look: note what the bot holds, take nothing
+            seen[pid] = entry.get("sha")
+            noted = True
             continue
         data = get(API.format(repo=SOURCE, path=urllib.parse.quote(f"{THUMB_DIR}/{name}")), token, raw=True)
         if hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest() != entry.get("sha"):
@@ -139,7 +148,7 @@ def collect_thumbs(root: Path = ROOT, token: str = "", get=_get, today=None) -> 
         local.write_bytes(data)
         seen[pid] = entry["sha"]
         taken.append(pid)
-    if taken:
+    if taken or noted:
         seen_file.parent.mkdir(parents=True, exist_ok=True)
         seen_file.write_text(json.dumps(seen, indent=1, sort_keys=True) + "\n")
     return taken
@@ -169,7 +178,7 @@ def main(argv=None) -> int:
         return 0
     if thumbs:
         print(f"thumbnails from the Arthvan bot: {', '.join(thumbs)}", flush=True)
-        gitsync.commit(ROOT, f"handover: thumbnail(s) from the Arthvan bot for {', '.join(thumbs)}", paths=[THUMB_DIR, SEEN])
+    gitsync.commit(ROOT, f"handover: thumbnail(s) from the Arthvan bot for {', '.join(thumbs) or 'no video: noted only'}", paths=[THUMB_DIR, SEEN])   # nothing changed: no commit
     return 0
 
 

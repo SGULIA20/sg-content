@@ -66,7 +66,24 @@ def test_a_thumbnail_sent_to_the_bot_is_taken_once_and_a_later_chat_one_is_not_p
     newer = b"he sent the bot another" * 500
     listing[0] = {"name": "2026-11-27-arthvan-long.jpg", "sha": _sha(newer), "size": len(newer)}
     assert handover.collect_thumbs(tmp_path, "", lambda url, token="", raw=False: newer if raw else json.dumps(listing).encode(), today=day) == ["2026-11-27-arthvan-long"]
-    assert handover.collect_thumbs(tmp_path, "", get, today=date(2026, 11, 28)) == []          # past its day: left alone
+    assert handover.collect_thumbs(tmp_path, "", get, today=date(2026, 11, 28)) == []          # past its day, same file as taken: left alone
+
+
+def test_a_new_thumbnail_for_a_video_past_its_day_is_taken_but_never_the_bots_old_one(tmp_path):
+    """8 Dec 2026: new Madoff and Qin Shi Huang thumbnails sat in the bot days after their videos went out ('yes set thumbnails')."""
+    _piece(tmp_path, "2026-11-27-arthvan-long", "uploaded")
+    old, new = b"what the bot held before" * 500, b"the one he made today" * 500
+    local = tmp_path / "inbox" / "thumb" / "2026-11-27-arthvan-long.jpg"
+    local.parent.mkdir(parents=True)
+    local.write_bytes(b"the thumbnail the video has")
+    def bot(data):
+        listing = [{"name": "2026-11-27-arthvan-long.jpg", "sha": _sha(data), "size": len(data)}]
+        return lambda url, token="", raw=False: data if raw else json.dumps(listing).encode()
+    day = date(2026, 12, 8)
+    assert handover.collect_thumbs(tmp_path, "", bot(old), today=day) == [] and local.read_bytes() == b"the thumbnail the video has"   # first look: noted only
+    assert handover.collect_thumbs(tmp_path, "", bot(old), today=day) == []
+    assert handover.collect_thumbs(tmp_path, "", bot(new), today=day) == ["2026-11-27-arthvan-long"] and local.read_bytes() == new
+    assert handover.collect_thumbs(tmp_path, "", bot(old), today=date(2027, 1, 8)) == [] and local.read_bytes() == new                 # over 30 days past: left alone
 
 
 
