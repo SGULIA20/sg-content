@@ -74,22 +74,90 @@
  ],
  "id": "2026-12-09-arthvan-short",
  "ids": {
+  "audit": {
+   "faults": 2,
+   "score": 6,
+   "verdict": "publish"
+  },
   "budget": {
    "day": "2026-12-06",
    "drafts": 1,
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.155,
+   "inr": 9.0,
+   "usd": 0.217248,
    "voice": 11
   },
-  "drafts": 1
+  "drafts": 1,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.13,
+    "luma": 87.9
+   },
+   "cuts_per_10s": 2.2,
+   "dark_share": 0.04,
+   "lifted": 1.24,
+   "luma": 104.1,
+   "seconds": 85,
+   "slow": [
+    [
+     2,
+     0.5
+    ],
+    [
+     3,
+     0.59
+    ],
+    [
+     4,
+     0.53
+    ],
+    [
+     5,
+     0.51
+    ],
+    [
+     7,
+     0.51
+    ],
+    [
+     8,
+     0.56
+    ]
+   ]
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Rising Game"
+  },
+  "scene_clips": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   10
+  ],
+  "sound": "track",
+  "watch": {
+   "best_change": "Replace the opening with the bell being struck and a hook line such as 'Kya mandir ki ghanti sach mein germs maarti hai? Jawab chaunka dega', and save the dadi story for after the hook.",
+   "issues": 7,
+   "opening": 4,
+   "verdict": "fix"
+  },
+  "watch_redo": []
  },
  "kind": "short",
  "publish_day": "2026-12-09",
  "reasons": [
-  "waiting for the founder's moving clips until 08 Dec 18:30 UTC; then the scenes without a clip are painted once"
+  "waiting for the founder's moving clips until 08 Dec 18:30 UTC; then the scenes without a clip are painted once",
+  "audit 6/10, publish: held, not uploaded (it is your approved script or uses your clips). Faults: picture-words: The artisan shown working on the bell appears Western rather than a traditional Indian craftsman. -> Replace footage with an Indian artisan casting bronze bells.; quality: Minor AI morphing artifacts on hands holding the crucible. -> Re-render the metal pouring scene for cleaner anatomy."
  ],
  "script": {
   "captions": {
@@ -285,8 +353,20 @@
   },
   "title": "Mandir ki *ghanti* ka asli raaz 🤯"
  },
- "status": "voiced",
- "timings": [],
+ "status": "held",
+ "timings": [
+  0.0,
+  7.713,
+  15.66,
+  22.495,
+  30.104,
+  37.999,
+  44.709,
+  52.524,
+  59.688,
+  66.817,
+  74.189
+ ],
  "topic": {
   "allowed_sources": [
    "en.wikipedia.org",
@@ -310,6 +390,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-07T07:48:19+00:00",
+ "updated": "2026-12-08T20:16:47+00:00",
  "writer": "claude"
 }

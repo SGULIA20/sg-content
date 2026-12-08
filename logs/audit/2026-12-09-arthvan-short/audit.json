@@ -1,0 +1,21 @@
+{
+ "score": 6,
+ "verdict": "publish",
+ "faults": [
+  {
+   "at": 79,
+   "kind": "picture-words",
+   "what": "The artisan shown working on the bell appears Western rather than a traditional Indian craftsman.",
+   "fix": "Replace footage with an Indian artisan casting bronze bells."
+  },
+  {
+   "at": 56,
+   "kind": "quality",
+   "what": "Minor AI morphing artifacts on hands holding the crucible.",
+   "fix": "Re-render the metal pouring scene for cleaner anatomy."
+  }
+ ],
+ "strongest": "Smooth pacing and storytelling that effectively transitions from myth to scientific explanation.",
+ "weakest": "Visual inconsistency in the artisan scene at the conclusion.",
+ "lines_heard": 11
+}
