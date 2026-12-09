@@ -74,17 +74,103 @@
  ],
  "id": "2026-12-10-arthvan-short",
  "ids": {
+  "audit": {
+   "faults": 2,
+   "score": 9,
+   "verdict": "publish"
+  },
   "budget": {
    "day": "2026-12-07",
    "drafts": 1,
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.159518,
+   "inr": 12.0,
+   "usd": 0.218598,
    "voice": 14
   },
-  "drafts": 1
+  "drafts": 1,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.2,
+    "luma": 85.7
+   },
+   "cuts_per_10s": 1.5,
+   "dark_share": 0.12,
+   "lifted": 1.269,
+   "luma": 102.5,
+   "seconds": 117,
+   "slow": [
+    [
+     1,
+     0.42
+    ],
+    [
+     3,
+     0.4
+    ],
+    [
+     4,
+     0.61
+    ],
+    [
+     5,
+     0.57
+    ],
+    [
+     6,
+     0.5
+    ],
+    [
+     8,
+     0.68
+    ],
+    [
+     9,
+     0.52
+    ],
+    [
+     10,
+     0.4
+    ],
+    [
+     11,
+     0.43
+    ],
+    [
+     12,
+     0.4
+    ]
+   ]
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Gloom Horizon"
+  },
+  "scene_clips": [
+   0,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   9,
+   10,
+   11,
+   13
+  ],
+  "sound": "track",
+  "watch": {
+   "best_change": "Replace the empty sunrise opener with a close-up face of the ancient 'Eve' woman so the bold first line has a striking visual to hold the scroll.",
+   "issues": 5,
+   "opening": 6,
+   "verdict": "fix"
+  },
+  "watch_redo": [],
+  "yt_id": "qcbVw_PLPWw"
  },
  "kind": "short",
  "publish_day": "2026-12-10",
@@ -334,8 +420,23 @@
   },
   "title": "Pehle aadmi ya aurat? *Eve* ka sach 🤯"
  },
- "status": "voiced",
- "timings": [],
+ "status": "uploaded",
+ "timings": [
+  0.0,
+  9.611,
+  16.351,
+  23.829,
+  30.411,
+  37.407,
+  45.471,
+  53.29,
+  62.135,
+  69.847,
+  78.02,
+  87.363,
+  95.25,
+  104.334
+ ],
  "topic": {
   "follows": "Founder, 3 Dec 2026 ('Think more like: how 4 dham decided, why 12 jyotirlinga, who came first, how old earth is, is there life on Mars ... all day to day interesting topics'): a big everyday question, the belief told with respect, then the reason.",
   "hooks": [
@@ -344,12 +445,13 @@
   ],
   "id": "wk-2026-12-10-arthvan-short",
   "locked": true,
+  "look": "indian-comic",
   "summary": "What the traditions say (Manu and Shatarupa, Adam and Eve) and what science says: humans evolved as a population about 300,000 years ago, so there was no single first man or woman; 'Mitochondrial Eve' and 'Y-chromosomal Adam' were not a couple. Told with respect for the beliefs. Check the dates and the Jebel Irhoud fossils.",
   "target_minutes": null,
   "title": "Dharti par pehle aadmi aaya ya aurat?",
   "voice": "voice_1kn3blc2u13l",
   "weekly": true
  },
- "updated": "2026-12-08T07:35:32+00:00",
+ "updated": "2026-12-09T13:56:48+00:00",
  "writer": "claude"
 }

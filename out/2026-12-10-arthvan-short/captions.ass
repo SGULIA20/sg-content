@@ -1,0 +1,84 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,422,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.53,Default,,0,0,0,,'Eve' sach mein thi,
+Dialogue: 0,0:00:01.53,0:00:04.28,Default,,0,0,0,,lekin woh na pehli aurat thi,
+Dialogue: 0,0:00:04.28,0:00:06.72,Default,,0,0,0,,na kabhi Adam se mili.
+Dialogue: 0,0:00:06.72,0:00:09.16,Default,,0,0,0,,Toh dharti par pehle aaya kaun?
+Dialogue: 0,0:00:09.61,0:00:11.35,Default,,0,0,0,,Quran mein likha hai ki Rab
+Dialogue: 0,0:00:11.35,0:00:12.86,Default,,0,0,0,,ne insaan ko ek hi jaan
+Dialogue: 0,0:00:12.86,0:00:13.52,Default,,0,0,0,,se banaya,
+Dialogue: 0,0:00:13.52,0:00:15.47,Default,,0,0,0,,aur usi jaan se uska jodaa
+Dialogue: 0,0:00:15.47,0:00:15.90,Default,,0,0,0,,banaya.
+Dialogue: 0,0:00:16.35,0:00:16.87,Default,,0,0,0,,Aur phir,
+Dialogue: 0,0:00:16.87,0:00:18.43,Default,,0,0,0,,Quran ke shabdon mein,
+Dialogue: 0,0:00:18.43,0:00:20.52,Default,,0,0,0,,'dono se bahut se mard aur
+Dialogue: 0,0:00:20.52,0:00:22.08,Default,,0,0,0,,auratein phaila diye',
+Dialogue: 0,0:00:22.08,0:00:23.38,Default,,0,0,0,,aur dharti bhar gayi.
+Dialogue: 0,0:00:23.83,0:00:26.53,Default,,0,0,0,,Lekin 1987 mein scientists ki ek
+Dialogue: 0,0:00:26.53,0:00:28.98,Default,,0,0,0,,team ne yahi sawaal insaanon ke
+Dialogue: 0,0:00:28.98,0:00:29.96,Default,,0,0,0,,DNA se poochha.
+Dialogue: 0,0:00:30.41,0:00:32.67,Default,,0,0,0,,Unhone pakda mitochondrial DNA,
+Dialogue: 0,0:00:32.67,0:00:34.47,Default,,0,0,0,,yaani woh DNA jo bachche ko
+Dialogue: 0,0:00:34.47,0:00:35.83,Default,,0,0,0,,sirf maa se milta hai,
+Dialogue: 0,0:00:35.83,0:00:36.96,Default,,0,0,0,,peedhi dar peedhi.
+Dialogue: 0,0:00:37.41,0:00:39.37,Default,,0,0,0,,Aur jab har dor peeche khinchi
+Dialogue: 0,0:00:39.37,0:00:39.62,Default,,0,0,0,,gayi,
+Dialogue: 0,0:00:39.62,0:00:41.34,Default,,0,0,0,,toh sab ek hi aurat par
+Dialogue: 0,0:00:41.34,0:00:42.07,Default,,0,0,0,,jaa mili,
+Dialogue: 0,0:00:42.07,0:00:43.30,Default,,0,0,0,,shayad Africa mein,
+Dialogue: 0,0:00:43.30,0:00:45.02,Default,,0,0,0,,lagbhag 2 lakh saal pehle.
+Dialogue: 0,0:00:45.47,0:00:46.62,Default,,0,0,0,,Use naam mila,
+Dialogue: 0,0:00:46.62,0:00:48.00,Default,,0,0,0,,Mitochondrial Eve.
+Dialogue: 0,0:00:48.00,0:00:48.92,Default,,0,0,0,,Lagne laga,
+Dialogue: 0,0:00:48.92,0:00:50.31,Default,,0,0,0,,pehli aurat mil gayi.
+Dialogue: 0,0:00:50.31,0:00:52.84,Default,,0,0,0,,Par yahin kahani palat jaati hai.
+Dialogue: 0,0:00:53.29,0:00:56.18,Default,,0,0,0,,Morocco ke Jebel Irhoud mein khudaai
+Dialogue: 0,0:00:56.18,0:00:56.44,Default,,0,0,0,,hui,
+Dialogue: 0,0:00:56.44,0:00:59.06,Default,,0,0,0,,aur aaj jaise insaanon ki haddiyan
+Dialogue: 0,0:00:59.06,0:00:59.59,Default,,0,0,0,,mili,
+Dialogue: 0,0:00:59.59,0:01:01.69,Default,,0,0,0,,lagbhag 3 lakh saal purani.
+Dialogue: 0,0:01:02.13,0:01:04.48,Default,,0,0,0,,Matlab Eve se pehle bhi insaan
+Dialogue: 0,0:01:04.48,0:01:04.71,Default,,0,0,0,,the.
+Dialogue: 0,0:01:04.71,0:01:06.59,Default,,0,0,0,,Uske daur mein aur aurtein bhi
+Dialogue: 0,0:01:06.59,0:01:06.82,Default,,0,0,0,,thi,
+Dialogue: 0,0:01:06.82,0:01:08.69,Default,,0,0,0,,bas unki maa wali dor beech
+Dialogue: 0,0:01:08.69,0:01:09.40,Default,,0,0,0,,mein toot gayi.
+Dialogue: 0,0:01:09.85,0:01:10.47,Default,,0,0,0,,Mard ki dor,
+Dialogue: 0,0:01:10.47,0:01:11.52,Default,,0,0,0,,Y-chromosome,
+Dialogue: 0,0:01:11.52,0:01:12.98,Default,,0,0,0,,yaani woh DNA jo sirf baap
+Dialogue: 0,0:01:12.98,0:01:14.44,Default,,0,0,0,,se bete ko milta hai.
+Dialogue: 0,0:01:14.44,0:01:15.90,Default,,0,0,0,,Woh bhi ek mard par milti
+Dialogue: 0,0:01:15.90,0:01:16.11,Default,,0,0,0,,hai,
+Dialogue: 0,0:01:16.11,0:01:17.57,Default,,0,0,0,,Y-chromosomal Adam.
+Dialogue: 0,0:01:18.02,0:01:19.39,Default,,0,0,0,,Lekin Adam kab tha,
+Dialogue: 0,0:01:19.39,0:01:21.21,Default,,0,0,0,,is par scientists ulajhe hain.
+Dialogue: 0,0:01:21.21,0:01:23.49,Default,,0,0,0,,Ek hisaab use Eve se kahin
+Dialogue: 0,0:01:23.49,0:01:25.09,Default,,0,0,0,,purana batata hai,
+Dialogue: 0,0:01:25.09,0:01:26.91,Default,,0,0,0,,doosra lagbhag usi daur ka.
+Dialogue: 0,0:01:27.36,0:01:29.17,Default,,0,0,0,,Aur biologists saaf kehte hain,
+Dialogue: 0,0:01:29.17,0:01:31.42,Default,,0,0,0,,Adam aur Eve kabhi jodaa the
+Dialogue: 0,0:01:31.42,0:01:32.09,Default,,0,0,0,,hi nahi,
+Dialogue: 0,0:01:32.09,0:01:33.67,Default,,0,0,0,,shayad ek waqt ya ek jagah
+Dialogue: 0,0:01:33.67,0:01:34.80,Default,,0,0,0,,bhi nahi rahe.
+Dialogue: 0,0:01:35.25,0:01:36.52,Default,,0,0,0,,Toh pehle aaya kaun?
+Dialogue: 0,0:01:36.52,0:01:37.28,Default,,0,0,0,,Jawab hai,
+Dialogue: 0,0:01:37.28,0:01:38.30,Default,,0,0,0,,dono nahi.
+Dialogue: 0,0:01:38.30,0:01:41.09,Default,,0,0,0,,Mard aur aurat wala bantwara insaan
+Dialogue: 0,0:01:41.09,0:01:43.63,Default,,0,0,0,,se karodon saal pehle ban chuka
+Dialogue: 0,0:01:43.63,0:01:43.88,Default,,0,0,0,,tha.
+Dialogue: 0,0:01:44.33,0:01:46.83,Default,,0,0,0,,Insaan ko dono saath mile.
+Dialogue: 0,0:01:46.83,0:01:47.77,Default,,0,0,0,,Aur Eve?
+Dialogue: 0,0:01:47.77,0:01:49.95,Default,,0,0,0,,Woh pehli aurat nahi,
+Dialogue: 0,0:01:49.95,0:01:52.14,Default,,0,0,0,,bas woh maa thi jiski dor
+Dialogue: 0,0:01:52.14,0:01:54.01,Default,,0,0,0,,aaj tak nahi tooti.
