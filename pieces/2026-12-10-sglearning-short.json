@@ -449,17 +449,47 @@
    "drafts": 2
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.396312,
-   "voice": 13
+   "inr": 9.0,
+   "usd": 0.459328,
+   "voice": 26
   },
-  "drafts": 2
+  "drafts": 2,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Almost Bliss"
+  },
+  "scene_clips": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "sound": "track",
+  "watch": {
+   "best_change": "Open on a striking contrast image, such as an oil rig flaring right behind a poor village, with on-screen text like '37.5 billion barrel tel… phir bhi aadhe log gareeb?' in the very first second.",
+   "issues": 4,
+   "opening": 6,
+   "verdict": "fix"
+  },
+  "watch_redo": [
+   11
+  ]
  },
  "kind": "short",
  "publish_day": "2026-12-10",
  "reasons": [
   "try 1: disclaimer: this is not a money video, so take the investment disclaimer out of the spoken lines; disclaimer: this is not a money video, so take the investment disclaimer out of the Instagram caption",
-  "waiting for the founder's moving clips until 09 Dec 18:30 UTC; then the scenes without a clip are painted once"
+  "waiting for the founder's moving clips until 09 Dec 18:30 UTC; then the scenes without a clip are painted once",
+  "review: redrawing 1 picture(s) before upload"
  ],
  "script": {
   "captions": {
@@ -638,7 +668,7 @@
     "label": "official",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic street scene of a busy open-air market at dusk with half the stalls shuttered, a shopkeeper pulling down a rusty metal shutter, few customers, long shadows, no text",
+     "prompt": "Photorealistic street scene of a busy open-air market at dusk with half the stalls shuttered, a shopkeeper pulling down a rusty metal shutter, few customers, long shadows, no text. Correction after review: Replace it with a Nigerian market or street (for example Lagos) with shutters coming down or empty stalls.",
      "type": "art"
     },
     "vo": "Saalon se desh ki kamai har saal lagbhag 7 percent badh rahi thi. Phir woh sikud gayi, yaani 25 saal mein pehli mandi."
@@ -673,7 +703,21 @@
   "title": "Nigeria mein tel ka khazana, phir *garibi* kyun? 🌍"
  },
  "status": "voiced",
- "timings": [],
+ "timings": [
+  0.0,
+  7.521,
+  15.33,
+  23.065,
+  32.006,
+  39.364,
+  47.781,
+  57.712,
+  65.263,
+  73.496,
+  79.483,
+  87.86,
+  96.126
+ ],
  "topic": {
   "from_long": "2026-12-09-sglearning-long",
   "hook": "Nigeria ki zameen ke neeche lagbhag 37.5 billion barrel kachcha tel dabaa hai.",
@@ -1172,6 +1216,6 @@
   "title": "Nigeria ki zameen itni *keemti* kyun hai? 🌍",
   "voice": "voice_1kn3blc2u13l"
  },
- "updated": "2026-12-08T13:57:55+00:00",
+ "updated": "2026-12-09T14:02:19+00:00",
  "writer": "claude"
 }

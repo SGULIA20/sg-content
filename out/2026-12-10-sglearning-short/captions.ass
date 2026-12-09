@@ -1,0 +1,80 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,422,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.47,Default,,0,0,0,,Socho,
+Dialogue: 0,0:00:00.47,0:00:02.36,Default,,0,0,0,,aapke khet ke neeche tel ka
+Dialogue: 0,0:00:02.36,0:00:03.54,Default,,0,0,0,,khazana nikle.
+Dialogue: 0,0:00:03.54,0:00:05.19,Default,,0,0,0,,Aap ameer ho jaoge na?
+Dialogue: 0,0:00:05.19,0:00:07.07,Default,,0,0,0,,Nigeria ke saath yahi hua.
+Dialogue: 0,0:00:07.52,0:00:09.89,Default,,0,0,0,,Uski zameen ke neeche lagbhag 37.5
+Dialogue: 0,0:00:09.89,0:00:12.27,Default,,0,0,0,,billion barrel kachcha tel dabaa hai,
+Dialogue: 0,0:00:12.27,0:00:14.64,Default,,0,0,0,,aur Africa ki sabse zyada gas
+Dialogue: 0,0:00:14.64,0:00:14.88,Default,,0,0,0,,bhi.
+Dialogue: 0,0:00:15.33,0:00:17.61,Default,,0,0,0,,Lekin wahan aadhe se zyada log
+Dialogue: 0,0:00:17.61,0:00:18.97,Default,,0,0,0,,ghor garibi mein hain,
+Dialogue: 0,0:00:18.97,0:00:21.02,Default,,0,0,0,,yaani roz ka guzaara mushkil.
+Dialogue: 0,0:00:21.02,0:00:21.70,Default,,0,0,0,,Itna tel,
+Dialogue: 0,0:00:21.70,0:00:22.61,Default,,0,0,0,,phir yeh haal kyun?
+Dialogue: 0,0:00:23.07,0:00:25.66,Default,,0,0,0,,Jawab 1960 ke dashak mein hai,
+Dialogue: 0,0:00:25.66,0:00:27.78,Default,,0,0,0,,jab Nigeria ki kamai tel se
+Dialogue: 0,0:00:27.78,0:00:28.25,Default,,0,0,0,,nahi,
+Dialogue: 0,0:00:28.25,0:00:28.73,Default,,0,0,0,,cocoa,
+Dialogue: 0,0:00:28.73,0:00:30.61,Default,,0,0,0,,palm oil aur rubber ke kheton
+Dialogue: 0,0:00:30.61,0:00:31.56,Default,,0,0,0,,se aati thi.
+Dialogue: 0,0:00:32.01,0:00:34.16,Default,,0,0,0,,Videsh se aane wali kamai ka
+Dialogue: 0,0:00:34.16,0:00:36.76,Default,,0,0,0,,lagbhag 75 percent inhi fasalon se
+Dialogue: 0,0:00:36.76,0:00:37.40,Default,,0,0,0,,aata tha,
+Dialogue: 0,0:00:37.40,0:00:38.91,Default,,0,0,0,,aur kisaan desh ki reedh the.
+Dialogue: 0,0:00:39.36,0:00:40.39,Default,,0,0,0,,Phir tel nikla,
+Dialogue: 0,0:00:40.39,0:00:42.70,Default,,0,0,0,,aur dollar itni tezi se aaye
+Dialogue: 0,0:00:42.70,0:00:44.76,Default,,0,0,0,,ki sabki nazar tel par tik
+Dialogue: 0,0:00:44.76,0:00:45.02,Default,,0,0,0,,gayi.
+Dialogue: 0,0:00:45.02,0:00:47.33,Default,,0,0,0,,Khet aur kaarkhane peeche chhoot gaye.
+Dialogue: 0,0:00:47.78,0:00:49.58,Default,,0,0,0,,Ise ek stool se samjho,
+Dialogue: 0,0:00:49.58,0:00:51.11,Default,,0,0,0,,jiske pair hain kheti,
+Dialogue: 0,0:00:51.11,0:00:51.88,Default,,0,0,0,,kaarkhane,
+Dialogue: 0,0:00:51.88,0:00:53.16,Default,,0,0,0,,dukaanein aur tel.
+Dialogue: 0,0:00:53.16,0:00:55.21,Default,,0,0,0,,Baaki pair patle hote gaye,
+Dialogue: 0,0:00:55.21,0:00:57.26,Default,,0,0,0,,saara wazan tel par aa gaya.
+Dialogue: 0,0:00:57.71,0:00:59.80,Default,,0,0,0,,Aaj Nigeria duniya ko jo bechta
+Dialogue: 0,0:00:59.80,0:01:00.01,Default,,0,0,0,,hai,
+Dialogue: 0,0:01:00.01,0:01:02.10,Default,,0,0,0,,uska 80 percent se zyada sirf
+Dialogue: 0,0:01:02.10,0:01:02.52,Default,,0,0,0,,tel hai.
+Dialogue: 0,0:01:02.52,0:01:04.60,Default,,0,0,0,,Yaani videshi kamai ek hi pair
+Dialogue: 0,0:01:04.60,0:01:04.81,Default,,0,0,0,,par.
+Dialogue: 0,0:01:05.26,0:01:07.21,Default,,0,0,0,,Lekin desh ki naukriyon mein tel
+Dialogue: 0,0:01:07.21,0:01:09.15,Default,,0,0,0,,ka hissa 1 percent se bhi
+Dialogue: 0,0:01:09.15,0:01:09.64,Default,,0,0,0,,kam hai.
+Dialogue: 0,0:01:09.64,0:01:10.61,Default,,0,0,0,,Paisa bahut,
+Dialogue: 0,0:01:10.61,0:01:12.80,Default,,0,0,0,,par kaam karne wale haath bahut
+Dialogue: 0,0:01:12.80,0:01:13.05,Default,,0,0,0,,kam.
+Dialogue: 0,0:01:13.50,0:01:15.01,Default,,0,0,0,,Toh tel ka paisa kampaniyon aur
+Dialogue: 0,0:01:15.01,0:01:16.85,Default,,0,0,0,,sarkari khazane tak pahunchta hai,
+Dialogue: 0,0:01:16.85,0:01:18.53,Default,,0,0,0,,lekin machhuare ya mazdoor ki jeb
+Dialogue: 0,0:01:18.53,0:01:19.03,Default,,0,0,0,,tak nahi.
+Dialogue: 0,0:01:19.48,0:01:21.07,Default,,0,0,0,,Ab ek pair wala stool?
+Dialogue: 0,0:01:21.07,0:01:22.12,Default,,0,0,0,,Woh pair hila,
+Dialogue: 0,0:01:22.12,0:01:23.18,Default,,0,0,0,,toh sab gira.
+Dialogue: 0,0:01:23.18,0:01:25.83,Default,,0,0,0,,2014 ke baad duniya mein tel
+Dialogue: 0,0:01:25.83,0:01:27.41,Default,,0,0,0,,tezi se sasta hua.
+Dialogue: 0,0:01:27.86,0:01:29.75,Default,,0,0,0,,Saalon se desh ki kamai har
+Dialogue: 0,0:01:29.75,0:01:31.89,Default,,0,0,0,,saal lagbhag 7 percent badh rahi
+Dialogue: 0,0:01:31.89,0:01:32.12,Default,,0,0,0,,thi.
+Dialogue: 0,0:01:32.12,0:01:33.31,Default,,0,0,0,,Phir woh sikud gayi,
+Dialogue: 0,0:01:33.31,0:01:35.68,Default,,0,0,0,,yaani 25 saal mein pehli mandi.
+Dialogue: 0,0:01:36.13,0:01:37.98,Default,,0,0,0,,Nigeria ko tel ne garib nahi
+Dialogue: 0,0:01:37.98,0:01:38.35,Default,,0,0,0,,rakha,
+Dialogue: 0,0:01:38.35,0:01:40.02,Default,,0,0,0,,ek hi kamai par tike rehne
+Dialogue: 0,0:01:40.02,0:01:40.58,Default,,0,0,0,,ne rakha.
+Dialogue: 0,0:01:40.58,0:01:42.44,Default,,0,0,0,,Aapke ghar ki kamai kitne pairon
+Dialogue: 0,0:01:42.44,0:01:43.18,Default,,0,0,0,,par khadi hai?
