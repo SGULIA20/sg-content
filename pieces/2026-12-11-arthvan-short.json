@@ -270,16 +270,91 @@
  ],
  "id": "2026-12-11-arthvan-short",
  "ids": {
+  "audit": {
+   "faults": 3,
+   "score": 8,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-12-08",
    "drafts": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.155136,
+   "inr": 6.0,
+   "usd": 0.221248,
    "voice": 13
   },
-  "drafts": 1
+  "drafts": 1,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.04,
+    "luma": 87.8
+   },
+   "cuts_per_10s": 2.2,
+   "dark_share": 0.04,
+   "lifted": 1.241,
+   "luma": 103.9,
+   "seconds": 85,
+   "slow": [
+    [
+     3,
+     0.56
+    ],
+    [
+     7,
+     0.4
+    ],
+    [
+     8,
+     0.4
+    ],
+    [
+     9,
+     0.4
+    ],
+    [
+     10,
+     0.4
+    ],
+    [
+     11,
+     0.4
+    ],
+    [
+     12,
+     0.4
+    ]
+   ]
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Colossus"
+  },
+  "scene_clips": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "sound": "track",
+  "watch": {
+   "best_change": "Open on a split frame of a relaxed hunter next to an exhausted rice farmer, with the caption 'Kheti = 10 ghante zyada kaam?' and the spoken line 'Kheti ne aaraam nahi diya, fursat chheen li', so the twist lands in the first second.",
+   "issues": 6,
+   "opening": 5,
+   "verdict": "fix"
+  },
+  "watch_redo": [],
+  "yt_id": "bhz8Q1lU-68"
  },
  "kind": "short",
  "publish_day": "2026-12-11",
@@ -517,8 +592,22 @@
   },
   "title": "Kheti ne insaan ki *fursat* chheen li? 🤯"
  },
- "status": "voiced",
- "timings": [],
+ "status": "uploaded",
+ "timings": [
+  0.0,
+  6.79,
+  12.02,
+  19.211,
+  25.258,
+  30.433,
+  35.655,
+  40.875,
+  47.32,
+  53.669,
+  60.474,
+  67.936,
+  75.599
+ ],
  "topic": {
   "from_long": "2026-12-10-arthvan-long",
   "hook": "Saal 1964, Botswana ka Kalahari registan. Richard Lee naam ka ek anthropologist Kung San shikariyon ke peeche-peeche chal raha hai.",
@@ -829,10 +918,11 @@
     "vo": "Hum kheti ko sabhyata ki shuruaat kehte hain, anaaj, ghar, gaon. Lekin Agta ki yeh kahani batati hai ki is tarakki ki keemat fursat ke ghanton mein chukani padi."
    }
   ],
+  "look": "indian-comic",
   "target_minutes": null,
   "title": "Aadimanav poora din kya karte the? Aaj hum kya karte hain, aur kal kya karenge?",
   "voice": "voice_g8azc8xcwhlu"
  },
- "updated": "2026-12-09T07:26:29+00:00",
+ "updated": "2026-12-09T22:35:19+00:00",
  "writer": "claude"
 }

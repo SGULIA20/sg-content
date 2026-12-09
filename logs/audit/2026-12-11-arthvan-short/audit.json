@@ -1,0 +1,27 @@
+{
+ "score": 8,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 65,
+   "kind": "picture-words",
+   "what": "The clip of the woman carrying rice bundle and baby is an exact repeat of the shot used at 0:54.",
+   "fix": "Replace with unique footage showing childcare or hunting camp tasks."
+  },
+  {
+   "at": 42,
+   "kind": "captions",
+   "what": "Inconsistent spelling of 'Agta'—caption shows 'Agata' at 0:42 and 'Agatta' at 1:09, differing from 'Agta' at 0:01 and 0:28.",
+   "fix": "Standardize the caption spelling to 'Agta' across all timestamps."
+  },
+  {
+   "at": 19,
+   "kind": "quality",
+   "what": "Unnatural, stiff AI animation and rubbery movement on the laborers swinging tools in the field.",
+   "fix": "Regenerate or replace with more natural archival/cinematic footage of manual farming labor."
+  }
+ ],
+ "strongest": "The contrast between the philosophical Hesiod quote and modern anthropological research creates a compelling narrative arc with excellent pacing.",
+ "weakest": "Reusing the identical walking shot of the woman carrying rice at 1:05 breaks visual momentum.",
+ "lines_heard": 13
+}

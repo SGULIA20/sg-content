@@ -1,0 +1,76 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,422,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.37,Default,,0,0,0,,Ek hi jangal ke Agta log.
+Dialogue: 0,0:00:01.37,0:00:03.08,Default,,0,0,0,,Jinhone dhaan ugaana shuru kiya,
+Dialogue: 0,0:00:03.08,0:00:04.28,Default,,0,0,0,,unka aaraam hi chhin gaya.
+Dialogue: 0,0:00:04.28,0:00:06.00,Default,,0,0,0,,Par kheti toh aaraam laane wali
+Dialogue: 0,0:00:06.00,0:00:06.34,Default,,0,0,0,,thi na?
+Dialogue: 0,0:00:06.79,0:00:08.38,Default,,0,0,0,,Aap bhi yahi padhte aaye hain:
+Dialogue: 0,0:00:08.38,0:00:08.98,Default,,0,0,0,,kheti aayi,
+Dialogue: 0,0:00:08.98,0:00:09.58,Default,,0,0,0,,anaaj aaya,
+Dialogue: 0,0:00:09.58,0:00:10.18,Default,,0,0,0,,gaon bane,
+Dialogue: 0,0:00:10.18,0:00:11.57,Default,,0,0,0,,aur insaan ko chain mila.
+Dialogue: 0,0:00:12.02,0:00:14.09,Default,,0,0,0,,Lekin ek purani Greek kahani ulta
+Dialogue: 0,0:00:14.09,0:00:14.61,Default,,0,0,0,,kehti hai.
+Dialogue: 0,0:00:14.61,0:00:15.82,Default,,0,0,0,,Kavi Hesiod ne likha,
+Dialogue: 0,0:00:15.82,0:00:17.03,Default,,0,0,0,,pehle sunehra yug tha,
+Dialogue: 0,0:00:17.03,0:00:18.59,Default,,0,0,0,,log aaraam aur shanti se rehte
+Dialogue: 0,0:00:18.59,0:00:18.76,Default,,0,0,0,,the.
+Dialogue: 0,0:00:19.21,0:00:20.26,Default,,0,0,0,,Phir aaya lohe ka yug,
+Dialogue: 0,0:00:20.26,0:00:21.14,Default,,0,0,0,,jahan likha hai,
+Dialogue: 0,0:00:21.14,0:00:22.53,Default,,0,0,0,,'insaan din mein mehnat aur dukh
+Dialogue: 0,0:00:22.53,0:00:24.28,Default,,0,0,0,,se kabhi aaraam nahi paata.' Toh
+Dialogue: 0,0:00:24.28,0:00:24.81,Default,,0,0,0,,sach kya hai?
+Dialogue: 0,0:00:25.26,0:00:27.48,Default,,0,0,0,,Jawab dhoondhne Cambridge University ke researchers
+Dialogue: 0,0:00:27.48,0:00:28.73,Default,,0,0,0,,Agta logon ke beech pahunche,
+Dialogue: 0,0:00:28.73,0:00:29.98,Default,,0,0,0,,jahan ek anokha mauka tha.
+Dialogue: 0,0:00:30.43,0:00:31.92,Default,,0,0,0,,Ek hi samudaay ke kuch parivaar
+Dialogue: 0,0:00:31.92,0:00:33.41,Default,,0,0,0,,jangal se shikaar karke jeete the,
+Dialogue: 0,0:00:33.41,0:00:34.76,Default,,0,0,0,,aur baaki dhaan ki kheti karne
+Dialogue: 0,0:00:34.76,0:00:35.20,Default,,0,0,0,,lage the.
+Dialogue: 0,0:00:35.66,0:00:37.31,Default,,0,0,0,,Researchers ne dekha kaun kab kya
+Dialogue: 0,0:00:37.31,0:00:37.86,Default,,0,0,0,,karta hai,
+Dialogue: 0,0:00:37.86,0:00:39.32,Default,,0,0,0,,aur har insaan ke hafte ke
+Dialogue: 0,0:00:39.32,0:00:40.42,Default,,0,0,0,,kaam ke ghante jode.
+Dialogue: 0,0:00:40.88,0:00:41.85,Default,,0,0,0,,Pehla nateeja aaya.
+Dialogue: 0,0:00:41.85,0:00:43.63,Default,,0,0,0,,Shikaar par jeene wale Agta hafte
+Dialogue: 0,0:00:43.63,0:00:45.25,Default,,0,0,0,,mein lagbhag 20 ghante kaam karte
+Dialogue: 0,0:00:45.25,0:00:45.41,Default,,0,0,0,,the,
+Dialogue: 0,0:00:45.41,0:00:46.87,Default,,0,0,0,,aur baaki waqt unka apna tha.
+Dialogue: 0,0:00:47.32,0:00:49.16,Default,,0,0,0,,Lekin dhaan ugaane walon ka kaam
+Dialogue: 0,0:00:49.16,0:00:51.01,Default,,0,0,0,,badhkar lagbhag 30 ghante ho gaya.
+Dialogue: 0,0:00:51.01,0:00:51.93,Default,,0,0,0,,Anaaj zaroor aaya,
+Dialogue: 0,0:00:51.93,0:00:53.22,Default,,0,0,0,,par mehnat bhi saath chadh gayi.
+Dialogue: 0,0:00:53.67,0:00:55.43,Default,,0,0,0,,Aur sabse bada jhatka aurton ke
+Dialogue: 0,0:00:55.43,0:00:56.14,Default,,0,0,0,,hisaab mein tha.
+Dialogue: 0,0:00:56.14,0:00:57.91,Default,,0,0,0,,Kheti wali bastiyon ki aurton ki
+Dialogue: 0,0:00:57.91,0:00:58.26,Default,,0,0,0,,fursat,
+Dialogue: 0,0:00:58.26,0:01:00.02,Default,,0,0,0,,shikari aurton se aadhi reh gayi.
+Dialogue: 0,0:01:00.47,0:01:01.17,Default,,0,0,0,,Par ek pench hai.
+Dialogue: 0,0:01:01.17,0:01:02.40,Default,,0,0,0,,Kuch researchers kehte hain,
+Dialogue: 0,0:01:02.40,0:01:03.98,Default,,0,0,0,,shikariyon ka khana pakana,
+Dialogue: 0,0:01:03.98,0:01:04.86,Default,,0,0,0,,auzaar banana,
+Dialogue: 0,0:01:04.86,0:01:06.08,Default,,0,0,0,,bachche paalna bhi gino,
+Dialogue: 0,0:01:06.08,0:01:07.49,Default,,0,0,0,,toh hisaab badal jaata hai.
+Dialogue: 0,0:01:07.94,0:01:08.74,Default,,0,0,0,,Toh jawab yeh:
+Dialogue: 0,0:01:08.74,0:01:10.34,Default,,0,0,0,,kam se kam Agta logon mein,
+Dialogue: 0,0:01:10.34,0:01:11.94,Default,,0,0,0,,kheti ne aaraam nahi diya,
+Dialogue: 0,0:01:11.94,0:01:12.74,Default,,0,0,0,,fursat le li.
+Dialogue: 0,0:01:12.74,0:01:14.55,Default,,0,0,0,,Kya pehle kisaanon ke saath bhi
+Dialogue: 0,0:01:14.55,0:01:15.15,Default,,0,0,0,,yahi hua?
+Dialogue: 0,0:01:15.60,0:01:17.11,Default,,0,0,0,,Shayad Hesiod ka sunehra yug koi
+Dialogue: 0,0:01:17.11,0:01:17.94,Default,,0,0,0,,jagah nahi tha,
+Dialogue: 0,0:01:17.94,0:01:19.28,Default,,0,0,0,,balki woh khaali ghante the,
+Dialogue: 0,0:01:19.28,0:01:20.79,Default,,0,0,0,,jo insaan ne anaaj ke badle
+Dialogue: 0,0:01:20.79,0:01:21.13,Default,,0,0,0,,de diye.
