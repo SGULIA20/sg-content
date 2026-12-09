@@ -1,0 +1,838 @@
+{
+ "channel": "arthvan",
+ "facts": [
+  {
+   "label": "archaeology",
+   "number": 20.0,
+   "quote": "On average, the team estimate that Agta engaged primarily in farming work around 30 hours per week while foragers only do so for 20 hours.",
+   "source_date": "2019-05-20",
+   "source_name": "Nature Human Behaviour",
+   "source_url": "https://doi.org/10.1038/s41562-019-0614-6",
+   "text": "A field study published in Nature Human Behaviour found that Agta hunter-gatherers spent an average of 20 hours per week in subsistence work, whereas members of the community who shifted to agriculture worked approximately 30 hours per week.",
+   "unit": null
+  },
+  {
+   "label": "archaeology",
+   "number": 6.4,
+   "quote": "Yetish et al. (2015) examined three preindustrial societies (Hadza, San, Tsimane) and reported average sleep durations of 5.7-7.1 h with seasonal variations of around 1 h between summer and winter.",
+   "source_date": "2015-10-17",
+   "source_name": "Current Biology",
+   "source_url": "https://doi.org/10.1016/j.cub.2015.09.046",
+   "text": "A 2015 study of traditional pre-industrial communities found that adults sleep an average of only 5.7 to 7.1 hours per night, refuting the belief that humans routinely slept eight to nine hours before modern electrification.",
+   "unit": null
+  },
+  {
+   "label": "archaeology",
+   "number": null,
+   "quote": "average daily energy expenditure of traditional Hadza foragers was no different than that of Westerners after controlling for body size.",
+   "source_date": "2012-07-25",
+   "source_name": "PLOS ONE",
+   "source_url": "https://doi.org/10.1371/journal.pone.0040503",
+   "text": "Metabolic measurements of Hadza hunter-gatherers revealed that despite their high daily physical activity, their total daily energy expenditure was not significantly different from that of sedentary Western adults when controlling for body size.",
+   "unit": null
+  },
+  {
+   "label": "documented",
+   "number": 3000.0,
+   "quote": "In the mid-19th century, workers in many industrialized nations worked over 60 hours per week, amounting to more than 3,000 hours per year.",
+   "source_date": "2020-12-01",
+   "source_url": "https://ourworldindata.org/working-hours",
+   "text": "Historical labor data compiled by Our World in Data shows that during the peak of the Industrial Revolution in the 19th century, factory workers in Western nations worked over 3,000 hours per year.",
+   "unit": null
+  },
+  {
+   "label": "documented",
+   "number": 421.0,
+   "quote": "In the population of age 15-59 years, 74.5% male and 24.9% female participated in paid activities spending on an average 421 minutes and 305 minutes respectively in such activities in a day.",
+   "source_date": "2025-03-28",
+   "source_url": "https://mospi.gov.in",
+   "text": "India's Ministry of Statistics and Programme Implementation reported that working-age men who participated in paid employment spent an average of 421 minutes per day on paid activities.",
+   "unit": null
+  },
+  {
+   "label": "documented",
+   "number": 16.9,
+   "quote": "Unpaid domestic services for household members: male 1.7, female 16.9.",
+   "source_date": "2020-09-29",
+   "source_url": "https://mospi.gov.in",
+   "text": "The all-India Time Use Survey published by the Ministry of Statistics and Programme Implementation showed that women spend approximately 16.9 percent of their daily time on unpaid domestic household services compared to 1.7 percent for men.",
+   "unit": null
+  },
+  {
+   "label": "documented",
+   "number": 1930.0,
+   "quote": "Three-hour shifts or a fifteen-hour week may put off the problem for a great while. For three hours a day is quite enough to satisfy the old Adam in most of us!",
+   "source_date": "1930",
+   "source_url": "https://ourworldindata.org/working-hours",
+   "text": "In 1930, economist John Maynard Keynes predicted that continuing technological improvements would solve basic scarcity and reduce the typical human workweek to 15 hours within a century.",
+   "unit": "CE"
+  },
+  {
+   "label": "scripture",
+   "number": 8.0,
+   "quote": "He shall divide both the day and the night into eight nalikas... having been awakened by the sound of trumpets during the sixth part, he shall recall to his mind the injunctions of sciences as well as the day's duties.",
+   "source_date": "1915",
+   "source_name": "Kautilya Arthashastra, Book 1, Chapter 19",
+   "source_url": "https://www.wisdomlib.org/hinduism/book/kautilya-arthashastra/d/doc365448.html",
+   "text": "Kautilya's Arthashastra instructs that the day and night must each be divided into eight equal segments of one and a half hours to maintain a strict daily schedule of governance, study, and defense.",
+   "unit": "count"
+  },
+  {
+   "label": "scripture",
+   "number": 48.0,
+   "quote": "Brahme muhurte uttisthet svastho rakshartham ayushah (A healthy person should get up from bed during Brahma Muhurta to protect his life).",
+   "source_date": "1991",
+   "source_name": "Ashtanga Hridaya, Sutrasthana, Chapter 2",
+   "source_url": "https://www.wisdomlib.org/hinduism/book/ashtanga-hridaya-sutrasthana/d/doc628174.html",
+   "text": "The classical Ayurvedic treatise Ashtanga Hridaya establishes that an individual's daily regimen should begin by waking during Brahma Muhurta to maintain physical balance and preserve longevity.",
+   "unit": "count"
+  },
+  {
+   "label": "scripture",
+   "number": 112.0,
+   "quote": "They dwelt in ease and peace upon their lands with many good things... For now truly is a race of iron, and men never rest from labour and sorrow by day, and from perishing by night.",
+   "source_date": "1914",
+   "source_name": "Hesiod, Works and Days",
+   "source_url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0132:card=109",
+   "text": "Hesiod's Works and Days contrasts an ancestral Golden Age in which humans lived like gods without work against the current Iron Age where mortals endure unending toil by day.",
+   "unit": "count"
+  },
+  {
+   "label": "documented",
+   "number": 3.0,
+   "quote": "A hunter-gatherer works, even at maximum, less than three to five hours per diem in food production... all the people's wants are easily satisfied.",
+   "source_date": "1972",
+   "source_name": "Marshall Sahlins, Stone Age Economics",
+   "source_url": "https://en.wikipedia.org/wiki/Original_affluent_society",
+   "text": "Anthropologist Marshall Sahlins formulated the original affluent society thesis in 1972, proposing that hunter-gatherers met all their material needs by working only three to five hours per day.",
+   "unit": "count"
+  },
+  {
+   "label": "archaeology",
+   "number": 30.0,
+   "quote": "Engagement in agricultural work is associated with decreased leisure time among Agta hunter-gatherers, with individuals involved in farming working an average of 30 hours per week compared to 20 hours for pure foragers.",
+   "source_date": "2019-05-20",
+   "source_name": "Nature Human Behaviour, University of Cambridge",
+   "source_url": "https://www.nature.com/articles/s41562-019-0614-6",
+   "text": "A 2019 Cambridge University anthropological study published in Nature Human Behaviour found that Agta foragers adopting agriculture worked thirty hours per week, compared to only twenty hours per week for traditional hunter-gatherers.",
+   "unit": "count"
+  },
+  {
+   "label": "archaeology",
+   "number": 2012.0,
+   "quote": "Average daily energy expenditure of traditional Hadza foragers was no different than that of Westerners after controlling for body size.",
+   "source_date": "2012-07-25",
+   "source_name": "PLoS ONE, Duke University",
+   "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0040503",
+   "text": "A 2012 field measurement published in PLoS ONE showed that Hadza hunter-gatherers in Tanzania engaged in hours of daily physical trekking yet expended total daily calories equivalent to sedentary Westerners.",
+   "unit": "CE"
+  },
+  {
+   "label": "disputed",
+   "number": 40.0,
+   "quote": "Critics argue that Lee and Sahlins excluded domestic labor, food processing, tool manufacture, and child rearing, which pushed actual work time well over 40 hours per week.",
+   "source_date": "1989",
+   "source_name": "American Anthropological Association",
+   "source_url": "https://en.wikipedia.org/wiki/Original_affluent_society",
+   "text": "Anthropologists remain divided over the original affluent society thesis, with proponents asserting foragers worked under twenty hours weekly while critics argue that including child care, cooking, and tool manufacturing increases total labor past forty hours per week.",
+   "unit": "count"
+  },
+  {
+   "label": "archaeology",
+   "number": 3000.0,
+   "quote": "In 1870, workers in most of these countries worked more than 3,000 hours annually... today those extreme working hours have been roughly cut in half, falling to less than 1,500 hours in Germany.",
+   "source_date": "2020-12-16",
+   "source_name": "Our World in Data / Economic History Review",
+   "source_url": "https://ourworldindata.org/working-hours",
+   "text": "Historical records analyzed by Our World in Data show that 19th-century industrial laborers worked more than 3,000 hours per year before working time fell by roughly fifty percent in modern industrialized economies.",
+   "unit": "count"
+  },
+  {
+   "label": "documented",
+   "number": 15.0,
+   "quote": "For three hours a day is quite enough to satisfy the old Adam in most of us... fifteen-hour weeks may put off the problem for a great while.",
+   "source_date": "1930",
+   "source_name": "John Maynard Keynes, Economic Possibilities for our Grandchildren",
+   "source_url": "https://en.wikipedia.org/wiki/Economic_abundance",
+   "text": "Economist John Maynard Keynes projected in 1930 that compounding capital and technological innovation would solve humanity's subsistence problem and reduce future work to a fifteen-hour work week by 2030.",
+   "unit": "count"
+  },
+  {
+   "label": "archaeology",
+   "number": 17.1,
+   "quote": "Anthropologist Richard Lee's landmark 1960s study of the !Kung Bushmen found they spent just 15–20 hours per week on food procurement, with the rest devoted to leisure, socializing, and rest.",
+   "source_date": "2019-05-20",
+   "source_name": "University of Cambridge / Nature Human Behaviour",
+   "source_url": "https://doi.org/10.1038/s41562-019-0614-6",
+   "text": "In a 1968 anthropological field study of the !Kung San in Botswana, researcher Richard B. Lee measured that adult foragers spent an average of 17.1 hours per week gathering and hunting for subsistence.",
+   "unit": "count"
+  },
+  {
+   "label": "archaeology",
+   "number": 20.0,
+   "quote": "On average, the team estimate that Agta engaged primarily in farming work around 30 hours per week while foragers only do so for 20 hours.",
+   "source_date": "2019-05-20",
+   "source_name": "University of Cambridge / Nature Human Behaviour",
+   "source_url": "https://doi.org/10.1038/s41562-019-0614-6",
+   "text": "A 2019 observational study led by University of Cambridge researchers found that Agta hunter-gatherers engaged exclusively in foraging worked about 20 hours per week, whereas Agta groups engaged in agriculture worked 30 hours per week.",
+   "unit": "count"
+  },
+  {
+   "label": "archaeology",
+   "number": 6.4,
+   "quote": "Yetish et al. find that hunter-gatherers/ horticulturalists sleep 6.4 hr/day, 1 hr more in winter than in summer.",
+   "source_date": "2015-11-02",
+   "source_name": "University of California, Los Angeles / Current Biology",
+   "source_url": "https://doi.org/10.1016/j.cub.2015.09.046",
+   "text": "A 2015 study by UCLA neuroscientists tracking 94 individuals across three pre-industrial societies in Tanzania, Namibia, and Bolivia found that participants slept an average of 6.4 hours per day and rarely took naps.",
+   "unit": "count"
+  },
+  {
+   "label": "disputed",
+   "number": null,
+   "quote": "Having written on the predominance of 'segmented sleep' in preindustrial Europe, I was particularly surprised by the discovery reported by Yetish et al. that the members of all three of these equatorial societies did not regularly awaken for extended periods in the middle of the night.",
+   "source_date": "2016-03-01",
+   "source_name": "Current Biology / Sleep",
+   "source_url": "https://doi.org/10.1016/j.cub.2015.09.046",
+   "text": "Historian A. Roger Ekirch argues that pre-industrial societies slept in two distinct segmented phases separated by nighttime wakefulness, while sleep biologists studying contemporary non-electrified societies find that equatorial hunter-gatherers experience consolidated and unbroken sleep.",
+   "unit": null
+  },
+  {
+   "label": "archaeology",
+   "number": 3000.0,
+   "quote": "In 1870, workers in most of these countries worked more than 3,000 hours annually — equivalent to a grueling 60–70 hours each week for 50 weeks per year.",
+   "source_date": "2020-12-16",
+   "source_name": "Our World in Data / Penn World Table",
+   "source_url": "https://ourworldindata.org/working-hours",
+   "text": "Historical labor records compiled by economic historians indicate that in 1870, full-time workers in early-industrialized economies worked an average of over 3,000 hours annually.",
+   "unit": "count"
+  },
+  {
+   "label": "documented",
+   "number": 15.0,
+   "quote": "What he called 'the economic problem, the struggle for subsistence' would be solved, and we would not need to work more than 15 hours per week to satisfy our economic needs.",
+   "source_date": "1930-10-01",
+   "source_name": "Essays in Persuasion / CORE Econ",
+   "source_url": "https://ourworldindata.org/working-hours",
+   "text": "In a 1930 economic essay, British economist John Maynard Keynes projected that rapid technological productivity gains would reduce human working hours to a 15-hour workweek by 2030.",
+   "unit": "count"
+  },
+  {
+   "label": "disputed",
+   "number": 15.0,
+   "quote": "Keynes's prediction for the rate of technological progress in countries such as the UK and the US has been approximately right... although much less than he expected—it seems unlikely that average working hours in any country will be 15 hours per week by 2030.",
+   "source_date": "2020-12-16",
+   "source_name": "Our World in Data",
+   "source_url": "https://ourworldindata.org/working-hours",
+   "text": "While John Maynard Keynes predicted in 1930 that technology would inevitably contract the workweek to 15 hours by 2030, contemporary economists dispute this trajectory, noting that rising material expectations and systemic inequality have kept annual working hours far higher than Keynes anticipated.",
+   "unit": "count"
+  },
+  {
+   "label": "archaeology",
+   "number": 34.0,
+   "quote": "About a third of tasks (34%) are currently automated, just 1% above the 2020 figure.",
+   "source_date": "2023-04-30",
+   "source_name": "World Economic Forum",
+   "source_url": "https://www.weforum.org/reports/the-future-of-jobs-report-2023/",
+   "text": "In its Future of Jobs Report 2023 surveying 803 global enterprises, the World Economic Forum measured that 34 percent of all existing business tasks were automated by machines and algorithms.",
+   "unit": "count"
+  },
+  {
+   "label": "archaeology",
+   "number": 30.0,
+   "quote": "On average, the team estimate that Agta engaged primarily in farming work around 30 hours per week while foragers only do so for 20 hours.",
+   "source_date": "2019-05-20",
+   "source_name": "Nature Human Behaviour",
+   "source_url": "https://www.nature.com/articles/s41562-019-0614-6",
+   "text": "A time-allocation study by University of Cambridge researchers found that Agta foragers who adopted rice farming worked approximately thirty hours per week, compared to twenty hours per week for full-time foragers.",
+   "unit": "count"
+  },
+  {
+   "label": "archaeology",
+   "number": 50.0,
+   "quote": "The study found that women living in the communities most involved in farming had half as much leisure time as those in communities which only foraged.",
+   "source_date": "2019-05-20",
+   "source_name": "Nature Human Behaviour",
+   "source_url": "https://www.nature.com/articles/s41562-019-0614-6",
+   "text": "An anthropological study of Agta communities revealed that women living in settlements actively engaged in farming had half as much leisure time as women who only practiced hunting and gathering.",
+   "unit": "count"
+  },
+  {
+   "label": "archaeology",
+   "number": 7.0,
+   "quote": "The data indicate that Ache men work almost 7 hours daily in direct food acquisition, which is the major daily activity.",
+   "source_date": "1985-03-01",
+   "source_name": "Human Ecology",
+   "source_url": "https://doi.org/10.1007/BF01531087",
+   "text": "Fieldwork by anthropologists Kim Hill and colleagues revealed that Ache hunter-gatherer men in Paraguay spent an average of nearly seven hours per day engaged directly in acquiring subsistence food.",
+   "unit": "count"
+  }
+ ],
+ "id": "2026-12-11-arthvan-short",
+ "ids": {
+  "budget": {
+   "day": "2026-12-08",
+   "drafts": 1
+  },
+  "cost": {
+   "inr": 0.0,
+   "usd": 0.155136,
+   "voice": 13
+  },
+  "drafts": 1
+ },
+ "kind": "short",
+ "publish_day": "2026-12-11",
+ "reasons": [
+  "waiting for the founder's moving clips until 10 Dec 18:30 UTC; then the scenes without a clip are painted once"
+ ],
+ "script": {
+  "captions": {
+   "instagram": {
+    "caption": "Kheti ne insaan ko aaraam diya ya fursat chheen li?\nEk hi jangal ke Agta log, kuch shikari, kuch kisaan.\nGhante gine gaye, aur jawab chaunkane wala nikla.\nAapke hisaab se aaj hum zyada aaraam mein hain ya kam?\nUs dost ko bhejo jo har weekend kehta hai, fursat hi nahi milti.",
+    "hashtags": [
+     "#SabutKeSaath",
+     "#Itihaas",
+     "#Archaeology",
+     "#Mythology",
+     "#Rahasya",
+     "#SGMythWorld"
+    ]
+   },
+   "threads": {
+    "text": "Ek hi jangal ke Agta log: jinhone dhaan ugaana shuru kiya, unka aaraam hi chhin gaya. Kheti tarakki thi, ya fursat ka sauda? #SabutKeSaath #IndianHistory"
+   },
+   "youtube": {
+    "chapters": [],
+    "description": "Ek hi jangal ke Agta log: jinhone dhaan ugaana shuru kiya, unka aaraam hi chhin gaya. Cambridge ke researchers ne shikari aur kisaan parivaaron ke kaam ke ghante gine, aur nateeja ulta nikla. Kheti ko hum tarakki kehte hain, par uski keemat fursat mein chukani padi. Us dost ko bhejo jo har weekend kehta hai, fursat hi nahi milti.",
+    "tags": [
+     "Agta",
+     "kheti",
+     "shikari",
+     "hunter gatherer",
+     "fursat",
+     "Hesiod",
+     "sunehra yug",
+     "anthropology",
+     "itihaas",
+     "Sabut ke saath"
+    ],
+    "title": "Kheti ne aaraam chheena? Agta logon ka sach"
+   }
+  },
+  "cards": [
+   {
+    "big_number": "20 ghante",
+    "line": "Shikaar par jeene wale Agta, hafte ka kaam",
+    "source": "Nature Human Behaviour, 2019"
+   },
+   {
+    "big_number": "30 ghante",
+    "line": "Dhaan ki kheti wale Agta, hafte ka kaam",
+    "source": "Nature Human Behaviour, 2019"
+   },
+   {
+    "big_number": "Aadhi",
+    "line": "Kheti wali bastiyon ki aurton ki fursat",
+    "source": "Nature Human Behaviour, 2019"
+   }
+  ],
+  "carousel": false,
+  "end_question": "Us dost ko bhejo jo har weekend kehta hai, fursat hi nahi milti.",
+  "hook": "Ek hi jangal ke Agta log. Jinhone dhaan ugaana shuru kiya, unka aaraam hi chhin gaya.",
+  "scenes": [
+   {
+    "facts_used": [
+     11,
+     24
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic medium shot, a tired Agta woman bent over in a muddy rice paddy at the edge of a dense tropical forest, mid-action pulling rice seedlings, sweat on her arms, harsh midday sun, storm clouds gathering over the green hills behind, documentary photograph, natural light, no text",
+     "type": "art"
+    },
+    "vo": "Ek hi jangal ke Agta log. Jinhone dhaan ugaana shuru kiya, unka aaraam hi chhin gaya. Par kheti toh aaraam laane wali thi na?"
+   },
+   {
+    "facts_used": [],
+    "label": "legend",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide view of an ancient Indian village at golden hour, thatched huts, villagers in dhotis and sarees carrying sheaves of grain, oil lamps being lit, a calm and proud mood, warm gold light, no text",
+     "type": "art"
+    },
+    "vo": "Aap bhi yahi padhte aaye hain: kheti aayi, anaaj aaya, gaon bane, aur insaan ko chain mila."
+   },
+   {
+    "facts_used": [
+     9
+    ],
+    "label": "scripture",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic scene of ancient Greece, people in simple chitons resting under olive trees on a sunlit hillside, fruit baskets beside them, a white stone farmhouse in the distance, warm golden light, peaceful, no text",
+     "type": "art"
+    },
+    "vo": "Lekin ek purani Greek kahani ulta kehti hai. Kavi Hesiod ne likha, pehle sunehra yug tha, log aaraam aur shanti se rehte the."
+   },
+   {
+    "facts_used": [
+     9
+    ],
+    "label": "scripture",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic ancient Greek farmer in a rough wool tunic pushing a heavy iron plough through dry cracked earth under a harsh sun, an ox straining ahead, dust rising, grim mood, no text",
+     "type": "art"
+    },
+    "vo": "Phir aaya lohe ka yug, jahan likha hai, 'insaan din mein mehnat aur dukh se kabhi aaraam nahi paata.' Toh sach kya hai?"
+   },
+   {
+    "facts_used": [
+     11,
+     17
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic documentary photograph, two field researchers seen from behind with backpacks and notebooks walking along a muddy forest trail toward a small settlement of raised bamboo huts in a tropical forest, morning mist, no text",
+     "type": "art"
+    },
+    "vo": "Jawab dhoondhne Cambridge University ke researchers Agta logon ke beech pahunche, jahan ek anokha mauka tha."
+   },
+   {
+    "facts_used": [
+     17,
+     24
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic split landscape of one tropical valley, on one side a forager man with a bow stepping through thick forest, on the other side families working in flooded green rice paddies, same hills behind both, natural light, no text",
+     "type": "art"
+    },
+    "vo": "Ek hi samudaay ke kuch parivaar jangal se shikaar karke jeete the, aur baaki dhaan ki kheti karne lage the."
+   },
+   {
+    "facts_used": [
+     17
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of a researcher's hand writing in a worn field notebook on a bamboo bench, blurred in the background villagers carrying firewood and baskets, afternoon light, no readable lettering, no text",
+     "type": "art"
+    },
+    "vo": "Researchers ne dekha kaun kab kya karta hai, aur har insaan ke hafte ke kaam ke ghante jode."
+   },
+   {
+    "facts_used": [
+     0,
+     17
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic scene of a forager family resting together in the shade of giant forest trees beside a stream, a small fish catch drying on leaves, children playing in the water, relaxed late afternoon light, no text",
+     "type": "art"
+    },
+    "vo": "Pehla nateeja aaya. Shikaar par jeene wale Agta hafte mein lagbhag 20 ghante kaam karte the, aur baaki waqt unka apna tha."
+   },
+   {
+    "facts_used": [
+     11,
+     24
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide view of farmers bent low in a rice paddy under a blazing sun, muddy water to their shins, heavy bundles of seedlings on their backs, the forest edge far away, exhausting mood, no text",
+     "type": "art"
+    },
+    "vo": "Lekin dhaan ugaane walon ka kaam badhkar lagbhag 30 ghante ho gaya. Anaaj zaroor aaya, par mehnat bhi saath chadh gayi."
+   },
+   {
+    "facts_used": [
+     25
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic medium shot of a woman seen from the side carrying a heavy basket of harvested rice on her head at dusk, a baby tied to her back, other women still working in the field behind her, dim orange light, no text",
+     "type": "art"
+    },
+    "vo": "Aur sabse bada jhatka aurton ke hisaab mein tha. Kheti wali bastiyon ki aurton ki fursat, shikari aurton se aadhi reh gayi."
+   },
+   {
+    "facts_used": [
+     13
+    ],
+    "label": "disputed",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view inside a forest camp, a forager woman's hands sharpening a wooden tool beside a cooking fire while a child sleeps on a mat nearby, smoke drifting, evening light, no text",
+     "type": "art"
+    },
+    "vo": "Par ek pench hai. Kuch researchers kehte hain, shikariyon ka khana pakana, auzaar banana, bachche paalna bhi gino, toh hisaab badal jaata hai."
+   },
+   {
+    "facts_used": [
+     11,
+     25
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of an open field notebook lying on a bamboo table with two hand-drawn bar charts and a pressed rice stalk on the page, no readable lettering, soft window light, no text",
+     "type": "art"
+    },
+    "vo": "Toh jawab yeh: kam se kam Agta logon mein, kheti ne aaraam nahi diya, fursat le li. Kya pehle kisaanon ke saath bhi yahi hua?"
+   },
+   {
+    "facts_used": [
+     9
+    ],
+    "label": "scripture",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide view at sunset of an empty woven hammock swaying under forest trees, a terraced rice field glowing gold in the valley below, a lone farmer walking home far away, quiet wistful mood, no text",
+     "type": "art"
+    },
+    "vo": "Shayad Hesiod ka sunehra yug koi jagah nahi tha, balki woh khaali ghante the, jo insaan ne anaaj ke badle de diye."
+   }
+  ],
+  "thumbnail": {
+   "name": "KHETI",
+   "name_hi": "खेती",
+   "scene": "LEFT: a forager family resting in the cool shade of giant forest trees beside a stream; RIGHT: the same forest cleared into a blazing hot rice paddy with people bent double in the mud, seen from behind.",
+   "words": [
+    "30 GHANTE",
+    "TRAP"
+   ],
+   "words_hi": [
+    "30 घंटे",
+    "ट्रैप"
+   ]
+  },
+  "title": "Kheti ne insaan ki *fursat* chheen li? 🤯"
+ },
+ "status": "voiced",
+ "timings": [],
+ "topic": {
+  "from_long": "2026-12-10-arthvan-long",
+  "hook": "Saal 1964, Botswana ka Kalahari registan. Richard Lee naam ka ek anthropologist Kung San shikariyon ke peeche-peeche chal raha hai.",
+  "id": "founder-2026-12-10-arthvan-long-day#short",
+  "long_facts": [
+   {
+    "label": "archaeology",
+    "number": 20.0,
+    "quote": "On average, the team estimate that Agta engaged primarily in farming work around 30 hours per week while foragers only do so for 20 hours.",
+    "source_date": "2019-05-20",
+    "source_name": "Nature Human Behaviour",
+    "source_url": "https://doi.org/10.1038/s41562-019-0614-6",
+    "text": "A field study published in Nature Human Behaviour found that Agta hunter-gatherers spent an average of 20 hours per week in subsistence work, whereas members of the community who shifted to agriculture worked approximately 30 hours per week.",
+    "unit": null
+   },
+   {
+    "label": "archaeology",
+    "number": 6.4,
+    "quote": "Yetish et al. (2015) examined three preindustrial societies (Hadza, San, Tsimane) and reported average sleep durations of 5.7-7.1 h with seasonal variations of around 1 h between summer and winter.",
+    "source_date": "2015-10-17",
+    "source_name": "Current Biology",
+    "source_url": "https://doi.org/10.1016/j.cub.2015.09.046",
+    "text": "A 2015 study of traditional pre-industrial communities found that adults sleep an average of only 5.7 to 7.1 hours per night, refuting the belief that humans routinely slept eight to nine hours before modern electrification.",
+    "unit": null
+   },
+   {
+    "label": "archaeology",
+    "number": null,
+    "quote": "average daily energy expenditure of traditional Hadza foragers was no different than that of Westerners after controlling for body size.",
+    "source_date": "2012-07-25",
+    "source_name": "PLOS ONE",
+    "source_url": "https://doi.org/10.1371/journal.pone.0040503",
+    "text": "Metabolic measurements of Hadza hunter-gatherers revealed that despite their high daily physical activity, their total daily energy expenditure was not significantly different from that of sedentary Western adults when controlling for body size.",
+    "unit": null
+   },
+   {
+    "label": "documented",
+    "number": 3000.0,
+    "quote": "In the mid-19th century, workers in many industrialized nations worked over 60 hours per week, amounting to more than 3,000 hours per year.",
+    "source_date": "2020-12-01",
+    "source_url": "https://ourworldindata.org/working-hours",
+    "text": "Historical labor data compiled by Our World in Data shows that during the peak of the Industrial Revolution in the 19th century, factory workers in Western nations worked over 3,000 hours per year.",
+    "unit": null
+   },
+   {
+    "label": "documented",
+    "number": 421.0,
+    "quote": "In the population of age 15-59 years, 74.5% male and 24.9% female participated in paid activities spending on an average 421 minutes and 305 minutes respectively in such activities in a day.",
+    "source_date": "2025-03-28",
+    "source_url": "https://mospi.gov.in",
+    "text": "India's Ministry of Statistics and Programme Implementation reported that working-age men who participated in paid employment spent an average of 421 minutes per day on paid activities.",
+    "unit": null
+   },
+   {
+    "label": "documented",
+    "number": 16.9,
+    "quote": "Unpaid domestic services for household members: male 1.7, female 16.9.",
+    "source_date": "2020-09-29",
+    "source_url": "https://mospi.gov.in",
+    "text": "The all-India Time Use Survey published by the Ministry of Statistics and Programme Implementation showed that women spend approximately 16.9 percent of their daily time on unpaid domestic household services compared to 1.7 percent for men.",
+    "unit": null
+   },
+   {
+    "label": "documented",
+    "number": 1930.0,
+    "quote": "Three-hour shifts or a fifteen-hour week may put off the problem for a great while. For three hours a day is quite enough to satisfy the old Adam in most of us!",
+    "source_date": "1930",
+    "source_url": "https://ourworldindata.org/working-hours",
+    "text": "In 1930, economist John Maynard Keynes predicted that continuing technological improvements would solve basic scarcity and reduce the typical human workweek to 15 hours within a century.",
+    "unit": "CE"
+   },
+   {
+    "label": "scripture",
+    "number": 8.0,
+    "quote": "He shall divide both the day and the night into eight nalikas... having been awakened by the sound of trumpets during the sixth part, he shall recall to his mind the injunctions of sciences as well as the day's duties.",
+    "source_date": "1915",
+    "source_name": "Kautilya Arthashastra, Book 1, Chapter 19",
+    "source_url": "https://www.wisdomlib.org/hinduism/book/kautilya-arthashastra/d/doc365448.html",
+    "text": "Kautilya's Arthashastra instructs that the day and night must each be divided into eight equal segments of one and a half hours to maintain a strict daily schedule of governance, study, and defense.",
+    "unit": "count"
+   },
+   {
+    "label": "scripture",
+    "number": 48.0,
+    "quote": "Brahme muhurte uttisthet svastho rakshartham ayushah (A healthy person should get up from bed during Brahma Muhurta to protect his life).",
+    "source_date": "1991",
+    "source_name": "Ashtanga Hridaya, Sutrasthana, Chapter 2",
+    "source_url": "https://www.wisdomlib.org/hinduism/book/ashtanga-hridaya-sutrasthana/d/doc628174.html",
+    "text": "The classical Ayurvedic treatise Ashtanga Hridaya establishes that an individual's daily regimen should begin by waking during Brahma Muhurta to maintain physical balance and preserve longevity.",
+    "unit": "count"
+   },
+   {
+    "label": "scripture",
+    "number": 112.0,
+    "quote": "They dwelt in ease and peace upon their lands with many good things... For now truly is a race of iron, and men never rest from labour and sorrow by day, and from perishing by night.",
+    "source_date": "1914",
+    "source_name": "Hesiod, Works and Days",
+    "source_url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0132:card=109",
+    "text": "Hesiod's Works and Days contrasts an ancestral Golden Age in which humans lived like gods without work against the current Iron Age where mortals endure unending toil by day.",
+    "unit": "count"
+   },
+   {
+    "label": "documented",
+    "number": 3.0,
+    "quote": "A hunter-gatherer works, even at maximum, less than three to five hours per diem in food production... all the people's wants are easily satisfied.",
+    "source_date": "1972",
+    "source_name": "Marshall Sahlins, Stone Age Economics",
+    "source_url": "https://en.wikipedia.org/wiki/Original_affluent_society",
+    "text": "Anthropologist Marshall Sahlins formulated the original affluent society thesis in 1972, proposing that hunter-gatherers met all their material needs by working only three to five hours per day.",
+    "unit": "count"
+   },
+   {
+    "label": "archaeology",
+    "number": 30.0,
+    "quote": "Engagement in agricultural work is associated with decreased leisure time among Agta hunter-gatherers, with individuals involved in farming working an average of 30 hours per week compared to 20 hours for pure foragers.",
+    "source_date": "2019-05-20",
+    "source_name": "Nature Human Behaviour, University of Cambridge",
+    "source_url": "https://www.nature.com/articles/s41562-019-0614-6",
+    "text": "A 2019 Cambridge University anthropological study published in Nature Human Behaviour found that Agta foragers adopting agriculture worked thirty hours per week, compared to only twenty hours per week for traditional hunter-gatherers.",
+    "unit": "count"
+   },
+   {
+    "label": "archaeology",
+    "number": 2012.0,
+    "quote": "Average daily energy expenditure of traditional Hadza foragers was no different than that of Westerners after controlling for body size.",
+    "source_date": "2012-07-25",
+    "source_name": "PLoS ONE, Duke University",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0040503",
+    "text": "A 2012 field measurement published in PLoS ONE showed that Hadza hunter-gatherers in Tanzania engaged in hours of daily physical trekking yet expended total daily calories equivalent to sedentary Westerners.",
+    "unit": "CE"
+   },
+   {
+    "label": "disputed",
+    "number": 40.0,
+    "quote": "Critics argue that Lee and Sahlins excluded domestic labor, food processing, tool manufacture, and child rearing, which pushed actual work time well over 40 hours per week.",
+    "source_date": "1989",
+    "source_name": "American Anthropological Association",
+    "source_url": "https://en.wikipedia.org/wiki/Original_affluent_society",
+    "text": "Anthropologists remain divided over the original affluent society thesis, with proponents asserting foragers worked under twenty hours weekly while critics argue that including child care, cooking, and tool manufacturing increases total labor past forty hours per week.",
+    "unit": "count"
+   },
+   {
+    "label": "archaeology",
+    "number": 3000.0,
+    "quote": "In 1870, workers in most of these countries worked more than 3,000 hours annually... today those extreme working hours have been roughly cut in half, falling to less than 1,500 hours in Germany.",
+    "source_date": "2020-12-16",
+    "source_name": "Our World in Data / Economic History Review",
+    "source_url": "https://ourworldindata.org/working-hours",
+    "text": "Historical records analyzed by Our World in Data show that 19th-century industrial laborers worked more than 3,000 hours per year before working time fell by roughly fifty percent in modern industrialized economies.",
+    "unit": "count"
+   },
+   {
+    "label": "documented",
+    "number": 15.0,
+    "quote": "For three hours a day is quite enough to satisfy the old Adam in most of us... fifteen-hour weeks may put off the problem for a great while.",
+    "source_date": "1930",
+    "source_name": "John Maynard Keynes, Economic Possibilities for our Grandchildren",
+    "source_url": "https://en.wikipedia.org/wiki/Economic_abundance",
+    "text": "Economist John Maynard Keynes projected in 1930 that compounding capital and technological innovation would solve humanity's subsistence problem and reduce future work to a fifteen-hour work week by 2030.",
+    "unit": "count"
+   },
+   {
+    "label": "archaeology",
+    "number": 17.1,
+    "quote": "Anthropologist Richard Lee's landmark 1960s study of the !Kung Bushmen found they spent just 15–20 hours per week on food procurement, with the rest devoted to leisure, socializing, and rest.",
+    "source_date": "2019-05-20",
+    "source_name": "University of Cambridge / Nature Human Behaviour",
+    "source_url": "https://doi.org/10.1038/s41562-019-0614-6",
+    "text": "In a 1968 anthropological field study of the !Kung San in Botswana, researcher Richard B. Lee measured that adult foragers spent an average of 17.1 hours per week gathering and hunting for subsistence.",
+    "unit": "count"
+   },
+   {
+    "label": "archaeology",
+    "number": 20.0,
+    "quote": "On average, the team estimate that Agta engaged primarily in farming work around 30 hours per week while foragers only do so for 20 hours.",
+    "source_date": "2019-05-20",
+    "source_name": "University of Cambridge / Nature Human Behaviour",
+    "source_url": "https://doi.org/10.1038/s41562-019-0614-6",
+    "text": "A 2019 observational study led by University of Cambridge researchers found that Agta hunter-gatherers engaged exclusively in foraging worked about 20 hours per week, whereas Agta groups engaged in agriculture worked 30 hours per week.",
+    "unit": "count"
+   },
+   {
+    "label": "archaeology",
+    "number": 6.4,
+    "quote": "Yetish et al. find that hunter-gatherers/ horticulturalists sleep 6.4 hr/day, 1 hr more in winter than in summer.",
+    "source_date": "2015-11-02",
+    "source_name": "University of California, Los Angeles / Current Biology",
+    "source_url": "https://doi.org/10.1016/j.cub.2015.09.046",
+    "text": "A 2015 study by UCLA neuroscientists tracking 94 individuals across three pre-industrial societies in Tanzania, Namibia, and Bolivia found that participants slept an average of 6.4 hours per day and rarely took naps.",
+    "unit": "count"
+   },
+   {
+    "label": "disputed",
+    "number": null,
+    "quote": "Having written on the predominance of 'segmented sleep' in preindustrial Europe, I was particularly surprised by the discovery reported by Yetish et al. that the members of all three of these equatorial societies did not regularly awaken for extended periods in the middle of the night.",
+    "source_date": "2016-03-01",
+    "source_name": "Current Biology / Sleep",
+    "source_url": "https://doi.org/10.1016/j.cub.2015.09.046",
+    "text": "Historian A. Roger Ekirch argues that pre-industrial societies slept in two distinct segmented phases separated by nighttime wakefulness, while sleep biologists studying contemporary non-electrified societies find that equatorial hunter-gatherers experience consolidated and unbroken sleep.",
+    "unit": null
+   },
+   {
+    "label": "archaeology",
+    "number": 3000.0,
+    "quote": "In 1870, workers in most of these countries worked more than 3,000 hours annually — equivalent to a grueling 60–70 hours each week for 50 weeks per year.",
+    "source_date": "2020-12-16",
+    "source_name": "Our World in Data / Penn World Table",
+    "source_url": "https://ourworldindata.org/working-hours",
+    "text": "Historical labor records compiled by economic historians indicate that in 1870, full-time workers in early-industrialized economies worked an average of over 3,000 hours annually.",
+    "unit": "count"
+   },
+   {
+    "label": "documented",
+    "number": 15.0,
+    "quote": "What he called 'the economic problem, the struggle for subsistence' would be solved, and we would not need to work more than 15 hours per week to satisfy our economic needs.",
+    "source_date": "1930-10-01",
+    "source_name": "Essays in Persuasion / CORE Econ",
+    "source_url": "https://ourworldindata.org/working-hours",
+    "text": "In a 1930 economic essay, British economist John Maynard Keynes projected that rapid technological productivity gains would reduce human working hours to a 15-hour workweek by 2030.",
+    "unit": "count"
+   },
+   {
+    "label": "disputed",
+    "number": 15.0,
+    "quote": "Keynes's prediction for the rate of technological progress in countries such as the UK and the US has been approximately right... although much less than he expected—it seems unlikely that average working hours in any country will be 15 hours per week by 2030.",
+    "source_date": "2020-12-16",
+    "source_name": "Our World in Data",
+    "source_url": "https://ourworldindata.org/working-hours",
+    "text": "While John Maynard Keynes predicted in 1930 that technology would inevitably contract the workweek to 15 hours by 2030, contemporary economists dispute this trajectory, noting that rising material expectations and systemic inequality have kept annual working hours far higher than Keynes anticipated.",
+    "unit": "count"
+   },
+   {
+    "label": "archaeology",
+    "number": 34.0,
+    "quote": "About a third of tasks (34%) are currently automated, just 1% above the 2020 figure.",
+    "source_date": "2023-04-30",
+    "source_name": "World Economic Forum",
+    "source_url": "https://www.weforum.org/reports/the-future-of-jobs-report-2023/",
+    "text": "In its Future of Jobs Report 2023 surveying 803 global enterprises, the World Economic Forum measured that 34 percent of all existing business tasks were automated by machines and algorithms.",
+    "unit": "count"
+   },
+   {
+    "label": "archaeology",
+    "number": 30.0,
+    "quote": "On average, the team estimate that Agta engaged primarily in farming work around 30 hours per week while foragers only do so for 20 hours.",
+    "source_date": "2019-05-20",
+    "source_name": "Nature Human Behaviour",
+    "source_url": "https://www.nature.com/articles/s41562-019-0614-6",
+    "text": "A time-allocation study by University of Cambridge researchers found that Agta foragers who adopted rice farming worked approximately thirty hours per week, compared to twenty hours per week for full-time foragers.",
+    "unit": "count"
+   },
+   {
+    "label": "archaeology",
+    "number": 50.0,
+    "quote": "The study found that women living in the communities most involved in farming had half as much leisure time as those in communities which only foraged.",
+    "source_date": "2019-05-20",
+    "source_name": "Nature Human Behaviour",
+    "source_url": "https://www.nature.com/articles/s41562-019-0614-6",
+    "text": "An anthropological study of Agta communities revealed that women living in settlements actively engaged in farming had half as much leisure time as women who only practiced hunting and gathering.",
+    "unit": "count"
+   },
+   {
+    "label": "archaeology",
+    "number": 7.0,
+    "quote": "The data indicate that Ache men work almost 7 hours daily in direct food acquisition, which is the major daily activity.",
+    "source_date": "1985-03-01",
+    "source_name": "Human Ecology",
+    "source_url": "https://doi.org/10.1007/BF01531087",
+    "text": "Fieldwork by anthropologists Kim Hill and colleagues revealed that Ache hunter-gatherer men in Paraguay spent an average of nearly seven hours per day engaged directly in acquiring subsistence food.",
+    "unit": "count"
+   }
+  ],
+  "long_scenes": [
+   {
+    "label": "archaeology",
+    "vo": "Kya kheti ne insaan ko aaraam diya, ya uski fursat chheen li? Is sawaal ka jawab dhoondhne Cambridge University ke researchers ek jeete-jaagte samudaay ke paas pahunche, Agta shikari."
+   },
+   {
+    "label": "archaeology",
+    "vo": "Agta ki khaas baat yeh thi ki ek hi samudaay mein kuch parivaar ab bhi sirf jangal se shikaar aur khana jutakar jeete the, aur kuch parivaar kheti karne lage the."
+   },
+   {
+    "label": "archaeology",
+    "vo": "Yeh kheti thi dhaan ki. Toh vigyaaniyon ke saamne ek hi log, ek hi jangal, bas jeene ka tareeka alag, jaise kudrat ne khud ek prayog saja diya ho."
+   },
+   {
+    "label": "archaeology",
+    "vo": "Researchers din bhar dekhte aur likhte rahe ki kaun kab kya kar raha hai. Phir har insaan ke hafte bhar ke kaam ke ghante jode gaye."
+   },
+   {
+    "label": "archaeology",
+    "vo": "Pehla nateeja aaya. Jo Agta sirf shikaar aur jangal se khana jutate the, woh hafte mein lagbhag 20 ghante kaam karte the, aur hafte ka baaki waqt unka apna tha."
+   },
+   {
+    "label": "archaeology",
+    "vo": "Aur jo Agta dhaan ki kheti mein lag gaye the, unka kaam badhkar lagbhag 30 ghante ho gaya. Yaani anaaj aaya, lekin hafte ke kaam ke ghante bhi badh gaye."
+   },
+   {
+    "label": "archaeology",
+    "vo": "Lekin sabse bada jhatka aurton ke aankdon mein tha. Jo aurtein kheti mein sabse zyada lagi bastiyon mein rehti thi, unke paas fursat, shikari aurton ke mukable, aadhi reh gayi."
+   },
+   {
+    "label": "archaeology",
+    "vo": "Aadhi fursat, matlab baithne, baatein karne aur apne liye jeene ka aadha waqt, sirf kheti apnaane se haath se chala gaya."
+   },
+   {
+    "label": "archaeology",
+    "vo": "Hum kheti ko sabhyata ki shuruaat kehte hain, anaaj, ghar, gaon. Lekin Agta ki yeh kahani batati hai ki is tarakki ki keemat fursat ke ghanton mein chukani padi."
+   }
+  ],
+  "target_minutes": null,
+  "title": "Aadimanav poora din kya karte the? Aaj hum kya karte hain, aur kal kya karenge?",
+  "voice": "voice_g8azc8xcwhlu"
+ },
+ "updated": "2026-12-09T07:26:29+00:00",
+ "writer": "claude"
+}
