@@ -1,0 +1,81 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,422,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.85,Default,,0,0,0,,Dadi kehti thi,
+Dialogue: 0,0:00:00.85,0:00:02.04,Default,,0,0,0,,hichki aaye toh koi yaad kar
+Dialogue: 0,0:00:02.04,0:00:02.55,Default,,0,0,0,,raha hai.
+Dialogue: 0,0:00:02.55,0:00:04.24,Default,,0,0,0,,Toh Charles Osborne ko 68 saal
+Dialogue: 0,0:00:04.24,0:00:05.43,Default,,0,0,0,,tak kaun yaad karta raha?
+Dialogue: 0,0:00:05.88,0:00:08.01,Default,,0,0,0,,Osborne America ke ek kisaan the.
+Dialogue: 0,0:00:08.01,0:00:09.24,Default,,0,0,0,,Ek din woh ek bhaari suar
+Dialogue: 0,0:00:09.24,0:00:10.66,Default,,0,0,0,,ko taangne ki koshish mein gir
+Dialogue: 0,0:00:10.66,0:00:11.01,Default,,0,0,0,,pade,
+Dialogue: 0,0:00:11.01,0:00:12.61,Default,,0,0,0,,aur usi din hichki shuru ho
+Dialogue: 0,0:00:12.61,0:00:12.78,Default,,0,0,0,,gayi.
+Dialogue: 0,0:00:13.23,0:00:15.06,Default,,0,0,0,,Woh hichki din raat chalti rahi,
+Dialogue: 0,0:00:15.06,0:00:15.66,Default,,0,0,0,,saalon tak.
+Dialogue: 0,0:00:15.66,0:00:16.68,Default,,0,0,0,,Toh sawaal yeh hai,
+Dialogue: 0,0:00:16.68,0:00:18.70,Default,,0,0,0,,ek chhoti si hichki banti kaise
+Dialogue: 0,0:00:18.70,0:00:18.91,Default,,0,0,0,,hai,
+Dialogue: 0,0:00:18.91,0:00:20.12,Default,,0,0,0,,aur rukti kyun nahi?
+Dialogue: 0,0:00:20.57,0:00:21.85,Default,,0,0,0,,Jawab aapke andar hai.
+Dialogue: 0,0:00:21.85,0:00:23.12,Default,,0,0,0,,Pet aur chhaati ke beech ek
+Dialogue: 0,0:00:23.12,0:00:24.94,Default,,0,0,0,,parde jaisi maaspeshi hoti hai,
+Dialogue: 0,0:00:24.94,0:00:26.22,Default,,0,0,0,,jise diaphragm kehte hain,
+Dialogue: 0,0:00:26.22,0:00:27.50,Default,,0,0,0,,saans isi se chalti hai.
+Dialogue: 0,0:00:27.95,0:00:29.55,Default,,0,0,0,,Hichki mein yeh parda bina poochhe
+Dialogue: 0,0:00:29.55,0:00:31.14,Default,,0,0,0,,achanak jhatke se khinch jaata hai,
+Dialogue: 0,0:00:31.14,0:00:32.59,Default,,0,0,0,,aur hawa tezi se gale ki
+Dialogue: 0,0:00:32.59,0:00:33.70,Default,,0,0,0,,taraf andar bhaagti hai.
+Dialogue: 0,0:00:34.15,0:00:35.79,Default,,0,0,0,,Aur sirf 35 millisecond mein vocal
+Dialogue: 0,0:00:35.79,0:00:36.83,Default,,0,0,0,,cords ke beech ka raasta band
+Dialogue: 0,0:00:36.83,0:00:37.42,Default,,0,0,0,,ho jaata hai,
+Dialogue: 0,0:00:37.42,0:00:39.05,Default,,0,0,0,,jaise tez hawa mein khula darwaza
+Dialogue: 0,0:00:39.05,0:00:39.94,Default,,0,0,0,,dhadaam se lagta hai.
+Dialogue: 0,0:00:40.39,0:00:41.81,Default,,0,0,0,,Wahi dhadaam aapki 'hic' hai.
+Dialogue: 0,0:00:41.81,0:00:43.05,Default,,0,0,0,,Pehle parde ka jhatka,
+Dialogue: 0,0:00:43.05,0:00:43.93,Default,,0,0,0,,phir darwaza band,
+Dialogue: 0,0:00:43.93,0:00:45.35,Default,,0,0,0,,aur yeh sab itni tezi se
+Dialogue: 0,0:00:45.35,0:00:47.12,Default,,0,0,0,,ki aapko pata bhi nahi chalta.
+Dialogue: 0,0:00:47.57,0:00:48.68,Default,,0,0,0,,Achhi khabar yeh hai ki aam
+Dialogue: 0,0:00:48.68,0:00:50.35,Default,,0,0,0,,hichki aksar 30 minute ke andar
+Dialogue: 0,0:00:50.35,0:00:51.18,Default,,0,0,0,,khud hi ruk jaati hai.
+Dialogue: 0,0:00:51.63,0:00:53.24,Default,,0,0,0,,Lekin agar woh 48 ghante se
+Dialogue: 0,0:00:53.24,0:00:53.88,Default,,0,0,0,,zyada chale,
+Dialogue: 0,0:00:53.88,0:00:55.65,Default,,0,0,0,,toh doctor ise lambi khinchi hichki
+Dialogue: 0,0:00:55.65,0:00:56.13,Default,,0,0,0,,maante hain,
+Dialogue: 0,0:00:56.13,0:00:56.94,Default,,0,0,0,,jo aam baat nahi.
+Dialogue: 0,0:00:57.39,0:00:58.61,Default,,0,0,0,,Aur 1 mahine se zyada chal
+Dialogue: 0,0:00:58.61,0:00:58.75,Default,,0,0,0,,jaaye,
+Dialogue: 0,0:00:58.75,0:01:00.25,Default,,0,0,0,,toh ise ziddi hichki kaha jaata
+Dialogue: 0,0:01:00.25,0:01:00.39,Default,,0,0,0,,hai,
+Dialogue: 0,0:01:00.39,0:01:01.75,Default,,0,0,0,,jiski doctor alag se poori jaanch
+Dialogue: 0,0:01:01.75,0:01:02.16,Default,,0,0,0,,karte hain.
+Dialogue: 0,0:01:02.61,0:01:03.95,Default,,0,0,0,,Ab Osborne ko dekhiye.
+Dialogue: 0,0:01:03.95,0:01:06.44,Default,,0,0,0,,Unki hichki 1989 mein jaakar ruki.
+Dialogue: 0,0:01:06.44,0:01:08.17,Default,,0,0,0,,Andaaza hai ki tab tak lagbhag
+Dialogue: 0,0:01:08.17,0:01:10.28,Default,,0,0,0,,430 million hichkiyan aa chuki thin.
+Dialogue: 0,0:01:10.73,0:01:11.57,Default,,0,0,0,,Aur ghar ke nuskhe?
+Dialogue: 0,0:01:11.57,0:01:13.59,Default,,0,0,0,,Zyada-tar nuskhon par pakki research abhi
+Dialogue: 0,0:01:13.59,0:01:14.10,Default,,0,0,0,,nahi hai,
+Dialogue: 0,0:01:14.10,0:01:16.12,Default,,0,0,0,,jaise collarbone ke neeche ungli se
+Dialogue: 0,0:01:16.12,0:01:17.30,Default,,0,0,0,,60 second dabana.
+Dialogue: 0,0:01:17.75,0:01:19.22,Default,,0,0,0,,Ek test mein saans kheenchne wale
+Dialogue: 0,0:01:19.22,0:01:20.88,Default,,0,0,0,,ek khaas yantra ko 90 percent
+Dialogue: 0,0:01:20.88,0:01:22.54,Default,,0,0,0,,se zyada logon ne nuskhon se
+Dialogue: 0,0:01:22.54,0:01:23.28,Default,,0,0,0,,behtar bataya.
+Dialogue: 0,0:01:23.28,0:01:24.93,Default,,0,0,0,,Yeh doctor ki salah nahi hai.
+Dialogue: 0,0:01:25.38,0:01:26.52,Default,,0,0,0,,Toh hichki yaad se nahi,
+Dialogue: 0,0:01:26.52,0:01:27.97,Default,,0,0,0,,diaphragm ke jhatke se aati hai.
+Dialogue: 0,0:01:27.97,0:01:29.43,Default,,0,0,0,,Aapke ghar mein hichki rokne ka
+Dialogue: 0,0:01:29.43,0:01:30.56,Default,,0,0,0,,kaunsa nuskha chalta hai?

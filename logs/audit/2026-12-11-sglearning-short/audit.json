@@ -1,0 +1,21 @@
+{
+ "score": 9,
+ "verdict": "publish",
+ "faults": [
+  {
+   "at": 6,
+   "kind": "captions",
+   "what": "The source attribution badge text in the pill box is truncated as 'SARKARI • GUINNESS WOR...'",
+   "fix": "Expand badge width or adjust text size so 'GUINNESS WORLD RECORDS' is not cut off"
+  },
+  {
+   "at": 10,
+   "kind": "quality",
+   "what": "AI video generation displays unnatural, rubbery physics as the pig and rope swing when the farmer falls",
+   "fix": "Regenerate the falling farmer clip with cleaner physical weight dynamics"
+  }
+ ],
+ "strongest": "The transition from the diaphragm spasm to the vocal cords slamming shut like a windblown door makes the complex anatomy immediately intuitive and entertaining.",
+ "weakest": "The rubbery AI physics during the pig-lifting scene at 00:10 momentarily breaks visual immersion.",
+ "lines_heard": 14
+}

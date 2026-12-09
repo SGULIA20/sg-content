@@ -164,17 +164,114 @@
  ],
  "id": "2026-12-11-sglearning-short",
  "ids": {
+  "audit": {
+   "faults": 2,
+   "score": 9,
+   "verdict": "publish"
+  },
   "budget": {
    "day": "2026-12-08",
    "drafts": 1,
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.13166,
+   "inr": 3.0,
+   "usd": 0.187308,
    "voice": 14
   },
-  "drafts": 1
+  "drafts": 1,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.03,
+    "luma": 86.9
+   },
+   "cuts_per_10s": 2.1,
+   "dark_share": 0.03,
+   "lifted": 1.253,
+   "luma": 103.9,
+   "seconds": 94,
+   "slow": [
+    [
+     1,
+     0.68
+    ],
+    [
+     2,
+     0.54
+    ],
+    [
+     3,
+     0.4
+    ],
+    [
+     4,
+     0.4
+    ],
+    [
+     5,
+     0.4
+    ],
+    [
+     6,
+     0.64
+    ],
+    [
+     7,
+     0.4
+    ],
+    [
+     9,
+     0.4
+    ],
+    [
+     10,
+     0.4
+    ],
+    [
+     11,
+     0.4
+    ],
+    [
+     12,
+     0.57
+    ],
+    [
+     13,
+     0.52
+    ]
+   ]
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Thinking of You"
+  },
+  "scene_clips": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "sound": "track",
+  "watch": {
+   "best_change": "Open on Osborne himself with a bold '68 SAAL' on screen, instead of the generic Dadi-and-grandson scene, so the first frame carries the shock in the title.",
+   "issues": 2,
+   "opening": 6,
+   "verdict": "fix"
+  },
+  "watch_redo": [],
+  "yt_id": "vWhnaeneYR8"
  },
  "kind": "short",
  "publish_day": "2026-12-11",
@@ -404,8 +501,23 @@
   },
   "title": "*Hichki* 68 saal tak kyun nahi ruki? 😮"
  },
- "status": "voiced",
- "timings": [],
+ "status": "uploaded",
+ "timings": [
+  0.0,
+  5.883,
+  13.233,
+  20.571,
+  27.945,
+  34.154,
+  40.391,
+  47.57,
+  51.631,
+  57.387,
+  62.608,
+  70.728,
+  77.752,
+  85.383
+ ],
  "topic": {
   "allowed_sources": [
    "nih.gov",
@@ -424,6 +536,7 @@
   "hooks": [],
   "id": "founder-2026-12-11-sglearning-short-why",
   "locked": true,
+  "look": "claymation",
   "summary": "Hiccups: the diaphragm's spasm and the 'hic' of the closing vocal cords, common triggers, the longest recorded case (Charles Osborne, 68 years), and which home fixes have any evidence. No medical advice. Our own research; check each claim against the study or record named, and say where the answer is not settled.",
   "target_minutes": null,
   "title": "Hichki kyun aati hai?",
@@ -431,6 +544,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-09T07:33:22+00:00",
+ "updated": "2026-12-09T22:40:15+00:00",
  "writer": "claude"
 }
