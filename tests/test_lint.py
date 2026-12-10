@@ -316,3 +316,15 @@ def test_a_short_opens_on_a_famous_name_and_number_or_a_belief_being_wrong():
                 "Mandir ki seedhiyon par ek chhota ladka panjon par uchhalta hai.", "Saal 1983, Allahabad ke paas ek khudai.",
                 "Aapke ghar mein bhi koi kehta hai ki game khel kar ameer banunga?"):
         assert lint.check_opening(_hooked(bad, channel="arthvan")), bad
+
+
+def test_a_long_opens_on_a_name_or_number_too_never_on_a_year():
+    """Founder, 10 Dec 2026 ('Yes 1,3'): 'Saal 1964, Botswana...' and 'Saal 1929, Iraq...' opened the slow longs."""
+    from engine.pieces import Piece
+    from engine import lint
+    import datetime as dt
+    p = Piece(id="2026-12-20-arthvan-long", channel="arthvan", kind="long", publish_day=dt.date(2026, 12, 20), topic={},
+              script={"hook": "Saal 1929, dakshin Iraq ka purana shehar Ur. Khudai chal rahi hai.", "scenes": []})
+    assert any(r.startswith("opening:") for r in lint.check_opening(p))
+    p.script["hook"] = "Noah ki baadh ka saboot zameen ke neeche mil gaya? 1929 mein Ur mein Woolley ki team ruk gayi."
+    assert lint.check_opening(p) == []

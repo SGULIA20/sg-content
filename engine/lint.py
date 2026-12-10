@@ -56,7 +56,8 @@ BELIEF_WRONG = re.compile(r"\b(nahi|galat|jhooth|myth|wrong|never|not)\b", re.I)
 
 
 def check_opening(piece: Piece) -> list:
-    """The first sentence of every Short (founder, 10 Dec 2026: 'Yes 2nd': the hook rule enforced, not only advised). Shorts that
+    """The first sentence of every Short, and of every long (founder, 10 Dec 2026: 'Yes 2nd': the hook rule enforced, not only advised;
+    'Yes 1,3' the same evening: longs too). Shorts that
     opened with a famous name and a big number, or with 'the famous belief is wrong', lost about 39% of viewers in 3 seconds; those
     that opened with 'Socho...', a family scene or a set-up time lost 53-58% (logs/postmortem.json, 10 Dec 2026)."""
     hook = str((piece.script or {}).get("hook") or "").strip()
@@ -362,6 +363,8 @@ def check_script(piece: Piece, banned: dict, prior_scripts: list) -> list:
         reasons.append(f"length: {words} words, allowed {lo}-{hi}")
     if piece.kind == "short":
         reasons += check_hook(piece) + check_opening(piece)
+    elif playbook(piece.id):                                          # founder, 10 Dec 2026 ('Yes 1,3'): longs too; 'Saal 1964, Botswana...'
+        reasons += check_opening(piece)                               # and 'Saal 1929, Iraq...' opened the slow longs
     if scenes:
         share = sum(1 for sc in scenes if (sc.get("visual") or {}).get("type") == "avatar") / len(scenes)
         if share > AVATAR_MAX_SHARE:

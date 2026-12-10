@@ -5,8 +5,7 @@
  "name": "SG Hinglish v1",
  "pool": [
   "voice_7o0kddoq6q2z",
-  "voice_g8azc8xcwhlu",
-  "voice_1kn3blc2u13l"
+  "voice_g8azc8xcwhlu"
  ],
  "pool_names": {
   "voice_7o0kddoq6q2z": "A storyteller male",
@@ -15,5 +14,6 @@
   "Puck": "D Puck",
   "Kore": "E Kore"
  },
- "clone": "voice_q1wbltuvjim6"
+ "clone": "voice_q1wbltuvjim6",
+ "_pool_note": "founder, 10 Dec 2026: 'Drop voice C': C (calm documentary male) spoke about 2.7 words a second even at 1.2x against 3.4 for A and B; the slow longs (Qin, Voyager, Aadimanav, Kapde) were all C. Pieces already voiced in C keep it."
 }

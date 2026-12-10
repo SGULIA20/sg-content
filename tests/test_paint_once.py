@@ -123,3 +123,14 @@ def test_no_thumbnail_is_painted_for_a_long_whose_thumbnail_he_already_sent(tmp_
     short_p = NS(id="2026-12-14-sglearning-short", kind="short")
     (tmp_path / "inbox" / "thumb" / f"{short_p.id}.jpg").write_bytes(b"x" * 5000)
     assert pipeline.founder_thumb(short_p, tmp_path) is None             # a Short's cover is made as before
+
+
+def test_a_piece_keeps_the_voice_it_was_first_voiced_in(monkeypatch):
+    """Founder, 10 Dec 2026 ('Drop voice C'): the pool changed, but a piece already voiced in C must never be voiced again."""
+    import inspect
+    from engine import pipeline
+    src = inspect.getsource(pipeline)
+    assert 'voice_id = piece.topic.get("voice") or (voice.pick(piece.id)' in src
+    import json
+    pool = json.load(open("content/voice.json"))["pool"]
+    assert "voice_1kn3blc2u13l" not in pool and len(pool) == 2

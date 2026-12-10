@@ -733,7 +733,8 @@ def _make(piece: Piece, deps: Deps, root: Path = ROOT, dry_run: bool = False, pa
         return piece
     # 5: voice
     lines = []
-    voice_id = voice.pick(piece.id) if voice.pick else deps.voice_id
+    # founder, 10 Dec 2026 ('Drop voice C'): a piece keeps the voice it was first voiced in, so a pool change never re-voices it
+    voice_id = piece.topic.get("voice") or (voice.pick(piece.id) if voice.pick else deps.voice_id)
     piece.topic["voice"] = voice_id
     try:
         if deps.voice_batch:
