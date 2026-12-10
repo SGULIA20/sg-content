@@ -4,8 +4,9 @@ pictures. The 21 Nov trailer gap, a banner emoji drawn as a box and an app scree
 
 Claude sees one frame of every scene (the opening scenes always, then an even spread) beside the line spoken over it, and answers:
 does the first second stop the thumb, does each picture show what its line says, is any frame dark, dull, garbled or a repeat. The
-answer is stored on the piece (ids.watch) and sent to the founder only when something is wrong. It ACTS on what it finds (24 Nov 2026):
-the pictures a viewer would trip over are redrawn once, with the reviewer's fix, before the video goes up; a second review is not made.
+answer is stored on the piece (ids.watch) and sent to the founder only when something is wrong. Until 10 Dec 2026 the flagged pictures
+were repainted once before the upload; since then (founder: 'do 2 and 3 ... send me prompt will redraw for you') nothing is repainted:
+the video goes up as made and he is sent the picture prompts with the reviewer's fix (ids.redraw_asks).
 
 python -m engine.watch <piece id>      # look at a made piece again (out/<id>/reel.mp4 or long.mp4)
 """
@@ -137,17 +138,18 @@ def redraw(piece, r: dict) -> list:
             fixes.setdefault(i, str(issue["fix"]).strip()[:200])
     if r.get("opening", 10) < PASS_MARK and scenes and 0 not in fixes and len(fixes) < REDRAW_MAX:
         fixes[0] = STRONGER
-    changed = []
+    changed, asks = [], []
     for i, fix in sorted(fixes.items()):
         v = scenes[i].setdefault("visual", {})
         if (v.get("type") or "art") != "art" or not v.get("prompt"):      # a card or a photo is not a painted picture
             continue
         if i in (piece.ids.get("scene_clips") or []):                     # the founder's own clip plays here: a new painting would never be seen
             continue
-        v["prompt"] = f"{str(v['prompt']).rstrip('. ')}. {NOTE} {fix}"
+        asks.append({"scene": i, "prompt": f"{str(v['prompt']).rstrip('. ')}. {fix}"})
         changed.append(i)
     piece.ids["watch_redo"] = changed
-    return changed
+    piece.ids["redraw_asks"] = asks             # founder, 10 Dec 2026: 'do 2 and 3 ... send me prompt will redraw for you': nothing is repainted
+    return changed                              # by the engine; he is sent the prompts and his picture or clip goes in as the scene's film
 
 
 def message(piece, r: dict) -> str:
@@ -159,9 +161,13 @@ def message(piece, r: dict) -> str:
         lines.append(f"• second {i.get('second', '?')}: {str(i['problem'])[:140]} → {str(i.get('fix', ''))[:120]}")
     if r["best_change"]:
         lines.append(f"Best single change: {r['best_change']}")
-    redo = piece.ids.get("watch_redo")
-    lines.append(f"Acting on it: {len(redo)} picture(s) are being redrawn before this video goes up." if redo
-                 else "Nothing here can be fixed by redrawing a picture; it goes up as made and the lesson goes to next week's writers.")
+    asks = piece.ids.get("redraw_asks") or []
+    if asks:
+        lines.append(f"It goes up as made. {len(asks)} picture(s) would be better redrawn; make one and send it to the bot as "
+                     f"'clip {piece.id} <n>' and Claude puts it in:")
+        lines += [f"  {n}. scene {a['scene'] + 1}: {a['prompt'][:400]}" for n, a in enumerate(asks, start=1)]
+    else:
+        lines.append("Nothing here can be fixed by redrawing a picture; it goes up as made and the lesson goes to next week's writers.")
     return "\n".join(lines)
 
 
@@ -185,7 +191,8 @@ def look(piece, video: Path, out_dir: Path, notify=None, ask=_ask, grab=frame) -
         print(f"watch: {piece.id} not reviewed ({type(e).__name__}: {secrets.scrub(str(e))[:160]})", flush=True)
         return None
     piece.ids["watch"] = {k: r[k] for k in ("opening", "verdict", "best_change")} | {"issues": len(r["issues"])}
-    r["redrawn"] = redraw(piece, r)
+    r["asks"] = redraw(piece, r)
+    r["redrawn"] = []                                                 # never repainted by the engine (founder, 10 Dec 2026)
     text = message(piece, r)
     print(f"watch: {piece.id} opening {r['opening']}/10, {len(r['issues'])} issue(s), {r['verdict']}", flush=True)
     if text and notify:

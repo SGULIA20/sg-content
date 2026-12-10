@@ -390,6 +390,24 @@
    "licence": "CC BY 4.0",
    "title": "Cherry Blossom"
   },
+  "redraw_asks": [
+   {
+    "prompt": "Photorealistic exterior of a limestone cave in the snowy Altai mountains of Siberia, pine forest, cold blue light, lower fifth plain snow. Show a close-up of a thin bone needle with its eye visible, and shorten the tag.",
+    "scene": 29
+   },
+   {
+    "prompt": "Photorealistic wide view of a misty prehistoric European valley with smoke rising from scattered campfires, dawn light, lower fifth plain meadow. Use an image of Neanderthal or Denisovan hands twisting cord or holding a needle.",
+    "scene": 33
+   },
+   {
+    "prompt": "Photorealistic view of a dry cave interior in the rocky hills of Armenia, an excavation pit with brushes and trowels, warm lamplight, lower fifth plain cave floor. Cut to a close-up of the Areni-1 leather shoe as the line names it.",
+    "scene": 40
+   },
+   {
+    "prompt": "Photorealistic close view of a scientist's gloved hands lifting a tiny thread sample with tweezers into a glass vial, clean lab light, lower fifth plain white bench. Name and show the dress being dated, or fix the line so it clearly refers to the object just introduced.",
+    "scene": 43
+   }
+  ],
   "sound": "track",
   "watch": {
    "best_change": "The louse promised in the first second doesn't come back until about 2:09 (frame 8), after a long detour on fur. Move the louse-DNA reveal much earlier, or tighten the 25–129s stretch, so the hook pays off before viewers drift away.",
@@ -410,7 +428,8 @@
   "try 1: disclaimer: Instagram caption must carry the disclaimer",
   "script written; waiting for the founder's yes until 10 Dec 07:30 UTC, then it is voiced and painted as written",
   "review: redrawing 4 picture(s) before upload",
-  "voice synthesis failed (402): Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. "
+  "voice synthesis failed (402): Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ",
+  "founder 10 Dec 2026 ('do 2 and 3'): the review's 4 repaints are cancelled; the cached pictures are used and he is sent the prompts"
  ],
  "script": {
   "captions": {
@@ -830,7 +849,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic exterior of a limestone cave in the snowy Altai mountains of Siberia, pine forest, cold blue light, lower fifth plain snow. Correction after review: Show a close-up of a thin bone needle with its eye visible, and shorten the tag.",
+     "prompt": "Photorealistic exterior of a limestone cave in the snowy Altai mountains of Siberia, pine forest, cold blue light, lower fifth plain snow.",
      "type": "art"
     },
     "vo": "Lekin dhaage ke chhed wali asli sui mili Siberia ki Denisova gufa mein. Pakshi ki haddi se bani ek patli si sui, jaisi aaj aapke ghar ke dabbe mein hoti hai."
@@ -881,7 +900,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic wide view of a misty prehistoric European valley with smoke rising from scattered campfires, dawn light, lower fifth plain meadow. Correction after review: Use an image of Neanderthal or Denisovan hands twisting cord or holding a needle.",
+     "prompt": "Photorealistic wide view of a misty prehistoric European valley with smoke rising from scattered campfires, dawn light, lower fifth plain meadow.",
      "type": "art"
     },
     "vo": "Yaani dhaaga, rassi aur sui akele hamari prajati ki khoj nahi thi. Kapdon ki is kahani mein kai purane insaani parivaaron ke haath lage the."
@@ -968,7 +987,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view of a dry cave interior in the rocky hills of Armenia, an excavation pit with brushes and trowels, warm lamplight, lower fifth plain cave floor. Correction after review: Cut to a close-up of the Areni-1 leather shoe as the line names it.",
+     "prompt": "Photorealistic view of a dry cave interior in the rocky hills of Armenia, an excavation pit with brushes and trowels, warm lamplight, lower fifth plain cave floor.",
      "type": "art"
     },
     "vo": "Armenia ki Areni-1 gufa, saal 2008. Khudai karne walon ko mitti mein chamde ka ek joota mila, ek hi tukde se bana, aur behad achhi haalat mein."
@@ -1007,7 +1026,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic close view of a scientist's gloved hands lifting a tiny thread sample with tweezers into a glass vial, clean lab light, lower fifth plain white bench. Correction after review: Name and show the dress being dated, or fix the line so it clearly refers to the object just introduced.",
+     "prompt": "Photorealistic close view of a scientist's gloved hands lifting a tiny thread sample with tweezers into a glass vial, clean lab light, lower fifth plain white bench.",
      "type": "art"
     },
     "vo": "Pehle ise kam purana maana gaya tha. Phir Oxford University ne nayi jaanch ki. Nateeja aaya, dress 5,000 saal se zyada purani hai. Aur yeh baat 95 percent bharose se kahi gayi."

@@ -495,13 +495,25 @@ def picture_jobs(piece: Piece, deps: Deps) -> list:
         refs = [] if hero else (deps.cast_refs(prompt, channel=piece.channel) if deps.cast_refs else [])
         full, aspect = panel_request(piece, prompt, hero)
         jobs.append((full, list(refs), aspect))
-    jobs.append((thumbs.paint_prompt(piece), [], "9:16" if piece.kind == "short" else "16:9"))
+    if not founder_thumb(piece):
+        jobs.append((thumbs.paint_prompt(piece), [], "9:16" if piece.kind == "short" else "16:9"))
     return jobs
+
+
+def founder_thumb(piece: Piece, root: Path = ROOT) -> Path | None:
+    """His own thumbnail of a long video (inbox/thumb/<id>.jpg), when it is in before the build. Then no thumbnail is painted (founder,
+    10 Dec 2026: 'do 2 and 3': the engine painted one anyway, and his replaced it at the upload)."""
+    mine = Path(root) / "inbox" / "thumb" / f"{piece.id}.jpg"
+    return mine if piece.kind == "long" and mine.exists() and mine.stat().st_size > 1000 else None
 
 
 def _thumb(piece: Piece, deps: Deps, out_dir: Path) -> Path:
     """The topic-name thumbnail (engine.thumbs); Shorts also get a 9:16 cover for Instagram."""
     from . import thumbs
+    mine = founder_thumb(piece, Path(out_dir).parent.parent)
+    if mine:
+        shutil.copy2(mine, Path(out_dir) / "thumb.jpg")
+        return Path(out_dir) / "thumb.jpg"
     if is_story(piece) and graphics(piece) and (out_dir / "visual00.png").exists():     # the first news card stands in for the picture
         return thumbs.make(piece, out_dir, paint=lambda prompt, out, aspect=None, refs=None: out_dir / "visual00.png",
                            render=deps.render_card)["thumb"]

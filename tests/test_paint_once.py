@@ -70,7 +70,8 @@ def test_the_review_does_not_redraw_a_scene_his_clip_covers():
     p.ids["scene_clips"] = [0, 2]
     r = {"issues": [{"frame": 0, "fix": "make the doll bigger"}, {"frame": 1, "fix": "show the crowd"}], "scene_of_frame": {0: 2, 1: 3}, "opening": 4}
     assert watch.redraw(p, r) == [3]                                            # scene 2 and the weak opening (scene 0) are his clips
-    assert "show the crowd" in p.script["scenes"][3]["visual"]["prompt"] and p.script["scenes"][0]["visual"]["prompt"] == "picture 0"
+    assert p.ids["redraw_asks"] == [{"scene": 3, "prompt": "picture 3. show the crowd"}]      # he is sent the prompt; nothing is repainted
+    assert p.script["scenes"][3]["visual"]["prompt"] == "picture 3" and p.script["scenes"][0]["visual"]["prompt"] == "picture 0"
 
 
 def test_a_short_waiting_for_clips_takes_no_place_in_a_run(tmp_path, monkeypatch):
@@ -105,3 +106,20 @@ def test_a_new_style_long_waits_for_his_yes_on_the_script_until_30_hours_before_
     q = P(kind="long", day="2026-12-08")
     monkeypatch.setattr(pipeline, "_now", lambda: slot - timedelta(hours=29))
     assert pipeline.script_wait(q) is None                                           # no yes came: it is made as written, the day is not missed
+
+
+def test_no_thumbnail_is_painted_for_a_long_whose_thumbnail_he_already_sent(tmp_path):
+    """Founder, 10 Dec 2026: 'do 2 and 3': the engine painted a thumbnail and his own replaced it at the upload."""
+    from types import SimpleNamespace as NS
+    from engine import pipeline
+    (tmp_path / "inbox" / "thumb").mkdir(parents=True)
+    long_p = NS(id="2026-12-14-sglearning-long", kind="long")
+    assert pipeline.founder_thumb(long_p, tmp_path) is None
+    (tmp_path / "inbox" / "thumb" / f"{long_p.id}.jpg").write_bytes(b"x" * 5000)
+    assert pipeline.founder_thumb(long_p, tmp_path) == tmp_path / "inbox" / "thumb" / f"{long_p.id}.jpg"
+    out = tmp_path / "out" / long_p.id
+    out.mkdir(parents=True)
+    assert pipeline._thumb(long_p, None, out) == out / "thumb.jpg" and (out / "thumb.jpg").read_bytes() == b"x" * 5000
+    short_p = NS(id="2026-12-14-sglearning-short", kind="short")
+    (tmp_path / "inbox" / "thumb" / f"{short_p.id}.jpg").write_bytes(b"x" * 5000)
+    assert pipeline.founder_thumb(short_p, tmp_path) is None             # a Short's cover is made as before

@@ -49,8 +49,9 @@ def test_a_review_that_fails_is_forgotten_and_the_piece_keeps_the_score_of_one_t
     assert len(told) == 1 and "Opening 5/10" in told[0]                                       # a skippable opening is worth telling him
 
 
-def test_the_review_acts_the_flagged_pictures_are_redrawn_once_and_a_weak_opening_gets_a_stronger_first_picture(tmp_path, monkeypatch):
-    """Founder, 24 Nov 2026: 'your purpose is just not sending message or report ... on analysation you need to action on next reels'."""
+def test_the_review_sends_him_the_prompts_and_nothing_is_repainted(tmp_path, monkeypatch):
+    """Founder, 24 Nov 2026: 'your purpose is just not sending message or report ... on analysation you need to action on next reels';
+    10 Dec 2026: 'do 2 and 3 ... send me prompt will redraw for you': the engine no longer repaints, he is sent the prompts."""
     monkeypatch.setattr(__import__("engine.qa", fromlist=["probe"]), "probe", lambda v: {"duration": 50.0})
     p, told = _piece(), []
     for i, sc in enumerate(p.script["scenes"]):
@@ -59,10 +60,11 @@ def test_the_review_acts_the_flagged_pictures_are_redrawn_once_and_a_weak_openin
                        "issues": [{"frame": 6, "second": 27, "problem": "the picture shows a form, the line says a result", "fix": "show the result line on the screen"},
                                   {"frame": 99, "second": 1, "problem": "x", "fix": "y"}]})
     r = watch.look(p, tmp_path / "v.mp4", tmp_path, notify=told.append, ask=lambda c: weak, grab=_grab)
-    assert r["redrawn"] == [0, 5] and p.ids["watch_redo"] == [0, 5]
-    assert p.script["scenes"][5]["visual"]["prompt"] == "photorealistic view 5. Correction after review: show the result line on the screen"
-    assert "most dramatic" in p.script["scenes"][0]["visual"]["prompt"] and p.script["scenes"][1]["visual"]["prompt"] == "photorealistic view 1"
-    assert "2 picture(s) are being redrawn" in told[0]
+    assert r["redrawn"] == [] and r["asks"] == [0, 5] and p.ids["watch_redo"] == [0, 5]
+    assert [a["scene"] for a in p.ids["redraw_asks"]] == [0, 5] and "most dramatic" in p.ids["redraw_asks"][0]["prompt"]
+    assert p.ids["redraw_asks"][1]["prompt"] == "photorealistic view 5. show the result line on the screen"
+    assert all(sc["visual"]["prompt"] == f"photorealistic view {i}" for i, sc in enumerate(p.script["scenes"]))    # nothing repainted
+    assert "2 picture(s) would be better redrawn" in told[0] and f"clip {p.id} <n>" in told[0] and "scene 6: photorealistic view 5" in told[0]
     assert watch.look(p, tmp_path / "v.mp4", tmp_path, notify=told.append, ask=lambda c: weak, grab=_grab) is None and len(told) == 1    # the rebuilt video is not reviewed again
     assert watch.redraw(p, {"issues": [], "opening": 2, "scene_of_frame": {}}) == []                                                   # once only
 
