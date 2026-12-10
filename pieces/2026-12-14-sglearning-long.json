@@ -390,6 +390,26 @@
    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFn_Vod214CEL77_DbL9h0A_P2lyrmiIxgjhYHqEoZj0lwU4gUJZyrBnRY5pH_pgb7SbKMcSwGi-54lKRlAcO9kmJW4JU4YUd9t4RW-NlvaGHIKuTw2XUtMmo1fASD-BevfGyZUIQ59ItISXqAt5FzO5X8=",
    "text": "Indian household savings channeled through systematic investment plans crossed 27,000 crore INR in June 2025.",
    "unit": "crore INR"
+  },
+  {
+   "label": "reported",
+   "number": 14.91,
+   "quote": "As at March 2012, there were 14.91 million customers actively using the M-PESA service.",
+   "source_date": "2012-03-31",
+   "source_name": "Safaricom annual report 2012",
+   "source_url": "https://www.safaricom.co.ke/safaricom_annual_report/pdfs/Sustained Revenue Generation.pdf",
+   "text": "As of March 2012, about 14.91 million customers were actively using M-Pesa in Kenya (Safaricom).",
+   "unit": "million customers"
+  },
+  {
+   "label": "reported",
+   "number": 100000.0,
+   "quote": "The Wrights received $100,000 in cash, 40 percent of the company's stock and a 10 percent royalty on every airplane sold.",
+   "source_date": "1909-11-22",
+   "source_name": "Library of Congress",
+   "source_url": "https://www.loc.gov/collections/wilbur-and-orville-wright-papers/articles-and-essays/the-wright-brothers-and-the-invention-of-the-aerial-age/",
+   "text": "In 1909 the Wright brothers transferred their US patent rights to the new Wright Company for 100,000 USD cash, 40 percent of its stock and a 10 percent royalty per aircraft.",
+   "unit": "USD"
   }
  ],
  "id": "2026-12-14-sglearning-long",
@@ -410,7 +430,8 @@
  "publish_day": "2026-12-14",
  "reasons": [
   "try 1: advice: becho; advice: becho",
-  "script written; waiting for the founder's yes until 13 Dec 07:30 UTC, then it is voiced and painted as written"
+  "script written; waiting for the founder's yes until 13 Dec 07:30 UTC, then it is voiced and painted as written",
+  "founder 10 Dec 2026: Start With Why rewritten after his audit: opens on the 1903 Langley crash, old lines 0-4 replaced by 4, MLK planning context, Amul members, M-Pesa 15 million (Safaricom Mar 2012), Wayne 10% for $800, Wright patent terms, wind tunnel, why/how/what takeaway"
  ],
  "script": {
   "captions": {
@@ -455,23 +476,38 @@
   "cards": [],
   "carousel": false,
   "end_question": "Us dost ko bhejo jo kehta hai bas daam kam karo, grahak aayega.",
-  "hook": "Socho, aap naya phone khareedte ho. Aapko lagta hai, specs dekhkar liya.",
+  "hook": "8 December 1903. America ke bade scientist Samuel Langley ki machine, jis par sarkar ke 50,000 dollar lage the, Potomac nadi mein ja giri.",
   "scenes": [
    {
     "facts_used": [
-     20
+     8,
+     9
     ],
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic close-up of an Indian man's hands tearing the seal off a plain white smartphone box on a glass shop counter, the lid lifting mid-motion, bright warm shop light, calm glass counter surface in the lower fifth, no text or logos.",
+     "prompt": "Photorealistic moment of broken wooden wings and torn fabric crashing into icy grey river water, a tall splash frozen mid-air, men in a rowboat rowing hard toward it, calm dark water in the lower fifth.",
      "type": "art"
     },
-    "vo": "Socho, aap naya phone khareedte ho. Aapko lagta hai, specs dekhkar liya. Simon Sinek kehte hain, nahi."
+    "vo": "8 December 1903. America ke bade scientist Samuel Langley ki machine, jis par sarkar ke 50,000 dollar lage the, Potomac nadi mein ja giri."
    },
    {
     "facts_used": [
-     16
+     9,
+     10
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a fragile wooden biplane lifting a few feet off a wooden rail over flat sand, a man in a dark suit running beside the wingtip, cold overcast light, calm sand in the lower fifth.",
+     "type": "art"
+    },
+    "vo": "Sirf 9 din baad, do cycle banane wale bhaiyon ki machine hawa mein thi, pure 12 second. Ek taraf sarkari paisa, ek taraf cycle ki dukaan. Aakhir farq kya tha?"
+   },
+   {
+    "facts_used": [
+     16,
+     20
     ],
     "label": "reported",
     "visual": {
@@ -479,37 +515,16 @@
      "prompt": "Photorealistic wide view of a small dark theatre stage with a round red carpet lit by one spotlight, a lone speaker standing far away, audience silhouettes seen from behind, calm dark floor in the lower fifth, no text.",
      "type": "art"
     },
-    "vo": "Aapne phone nahi khareeda. Aapne ek 'kyun' khareeda. Yeh daawa 2009 mein aaya."
+    "vo": "Simon Sinek ka jawab ek shabd hai: 'kyun'. Unka daawa, log cheez nahi, uske peeche ka 'kyun' khareedte hain. Kya yeh sach hai?"
    },
    {
     "facts_used": [],
-    "label": null,
     "visual": {
      "card": null,
      "prompt": "Photorealistic dawn view of an Indian shopkeeper pulling up the metal shutter of a small kirana shop in a narrow lane, sacks of grain visible inside, warm golden light, clean swept ground in the lower fifth.",
      "type": "art"
     },
-    "vo": "Aap dukaan chalate ho? Naukri dhoondh rahe ho? Toh yeh aapki kamaai ki baat hai."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic close-up of an old brass weighing scale on a wooden shop counter, one pan dipping as a ripe mango is placed on it, the other pan rising, warm side light, calm wooden counter in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Kya yeh sach hai? Ya sirf achhi kahaani? Aakhir mein, critics ka bada sawaal."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic view from behind of a line of villagers walking after one man carrying a lantern along a dirt path at dusk in rural India, fields on both sides, calm path in the lower fifth.",
-     "type": "art"
-    },
-    "vo": "Is video ki kahaani yeh hai: ek aadmi ka daawa, ki log us ke peeche chalte hain jo pehle 'kyun' batata hai. Hum ise itihaas par parkhenge, phir aapki dukaan par."
+    "vo": "Aap dukaan chalate ho? Naukri dhoondh rahe ho? Toh yeh aapki kamaai ki baat hai. Aaj is daawe ko itihaas, bazaar aur science, teeno par parkhenge."
    },
    {
     "facts_used": [
@@ -598,7 +613,7 @@
      "prompt": "Photorealistic wide view of empty windswept sand dunes on a grey winter coast in 1903, a single long wooden launching rail laid across the sand, sea grass bending in the wind, calm sand in the lower fifth.",
      "type": "art"
     },
-    "vo": "Lekin Apple toh jeet chuki hai, isliye kahaani aasaan lagti hai. Asli test tab hai jab race abhi chal rahi ho. Aur 1903 mein aisi ek race hui thi."
+    "vo": "Lekin Apple toh jeet chuki hai, isliye kahaani aasaan lagti hai. Asli test tab hai jab race abhi chal rahi ho. Toh chaliye, wapas 1903 ki us race par."
    },
    {
     "facts_used": [
@@ -770,7 +785,7 @@
      "prompt": "Photorealistic close-up of clasped hands of people standing shoulder to shoulder in a 1963 crowd, rolled sleeves and summer cotton, bright sunlight, calm out-of-focus ground in the lower fifth.",
      "type": "art"
     },
-    "vo": "Sinek ki sabse mashhoor line yahi hai. King ne kaha, I have a dream. Unhone nahi kaha, I have a plan. Plan dimaag tak jaata hai, sapna dil tak."
+    "vo": "Sinek ki sabse mashhoor line: King ne kaha, I have a dream, I have a plan nahi. Par yaad rahe, is march ke peeche mahino ki planning thi. Sapne ne log jode, plan ne unhe wahan pahunchaya."
    },
    {
     "facts_used": [],
@@ -882,7 +897,7 @@
      "prompt": "Photorealistic morning scene at a village dairy collection centre in Gujarat, a line of women in bright sarees pouring milk from steel cans into a large collection tank, splashing white milk, calm concrete floor in the lower fifth.",
      "type": "art"
     },
-    "vo": "Gujarat ki Amul ko lijiye, jiska doodh shayad aapke fridge mein hai. Reportedly, uski sanstha ko 3.6 million doodh utpaadak kisaan control karte hain."
+    "vo": "Gujarat ki Amul ko lijiye, jiska doodh shayad aapke fridge mein hai. Reportedly, 3.6 million doodh utpaadak kisaan iske sadasya hain, aur wahi iske maalik hain."
    },
    {
     "facts_used": [
@@ -932,7 +947,7 @@
    },
    {
     "facts_used": [
-     25
+     39
     ],
     "label": "reported",
     "visual": {
@@ -940,7 +955,7 @@
      "prompt": "Photorealistic rural Kenyan village kiosk in afternoon sun, a woman in a bright kitenge receiving folded cash from the shopkeeper, a basic keypad handset lying face-down on the counter, calm dusty ground in the lower fifth.",
      "type": "art"
     },
-    "vo": "M-Pesa mein mobile se ek seedha SMS jaisa sandesh jaata hai, aur paisa pahunch jaata hai. Saal 2012 tak kya hua? Kenya mein lagbhag 17 million account ban chuke the."
+    "vo": "M-Pesa mein mobile se ek seedha SMS jaisa sandesh jaata hai, aur paisa pahunch jaata hai. March 2012 tak kya hua? Kenya mein lagbhag 15 million log ise har mahine chala rahe the."
    },
    {
     "facts_used": [
@@ -1065,7 +1080,7 @@
      "prompt": "Photorealistic 1970s suburban garage with its door half open in afternoon light, a workbench with soldering tools and loose circuit parts inside, a bicycle leaning on the wall, calm driveway in the lower fifth, no logos.",
      "type": "art"
     },
-    "vo": "Ek misaal. April 1976 mein Steve Jobs, Steve Wozniak aur Ronald Wayne ne Apple shuru ki. Kuch hi din mein Wayne ne apna hissa 800 dollar mein waapas bech diya."
+    "vo": "Ek misaal. April 1976 mein Steve Jobs, Steve Wozniak aur Ronald Wayne ne Apple shuru ki. Kuch hi din mein Wayne ne 800 dollar lekar apna 10 percent hissa chhod diya."
    },
    {
     "facts_used": [
@@ -1081,7 +1096,7 @@
    },
    {
     "facts_used": [
-     34
+     40
     ],
     "label": "reported",
     "visual": {
@@ -1089,7 +1104,7 @@
      "prompt": "Photorealistic early 1900s factory floor with rows of wooden aircraft wings being assembled by workers in aprons, sunlight pouring through high windows, calm wooden floor in the lower fifth.",
      "type": "art"
     },
-    "vo": "Aur Wright bhai bhi sirf sapne par nahi chale. Saal 1909 mein, unhone apna patent nayi Wright Company ko 100,000 dollar cash mein becha. Matlab wajah aur kamaai, dono saath chalti hain."
+    "vo": "Aur Wright bhai bhi sirf sapne par nahi chale. Saal 1909 mein unhone apna patent nayi Wright Company ko diya: badle mein 100,000 dollar cash, company mein hissa, aur har jahaz par royalty. Wajah aur kamaai, dono saath chalti hain."
    },
    {
     "facts_used": [],
@@ -1099,7 +1114,7 @@
      "prompt": "Photorealistic close-up of an old brass compass on a weathered wooden table, the needle swinging as it settles, soft morning light, calm table surface in the lower fifth.",
      "type": "art"
     },
-    "vo": "Toh critics ke baad kya bachta hai? Golden Circle science ka sabit niyam nahi hai. Yeh ek sawaal hai, jo aapko apne kaam ke baare mein khud se poochna hai."
+    "vo": "Toh critics ke baad kya bachta hai? Golden Circle science ka sabit niyam nahi hai. 'Kyun' raasta dikhata hai, 'kaise' bharosa banata hai, aur 'kya' saabit karta hai ki aap sach mein de sakte ho."
    },
    {
     "facts_used": [
@@ -1112,7 +1127,7 @@
      "prompt": "Photorealistic museum hall with an old wooden biplane hanging from the high ceiling, visitors small below seen from behind, soft daylight from skylights, calm polished floor in the lower fifth.",
      "type": "art"
     },
-    "vo": "Record mein itna hi hai: sabse zyada paisa Langley ke paas tha, aur hawa mein pehle Wright bhai pahunche. Uski wajah kya thi, yeh Sinek ki apni padhaai hai."
+    "vo": "Record mein itna hi hai: sabse zyada paisa Langley ke paas tha, aur hawa mein pehle Wright bhai pahunche. Aur Wright bhaiyon ne apni cycle dukaan mein hawa ki surang banakar pankhon ke design khud parkhe the. Jeet sirf 'kyun' se hui, yeh Sinek ki apni padhaai hai."
    },
    {
     "facts_used": [],
@@ -1156,8 +1171,8 @@
    }
   ],
   "short_section": [
-   14,
-   23
+   13,
+   22
   ],
   "thumbnail": {
    "name": "SIMON SINEK",
