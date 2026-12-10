@@ -382,7 +382,7 @@
   "cost": {
    "inr": 189.0,
    "usd": 0.983834,
-   "voice": 62
+   "voice": 63
   },
   "drafts": 2,
   "music": {
@@ -409,7 +409,8 @@
  "reasons": [
   "try 1: disclaimer: Instagram caption must carry the disclaimer",
   "script written; waiting for the founder's yes until 10 Dec 07:30 UTC, then it is voiced and painted as written",
-  "review: redrawing 4 picture(s) before upload"
+  "review: redrawing 4 picture(s) before upload",
+  "voice synthesis failed (402): Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. "
  ],
  "script": {
   "captions": {
@@ -1281,7 +1282,7 @@
   },
   "title": "Insaan ne *kapde* kab pehne? Ek joon ne bataya 🧵"
  },
- "status": "voiced",
+ "status": "failed-voice",
  "timings": [
   0.0,
   5.638,
@@ -1369,6 +1370,6 @@
   "voice": "voice_1kn3blc2u13l",
   "weekly": true
  },
- "updated": "2026-12-10T14:16:39+00:00",
+ "updated": "2026-12-10T15:53:40+00:00",
  "writer": "claude"
 }
