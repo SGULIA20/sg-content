@@ -380,17 +380,36 @@
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.918502,
-   "voice": 0
+   "inr": 189.0,
+   "usd": 0.983834,
+   "voice": 62
   },
-  "drafts": 2
+  "drafts": 2,
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Cherry Blossom"
+  },
+  "sound": "track",
+  "watch": {
+   "best_change": "The louse promised in the first second doesn't come back until about 2:09 (frame 8), after a long detour on fur. Move the louse-DNA reveal much earlier, or tighten the 25–129s stretch, so the hook pays off before viewers drift away.",
+   "issues": 8,
+   "opening": 7,
+   "verdict": "fix"
+  },
+  "watch_redo": [
+   29,
+   33,
+   40,
+   43
+  ]
  },
  "kind": "long",
  "publish_day": "2026-12-11",
  "reasons": [
   "try 1: disclaimer: Instagram caption must carry the disclaimer",
-  "script written; waiting for the founder's yes until 10 Dec 07:30 UTC, then it is voiced and painted as written"
+  "script written; waiting for the founder's yes until 10 Dec 07:30 UTC, then it is voiced and painted as written",
+  "review: redrawing 4 picture(s) before upload"
  ],
  "script": {
   "captions": {
@@ -810,7 +829,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic exterior of a limestone cave in the snowy Altai mountains of Siberia, pine forest, cold blue light, lower fifth plain snow",
+     "prompt": "Photorealistic exterior of a limestone cave in the snowy Altai mountains of Siberia, pine forest, cold blue light, lower fifth plain snow. Correction after review: Show a close-up of a thin bone needle with its eye visible, and shorten the tag.",
      "type": "art"
     },
     "vo": "Lekin dhaage ke chhed wali asli sui mili Siberia ki Denisova gufa mein. Pakshi ki haddi se bani ek patli si sui, jaisi aaj aapke ghar ke dabbe mein hoti hai."
@@ -861,7 +880,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic wide view of a misty prehistoric European valley with smoke rising from scattered campfires, dawn light, lower fifth plain meadow",
+     "prompt": "Photorealistic wide view of a misty prehistoric European valley with smoke rising from scattered campfires, dawn light, lower fifth plain meadow. Correction after review: Use an image of Neanderthal or Denisovan hands twisting cord or holding a needle.",
      "type": "art"
     },
     "vo": "Yaani dhaaga, rassi aur sui akele hamari prajati ki khoj nahi thi. Kapdon ki is kahani mein kai purane insaani parivaaron ke haath lage the."
@@ -948,7 +967,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view of a dry cave interior in the rocky hills of Armenia, an excavation pit with brushes and trowels, warm lamplight, lower fifth plain cave floor",
+     "prompt": "Photorealistic view of a dry cave interior in the rocky hills of Armenia, an excavation pit with brushes and trowels, warm lamplight, lower fifth plain cave floor. Correction after review: Cut to a close-up of the Areni-1 leather shoe as the line names it.",
      "type": "art"
     },
     "vo": "Armenia ki Areni-1 gufa, saal 2008. Khudai karne walon ko mitti mein chamde ka ek joota mila, ek hi tukde se bana, aur behad achhi haalat mein."
@@ -987,7 +1006,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic close view of a scientist's gloved hands lifting a tiny thread sample with tweezers into a glass vial, clean lab light, lower fifth plain white bench",
+     "prompt": "Photorealistic close view of a scientist's gloved hands lifting a tiny thread sample with tweezers into a glass vial, clean lab light, lower fifth plain white bench. Correction after review: Name and show the dress being dated, or fix the line so it clearly refers to the object just introduced.",
      "type": "art"
     },
     "vo": "Pehle ise kam purana maana gaya tha. Phir Oxford University ne nayi jaanch ki. Nateeja aaya, dress 5,000 saal se zyada purani hai. Aur yeh baat 95 percent bharose se kahi gayi."
@@ -1262,8 +1281,71 @@
   },
   "title": "Insaan ne *kapde* kab pehne? Ek joon ne bataya 🧵"
  },
- "status": "written",
- "timings": [],
+ "status": "voiced",
+ "timings": [
+  0.0,
+  5.638,
+  11.955,
+  17.517,
+  24.225,
+  35.076,
+  45.095,
+  54.31,
+  63.329,
+  73.385,
+  84.39,
+  95.878,
+  106.517,
+  117.182,
+  127.529,
+  136.133,
+  145.077,
+  156.552,
+  165.34,
+  175.026,
+  186.045,
+  194.725,
+  204.802,
+  213.504,
+  222.734,
+  234.189,
+  243.385,
+  255.859,
+  265.956,
+  274.678,
+  285.066,
+  295.727,
+  306.813,
+  318.768,
+  329.629,
+  337.647,
+  346.891,
+  359.024,
+  369.839,
+  378.638,
+  389.327,
+  400.084,
+  410.125,
+  420.302,
+  432.176,
+  442.981,
+  454.477,
+  464.071,
+  473.245,
+  482.121,
+  493.487,
+  506.785,
+  518.252,
+  529.379,
+  542.441,
+  552.695,
+  562.761,
+  574.344,
+  585.207,
+  596.017,
+  608.914,
+  618.335
+ ],
  "topic": {
   "allowed_sources": [
    "nature.com",
@@ -1284,8 +1366,9 @@
   "target_minutes": 12,
   "title": "Insaan ne kapde pehenna kab aur kyun shuru kiya?",
   "viral": true,
+  "voice": "voice_1kn3blc2u13l",
   "weekly": true
  },
- "updated": "2026-12-07T14:23:25+00:00",
+ "updated": "2026-12-10T14:16:39+00:00",
  "writer": "claude"
 }
