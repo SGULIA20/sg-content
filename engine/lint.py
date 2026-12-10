@@ -49,6 +49,32 @@ SLOW_OPENING = re.compile(r"^\W*(subah|raat|shaam|dopahar|aaj|kal|ek din|ek baar
                           r"results ka din|bhai|papa|mummy|beta|beti|behen|wife)\b", re.I)
 
 
+IMAGINE_OPENING = re.compile(r"^\W*(socho|sochiye|socho ki|imagine|kalpana|aapke ghar|aapne kabhi|ek din|ek baar|saal \d+|in \d{4}|dadi|nani|maa)\b", re.I)
+EVERYDAY_FIRST = {"ek", "mandir", "ghar", "aap", "aapka", "aapke", "aapki", "hum", "hamare", "yeh", "woh", "kya", "kyun", "kaise", "jab", "agar",
+                  "toh", "har", "koi", "kabhi", "sab", "log", "bachche", "school", "khaane", "raat", "subah", "the", "a", "your", "you", "when", "if"}
+BELIEF_WRONG = re.compile(r"\b(nahi|galat|jhooth|myth|wrong|never|not)\b", re.I)
+
+
+def check_opening(piece: Piece) -> list:
+    """The first sentence of every Short (founder, 10 Dec 2026: 'Yes 2nd': the hook rule enforced, not only advised). Shorts that
+    opened with a famous name and a big number, or with 'the famous belief is wrong', lost about 39% of viewers in 3 seconds; those
+    that opened with 'Socho...', a family scene or a set-up time lost 53-58% (logs/postmortem.json, 10 Dec 2026)."""
+    hook = str((piece.script or {}).get("hook") or "").strip()
+    first = re.split(r"(?<=[.?!])\s+", hook, maxsplit=1)[0] if hook else ""
+    if not first:
+        return []
+    if IMAGINE_OPENING.search(first) or SLOW_OPENING.search(first):
+        return ["opening: the first sentence sets a scene ('Socho...', a family member, a day or a year). Open on the famous name "
+                "and its biggest number, or say flatly that the famous belief is wrong"]
+    latin = re.findall(r"[A-Za-z]+", first)
+    head = (latin[0] if latin else "")
+    named = re.search(r"[\s'\"(][A-Z]", " " + first[1:]) or (head[:1].isupper() and head.lower() not in EVERYDAY_FIRST)
+    if latin and not (re.search(r"\d", first) or named or BELIEF_WRONG.search(first)):
+        return ["opening: the first sentence has no name, no number and no 'this belief is wrong'. Open on the famous name and its "
+                "biggest number (e.g. 'Voyager 1 dharti se 25.9 arab km door hai'), or say flatly that the famous belief is wrong"]
+    return []
+
+
 def check_hook(piece: Piece) -> list:
     """Shorts open on the claim or the question: short, concrete, not a scene being set."""
     s = piece.script or {}
@@ -335,7 +361,7 @@ def check_script(piece: Piece, banned: dict, prior_scripts: list) -> list:
     if not lo <= words <= hi:
         reasons.append(f"length: {words} words, allowed {lo}-{hi}")
     if piece.kind == "short":
-        reasons += check_hook(piece)
+        reasons += check_hook(piece) + check_opening(piece)
     if scenes:
         share = sum(1 for sc in scenes if (sc.get("visual") or {}).get("type") == "avatar") / len(scenes)
         if share > AVATAR_MAX_SHARE:

@@ -303,3 +303,16 @@ def test_the_disclaimer_is_for_money_videos_only():
     assert lint.money(piece_with("x")) and not lint.money(piece_with("x", channel="arthvan"))
     space.topic["money"] = True
     assert lint.money(space)
+
+
+def test_a_short_opens_on_a_famous_name_and_number_or_a_belief_being_wrong():
+    """Founder, 10 Dec 2026 ('Yes 2nd'): 'Socho' and scene openings lost 53-58% in 3 seconds, name-and-number 39%."""
+    from engine import lint
+    for good in ("Voyager 1 dharti se lagbhag 25.9 arab kilometre door hai. Toh NASA theek kaise karta hai?",
+                 "Char Dham mein Kedarnath hai hi nahi.", "Einstein maths mein kabhi fail nahi hue.",
+                 "Giza ke pyramid gulamon ne banaye? Kabron par likha kuch aur.", "No-Cost EMI par naya phone liya?"):
+        assert lint.check_opening(_hooked(good)) == [], good
+    for bad in ("Socho, aapke khet ke neeche tel ka khazana nikle.", "Dadi kehti thi, hichki aaye toh koi yaad kar raha hai.",
+                "Mandir ki seedhiyon par ek chhota ladka panjon par uchhalta hai.", "Saal 1983, Allahabad ke paas ek khudai.",
+                "Aapke ghar mein bhi koi kehta hai ki game khel kar ameer banunga?"):
+        assert lint.check_opening(_hooked(bad, channel="arthvan")), bad
