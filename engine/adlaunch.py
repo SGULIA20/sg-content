@@ -200,6 +200,9 @@ def resume(cfg: dict | None = None, env=None, notify=telegram.send, call=ads.cal
     cap = int(daily_micros(budget))
     rows = ads.search(cid, "SELECT campaign.id, campaign.name, campaign.status, campaign_budget.amount_micros FROM campaign "
                            "WHERE campaign.name LIKE 'SG test %' AND campaign.status = 'PAUSED'", tok, cfg, call)
+    only = [str(x).lower() for x in (cfg.get("run_only") or [])]         # founder, 10 Dec 2026: resume SG-MYTH-WORLD only, never the ended Learning campaign
+    if only:
+        rows = [r for r in rows if any(x in r["campaign"]["name"].lower() for x in only)]
     ok = [r for r in rows if int(r.get("campaignBudget", {}).get("amountMicros", 0)) <= cap]
     held = [r["campaign"]["name"] for r in rows if r not in ok]
     if not ok:

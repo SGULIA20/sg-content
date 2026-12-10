@@ -14,7 +14,7 @@
   },
   "USD": {
    "monthly_cap": 300,
-   "budget_per_channel": 140
+   "budget_per_channel": 70
   }
  },
  "_limits_note": "Founder, 1 Nov 2026: a 1-month trial without pausing, to 30 Nov 2026; December only if the founder says go after the review. $5 a day per channel (budget_per_channel 70 over the 14-day formula = $5/day), about $310 a month for both; monthly_cap 300: the founder's hard limit per month (1 Nov 2026); the watch pauses both campaigns if a month's spend reaches it. No cost-per-subscriber pause. Earlier: $1.50 a day refused by Google's $5 Demand Gen floor (31 Oct).",
@@ -51,5 +51,6 @@
    ]
   }
  },
- "_ad_text_note": "Founder, 3 Dec 2026 ('do both 2 and 3'): the SG-MYTH ad still said 'Mahabharat, Dwarka aur Harappa' while December's chart is world myths (Trojan Horse, Atlantis...). These words go on the ad whenever its videos are set (engine/advideos.py set_videos). Limits: headline 40, long 90, description 90 characters."
+ "_ad_text_note": "Founder, 3 Dec 2026 ('do both 2 and 3'): the SG-MYTH ad still said 'Mahabharat, Dwarka aur Harappa' while December's chart is world myths (Trojan Horse, Atlantis...). These words go on the ad whenever its videos are set (engine/advideos.py set_videos). Limits: headline 40, long 90, description 90 characters.",
+ "_resume_note": "Founder, 10 Dec 2026: paused in the morning ('yes 4th': stop buying subscribers), then 'Resume SG-MYTH ads at $5 a day' after the report showed the ad's three videos got about 25,000 YouTube views in 7 days for $74. budget_per_channel 70 over the 14-day formula = $5 a day; resume keeps to run_only, so only SG-MYTH-WORLD runs."
 }

@@ -269,3 +269,10 @@ def test_the_goal_is_not_changed_without_a_named_campaign_or_without_the_youtube
     cfg = {**CFG, "run_only": ["SG-MYTH-WORLD"]}
     assert adlaunch.goal(cfg, {}, notify=sent.append, call=_goal_api(calls, [("DOWNLOAD", "APP")]), token="t", live=True) == 1 and not calls
     assert "channel linked" in sent[-1]
+
+
+def test_resume_keeps_to_run_only():
+    """Founder, 10 Dec 2026: 'Resume SG-MYTH ads at $5 a day'; the ended Learning with SG campaign stays off."""
+    calls, sent = [], []
+    adlaunch.resume({**CFG, "run_only": ["test 2"]}, {}, notify=sent.append, call=_resume_api(calls, [1_000_000, 1_000_000]), token="t")
+    assert [op["update"]["resourceName"][-1] for op in calls[0][1]["operations"]] == ["2"]
