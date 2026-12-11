@@ -290,9 +290,9 @@
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
+   "inr": 114.0,
    "usd": 0.469838,
-   "voice": 0
+   "voice": 69
   },
   "drafts": 1
  },
@@ -301,7 +301,8 @@
  "reasons": [
   "script written; waiting for the founder's yes until 11 Dec 07:30 UTC, then it is voiced and painted as written",
   "10 Dec 2026: script approved by the founder ('Noah yes')",
-  "founder 10 Dec 2026 ('Yes 1,3'): opening rewritten to the first-sentence rule (was 'Saal 1929, dakshin Iraq ka purana shehar Ur.')"
+  "founder 10 Dec 2026 ('Yes 1,3'): opening rewritten to the first-sentence rule (was 'Saal 1929, dakshin Iraq ka purana shehar Ur.')",
+  "image budget of ₹300 reached for 2026-12-11"
  ],
  "script": {
   "captions": {
@@ -1230,7 +1231,7 @@
   },
   "title": "Noah ki *baadh* ka saboot mila? 🤯"
  },
- "status": "written",
+ "status": "failed-art",
  "timings": [],
  "topic": {
   "allowed_sources": [
@@ -1255,8 +1256,9 @@
   "target_minutes": 14,
   "title": "Noah's Ark: Kya duniya ke sabse bade flood ki kahani ka koi saboot hai?",
   "viral": true,
+  "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-08T07:46:25+00:00",
+ "updated": "2026-12-11T14:01:34+00:00",
  "writer": "claude"
 }
