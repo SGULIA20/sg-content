@@ -51,6 +51,10 @@ def brand(channel: str, piece=None) -> dict:
             "cta_html": "<b>SUBSCRIBE</b> and share" if en else "<b>SUBSCRIBE</b> aur share karo"}
 
 
+END_FADE_S = 0.4             # the end card comes up out of black after the last scene fades (11 Dec 2026: the cut to it was abrupt)
+LAST_FADE_S = 0.6
+
+
 def end_card(piece, size: tuple, out_dir: Path) -> Path:
     """A still end card held for END_S seconds, same bands and colours as the story."""
     w, h = size
@@ -59,7 +63,7 @@ def end_card(piece, size: tuple, out_dir: Path) -> Path:
                                     "credit": VOICE_CREDIT.get(piece.channel, "")},
                        Path(out_dir) / "end.png", size)
     out = Path(out_dir) / "end.mp4"
-    _run(["-loop", "1", "-framerate", str(FPS), "-i", str(png), "-t", f"{END_S:.2f}", "-vf", f"scale={w}:{h},format=yuv420p",
+    _run(["-loop", "1", "-framerate", str(FPS), "-i", str(png), "-t", f"{END_S:.2f}", "-vf", f"scale={w}:{h},fade=t=in:st=0:d={END_FADE_S},format=yuv420p",
           "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-r", str(FPS), str(out)])
     return out
 
@@ -127,7 +131,7 @@ def cut_filter(seconds: float, index: int, w: int, ph: int) -> str:
 def scene(panel: Path, seconds: float, size: tuple, out: Path, title_png: Path, cue_overlays: list, chip: Path | None = None,
           logo_png: Path | None = None, watermark_png: Path | None = None, punch: bool = False, shade_png: Path | None = None,
           full: bool = False, camera: tuple | None = None, shade_y: int | None = None, top: int | None = None, side: int | None = None,
-          cuts: int | None = None) -> Path:
+          cuts: int | None = None, fade_out: float = 0.0) -> Path:
     """Panel with push-in below the title band; long videos keep a black caption band below, Shorts (shade_png given) run the
     picture to the bottom with a shadow under the captions. Optional evidence chip, caption cues overlaid."""
     w, h = size
@@ -173,6 +177,9 @@ def scene(panel: Path, seconds: float, size: tuple, out: Path, title_png: Path, 
         inputs += ["-loop", "1", "-i", str(png)]
         chain += f";{last}[{k}:v]overlay={x}:{y}:shortest=1:enable='between(t,{s:.3f},{e:.3f})'[o{k}]"
         last = f"[o{k}]"
+    if fade_out > 0:                                          # the last scene fades into the end card (founder, 11 Dec 2026: 'yes A B C')
+        chain += f";{last}fade=t=out:st={max(0.0, frames / FPS - fade_out):.3f}:d={fade_out:.2f}[fd]"
+        last = "[fd]"
     out = Path(out)
     out.parent.mkdir(parents=True, exist_ok=True)
     _run([*inputs, "-filter_complex", chain, "-map", last, "-t", f"{frames / FPS:.3f}", "-r", str(FPS),
@@ -192,6 +199,26 @@ def geometry(size: tuple, short: bool, full: bool) -> dict:
         return {"cap": (w, LONG_CAP_H), "cap_y": h - LONG_CAP_H - 24, "shade": (w, LONG_SHADE_H), "shade_y": h - LONG_SHADE_H,
                 "top": LONG_TOP, "side": LONG_SIDE}
     return {"cap": (w, band_h), "cap_y": h - band_h, "shade": None, "shade_y": 0, "top": band_h + 30, "side": 30}
+
+
+def two_shot(first: Path, second: Path, seconds: float, size: tuple, out: Path, index: int) -> Path:
+    """One line shown as two pictures (founder, 11 Dec 2026: 'yes D and E'): the first for the first half, a hard cut, then the second,
+    each with its own camera move. A silent clip of the panel's size; the scene frame lays captions and badges over it."""
+    w, ph = size
+    total = max(1, int(round(seconds * FPS)))
+    half = total // 2
+    parts = []
+    for k, (pic, n) in enumerate(((first, half), (second, total - half))):
+        z, x, y = camera_expr(CAMERA_PATHS[(index + k) % len(CAMERA_PATHS)], max(1, n), 1 if k == 0 else -1)
+        parts.append(f"[{k}:v]scale={w * 2}:{ph * 2}:force_original_aspect_ratio=increase,crop={w * 2}:{ph * 2},"
+                     f"zoompan=z='{z}':d={max(1, n)}:x='{x}':y='{y}':s={w}x{ph}:fps={FPS},trim=end_frame={max(1, n)},setpts=PTS-STARTPTS,setsar=1[p{k}]")
+    chain = ";".join(parts) + ";[p0][p1]concat=n=2:v=1:a=0[v]"
+    out = Path(out)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    _run(["-i", str(first), "-i", str(second),                    # one frame each: zoompan makes the n frames of each half
+          "-filter_complex", chain, "-map", "[v]", "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
+          "-pix_fmt", "yuv420p", "-an", str(out)])
+    return out
 
 
 CAMERA_PATHS = ("push", "glide", "pull", "rise")             # full-screen long videos: a strong pan or zoom per scene, done by ffmpeg (fast)
@@ -323,6 +350,7 @@ def build(piece, lines: list, panels: list, size: tuple, out_dir: Path) -> Path:
     big_badge = logo(piece.channel, 600)
     layers_on = short and not full and layers.apply(piece)               # the painted Shorts' layer test (engine/layers.py); the full-screen frame has pills
     n_scenes = len(panels)
+    seconds_at = set(piece.ids.get("seconds") or [])               # lines with a second picture (engine/picturefix.py, 11 Dec 2026)
     depths = moving_depths(panels) if (full and short) else None # 3D-film movement on every Short picture when the depth tool is installed
     for i, (panel, dur, (wav, d), start, scene_d) in enumerate(zip(panels, durations, lines, starts, piece.script["scenes"])):
         if depths and depths[i] is not None:
@@ -352,13 +380,17 @@ def build(piece, lines: list, panels: list, size: tuple, out_dir: Path) -> Path:
                 cards.render("label", {"label": scene_d["label"]}, chip, (400, 90))
         if full and chip is not None:                                # on the pill's row, just above the captions (11 Nov 2026: off the faces)
             overlays.append((chip, geo["side"], geo["cap_y"] - opening.PILL_SIZE_H - 16, 0.0, dur)); chip = None
-        cam = None
+        cam, scene_cuts = None, (i if opening.cuts_on(piece) and i not in (piece.ids.get("scene_clips") or []) else None)
+        second = Path(panel).with_name(Path(panel).stem + "b.png")
+        if not short and i in seconds_at and second.exists() and Path(panel).suffix.lower() != ".mp4":
+            panel = two_shot(panel, second, dur, (w, h if full else int(h * PANEL)), out_dir / f"two{i:02d}.mp4", i)
+            scene_cuts = None                                        # two pictures, each with its own move: no framing cuts on top
         if full and not short and Path(panel).suffix.lower() != ".mp4":      # a long: a strong pan or zoom, a different path each scene
             cam = camera_expr(CAMERA_PATHS[i % len(CAMERA_PATHS)], max(1, int(round(dur * FPS))), 1 if (i // len(CAMERA_PATHS)) % 2 == 0 else -1)
         clips.append(scene(panel, dur, size, out_dir / f"scene{i:02d}.mp4", title_png, overlays, chip=chip, logo_png=badge,
                            watermark_png=big_badge, punch=(i == 0 and short), shade_png=shade, full=full, camera=cam,
                            shade_y=geo["shade_y"] if shade else None, top=geo["top"], side=geo["side"],
-                           cuts=i if opening.cuts_on(piece) and i not in (piece.ids.get("scene_clips") or []) else None))   # his clips carry their own cuts
+                           cuts=scene_cuts, fade_out=LAST_FADE_S if i == n_scenes - 1 else 0.0))   # his clips carry their own cuts
     if full and short:                                               # the pictures that move behind the founder in his intro (engine/intro.py)
         intro_background(piece, panels, size, out_dir, title_png, shade, badge, pills, depths)
         for f in out_dir.glob("move*.mp4"):

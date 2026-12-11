@@ -1,8 +1,8 @@
 """The look check (founder, 5 Dec 2026: "What's the need of mine to identify everything", "Yes look check"). The reviews scored our Reels
 7 to 9 out of 10 while they were dark and stretched into slow motion; nothing measured how a video looks. Before upload every video is now
 measured: how bright it is, how many of its seconds are very dark, how often the picture changes, and which of the founder's clips are
-played slower than SLOW_BELOW. A dark Short is lifted toward the normal range in one pass; a long is measured and reported only (its frame
-is dark by design). The founder is told in one line when something was lifted or flagged. Never stops a video.
+played slower than SLOW_BELOW. A dark Short is lifted toward the normal range in one pass; a long is measured and reported only: since 11 Dec 2026
+its pictures are lifted one by one before assembly instead (engine/picturefix.py, founder: 'yes D and E'). The founder is told in one line when something was lifted or flagged. Never stops a video.
 
 The targets are starting values (a bright phone video sits near 110-140 of 255; our Reels of 3-5 Dec measured 73-91) and are to be tuned
 against the benchmark X-rays in logs/xray/.

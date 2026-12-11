@@ -155,3 +155,31 @@ def test_the_founders_moving_clip_takes_the_place_of_a_scenes_painting(tmp_path)
     (d / "01.mp4").write_bytes(b"x" * 60_000); (d / "02.mp4").write_bytes(b"tiny")              # a broken upload is not used
     out = sf.scene_clips(piece, panels, tmp_path / "scenes")
     assert out == [panels[0], d / "01.mp4", panels[2]] and piece.ids["scene_clips"] == [1]
+
+
+def _mean(video, second):
+    from PIL import Image, ImageStat
+    import io
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{second:.2f}", "-i", str(video), "-frames:v", "1", "-f", "image2pipe", "-vcodec", "png", "-"],
+                         capture_output=True, check=True).stdout
+    return ImageStat.Stat(Image.open(io.BytesIO(raw)).convert("RGB").crop((100, 300, 1800, 700))).mean
+
+
+def test_a_long_line_shows_its_second_picture_halfway_and_the_last_scene_fades_into_the_end_card(tmp_path):
+    """Founder, 11 Dec 2026: 'yes A B C', 'yes D and E' (two pictures a line; no abrupt cut to the end card)."""
+    p = pieces.Piece(id="2026-12-15-sglearning-long", channel="sglearning", kind="long", publish_day=date(2026, 12, 15))
+    p.script = {"title": "t", "hook": "h", "end_question": "q", "cards": [], "carousel": False,
+                "scenes": [{"vo": "Pehla adhyay.", "visual": {"type": "art", "prompt": "x"}, "facts_used": [], "label": "reported"},
+                           {"vo": "Doosra adhyay.", "visual": {"type": "art", "prompt": "y"}, "facts_used": [], "label": "reported"}],
+                "captions": {"youtube": {"title": "t", "description": "d", "tags": []}}}
+    p.ids["seconds"] = [0]
+    lines = [(_tone(tmp_path / "v0.wav", 4.8), 4.8), (_tone(tmp_path / "v1.wav", 2.4), 2.4)]
+    panels = [_png(tmp_path / "p0.png", 1920, 1080, "red"), _png(tmp_path / "p1.png", 1920, 1080, "white")]
+    _png(tmp_path / "p0b.png", 1920, 1080, "blue")                   # the second picture of line 0
+    out = storyframe.build(p, lines, panels, (1920, 1080), tmp_path / "out")
+    first_end = p.timings[1]
+    r0, _g0, b0 = _mean(out, 0.5)
+    r1, _g1, b1 = _mean(out, first_end - 0.4)
+    assert r0 > 150 > b0 and b1 > 150 > r1                           # red first, then the blue second picture, inside line 0
+    last_end = p.timings[1] + 2.4 / 1.2 + 0.45                      # spoken 1.2x faster, then the pause
+    assert sum(_mean(out, last_end - 0.12)) < sum(_mean(out, p.timings[1] + 0.4)) * 0.8     # the white last scene fades out

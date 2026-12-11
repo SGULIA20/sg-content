@@ -55,6 +55,7 @@ class Deps:
     slot_holders: Callable = None  # (piece) -> [video ids]: videos already scheduled for this piece's slot (6 Nov 2026: one day, one video)
     audit: Callable = None       # (piece, video) -> the full audit of the finished file, with its sound (engine/audit.py); report only
     intro_notify: Callable = None  # (text) -> None: set, the founder's 10-second avatar intro is asked for before every upload (engine/intro.py, 4 Nov 2026)
+    pictures: Callable = None      # (piece, visuals, deps, out_dir, lines) -> dict: check, real photos, second pictures, dark lifted (engine/picturefix.py, 11 Dec 2026)
     watch: Callable = None         # (piece, video, out_dir) -> None: Claude looks at the finished video before upload, report only (engine/watch.py, 24 Nov 2026)
     look: Callable = None          # (piece, video) -> None: brightness, dark seconds, cuts and slow motion measured before upload; a dark Short is lifted (engine/look.py, 5 Dec 2026)
 
@@ -774,6 +775,11 @@ def _make(piece: Piece, deps: Deps, root: Path = ROOT, dry_run: bool = False, pa
             except Exception as e:                       # the batch path is an optimisation: paint one by one instead
                 print(f"picture batch unavailable ({secrets.scrub(str(e))[:120]}); painting one by one", flush=True)
         visuals = [_visual_for(piece, i, sc, deps, out_dir, size, line=lines[i]) for i, sc in enumerate(script["scenes"])]
+        if deps.pictures is not None and is_story(piece) and not graphics(piece):
+            try:                                                   # founder, 11 Dec 2026: 'yes A B C', 'yes D and E'
+                deps.pictures(piece, visuals, deps, out_dir, lines)
+            except Exception as e:                                 # a bonus step: it never stops a video
+                print(f"pictures step skipped for {piece.id}: {secrets.scrub(str(e))[:200]}", flush=True)
         strips = _source_strips(piece, deps, out_dir, size)
         chips = _label_chips(piece, deps, out_dir)
         credits = {i: deps.render_card("source", {"name": sc["credit"], "date": "photo"}, out_dir / f"credit-{i}.png", (size[0], 120))
@@ -1013,6 +1019,7 @@ def real_deps(root: Path = ROOT, env=None) -> Deps:
                 art_batch=lambda piece, jobs: "now" if due_soon(piece) else artbatch.paint_piece(piece, jobs), voice_check=voice.transcribe,
                 animate_card=newscard.animate, intro_notify=telegram.send, slot_holders=slot_holders_fn,
                 look=lambda piece, video: __import__("engine.look", fromlist=["check"]).check(piece, video, root, notify=telegram.send),
+                pictures=lambda piece, visuals, deps, out_dir, lines: __import__("engine.picturefix", fromlist=["improve"]).improve(piece, visuals, deps, out_dir, lines),
                 watch=lambda piece, video, out_dir: __import__("engine.watch", fromlist=["look"]).look(piece, video, out_dir, notify=telegram.send),
                 audit=lambda piece, video: audit_and_share(piece, video, root))
     # voice.batched (several scenes per TTS request) stays unwired: on 22 Oct 2026 the model's paragraph pauses were not distinct enough

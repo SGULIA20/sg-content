@@ -133,7 +133,7 @@ def blank_share(path: Path, flat: float = 7.0) -> float:
     return best * 4 / h
 
 
-HERO_STYLE = ("Photorealistic cinematic photograph look: natural colours, sharp detail, dramatic natural light, real textures, ultra detailed; "
+HERO_STYLE = ("Photorealistic cinematic photograph look: natural colours, sharp detail, bright natural daylight, real textures, ultra detailed; "
               "not a drawing, not a comic. No text, no watermark, no logo.")
 
 
