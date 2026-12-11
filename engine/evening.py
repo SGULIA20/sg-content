@@ -49,7 +49,16 @@ def fetch_app_log(url: str = APP_LOG_URL) -> list:
     return out
 
 
-def _app_rows(day: date, log: list) -> list:
+def _later(cells: dict, due: datetime, now: datetime | None) -> dict:
+    """A cell still NOT POSTED before its time is not missing yet (founder, 11 Dec 2026: 'Why all this red?', on a card GitHub sent at
+    11:07 WAT instead of 21:03): it reads '⏳ due HH:MM WAT'."""
+    if now is None or now >= due:
+        return cells
+    when = f"⏳ due {due.astimezone(WAT):%H:%M} WAT"
+    return {k: (when if v == NO else v) for k, v in cells.items()}
+
+
+def _app_rows(day: date, log: list, now: datetime | None = None) -> list:
     """Three rows for the app whose day it is: Reel, Post, Story. App posts go out on APP_POST_WEEKDAYS; on other days
     there are no app rows unless something did go out (a festival post), so a day off is never reported as NOT POSTED."""
     today = [e for e in log if e.get("date") == day.isoformat() and e.get("status") == "published"]
@@ -64,9 +73,10 @@ def _app_rows(day: date, log: list) -> list:
     chan = {e["channel"] for e in today if e.get("channel")}
     name = APP_NAMES[app]
     cell = lambda ok: OK if ok else NO
-    return [(f"{name} Reel", {"YouTube": cell(APP_YT[app] in chan), "Instagram": cell(bool(insta.get("reel")))}),
-            (f"{name} Post", {"Instagram": cell(bool(insta.get("post"))), "Threads": cell("threads" in chan)}),             # no LinkedIn: founder, 22 Oct 2026
-            (f"{name} Story", {"Instagram": cell(bool(insta.get("story")))})]
+    due = datetime(day.year, day.month, day.day, 15, 40, tzinfo=WAT)          # the app set goes out at 15:40 WAT
+    return [(f"{name} Reel", _later({"YouTube": cell(APP_YT[app] in chan), "Instagram": cell(bool(insta.get("reel")))}, due, now)),
+            (f"{name} Post", _later({"Instagram": cell(bool(insta.get("post"))), "Threads": cell("threads" in chan)}, due, now)),   # no LinkedIn: founder, 22 Oct 2026
+            (f"{name} Story", _later({"Instagram": cell(bool(insta.get("story")))}, due, now))]
 
 
 def _yt_cell(piece, now: datetime) -> str:
@@ -101,9 +111,12 @@ def _channel_rows(day: date, now: datetime, root: Path) -> list:
         ch = CHANNELS[key]
         if day in slots.publish_dates(key, "long", day, 1):                  # includes the extra long days (slots.EXTRA_LONG_DAYS)
             p = pieces.load(slots.piece_id(day, key, "long"), root)
-            rows.append((f"{label} long video", {"YouTube": _yt_cell(p, now)}))
+            rows.append((f"{label} long video", _later({"YouTube": _yt_cell(p, now)}, slots.publish_at(key, "long", day), now)))
         if day.weekday() in ch.short_days:
-            rows.append((f"{label} Short", _short_cells(pieces.load(slots.piece_id(day, key, "short"), root), now)))
+            cells = _short_cells(pieces.load(slots.piece_id(day, key, "short"), root), now)
+            cells = _later({k: v for k, v in cells.items() if k == "YouTube"}, slots.publish_at(key, "short", day), now) | \
+                _later({k: v for k, v in cells.items() if k != "YouTube"}, slots.utc_for(day, ch.ig_slot_ist), now)
+            rows.append((f"{label} Short", cells))
         if key == "sglearning":                                           # extra Reels from the research cycle (founder, 29 Oct 2026)
             n = 1
             while (p := pieces.load(f"{day.isoformat()}-{key}-x{n}", root)) is not None:
@@ -112,9 +125,9 @@ def _channel_rows(day: date, now: datetime, root: Path) -> list:
     return rows
 
 
-def _personal_row(day: date, log: list) -> tuple:
+def _personal_row(day: date, log: list, now: datetime | None = None) -> tuple:
     done = any(e.get("date") == day.isoformat() and e.get("channel") == "linkedin_personal" and e.get("status") == "published" for e in log)
-    return ("LinkedIn post", {"LinkedIn": OK if done else NO})
+    return ("LinkedIn post", _later({"LinkedIn": OK if done else NO}, datetime(day.year, day.month, day.day, 8, 10, tzinfo=WAT), now))
 
 
 WAT = timezone(timedelta(hours=1))
@@ -156,7 +169,7 @@ def build(day: date | None = None, now: datetime | None = None, root: Path = ROO
     day = day or today_ist()
     now = now or datetime.now(timezone.utc)
     log = fetch_app_log() if log is None else log
-    rows = _app_rows(day, log) + _channel_rows(day, now, root) + ([_personal_row(day, log)] if day.weekday() in LINKEDIN_WEEKDAYS else [])
+    rows = _app_rows(day, log, now) + _channel_rows(day, now, root) + ([_personal_row(day, log, now)] if day.weekday() in LINKEDIN_WEEKDAYS else [])
     missing = sum(1 for _r, cells in rows for v in cells.values() if v.startswith("🔴"))
     head = f"📋 Evening status {day.strftime('%a %d %b %Y')}" + (" — all posted ✅" if missing == 0 else f" — {missing} NOT POSTED 🔴")
     lines = [head, ""]
@@ -179,10 +192,12 @@ def build(day: date | None = None, now: datetime | None = None, root: Path = ROO
 def card_day(now: datetime | None = None) -> date:
     """The day the 9 pm card reports: the founder's day in Lagos. The card goes out at 21:03 WAT, which is already 01:33 the next day in
     India, so keying on India's date (as before 23 Oct 2026) reported tomorrow's empty slots as NOT POSTED. A run delayed past midnight WAT
-    still reports the day that just ended: before 05:00 WAT counts as the previous day."""
+    still reports the day that just ended: before 05:00 WAT counts as the previous day. 11 Dec 2026: GitHub fired the 21:03 card at
+    11:07 WAT the next morning and it reported the new day, all red; any run before 18:00 WAT is a late card for the day before."""
     from zoneinfo import ZoneInfo
     now = now or datetime.now(timezone.utc)
-    return (now.astimezone(ZoneInfo("Africa/Lagos")) - timedelta(hours=5)).date()
+    lagos = now.astimezone(ZoneInfo("Africa/Lagos"))
+    return lagos.date() if lagos.hour >= 18 else lagos.date() - timedelta(days=1)
 
 
 def main(argv=None) -> int:

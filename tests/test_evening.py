@@ -91,7 +91,8 @@ def test_a_card_run_after_midnight_in_lagos_still_reports_the_day_that_ended():
     late = datetime(2026, 10, 24, 23, 30, tzinfo=timezone.utc)         # 00:30 WAT on 25 Oct: a late run, the day that ended is still the 24th
     assert evening.card_day(late).isoformat() == "2026-10-24"
     assert evening.card_day(datetime(2026, 10, 25, 3, 59, tzinfo=timezone.utc)).isoformat() == "2026-10-24"   # 04:59 WAT
-    assert evening.card_day(datetime(2026, 10, 25, 4, 0, tzinfo=timezone.utc)).isoformat() == "2026-10-25"    # 05:00 WAT: a new day
+    assert evening.card_day(datetime(2026, 10, 25, 10, 7, tzinfo=timezone.utc)).isoformat() == "2026-10-24"   # 11:07 WAT: still yesterday's late card
+    assert evening.card_day(datetime(2026, 10, 25, 17, 0, tzinfo=timezone.utc)).isoformat() == "2026-10-25"   # 18:00 WAT: today's card
 
 
 def test_no_app_rows_on_a_day_without_app_posts(monkeypatch):
@@ -121,3 +122,15 @@ def test_extra_reels_get_their_own_rows_on_the_9pm_card(tmp_path):
 def test_tomorrow_plan_shows_the_extra_reels():
     assert "up to 1 extra Learning with SG Reel from the research cycle (slots 08:30, 12:00, 18:15)" in evening.tomorrow_plan(date(2026, 10, 29))
     assert "up to 3 extra Learning with SG Reels" in evening.tomorrow_plan(date(2026, 10, 30))
+
+
+def test_a_post_not_due_yet_reads_due_not_red(tmp_path):
+    """Founder, 11 Dec 2026: 'Why all this red?': the card came at 11:07 WAT and every later post of the day was NOT POSTED."""
+    from engine import evening
+    from datetime import date
+    day = date(2026, 12, 11)
+    noon = datetime(2026, 12, 11, 11, 7, tzinfo=timezone.utc)
+    text = evening.build(day, now=noon, root=tmp_path, log=[])
+    assert "due 15:40 WAT" in text and "1 NOT POSTED" in text and "LinkedIn: 🔴 NOT POSTED" in text   # only his 08:10 post was due
+    night = datetime(2026, 12, 11, 20, 3, tzinfo=timezone.utc)
+    assert "NOT POSTED 🔴" in evening.build(day, now=night, root=tmp_path, log=[])

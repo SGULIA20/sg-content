@@ -39,7 +39,9 @@ jobs:
           python-version: '3.12'
           cache: pip
       - name: Restore the voice and picture caches
-        uses: actions/cache@v5
+        # founder, 11 Dec 2026 ('yes cache fix'): read the main build's cache, never save over it. A long side run that restored an
+        # older cache and saved it after the build made it the newest, so the next build re-voiced the Kapde long (10 Dec).
+        uses: actions/cache/restore@v5
         with:
           path: cache
           key: sg-cache-${{ github.run_id }}
