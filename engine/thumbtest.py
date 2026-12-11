@@ -32,6 +32,13 @@ def step(piece, now: datetime, token: str, root: Path = ROOT, call=youtube.call,
     """Moves one long video's test on by at most one step; returns what happened ('' when nothing was due)."""
     out = Path(root) / "out" / piece.id
     test = piece.topic.get("thumb_test") or {}
+    mine = Path(root) / "inbox" / "thumb" / f"{piece.id}.jpg"
+    if mine.exists() and test.get("winner") != "founder":       # founder, 11 Dec 2026: 'I gave you thumbnail so why used this?' His stays
+        if test and not set_thumb(token, piece.ids["yt_id"], mine):    # a test ran, so B may still be up (A was not always on disk)
+            return ""
+        piece.topic["thumb_test"] = {**test, "phase": "done", "winner": "founder"}
+        pieces.save(piece, root)
+        return f"{piece.id}: your thumbnail stays (no test)"
     if test.get("phase") == "done" or (not test and not (out / "thumb_b.jpg").exists()):
         return ""                                                            # finished, or made before 23 Oct with no second thumbnail
     piece.topic["thumb_test"] = test
@@ -59,12 +66,19 @@ def step(piece, now: datetime, token: str, root: Path = ROOT, call=youtube.call,
     return ""
 
 
+def _his_back_due(p, root: Path) -> bool:
+    """An older long that a test touched although he had sent his own thumbnail (before 11 Dec 2026): his goes back once."""
+    t = p.topic.get("thumb_test") or {}
+    return bool(t) and t.get("winner") != "founder" and (Path(root) / "inbox" / "thumb" / f"{p.id}.jpg").exists()
+
+
 def run(root: Path = ROOT, now: datetime | None = None, env=None, call=youtube.call, set_thumb=youtube.set_thumbnail) -> list:
     now = now or datetime.now(timezone.utc)
     done = []
     for ch in CHANNELS:
         longs = [p for p in pieces.list_all(root) if p.channel == ch and p.kind == "long" and p.ids.get("yt_id")
-                 and p.status in ("uploaded", "posted") and not p.topic.get("adopted") and (now.date() - p.publish_day).days <= 14]
+                 and p.status in ("uploaded", "posted") and not p.topic.get("adopted")
+                 and ((now.date() - p.publish_day).days <= 14 or _his_back_due(p, root))]
         if not longs:
             continue
         token = youtube.access_token(ch, env)
