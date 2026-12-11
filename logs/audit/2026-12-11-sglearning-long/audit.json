@@ -1,0 +1,27 @@
+{
+ "score": 7,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 377,
+   "kind": "picture-words",
+   "what": "A craftsman carving a bear figurine is shown while narration discusses clothing patterns carved on Venus figurines.",
+   "fix": "Replace visual with close-ups of textile textures carved on Venus figurines."
+  },
+  {
+   "at": 440,
+   "kind": "picture-words",
+   "what": "Mehrgarh is depicted as a Middle Eastern hillside citadel rather than a flat Indus Neolithic settlement.",
+   "fix": "Use historically accurate reconstruction of Mehrgarh mud-brick dwellings."
+  },
+  {
+   "at": 631,
+   "kind": "ending",
+   "what": "The final graphic card cuts in abruptly immediately after narration ends.",
+   "fix": "Add a smooth fade transition between the final scene and end card."
+  }
+ ],
+ "strongest": "The pacing and audio-visual synchronization effectively explain complex genetic and archaeological timelines.",
+ "weakest": "Several AI-generated historical backdrops contain inaccurate regional architecture and subject mismatches.",
+ "lines_heard": 62
+}
