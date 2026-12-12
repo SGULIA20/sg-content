@@ -1,0 +1,454 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,86,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.50,Default,,0,0,0,,Noah ki baadh ka saboot zameen
+Dialogue: 0,0:00:01.50,0:00:02.44,Default,,0,0,0,,ke neeche mil gaya?
+Dialogue: 0,0:00:02.44,0:00:04.51,Default,,0,0,0,,1929 mein Iraq ke Ur shehar
+Dialogue: 0,0:00:04.51,0:00:06.20,Default,,0,0,0,,mein Leonard Woolley ki team khodte
+Dialogue: 0,0:00:06.20,0:00:08.27,Default,,0,0,0,,khodte achanak ek aisi parat tak
+Dialogue: 0,0:00:08.27,0:00:08.84,Default,,0,0,0,,pahunchi,
+Dialogue: 0,0:00:08.84,0:00:11.09,Default,,0,0,0,,jahan insaanon ke saare nishaan khatam
+Dialogue: 0,0:00:11.09,0:00:11.47,Default,,0,0,0,,ho gaye.
+Dialogue: 0,0:00:11.92,0:00:12.85,Default,,0,0,0,,Neeche sirf silt thi,
+Dialogue: 0,0:00:12.85,0:00:14.53,Default,,0,0,0,,yaani nadi ke paani ki laayi
+Dialogue: 0,0:00:14.53,0:00:15.28,Default,,0,0,0,,baareek mitti.
+Dialogue: 0,0:00:15.28,0:00:15.84,Default,,0,0,0,,Na thikra,
+Dialogue: 0,0:00:15.84,0:00:16.22,Default,,0,0,0,,na raakh,
+Dialogue: 0,0:00:16.22,0:00:17.90,Default,,0,0,0,,aur yeh parat 3.5 metre moti
+Dialogue: 0,0:00:17.90,0:00:18.27,Default,,0,0,0,,nikli.
+Dialogue: 0,0:00:18.27,0:00:20.14,Default,,0,0,0,,Kya yahi Noah ki mahapralay thi?
+Dialogue: 0,0:00:20.59,0:00:21.68,Default,,0,0,0,,Us silt ke neeche phir se
+Dialogue: 0,0:00:21.68,0:00:23.38,Default,,0,0,0,,ek purani basti shuru hoti hai.
+Dialogue: 0,0:00:23.38,0:00:24.93,Default,,0,0,0,,Woolley ko yakeen hone lagta hai
+Dialogue: 0,0:00:24.93,0:00:26.78,Default,,0,0,0,,ki unhone wahi mahapralay dhoondh li,
+Dialogue: 0,0:00:26.78,0:00:28.33,Default,,0,0,0,,jiska zikr Genesis aur Quran mein
+Dialogue: 0,0:00:28.33,0:00:28.48,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:28.93,0:00:30.42,Default,,0,0,0,,Lekin aage ki khudai ne kuch
+Dialogue: 0,0:00:30.42,0:00:31.08,Default,,0,0,0,,aur hi kaha.
+Dialogue: 0,0:00:31.08,0:00:31.74,Default,,0,0,0,,Aur aakhir mein,
+Dialogue: 0,0:00:31.74,0:00:33.23,Default,,0,0,0,,British Museum ki woh mitti ki
+Dialogue: 0,0:00:33.23,0:00:33.56,Default,,0,0,0,,tablet,
+Dialogue: 0,0:00:33.56,0:00:35.70,Default,,0,0,0,,jispar kashti banane ka tareeka likha
+Dialogue: 0,0:00:35.70,0:00:35.87,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:36.32,0:00:37.88,Default,,0,0,0,,Woolley ke mutabiq yeh mitti ek
+Dialogue: 0,0:00:37.88,0:00:38.82,Default,,0,0,0,,hi baar mein jami thi,
+Dialogue: 0,0:00:38.82,0:00:40.54,Default,,0,0,0,,aur Euphrates nadi ki mitti jaisi
+Dialogue: 0,0:00:40.54,0:00:40.70,Default,,0,0,0,,thi.
+Dialogue: 0,0:00:40.70,0:00:41.64,Default,,0,0,0,,Unka andaaza tha,
+Dialogue: 0,0:00:41.64,0:00:43.05,Default,,0,0,0,,nadi ufan kar yahan sab kuch
+Dialogue: 0,0:00:43.05,0:00:43.67,Default,,0,0,0,,dubo gayi thi.
+Dialogue: 0,0:00:44.12,0:00:45.76,Default,,0,0,0,,Aur yahin se shuru hoti hai
+Dialogue: 0,0:00:45.76,0:00:46.49,Default,,0,0,0,,ek lambi khoj,
+Dialogue: 0,0:00:46.49,0:00:47.95,Default,,0,0,0,,jisme har baar zameen Noah ki
+Dialogue: 0,0:00:47.95,0:00:49.60,Default,,0,0,0,,baadh ka saboot deti dikhti hai,
+Dialogue: 0,0:00:49.60,0:00:51.06,Default,,0,0,0,,aur har baar agli khudai kuch
+Dialogue: 0,0:00:51.06,0:00:51.97,Default,,0,0,0,,aur hi kehti hai.
+Dialogue: 0,0:00:52.42,0:00:53.07,Default,,0,0,0,,Genesis,
+Dialogue: 0,0:00:53.07,0:00:55.22,Default,,0,0,0,,yaani Torah aur Bible ki pehli
+Dialogue: 0,0:00:55.22,0:00:55.65,Default,,0,0,0,,kitaab,
+Dialogue: 0,0:00:55.65,0:00:57.16,Default,,0,0,0,,mein Ishwar Noah naam ke ek
+Dialogue: 0,0:00:57.16,0:00:58.67,Default,,0,0,0,,aadmi ko hukm dete hain:
+Dialogue: 0,0:00:58.67,0:01:00.83,Default,,0,0,0,,lakdi ki ek vishaal kashti banao,
+Dialogue: 0,0:01:00.83,0:01:02.12,Default,,0,0,0,,jise ark kehte hain.
+Dialogue: 0,0:01:02.57,0:01:03.57,Default,,0,0,0,,Naap bhi likha hai:
+Dialogue: 0,0:01:03.57,0:01:04.97,Default,,0,0,0,,300 cubit lambi.
+Dialogue: 0,0:01:04.97,0:01:06.96,Default,,0,0,0,,Cubit yaani kohni se beech wali
+Dialogue: 0,0:01:06.96,0:01:08.56,Default,,0,0,0,,ungli tak ka purana naap,
+Dialogue: 0,0:01:08.56,0:01:10.76,Default,,0,0,0,,toh yeh kashti lagbhag 137 metre
+Dialogue: 0,0:01:10.76,0:01:11.56,Default,,0,0,0,,ki banti hai.
+Dialogue: 0,0:01:12.01,0:01:13.69,Default,,0,0,0,,Kashti ke andar alag alag manzilein
+Dialogue: 0,0:01:13.69,0:01:13.83,Default,,0,0,0,,hain,
+Dialogue: 0,0:01:13.83,0:01:14.54,Default,,0,0,0,,poori lakdi ki,
+Dialogue: 0,0:01:14.54,0:01:16.22,Default,,0,0,0,,aur Genesis ke mutabiq yahi kashti
+Dialogue: 0,0:01:16.22,0:01:17.91,Default,,0,0,0,,us parivaar ka sahara banegi jo
+Dialogue: 0,0:01:17.91,0:01:19.31,Default,,0,0,0,,aane wali pralay se bachega.
+Dialogue: 0,0:01:19.76,0:01:20.93,Default,,0,0,0,,Phir aasmaan barasta hai,
+Dialogue: 0,0:01:20.93,0:01:21.77,Default,,0,0,0,,paani chadhta hai,
+Dialogue: 0,0:01:21.77,0:01:23.60,Default,,0,0,0,,aur Genesis ke mutabiq dharti par
+Dialogue: 0,0:01:23.60,0:01:24.61,Default,,0,0,0,,jeevan doob jaata hai,
+Dialogue: 0,0:01:24.61,0:01:26.11,Default,,0,0,0,,sirf kashti ke andar wale bach
+Dialogue: 0,0:01:26.11,0:01:26.78,Default,,0,0,0,,nikalte hain.
+Dialogue: 0,0:01:27.22,0:01:29.07,Default,,0,0,0,,Mahinon baad paani utarne lagta hai,
+Dialogue: 0,0:01:29.07,0:01:30.61,Default,,0,0,0,,kashti ka tala zameen ko chhoota
+Dialogue: 0,0:01:30.61,0:01:30.77,Default,,0,0,0,,hai,
+Dialogue: 0,0:01:30.77,0:01:31.85,Default,,0,0,0,,aur Genesis kehta hai,
+Dialogue: 0,0:01:31.85,0:01:33.70,Default,,0,0,0,,kashti Ararat ke pahadon par aakar
+Dialogue: 0,0:01:33.70,0:01:34.00,Default,,0,0,0,,tik gayi.
+Dialogue: 0,0:01:34.45,0:01:34.82,Default,,0,0,0,,Yeh naam,
+Dialogue: 0,0:01:34.82,0:01:35.36,Default,,0,0,0,,Ararat,
+Dialogue: 0,0:01:35.36,0:01:37.00,Default,,0,0,0,,baad mein khojiyon ka sabse bada
+Dialogue: 0,0:01:37.00,0:01:38.09,Default,,0,0,0,,nishana banega.
+Dialogue: 0,0:01:38.09,0:01:40.08,Default,,0,0,0,,Lekin isi kashti ki kahani ek
+Dialogue: 0,0:01:40.08,0:01:41.36,Default,,0,0,0,,aur granth mein ek dard bhare
+Dialogue: 0,0:01:41.36,0:01:42.45,Default,,0,0,0,,mod ke saath aati hai.
+Dialogue: 0,0:01:42.90,0:01:44.31,Default,,0,0,0,,Quran ki Surah Hud mein Noah
+Dialogue: 0,0:01:44.31,0:01:45.02,Default,,0,0,0,,ka naam Nuh hai.
+Dialogue: 0,0:01:45.02,0:01:46.08,Default,,0,0,0,,Paani chadh raha hai,
+Dialogue: 0,0:01:46.08,0:01:46.78,Default,,0,0,0,,kashti taiyaar hai,
+Dialogue: 0,0:01:46.78,0:01:48.55,Default,,0,0,0,,aur kinaare par unka ek beta
+Dialogue: 0,0:01:48.55,0:01:49.08,Default,,0,0,0,,khada hai,
+Dialogue: 0,0:01:49.08,0:01:50.67,Default,,0,0,0,,jo chadhne se mana kar deta
+Dialogue: 0,0:01:50.67,0:01:50.85,Default,,0,0,0,,hai.
+Dialogue: 0,0:01:51.30,0:01:53.09,Default,,0,0,0,,Surah Hud ke mutabiq beta kehta
+Dialogue: 0,0:01:53.09,0:01:53.25,Default,,0,0,0,,hai:
+Dialogue: 0,0:01:53.25,0:01:54.72,Default,,0,0,0,,'Main kisi pahad par panaah le
+Dialogue: 0,0:01:54.72,0:01:55.04,Default,,0,0,0,,loonga,
+Dialogue: 0,0:01:55.04,0:01:56.67,Default,,0,0,0,,jo mujhe paani se bacha lega.'
+Dialogue: 0,0:01:56.67,0:01:58.30,Default,,0,0,0,,Aur woh oonchi chattanon ki taraf
+Dialogue: 0,0:01:58.30,0:01:58.95,Default,,0,0,0,,mud jaata hai.
+Dialogue: 0,0:01:59.40,0:02:00.76,Default,,0,0,0,,Nuh ka jawab Surah Hud mein
+Dialogue: 0,0:02:00.76,0:02:01.10,Default,,0,0,0,,darj hai:
+Dialogue: 0,0:02:01.10,0:02:02.29,Default,,0,0,0,,'Aaj Allah ke hukm se koi
+Dialogue: 0,0:02:02.29,0:02:03.48,Default,,0,0,0,,bachane wala nahi,
+Dialogue: 0,0:02:03.48,0:02:05.01,Default,,0,0,0,,siwaay uske jis par woh reham
+Dialogue: 0,0:02:05.01,0:02:05.36,Default,,0,0,0,,kare.'
+Dialogue: 0,0:02:05.81,0:02:06.95,Default,,0,0,0,,Aur phir ek lehar baap aur
+Dialogue: 0,0:02:06.95,0:02:08.25,Default,,0,0,0,,bete ke beech aa jaati hai.
+Dialogue: 0,0:02:08.25,0:02:09.40,Default,,0,0,0,,Surah Hud ke shabdon mein,
+Dialogue: 0,0:02:09.40,0:02:11.03,Default,,0,0,0,,woh beta doobne walon mein shaamil
+Dialogue: 0,0:02:11.03,0:02:11.36,Default,,0,0,0,,ho gaya.
+Dialogue: 0,0:02:11.81,0:02:12.85,Default,,0,0,0,,Phir hukm aata hai:
+Dialogue: 0,0:02:12.85,0:02:13.48,Default,,0,0,0,,'Aye zameen,
+Dialogue: 0,0:02:13.48,0:02:14.94,Default,,0,0,0,,apna paani nigal le,
+Dialogue: 0,0:02:14.94,0:02:15.78,Default,,0,0,0,,aur aye aasmaan,
+Dialogue: 0,0:02:15.78,0:02:17.45,Default,,0,0,0,,tham ja.' Paani utarta hai,
+Dialogue: 0,0:02:17.45,0:02:19.54,Default,,0,0,0,,aur kashti Judi pahad par aakar
+Dialogue: 0,0:02:19.54,0:02:20.37,Default,,0,0,0,,tik jaati hai.
+Dialogue: 0,0:02:20.82,0:02:22.54,Default,,0,0,0,,Ek granth Ararat ka naam leta
+Dialogue: 0,0:02:22.54,0:02:22.74,Default,,0,0,0,,hai,
+Dialogue: 0,0:02:22.74,0:02:23.69,Default,,0,0,0,,doosra Judi ka,
+Dialogue: 0,0:02:23.69,0:02:25.22,Default,,0,0,0,,aur dono naam aaj bhi khojiyon
+Dialogue: 0,0:02:25.22,0:02:26.18,Default,,0,0,0,,ke naqshon par hain.
+Dialogue: 0,0:02:26.18,0:02:27.90,Default,,0,0,0,,Par kya yeh kahani in granthon
+Dialogue: 0,0:02:27.90,0:02:29.05,Default,,0,0,0,,se bhi purani hai?
+Dialogue: 0,0:02:29.50,0:02:30.58,Default,,0,0,0,,Iraq ka Nippur shehar.
+Dialogue: 0,0:02:30.58,0:02:32.73,Default,,0,0,0,,University of Pennsylvania ki khudai mein
+Dialogue: 0,0:02:32.73,0:02:34.42,Default,,0,0,0,,mitti ki ek tooti tablet nikalti
+Dialogue: 0,0:02:34.42,0:02:34.57,Default,,0,0,0,,hai,
+Dialogue: 0,0:02:34.57,0:02:35.49,Default,,0,0,0,,cuneiform mein likhi,
+Dialogue: 0,0:02:35.49,0:02:37.33,Default,,0,0,0,,yaani geeli mitti par nukeeli kalam
+Dialogue: 0,0:02:37.33,0:02:38.41,Default,,0,0,0,,daba kar likhi lipi.
+Dialogue: 0,0:02:38.86,0:02:40.70,Default,,0,0,0,,Arno Poebel naam ke vidwaan ise
+Dialogue: 0,0:02:40.70,0:02:41.26,Default,,0,0,0,,padhte hain,
+Dialogue: 0,0:02:41.26,0:02:43.10,Default,,0,0,0,,aur usme pralay se bachne wala
+Dialogue: 0,0:02:43.10,0:02:44.02,Default,,0,0,0,,ek nayak milta hai,
+Dialogue: 0,0:02:44.02,0:02:44.57,Default,,0,0,0,,Ziusudra.
+Dialogue: 0,0:02:44.57,0:02:46.60,Default,,0,0,0,,Tablet lagbhag 1600 BCE ki hai,
+Dialogue: 0,0:02:46.60,0:02:48.81,Default,,0,0,0,,yaani Isa se 1600 saal pehle.
+Dialogue: 0,0:02:49.26,0:02:51.52,Default,,0,0,0,,Phir aata hai Gilgamesh ka mahakavya,
+Dialogue: 0,0:02:51.52,0:02:54.15,Default,,0,0,0,,Mesopotamia ki ek aur purani kahani.
+Dialogue: 0,0:02:54.15,0:02:55.85,Default,,0,0,0,,Uski ek tablet mein devta Ea,
+Dialogue: 0,0:02:55.85,0:02:57.73,Default,,0,0,0,,Utnapishtim naam ke aadmi ko hukm
+Dialogue: 0,0:02:57.73,0:02:58.29,Default,,0,0,0,,dete hain:
+Dialogue: 0,0:02:58.29,0:02:59.23,Default,,0,0,0,,ek jahaz banao.
+Dialogue: 0,0:02:59.68,0:03:01.08,Default,,0,0,0,,Aur yeh jahaz lamba nahi,
+Dialogue: 0,0:03:01.08,0:03:02.12,Default,,0,0,0,,ek poora cube hai,
+Dialogue: 0,0:03:02.12,0:03:03.52,Default,,0,0,0,,har taraf 120 cubit,
+Dialogue: 0,0:03:03.52,0:03:04.57,Default,,0,0,0,,andar kai manzilein,
+Dialogue: 0,0:03:04.57,0:03:06.31,Default,,0,0,0,,jaise paani par tairta hua lakdi
+Dialogue: 0,0:03:06.31,0:03:07.36,Default,,0,0,0,,ka ek vishaal dabba.
+Dialogue: 0,0:03:07.81,0:03:09.27,Default,,0,0,0,,Toofan din raat chalta hai.
+Dialogue: 0,0:03:09.27,0:03:11.14,Default,,0,0,0,,Hawa aur baadh sab nigal leti
+Dialogue: 0,0:03:11.14,0:03:11.35,Default,,0,0,0,,hai,
+Dialogue: 0,0:03:11.35,0:03:13.22,Default,,0,0,0,,aur aakhir mein tablet kehti hai:
+Dialogue: 0,0:03:13.22,0:03:14.89,Default,,0,0,0,,'naav ko Nimush pahad ne thaam
+Dialogue: 0,0:03:14.89,0:03:15.10,Default,,0,0,0,,liya,
+Dialogue: 0,0:03:15.10,0:03:16.14,Default,,0,0,0,,woh hil na saki.'
+Dialogue: 0,0:03:16.59,0:03:17.54,Default,,0,0,0,,Ab sawaal uthta hai:
+Dialogue: 0,0:03:17.54,0:03:19.60,Default,,0,0,0,,kya Genesis ki kahani Atrahasis aur
+Dialogue: 0,0:03:19.60,0:03:22.13,Default,,0,0,0,,Gilgamesh jaise Mesopotamia ke mahakavyon se
+Dialogue: 0,0:03:22.13,0:03:22.29,Default,,0,0,0,,aayi,
+Dialogue: 0,0:03:22.29,0:03:23.87,Default,,0,0,0,,ya sab ek hi purani zubaani
+Dialogue: 0,0:03:23.87,0:03:25.46,Default,,0,0,0,,kahani se alag alag nikle?
+Dialogue: 0,0:03:25.91,0:03:26.79,Default,,0,0,0,,Kuch vidwaan kehte hain,
+Dialogue: 0,0:03:26.79,0:03:28.86,Default,,0,0,0,,Genesis ki kahani Atrahasis par tiki
+Dialogue: 0,0:03:28.86,0:03:29.01,Default,,0,0,0,,hai.
+Dialogue: 0,0:03:29.01,0:03:29.75,Default,,0,0,0,,Doosre kehte hain,
+Dialogue: 0,0:03:29.75,0:03:31.67,Default,,0,0,0,,yeh poore ilaake ki saanjhi parampara
+Dialogue: 0,0:03:31.67,0:03:31.81,Default,,0,0,0,,thi.
+Dialogue: 0,0:03:31.81,0:03:32.85,Default,,0,0,0,,Faisla aaj tak nahi hua.
+Dialogue: 0,0:03:33.30,0:03:34.82,Default,,0,0,0,,Lekin agar itne logon ne,
+Dialogue: 0,0:03:34.82,0:03:35.66,Default,,0,0,0,,itni sadiyon tak,
+Dialogue: 0,0:03:35.66,0:03:36.51,Default,,0,0,0,,ek baadh ki baat ki,
+Dialogue: 0,0:03:36.51,0:03:38.20,Default,,0,0,0,,toh zameen mein uska nishaan hona
+Dialogue: 0,0:03:38.20,0:03:38.53,Default,,0,0,0,,chahiye.
+Dialogue: 0,0:03:38.53,0:03:39.89,Default,,0,0,0,,Wapas chalte hain Ur ke us
+Dialogue: 0,0:03:39.89,0:03:40.39,Default,,0,0,0,,gadde mein.
+Dialogue: 0,0:03:40.84,0:03:42.29,Default,,0,0,0,,Woolley ki khudai British Museum aur
+Dialogue: 0,0:03:42.29,0:03:44.45,Default,,0,0,0,,University of Pennsylvania ki saanjhi khudai
+Dialogue: 0,0:03:44.45,0:03:44.60,Default,,0,0,0,,thi,
+Dialogue: 0,0:03:44.60,0:03:45.90,Default,,0,0,0,,aur Woolley ne duniya ko bataya
+Dialogue: 0,0:03:45.90,0:03:47.34,Default,,0,0,0,,ki Ur ki yeh mitti mahapralay
+Dialogue: 0,0:03:47.34,0:03:48.06,Default,,0,0,0,,ki nishani hai.
+Dialogue: 0,0:03:48.51,0:03:49.87,Default,,0,0,0,,Lekin ek shehar ki mitti se
+Dialogue: 0,0:03:49.87,0:03:51.38,Default,,0,0,0,,poori duniya ki baat kaise kahi
+Dialogue: 0,0:03:51.38,0:03:51.53,Default,,0,0,0,,jaaye?
+Dialogue: 0,0:03:51.53,0:03:53.19,Default,,0,0,0,,Isliye doosre purane shehron mein bhi
+Dialogue: 0,0:03:53.19,0:03:53.80,Default,,0,0,0,,kudaal chali,
+Dialogue: 0,0:03:53.80,0:03:55.16,Default,,0,0,0,,aur wahan se alag jawab aaya.
+Dialogue: 0,0:03:55.60,0:03:56.15,Default,,0,0,0,,Shuruppak,
+Dialogue: 0,0:03:56.15,0:03:57.78,Default,,0,0,0,,jise aaj Tell Fara kehte hain.
+Dialogue: 0,0:03:57.78,0:03:59.23,Default,,0,0,0,,Penn Museum ke Erich Schmidt ki
+Dialogue: 0,0:03:59.23,0:04:00.50,Default,,0,0,0,,team wahan bhi baadh ki ek
+Dialogue: 0,0:04:00.50,0:04:01.41,Default,,0,0,0,,parat dhoondhti hai,
+Dialogue: 0,0:04:01.41,0:04:03.22,Default,,0,0,0,,purani basti ki parton ke beech
+Dialogue: 0,0:04:03.22,0:04:03.77,Default,,0,0,0,,dabi hui.
+Dialogue: 0,0:04:04.22,0:04:06.08,Default,,0,0,0,,Kish shehar mein Oxford University aur
+Dialogue: 0,0:04:06.08,0:04:07.32,Default,,0,0,0,,Field Museum ki khudai ko bhi
+Dialogue: 0,0:04:07.32,0:04:08.41,Default,,0,0,0,,baadh ki partein milti hain,
+Dialogue: 0,0:04:08.41,0:04:08.87,Default,,0,0,0,,ek nahi,
+Dialogue: 0,0:04:08.87,0:04:09.96,Default,,0,0,0,,alag alag baadhon ki,
+Dialogue: 0,0:04:09.96,0:04:11.20,Default,,0,0,0,,har ek alag zamaane ki.
+Dialogue: 0,0:04:11.65,0:04:13.43,Default,,0,0,0,,Phir in parton ki umar milaayi
+Dialogue: 0,0:04:13.43,0:04:13.62,Default,,0,0,0,,gayi,
+Dialogue: 0,0:04:13.62,0:04:14.81,Default,,0,0,0,,aur tasveer palat gayi.
+Dialogue: 0,0:04:14.81,0:04:16.98,Default,,0,0,0,,Ur ki badi baadh lagbhag 3500
+Dialogue: 0,0:04:16.98,0:04:17.57,Default,,0,0,0,,BCE ki thi,
+Dialogue: 0,0:04:17.57,0:04:19.35,Default,,0,0,0,,aur Kish ki saari baadhein usse
+Dialogue: 0,0:04:19.35,0:04:20.13,Default,,0,0,0,,kaafi baad ki.
+Dialogue: 0,0:04:20.58,0:04:21.95,Default,,0,0,0,,Yeh baadhein ek saath aayi hi
+Dialogue: 0,0:04:21.95,0:04:22.53,Default,,0,0,0,,nahi thi.
+Dialogue: 0,0:04:22.53,0:04:24.47,Default,,0,0,0,,Inke beech lagbhag 900 saal tak
+Dialogue: 0,0:04:24.47,0:04:25.25,Default,,0,0,0,,ka faasla tha,
+Dialogue: 0,0:04:25.25,0:04:26.03,Default,,0,0,0,,alag samay,
+Dialogue: 0,0:04:26.03,0:04:27.00,Default,,0,0,0,,alag ilaake,
+Dialogue: 0,0:04:27.00,0:04:28.36,Default,,0,0,0,,nadi ka alag ufaan.
+Dialogue: 0,0:04:28.81,0:04:30.11,Default,,0,0,0,,Matlab Ur ki mitti sach mein
+Dialogue: 0,0:04:30.11,0:04:30.92,Default,,0,0,0,,ek bhayanak baadh thi,
+Dialogue: 0,0:04:30.92,0:04:32.21,Default,,0,0,0,,jisne shehar ko dubo diya,
+Dialogue: 0,0:04:32.21,0:04:34.15,Default,,0,0,0,,lekin woh poore Mesopotamia ki ek
+Dialogue: 0,0:04:34.15,0:04:34.80,Default,,0,0,0,,baadh nahi thi,
+Dialogue: 0,0:04:34.80,0:04:36.42,Default,,0,0,0,,poori duniya ki toh bilkul nahi.
+Dialogue: 0,0:04:36.87,0:04:38.02,Default,,0,0,0,,Toh kya Noah ki kashti ka
+Dialogue: 0,0:04:38.02,0:04:38.68,Default,,0,0,0,,koi nishaan hai?
+Dialogue: 0,0:04:38.68,0:04:40.17,Default,,0,0,0,,Kuch khojiyon ne nadiyon ki mitti
+Dialogue: 0,0:04:40.17,0:04:41.99,Default,,0,0,0,,chhodi aur pahadon ka rasta pakda,
+Dialogue: 0,0:04:41.99,0:04:43.64,Default,,0,0,0,,wahin jahan granth kehte hain kashti
+Dialogue: 0,0:04:43.64,0:04:44.14,Default,,0,0,0,,ruki thi.
+Dialogue: 0,0:04:44.59,0:04:46.20,Default,,0,0,0,,Turkey ke ek pahad par kashti
+Dialogue: 0,0:04:46.20,0:04:47.28,Default,,0,0,0,,ke aakaar ki chattan,
+Dialogue: 0,0:04:47.28,0:04:48.36,Default,,0,0,0,,kya yahi Noah's Ark hai?
+Dialogue: 0,0:04:48.36,0:04:49.61,Default,,0,0,0,,Mount Tendürek ki dhalaan par,
+Dialogue: 0,0:04:49.61,0:04:50.69,Default,,0,0,0,,Doğubayazıt ke paas,
+Dialogue: 0,0:04:50.69,0:04:52.31,Default,,0,0,0,,zameen se ek naav jaisa aakaar
+Dialogue: 0,0:04:52.31,0:04:52.84,Default,,0,0,0,,ubhra hai.
+Dialogue: 0,0:04:53.29,0:04:55.18,Default,,0,0,0,,Ise Durupınar site kehte hain.
+Dialogue: 0,0:04:55.18,0:04:56.71,Default,,0,0,0,,Lambai lagbhag 164 metre,
+Dialogue: 0,0:04:56.71,0:04:57.91,Default,,0,0,0,,aur ek sira nukeela,
+Dialogue: 0,0:04:57.91,0:04:59.62,Default,,0,0,0,,bilkul kisi jahaz ki naak jaisa,
+Dialogue: 0,0:04:59.62,0:05:00.82,Default,,0,0,0,,oonche pahadon ke beech.
+Dialogue: 0,0:05:01.27,0:05:03.05,Default,,0,0,0,,Isko kashti maanne walon ka daawa
+Dialogue: 0,0:05:03.05,0:05:04.50,Default,,0,0,0,,tha ki andar lohe ke kunde
+Dialogue: 0,0:05:04.50,0:05:04.67,Default,,0,0,0,,hain,
+Dialogue: 0,0:05:04.67,0:05:05.96,Default,,0,0,0,,pathar ban chuki lakdi hai,
+Dialogue: 0,0:05:05.96,0:05:07.42,Default,,0,0,0,,aur radar mein zameen ke neeche
+Dialogue: 0,0:05:07.42,0:05:09.03,Default,,0,0,0,,kamron jaisi deewarein dikhti hain.
+Dialogue: 0,0:05:09.48,0:05:11.68,Default,,0,0,0,,Phir geologist Lorence Collins aur David
+Dialogue: 0,0:05:11.68,0:05:12.95,Default,,0,0,0,,Fasold ne ise jaancha.
+Dialogue: 0,0:05:12.95,0:05:13.69,Default,,0,0,0,,Aur twist yeh hai,
+Dialogue: 0,0:05:13.69,0:05:15.33,Default,,0,0,0,,Fasold khud kabhi is jagah ko
+Dialogue: 0,0:05:15.33,0:05:16.98,Default,,0,0,0,,Noah ki kashti maanne walon mein
+Dialogue: 0,0:05:16.98,0:05:17.16,Default,,0,0,0,,the.
+Dialogue: 0,0:05:17.61,0:05:19.02,Default,,0,0,0,,Lohe ka jo 'kunda' bataya gaya
+Dialogue: 0,0:05:19.02,0:05:19.17,Default,,0,0,0,,tha,
+Dialogue: 0,0:05:19.17,0:05:20.89,Default,,0,0,0,,microscope ke neeche woh ghise hue
+Dialogue: 0,0:05:20.89,0:05:22.46,Default,,0,0,0,,jwalamukhi khanijon ka nikla,
+Dialogue: 0,0:05:22.46,0:05:24.18,Default,,0,0,0,,yaani jwalamukhi ke pathar ka hi
+Dialogue: 0,0:05:24.18,0:05:24.65,Default,,0,0,0,,ek tukda.
+Dialogue: 0,0:05:25.10,0:05:26.76,Default,,0,0,0,,Aur jo deewarein lohe se jadi
+Dialogue: 0,0:05:26.76,0:05:27.25,Default,,0,0,0,,lagti thi,
+Dialogue: 0,0:05:27.25,0:05:29.74,Default,,0,0,0,,woh limonite aur magnetite jaise khanijon
+Dialogue: 0,0:05:29.74,0:05:30.89,Default,,0,0,0,,ki kudrati dhaariyan thi,
+Dialogue: 0,0:05:30.89,0:05:32.55,Default,,0,0,0,,chattan ki tirchhi parton ke andar.
+Dialogue: 0,0:05:33.00,0:05:34.35,Default,,0,0,0,,Zameen mein lambi nali gaad kar
+Dialogue: 0,0:05:34.35,0:05:35.86,Default,,0,0,0,,mitti ke namoone nikaale gaye,
+Dialogue: 0,0:05:35.86,0:05:36.92,Default,,0,0,0,,jinhe core kehte hain.
+Dialogue: 0,0:05:36.92,0:05:38.57,Default,,0,0,0,,Kisi bhi namoone mein lakdi nahi
+Dialogue: 0,0:05:38.57,0:05:38.88,Default,,0,0,0,,mili,
+Dialogue: 0,0:05:38.88,0:05:39.33,Default,,0,0,0,,na asli,
+Dialogue: 0,0:05:39.33,0:05:40.08,Default,,0,0,0,,na pathar bani.
+Dialogue: 0,0:05:40.53,0:05:42.52,Default,,0,0,0,,Lagbhag 5 metre neeche nali kudrati
+Dialogue: 0,0:05:42.52,0:05:43.51,Default,,0,0,0,,chattan se takra gayi.
+Dialogue: 0,0:05:43.51,0:05:46.15,Default,,0,0,0,,Geologist Salih Bayraktutan ne use ophiolite
+Dialogue: 0,0:05:46.15,0:05:46.48,Default,,0,0,0,,bataya,
+Dialogue: 0,0:05:46.48,0:05:48.80,Default,,0,0,0,,yaani jwalamukhi se bani purani chattan.
+Dialogue: 0,0:05:49.25,0:05:50.44,Default,,0,0,0,,Toh yeh naav bani kaise?
+Dialogue: 0,0:05:50.44,0:05:52.16,Default,,0,0,0,,Chattan ki partein dono taraf se
+Dialogue: 0,0:05:52.16,0:05:52.84,Default,,0,0,0,,neeche mud gayi,
+Dialogue: 0,0:05:52.84,0:05:54.21,Default,,0,0,0,,jise syncline kehte hain,
+Dialogue: 0,0:05:54.21,0:05:55.75,Default,,0,0,0,,aur katav ne upar ka hissa
+Dialogue: 0,0:05:55.75,0:05:56.95,Default,,0,0,0,,ghis kar naav ki shakal de
+Dialogue: 0,0:05:56.95,0:05:57.12,Default,,0,0,0,,di.
+Dialogue: 0,0:05:57.57,0:05:59.49,Default,,0,0,0,,Durupınar ki yeh 'kashti' kisi insaan
+Dialogue: 0,0:05:59.49,0:06:00.28,Default,,0,0,0,,ne nahi banayi.
+Dialogue: 0,0:06:00.28,0:06:01.56,Default,,0,0,0,,Ise zameen ne khud mod kar
+Dialogue: 0,0:06:01.56,0:06:02.68,Default,,0,0,0,,aur ghis kar tarasha hai,
+Dialogue: 0,0:06:02.68,0:06:04.11,Default,,0,0,0,,pahad ki apni kaarigari.
+Dialogue: 0,0:06:04.56,0:06:06.10,Default,,0,0,0,,Pahad ne apna jawab de diya.
+Dialogue: 0,0:06:06.10,0:06:07.97,Default,,0,0,0,,Lekin agar Noah ki kahani kisi
+Dialogue: 0,0:06:07.97,0:06:08.99,Default,,0,0,0,,sachchi baadh ki yaad hai,
+Dialogue: 0,0:06:08.99,0:06:10.01,Default,,0,0,0,,toh woh baadh kahan thi?
+Dialogue: 0,0:06:10.01,0:06:12.06,Default,,0,0,0,,Kuch vaigyanikon ki nazar ek samundar
+Dialogue: 0,0:06:12.06,0:06:12.40,Default,,0,0,0,,par gayi.
+Dialogue: 0,0:06:12.85,0:06:16.20,Default,,0,0,0,,Columbia University ke samundari geologists William
+Dialogue: 0,0:06:16.20,0:06:18.06,Default,,0,0,0,,Ryan aur Walter Pitman ki kahani
+Dialogue: 0,0:06:18.06,0:06:20.11,Default,,0,0,0,,lagbhag 5600 BCE mein le jaati
+Dialogue: 0,0:06:20.11,0:06:20.30,Default,,0,0,0,,hai,
+Dialogue: 0,0:06:20.30,0:06:21.79,Default,,0,0,0,,jab Black Sea samundar nahi,
+Dialogue: 0,0:06:21.79,0:06:23.09,Default,,0,0,0,,meethe paani ki jheel tha.
+Dialogue: 0,0:06:23.54,0:06:25.39,Default,,0,0,0,,Barf ki chaadarein pighal rahi thi,
+Dialogue: 0,0:06:25.39,0:06:27.60,Default,,0,0,0,,Mediterranean ka paani badh raha tha.
+Dialogue: 0,0:06:27.60,0:06:28.70,Default,,0,0,0,,Beech mein thi Bosporus,
+Dialogue: 0,0:06:28.70,0:06:31.10,Default,,0,0,0,,yaani Turkey ki patli samundari gali,
+Dialogue: 0,0:06:31.10,0:06:31.84,Default,,0,0,0,,jo tab band thi,
+Dialogue: 0,0:06:31.84,0:06:32.76,Default,,0,0,0,,ek baandh ki tarah.
+Dialogue: 0,0:06:33.21,0:06:34.82,Default,,0,0,0,,Ryan aur Pitman ke mutabiq ek
+Dialogue: 0,0:06:34.82,0:06:36.25,Default,,0,0,0,,din yeh kudrati baandh toot gaya,
+Dialogue: 0,0:06:36.25,0:06:38.57,Default,,0,0,0,,aur khaara samundari paani poori taaqat
+Dialogue: 0,0:06:38.57,0:06:40.18,Default,,0,0,0,,se meethi jheel mein girne laga.
+Dialogue: 0,0:06:40.63,0:06:42.63,Default,,0,0,0,,Unke hisaab se kinaare ki bastiyan
+Dialogue: 0,0:06:42.63,0:06:44.27,Default,,0,0,0,,doob gayi aur kheti karne wale
+Dialogue: 0,0:06:44.27,0:06:45.00,Default,,0,0,0,,log ujad gaye.
+Dialogue: 0,0:06:45.00,0:06:46.27,Default,,0,0,0,,Aur sawaal uth khada hua:
+Dialogue: 0,0:06:46.27,0:06:47.91,Default,,0,0,0,,kya pralay kathaon ki jad yahi
+Dialogue: 0,0:06:47.91,0:06:48.27,Default,,0,0,0,,baadh thi?
+Dialogue: 0,0:06:48.72,0:06:50.82,Default,,0,0,0,,Phir National Geographic ki ek expedition,
+Dialogue: 0,0:06:50.82,0:06:52.60,Default,,0,0,0,,samundar ke khoji Robert Ballard ke
+Dialogue: 0,0:06:52.60,0:06:52.76,Default,,0,0,0,,saath,
+Dialogue: 0,0:06:52.76,0:06:54.21,Default,,0,0,0,,Turkey ke Sinop shehar ke paas
+Dialogue: 0,0:06:54.21,0:06:55.67,Default,,0,0,0,,Black Sea ki gehraai mein utarti
+Dialogue: 0,0:06:55.67,0:06:55.83,Default,,0,0,0,,hai.
+Dialogue: 0,0:06:56.28,0:06:58.29,Default,,0,0,0,,95 metre gehre paani mein unhe
+Dialogue: 0,0:06:58.29,0:07:00.49,Default,,0,0,0,,ek purana dooba hua kinara milta
+Dialogue: 0,0:07:00.49,0:07:00.67,Default,,0,0,0,,hai,
+Dialogue: 0,0:07:00.67,0:07:01.96,Default,,0,0,0,,aur lakdi ke kuch dhaanche,
+Dialogue: 0,0:07:01.96,0:07:03.97,Default,,0,0,0,,shayad kisi purani basti ke nishaan.
+Dialogue: 0,0:07:04.42,0:07:06.21,Default,,0,0,0,,Samundar ke neeche kabhi ki sukhi
+Dialogue: 0,0:07:06.21,0:07:06.54,Default,,0,0,0,,zameen.
+Dialogue: 0,0:07:06.54,0:07:08.33,Default,,0,0,0,,Kahani poori hoti dikh rahi thi.
+Dialogue: 0,0:07:08.33,0:07:09.95,Default,,0,0,0,,Lekin doosre vaigyanik is baadh ki
+Dialogue: 0,0:07:09.95,0:07:11.58,Default,,0,0,0,,raftaar par hi sawaal utha rahe
+Dialogue: 0,0:07:11.58,0:07:11.74,Default,,0,0,0,,the.
+Dialogue: 0,0:07:12.19,0:07:14.65,Default,,0,0,0,,Valentina Yanko-Hombach aur unke saathi kehte
+Dialogue: 0,0:07:14.65,0:07:14.81,Default,,0,0,0,,hain,
+Dialogue: 0,0:07:14.81,0:07:16.29,Default,,0,0,0,,samundar ke tal ki mitti aur
+Dialogue: 0,0:07:16.29,0:07:16.95,Default,,0,0,0,,microfossil,
+Dialogue: 0,0:07:16.95,0:07:18.91,Default,,0,0,0,,yaani chhote samundari jeevon ke khol,
+Dialogue: 0,0:07:18.91,0:07:20.88,Default,,0,0,0,,dheere badhte paani ki gawahi dete
+Dialogue: 0,0:07:20.88,0:07:21.04,Default,,0,0,0,,hain.
+Dialogue: 0,0:07:21.49,0:07:22.99,Default,,0,0,0,,Unke mutabiq Black Sea mein koi
+Dialogue: 0,0:07:22.99,0:07:24.31,Default,,0,0,0,,achanak pralay nahi aayi.
+Dialogue: 0,0:07:24.31,0:07:25.97,Default,,0,0,0,,Paani ka star dheere dheere badha,
+Dialogue: 0,0:07:25.97,0:07:27.63,Default,,0,0,0,,ya upar neeche hote hue chadha,
+Dialogue: 0,0:07:27.63,0:07:28.96,Default,,0,0,0,,aur yeh behes ab bhi zinda
+Dialogue: 0,0:07:28.96,0:07:29.12,Default,,0,0,0,,hai.
+Dialogue: 0,0:07:29.57,0:07:31.83,Default,,0,0,0,,Woods Hole Oceanographic Institution ke Liviu
+Dialogue: 0,0:07:31.83,0:07:33.48,Default,,0,0,0,,Giosan aur saathi Danube nadi ke
+Dialogue: 0,0:07:33.48,0:07:35.14,Default,,0,0,0,,delta mein 42 metre gehri nali
+Dialogue: 0,0:07:35.14,0:07:35.59,Default,,0,0,0,,gaadte hain,
+Dialogue: 0,0:07:35.59,0:07:37.09,Default,,0,0,0,,aur sadiyon se jami mitti bahar
+Dialogue: 0,0:07:37.09,0:07:37.69,Default,,0,0,0,,nikaalte hain.
+Dialogue: 0,0:07:38.14,0:07:38.98,Default,,0,0,0,,Unka nateeja:
+Dialogue: 0,0:07:38.98,0:07:40.65,Default,,0,0,0,,Black Sea ka paani agar achanak
+Dialogue: 0,0:07:40.65,0:07:41.16,Default,,0,0,0,,badha bhi,
+Dialogue: 0,0:07:41.16,0:07:42.50,Default,,0,0,0,,toh zyada se zyada 5 se
+Dialogue: 0,0:07:42.50,0:07:43.17,Default,,0,0,0,,10 metre,
+Dialogue: 0,0:07:43.17,0:07:45.35,Default,,0,0,0,,mahapralay ke paimaane jaisa kuch nahi.
+Dialogue: 0,0:07:45.79,0:07:48.44,Default,,0,0,0,,University of Washington ke geologist David
+Dialogue: 0,0:07:48.44,0:07:50.38,Default,,0,0,0,,Montgomery ek aur sawaal poochhte hain:
+Dialogue: 0,0:07:50.38,0:07:52.15,Default,,0,0,0,,agar poori dharti ek saath doobi,
+Dialogue: 0,0:07:52.15,0:07:53.74,Default,,0,0,0,,toh chattan ki parton mein uska
+Dialogue: 0,0:07:53.74,0:07:54.62,Default,,0,0,0,,nishaan kahan hai?
+Dialogue: 0,0:07:55.07,0:07:56.16,Default,,0,0,0,,Unke mutabiq jeevashm,
+Dialogue: 0,0:07:56.16,0:07:58.02,Default,,0,0,0,,yaani pathar mein bache purane jeevon
+Dialogue: 0,0:07:58.02,0:07:58.49,Default,,0,0,0,,ke nishaan,
+Dialogue: 0,0:07:58.49,0:07:59.73,Default,,0,0,0,,parton mein samay ke kram se
+Dialogue: 0,0:07:59.73,0:08:00.19,Default,,0,0,0,,jame hain,
+Dialogue: 0,0:08:00.19,0:08:01.75,Default,,0,0,0,,paani mein bhaari halke ke hisaab
+Dialogue: 0,0:08:01.75,0:08:02.21,Default,,0,0,0,,se nahi.
+Dialogue: 0,0:08:02.66,0:08:03.75,Default,,0,0,0,,Montgomery kehte hain,
+Dialogue: 0,0:08:03.75,0:08:05.76,Default,,0,0,0,,geology ko poori dharti dubone wali
+Dialogue: 0,0:08:05.76,0:08:07.00,Default,,0,0,0,,baadh ka saboot nahi milta.
+Dialogue: 0,0:08:07.00,0:08:08.55,Default,,0,0,0,,Lekin unki kitaab ka sandesh tha
+Dialogue: 0,0:08:08.55,0:08:09.79,Default,,0,0,0,,ki Bible aur vigyan saath saath
+Dialogue: 0,0:08:09.79,0:08:10.41,Default,,0,0,0,,reh sakte hain.
+Dialogue: 0,0:08:10.86,0:08:11.84,Default,,0,0,0,,Toh asli raaz yeh hai:
+Dialogue: 0,0:08:11.84,0:08:13.31,Default,,0,0,0,,kya itni pralay kathayein ek hi
+Dialogue: 0,0:08:13.31,0:08:14.78,Default,,0,0,0,,purani mahabaadh ki yaad hain,
+Dialogue: 0,0:08:14.78,0:08:16.42,Default,,0,0,0,,ya alag alag nadiyon ki alag
+Dialogue: 0,0:08:16.42,0:08:17.39,Default,,0,0,0,,alag tabaahi ki?
+Dialogue: 0,0:08:17.39,0:08:18.87,Default,,0,0,0,,Iska jawab ab tak kisi ke
+Dialogue: 0,0:08:18.87,0:08:19.36,Default,,0,0,0,,paas nahi.
+Dialogue: 0,0:08:19.81,0:08:20.75,Default,,0,0,0,,Aur ab woh tablet,
+Dialogue: 0,0:08:20.75,0:08:22.44,Default,,0,0,0,,jiska vaada shuru mein hua tha.
+Dialogue: 0,0:08:22.44,0:08:23.75,Default,,0,0,0,,London ka British Museum.
+Dialogue: 0,0:08:23.75,0:08:25.64,Default,,0,0,0,,Curator Irving Finkel ke haath mein
+Dialogue: 0,0:08:25.64,0:08:27.33,Default,,0,0,0,,mitti ki ek chhoti tablet hai,
+Dialogue: 0,0:08:27.33,0:08:28.83,Default,,0,0,0,,lagbhag 1750 BCE ki.
+Dialogue: 0,0:08:29.28,0:08:30.99,Default,,0,0,0,,Isme bhi pralay ki ek kahani
+Dialogue: 0,0:08:30.99,0:08:31.16,Default,,0,0,0,,hai,
+Dialogue: 0,0:08:31.16,0:08:32.35,Default,,0,0,0,,Noah ki kahani jaisi.
+Dialogue: 0,0:08:32.35,0:08:33.72,Default,,0,0,0,,Lekin isme kuch aur bhi hai:
+Dialogue: 0,0:08:33.72,0:08:35.43,Default,,0,0,0,,naav banane ki seedhi hidaayatein,
+Dialogue: 0,0:08:35.43,0:08:37.30,Default,,0,0,0,,jaise kisi kaarigar ke liye likhi
+Dialogue: 0,0:08:37.30,0:08:37.64,Default,,0,0,0,,gayi hon.
+Dialogue: 0,0:08:38.09,0:08:39.33,Default,,0,0,0,,Aur yeh naav lambi nahi,
+Dialogue: 0,0:08:39.33,0:08:39.69,Default,,0,0,0,,gol hai,
+Dialogue: 0,0:08:39.69,0:08:40.57,Default,,0,0,0,,coracle jaisi,
+Dialogue: 0,0:08:40.57,0:08:41.99,Default,,0,0,0,,yaani tokri jaisi gol naav,
+Dialogue: 0,0:08:41.99,0:08:43.76,Default,,0,0,0,,aur use paani se bachane ke
+Dialogue: 0,0:08:43.76,0:08:44.47,Default,,0,0,0,,liye bitumen,
+Dialogue: 0,0:08:44.47,0:08:45.71,Default,,0,0,0,,yaani kudrati daamar,
+Dialogue: 0,0:08:45.71,0:08:46.59,Default,,0,0,0,,ka lep lagta hai.
+Dialogue: 0,0:08:47.04,0:08:48.84,Default,,0,0,0,,Yaani pralay ki sabse purani kashtiyon
+Dialogue: 0,0:08:48.84,0:08:49.73,Default,,0,0,0,,mein se ek ka naksha,
+Dialogue: 0,0:08:49.73,0:08:51.22,Default,,0,0,0,,Iraq ki nadiyon par chalti asli
+Dialogue: 0,0:08:51.22,0:08:52.12,Default,,0,0,0,,naavon se milta hai,
+Dialogue: 0,0:08:52.12,0:08:53.46,Default,,0,0,0,,wahi nadiyan jinki baadh Ur ki
+Dialogue: 0,0:08:53.46,0:08:54.36,Default,,0,0,0,,mitti mein dafan hai.
+Dialogue: 0,0:08:54.81,0:08:56.24,Default,,0,0,0,,Yeh nishaan aaj bhi maujood hain:
+Dialogue: 0,0:08:56.24,0:08:57.85,Default,,0,0,0,,dakshin Iraq mein Ur ke khandhar,
+Dialogue: 0,0:08:57.85,0:09:00.00,Default,,0,0,0,,poorvi Turkey mein Durupınar ki pathar
+Dialogue: 0,0:09:00.00,0:09:00.72,Default,,0,0,0,,wali kashti,
+Dialogue: 0,0:09:00.72,0:09:01.97,Default,,0,0,0,,aur Sinop ke paas Black Sea
+Dialogue: 0,0:09:01.97,0:09:02.87,Default,,0,0,0,,ka woh kinara.
+Dialogue: 0,0:09:03.32,0:09:04.96,Default,,0,0,0,,Aur jinke liye yeh kahani aastha
+Dialogue: 0,0:09:04.96,0:09:05.13,Default,,0,0,0,,hai,
+Dialogue: 0,0:09:05.13,0:09:06.77,Default,,0,0,0,,unke liye kashti aaj bhi Ararat
+Dialogue: 0,0:09:06.77,0:09:08.41,Default,,0,0,0,,ya Judi ke pahadon par tiki
+Dialogue: 0,0:09:08.41,0:09:08.58,Default,,0,0,0,,hai,
+Dialogue: 0,0:09:08.58,0:09:09.89,Default,,0,0,0,,is yaad ki tarah ki sabse
+Dialogue: 0,0:09:09.89,0:09:11.21,Default,,0,0,0,,bade toofan mein bhi koi bach
+Dialogue: 0,0:09:11.21,0:09:11.86,Default,,0,0,0,,nikalta hai.
+Dialogue: 0,0:09:12.31,0:09:14.44,Default,,0,0,0,,Zameen ne ek mahapralay nahi dikhayi.
+Dialogue: 0,0:09:14.44,0:09:16.03,Default,,0,0,0,,Usne kai asli baadhein dikhayi,
+Dialogue: 0,0:09:16.03,0:09:17.45,Default,,0,0,0,,aur har ek ne kisi shehar
+Dialogue: 0,0:09:17.45,0:09:17.62,Default,,0,0,0,,ko,
+Dialogue: 0,0:09:17.62,0:09:18.69,Default,,0,0,0,,kisi parivaar ko,
+Dialogue: 0,0:09:18.69,0:09:20.46,Default,,0,0,0,,kisi kheti ko paani mein dubo
+Dialogue: 0,0:09:20.46,0:09:20.81,Default,,0,0,0,,diya tha.
+Dialogue: 0,0:09:21.26,0:09:23.82,Default,,0,0,0,,Mesopotamia ki tablets se Genesis aur
+Dialogue: 0,0:09:23.82,0:09:24.41,Default,,0,0,0,,Quran tak,
+Dialogue: 0,0:09:24.41,0:09:25.99,Default,,0,0,0,,nayak ke naam badalte rahe,
+Dialogue: 0,0:09:25.99,0:09:26.58,Default,,0,0,0,,Ziusudra,
+Dialogue: 0,0:09:26.58,0:09:27.37,Default,,0,0,0,,Utnapishtim,
+Dialogue: 0,0:09:27.37,0:09:27.57,Default,,0,0,0,,Noah,
+Dialogue: 0,0:09:27.57,0:09:27.76,Default,,0,0,0,,Nuh,
+Dialogue: 0,0:09:27.76,0:09:29.74,Default,,0,0,0,,lekin kashti aur chadhte paani ki
+Dialogue: 0,0:09:29.74,0:09:31.12,Default,,0,0,0,,kahani wahi rahi.
+Dialogue: 0,0:09:31.57,0:09:33.24,Default,,0,0,0,,Woolley ne 1929 mein Ur ki
+Dialogue: 0,0:09:33.24,0:09:34.58,Default,,0,0,0,,mitti mein Noah ko dhoondha tha.
+Dialogue: 0,0:09:34.58,0:09:35.59,Default,,0,0,0,,Aapko kya lagta hai,
+Dialogue: 0,0:09:35.59,0:09:37.27,Default,,0,0,0,,yeh sab kahaniyan ek hi mahabaadh
+Dialogue: 0,0:09:37.27,0:09:37.77,Default,,0,0,0,,ki yaad hain,
+Dialogue: 0,0:09:37.77,0:09:39.11,Default,,0,0,0,,ya alag alag baadhon ki?

@@ -1,0 +1,39 @@
+{
+ "score": 7,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 67,
+   "kind": "picture-words",
+   "what": "South Indian temple gopurams appear prominently in the background of ancient Mesopotamian/Biblical boat-building illustration.",
+   "fix": "Replace with historically accurate ancient Mesopotamian or Levantine landscape/architecture."
+  },
+  {
+   "at": 115,
+   "kind": "picture-words",
+   "what": "Submerged Hindu temple spires appear in the flood illustration accompanying the Quranic story of Prophet Nuh.",
+   "fix": "Replace with generic mountains or ancient Near Eastern buildings submerged in floodwaters."
+  },
+  {
+   "at": 305,
+   "kind": "picture-words",
+   "what": "A Dravidian-style stone temple appears behind the geologist using ground-penetrating radar in eastern Turkey.",
+   "fix": "Replace image with Mount Tendürek/Durupınar mountainous terrain without Indian temple architecture."
+  },
+  {
+   "at": 164,
+   "kind": "picture-words",
+   "what": "An idol of Lord Ganesha is visible on German scholar Arno Poebel's study desk while examining cuneiform tablets.",
+   "fix": "Replace illustration with authentic early 20th-century Western academic study props."
+  },
+  {
+   "at": 353,
+   "kind": "quality",
+   "what": "The geological folding diagram animation shows overlapping, upside-down text labels for 'ANTICLINE' and 'SYNCLINE'.",
+   "fix": "Clean up the graphic overlay so geological terms are correctly oriented and legible."
+  }
+ ],
+ "strongest": "The pacing, narrative clarity, and balanced synthesis of archaeological findings across Ur, Kish, Black Sea, and Durupınar make the documentary deeply engaging.",
+ "weakest": "Recurrent AI image generation hallucinations placing Hindu temple architecture into Near Eastern and Biblical historical scenes undermine the documentary's credibility.",
+ "lines_heard": 69
+}
