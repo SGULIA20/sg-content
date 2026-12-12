@@ -1,0 +1,79 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,422,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.02,Default,,0,0,0,,Dharti ki umar dharti ke kisi
+Dialogue: 0,0:00:02.02,0:00:03.43,Default,,0,0,0,,patthar ne nahi batayi.
+Dialogue: 0,0:00:03.43,0:00:05.04,Default,,0,0,0,,Yeh raaz aasmaan se gire ek
+Dialogue: 0,0:00:05.04,0:00:06.86,Default,,0,0,0,,lohe ke patthar mein chhupa tha.
+Dialogue: 0,0:00:07.31,0:00:09.90,Default,,0,0,0,,Lekin Bharat mein yeh sawaal bahut
+Dialogue: 0,0:00:09.90,0:00:11.20,Default,,0,0,0,,pehle poocha gaya.
+Dialogue: 0,0:00:11.20,0:00:13.28,Default,,0,0,0,,Bhagavad Gita kehti hai,
+Dialogue: 0,0:00:13.28,0:00:15.36,Default,,0,0,0,,'sahasra-yuga-paryantam',
+Dialogue: 0,0:00:15.36,0:00:17.44,Default,,0,0,0,,yaani Brahma ka ek din 1,000
+Dialogue: 0,0:00:17.44,0:00:18.22,Default,,0,0,0,,yugon ka.
+Dialogue: 0,0:00:18.67,0:00:20.97,Default,,0,0,0,,Puranon ki ganit mein yeh din,
+Dialogue: 0,0:00:20.97,0:00:22.25,Default,,0,0,0,,yaani ek kalpa,
+Dialogue: 0,0:00:22.25,0:00:24.03,Default,,0,0,0,,arabon saal lamba hai.
+Dialogue: 0,0:00:24.03,0:00:26.08,Default,,0,0,0,,Vigyan ke paas koi naapa hua
+Dialogue: 0,0:00:26.08,0:00:27.36,Default,,0,0,0,,jawab nahi tha.
+Dialogue: 0,0:00:27.80,0:00:30.04,Default,,0,0,0,,Scientist sabse purana patthar dhoondhte,
+Dialogue: 0,0:00:30.04,0:00:32.28,Default,,0,0,0,,lekin dharti khud saboot mitati hai.
+Dialogue: 0,0:00:32.28,0:00:34.73,Default,,0,0,0,,Zameen ki plates purani chattanon ko
+Dialogue: 0,0:00:34.73,0:00:36.56,Default,,0,0,0,,pighla kar nayi bana deti hain.
+Dialogue: 0,0:00:37.01,0:00:38.88,Default,,0,0,0,,Australia ki Jack Hills ke chhote
+Dialogue: 0,0:00:38.88,0:00:39.72,Default,,0,0,0,,zircon crystal,
+Dialogue: 0,0:00:39.72,0:00:41.59,Default,,0,0,0,,sabse purane bache tukde,
+Dialogue: 0,0:00:41.59,0:00:43.26,Default,,0,0,0,,woh bhi dharti ke janam ke
+Dialogue: 0,0:00:43.26,0:00:43.88,Default,,0,0,0,,baad bane.
+Dialogue: 0,0:00:44.33,0:00:46.25,Default,,0,0,0,,Toh raasta ek hi bacha:
+Dialogue: 0,0:00:46.25,0:00:48.98,Default,,0,0,0,,aisa patthar dhoondho jo dharti ke
+Dialogue: 0,0:00:48.98,0:00:49.26,Default,,0,0,0,,saath,
+Dialogue: 0,0:00:49.26,0:00:51.17,Default,,0,0,0,,usi dhool se bana ho,
+Dialogue: 0,0:00:51.17,0:00:53.36,Default,,0,0,0,,aur plates ne kabhi chhua na
+Dialogue: 0,0:00:53.36,0:00:53.63,Default,,0,0,0,,ho.
+Dialogue: 0,0:00:54.08,0:00:56.81,Default,,0,0,0,,Woh mila Arizona ke registaan mein:
+Dialogue: 0,0:00:56.81,0:00:58.40,Default,,0,0,0,,Canyon Diablo ki ulka,
+Dialogue: 0,0:00:58.40,0:01:00.90,Default,,0,0,0,,yaani antariksh se gira lohe ka
+Dialogue: 0,0:01:00.90,0:01:01.36,Default,,0,0,0,,patthar,
+Dialogue: 0,0:01:01.36,0:01:03.17,Default,,0,0,0,,lagbhag 50,000 saal pehle gira.
+Dialogue: 0,0:01:03.62,0:01:06.19,Default,,0,0,0,,1956 mein Clair Patterson ne iske
+Dialogue: 0,0:01:06.19,0:01:07.47,Default,,0,0,0,,andar ka lead naapa.
+Dialogue: 0,0:01:07.47,0:01:09.61,Default,,0,0,0,,Kuch atom dheere dheere lead bante
+Dialogue: 0,0:01:09.61,0:01:09.82,Default,,0,0,0,,hain,
+Dialogue: 0,0:01:09.82,0:01:11.96,Default,,0,0,0,,aur unhe gin kar umar nikalti
+Dialogue: 0,0:01:11.96,0:01:12.17,Default,,0,0,0,,hai.
+Dialogue: 0,0:01:12.63,0:01:14.87,Default,,0,0,0,,Jawab chaunkane wala tha:
+Dialogue: 0,0:01:14.87,0:01:17.39,Default,,0,0,0,,dharti aur ulka ek saath bane
+Dialogue: 0,0:01:17.39,0:01:17.67,Default,,0,0,0,,the.
+Dialogue: 0,0:01:17.67,0:01:19.35,Default,,0,0,0,,Aaj ka naap kehta hai,
+Dialogue: 0,0:01:19.35,0:01:22.15,Default,,0,0,0,,dharti 4.54 arab saal purani hai.
+Dialogue: 0,0:01:22.60,0:01:23.48,Default,,0,0,0,,Bani kaise?
+Dialogue: 0,0:01:23.48,0:01:25.67,Default,,0,0,0,,Jawan Suraj ke chaaron taraf dhool
+Dialogue: 0,0:01:25.67,0:01:27.20,Default,,0,0,0,,aur chattanein takraati,
+Dialogue: 0,0:01:27.20,0:01:28.08,Default,,0,0,0,,judti rahin,
+Dialogue: 0,0:01:28.08,0:01:29.83,Default,,0,0,0,,phir Mars jitna ek grah takraya,
+Dialogue: 0,0:01:29.83,0:01:30.71,Default,,0,0,0,,aur Chaand bana.
+Dialogue: 0,0:01:31.16,0:01:33.23,Default,,0,0,0,,Ab dono ginti saath rakho:
+Dialogue: 0,0:01:33.23,0:01:35.83,Default,,0,0,0,,Puran ka kalpa bhi arabon saal,
+Dialogue: 0,0:01:35.83,0:01:37.39,Default,,0,0,0,,vigyan ka 4.54 arab.
+Dialogue: 0,0:01:37.39,0:01:39.73,Default,,0,0,0,,Kuch log ise rishiyon ki gehri
+Dialogue: 0,0:01:39.73,0:01:40.77,Default,,0,0,0,,soojh maante hain.
+Dialogue: 0,0:01:41.22,0:01:42.59,Default,,0,0,0,,Itihaaskaar kehte hain,
+Dialogue: 0,0:01:42.59,0:01:44.56,Default,,0,0,0,,yeh yugon ke calendar ki ganit
+Dialogue: 0,0:01:44.56,0:01:45.34,Default,,0,0,0,,ka sanyog hai.
+Dialogue: 0,0:01:45.34,0:01:46.91,Default,,0,0,0,,Aur Chaand wali takkar kab hui,
+Dialogue: 0,0:01:46.91,0:01:48.88,Default,,0,0,0,,geologist aaj bhi ulajh rahe hain.
+Dialogue: 0,0:01:49.33,0:01:51.77,Default,,0,0,0,,Ek taraf granth ki ginti,
+Dialogue: 0,0:01:51.77,0:01:54.92,Default,,0,0,0,,doosri taraf aasmaan ka patthar.
+Dialogue: 0,0:01:54.92,0:01:57.72,Default,,0,0,0,,Itna paas aana sanyog hai,
+Dialogue: 0,0:01:57.72,0:01:58.77,Default,,0,0,0,,ya kuch aur?
