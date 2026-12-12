@@ -420,9 +420,9 @@
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
+   "inr": 30.0,
    "usd": 0.724774,
-   "voice": 0
+   "voice": 61
   },
   "drafts": 2
  },
@@ -433,7 +433,8 @@
   "script written; waiting for the founder's yes until 13 Dec 07:30 UTC, then it is voiced and painted as written",
   "founder 10 Dec 2026: Start With Why rewritten after his audit: opens on the 1903 Langley crash, old lines 0-4 replaced by 4, MLK planning context, Amul members, M-Pesa 15 million (Safaricom Mar 2012), Wayne 10% for $800, Wright patent terms, wind tunnel, why/how/what takeaway",
   "held for the founder's six clips (prompts sent 11 Dec 12:0x WAT); released when they are in, or Sat 12 Dec 19:30 WAT at the latest, so it is voiced and painted once",
-  "all six founder clips in (clip 6 cut into 45-46 on 11 Dec); hold released"
+  "all six founder clips in (clip 6 cut into 45-46 on 11 Dec); hold released",
+  "image budget of ₹300 reached for 2026-12-12"
  ],
  "script": {
   "captions": {
@@ -1236,7 +1237,7 @@
   },
   "title": "Start With Why: log 'kya' nahi, 'kyun' kyun khareedte hain?"
  },
- "status": "written",
+ "status": "failed-art",
  "timings": [],
  "topic": {
   "allowed_sources": [
@@ -1260,8 +1261,9 @@
   "target_minutes": 12,
   "title": "Start With Why: log 'kya' nahi, 'kyun' kyun khareedte hain?",
   "viral": true,
+  "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-11T17:44:45+00:00",
+ "updated": "2026-12-12T14:03:08+00:00",
  "writer": "claude"
 }
