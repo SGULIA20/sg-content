@@ -158,6 +158,11 @@ def playbook(channel: str, theirs: list, mine: list) -> dict:
     fmt = lambda rows: "\n\n".join(f"[{r['views']:,} views, {r.get('seconds')} s, by {r.get('channel', 'us')}] {r['title']}\n{r['notes']}" for r in rows)  # noqa: E731
     r = client.messages.create(model="claude-opus-5-5", max_tokens=16000, messages=[{"role": "user", "content": PLAYBOOK.format(
         n=len(theirs), m=len(mine), channel=channel, theirs=fmt(theirs), ours=fmt(mine) or "(none could be watched)")}])
+    try:                                # founder, 12 Dec 2026: every Claude call records its cost
+        from engine import writer
+        writer.record_spend(r.usage, writer.LOGS_DIR / "claude-spend-viral-deep.json", None)
+    except Exception:
+        pass
     raw = "".join(getattr(b, "text", "") for b in r.content)
     return json.loads(re.search(r"\{.*\}", raw, re.S).group(0))
 

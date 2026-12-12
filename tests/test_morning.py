@@ -56,3 +56,15 @@ def test_the_report_goes_to_telegram_and_a_dead_writer_still_reports_the_failure
     assert "written without Claude" in text and "produce failed" in text and "03 Dec SG-MYTH-WORLD Short" in text
     assert "studio failed" not in text                                                             # it succeeded on the next try
     assert morning.run(tmp_path, NOW, {}, ask=lambda p: "ok", notify=sent.append, get=_get, dry=True) and len(sent) == 2      # a dry run sends nothing
+
+
+def test_the_spend_adds_every_jobs_own_cost_file(tmp_path):
+    import json
+    from datetime import date
+    from engine import morning
+    (tmp_path / "logs").mkdir()
+    (tmp_path / "logs" / "claude-spend.json").write_text(json.dumps({"2026-12-11": {"usd": 1.0, "requests": 3}, "2026-11-30": {"usd": 9.0}}))
+    (tmp_path / "logs" / "claude-spend-ytreplies.json").write_text(json.dumps({"2026-12-11": {"usd": 0.25, "requests": 8}}))
+    (tmp_path / "logs" / "claude-spend-morning.json").write_text("not json")
+    s = morning.spend(tmp_path, date(2026, 12, 12))
+    assert s["month_usd"] == 1.25 and s["yesterday_usd"] == 1.25

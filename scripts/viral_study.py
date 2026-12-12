@@ -91,6 +91,11 @@ def advise(channel: str, notes: list) -> dict:
     text = "\n\n".join(f"[{n['views']:,} views, {n.get('seconds')} s] {n['title']}\n{n['notes']}" for n in notes)
     r = client.messages.create(model="claude-opus-5-5", max_tokens=12000,
                                messages=[{"role": "user", "content": ADVISE.format(channel=channel, notes=text, ours=OURS)}])
+    try:                                # founder, 12 Dec 2026: every Claude call records its cost
+        from engine import writer
+        writer.record_spend(r.usage, writer.LOGS_DIR / "claude-spend-viral-study.json", None)
+    except Exception:
+        pass
     raw = "".join(getattr(b, "text", "") for b in r.content)
     return json.loads(re.search(r"\{.*\}", raw, re.S).group(0))
 

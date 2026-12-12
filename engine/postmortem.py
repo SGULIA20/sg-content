@@ -20,7 +20,7 @@ from pathlib import Path
 from . import pieces, secrets, ytwatch
 from .config import CHANNELS, LOGS_DIR, ROOT
 
-MODEL = "claude-opus-5-5"
+MODEL = "claude-sonnet-5-5"   # founder, 12 Dec 2026: API credit ran low; the daily review moves off Opus
 OUT = LOGS_DIR / "postmortem.json"
 DAYS = 10                               # videos published in this window are looked at: a week, and a few days for numbers to settle
 MAX_VIDEOS = 16
@@ -126,10 +126,10 @@ def content_for(channel: str, vids: list, top: list) -> list:
 def _ask(content: list) -> str:
     import anthropic
     client = anthropic.Anthropic(api_key=secrets.get("ANTHROPIC_API_KEY"))
-    r = client.messages.create(model=MODEL, max_tokens=12000, output_config={"effort": "high"}, messages=[{"role": "user", "content": content}])
+    r = client.messages.create(model=MODEL, max_tokens=12000, output_config={"effort": "medium"}, messages=[{"role": "user", "content": content}])
     try:
         from . import writer
-        writer.record_spend(r.usage, writer.SPEND_FILE, None)
+        writer.record_spend(r.usage, writer.SPEND_FILE, None, factor=writer.SONNET_VS_OPUS)
     except Exception:
         pass
     return "".join(getattr(b, "text", "") for b in r.content).strip()

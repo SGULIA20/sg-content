@@ -19,7 +19,7 @@ from pathlib import Path
 from . import pieces, secrets
 from .config import CHANNELS, ROOT
 
-MODEL = "claude-opus-5-5"
+MODEL = "claude-sonnet-5-5"   # founder, 12 Dec 2026: API credit ran low; the morning check moves off Opus
 REPOS = ("SGULIA20/sg-content", "SGULIA20/arthvan-media")
 HOURS = 26                              # a little over a day, so a run that fires late misses nothing
 LOG_TAIL = 2500                         # characters kept from the end of a failed job's log
@@ -151,13 +151,19 @@ def piece_state(root: Path, today: date, days: int = 4) -> list:
 
 
 def spend(root: Path, today: date) -> dict:
-    try:
-        data = json.loads((Path(root) / "logs" / "claude-spend.json").read_text())
-    except (OSError, ValueError):
+    """All Claude jobs: claude-spend.json (scripts, reviews, plans) plus the one file each other job keeps (founder, 12 Dec 2026)."""
+    data = {}
+    for f in sorted((Path(root) / "logs").glob("claude-spend*.json")):
+        try:
+            for day, v in json.loads(f.read_text()).items():
+                data[day] = data.get(day, 0) + v.get("usd", 0)
+        except (OSError, ValueError, AttributeError):
+            continue
+    if not data:
         return {}
     month = today.strftime("%Y-%m")
-    return {"month_usd": round(sum(v.get("usd", 0) for k, v in data.items() if k.startswith(month)), 2),
-            "yesterday_usd": round(data.get((today - timedelta(days=1)).isoformat(), {}).get("usd", 0), 2), "credit_usd": CREDIT_USD}
+    return {"month_usd": round(sum(v for k, v in data.items() if k.startswith(month)), 2),
+            "yesterday_usd": round(data.get((today - timedelta(days=1)).isoformat(), 0), 2), "credit_usd": CREDIT_USD}
 
 
 def evidence(root: Path = ROOT, now: datetime | None = None, token: str = "", get=_get) -> dict:
@@ -174,7 +180,7 @@ def _ask(prompt: str) -> str:
     r = client.messages.create(model=MODEL, max_tokens=8000, messages=[{"role": "user", "content": prompt}])
     try:
         from . import writer
-        writer.record_spend(r.usage, writer.SPEND_FILE, None)
+        writer.record_spend(r.usage, writer.LOGS_DIR / "claude-spend-morning.json", None, factor=writer.SONNET_VS_OPUS)
     except Exception:
         pass
     return "".join(getattr(b, "text", "") for b in r.content).strip()

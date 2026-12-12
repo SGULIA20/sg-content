@@ -17,6 +17,7 @@ from .config import CHANNELS, ROOT
 API = "https://www.googleapis.com/youtube/v3"
 STATE = ROOT / "logs" / "yt-replies.json"
 MODEL = "claude-haiku-5-5"
+HAIKU_VS_OPUS = 0.025                   # Haiku 5.5 $0.10 / $0.50 per million tokens against Opus 5.5 $4 / $20
 WINDOW = timedelta(days=10)          # 24 Nov 2026: was 3 days; comments from 18-21 Nov sat unanswered and are picked up once more
 AUTO_FILE = ROOT / "content" / "replies.json"   # {"auto": true}: friendly replies are posted at once (founder, 24 Nov 2026)
 MAX_DRAFTS = 12
@@ -73,6 +74,11 @@ def draft(channel: str, comment: dict, title: str, client=None) -> str | None:
     # first, and an empty answer was taken for SKIP. An empty answer is now an error (the comment is tried again next run).
     msg = client.messages.create(model=MODEL, max_tokens=2000, messages=[{"role": "user", "content": PROMPT.format(
         channel=CHANNELS[channel].display_name, about=ABOUT[channel], title=title, author=comment["author"], text=comment["text"])}])
+    try:                                # founder, 12 Dec 2026: every Claude call records its cost, in a file of its own job
+        from . import writer
+        writer.record_spend(msg.usage, writer.LOGS_DIR / "claude-spend-ytreplies.json", None, factor=HAIKU_VS_OPUS)
+    except Exception:
+        pass
     text = "".join(b.text for b in msg.content if getattr(b, "type", "") == "text").strip()
     if not text:
         raise RuntimeError(f"no reply text (stop: {getattr(msg, 'stop_reason', '?')})")

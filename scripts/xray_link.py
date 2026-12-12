@@ -93,6 +93,11 @@ def ask_claude(prompt: str) -> str:
     import anthropic
     client = anthropic.Anthropic(api_key=secrets.get("ANTHROPIC_API_KEY"))
     r = client.messages.create(model="claude-opus-5-5", max_tokens=8000, messages=[{"role": "user", "content": prompt}])
+    try:                                # founder, 12 Dec 2026: every Claude call records its cost
+        from engine import writer
+        writer.record_spend(r.usage, writer.LOGS_DIR / "claude-spend-xray.json", None)
+    except Exception:
+        pass
     return "".join(getattr(b, "text", "") for b in r.content).strip()
 
 
