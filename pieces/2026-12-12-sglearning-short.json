@@ -374,16 +374,116 @@
  ],
  "id": "2026-12-12-sglearning-short",
  "ids": {
+  "audit": {
+   "faults": 3,
+   "score": 9,
+   "verdict": "publish"
+  },
   "budget": {
    "day": "2026-12-09",
    "drafts": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.17371,
+   "inr": 9.0,
+   "usd": 0.240342,
    "voice": 14
   },
-  "drafts": 1
+  "drafts": 1,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.18,
+    "luma": 86.7
+   },
+   "cuts_per_10s": 2.0,
+   "dark_share": 0.03,
+   "lifted": 1.256,
+   "luma": 103.5,
+   "seconds": 97,
+   "slow": [
+    [
+     1,
+     0.47
+    ],
+    [
+     2,
+     0.56
+    ],
+    [
+     3,
+     0.4
+    ],
+    [
+     4,
+     0.65
+    ],
+    [
+     6,
+     0.4
+    ],
+    [
+     7,
+     0.68
+    ],
+    [
+     8,
+     0.43
+    ],
+    [
+     10,
+     0.4
+    ],
+    [
+     11,
+     0.66
+    ],
+    [
+     12,
+     0.54
+    ],
+    [
+     13,
+     0.4
+    ]
+   ]
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Life of Riley"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 1,
+   "photos": 0,
+   "repainted": [],
+   "seconds": []
+  },
+  "redraw_asks": [],
+  "scene_clips": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "seconds": [],
+  "sound": "track",
+  "watch": {
+   "best_change": "Open on the louse close-up with '1,70,000 saal pehle' on screen, so the surprising answer and the odd hero are seen in the first second instead of only heard.",
+   "issues": 3,
+   "opening": 6,
+   "verdict": "fix"
+  },
+  "watch_redo": [],
+  "yt_id": "6G1QWmSLetw"
  },
  "kind": "short",
  "publish_day": "2026-12-12",
@@ -624,8 +724,23 @@
   },
   "title": "Kapde kab aaye? *Joon* ne kholi tareekh 🧵"
  },
- "status": "voiced",
- "timings": [],
+ "status": "uploaded",
+ "timings": [
+  0.0,
+  8.506,
+  15.668,
+  22.292,
+  28.483,
+  34.738,
+  42.3,
+  48.223,
+  52.883,
+  61.418,
+  68.81,
+  74.905,
+  82.265,
+  87.387
+ ],
  "topic": {
   "from_long": "2026-12-11-sglearning-long",
   "hook": "Kapdon ki tareekh ek joon ne batayi. Shuruaat shayad 1,70,000 saal pehle.",
@@ -1043,10 +1158,11 @@
     "vo": "Toh agli baar jab aap kameez ke button lagaayein, yaad rakhiye. Yeh aadat Africa ki dhoop mein shuru hui thi, aur iska raaz ek chhoti si joon ne khola."
    }
   ],
+  "look": "claymation",
   "target_minutes": null,
   "title": "Insaan ne *kapde* kab pehne? Ek joon ne bataya 🧵",
   "voice": "voice_g8azc8xcwhlu"
  },
- "updated": "2026-12-10T07:35:42+00:00",
+ "updated": "2026-12-12T08:17:03+00:00",
  "writer": "claude"
 }

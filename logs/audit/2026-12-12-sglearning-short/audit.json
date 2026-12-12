@@ -1,0 +1,27 @@
+{
+ "score": 9,
+ "verdict": "publish",
+ "faults": [
+  {
+   "at": 2,
+   "kind": "quality",
+   "what": "Early humans walking across savannah exhibit minor foot-sliding and AI-generated walking motion artifacts.",
+   "fix": "Use footage or generative motion with more grounded footsteps to avoid sliding."
+  },
+  {
+   "at": 16,
+   "kind": "captions",
+   "what": "The source tag bubble displays 'KHOJ • MOLECULAR BI...' truncated with an ellipsis.",
+   "fix": "Adjust font size or badge width so the full source name is visible without truncation."
+  },
+  {
+   "at": 109,
+   "kind": "quality",
+   "what": "The hands of the hominid holding the skewer over the fire show slight AI-generated finger warping.",
+   "fix": "Touch up or replace with cleaner hands/tool interaction footage."
+  }
+ ],
+ "strongest": "The visual metaphor of a budding tree branch explaining the genetic divergence between head lice and clothing lice makes complex evolutionary science immediately intuitive.",
+ "weakest": "The citation badge in the upper-left repeatedly clips 'MOLECULAR BIOLOGY' into an unfinished ellipsis across several scenes.",
+ "lines_heard": 14
+}
