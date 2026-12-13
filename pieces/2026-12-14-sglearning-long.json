@@ -427,7 +427,7 @@
   },
   "cost": {
    "inr": 231.0,
-   "usd": 1.185454,
+   "usd": 1.756704,
    "voice": 61
   },
   "drafts": 2,
@@ -457,79 +457,68 @@
    "title": "Cherry Blossom"
   },
   "pictures": {
-   "asks": [],
-   "lifted": 32,
-   "photos": 13,
-   "repainted": [
+   "asks": [
     {
-     "id": "04a",
-     "problem": "The book shows written text ('UNFOLDING PAGES') on its spine."
+     "prompt": "Photorealistic 1898 riverside workshop yard, workers unloading wooden crates of engine parts and long spruce struts from a horse-drawn cart, overcast morning, calm muddy ground in the lower fifth, no text on the crates. Show Langley in an 1898 Washington government office receiving funding papers from War Department officials in period suits.",
+     "scene": 14
     },
     {
-     "id": "05a",
-     "problem": "It shows an Indian stepwell, not the simple drawing of three nested circles the line describes."
+     "prompt": "Photorealistic close-up of a carved wooden propeller spinning into a blur, the chain drive and wire struts of an early 1900s flying machine around it, sand blowing past, grey winter sky, calm sky in the lower fifth. Show the 1903 Wright Flyer with its small inline engine on the lower wing and two wooden pusher propellers behind the wings on the sand. Show the 1903 Wright Flyer at Kitty Hawk with two rear pusher propellers, the pilot lying prone on the lower wing and a brother running alongside.",
+     "scene": 19
     },
     {
-     "id": "09a",
-     "problem": "Written text ('CALIFORNIA' and others) is visible on the signs on the wall."
+     "prompt": "Photorealistic early-morning wide view of a long empty reflecting pool leading to a white marble memorial with columns, mist hanging over the water, calm water in the lower fifth. Show the Lincoln Memorial across the Reflecting Pool with no Washington Monument in the frame.",
+     "scene": 22
     },
     {
-     "id": "15a",
-     "problem": "The glider is a single-wing hang glider and the men wear helmets like soldiers, not the Wright brothers' 1900s biplane glider and clothing."
+     "prompt": "Photorealistic close-up of clasped hands of people standing shoulder to shoulder in a 1963 crowd, rolled sleeves and summer cotton, bright sunlight, calm out-of-focus ground in the lower fifth. Show a clean, uninterrupted 1963 shot of marchers' linked arms and hands, with no bands or seams.",
+     "scene": 25
     },
     {
-     "id": "16a",
-     "problem": "Langley's Aerodrome is shown as a biplane on a pier, and a visible seam band cuts across the image."
+     "prompt": "Photorealistic close-up of a farmer's weathered hands lifting the lid of a steel milk can, cows resting in a thatched shed behind, soft morning light, calm earthen floor in the lower fifth. Show an Indian farmer in a kurta pouring milk from a steel can at a village cooperative milk collection centre, with buffaloes or desi cows nearby.",
+     "scene": 38
     },
     {
-     "id": "18a",
-     "problem": "The plane has wheels and a seated pilot, unlike the 1903 Wright Flyer, which had skids, a front elevator and a pilot lying flat."
+     "prompt": "Photorealistic busy Nairobi street market at midday, a small green-painted wooden kiosk where a shopkeeper counts cash for a customer, colourful fruit stalls around, calm red earth in the lower fifth, no text or logos. Show the same busy Kenyan market kiosk with a plain painted board that has no letters or words.",
+     "scene": 39
     },
     {
-     "id": "19a",
-     "problem": "It shows a rotary radial engine with a front propeller, while the Wright Flyer had a small inline engine driving two rear pusher propellers."
+     "prompt": "Photorealistic rural Kenyan village kiosk in afternoon sun, a woman in a bright kitenge receiving folded cash from the shopkeeper, a basic keypad handset lying face-down on the counter, calm dusty ground in the lower fifth. Show the Kenyan shopkeeper and customer exchanging cash beside a basic mobile phone, with blank signboards and unlabelled goods.",
+     "scene": 40
     },
     {
-     "id": "20a",
-     "problem": "A modern man in a hoodie and jeans uses a modern power tool, wrong for the 1903 Wright brothers."
+     "prompt": "Photorealistic wide view of a dusty rural road in Kenya, a man on a motorbike passing a tiny green shop under acacia trees, long late-afternoon shadows, calm road in the lower fifth. Show the rural Kenyan roadside kiosk under the acacia with a plain green board that has no text.",
+     "scene": 41
     },
     {
-     "id": "26a",
-     "problem": "It shows a British country fair with an aristocratic-looking elderly woman, wrong place and culture for the 1963 March on Washington."
+     "prompt": "Photorealistic evening view of neighbouring kirana shops facing each other across an Indian lane, sacks of rice and shelves of jars glowing under bulbs, a small crowd at only one counter, calm lane in the lower fifth, no signboards. Show two facing kirana shops on an Indian lane with blank, plain-coloured signboards.",
+     "scene": 42
     },
     {
-     "id": "30a",
-     "problem": "Shop signs show readable text such as 'The Village Store', 'Local Produce' and 'Daily Bread'."
+     "prompt": "Photorealistic home kitchen in India, a woman carefully packing steel tiffin boxes with rotis and sabzi for a small lunch service, morning sun through the window, calm kitchen counter in the lower fifth. Show the woman cooking in her Indian kitchen as one continuous image with no stripe or seam.",
+     "scene": 47
     }
    ],
+   "lifted": 28,
+   "photos": 16,
+   "repainted": [],
    "seconds": [
-    2,
-    4,
-    5,
     6,
-    8,
-    9,
-    11,
-    12,
     13,
     14,
     15,
     16,
     17,
-    18,
     20,
     21,
     22,
     23,
     24,
     25,
-    26,
-    27,
-    28,
-    29,
-    30,
     32,
-    33
+    39,
+    54,
+    56
    ]
   },
   "redraw_asks": [],
@@ -537,6 +526,8 @@
    0,
    1,
    3,
+   11,
+   18,
    35,
    36,
    43,
@@ -544,33 +535,22 @@
    46
   ],
   "seconds": [
-   2,
-   4,
-   5,
    6,
-   8,
-   9,
-   11,
-   12,
    13,
    14,
    15,
    16,
    17,
-   18,
    20,
    21,
    22,
    23,
    24,
    25,
-   26,
-   27,
-   28,
-   29,
-   30,
    32,
-   33
+   39,
+   54,
+   56
   ],
   "shotplan": {
    "scenes": {
@@ -831,7 +811,8 @@
   "watch_redo": [
    11,
    18
-  ]
+  ],
+  "yt_id": "A_M0Zy3eDH8"
  },
  "kind": "long",
  "publish_day": "2026-12-14",
@@ -1190,6 +1171,7 @@
     "vo": "August 1963 ka ek din. Washington mein Lincoln Memorial ke saamne lagbhag 250,000 log jama hue. Ise March on Washington kaha gaya, aur manch par the Martin Luther King Jr."
    },
    {
+    "credit": "Mariordo (Mario Roberto Durán Ortiz), CC BY-SA 3.0, Wikimedia Commons",
     "facts_used": [
      24
     ],
@@ -1283,6 +1265,7 @@
     "vo": "Dono ko jodo toh lagbhag 16 percent banta hai. Sinek kehte hain, baaki badi bheed tab tak nahi hilti, jab tak yeh pehle wale log bharosa na dikha dein."
    },
    {
+    "credit": "Unknown authorUnknown author or not provided, Public domain, Wikimedia Commons",
     "facts_used": [],
     "label": "reported",
     "visual": {
@@ -1359,6 +1342,7 @@
     "vo": "Reportedly, isi neev ne Amul ko desh bhar mein bharose ka naam banaya. Aur kisaan ke liye yeh koi bahar ki company nahi, uski apni sanstha hai."
    },
    {
+    "credit": "Sam Wilson  (taken with Samsung Galaxy S21 FE 5G), CC BY-SA 2.0, Wikimedia Commons",
     "facts_used": [
      25
     ],
@@ -1520,6 +1504,7 @@
     "vo": "Aaj woh faisla galti lagta hai. Par us din kisi ko nahi pata tha Apple kya banegi. Peeche se har jeet ka 'kyun' saaf dikhta hai, aage se nahi."
    },
    {
+    "credit": "Curtiss Aeroplane Company, CC0, Wikimedia Commons",
     "facts_used": [
      40
     ],
@@ -1542,6 +1527,7 @@
     "vo": "Toh critics ke baad kya bachta hai? Golden Circle science ka sabit niyam nahi hai. 'Kyun' raasta dikhata hai, 'kaise' bharosa banata hai, aur 'kya' saabit karta hai ki aap sach mein de sakte ho."
    },
    {
+    "credit": "Wikimedia Commons contributor, CC0, Wikimedia Commons",
     "facts_used": [
      8,
      9
@@ -1659,7 +1645,7 @@
   },
   "title": "Start With Why: log 'kya' nahi, 'kyun' kyun khareedte hain?"
  },
- "status": "voiced",
+ "status": "uploaded",
  "timings": [
   0.0,
   8.529,
@@ -1739,6 +1725,7 @@
   "hooks": [],
   "id": "founder-2026-12-14-sglearning-long",
   "locked": true,
+  "look": "claymation",
   "patch_tries": 1,
   "script_ok": true,
   "summary": "Simon Sinek's 'Start with Why' idea explained for a Hindi viewer, credited to him throughout (his 2009 TEDx talk and book): the Golden Circle of why, how, what; his examples (Apple, the Wright brothers against Samuel Langley, Martin Luther King); the law of diffusion of innovation he uses; then how a shopkeeper, a job seeker or a small business can use it, with one Indian and one African example. Also the honest other side: what critics say (his brain-science claim is disputed, and success stories are picked after the fact). Our own telling and words, short quoted lines only. Check every example against the talk, the book and independent records.",
@@ -1748,6 +1735,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-13T14:16:53+00:00",
+ "updated": "2026-12-13T18:31:01+00:00",
  "writer": "claude"
 }
