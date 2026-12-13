@@ -38,7 +38,9 @@ def _long(tmp_path):
     return p, out, visuals
 
 
-def test_a_long_gets_a_real_photo_or_one_painting_as_second_picture_the_wrong_picture_is_repainted_and_dark_ones_lifted(tmp_path):
+def test_a_long_gets_a_real_photo_or_one_painting_as_second_picture_the_wrong_picture_is_repainted_and_dark_ones_lifted(tmp_path, monkeypatch):
+    from engine import pipeline
+    monkeypatch.setattr(pipeline, "shared_scenes", lambda piece: {})      # one picture a line here; the two-line pictures are tested in test_paint_once
     p, out, visuals = _long(tmp_path)
     lines = [("w", 10.0), ("w", 10.0), ("w", 4.0), ("w", 10.0), ("w", 10.0)]    # line 2 is too short for a second picture
     asked, painted = [], []

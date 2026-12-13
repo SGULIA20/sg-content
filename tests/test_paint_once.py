@@ -134,3 +134,47 @@ def test_a_piece_keeps_the_voice_it_was_first_voiced_in(monkeypatch):
     import json
     pool = json.load(open("content/voice.json"))["pool"]
     assert "voice_1kn3blc2u13l" not in pool and len(pool) == 2
+
+
+def test_a_long_shows_each_painted_picture_for_two_lines(tmp_path, monkeypatch):
+    """Founder, 13 Dec 2026 ('Do all'): a long's painted picture stays on screen for two lines, about half its picture bill."""
+    monkeypatch.setattr(storyframe, "SCENE_CLIPS", tmp_path / "scenes")
+    p = P(day="2026-12-31", kind="long", n=7)                                     # no thumbnail of his for this day: one is painted
+    assert pipeline.shared_scenes(p) == {1: 0, 3: 2, 5: 4}
+    _clip(tmp_path / "scenes" / p.id / "02.mp4")                                  # his clip is never shared, nor paired over
+    assert pipeline.shared_scenes(p) == {1: 0, 4: 3, 6: 5}
+    assert pipeline.shared_scenes(P(n=7)) == {}                                   # a Short keeps one picture a line
+
+    class D:
+        cast_refs = None
+    prompts = [j[0] for j in pipeline.picture_jobs(p, D())]
+    assert len(prompts) == 4 and [s.split()[1] for s in prompts[:3]] == ["0", "3", "5"]          # and the thumbnail picture
+    painted = []
+
+    class Deps:
+        cartoon = None
+        cast_refs = None
+        def paint(self, full, out, aspect=None, refs=None):
+            painted.append(full); out.write_bytes(b"png"); return out
+    out = tmp_path / "out"
+    out.mkdir()
+    first = pipeline._visual_for(p, 0, p.script["scenes"][0], Deps(), out, (1920, 1080))
+    assert pipeline._visual_for(p, 1, p.script["scenes"][1], Deps(), out, (1920, 1080)) == first and len(painted) == 1
+
+
+def test_the_picture_check_never_repaints_a_shared_picture_for_its_second_line(tmp_path, monkeypatch):
+    from engine import picturefix
+    monkeypatch.setattr(storyframe, "SCENE_CLIPS", tmp_path / "scenes")
+    monkeypatch.setattr(picturefix, "plan", lambda piece, ask: {})
+    p = P(kind="long", n=2)
+    seen = []
+    monkeypatch.setattr(picturefix, "check", lambda piece, pics, ask: seen.extend(i for i, _p, _v in pics) or [])
+    pic = tmp_path / "visual00.png"
+    from PIL import Image
+    Image.new("RGB", (64, 36), (200, 200, 200)).save(pic)
+
+    class Deps:
+        commons = None
+        cast_refs = None
+    picturefix.improve(p, [pic, pic], Deps(), tmp_path, [("a", 3.0), ("b", 3.0)], ask=lambda *a, **k: "", room=lambda *a: False)
+    assert seen == ["00a"]

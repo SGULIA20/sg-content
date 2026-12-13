@@ -208,7 +208,8 @@ def improve(piece, visuals: list, deps, out_dir: Path, lines: list, ask=None, ro
     from . import pipeline, watch
     ask = ask or watch._ask
     scenes = piece.script["scenes"]
-    skip = pipeline.clip_scenes(piece) | {int(i) for i in (piece.ids.get("scene_clips") or [])}
+    skip = pipeline.clip_scenes(piece) | {int(i) for i in (piece.ids.get("scene_clips") or [])} | set(pipeline.shared_scenes(piece))   # a shared
+    # picture is checked (and fixed) only against the line it was painted for, so a check never repaints it for the second line
     painted = {i for i, v in enumerate(visuals) if i not in skip and Path(v).suffix.lower() in (".png", ".jpg", ".jpeg")}
     done = {"seconds": [], "photos": 0, "repainted": [], "lifted": 0, "asks": []}
     shots = {}

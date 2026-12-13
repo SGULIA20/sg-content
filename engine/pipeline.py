@@ -311,7 +311,27 @@ def _newscard(piece: Piece, i: int, scene: dict, deps: Deps, out: Path, size: tu
     return still
 
 
+def shared_scenes(piece: Piece) -> dict:
+    """{scene: the scene before it} for the lines of a long video that show the picture painted for the line before (founder, 13 Dec 2026:
+    'Do all': each painted picture of a long stays on screen for two lines, about half the long's picture bill). Only painted pairs
+    share: his clips and a line already showing a shared picture never do."""
+    if piece.kind != "long" or not is_story(piece) or graphics(piece):
+        return {}
+    scenes = (piece.script or {}).get("scenes") or []
+    clips = clip_scenes(piece)
+    paintable = [i not in clips for i in range(len(scenes))]           # (every scene of a long is a 'hero' picture now: content/hero-test.json)
+    shared = {}
+    for i in range(1, len(scenes)):
+        if paintable[i] and paintable[i - 1] and (i - 1) not in shared:
+            shared[i] = i - 1
+    return shared
+
+
 def _visual_for(piece: Piece, i: int, scene: dict, deps: Deps, out_dir: Path, size: tuple, line=None) -> Path:
+    first = shared_scenes(piece).get(i)
+    if first is not None:                                             # the line before's picture, never a new one
+        done = Path(out_dir) / f"visual{first:02d}.png"
+        return done if done.exists() else _visual_for(piece, first, piece.script["scenes"][first], deps, out_dir, size)
     v = scene.get("visual") or {}
     kind = v.get("type", "art")
     out = out_dir / f"visual{i:02d}.png"
@@ -487,9 +507,9 @@ def picture_jobs(piece: Piece, deps: Deps) -> list:
     """[(prompt, refs, aspect)] for every drawn panel of a story piece plus its thumbnail picture, exactly as the per-scene calls build them."""
     from . import thumbs
     jobs = []
-    covered = clip_scenes(piece)
+    covered = clip_scenes(piece) | set(shared_scenes(piece))
     for i, sc in enumerate((piece.script or {}).get("scenes", [])):
-        if i in covered:                                               # his clip is this scene's picture: nothing to paint
+        if i in covered:                                               # his clip, or the line before's picture: nothing to paint
             continue
         prompt = (sc.get("visual") or {}).get("prompt") or piece.script["hook"]
         hero = is_hero(piece, i)
