@@ -1,0 +1,33 @@
+{
+ "score": 6,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 13,
+   "kind": "captions",
+   "what": "Category pill tag text is truncated on left edge.",
+   "fix": "Adjust pill container width or font size to prevent clipping."
+  },
+  {
+   "at": 46,
+   "kind": "picture-words",
+   "what": "Visual depicts lab hands holding an unrelated rock sample instead of chemical composition details.",
+   "fix": "Use graphic overlay or diagram showing iron/phosphate signatures on Cheyava Falls."
+  },
+  {
+   "at": 14,
+   "kind": "narration",
+   "what": "Grammatical mismatch in narration ('Viking lander... uthate hain').",
+   "fix": "Re-record phrase with singular verb agreement ('uthata hai')."
+  },
+  {
+   "at": 122,
+   "kind": "captions",
+   "what": "Source tag 'BAHAS • NASA TECHNIC...' cut off mid-word.",
+   "fix": "Ensure full text fits within badge boundary."
+  }
+ ],
+ "strongest": "The pacing remains engaging with synchronized visual transitions explaining the rover discovery clearly.",
+ "weakest": "Synthetic narration exhibits occasional awkward phrasing and robotic cadence in technical segments.",
+ "lines_heard": 13
+}

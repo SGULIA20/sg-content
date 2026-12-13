@@ -84,22 +84,112 @@
  ],
  "id": "2026-12-14-arthvan-short",
  "ids": {
+  "audit": {
+   "faults": 4,
+   "score": 6,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-12-13",
    "drafts": 1,
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.242268,
+   "inr": 15.0,
+   "usd": 0.331348,
    "voice": 13
   },
-  "drafts": 1
+  "drafts": 1,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.27,
+    "luma": 80.7
+   },
+   "cuts_per_10s": 2.0,
+   "dark_share": 0.04,
+   "lifted": 1.339,
+   "luma": 102.7,
+   "seconds": 93,
+   "slow": [
+    [
+     1,
+     0.56
+    ],
+    [
+     5,
+     0.55
+    ],
+    [
+     7,
+     0.53
+    ],
+    [
+     8,
+     0.54
+    ],
+    [
+     9,
+     0.61
+    ],
+    [
+     11,
+     0.49
+    ],
+    [
+     12,
+     0.55
+    ]
+   ]
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Gloom Horizon"
+  },
+  "pictures": {
+   "asks": [
+    {
+     "prompt": "Photorealistic view of a 1970s three-legged Mars lander on a rocky orange plain, its mechanical scoop digging into the soil and lifting a small heap of red dust, harsh afternoon light, no text. Show the 1976 Viking lander: a three-legged hexagonal body with a dish antenna, scooping soil with its thin robotic sampler arm, and no writing on it.",
+     "scene": 2
+    },
+    {
+     "prompt": "Photorealistic 1970s mission control room, scientists in shirts and ties seen from behind leaning over paper printouts and a glowing graph line rising, tense mood, warm tungsten light, no readable text. Show 1970s JPL scientists in shirts and ties gathered around a chart recorder printout in a control room, with no signs, logos or lettering anywhere.",
+     "scene": 3
+    }
+   ],
+   "lifted": 2,
+   "photos": 0,
+   "repainted": [],
+   "seconds": []
+  },
+  "redraw_asks": [],
+  "scene_clips": [
+   0,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10,
+   11,
+   12
+  ],
+  "seconds": [],
+  "sound": "track",
+  "watch": {
+   "best_change": "Open with the leopard-spotted Mars rock and a mystery question instead of a generic planet and a line that says life wasn't found.",
+   "issues": 7,
+   "opening": 4,
+   "verdict": "fix"
+  },
+  "watch_redo": []
  },
  "kind": "short",
  "publish_day": "2026-12-14",
  "reasons": [
-  "waiting for the founder's moving clips until 13 Dec 18:30 UTC; then the scenes without a clip are painted once"
+  "waiting for the founder's moving clips until 13 Dec 18:30 UTC; then the scenes without a clip are painted once",
+  "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: captions: Category pill tag text is truncated on left edge. -> Adjust pill container width or font size to prevent clipping.; picture-words: Visual depicts lab hands holding an unrelated rock sample instead of chemical composition details. -> Use graphic overlay or diagram showing iron/phosphate signatures on Cheyava Falls.; narration: Grammatical mismatch in narration ('Viking lander... uthate hain'). -> Re-record phrase with singular verb agreement ('uthata hai').; captions: Source tag 'BAHAS • NASA TECHNIC...' cut off mid-word. -> Ensure full text fits within badge boundary."
  ],
  "script": {
   "captions": {
@@ -311,8 +401,22 @@
   },
   "title": "Mars par *jeevan* mila ya nahi? 🤯"
  },
- "status": "voiced",
- "timings": [],
+ "status": "held",
+ "timings": [
+  0.0,
+  7.115,
+  13.171,
+  19.682,
+  25.863,
+  33.092,
+  38.527,
+  46.016,
+  53.481,
+  60.079,
+  66.733,
+  74.899,
+  82.18
+ ],
  "topic": {
   "follows": "Founder, 3 Dec 2026 ('Think more like: how 4 dham decided, why 12 jyotirlinga, who came first, how old earth is, is there life on Mars ... all day to day interesting topics'): a big everyday question, the belief told with respect, then the reason.",
   "hooks": [
@@ -327,6 +431,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-13T09:11:28+00:00",
+ "updated": "2026-12-13T14:23:40+00:00",
  "writer": "claude"
 }
