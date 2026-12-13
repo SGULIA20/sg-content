@@ -154,22 +154,108 @@
  ],
  "id": "2026-12-13-sglearning-short",
  "ids": {
+  "audit": {
+   "faults": 2,
+   "score": 6,
+   "verdict": "publish"
+  },
   "budget": {
    "day": "2026-12-12",
    "drafts": 1,
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.271576,
+   "inr": 21.0,
+   "usd": 0.33904,
    "voice": 14
   },
-  "drafts": 1
+  "drafts": 1,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.03,
+    "luma": 84.3
+   },
+   "cuts_per_10s": 2.2,
+   "dark_share": 0.03,
+   "lifted": 1.288,
+   "luma": 103.7,
+   "seconds": 94,
+   "slow": [
+    [
+     1,
+     0.65
+    ],
+    [
+     3,
+     0.64
+    ],
+    [
+     6,
+     0.63
+    ],
+    [
+     7,
+     0.62
+    ],
+    [
+     8,
+     0.62
+    ],
+    [
+     10,
+     0.69
+    ],
+    [
+     11,
+     0.59
+    ]
+   ]
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Numinous Shine"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 2,
+   "photos": 0,
+   "repainted": [
+    {
+     "id": "12a",
+     "problem": "The price signs carry readable French text and euro prices, which puts the scene at a European street market, while Sunions first went on sale in American grocery stores."
+    }
+   ],
+   "seconds": []
+  },
+  "redraw_asks": [],
+  "scene_clips": [
+   0,
+   1,
+   2,
+   5,
+   6,
+   7,
+   9,
+   10,
+   13
+  ],
+  "seconds": [],
+  "sound": "track",
+  "watch": {
+   "best_change": "Open on a tight shot of a teary eye with visible vapour rising from a freshly cut onion, so the first frame shows the surprise the line promises instead of plain chopping.",
+   "issues": 2,
+   "opening": 6,
+   "verdict": "fix"
+  },
+  "watch_redo": []
  },
  "kind": "short",
  "publish_day": "2026-12-13",
  "reasons": [
-  "waiting for the founder's moving clips until 12 Dec 18:30 UTC; then the scenes without a clip are painted once"
+  "waiting for the founder's moving clips until 12 Dec 18:30 UTC; then the scenes without a clip are painted once",
+  "audit 6/10, publish: held, not uploaded (it is your approved script or uses your clips). Faults: quality: Microscopic cell visualization looks overly synthetic and plastic. -> Use a more realistic botanical cellular diagram or clip.; ending: Narration ends abruptly while CTA graphic stays static for three seconds. -> Add a brief outro audio cue or shorten the end card duration."
  ],
  "script": {
   "captions": {
@@ -350,7 +436,7 @@
     "label": "Wikipedia",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic wide shot of a vegetable shop counter piled high with golden onions, a shopkeeper's hands placing fresh onions into a paper bag, bright saturated morning light",
+     "prompt": "Photorealistic wide shot of a vegetable shop counter piled high with golden onions, a shopkeeper's hands placing fresh onions into a paper bag, bright saturated morning light. Show a shopper picking onions from a bin in a modern American supermarket produce section, with no signs, labels or any written text.",
      "type": "art"
     },
     "vo": "Phir 2018 mein Sunions naam ka bina aansu wala pyaaz pehli baar dukaanon tak pahuncha, lambi breeding ke baad."
@@ -383,8 +469,23 @@
   },
   "title": "Pyaaz kaatne par *aansu* kyun aate hain? 🧅"
  },
- "status": "voiced",
- "timings": [],
+ "status": "held",
+ "timings": [
+  0.0,
+  6.163,
+  13.334,
+  19.563,
+  26.261,
+  32.805,
+  39.185,
+  45.597,
+  52.078,
+  58.319,
+  64.143,
+  70.871,
+  77.524,
+  84.408
+ ],
  "topic": {
   "allowed_sources": [
    "nih.gov",
@@ -410,6 +511,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-12T09:28:28+00:00",
+ "updated": "2026-12-13T09:05:57+00:00",
  "writer": "claude"
 }

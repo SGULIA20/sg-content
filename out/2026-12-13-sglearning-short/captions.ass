@@ -1,0 +1,79 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,422,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.52,Default,,0,0,0,,Pyaaz kaatne par aansu ras se
+Dialogue: 0,0:00:01.52,0:00:01.90,Default,,0,0,0,,nahi,
+Dialogue: 0,0:00:01.90,0:00:03.05,Default,,0,0,0,,ek gas se aate hain.
+Dialogue: 0,0:00:03.05,0:00:04.38,Default,,0,0,0,,Aur woh gas aap khud apne
+Dialogue: 0,0:00:04.38,0:00:05.71,Default,,0,0,0,,chaaku se banate ho.
+Dialogue: 0,0:00:06.16,0:00:07.93,Default,,0,0,0,,Sabut pyaaz tokri mein pada rahe,
+Dialogue: 0,0:00:07.93,0:00:09.35,Default,,0,0,0,,toh aankh ko kuch nahi hota.
+Dialogue: 0,0:00:09.35,0:00:10.94,Default,,0,0,0,,Lekin duniya mein ek pyaaz aisa
+Dialogue: 0,0:00:10.94,0:00:11.29,Default,,0,0,0,,bhi hai,
+Dialogue: 0,0:00:11.29,0:00:12.88,Default,,0,0,0,,jo katne par nahi rulata.
+Dialogue: 0,0:00:13.33,0:00:15.03,Default,,0,0,0,,Pyaaz lagbhag 89 percent paani hai,
+Dialogue: 0,0:00:15.03,0:00:16.73,Default,,0,0,0,,isliye kat-te hi tukda geela ho
+Dialogue: 0,0:00:16.73,0:00:17.24,Default,,0,0,0,,jaata hai.
+Dialogue: 0,0:00:17.24,0:00:19.11,Default,,0,0,0,,Par yeh paani aapko nahi rulata.
+Dialogue: 0,0:00:19.56,0:00:20.97,Default,,0,0,0,,Asli khel chhote cells ke andar
+Dialogue: 0,0:00:20.97,0:00:21.12,Default,,0,0,0,,hai,
+Dialogue: 0,0:00:21.12,0:00:22.69,Default,,0,0,0,,jahan sulphur wale padarth aur ek
+Dialogue: 0,0:00:22.69,0:00:23.16,Default,,0,0,0,,enzyme,
+Dialogue: 0,0:00:23.16,0:00:24.25,Default,,0,0,0,,yaani kudrati auzaar,
+Dialogue: 0,0:00:24.25,0:00:25.81,Default,,0,0,0,,alag alag band rakhe hote hain.
+Dialogue: 0,0:00:26.26,0:00:26.96,Default,,0,0,0,,Glow stick yaad hai?
+Dialogue: 0,0:00:26.96,0:00:28.70,Default,,0,0,0,,Use modte hi andar ki alag
+Dialogue: 0,0:00:28.70,0:00:30.44,Default,,0,0,0,,rakhi cheezein milti hain aur roshni
+Dialogue: 0,0:00:30.44,0:00:30.96,Default,,0,0,0,,banti hai.
+Dialogue: 0,0:00:30.96,0:00:32.35,Default,,0,0,0,,Pyaaz mein bhi yahi hota hai.
+Dialogue: 0,0:00:32.80,0:00:34.33,Default,,0,0,0,,Chaaku cell ki deewar todta hai,
+Dialogue: 0,0:00:34.33,0:00:35.85,Default,,0,0,0,,enzyme sulphur se milta hai,
+Dialogue: 0,0:00:35.85,0:00:37.21,Default,,0,0,0,,aur ek halki gas banti hai
+Dialogue: 0,0:00:37.21,0:00:38.73,Default,,0,0,0,,jo hawa mein upar uthti hai.
+Dialogue: 0,0:00:39.19,0:00:41.27,Default,,0,0,0,,Iska lamba naam hai syn-propanethial-S-oxide.
+Dialogue: 0,0:00:41.27,0:00:42.61,Default,,0,0,0,,Kaatne wale ka chehra theek board
+Dialogue: 0,0:00:42.61,0:00:43.51,Default,,0,0,0,,ke upar hota hai,
+Dialogue: 0,0:00:43.51,0:00:45.00,Default,,0,0,0,,toh gas seedhe aankhon tak pahunchti
+Dialogue: 0,0:00:45.00,0:00:45.15,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:45.60,0:00:47.23,Default,,0,0,0,,Aankh ki upari parat mein bahut
+Dialogue: 0,0:00:47.23,0:00:48.37,Default,,0,0,0,,nazuk nerves hoti hain.
+Dialogue: 0,0:00:48.37,0:00:49.35,Default,,0,0,0,,Gas unhe chhedti hai,
+Dialogue: 0,0:00:49.35,0:00:50.65,Default,,0,0,0,,toh aankh use dhone ke liye
+Dialogue: 0,0:00:50.65,0:00:51.63,Default,,0,0,0,,aansu chhod deti hai.
+Dialogue: 0,0:00:52.08,0:00:53.88,Default,,0,0,0,,Yaani yeh aansu dukh ke nahi,
+Dialogue: 0,0:00:53.88,0:00:54.67,Default,,0,0,0,,safai ke hain.
+Dialogue: 0,0:00:54.67,0:00:56.07,Default,,0,0,0,,Aankh bas us chubhti gas ko
+Dialogue: 0,0:00:56.07,0:00:57.87,Default,,0,0,0,,dho kar bahar nikaal rahi hai.
+Dialogue: 0,0:00:58.32,0:01:00.17,Default,,0,0,0,,Isiliye tez chaaku kaam aata hai.
+Dialogue: 0,0:01:00.17,0:01:01.47,Default,,0,0,0,,Woh cells ko saaf kaat-ta hai,
+Dialogue: 0,0:01:01.47,0:01:02.40,Default,,0,0,0,,kam cells phatte hain,
+Dialogue: 0,0:01:02.40,0:01:03.69,Default,,0,0,0,,toh gas bhi kam banti hai.
+Dialogue: 0,0:01:04.14,0:01:05.63,Default,,0,0,0,,Kaatne se pehle pyaaz ko fridge
+Dialogue: 0,0:01:05.63,0:01:06.46,Default,,0,0,0,,mein thanda kar lo,
+Dialogue: 0,0:01:06.46,0:01:07.78,Default,,0,0,0,,thandi gas dheere udti hai.
+Dialogue: 0,0:01:07.78,0:01:09.27,Default,,0,0,0,,Lekin yeh aansu kam karta hai,
+Dialogue: 0,0:01:09.27,0:01:10.42,Default,,0,0,0,,poori tarah band nahi.
+Dialogue: 0,0:01:10.87,0:01:12.18,Default,,0,0,0,,Toh scientists ne jad hi pakad
+Dialogue: 0,0:01:12.18,0:01:12.34,Default,,0,0,0,,li.
+Dialogue: 0,0:01:12.34,0:01:14.30,Default,,0,0,0,,2008 mein New Zealand ke researchers
+Dialogue: 0,0:01:14.30,0:01:15.93,Default,,0,0,0,,ne gene badal kar gas banane
+Dialogue: 0,0:01:15.93,0:01:17.07,Default,,0,0,0,,wala enzyme rok diya.
+Dialogue: 0,0:01:17.52,0:01:19.47,Default,,0,0,0,,Phir 2018 mein Sunions naam ka
+Dialogue: 0,0:01:19.47,0:01:21.42,Default,,0,0,0,,bina aansu wala pyaaz pehli baar
+Dialogue: 0,0:01:21.42,0:01:22.79,Default,,0,0,0,,dukaanon tak pahuncha,
+Dialogue: 0,0:01:22.79,0:01:23.96,Default,,0,0,0,,lambi breeding ke baad.
+Dialogue: 0,0:01:24.41,0:01:25.68,Default,,0,0,0,,Toh aansu pyaaz ne nahi,
+Dialogue: 0,0:01:25.68,0:01:27.31,Default,,0,0,0,,aapke chaaku se bani gas ne
+Dialogue: 0,0:01:27.31,0:01:27.85,Default,,0,0,0,,nikale.
+Dialogue: 0,0:01:27.85,0:01:29.30,Default,,0,0,0,,Aapke ghar mein pyaaz kaatne ka
+Dialogue: 0,0:01:29.30,0:01:30.75,Default,,0,0,0,,sabse kaam ka jugaad kya hai?
