@@ -167,7 +167,7 @@
   },
   "cost": {
    "inr": 21.0,
-   "usd": 0.33904,
+   "usd": 0.35292,
    "voice": 14
   },
   "drafts": 1,
@@ -222,12 +222,7 @@
    "asks": [],
    "lifted": 2,
    "photos": 0,
-   "repainted": [
-    {
-     "id": "12a",
-     "problem": "The price signs carry readable French text and euro prices, which puts the scene at a European street market, while Sunions first went on sale in American grocery stores."
-    }
-   ],
+   "repainted": [],
    "seconds": []
   },
   "redraw_asks": [],
@@ -250,7 +245,8 @@
    "opening": 6,
    "verdict": "fix"
   },
-  "watch_redo": []
+  "watch_redo": [],
+  "yt_id": "ZjVFDwzBDgg"
  },
  "kind": "short",
  "publish_day": "2026-12-13",
@@ -471,7 +467,7 @@
   },
   "title": "Pyaaz kaatne par *aansu* kyun aate hain? 🧅"
  },
- "status": "voiced",
+ "status": "uploaded",
  "timings": [
   0.0,
   6.163,
@@ -506,6 +502,7 @@
   "hooks": [],
   "id": "founder-2026-12-13-sglearning-short-why",
   "locked": true,
+  "look": "claymation",
   "summary": "Onion tears: the enzyme and gas (syn-propanethial-S-oxide) made when cells are cut, why the eye waters, and what actually reduces it (a sharp knife, chilling). Our own research; check each claim against the study or record named, and say where the answer is not settled.",
   "target_minutes": null,
   "title": "Pyaaz kaatne par aansu kyun aate hain?",
@@ -513,6 +510,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-13T09:05:57+00:00",
+ "updated": "2026-12-13T09:57:17+00:00",
  "writer": "claude"
 }
