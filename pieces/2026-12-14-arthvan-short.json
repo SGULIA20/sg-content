@@ -149,17 +149,8 @@
    "title": "Gloom Horizon"
   },
   "pictures": {
-   "asks": [
-    {
-     "prompt": "Photorealistic view of a 1970s three-legged Mars lander on a rocky orange plain, its mechanical scoop digging into the soil and lifting a small heap of red dust, harsh afternoon light, no text. Show the 1976 Viking lander: a three-legged hexagonal body with a dish antenna, scooping soil with its thin robotic sampler arm, and no writing on it.",
-     "scene": 2
-    },
-    {
-     "prompt": "Photorealistic 1970s mission control room, scientists in shirts and ties seen from behind leaning over paper printouts and a glowing graph line rising, tense mood, warm tungsten light, no readable text. Show 1970s JPL scientists in shirts and ties gathered around a chart recorder printout in a control room, with no signs, logos or lettering anywhere.",
-     "scene": 3
-    }
-   ],
-   "lifted": 2,
+   "asks": [],
+   "lifted": 1,
    "photos": 0,
    "repainted": [],
    "seconds": []
@@ -167,6 +158,8 @@
   "redraw_asks": [],
   "scene_clips": [
    0,
+   2,
+   3,
    4,
    5,
    6,
@@ -184,7 +177,8 @@
    "opening": 4,
    "verdict": "fix"
   },
-  "watch_redo": []
+  "watch_redo": [],
+  "yt_id": "uDEFtKUfuNI"
  },
  "kind": "short",
  "publish_day": "2026-12-14",
@@ -403,7 +397,7 @@
   },
   "title": "Mars par *jeevan* mila ya nahi? 🤯"
  },
- "status": "voiced",
+ "status": "uploaded",
  "timings": [
   0.0,
   7.115,
@@ -427,12 +421,13 @@
   ],
   "id": "wk-2026-12-14-arthvan-short",
   "locked": true,
+  "look": "indian-comic",
   "summary": "What has actually been found: ancient river beds and lakes, methane spikes, and the Perseverance rover's 'Cheyava Falls' rock of 2024 that NASA called a potential biosignature. No life confirmed. Check NASA's latest wording and date.",
   "target_minutes": null,
   "title": "Mars par sach mein jeevan hai?",
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-13T14:23:40+00:00",
+ "updated": "2026-12-13T19:29:08+00:00",
  "writer": "claude"
 }
