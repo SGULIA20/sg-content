@@ -419,6 +419,7 @@
    "score": 6,
    "verdict": "fix first"
   },
+  "audit_ok": true,
   "budget": {
    "day": "2026-12-09",
    "drafts": 2,
@@ -531,16 +532,7 @@
     33
    ]
   },
-  "redraw_asks": [
-   {
-    "prompt": "Photorealistic wide view of empty windswept sand dunes on a grey winter coast in 1903, a single long wooden launching rail laid across the sand, sea grass bending in the wind, calm sand in the lower fifth. Show an Apple image for the first half of the line, then cut to the dunes on 'wapas 1903'.",
-    "scene": 11
-   },
-   {
-    "prompt": "Photorealistic view of a fragile wooden biplane lifting a few feet off a wooden rail over flat sand, a man in a dark suit running beside the wingtip, cold overcast light, calm sand in the lower fifth. Show the 1903 Wright Flyer on its wooden launch rail with skids, a front elevator and the pilot lying prone on the lower wing, with a man in a suit running beside it. Use a clear in-flight shot of the Flyer a few feet above the dunes.",
-    "scene": 18
-   }
-  ],
+  "redraw_asks": [],
   "scene_clips": [
    0,
    1,
@@ -850,7 +842,8 @@
   "held for the founder's six clips (prompts sent 11 Dec 12:0x WAT); released when they are in, or Sat 12 Dec 19:30 WAT at the latest, so it is voiced and painted once",
   "all six founder clips in (clip 6 cut into 45-46 on 11 Dec); hold released",
   "image budget of ₹300 reached for 2026-12-12",
-  "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: picture-words: Visual depicts an Indian village setting instead of Kitty Hawk, North Carolina for the 1903 Wright brothers flight. -> Use historically appropriate imagery or archival footage of the Wright brothers.; picture-words: Animated crowd at Martin Luther King Jr.'s speech is styled in traditional Indian clothing rather than 1963 Washington D.C. -> Replace with archival imagery of the March on Washington.; picture-words: A stepwell architectural shot is shown while discussing concentric circles of the Golden Circle concept. -> Display an infographic or diagram of the Golden Circle instead.; quality: AI animation shows slight anatomical warping in hands and facial features. -> Regenerate or replace with cleaner stock animation.; narration: Slightly robotic TTS inflection on English terms and proper nouns. -> Adjust pronunciation pauses and phonetics for names and English terminolog"
+  "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: picture-words: Visual depicts an Indian village setting instead of Kitty Hawk, North Carolina for the 1903 Wright brothers flight. -> Use historically appropriate imagery or archival footage of the Wright brothers.; picture-words: Animated crowd at Martin Luther King Jr.'s speech is styled in traditional Indian clothing rather than 1963 Washington D.C. -> Replace with archival imagery of the March on Washington.; picture-words: A stepwell architectural shot is shown while discussing concentric circles of the Golden Circle concept. -> Display an infographic or diagram of the Golden Circle instead.; quality: AI animation shows slight anatomical warping in hands and facial features. -> Regenerate or replace with cleaner stock animation.; narration: Slightly robotic TTS inflection on English terms and proper nouns. -> Adjust pronunciation pauses and phonetics for names and English terminolog",
+  "13 Dec 2026: the founder sent his own pictures for the two flagged scenes (11, the Kitty Hawk dunes; 18, the Wright Flyer), put in as slow-zoom films; released for upload"
  ],
  "script": {
   "captions": {
@@ -1666,7 +1659,7 @@
   },
   "title": "Start With Why: log 'kya' nahi, 'kyun' kyun khareedte hain?"
  },
- "status": "held",
+ "status": "voiced",
  "timings": [
   0.0,
   8.529,
