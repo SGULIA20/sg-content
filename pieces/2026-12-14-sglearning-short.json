@@ -1,0 +1,451 @@
+{
+ "channel": "sglearning",
+ "facts": [
+  {
+   "label": "reported",
+   "number": 4.0,
+   "quote": "For light frequencies well below the resonance frequency of the scattering medium (normal dispersion regime), the amount of scattering is inversely proportional to the fourth power of the wavelength (e.g., a blue color is scattered much more than a red color as light propagates through air).",
+   "source_date": "2026-04-14",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/Rayleigh_scattering",
+   "text": "Rayleigh scattering in the atmosphere causes light scattering intensity to scale inversely with the 4th power of the incident wavelength.",
+   "unit": "power"
+  },
+  {
+   "label": "reported",
+   "number": 450.0,
+   "quote": "The blue sky spectrum contains light at all visible wavelengths with a broad maximum around 450–485 nm, the wavelengths of the color blue.",
+   "source_date": "2026-05-10",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/Diffuse_sky_radiation",
+   "text": "The daylight blue sky spectrum spans all visible light wavelengths with a maximum emission peak around 450 nanometers.",
+   "unit": "nm"
+  },
+  {
+   "label": "reported",
+   "number": 23.0,
+   "quote": "Approximately 23% of direct incident radiation of total sunlight is removed from the direct solar beam by scattering into the atmosphere; of this amount (of incident radiation) about two-thirds ultimately reaches the earth as photon diffused skylight radiation.",
+   "source_date": "2026-05-10",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/Diffuse_sky_radiation",
+   "text": "Atmospheric scattering removes approximately 23 percent of incoming direct solar radiation from the Sun's beam before reaching the ground.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 610.0,
+   "quote": "The atmosphere of Mars is much colder and thinner than Earth's, with an average temperature of −59 °C (−74 °F), and a surface pressure of about 610 pascals (0.088 psi), which is about 0.6% of the Earth's value.",
+   "source_date": "2026-06-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/Atmosphere_of_Mars",
+   "text": "Mars has an ultra-thin atmosphere with a surface pressure of roughly 610 pascals, which is less than 1 percent of Earth's atmosphere.",
+   "unit": "pascals"
+  },
+  {
+   "label": "reported",
+   "number": 1.0,
+   "quote": "It is believed that the color of the sky is caused by the presence of 1% by volume of magnetite in the dust particles.",
+   "source_date": "2026-05-20",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/Astronomy_on_Mars",
+   "text": "Martian daytime sky color is driven by airborne dust particles containing an estimated 1 percent magnetite by volume.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 2.0,
+   "quote": "One study also reported that Martian dust high in the atmosphere can reflect sunlight up to two hours after the Sun has set, casting a diffuse glow across the surface of Mars.",
+   "source_date": "2026-05-15",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/Sunset",
+   "text": "Suspended dust high in the Martian atmosphere reflects scattered sunlight for up to 2 hours after sunset.",
+   "unit": "hours"
+  },
+  {
+   "label": "official",
+   "number": 78000.0,
+   "quote": "At current benchmark prices, this will mean Rs 30,000 subsidy for 1 kW system, Rs 60,000 for 2 kW systems and Rs 78,000 for 3 kW systems or higher.",
+   "source_date": "2024-02-29",
+   "source_name": "PIB",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2010130",
+   "text": "Indian households installing a residential rooftop solar setup of 3 kW capacity receive a direct central capital subsidy of 78,000 rupees.",
+   "unit": "INR"
+  },
+  {
+   "label": "official",
+   "number": 7.0,
+   "quote": "Households will be able to access collateral-free low-interest loan products of around 7% at present for installation of residential RTS systems up to 3 kW.",
+   "source_date": "2024-02-29",
+   "source_name": "PIB",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2010130",
+   "text": "Salaried families installing rooftop solar systems can secure collateral-free home loan financing at an interest rate of around 7 percent.",
+   "unit": "pct"
+  },
+  {
+   "label": "official",
+   "number": 300.0,
+   "quote": "A 3 kW system will be able to generate more than 300 units a month on an average for a household.",
+   "source_date": "2024-02-29",
+   "source_name": "PIB",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2010130",
+   "text": "A standard 3 kW residential rooftop solar array generates more than 300 units of power monthly to offset household electricity expenses.",
+   "unit": "units/month"
+  },
+  {
+   "label": "reported",
+   "number": 1871.0,
+   "quote": "In 1871, Lord Rayleigh published two papers on the color and polarization of skylight to quantify Tyndall's effect in water droplets in terms of the tiny particulates' volumes and refractive indices.",
+   "source_date": "2026-10-14",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-iUCewlfJH7ui6En0Q-K2QUMx38rCJ-lX0ryqCliqrfepoU9-rgUi1dIgDm4M91TgLrfTAy8XtWU4K72HYfA1BnuvQdsAjKrviFy8r-ycyoGGGEfLanj9e6Yq7j2rwt7c3mUKi21S",
+   "text": "British physicist Lord Rayleigh published his foundational mathematical papers in 1871 explaining that the sky's blue color and polarization arise from light scattering by small atmospheric particles.",
+   "unit": "year"
+  },
+  {
+   "label": "reported",
+   "number": 4.0,
+   "quote": "For light frequencies well below the resonance frequency of the scattering medium (normal dispersion regime), the amount of scattering is inversely proportional to the fourth power of the wavelength (e.g., a blue color is scattered much more than a red color as light propagates through air).",
+   "source_date": "2026-10-14",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKBzHzC8hbLQ7L33sfEZHIH5ZldIGEdd2FiZNf9KsQsO8yzA8DyyocQDvII4JeJVsrO8Qr73XU6eEWhUFZfJqeBHBrzwN32kRW7Qdr5GWismwDl6Qm39ZC2RKdgrtybXXNQE0IEM6Q",
+   "text": "The physical intensity of Rayleigh scattering in a clear atmosphere is inversely proportional to the 4th power of the incident wavelength.",
+   "unit": "power"
+  },
+  {
+   "label": "reported",
+   "number": 10.0,
+   "quote": "The result is that blue light is scattered into other directions almost 10 times as efficiently as red light",
+   "source_date": "2021-05-13",
+   "source_name": "The Lab World Group",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcGtEH3NPstxCfZZouxfsbUy8AhQUW3S_ZEaH6rBhAeYuQBDStuoBEGAUiXK_1iOGSor6cjGDNV7oBYBpNwZ4OtXD5zDKJPSMntuQRrcs-9Lqx-aCUphq1TQPpCY2_1ZzXaDM3nQPTpYQ=",
+   "text": "Shorter-wavelength blue light scatters across atmospheric molecules almost 10 times as efficiently as longer red wavelengths.",
+   "unit": "times"
+  },
+  {
+   "label": "reported",
+   "number": 380.0,
+   "quote": "A typical human eye will respond to wavelengths from about 380 to about 750 nanometers.",
+   "source_date": "2026-10-14",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeJq3CZMPn5dBWG8hBjS7kXOmKfTsMXhSv0cPnUS9rJ0DNYaj6zyKJINDyeo_os8dz0I_3mTJsvPluCu2yAqCDAC-wJAejBN2N38IKt8JrZ8yLfX5BHdBeyquIt1p_mICWocjM",
+   "text": "The violet boundary of the human visible light spectrum begins at a wavelength of approximately 380 nanometers.",
+   "unit": "nm"
+  },
+  {
+   "label": "reported",
+   "number": 750.0,
+   "quote": "A typical human eye will respond to wavelengths from about 380 to about 750 nanometers.",
+   "source_date": "2026-10-14",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeJq3CZMPn5dBWG8hBjS7kXOmKfTsMXhSv0cPnUS9rJ0DNYaj6zyKJINDyeo_os8dz0I_3mTJsvPluCu2yAqCDAC-wJAejBN2N38IKt8JrZ8yLfX5BHdBeyquIt1p_mICWocjM",
+   "text": "The long-wavelength red threshold of human vision extends to approximately 750 nanometers, allowing unscattered direct rays to dominate at sunrise and sunset.",
+   "unit": "nm"
+  },
+  {
+   "label": "reported",
+   "number": 3.0,
+   "quote": "Most people have three types of cone photoreceptors. Having these three cone subtypes is called “trichromacy.” The three subtypes are: Short (blue). Medium (green). Long (red).",
+   "source_date": "2024-05-06",
+   "source_name": "Cleveland Clinic",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEitNtP6r0KF0rFXLOM8LY3-2zaGCgw-7wUiBYEhDy8PwAzk41JBJ614hRayJAUcfL9hhUS0noWcmxR19pGZV3iDuL1db5m2p6mWhhdOfZaT9dKnkHcL5gTniplEhs2bKxwEiaShS8KWor-tsBWaTjXVaLLvVtdIn7f30YqRkQ=",
+   "text": "Human daytime color perception is mediated by 3 distinct cone photoreceptor types in the retina, producing greater sensitivity to scattered blue wavelengths than violet.",
+   "unit": "types"
+  },
+  {
+   "label": "reported",
+   "number": 0.6,
+   "quote": "The atmosphere of Mars is much colder and thinner than Earth's, with an average temperature of −59 °C (−74 °F), and a surface pressure of about 610 pascals (0.088 psi), which is about 0.6% of the Earth's value.",
+   "source_date": "2026-10-14",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbrOGyp9hxiTo9SyGtHXQZlNqBFhFaksX5yAPPzIdFK1oDvPNSw5_RJJyt_4rMx5MrNbXllRMEx1kY4FogDvtUy5iDy3tO4MTScENQkuvlvBFSfO8UIYvVsvuvIvg7jGKI8-5480c=",
+   "text": "The atmospheric surface pressure on Mars averages around 610 pascals, representing roughly 0.6 percent of Earth's atmospheric pressure.",
+   "unit": "pct"
+  }
+ ],
+ "id": "2026-12-14-sglearning-short",
+ "ids": {
+  "budget": {
+   "day": "2026-12-13",
+   "drafts": 1,
+   "research": 1
+  },
+  "cost": {
+   "inr": 0.0,
+   "usd": 0.352016,
+   "voice": 14
+  },
+  "drafts": 1
+ },
+ "kind": "short",
+ "publish_day": "2026-12-14",
+ "reasons": [
+  "waiting for the founder's moving clips until 13 Dec 18:30 UTC; then the scenes without a clip are painted once"
+ ],
+ "script": {
+  "captions": {
+   "instagram": {
+    "caption": "Aasman ka neela rang samundar ki parchhai nahi hai. 🌇\nHawa neeli roshni ko bikherti hai, aur shaam ko laal hi aankh tak pahunchta hai.\nAur Mangal par? Din bhoora-peela, shaam neeli.\nAapke shehar mein shaam ka aasman kitna laal hota hai?\nUs dost ko bhejo jo kehta hai aasman samundar se neela hai.",
+    "hashtags": [
+     "#LearningWithSG",
+     "#SeedhiBaat",
+     "#HinglishFinance",
+     "#PaiseKiKhabar",
+     "#MoneyTipsHindi"
+    ]
+   },
+   "threads": {
+    "text": "Aasman ka neela rang samundar ki parchhai nahi hai. Hawa ke nanhe kan neeli roshni bikherte hain, shaam ko sirf laal bachta hai. Mangal par ulta: shaam neeli! Aapke shehar mein sunset kitna laal hota hai? #PaiseKiKhabar #MoneyTipsHindi"
+   },
+   "youtube": {
+    "chapters": [],
+    "description": "Aasman ka neela rang samundar ki parchhai nahi hai. Hawa ke nanhe kan neeli roshni ko bikherte hain, aur shaam ko lamba raasta neela chheen leta hai, isliye sooraj laal. Mangal par patli hawa aur dhool yeh kahani ulat deti hai. Us dost ko bhejo jo kehta hai aasman samundar se neela hai.",
+    "tags": [
+     "aasman neela kyun",
+     "sunset laal kyun",
+     "rayleigh scattering hindi",
+     "why sky is blue",
+     "mars sunset blue",
+     "science hindi",
+     "hinglish science",
+     "learning with sg",
+     "sky colour",
+     "mangal grah"
+    ],
+    "title": "Aasman neela kyun? Mars par sunset neela kyun?"
+   }
+  },
+  "cards": [],
+  "carousel": false,
+  "end_question": "Us dost ko bhejo, jo kehta hai aasman samundar se neela hai.",
+  "hook": "Aasman ka neela rang samundar ki parchhai nahi hai. Bachpan mein shayad yahi suna tha, lekin yeh rang hawa khud banati hai.",
+  "scenes": [
+   {
+    "facts_used": [
+     9
+    ],
+    "label": "Wikipedia",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a big sea wave crashing and splashing white foam against the rocks of a Mumbai seafront under a deep, bright blue midday sky, natural sunlight, saturated colours, no people, no text",
+     "type": "art"
+    },
+    "vo": "Aasman ka neela rang samundar ki parchhai nahi hai. Bachpan mein shayad yahi suna tha, lekin yeh rang hawa khud banati hai."
+   },
+   {
+    "facts_used": [
+     12,
+     13
+    ],
+    "label": "Wikipedia",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of an Indian boy's hand slowly turning a clear glass prism on a sunlit rooftop, a bright rainbow band sweeping across a white-painted water tank, warm morning light, no text",
+     "type": "art"
+    },
+    "vo": "Sooraj ki safed roshni mein laal se baingani tak saare rang chhupe hain. Hawa mein ghuste hi har rang alag tarah bhatakta hai."
+   },
+   {
+    "facts_used": [
+     0
+    ],
+    "label": "Wikipedia",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide view of a clear, intensely blue sky over the brown mountains and white stupa of a Ladakh village, sunlight streaming down, prayer flags fluttering, crisp high-altitude air, no text",
+     "type": "art"
+    },
+    "vo": "Hawa ke nanhe kan neeli roshni ko chaaron taraf uchhaal dete hain, aur laal roshni zyaadatar seedhi nikal jaati hai."
+   },
+   {
+    "facts_used": [
+     9
+    ],
+    "label": "Wikipedia",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up on an Indian kitchen counter at night: hands shining a torch into a tall glass of slightly milky water, the side of the glass glowing pale blue while the light coming out the far side looks warm orange on the steel counter, high contrast, no text",
+     "type": "art"
+    },
+    "vo": "Ghar par dekhiye: glass bhar paani mein thoda doodh gholiye, side se torch maariye. Paani neela dikhega, aur saamne se roshni naarangi."
+   },
+   {
+    "facts_used": [
+     9,
+     0
+    ],
+    "label": "Wikipedia",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of an antique brass telescope, glass lenses and old handwritten pages with ink pen on a wooden desk, a beam of window sunlight falling across them, warm colours, no readable text, no person",
+     "type": "art"
+    },
+    "vo": "British vaigyanik Lord Rayleigh ne 1871 mein iska hisaab nikaala. Lehar jitni chhoti, roshni utni zyada bikharti hai, aur neeli lehar chhoti hoti hai."
+   },
+   {
+    "facts_used": [
+     12,
+     0
+    ],
+    "label": "Wikipedia",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of bright violet jacaranda flowers swaying in the breeze on a Bengaluru street tree, set against a clear blue sky, saturated colours, afternoon light, no text",
+     "type": "art"
+    },
+    "vo": "Lekin yahan twist hai. Baingani lehar toh neeli se bhi chhoti hai, woh aur zyada bikharti hai. Phir aasman baingani kyun nahi dikhta?"
+   },
+   {
+    "facts_used": [
+     14
+    ],
+    "label": "Cleveland Clinic",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic extreme close-up of a young Indian woman's still, open eye outdoors, the blue sky and a white cloud reflected in her iris, soft daylight, face held still, no text",
+     "type": "art"
+    },
+    "vo": "Jawab aapki aankh mein hai. Rang pehchanne wali cells neele ko baingani se zyada pakadti hain, isliye baingani dab jaata hai."
+   },
+   {
+    "facts_used": [
+     1
+    ],
+    "label": "Wikipedia",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide shot of Indian children flying colourful kites from a crowded terrace in Ahmedabad under a vast bright blue sky, kites tugging on strings, festive midday light, no text",
+     "type": "art"
+    },
+    "vo": "Aasman ki roshni ka sabse bada hissa bhi neele ke aas paas hota hai, isliye dimaag poore mishran ko neela samajhta hai."
+   },
+   {
+    "facts_used": [
+     13
+    ],
+    "label": "Wikipedia",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide view of the sun sitting low over the Ganga ghats in Varanasi, long golden rays stretching across the river, boats drifting, temple silhouettes, late evening light, no text",
+     "type": "art"
+    },
+    "vo": "Shaam ko sooraj neeche hota hai, toh roshni ko hawa ka bahut lamba raasta paar karna padta hai. Neela raaste mein hi bikhar jaata hai."
+   },
+   {
+    "facts_used": [
+     13
+    ],
+    "label": "Wikipedia",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of fishermen rowing a wooden boat through Kerala backwaters, silhouetted against a blazing orange and red sunset sky reflected in still water, saturated warm colours, no text",
+     "type": "art"
+    },
+    "vo": "Aankh tak sirf lambi lehar wale rang bachte hain, naarangi aur laal, bilkul us glass ke saamne wale sire ki tarah."
+   },
+   {
+    "facts_used": [
+     15,
+     3
+    ],
+    "label": "Wikipedia",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide landscape of the rocky reddish plains of Mars under a hazy butterscotch-coloured daytime sky, fine dust drifting over boulders, harsh thin light, no text",
+     "type": "art"
+    },
+    "vo": "Mangal grah par kahani ulti hai. Wahan hawa itni patli hai ki uska dabaav dharti ka sirf 0.6 percent hai."
+   },
+   {
+    "facts_used": [
+     4
+    ],
+    "label": "Wikipedia",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a Martian sunset: a small pale sun sinking over dusty dunes, a soft cool blue glow ringing the sun while the rest of the sky stays brownish, no text",
+     "type": "art"
+    },
+    "vo": "Wahan rang dhool banati hai: din ka aasman bhoora-peela, shaam neeli. Scientists ka andaaza hai, wajah dhool mein mila lohe wala magnetite hai."
+   },
+   {
+    "facts_used": [
+     5
+    ],
+    "label": "Wikipedia",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic Martian dusk after sunset: dark rolling dunes under a faint diffuse glow spreading across the sky from high dust, first stars appearing, quiet and eerie, no text",
+     "type": "art"
+    },
+    "vo": "Ek study kehti hai, wahan oonchi udti dhool sooraj doobne ke 2 ghante baad tak aasman ko halka chamkaati rehti hai."
+   },
+   {
+    "facts_used": [
+     9,
+     0
+    ],
+    "label": "Wikipedia",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic scene on a Jaipur rooftop at sunset: an Indian woman pouring chai from a steel kettle into small glasses for her family, the sky behind them glowing deep orange and red over the old city, warm colours, no text",
+     "type": "art"
+    },
+    "vo": "Toh aasman ko samundar ne nahi, hawa ke nanhe kanon ne neela rangaa hai. Aapke shehar mein shaam ka aasman kitna laal hota hai?"
+   }
+  ],
+  "short_section": [],
+  "thumbnail": {
+   "name": "BLUE SKY",
+   "name_hi": "नीला आसमान",
+   "pack": {
+    "chips": [
+     "Hawa",
+     "Sunset",
+     "Mars"
+    ],
+    "l1": "BLUE SKY",
+    "l2": "1871",
+    "l3": "MYTH?"
+   },
+   "scene": "LEFT: a blazing blue noon sky over a crowded Indian city skyline; RIGHT: the same skyline under a fiery red-orange sunset, the sun a glowing ball on the horizon",
+   "words": [
+    "1871",
+    "MYTH?"
+   ],
+   "words_hi": [
+    "1871",
+    "झूठ?"
+   ]
+  },
+  "title": "Aasman *neela* aur sooraj laal kyun? 🌇"
+ },
+ "status": "voiced",
+ "timings": [],
+ "topic": {
+  "allowed_sources": [
+   "nih.gov",
+   "who.int",
+   "nature.com",
+   "science.org",
+   "nasa.gov",
+   "britannica.com",
+   "en.wikipedia.org",
+   "smithsonianmag.com",
+   "ourworldindata.org",
+   "rbi.org.in",
+   "a university or museum page"
+  ],
+  "follows": "The founder's choice (6 Dec 2026: 'All approved. Go with all topics', on Claude's thirty everyday why-questions). Replaces: Aapka password kitne second mein toot sakta hai?.",
+  "hooks": [],
+  "id": "founder-2026-12-14-sglearning-short-why",
+  "locked": true,
+  "summary": "Why the sky is blue and sunsets red: Rayleigh scattering in plain words, why not violet, and why Mars's sky is the other way round. Our own research; check each claim against the study or record named, and say where the answer is not settled.",
+  "target_minutes": null,
+  "title": "Aasman neela aur sooraj doobte waqt laal kyun?",
+  "viral": true,
+  "voice": "voice_7o0kddoq6q2z",
+  "weekly": true
+ },
+ "updated": "2026-12-13T09:18:35+00:00",
+ "writer": "claude"
+}
