@@ -1,5 +1,6 @@
 """YouTube Data API v3: scheduled private upload (publishAt), thumbnails, metadata with sources, chapters and the synthetic-media flag (spec §3 step 10)."""
 import json
+import re
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -15,6 +16,7 @@ TOKEN_URL = "https://oauth2.googleapis.com/token"
 UPLOAD_URL = "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
 THUMB_URL = "https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}&uploadType=media"
 MAX_TITLE = 60
+MAX_LONG_TITLE = 100                  # YouTube's own limit; a long's title carries the searched phrase and an English tag (13 Dec 2026)
 MAX_TAGS = 15
 SHORTS_SUFFIX = " #Shorts"
 
@@ -118,9 +120,12 @@ def metadata(piece: Piece, publish_at_utc: datetime, env=None) -> dict:
     if piece.kind == "short":
         title = title[: MAX_TITLE - len(SHORTS_SUFFIX)].rstrip() + SHORTS_SUFFIX
     else:
-        title = title[:MAX_TITLE].rstrip()
+        title = re.sub(r"[*_]|[\U0001F300-\U0001FAFF\u2600-\u27BF]", "", title)   # founder, 13 Dec 2026: no emphasis marks or emoji on a long
+        title = re.sub(r"\s{2,}", " ", title)[:MAX_LONG_TITLE].strip()
     hashtags = _allowed_hashtags(piece.channel, piece.kind)
     parts = [(piece.script or {}).get("hook", "").strip(), " ".join(hashtags[:LEAD_HASHTAGS]), yt.get("description", "").strip()]
+    if piece.kind == "long" and re.search(r"[\u0900-\u097F]", title.split(" | ")[0]):
+        parts.insert(0, title.split(" | ")[0].strip() + " पूरी कहानी और सबूत, हिंदी में।")   # 13 Dec 2026: the searched phrase leads the description
     if piece.kind == "short":
         parts.insert(2, app_line(piece))                                  # founder, 24 Oct 2026: the app rides with the content
     if piece.kind == "long":

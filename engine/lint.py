@@ -34,6 +34,7 @@ LONG_WORDS_PER_MIN = 140
 AVATAR_MAX_SHARE = 0.25
 SIMILARITY_MAX = 0.6
 TITLE_MAX, IG_CAPTION_MAX, THREADS_MAX = 60, 2200, 500
+LONG_TITLE_MAX = 100                    # founder, 13 Dec 2026: a long's title is the searched phrase plus an English tag
 IG_TAGS = (5, 8)
 SHARE = re.compile(r"\b(share|send|bhejo|bhej do|tag karo|forward)\b", re.I)
 BIG_NUMBER_MAX = 12
@@ -384,8 +385,9 @@ def check_captions(piece: Piece, hashtags: dict) -> list:
     banned = load_lists()[0] if _BANNED is None else _BANNED
     public = all_text(piece)[len(script_text(piece)):]
     reasons += _banned_hits(public, banned, ["politics", "communal", "advice"] + (["myth_forbidden"] if piece.channel == "arthvan" else []))
-    if len(yt.get("title", "")) > TITLE_MAX:
-        reasons.append(f"title: {len(yt['title'])} chars, max {TITLE_MAX}")
+    most = LONG_TITLE_MAX if piece.kind == "long" else TITLE_MAX
+    if len(yt.get("title", "")) > most:
+        reasons.append(f"title: {len(yt['title'])} chars, max {most}")
     if len(ig.get("caption", "")) > IG_CAPTION_MAX:
         reasons.append("instagram: caption too long")
     from . import lang

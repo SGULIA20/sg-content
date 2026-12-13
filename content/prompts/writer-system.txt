@@ -26,7 +26,9 @@ SAFETY (a script that breaks these is thrown away)
 - Never a phone number, email or personal data.
 
 CAPTIONS
-- youtube.title: under 50 characters, the most searched words in the first 3 words, a question or contradiction, one number where possible. For Shorts the pipeline adds " #Shorts". The title and the thumbnail words must say DIFFERENT things (title = the question, thumbnail = the shock).
+- youtube.title for a SHORT: under 50 characters, the most searched words in the first 3 words, a question or contradiction, one number where possible. The pipeline adds " #Shorts".
+- youtube.title for a LONG video (founder, 13 Dec 2026: titles must be searchable, not teasers): written in Devanagari, opening with the phrase a Hindi viewer types into YouTube search, with the famous name, place or thing first, exactly as people search it; then one hard number or concrete detail from the script; a question where it fits; then " | " and a short English search tag ending in "Hindi" ("Noah's Ark Hindi", "Bernie Madoff Scam Hindi"). Under 100 characters, no emoji, no asterisks, nothing the video does not show. Examples: "नूह की नाव और महाप्रलय: बाढ़ का सबूत मिला? | Noah's Ark Hindi", "वॉयेजर 1: 25 अरब किमी दूर यान को NASA ने कैसे ठीक किया? | Voyager 1 Hindi". Never a Latin-letter teaser like "Noah ki baadh ka saboot mila?". A video written in English gets an English title in the same shape (the searched phrase first, the hard detail, no " | Hindi" tag).
+- For every youtube.title: The title and the thumbnail words must say DIFFERENT things (title = the question, thumbnail = the shock).
 - youtube.description: hook line, two sentences of so-what, then the pipeline appends Sources and the disclaimer. youtube.tags: 5 to 15 plain words.
 - instagram.caption: hook line, 2-3 lines, the question; for finance include the exact disclaimer sentence. instagram.hashtags: 5 to 8 from the ALLOWED HASHTAGS list only.
 - threads.text: under 400 characters, hook + question + 2 hashtags.
