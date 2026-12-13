@@ -284,16 +284,82 @@
  ],
  "id": "2026-12-13-arthvan-short",
  "ids": {
+  "audit": {
+   "faults": 0,
+   "score": 10,
+   "verdict": "publish"
+  },
   "budget": {
    "day": "2026-12-12",
    "drafts": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.314716,
+   "inr": 48.0,
+   "usd": 0.422092,
    "voice": 12
   },
-  "drafts": 1
+  "drafts": 1,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.04,
+    "luma": 92.4
+   },
+   "cuts_per_10s": 1.4,
+   "dark_share": 0.04,
+   "lifted": 1.182,
+   "luma": 105.0,
+   "seconds": 83,
+   "slow": []
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Crusade"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 5,
+   "photos": 0,
+   "repainted": [
+    {
+     "id": "00a",
+     "problem": "The picture shows a hiker on a jagged rock outcrop, with a second landscape stacked below it, instead of the boat-shaped formation rising from the ground."
+    },
+    {
+     "id": "03a",
+     "problem": "The picture is a two-panel collage set in a desert canyon, not on the boat-shaped formation in Turkey, and shows no iron rings, stone wood or radar."
+    },
+    {
+     "id": "05a",
+     "problem": "The microscope has written brand text on it ('Olympus BX53')."
+    }
+   ],
+   "seconds": []
+  },
+  "redraw_asks": [
+   {
+    "prompt": "Photorealistic, dramatic aerial view of a huge boat-shaped rock ridge with a pointed bow rising out of a brown mountain slope in eastern Turkey, dark storm clouds rolling over high peaks behind it, a lone field researcher in a dusty jacket climbing onto its rim mid-stride, face turned toward the ridge, natural stormy light, no text. Show one image of the long, boat-shaped earthen mound of the Durupınar site rising from a brown hillside below Mount Tendürek in eastern Turkey. Show a complete hook line on frame 1, e.g. \"164m ki 'Noah ki kashti'… kashti hai hi nahi?\"",
+    "scene": 0
+   },
+   {
+    "prompt": "Photorealistic low-angle view along the length of a boat-shaped earth and rock formation toward its pointed bow-like end, high bare mountains surrounding it, late afternoon sun casting long shadows, no people, no text. Use a shot of the narrow pointed end of the boat-shaped formation itself.",
+    "scene": 2
+   }
+  ],
+  "seconds": [],
+  "sound": "track",
+  "watch": {
+   "best_change": "Put the full twist on screen in the first second (\"Noah ki kashti? Asal mein kashti hai hi nahi\") instead of a caption fragment that ends mid-quote.",
+   "issues": 4,
+   "opening": 8,
+   "verdict": "fix"
+  },
+  "watch_redo": [
+   0,
+   2
+  ],
+  "yt_id": "v-doBDSgW1k"
  },
  "kind": "short",
  "publish_day": "2026-12-13",
@@ -355,7 +421,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, dramatic aerial view of a huge boat-shaped rock ridge with a pointed bow rising out of a brown mountain slope in eastern Turkey, dark storm clouds rolling over high peaks behind it, a lone field researcher in a dusty jacket climbing onto its rim mid-stride, face turned toward the ridge, natural stormy light, no text",
+     "prompt": "Photorealistic, dramatic aerial view of a huge boat-shaped rock ridge with a pointed bow rising out of a brown mountain slope in eastern Turkey, dark storm clouds rolling over high peaks behind it, a lone field researcher in a dusty jacket climbing onto its rim mid-stride, face turned toward the ridge, natural stormy light, no text. Show one image of the long, boat-shaped earthen mound of the Durupınar site rising from a brown hillside below Mount Tendürek in eastern Turkey.",
      "type": "art"
     },
     "vo": "Turkey ki 164 metre lambi 'Noah ki kashti' asal mein kashti hai hi nahi. Mount Tendürek par, ek naav jaisa aakaar zameen se ubhra hai."
@@ -393,7 +459,7 @@
     "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic documentary-style scene of excited visitors kneeling on the formation's rim, one pointing at a rusty-looking rock lump, another holding a small handheld scanning device over the ground, dusty mountain wind, natural light, no screens visible, no text",
+     "prompt": "Photorealistic documentary-style scene of excited visitors kneeling on the formation's rim, one pointing at a rusty-looking rock lump, another holding a small handheld scanning device over the ground, dusty mountain wind, natural light, no screens visible, no text. Show one image of ark believers using a ground-penetrating radar unit on the boat-shaped mound in eastern Turkey, pointing at rock pieces in the soil.",
      "type": "art"
     },
     "vo": "Kashti maanne walon ka daawa tha, andar lohe ke kunde hain, pathar bani lakdi hai, aur radar mein neeche kamre dikhte hain."
@@ -417,7 +483,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic close view of a laboratory microscope with a thin slice of dark rock on its stage, a hand adjusting the focus knob, beside it the rusty rock lump from the mountain, soft lab light, no text, no screens",
+     "prompt": "Photorealistic close view of a laboratory microscope with a thin slice of dark rock on its stage, a hand adjusting the focus knob, beside it the rusty rock lump from the mountain, soft lab light, no text, no screens. Show the same lab microscope and rock sample with no letters or brand names anywhere.",
      "type": "art"
     },
     "vo": "Pehle woh 'lohe ka kunda' microscope ke neeche gaya. Lekin woh lohe ka nikla hi nahi, ghise hue jwalamukhi khanijon ka tukda tha."
@@ -512,8 +578,21 @@
   },
   "title": "Turkey ke pahad par *Noah* ki kashti? 🤯"
  },
- "status": "failed-art",
- "timings": [],
+ "status": "uploaded",
+ "timings": [
+  0.0,
+  8.232,
+  16.203,
+  21.26,
+  27.577,
+  33.467,
+  39.664,
+  46.386,
+  52.521,
+  61.331,
+  68.096,
+  73.01
+ ],
  "topic": {
   "from_long": "2026-12-12-arthvan-long",
   "hook": "Noah ki baadh ka saboot zameen ke neeche mil gaya? 1929 mein Iraq ke Ur shehar mein Leonard Woolley ki team khodte khodte achanak ek aisi parat tak pahunchi, jahan insaanon ke saare nishaan khatam ho gaye.",
@@ -842,10 +921,11 @@
     "vo": "Durupınar ki yeh 'kashti' kisi insaan ne nahi banayi. Ise zameen ne khud mod kar aur ghis kar tarasha hai, pahad ki apni kaarigari."
    }
   ],
+  "look": "indian-comic",
   "target_minutes": null,
   "title": "Noah ki *baadh* ka saboot mila? 🤯",
   "voice": "voice_7o0kddoq6q2z"
  },
- "updated": "2026-12-13T07:20:12+00:00",
+ "updated": "2026-12-13T09:00:22+00:00",
  "writer": "claude"
 }
