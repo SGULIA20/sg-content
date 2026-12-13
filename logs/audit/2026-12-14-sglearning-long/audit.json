@@ -1,0 +1,39 @@
+{
+ "score": 6,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 109,
+   "kind": "picture-words",
+   "what": "Visual depicts an Indian village setting instead of Kitty Hawk, North Carolina for the 1903 Wright brothers flight.",
+   "fix": "Use historically appropriate imagery or archival footage of the Wright brothers."
+  },
+  {
+   "at": 217,
+   "kind": "picture-words",
+   "what": "Animated crowd at Martin Luther King Jr.'s speech is styled in traditional Indian clothing rather than 1963 Washington D.C.",
+   "fix": "Replace with archival imagery of the March on Washington."
+  },
+  {
+   "at": 43,
+   "kind": "picture-words",
+   "what": "A stepwell architectural shot is shown while discussing concentric circles of the Golden Circle concept.",
+   "fix": "Display an infographic or diagram of the Golden Circle instead."
+  },
+  {
+   "at": 251,
+   "kind": "quality",
+   "what": "AI animation shows slight anatomical warping in hands and facial features.",
+   "fix": "Regenerate or replace with cleaner stock animation."
+  },
+  {
+   "at": 429,
+   "kind": "narration",
+   "what": "Slightly robotic TTS inflection on English terms and proper nouns.",
+   "fix": "Adjust pronunciation pauses and phonetics for names and English terminology."
+  }
+ ],
+ "strongest": "The pacing and script structure logically blend historical case studies with relatable local business examples.",
+ "weakest": "Anachronistic and culturally mismatched AI visuals disrupt historical immersion during key historical segments.",
+ "lines_heard": 61
+}

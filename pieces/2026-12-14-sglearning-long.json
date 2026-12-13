@@ -414,17 +414,432 @@
  ],
  "id": "2026-12-14-sglearning-long",
  "ids": {
+  "audit": {
+   "faults": 5,
+   "score": 6,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-12-09",
    "drafts": 2,
    "research": 1
   },
   "cost": {
-   "inr": 30.0,
-   "usd": 0.724774,
+   "inr": 231.0,
+   "usd": 1.185454,
    "voice": 61
   },
-  "drafts": 2
+  "drafts": 2,
+  "look": {
+   "cuts_per_10s": 2.5,
+   "dark_share": 0.02,
+   "luma": 99.7,
+   "seconds": 544,
+   "slow": [
+    [
+     36,
+     0.46
+    ],
+    [
+     46,
+     0.63
+    ],
+    [
+     47,
+     0.69
+    ]
+   ]
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Cherry Blossom"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 32,
+   "photos": 13,
+   "repainted": [
+    {
+     "id": "04a",
+     "problem": "The book shows written text ('UNFOLDING PAGES') on its spine."
+    },
+    {
+     "id": "05a",
+     "problem": "It shows an Indian stepwell, not the simple drawing of three nested circles the line describes."
+    },
+    {
+     "id": "09a",
+     "problem": "Written text ('CALIFORNIA' and others) is visible on the signs on the wall."
+    },
+    {
+     "id": "15a",
+     "problem": "The glider is a single-wing hang glider and the men wear helmets like soldiers, not the Wright brothers' 1900s biplane glider and clothing."
+    },
+    {
+     "id": "16a",
+     "problem": "Langley's Aerodrome is shown as a biplane on a pier, and a visible seam band cuts across the image."
+    },
+    {
+     "id": "18a",
+     "problem": "The plane has wheels and a seated pilot, unlike the 1903 Wright Flyer, which had skids, a front elevator and a pilot lying flat."
+    },
+    {
+     "id": "19a",
+     "problem": "It shows a rotary radial engine with a front propeller, while the Wright Flyer had a small inline engine driving two rear pusher propellers."
+    },
+    {
+     "id": "20a",
+     "problem": "A modern man in a hoodie and jeans uses a modern power tool, wrong for the 1903 Wright brothers."
+    },
+    {
+     "id": "26a",
+     "problem": "It shows a British country fair with an aristocratic-looking elderly woman, wrong place and culture for the 1963 March on Washington."
+    },
+    {
+     "id": "30a",
+     "problem": "Shop signs show readable text such as 'The Village Store', 'Local Produce' and 'Daily Bread'."
+    }
+   ],
+   "seconds": [
+    2,
+    4,
+    5,
+    6,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    32,
+    33
+   ]
+  },
+  "redraw_asks": [
+   {
+    "prompt": "Photorealistic wide view of empty windswept sand dunes on a grey winter coast in 1903, a single long wooden launching rail laid across the sand, sea grass bending in the wind, calm sand in the lower fifth. Show an Apple image for the first half of the line, then cut to the dunes on 'wapas 1903'.",
+    "scene": 11
+   },
+   {
+    "prompt": "Photorealistic view of a fragile wooden biplane lifting a few feet off a wooden rail over flat sand, a man in a dark suit running beside the wingtip, cold overcast light, calm sand in the lower fifth. Show the 1903 Wright Flyer on its wooden launch rail with skids, a front elevator and the pilot lying prone on the lower wing, with a man in a suit running beside it. Use a clear in-flight shot of the Flyer a few feet above the dunes.",
+    "scene": 18
+   }
+  ],
+  "scene_clips": [
+   0,
+   1,
+   3,
+   35,
+   36,
+   43,
+   45,
+   46
+  ],
+  "seconds": [
+   2,
+   4,
+   5,
+   6,
+   8,
+   9,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   32,
+   33
+  ],
+  "shotplan": {
+   "scenes": {
+    "0": {
+     "photo": "Langley Aerodrome 1903",
+     "second": "Close detail of a torn fabric wing and splintered wooden struts floating on icy grey river water as a rowboat oar reaches toward them."
+    },
+    "1": {
+     "photo": "Wright Flyer 1903",
+     "second": "Close view of the wooden biplane's skids lifting just clear of the wooden rail, with sand blowing beneath it under a cold overcast sky."
+    },
+    "10": {
+     "photo": "",
+     "second": "Close view of people in the dawn queue chatting and sipping hot drinks outside the glass-fronted store, breath visible in the cool blue light."
+    },
+    "11": {
+     "photo": "Kill Devil Hills dunes",
+     "second": "Close detail of the long wooden launching rail half buried in blowing sand, sea grass bending in the wind beside it."
+    },
+    "12": {
+     "photo": "",
+     "second": "Wider view of the early 1900s flying machine on its riverside platform at dawn, mist drifting over the water around it."
+    },
+    "13": {
+     "photo": "Samuel Pierpont Langley",
+     "second": "Close detail of the bearded man's hand adjusting a small model wing hanging among brass instruments in the dusty 1890s workshop."
+    },
+    "14": {
+     "photo": "Langley Aerodrome",
+     "second": "Close view of workers lifting a long spruce strut off the horse-drawn cart in the overcast 1898 workshop yard."
+    },
+    "15": {
+     "photo": "Wright brothers",
+     "second": "Side view of the two men in waistcoats and caps setting the long fabric wing down on the windy dune under a grey sky."
+    },
+    "16": {
+     "photo": "Langley Aerodrome Potomac",
+     "second": "Close view of the large winged machine on top of its tall wooden platform, a man in a heavy coat climbing into it above the grey river."
+    },
+    "17": {
+     "photo": "Langley Aerodrome 1903",
+     "second": "Wider view of men in rowboats pulling the broken wooden wings out of the icy Potomac water on the grey morning."
+    },
+    "18": {
+     "photo": "Wright Flyer 1903",
+     "second": "Distant view of the fragile wooden biplane in flight low over the flat sand dunes, a few onlookers standing small on the sand."
+    },
+    "19": {
+     "photo": "Wright Flyer 1903",
+     "second": "The wooden biplane resting on the sand after landing with a cracked front structure, a man in a dark suit kneeling to inspect it."
+    },
+    "2": {
+     "photo": "",
+     "second": "Close view from behind the lone speaker on the round red carpet, the spotlight casting his long shadow toward the dark rows of audience silhouettes."
+    },
+    "20": {
+     "photo": "Wright brothers camp Kitty Hawk",
+     "second": "Close detail of the man's hands sanding the wooden strut at the bench under warm lantern light inside the shed."
+    },
+    "21": {
+     "photo": "Wright glider 1902",
+     "second": "Wider view of two men in caps lifting the repaired glider off the sand on the windy dunes."
+    },
+    "22": {
+     "photo": "Lincoln Memorial Reflecting Pool",
+     "second": "Close view of the white marble columns of the memorial emerging from the early morning mist."
+    },
+    "23": {
+     "photo": "March on Washington 1963",
+     "second": "Ground-level view inside the 1963 crowd beside the reflecting pool, people in hats and summer dresses looking toward the distant memorial."
+    },
+    "24": {
+     "photo": "Lincoln Memorial steps",
+     "second": "Closer view of the cluster of old microphones on the sunlit marble steps, the crowd stretching away in the distance."
+    },
+    "25": {
+     "photo": "March on Washington 1963",
+     "second": "Wider view of the 1963 crowd standing shoulder to shoulder in rolled sleeves and summer cotton under bright sunlight."
+    },
+    "26": {
+     "photo": "",
+     "second": "Side view of the elderly woman in her 1963 hat and the young man joining the edge of the crowd on the grass lawn."
+    },
+    "27": {
+     "photo": "",
+     "second": "Wider view of the dark room as many lit clay diyas glow in a row, the woman's hands lighting the last one."
+    },
+    "28": {
+     "photo": "",
+     "second": "Close detail of hands typing on the typewriter at the 1960s library desk under the desk lamp's warm light."
+    },
+    "29": {
+     "photo": "",
+     "second": "Close view of neighbours in their doorways smiling and pointing at the young man's shiny new bicycle in the village lane."
+    },
+    "3": {
+     "photo": "",
+     "second": "Close detail of the shopkeeper's hands arranging grain sacks and jars on the shelves of the small kirana shop in warm golden morning light."
+    },
+    "30": {
+     "photo": "",
+     "second": "Close view of the woman with the cloth bag at the shop counter receiving a packet from the shopkeeper at sunrise."
+    },
+    "31": {
+     "photo": "",
+     "second": "Wide overhead view of the long winding line of wooden dominoes with a wave of fallen pieces spreading across the stone floor."
+    },
+    "32": {
+     "photo": "National Mall 1963",
+     "second": "Close view of a family in 1963 clothes walking hand in hand across the grassy mall toward the growing crowd."
+    },
+    "33": {
+     "photo": "",
+     "second": "Close view from inside the brightly lit shop of the lone shopkeeper behind the full shelves, watching people pass by the doorway."
+    },
+    "34": {
+     "photo": "",
+     "second": "Wider view of a villager cycling with the steel milk can along the dusty Gujarat road through golden mist and green fields."
+    },
+    "35": {
+     "photo": "",
+     "second": "Close detail of white milk splashing from a steel can into the large collection tank held by a woman in a bright saree."
+    },
+    "36": {
+     "photo": "",
+     "second": "Wider view of the farmers seated on the durrie under the neem tree, listening and nodding to the man speaking."
+    },
+    "37": {
+     "photo": "",
+     "second": "Close detail of golden ghee in a bowl beside the glass of milk on the wooden board in warm window light."
+    },
+    "38": {
+     "photo": "",
+     "second": "Wider view of the farmer carrying the steel milk can out of the thatched cow shed in soft morning light."
+    },
+    "39": {
+     "photo": "Nairobi market",
+     "second": "Close view of the shopkeeper's hands counting cash at the green-painted wooden kiosk in the busy Nairobi market."
+    },
+    "4": {
+     "photo": "",
+     "second": "Wide view of the same wooden desk by the open window, the hardcover book lying beside a cup of tea while curtains move in the afternoon breeze."
+    },
+    "40": {
+     "photo": "",
+     "second": "Close view of the woman in the bright kitenge holding the folded cash and smiling as she steps away from the rural kiosk."
+    },
+    "41": {
+     "photo": "",
+     "second": "Close view of the tiny green shop under the acacia trees, a man standing at its window in long late-afternoon shadows."
+    },
+    "42": {
+     "photo": "",
+     "second": "Close view of the busy counter of one kirana shop, customers chatting with the shopkeeper under a glowing bulb."
+    },
+    "43": {
+     "photo": "",
+     "second": "Wider view of the shopkeeper smiling across the wooden counter at an older woman customer, fresh vegetables piled behind him."
+    },
+    "44": {
+     "photo": "",
+     "second": "Close detail of jalebis being lifted from the hot oil in the kadhai, steam rising in the golden dawn light."
+    },
+    "45": {
+     "photo": "",
+     "second": "Close view of the young woman's hands holding the file folder on her lap at the bus stop bench."
+    },
+    "46": {
+     "photo": "",
+     "second": "Wider view of the wooden table with neat bundles of untangled colourful threads beside the warm lamp."
+    },
+    "47": {
+     "photo": "",
+     "second": "Close detail of the woman's hands placing a folded roti into a steel tiffin box in the sunlit kitchen."
+    },
+    "48": {
+     "photo": "",
+     "second": "Close view of the blank wooden signpost at the edge of the mountain road, fog swirling around it."
+    },
+    "49": {
+     "photo": "",
+     "second": "Close detail of the inner parts of the plaster brain model on the classroom desk in soft window light."
+    },
+    "5": {
+     "photo": "",
+     "second": "View from a lower terrace of the ancient stone stepwell, carved steps rising in rings all around under bright midday sun."
+    },
+    "50": {
+     "photo": "",
+     "second": "Wider view of the misty riverbank with the large tree whose tangled roots spread into the water."
+    },
+    "51": {
+     "photo": "",
+     "second": "Close detail of a torn canvas wing on one abandoned wooden aircraft wreck glowing in the sunset light."
+    },
+    "52": {
+     "photo": "",
+     "second": "Close view of the workbench inside the 1970s garage with soldering tools and loose circuit parts in afternoon light."
+    },
+    "53": {
+     "photo": "",
+     "second": "View from the driver's seat of the parked car looking ahead into the thick fog over the empty highway."
+    },
+    "54": {
+     "photo": "Wright Company factory Dayton",
+     "second": "Close view of an aproned worker stretching fabric over a wooden wing frame on the sunlit factory floor."
+    },
+    "55": {
+     "photo": "",
+     "second": "Close detail of the compass needle settling on its mark, the brass casing catching soft morning light."
+    },
+    "56": {
+     "photo": "Wright Flyer Smithsonian",
+     "second": "Close view from below of the old wooden biplane's wings and propellers hanging under the museum skylights."
+    },
+    "57": {
+     "photo": "",
+     "second": "Close view of the elderly couple at the counter of the small kirana shop, the shopkeeper handing them a bag in warm light."
+    },
+    "58": {
+     "photo": "",
+     "second": "View through the lit window of the small house of a young woman pressing a shirt at dawn."
+    },
+    "59": {
+     "photo": "",
+     "second": "Close view of the seagull gliding low over rippling sand dunes in the warm orange sunset."
+    },
+    "6": {
+     "photo": "mango fruit cut",
+     "second": "Close detail of the large mango seed lifted from the orange flesh by a hand, juice dripping onto the steel plate."
+    },
+    "60": {
+     "photo": "",
+     "second": "Close view of the shopkeeper laughing with a regular customer across the counter under the glowing bulbs."
+    },
+    "7": {
+     "photo": "",
+     "second": "Close view of one stall's rows of shiny steel utensils while a shopkeeper holds up a pot toward passers-by in bright afternoon light."
+    },
+    "8": {
+     "photo": "",
+     "second": "Wider view of the quiet shop showing the plain beige 1980s computer on its bare table and a single customer glancing at it before turning away."
+    },
+    "9": {
+     "photo": "",
+     "second": "Close detail of the soldering iron touching the circuit board on the wooden workbench, a bright spark of molten metal under the warm lamp."
+    }
+   },
+   "tag": "74c7fac7678e"
+  },
+  "sound": "track",
+  "watch": {
+   "best_change": "Replace the static, misty first frame with the dramatic moment of Langley's machine crashing into the river so the picture matches the hook.",
+   "issues": 8,
+   "opening": 6,
+   "verdict": "fix"
+  },
+  "watch_redo": [
+   11,
+   18
+  ]
  },
  "kind": "long",
  "publish_day": "2026-12-14",
@@ -434,7 +849,8 @@
   "founder 10 Dec 2026: Start With Why rewritten after his audit: opens on the 1903 Langley crash, old lines 0-4 replaced by 4, MLK planning context, Amul members, M-Pesa 15 million (Safaricom Mar 2012), Wayne 10% for $800, Wright patent terms, wind tunnel, why/how/what takeaway",
   "held for the founder's six clips (prompts sent 11 Dec 12:0x WAT); released when they are in, or Sat 12 Dec 19:30 WAT at the latest, so it is voiced and painted once",
   "all six founder clips in (clip 6 cut into 45-46 on 11 Dec); hold released",
-  "image budget of ₹300 reached for 2026-12-12"
+  "image budget of ₹300 reached for 2026-12-12",
+  "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: picture-words: Visual depicts an Indian village setting instead of Kitty Hawk, North Carolina for the 1903 Wright brothers flight. -> Use historically appropriate imagery or archival footage of the Wright brothers.; picture-words: Animated crowd at Martin Luther King Jr.'s speech is styled in traditional Indian clothing rather than 1963 Washington D.C. -> Replace with archival imagery of the March on Washington.; picture-words: A stepwell architectural shot is shown while discussing concentric circles of the Golden Circle concept. -> Display an infographic or diagram of the Golden Circle instead.; quality: AI animation shows slight anatomical warping in hands and facial features. -> Regenerate or replace with cleaner stock animation.; narration: Slightly robotic TTS inflection on English terms and proper nouns. -> Adjust pronunciation pauses and phonetics for names and English terminolog"
  ],
  "script": {
   "captions": {
@@ -537,7 +953,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic close-up of a hardcover book lying open on a wooden desk, pages caught mid-turn by a breeze from an open window, soft afternoon light, no readable text, calm desk surface in the lower fifth.",
+     "prompt": "Photorealistic close-up of a hardcover book lying open on a wooden desk, pages caught mid-turn by a breeze from an open window, soft afternoon light, no readable text, calm desk surface in the lower fifth. Show an open book on a wooden table with a plain spine and no letters.",
      "type": "art"
     },
     "vo": "Simon Sinek leadership par likhne aur bolne wale writer hain. Usi saal TEDx ke ek stage par unhone yeh baat kahi, aur isi naam se kitaab bhi aayi: Start with Why."
@@ -549,12 +965,13 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic aerial view straight down into an ancient Indian stone stepwell, its terraces forming rings within rings around a small circle of water at the centre, bright midday sun, calm stone in the lower fifth.",
+     "prompt": "Photorealistic aerial view straight down into an ancient Indian stone stepwell, its terraces forming rings within rings around a small circle of water at the centre, bright midday sun, calm stone in the lower fifth. Show a simple drawing of three concentric circles, one inside another, with no letters.",
      "type": "art"
     },
     "vo": "Kitaab ke 255 panne hain, lekin poori baat ek drawing mein aa jaati hai. Gol ghere, ek ke andar ek: bahar, beech aur andar. Sinek ise Golden Circle kehte hain."
    },
    {
+    "credit": "Shahzaib Damn Cruze, CC BY-SA 4.0, Wikimedia Commons",
     "facts_used": [],
     "label": null,
     "visual": {
@@ -591,7 +1008,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic night view into a cluttered 1970s California garage workshop, a circuit board and soldering iron on a wooden workbench under one warm lamp, a thin curl of smoke rising from the iron, calm concrete floor in the lower fifth, no logos.",
+     "prompt": "Photorealistic night view into a cluttered 1970s California garage workshop, a circuit board and soldering iron on a wooden workbench under one warm lamp, a thin curl of smoke rising from the iron, calm concrete floor in the lower fifth, no logos. Show the same garage electronics workshop with blank walls and no signs or letters.",
      "type": "art"
     },
     "vo": "Lekin Sinek ke mutabik Apple ulta bolti hai. Pehle yakeen: hum jo chal raha hai use challenge karte hain, alag sochte hain. Uske baad tareeka, aur sabse aakhir mein computer."
@@ -607,6 +1024,7 @@
     "vo": "Ab aap computer nahi khareed rahe. Aap us soch ka hissa ban rahe ho. Sinek kehte hain, isi liye log usi company se phone aur music player bhi le lete hain."
    },
    {
+    "credit": "Ken Lund from Reno, Nevada, USA, CC BY-SA 2.0, Wikimedia Commons",
     "facts_used": [
      2
     ],
@@ -631,6 +1049,7 @@
     "vo": "Jiske paas sabse zyada paisa ho, sabse bada naam ho, kya wahi pehla hawai jahaaz banayega? 1903 ki yeh sachchi kahaani kehti hai, bilkul nahi."
    },
    {
+    "credit": "Rjcastillo, CC BY-SA 4.0, Wikimedia Commons",
     "facts_used": [
      1
     ],
@@ -643,6 +1062,7 @@
     "vo": "Ek taraf the Samuel Pierpont Langley. America ke bade scientist, aur Smithsonian jaisi mashhoor sanstha ke mukhiya. Unka sapna tha, insaan ko lekar udne wali machine."
    },
    {
+    "credit": "Rjcastillo, CC BY-SA 4.0, Wikimedia Commons",
     "facts_used": [
      8,
      29,
@@ -657,6 +1077,7 @@
     "vo": "Saal tha 1898. America ke War Department, yaani sena ke vibhaag, ne unhe 50,000 dollar ka grant diya. Upar se Smithsonian ne bhi apna paisa lagaya."
    },
    {
+    "credit": "The New York Times (newspaper, 1906), Public domain, Wikimedia Commons",
     "facts_used": [
      2,
      22
@@ -664,12 +1085,13 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view from behind of two men in 1900s waistcoats and caps carrying a long fabric wing across a windy sand dune, sand blowing around their boots, grey sky, calm sand in the lower fifth.",
+     "prompt": "Photorealistic view from behind of two men in 1900s waistcoats and caps carrying a long fabric wing across a windy sand dune, sand blowing around their boots, grey sky, calm sand in the lower fifth. Show two men in early-1900s suits and caps carrying a two-winged (biplane) Wright glider over Kitty Hawk sand dunes.",
      "type": "art"
     },
     "vo": "Doosri taraf the Wright bhai, Wilbur aur Orville. Na koi sarkari paisa, na koi mashhoor sanstha saath. Simon Sinek ke hisaab se, unhe bas yakeen tha ki yeh machine duniya badal degi."
    },
    {
+    "credit": "Berger-Levrault et Cie (éditeurs), CC BY-SA 4.0, Wikimedia Commons",
     "facts_used": [
      8,
      9
@@ -677,12 +1099,13 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic wide view of a broad river on a cold grey morning in 1903, a strange large winged machine perched on a tall wooden platform above the water, small rowboats waiting nearby, calm river surface in the lower fifth.",
+     "prompt": "Photorealistic wide view of a broad river on a cold grey morning in 1903, a strange large winged machine perched on a tall wooden platform above the water, small rowboats waiting nearby, calm river surface in the lower fifth. Show Langley's tandem-wing Aerodrome (one wing pair behind the other) on a catapult atop a houseboat on the Potomac River, with no seams.",
      "type": "art"
     },
     "vo": "Toh race kaisi chali? Langley ki badi machine ka naam tha Aerodrome, matlab hawa mein daudne wala. Use Potomac nadi ke upar udna tha, aur andar ek insaan baitha tha."
    },
    {
+    "credit": "HawkeyeUK, CC BY-SA 2.0, Wikimedia Commons",
     "facts_used": [
      9
     ],
@@ -695,13 +1118,14 @@
     "vo": "December 1903. Aerodrome ko hawa mein chhoda gaya, aur woh seedha Potomac nadi mein ja gira. Yeh poori machine ki doosri koshish thi, aur yeh bhi naakaam rahi."
    },
    {
+    "credit": "Wright brothers, Public domain, Wikimedia Commons",
     "facts_used": [
      9
     ],
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view of a fragile wooden biplane lifting a few feet off a wooden rail over flat sand, a man in a dark suit running beside the wingtip, cold overcast light, calm sand in the lower fifth.",
+     "prompt": "Photorealistic view of a fragile wooden biplane lifting a few feet off a wooden rail over flat sand, a man in a dark suit running beside the wingtip, cold overcast light, calm sand in the lower fifth. Show the 1903 Wright Flyer on its wooden launch rail with skids, a front elevator and the pilot lying prone on the lower wing, with a man in a suit running beside it.",
      "type": "art"
     },
     "vo": "Ab suniye sabse ajeeb baat. Sirf 9 din baad, North Carolina mein Kitty Hawk ke paas retile teelon par, Wright bhaiyon ki machine hawa mein thi."
@@ -714,24 +1138,26 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic close-up of a carved wooden propeller spinning into a blur, the chain drive and wire struts of an early 1900s flying machine around it, sand blowing past, grey winter sky, calm sky in the lower fifth.",
+     "prompt": "Photorealistic close-up of a carved wooden propeller spinning into a blur, the chain drive and wire struts of an early 1900s flying machine around it, sand blowing past, grey winter sky, calm sky in the lower fifth. Show the 1903 Wright Flyer with its small inline engine on the lower wing and two wooden pusher propellers behind the wings on the sand.",
      "type": "art"
     },
     "vo": "Pehli udaan sirf 12 second ki thi. Utni der aap saans rok sakte ho. Usi din aakhri udaan 852 feet gayi, aur machine utarte waqt toot gayi."
    },
    {
+    "credit": "NASA Earth Observatory images by Joshua Stevens, using Landsat data from the U.S. Geological Survey. Story by Kathryn Hansen., Public domain, Wikimedia Commons",
     "facts_used": [
      21
     ],
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic dusk view of a lantern-lit wooden shed on sand dunes, tools hanging on the plank wall, a man sanding a wooden strut at a bench, seen from behind, warm lamp glow, calm sand floor in the lower fifth.",
+     "prompt": "Photorealistic dusk view of a lantern-lit wooden shed on sand dunes, tools hanging on the plank wall, a man sanding a wooden strut at a bench, seen from behind, warm lamp glow, calm sand floor in the lower fifth. Show a 1903 wooden camp shed at Kitty Hawk with a man in an early-1900s shirt, vest and cap working with hand tools by oil-lamp light.",
      "type": "art"
     },
     "vo": "Simon Sinek yahan ruk kar poochte hain: paisa aur naam Langley ke paas tha, toh haare kyun? Unka jawab: wahan log tankhwah ke liye the, Wright bhaiyon ke saath yakeen ke liye."
    },
    {
+    "credit": "Unknown authorUnknown author, Public domain, Wikimedia Commons",
     "facts_used": [
      22
     ],
@@ -744,6 +1170,7 @@
     "vo": "Sinek ke mutabik, Wright bhaiyon ki machine bhi baar baar giri thi. Har baar team ko dobara khada kiya ek wajah ne. Paisa machine de sakta hai, wajah nahi deta."
    },
    {
+    "credit": "G. Edward Johnson, CC BY 4.0, Wikimedia Commons",
     "facts_used": [
      3
     ],
@@ -756,6 +1183,7 @@
     "vo": "Lekin Wright bhaiyon ki team chhoti thi. Asli sawaal yeh hai: ek wajah lakhon logon tak kaise pahunchti hai? Iska jawab 1963 mein Washington mein dikha."
    },
    {
+    "credit": "These are low resolution depictions of postage stamps released to the public in 2005.  The stamps each commemorate an event with a piece of art by a different artist: \n1948 Executive Order 9981 is represented by Training for War, a silk-screen print made circa 1941 by William H. Johnson.\n1954 Brown v. Board of Education is represented with the 1984 lithograph, The Lamp, by Romare Bearden.\n1955 Bus Boycott is represented by Walking, a 1958 painting by Charles Alston.\n1957 Little Rock Nine is represented by the 1997 painting America Cares, by George Hunt. \n1960 Lunch Counter Sit-Ins is a picture of a 3D exhibit at the National Civil Rights Museum by StudioEIS.\n1961 Freedom Riders is a 1963 gouache called Freedom Riders, by May Stevens. \n1963 March on Washington is represented by a 1964 painting of the same name, by Alma Thomas.\n1964 Civil Rights Act of 1964 is illustrated by Dixie Café, a 1948 brush-and-ink drawing by Jacob Lawrence.\n1965 Selma March is represented by Selma March, a 1991 acrylic painting by Bernice Sims.\n\n1965 Votings Rights Act is represented by a 1965 photograph called Youths on the Selma March, by Bruce Davidson., Public domain, Wikimedia Commons",
     "facts_used": [
      13,
      35
@@ -781,6 +1209,7 @@
     "vo": "Ab Sinek ka sawaal. Itne log aaye kyun? Unke mutabik, King ne maangon ki lambi list nahi padhi. Unhone ek sapna bataya, jo log pehle se dil mein maante the."
    },
    {
+    "credit": "These are low resolution depictions of postage stamps released to the public in 2005.  The stamps each commemorate an event with a piece of art by a different artist: \n1948 Executive Order 9981 is represented by Training for War, a silk-screen print made circa 1941 by William H. Johnson.\n1954 Brown v. Board of Education is represented with the 1984 lithograph, The Lamp, by Romare Bearden.\n1955 Bus Boycott is represented by Walking, a 1958 painting by Charles Alston.\n1957 Little Rock Nine is represented by the 1997 painting America Cares, by George Hunt. \n1960 Lunch Counter Sit-Ins is a picture of a 3D exhibit at the National Civil Rights Museum by StudioEIS.\n1961 Freedom Riders is a 1963 gouache called Freedom Riders, by May Stevens. \n1963 March on Washington is represented by a 1964 painting of the same name, by Alma Thomas.\n1964 Civil Rights Act of 1964 is illustrated by Dixie Café, a 1948 brush-and-ink drawing by Jacob Lawrence.\n1965 Selma March is represented by Selma March, a 1991 acrylic painting by Bernice Sims.\n\n1965 Votings Rights Act is represented by a 1965 photograph called Youths on the Selma March, by Bruce Davidson., Public domain, Wikimedia Commons",
     "facts_used": [],
     "label": "reported",
     "visual": {
@@ -795,7 +1224,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view from behind of an elderly woman in a 1963 hat and a young man walking together across a wide grass lawn toward a distant crowd, morning light, calm grass in the lower fifth.",
+     "prompt": "Photorealistic view from behind of an elderly woman in a 1963 hat and a young man walking together across a wide grass lawn toward a distant crowd, morning light, calm grass in the lower fifth. Show ordinary 1963 American marchers, Black and white, in period clothes walking together toward the Lincoln Memorial in Washington.",
      "type": "art"
     },
     "vo": "Aur Sinek kehte hain, log wahan King ke liye nahi aaye the. Woh apne liye aaye the, kyunki woh baat unki apni thi. Yahi 'kyun' ki asli taakat hai."
@@ -842,7 +1271,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic side view of a short line of neighbours waiting patiently outside a small village shop at sunrise, a woman with a cloth bag at the front, warm light, calm ground in the lower fifth.",
+     "prompt": "Photorealistic side view of a short line of neighbours waiting patiently outside a small village shop at sunrise, a woman with a cloth bag at the front, warm light, calm ground in the lower fifth. Show the same small group of neighbours gathered around a new item outside a shop with no signs or lettering anywhere.",
      "type": "art"
     },
     "vo": "Unke peeche aate hain early adopters, lagbhag 13.5 percent. Sinek kehte hain, yeh log thoda kasht uthakar bhi pehle lete hain, kyunki unhe us cheez ka 'kyun' apna lagta hai."
@@ -1237,8 +1666,70 @@
   },
   "title": "Start With Why: log 'kya' nahi, 'kyun' kyun khareedte hain?"
  },
- "status": "failed-art",
- "timings": [],
+ "status": "held",
+ "timings": [
+  0.0,
+  8.529,
+  17.978,
+  25.808,
+  34.952,
+  42.854,
+  52.873,
+  61.351,
+  68.529,
+  78.737,
+  88.731,
+  95.974,
+  104.983,
+  113.675,
+  122.994,
+  131.484,
+  141.423,
+  150.164,
+  159.352,
+  167.664,
+  175.036,
+  184.225,
+  192.948,
+  201.83,
+  212.538,
+  221.087,
+  230.647,
+  238.36,
+  246.06,
+  257.044,
+  266.829,
+  276.119,
+  283.179,
+  291.492,
+  300.283,
+  308.464,
+  317.154,
+  324.704,
+  335.925,
+  343.751,
+  353.722,
+  363.031,
+  371.973,
+  381.069,
+  390.724,
+  398.663,
+  406.579,
+  413.789,
+  421.957,
+  429.807,
+  438.912,
+  448.605,
+  458.827,
+  467.714,
+  475.155,
+  487.95,
+  497.28,
+  510.59,
+  517.844,
+  526.758,
+  533.392
+ ],
  "topic": {
   "allowed_sources": [
    "ted.com",
@@ -1264,6 +1755,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-12T14:03:08+00:00",
+ "updated": "2026-12-13T14:16:53+00:00",
  "writer": "claude"
 }
