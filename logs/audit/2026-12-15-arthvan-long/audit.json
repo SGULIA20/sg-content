@@ -1,0 +1,51 @@
+{
+ "score": 6,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 8,
+   "kind": "narration",
+   "what": "Narration cuts off the word 'Gobekli' before restarting the sentence.",
+   "fix": "Re-record or trim the false start before 'Turkey ke pahadon'."
+  },
+  {
+   "at": 72,
+   "kind": "picture-words",
+   "what": "Generic coastal landscape loops across multiple unrelated segments.",
+   "fix": "Replace recurring drone shot with relevant historical or biblical art."
+  },
+  {
+   "at": 154,
+   "kind": "picture-words",
+   "what": "Coastal scenery reappears while discussing archaeological burials in caves.",
+   "fix": "Show cave illustrations or archaeological site excavation imagery."
+  },
+  {
+   "at": 332,
+   "kind": "picture-words",
+   "what": "Identical coastal footage repeats again when transitioning to Malta.",
+   "fix": "Use maps or visuals specific to Malta and prehistoric megaliths."
+  },
+  {
+   "at": 421,
+   "kind": "picture-words",
+   "what": "Same coastal stock footage repeats during the Gobekli Tepe debate.",
+   "fix": "Display archaeological excavation plans or scholarly debate graphics."
+  },
+  {
+   "at": 0,
+   "kind": "picture-words",
+   "what": "Modern market crowd image does not match the theme of ancient temples.",
+   "fix": "Open directly with visuals of Gobekli Tepe or ancient ruins."
+  },
+  {
+   "at": 490,
+   "kind": "picture-words",
+   "what": "Modern tourist talking in street reused inappropriately for conclusion.",
+   "fix": "Use ancient temple ruins or relevant artistic reconstructions."
+  }
+ ],
+ "strongest": "Detailed, coherent historical narrative supported by striking visuals of archaeological megaliths and artifacts.",
+ "weakest": "Excessive reuse of unrelated coastal landscape B-roll breaking visual continuity.",
+ "lines_heard": 65
+}

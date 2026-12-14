@@ -1,0 +1,417 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,86,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.25,Default,,0,0,0,,Duniya ka sabse purana mandir kahan
+Dialogue: 0,0:00:02.25,0:00:02.44,Default,,0,0,0,,hai,
+Dialogue: 0,0:00:02.44,0:00:04.13,Default,,0,0,0,,aur insaan ne pooja kab shuru
+Dialogue: 0,0:00:04.13,0:00:04.31,Default,,0,0,0,,ki?
+Dialogue: 0,0:00:04.31,0:00:06.00,Default,,0,0,0,,Hum aksar sochte hain ki mandir
+Dialogue: 0,0:00:06.00,0:00:07.50,Default,,0,0,0,,shehar banne ke baad bane,
+Dialogue: 0,0:00:07.50,0:00:09.00,Default,,0,0,0,,par haqeeqat ulati hai.
+Dialogue: 0,0:00:09.45,0:00:10.94,Default,,0,0,0,,Turkey ke pahadon mein ek aisi
+Dialogue: 0,0:00:10.94,0:00:11.53,Default,,0,0,0,,jagah mili,
+Dialogue: 0,0:00:11.53,0:00:13.46,Default,,0,0,0,,jisne poori duniya ke itihaskaaron ko
+Dialogue: 0,0:00:13.46,0:00:14.05,Default,,0,0,0,,hairan kar diya.
+Dialogue: 0,0:00:14.05,0:00:15.39,Default,,0,0,0,,Is jagah ka naam hai Gobekli
+Dialogue: 0,0:00:15.39,0:00:15.69,Default,,0,0,0,,Tepe,
+Dialogue: 0,0:00:15.69,0:00:17.17,Default,,0,0,0,,jahan vishalkay patthar khade hain.
+Dialogue: 0,0:00:17.62,0:00:19.88,Default,,0,0,0,,UNESCO ke mutabiq yeh vishal imarat
+Dialogue: 0,0:00:19.88,0:00:21.78,Default,,0,0,0,,9500 BCE ke dauran banayi gayi
+Dialogue: 0,0:00:21.78,0:00:21.96,Default,,0,0,0,,thi.
+Dialogue: 0,0:00:21.96,0:00:23.34,Default,,0,0,0,,Tab insaan ke paas na kheti
+Dialogue: 0,0:00:23.34,0:00:23.52,Default,,0,0,0,,thi,
+Dialogue: 0,0:00:23.52,0:00:24.91,Default,,0,0,0,,aur na hi koi pashu paalne
+Dialogue: 0,0:00:24.91,0:00:25.77,Default,,0,0,0,,ka pakka saboot.
+Dialogue: 0,0:00:26.22,0:00:28.13,Default,,0,0,0,,Yahan mile patthar 10 tonnes tak
+Dialogue: 0,0:00:28.13,0:00:28.64,Default,,0,0,0,,bhari hain,
+Dialogue: 0,0:00:28.64,0:00:30.72,Default,,0,0,0,,jinhein akele haathon se tarasha gaya
+Dialogue: 0,0:00:30.72,0:00:30.89,Default,,0,0,0,,tha.
+Dialogue: 0,0:00:30.89,0:00:31.76,Default,,0,0,0,,Bina pahiye ke,
+Dialogue: 0,0:00:31.76,0:00:33.84,Default,,0,0,0,,shikaariyon ne itne bhari patthar kaise
+Dialogue: 0,0:00:33.84,0:00:34.36,Default,,0,0,0,,khade kiye,
+Dialogue: 0,0:00:34.36,0:00:35.74,Default,,0,0,0,,yeh abhi bhi rahasya hai.
+Dialogue: 0,0:00:36.19,0:00:37.65,Default,,0,0,0,,Purani soch thi ki kheti ne
+Dialogue: 0,0:00:37.65,0:00:38.29,Default,,0,0,0,,samaj banaya,
+Dialogue: 0,0:00:38.29,0:00:39.59,Default,,0,0,0,,aur phir samaj ne bhagwan ke
+Dialogue: 0,0:00:39.59,0:00:40.23,Default,,0,0,0,,mandir banaye.
+Dialogue: 0,0:00:40.23,0:00:42.17,Default,,0,0,0,,Lekin Gobekli Tepe ke sabut kehte
+Dialogue: 0,0:00:42.17,0:00:43.47,Default,,0,0,0,,hain ki mandir pehle bana,
+Dialogue: 0,0:00:43.47,0:00:44.44,Default,,0,0,0,,aur kheti baad mein aayi.
+Dialogue: 0,0:00:44.89,0:00:46.52,Default,,0,0,0,,Iska matlab yeh hua ki aapsi
+Dialogue: 0,0:00:46.52,0:00:48.33,Default,,0,0,0,,vishwas aur pooja ne hi bhatakte
+Dialogue: 0,0:00:48.33,0:00:49.96,Default,,0,0,0,,hue insaano ko ek saath joda.
+Dialogue: 0,0:00:49.96,0:00:51.41,Default,,0,0,0,,Par kya yeh duniya ki sabse
+Dialogue: 0,0:00:51.41,0:00:52.31,Default,,0,0,0,,pehli pooja thi,
+Dialogue: 0,0:00:52.31,0:00:54.12,Default,,0,0,0,,ya kahani aur bhi purani hai?
+Dialogue: 0,0:00:54.57,0:00:56.01,Default,,0,0,0,,Aap soch rahe honge ki kya
+Dialogue: 0,0:00:56.01,0:00:57.98,Default,,0,0,0,,hamare prachin granthon mein iska koi
+Dialogue: 0,0:00:57.98,0:00:58.70,Default,,0,0,0,,zikr milta hai?
+Dialogue: 0,0:00:58.70,0:01:00.14,Default,,0,0,0,,Har prachin granth mein aadi kaal
+Dialogue: 0,0:01:00.14,0:01:01.93,Default,,0,0,0,,se aahuti aur pooja ke alag
+Dialogue: 0,0:01:01.93,0:01:02.83,Default,,0,0,0,,niyam bataye gaye hain.
+Dialogue: 0,0:01:03.28,0:01:04.77,Default,,0,0,0,,Aaj hum vigyan aur dharohar ke
+Dialogue: 0,0:01:04.77,0:01:06.25,Default,,0,0,0,,sabuton ke saath is safar par
+Dialogue: 0,0:01:06.25,0:01:07.07,Default,,0,0,0,,nikal rahe hain.
+Dialogue: 0,0:01:07.07,0:01:08.72,Default,,0,0,0,,Aakhir insaan ke zehan mein kisi
+Dialogue: 0,0:01:08.72,0:01:10.37,Default,,0,0,0,,anjaan shakti ke aage jhukne ka
+Dialogue: 0,0:01:10.37,0:01:11.36,Default,,0,0,0,,khayal kaise paida hua?
+Dialogue: 0,0:01:11.81,0:01:13.39,Default,,0,0,0,,Safar shuru karne se pehle,
+Dialogue: 0,0:01:13.39,0:01:15.15,Default,,0,0,0,,dhyan se dekhiye ki prachin pustakon
+Dialogue: 0,0:01:15.15,0:01:16.90,Default,,0,0,0,,ne pooja ki shuruat kaise batayi
+Dialogue: 0,0:01:16.90,0:01:17.08,Default,,0,0,0,,hai.
+Dialogue: 0,0:01:17.08,0:01:18.84,Default,,0,0,0,,Chaliye sabse pehle panno par darj
+Dialogue: 0,0:01:18.84,0:01:20.42,Default,,0,0,0,,un prachin kathaon ko dekhte hain.
+Dialogue: 0,0:01:20.87,0:01:22.58,Default,,0,0,0,,Hebrew Bible ki kitaab Genesis 4
+Dialogue: 0,0:01:22.58,0:01:23.82,Default,,0,0,0,,mein pehli bhet ka zikr milta
+Dialogue: 0,0:01:23.82,0:01:23.98,Default,,0,0,0,,hai.
+Dialogue: 0,0:01:23.98,0:01:25.22,Default,,0,0,0,,Wahan likha hai ki Cain ne
+Dialogue: 0,0:01:25.22,0:01:26.62,Default,,0,0,0,,zameen ki fasal aur Abel ne
+Dialogue: 0,0:01:26.62,0:01:27.71,Default,,0,0,0,,pashu ka arpan kiya tha.
+Dialogue: 0,0:01:28.16,0:01:29.90,Default,,0,0,0,,Yeh ghatna batati hai ki prachin
+Dialogue: 0,0:01:29.90,0:01:31.99,Default,,0,0,0,,parampara mein arpan karna pooja ka
+Dialogue: 0,0:01:31.99,0:01:32.68,Default,,0,0,0,,pehla roop tha.
+Dialogue: 0,0:01:32.68,0:01:34.25,Default,,0,0,0,,Insaan apni mehnat ka phal us
+Dialogue: 0,0:01:34.25,0:01:36.17,Default,,0,0,0,,adrishya shakti ko saup kar aashirwad
+Dialogue: 0,0:01:36.17,0:01:36.69,Default,,0,0,0,,mangta tha.
+Dialogue: 0,0:01:37.14,0:01:38.67,Default,,0,0,0,,Iske baad Genesis mein likha hai
+Dialogue: 0,0:01:38.67,0:01:40.05,Default,,0,0,0,,ki Noah ne jal-pralay ke turant
+Dialogue: 0,0:01:40.05,0:01:41.12,Default,,0,0,0,,baad ek vedi banayi thi.
+Dialogue: 0,0:01:41.12,0:01:43.11,Default,,0,0,0,,Vahan unhone Ishwar ko shukrana ada
+Dialogue: 0,0:01:43.11,0:01:44.64,Default,,0,0,0,,karne ke liye pavitra arpan diya.
+Dialogue: 0,0:01:45.09,0:01:46.87,Default,,0,0,0,,Vedi yaani aisi unchi jagah jahan
+Dialogue: 0,0:01:46.87,0:01:48.21,Default,,0,0,0,,agni jala kar bhet arpit ki
+Dialogue: 0,0:01:48.21,0:01:48.66,Default,,0,0,0,,ja sake.
+Dialogue: 0,0:01:48.66,0:01:50.14,Default,,0,0,0,,Lagbhag har sanskriti mein yagya aur
+Dialogue: 0,0:01:50.14,0:01:51.63,Default,,0,0,0,,vedi ka roop sabse pehle dikhayi
+Dialogue: 0,0:01:51.63,0:01:52.08,Default,,0,0,0,,deta hai.
+Dialogue: 0,0:01:52.53,0:01:53.97,Default,,0,0,0,,Lekin kya sirf bhet chadhana hi
+Dialogue: 0,0:01:53.97,0:01:54.45,Default,,0,0,0,,pooja thi,
+Dialogue: 0,0:01:54.45,0:01:56.06,Default,,0,0,0,,ya naam lene ki parampara baad
+Dialogue: 0,0:01:56.06,0:01:56.70,Default,,0,0,0,,mein shuru hui?
+Dialogue: 0,0:01:56.70,0:01:58.15,Default,,0,0,0,,Ek granth ke anuvadak is baat
+Dialogue: 0,0:01:58.15,0:01:59.27,Default,,0,0,0,,par alag rai rakhte hain.
+Dialogue: 0,0:01:59.72,0:02:01.69,Default,,0,0,0,,Genesis ke adhyay 26 ke mutabiq,
+Dialogue: 0,0:02:01.69,0:02:03.33,Default,,0,0,0,,Adam ke pote Enosh ke janam
+Dialogue: 0,0:02:03.33,0:02:04.64,Default,,0,0,0,,ke baad logon ne Ishwar ka
+Dialogue: 0,0:02:04.64,0:02:05.96,Default,,0,0,0,,naam pukarna shuru kiya tha.
+Dialogue: 0,0:02:05.96,0:02:07.60,Default,,0,0,0,,Kuch vidwan ise pooja ka aagaz
+Dialogue: 0,0:02:07.60,0:02:08.09,Default,,0,0,0,,maante hain.
+Dialogue: 0,0:02:08.54,0:02:10.50,Default,,0,0,0,,Vahin Rashi jaise prachin vidwan kehte
+Dialogue: 0,0:02:10.50,0:02:11.64,Default,,0,0,0,,hain ki us daur mein pooja
+Dialogue: 0,0:02:11.64,0:02:12.78,Default,,0,0,0,,apavitra ho gayi thi,
+Dialogue: 0,0:02:12.78,0:02:14.41,Default,,0,0,0,,aur moorti-pooja ki shuruat hui thi.
+Dialogue: 0,0:02:14.41,0:02:16.04,Default,,0,0,0,,Dono paksh alag arth nikaalte hain.
+Dialogue: 0,0:02:16.49,0:02:18.96,Default,,0,0,0,,Mesopotamia ke Sumerian Eridu Genesis mein
+Dialogue: 0,0:02:18.96,0:02:20.04,Default,,0,0,0,,alag katha milti hai,
+Dialogue: 0,0:02:20.04,0:02:21.89,Default,,0,0,0,,jise 1600 BCE ka maana jata
+Dialogue: 0,0:02:21.89,0:02:22.05,Default,,0,0,0,,hai.
+Dialogue: 0,0:02:22.05,0:02:23.59,Default,,0,0,0,,Wahan devi Nintur ne insaan ko
+Dialogue: 0,0:02:23.59,0:02:25.29,Default,,0,0,0,,mandir aur shehar banane ka aadesh
+Dialogue: 0,0:02:25.29,0:02:25.60,Default,,0,0,0,,diya tha.
+Dialogue: 0,0:02:26.05,0:02:28.17,Default,,0,0,0,,Sumerian katha ke mutabiq devta chahte
+Dialogue: 0,0:02:28.17,0:02:29.64,Default,,0,0,0,,the ki insaan unke aaram ke
+Dialogue: 0,0:02:29.64,0:02:30.29,Default,,0,0,0,,liye chhanv banaye.
+Dialogue: 0,0:02:30.29,0:02:32.09,Default,,0,0,0,,Is dharana ne vishal mandiron aur
+Dialogue: 0,0:02:32.09,0:02:33.23,Default,,0,0,0,,ziggurat ki neev rakh di.
+Dialogue: 0,0:02:33.68,0:02:35.43,Default,,0,0,0,,Dharamik granth chahe jo bhi kahein,
+Dialogue: 0,0:02:35.43,0:02:37.37,Default,,0,0,0,,vigyan aur puratattva zameen khod kar
+Dialogue: 0,0:02:37.37,0:02:38.42,Default,,0,0,0,,sabut talashte hain.
+Dialogue: 0,0:02:38.42,0:02:40.00,Default,,0,0,0,,Chaliye dekhte hain ki dharti ke
+Dialogue: 0,0:02:40.00,0:02:41.75,Default,,0,0,0,,niche dabi haddiyan aur gufayein kya
+Dialogue: 0,0:02:41.75,0:02:42.63,Default,,0,0,0,,sach batati hain.
+Dialogue: 0,0:02:43.08,0:02:45.05,Default,,0,0,0,,Puratattva ke sabse prachin nishaan humein
+Dialogue: 0,0:02:45.05,0:02:46.12,Default,,0,0,0,,kisi mandir mein nahi,
+Dialogue: 0,0:02:46.12,0:02:47.63,Default,,0,0,0,,balki prachin kabron mein milte hain.
+Dialogue: 0,0:02:47.63,0:02:49.76,Default,,0,0,0,,Israel ki Qafzeh gufa mein 100000
+Dialogue: 0,0:02:49.76,0:02:51.27,Default,,0,0,0,,saal purani kabrein khoji gayi thin.
+Dialogue: 0,0:02:51.72,0:02:53.37,Default,,0,0,0,,Wahan mile kankalon ke saath lal
+Dialogue: 0,0:02:53.37,0:02:54.86,Default,,0,0,0,,rang ka ochre powder aur patthar
+Dialogue: 0,0:02:54.86,0:02:56.18,Default,,0,0,0,,ke hathiyar rakhe mile the.
+Dialogue: 0,0:02:56.18,0:02:57.99,Default,,0,0,0,,Ochre ka istemaal batata hai ki
+Dialogue: 0,0:02:57.99,0:02:59.15,Default,,0,0,0,,maut ke baad ke safar ka
+Dialogue: 0,0:02:59.15,0:02:59.64,Default,,0,0,0,,vishwas tha.
+Dialogue: 0,0:03:00.09,0:03:01.91,Default,,0,0,0,,Jab insaan kisi apne ko mitti
+Dialogue: 0,0:03:01.91,0:03:03.56,Default,,0,0,0,,mein dabate waqt bhet rakhta hai,
+Dialogue: 0,0:03:03.56,0:03:05.38,Default,,0,0,0,,toh wahi se sanskaar shuru hota
+Dialogue: 0,0:03:05.38,0:03:05.56,Default,,0,0,0,,hai.
+Dialogue: 0,0:03:05.56,0:03:06.65,Default,,0,0,0,,Yeh maut ka darr tha ya
+Dialogue: 0,0:03:06.65,0:03:09.02,Default,,0,0,0,,kisi adrishya duniya par atoot bharosa?
+Dialogue: 0,0:03:09.47,0:03:11.29,Default,,0,0,0,,Africa ke Botswana mein Rhino Cave
+Dialogue: 0,0:03:11.29,0:03:12.82,Default,,0,0,0,,ke andar Sheila Coulson ne lagbhag
+Dialogue: 0,0:03:12.82,0:03:14.79,Default,,0,0,0,,70000 saal purana saboot dhoonda.
+Dialogue: 0,0:03:14.79,0:03:16.16,Default,,0,0,0,,Wahan saamp ke aakar ki chattan
+Dialogue: 0,0:03:16.16,0:03:17.07,Default,,0,0,0,,ko tarasha gaya tha.
+Dialogue: 0,0:03:17.52,0:03:18.94,Default,,0,0,0,,Us chattan ke aage 100 se
+Dialogue: 0,0:03:18.94,0:03:20.51,Default,,0,0,0,,zyada bhalon ke nukile hisse aag
+Dialogue: 0,0:03:20.51,0:03:21.22,Default,,0,0,0,,mein jalaye gaye the.
+Dialogue: 0,0:03:21.22,0:03:22.78,Default,,0,0,0,,Vigyanik maante hain ki yeh prakriti
+Dialogue: 0,0:03:22.78,0:03:24.20,Default,,0,0,0,,ki shaktiyon ko manane ka prachin
+Dialogue: 0,0:03:24.20,0:03:24.77,Default,,0,0,0,,tarika tha.
+Dialogue: 0,0:03:25.22,0:03:26.77,Default,,0,0,0,,Lekin Iraq ki Shanidar gufa mein
+Dialogue: 0,0:03:26.77,0:03:28.61,Default,,0,0,0,,mile kankal par puratattva vidwano ke
+Dialogue: 0,0:03:28.61,0:03:29.88,Default,,0,0,0,,beech gehra vivad chal raha hai.
+Dialogue: 0,0:03:29.88,0:03:31.15,Default,,0,0,0,,Ralph Solecki ne dawa kiya tha
+Dialogue: 0,0:03:31.15,0:03:32.28,Default,,0,0,0,,ki wahan phool chadhaye gaye the.
+Dialogue: 0,0:03:32.73,0:03:34.14,Default,,0,0,0,,Naye adhyayan kehte hain ki woh
+Dialogue: 0,0:03:34.14,0:03:35.74,Default,,0,0,0,,phool shayad dharamik bhet nahi the,
+Dialogue: 0,0:03:35.74,0:03:37.86,Default,,0,0,0,,balki zameeni makkhiyon ne ikattha kiye
+Dialogue: 0,0:03:37.86,0:03:38.04,Default,,0,0,0,,the.
+Dialogue: 0,0:03:38.04,0:03:39.45,Default,,0,0,0,,Vigyan mein jab tak thos saboot
+Dialogue: 0,0:03:39.45,0:03:39.81,Default,,0,0,0,,na ho,
+Dialogue: 0,0:03:39.81,0:03:41.22,Default,,0,0,0,,koi baat pakki nahi hoti.
+Dialogue: 0,0:03:41.67,0:03:43.41,Default,,0,0,0,,In kabron aur gufaon se pata
+Dialogue: 0,0:03:43.41,0:03:45.16,Default,,0,0,0,,chalta hai ki pooja kisi ek
+Dialogue: 0,0:03:45.16,0:03:47.09,Default,,0,0,0,,din achanak shuru nahi hui thi.
+Dialogue: 0,0:03:47.09,0:03:47.48,Default,,0,0,0,,Yeh darr,
+Dialogue: 0,0:03:47.48,0:03:49.81,Default,,0,0,0,,aashcharya aur prakriti ke aage jhukne
+Dialogue: 0,0:03:49.81,0:03:51.74,Default,,0,0,0,,ki hazaron saal lambi kadi thi.
+Dialogue: 0,0:03:52.19,0:03:53.85,Default,,0,0,0,,Lekin gufaon ki choti pooja se
+Dialogue: 0,0:03:53.85,0:03:55.52,Default,,0,0,0,,nikal kar insaan ne pehla vishal
+Dialogue: 0,0:03:55.52,0:03:56.35,Default,,0,0,0,,mandir kab banaya?
+Dialogue: 0,0:03:56.35,0:03:58.01,Default,,0,0,0,,Asli dhamaka tab hua jab Turkey
+Dialogue: 0,0:03:58.01,0:03:59.67,Default,,0,0,0,,ke pathar par Gobekli Tepe ke
+Dialogue: 0,0:03:59.67,0:04:00.34,Default,,0,0,0,,stambh samne aaye.
+Dialogue: 0,0:04:00.79,0:04:02.89,Default,,0,0,0,,Turkey ke Sanliurfa ilaqe mein mitti
+Dialogue: 0,0:04:02.89,0:04:04.98,Default,,0,0,0,,ke niche dabi hui aisi imaratein
+Dialogue: 0,0:04:04.98,0:04:05.33,Default,,0,0,0,,milin,
+Dialogue: 0,0:04:05.33,0:04:06.73,Default,,0,0,0,,jinki umar dekh kar sab dang
+Dialogue: 0,0:04:06.73,0:04:07.08,Default,,0,0,0,,rah gaye.
+Dialogue: 0,0:04:07.08,0:04:09.36,Default,,0,0,0,,Karahan Tepe mein lagbhag 9400 BCE
+Dialogue: 0,0:04:09.36,0:04:10.23,Default,,0,0,0,,ke stambh mile hain.
+Dialogue: 0,0:04:10.68,0:04:13.66,Default,,0,0,0,,Puratattvavid Necmi Karul ne Karahan Tepe
+Dialogue: 0,0:04:13.66,0:04:15.64,Default,,0,0,0,,par 250 se zyada T-aakar ke
+Dialogue: 0,0:04:15.64,0:04:16.83,Default,,0,0,0,,vishal stambh khoje hain.
+Dialogue: 0,0:04:16.83,0:04:18.42,Default,,0,0,0,,Yeh stambh seedhe thos chattan ko
+Dialogue: 0,0:04:18.42,0:04:19.61,Default,,0,0,0,,kaat kar banaye gaye the.
+Dialogue: 0,0:04:20.06,0:04:20.99,Default,,0,0,0,,In stambhon par sher,
+Dialogue: 0,0:04:20.99,0:04:22.84,Default,,0,0,0,,saamp aur jangli janwaron ki aisi
+Dialogue: 0,0:04:22.84,0:04:24.32,Default,,0,0,0,,niharika aakritiyan hain,
+Dialogue: 0,0:04:24.32,0:04:25.99,Default,,0,0,0,,jo bina lohe ke bani thin.
+Dialogue: 0,0:04:25.99,0:04:28.03,Default,,0,0,0,,Us zamane mein patthar ke hathiyaron
+Dialogue: 0,0:04:28.03,0:04:29.89,Default,,0,0,0,,se itna bareek kaam aashcharya hai.
+Dialogue: 0,0:04:30.34,0:04:32.57,Default,,0,0,0,,Gobekli Tepe aur Karahan Tepe dono
+Dialogue: 0,0:04:32.57,0:04:34.12,Default,,0,0,0,,jagahon par koi aam rihaish ya
+Dialogue: 0,0:04:34.12,0:04:35.50,Default,,0,0,0,,pakka makan nahi mila.
+Dialogue: 0,0:04:35.50,0:04:37.05,Default,,0,0,0,,Iska seedha matlab tha ki yeh
+Dialogue: 0,0:04:37.05,0:04:37.91,Default,,0,0,0,,aam basti nahi,
+Dialogue: 0,0:04:37.91,0:04:39.97,Default,,0,0,0,,balki door-door se aane wale tirth-yatriyon
+Dialogue: 0,0:04:39.97,0:04:40.66,Default,,0,0,0,,ka kendra tha.
+Dialogue: 0,0:04:41.11,0:04:42.31,Default,,0,0,0,,Log pahaad par aate the,
+Dialogue: 0,0:04:42.31,0:04:43.86,Default,,0,0,0,,ek saath mil kar pooja-paath karte
+Dialogue: 0,0:04:43.86,0:04:44.04,Default,,0,0,0,,the,
+Dialogue: 0,0:04:44.04,0:04:45.58,Default,,0,0,0,,aur phir wapas chale jate the.
+Dialogue: 0,0:04:45.58,0:04:47.13,Default,,0,0,0,,Yeh aapas mein milne aur vishwas
+Dialogue: 0,0:04:47.13,0:04:48.86,Default,,0,0,0,,baantne ki sabse prachin jagah ban
+Dialogue: 0,0:04:48.86,0:04:49.20,Default,,0,0,0,,gayi thi.
+Dialogue: 0,0:04:49.65,0:04:50.17,Default,,0,0,0,,Aap sochiye,
+Dialogue: 0,0:04:50.17,0:04:51.88,Default,,0,0,0,,jinke paas khane ki koi suraksha
+Dialogue: 0,0:04:51.88,0:04:52.39,Default,,0,0,0,,nahi thi,
+Dialogue: 0,0:04:52.39,0:04:54.45,Default,,0,0,0,,unhone itne vishal patthar kyon khade
+Dialogue: 0,0:04:54.45,0:04:54.62,Default,,0,0,0,,kiye?
+Dialogue: 0,0:04:54.62,0:04:56.51,Default,,0,0,0,,Kyonki unke liye us adrishya shakti
+Dialogue: 0,0:04:56.51,0:04:58.57,Default,,0,0,0,,ko manana rozi-roti se bhi zyada
+Dialogue: 0,0:04:58.57,0:04:59.25,Default,,0,0,0,,zaroori tha.
+Dialogue: 0,0:04:59.70,0:05:01.04,Default,,0,0,0,,Kuch vidwan maante hain ki in
+Dialogue: 0,0:05:01.04,0:05:02.70,Default,,0,0,0,,stambhon ke T-aakar asal mein insaan
+Dialogue: 0,0:05:02.70,0:05:04.04,Default,,0,0,0,,ke aakaar ko darshate hain.
+Dialogue: 0,0:05:04.04,0:05:05.70,Default,,0,0,0,,Stambhon ke bagal mein haath tarashe
+Dialogue: 0,0:05:05.70,0:05:06.03,Default,,0,0,0,,gaye hain,
+Dialogue: 0,0:05:06.03,0:05:07.53,Default,,0,0,0,,jo naabhi ki taraf aate hain.
+Dialogue: 0,0:05:07.98,0:05:09.53,Default,,0,0,0,,In stambhon par chehra nahi banaya
+Dialogue: 0,0:05:09.53,0:05:09.84,Default,,0,0,0,,gaya tha,
+Dialogue: 0,0:05:09.84,0:05:10.92,Default,,0,0,0,,balki sir ko flat chhod diya
+Dialogue: 0,0:05:10.92,0:05:11.23,Default,,0,0,0,,gaya tha.
+Dialogue: 0,0:05:11.23,0:05:12.62,Default,,0,0,0,,Shayad yeh kisi aisi shakti ka
+Dialogue: 0,0:05:12.62,0:05:12.93,Default,,0,0,0,,roop the,
+Dialogue: 0,0:05:12.93,0:05:14.32,Default,,0,0,0,,jiska koi aam chehra nahi ho
+Dialogue: 0,0:05:14.32,0:05:14.63,Default,,0,0,0,,sakta.
+Dialogue: 0,0:05:15.08,0:05:16.41,Default,,0,0,0,,Yeh khoj batati hai ki mandir
+Dialogue: 0,0:05:16.41,0:05:18.04,Default,,0,0,0,,banane ki chahat ne hi insaano
+Dialogue: 0,0:05:18.04,0:05:19.38,Default,,0,0,0,,ko kheti karne par majboor kiya.
+Dialogue: 0,0:05:19.38,0:05:21.01,Default,,0,0,0,,Tirth par aane wale hazaron logon
+Dialogue: 0,0:05:21.01,0:05:22.64,Default,,0,0,0,,ko khilane ke liye gehun ugana
+Dialogue: 0,0:05:22.64,0:05:23.38,Default,,0,0,0,,zaroori ban gaya.
+Dialogue: 0,0:05:23.83,0:05:25.72,Default,,0,0,0,,Is vishal pahaadi mandir ne insaani
+Dialogue: 0,0:05:25.72,0:05:27.30,Default,,0,0,0,,itihas ka rukh hamesha ke liye
+Dialogue: 0,0:05:27.30,0:05:28.09,Default,,0,0,0,,badal kar rakh diya.
+Dialogue: 0,0:05:28.09,0:05:29.51,Default,,0,0,0,,Par kya har sanskriti ne isi
+Dialogue: 0,0:05:29.51,0:05:31.25,Default,,0,0,0,,tarah ke vishal pattharon ke mandir
+Dialogue: 0,0:05:31.25,0:05:31.72,Default,,0,0,0,,banaye the?
+Dialogue: 0,0:05:32.17,0:05:33.78,Default,,0,0,0,,Chaliye ab chalte hain un sheharon
+Dialogue: 0,0:05:33.78,0:05:34.26,Default,,0,0,0,,ki taraf,
+Dialogue: 0,0:05:34.26,0:05:35.87,Default,,0,0,0,,jahan mandir shehar ke maalik ban
+Dialogue: 0,0:05:35.87,0:05:36.19,Default,,0,0,0,,gaye the.
+Dialogue: 0,0:05:36.19,0:05:38.12,Default,,0,0,0,,Dekhte hain ki purane dastawez mandir
+Dialogue: 0,0:05:38.12,0:05:39.73,Default,,0,0,0,,banane ke niyam kya batate hain.
+Dialogue: 0,0:05:40.18,0:05:42.44,Default,,0,0,0,,Samay aage badha aur Mediterranean sagar
+Dialogue: 0,0:05:42.44,0:05:44.06,Default,,0,0,0,,ke Malta dweep par 3600 BCE
+Dialogue: 0,0:05:44.06,0:05:45.35,Default,,0,0,0,,mein Ggantija mandir bana.
+Dialogue: 0,0:05:45.35,0:05:47.13,Default,,0,0,0,,Yeh Europe ki sabse prachin aazad
+Dialogue: 0,0:05:47.13,0:05:49.07,Default,,0,0,0,,khadi patthar ki imarat maani jaati
+Dialogue: 0,0:05:49.07,0:05:49.23,Default,,0,0,0,,hai.
+Dialogue: 0,0:05:49.68,0:05:51.63,Default,,0,0,0,,Ggantija mandir ki banawat batati hai
+Dialogue: 0,0:05:51.63,0:05:53.44,Default,,0,0,0,,ki yahan urvarata aur prakriti ki
+Dialogue: 0,0:05:53.44,0:05:54.64,Default,,0,0,0,,devi ki pooja hoti thi.
+Dialogue: 0,0:05:54.64,0:05:55.99,Default,,0,0,0,,Patthar ke chulhe aur arpan kiye
+Dialogue: 0,0:05:55.99,0:05:57.50,Default,,0,0,0,,gaye janwaron ke nishaan yahan saaf
+Dialogue: 0,0:05:57.50,0:05:57.94,Default,,0,0,0,,dikhte hain.
+Dialogue: 0,0:05:58.39,0:06:00.72,Default,,0,0,0,,Iske baad Mesopotamia ke ziggurat samne
+Dialogue: 0,0:06:00.72,0:06:00.88,Default,,0,0,0,,aaye,
+Dialogue: 0,0:06:00.88,0:06:02.54,Default,,0,0,0,,jahan mandir sirf pooja ki jagah
+Dialogue: 0,0:06:02.54,0:06:02.87,Default,,0,0,0,,nahi,
+Dialogue: 0,0:06:02.87,0:06:04.70,Default,,0,0,0,,balki poore shehar ka khazana the.
+Dialogue: 0,0:06:04.70,0:06:06.03,Default,,0,0,0,,Vahan ke log maante the ki
+Dialogue: 0,0:06:06.03,0:06:07.35,Default,,0,0,0,,devta shehar ke malik hain.
+Dialogue: 0,0:06:07.80,0:06:09.82,Default,,0,0,0,,Tell Telloh par 1877 mein khoje
+Dialogue: 0,0:06:09.82,0:06:11.84,Default,,0,0,0,,gaye Gudea Cylinders par mandir nirman
+Dialogue: 0,0:06:11.84,0:06:13.13,Default,,0,0,0,,ki katha likhi mili.
+Dialogue: 0,0:06:13.13,0:06:14.97,Default,,0,0,0,,Us shila-lekh mein raja Gudea ko
+Dialogue: 0,0:06:14.97,0:06:16.62,Default,,0,0,0,,devta ne sapne mein aadesh diya
+Dialogue: 0,0:06:16.62,0:06:16.80,Default,,0,0,0,,tha.
+Dialogue: 0,0:06:17.25,0:06:18.97,Default,,0,0,0,,Raja ne bataya ki devta ne
+Dialogue: 0,0:06:18.97,0:06:20.89,Default,,0,0,0,,mandir ka poora naksha sapne mein
+Dialogue: 0,0:06:20.89,0:06:21.46,Default,,0,0,0,,dikhaya tha.
+Dialogue: 0,0:06:21.46,0:06:23.56,Default,,0,0,0,,Mandir banate waqt har eent pavitra
+Dialogue: 0,0:06:23.56,0:06:25.09,Default,,0,0,0,,niyam aur shanti ke saath jodhi
+Dialogue: 0,0:06:25.09,0:06:25.47,Default,,0,0,0,,gayi thi.
+Dialogue: 0,0:06:25.92,0:06:27.74,Default,,0,0,0,,Yeh dastawezi saboot batata hai ki
+Dialogue: 0,0:06:27.74,0:06:29.40,Default,,0,0,0,,mandir banana rajaon ke liye sabse
+Dialogue: 0,0:06:29.40,0:06:31.21,Default,,0,0,0,,bada dharamik kartavya ban chuka tha.
+Dialogue: 0,0:06:31.21,0:06:32.57,Default,,0,0,0,,Mandir se hi kanoon chalta tha
+Dialogue: 0,0:06:32.57,0:06:33.93,Default,,0,0,0,,aur mandir mein hi anaaj jama
+Dialogue: 0,0:06:33.93,0:06:34.38,Default,,0,0,0,,hota tha.
+Dialogue: 0,0:06:34.83,0:06:36.59,Default,,0,0,0,,Ur shehar mein Leonard Woolley ne
+Dialogue: 0,0:06:36.59,0:06:38.74,Default,,0,0,0,,1927 mein ek sangmarmar ki disk
+Dialogue: 0,0:06:38.74,0:06:39.71,Default,,0,0,0,,dhoond nikaali thi.
+Dialogue: 0,0:06:39.71,0:06:42.45,Default,,0,0,0,,Us disk par prachin purohit-kanya Enheduanna
+Dialogue: 0,0:06:42.45,0:06:44.21,Default,,0,0,0,,ka naam aur unki banayi vedi
+Dialogue: 0,0:06:44.21,0:06:44.60,Default,,0,0,0,,darj thi.
+Dialogue: 0,0:06:45.05,0:06:46.95,Default,,0,0,0,,Enheduanna ne devtaon ki prashansa mein
+Dialogue: 0,0:06:46.95,0:06:48.05,Default,,0,0,0,,pavitra geet likhe the,
+Dialogue: 0,0:06:48.05,0:06:49.48,Default,,0,0,0,,jinhein mandir mein gaya jata tha.
+Dialogue: 0,0:06:49.48,0:06:51.06,Default,,0,0,0,,Yeh itihas ka sabse pehla naam
+Dialogue: 0,0:06:51.06,0:06:52.64,Default,,0,0,0,,hai jisne dharamik rachnayein likh kar
+Dialogue: 0,0:06:52.64,0:06:53.12,Default,,0,0,0,,chhodi thin.
+Dialogue: 0,0:06:53.57,0:06:54.99,Default,,0,0,0,,Lekin vidwan is baat par aapas
+Dialogue: 0,0:06:54.99,0:06:56.10,Default,,0,0,0,,mein bante hue hain ki kya
+Dialogue: 0,0:06:56.10,0:06:57.68,Default,,0,0,0,,un geeton ko Enheduanna ne khud
+Dialogue: 0,0:06:57.68,0:06:58.15,Default,,0,0,0,,likha tha,
+Dialogue: 0,0:06:58.15,0:06:59.57,Default,,0,0,0,,ya baad ke lekhakon ne unka
+Dialogue: 0,0:06:59.57,0:07:00.52,Default,,0,0,0,,naam istemaal kiya tha.
+Dialogue: 0,0:07:00.97,0:07:02.36,Default,,0,0,0,,Itihaas ke har naye panno ke
+Dialogue: 0,0:07:02.36,0:07:03.90,Default,,0,0,0,,saath naye sawaal khade hote chale
+Dialogue: 0,0:07:03.90,0:07:04.36,Default,,0,0,0,,jaate hain.
+Dialogue: 0,0:07:04.36,0:07:06.21,Default,,0,0,0,,Chaliye dekhte hain ki puratattvavid aaj
+Dialogue: 0,0:07:06.21,0:07:07.60,Default,,0,0,0,,kin baaton par aapas mein behes
+Dialogue: 0,0:07:07.60,0:07:08.22,Default,,0,0,0,,kar rahe hain.
+Dialogue: 0,0:07:08.67,0:07:10.36,Default,,0,0,0,,Gobekli Tepe ko duniya ka pehla
+Dialogue: 0,0:07:10.36,0:07:11.43,Default,,0,0,0,,mandir kaha jata hai,
+Dialogue: 0,0:07:11.43,0:07:13.12,Default,,0,0,0,,lekin 2011 mein ek naya vivad
+Dialogue: 0,0:07:13.12,0:07:13.58,Default,,0,0,0,,samne aaya.
+Dialogue: 0,0:07:13.58,0:07:14.35,Default,,0,0,0,,Archaeologist E.
+Dialogue: 0,0:07:14.35,0:07:14.50,Default,,0,0,0,,B.
+Dialogue: 0,0:07:14.50,0:07:16.04,Default,,0,0,0,,Banning ne is dharana ko khula
+Dialogue: 0,0:07:16.04,0:07:16.81,Default,,0,0,0,,challenge de diya.
+Dialogue: 0,0:07:17.25,0:07:18.71,Default,,0,0,0,,Banning ka kehna tha ki wahan
+Dialogue: 0,0:07:18.71,0:07:20.32,Default,,0,0,0,,khana banane ke bartan aur aam
+Dialogue: 0,0:07:20.32,0:07:21.29,Default,,0,0,0,,auzaar bhi mile hain.
+Dialogue: 0,0:07:21.29,0:07:23.23,Default,,0,0,0,,Unke mutabiq yeh koi akele mandir
+Dialogue: 0,0:07:23.23,0:07:23.55,Default,,0,0,0,,nahi,
+Dialogue: 0,0:07:23.55,0:07:25.01,Default,,0,0,0,,balki saajha ghar bhi ho sakte
+Dialogue: 0,0:07:25.01,0:07:25.17,Default,,0,0,0,,the.
+Dialogue: 0,0:07:25.62,0:07:27.20,Default,,0,0,0,,Lekin dusra paksh kehta hai ki
+Dialogue: 0,0:07:27.20,0:07:28.96,Default,,0,0,0,,itne vishal tarashe hue stambh aam
+Dialogue: 0,0:07:28.96,0:07:30.54,Default,,0,0,0,,gharon mein nahi banaye jaate.
+Dialogue: 0,0:07:30.54,0:07:31.94,Default,,0,0,0,,Yahan lagaye gaye stambh saaf taur
+Dialogue: 0,0:07:31.94,0:07:33.87,Default,,0,0,0,,par kisi pavitra shakti ke aadar
+Dialogue: 0,0:07:33.87,0:07:34.23,Default,,0,0,0,,mein the.
+Dialogue: 0,0:07:34.68,0:07:36.17,Default,,0,0,0,,Isi tarah Spain ki Sima de
+Dialogue: 0,0:07:36.17,0:07:38.33,Default,,0,0,0,,los Huesos gufa mein 430000 saal
+Dialogue: 0,0:07:38.33,0:07:40.16,Default,,0,0,0,,purana haddiyon ka gaddha mila tha.
+Dialogue: 0,0:07:40.16,0:07:41.99,Default,,0,0,0,,Kuch log ise sabse purana antim
+Dialogue: 0,0:07:41.99,0:07:42.82,Default,,0,0,0,,sanskaar maante hain.
+Dialogue: 0,0:07:43.27,0:07:44.57,Default,,0,0,0,,Wahan ek laal rang ki pathar
+Dialogue: 0,0:07:44.57,0:07:45.54,Default,,0,0,0,,ki kulhadi mili,
+Dialogue: 0,0:07:45.54,0:07:46.84,Default,,0,0,0,,jise arpan maana gaya tha.
+Dialogue: 0,0:07:46.84,0:07:48.63,Default,,0,0,0,,Lekin kafi vigyanik kehte hain ki
+Dialogue: 0,0:07:48.63,0:07:49.77,Default,,0,0,0,,yeh sirf baadh ya haadse ki
+Dialogue: 0,0:07:49.77,0:07:51.07,Default,,0,0,0,,wajah se jama hua dher tha.
+Dialogue: 0,0:07:51.52,0:07:52.88,Default,,0,0,0,,Misr ke Shabaka Stone par bhi
+Dialogue: 0,0:07:52.88,0:07:53.78,Default,,0,0,0,,aisa hi vivad hai,
+Dialogue: 0,0:07:53.78,0:07:55.29,Default,,0,0,0,,jahan shrishti ke nirman ki katha
+Dialogue: 0,0:07:55.29,0:07:56.50,Default,,0,0,0,,patthar par tarashi gayi hai.
+Dialogue: 0,0:07:56.50,0:07:58.01,Default,,0,0,0,,Raja Shabaka ne dawa kiya tha
+Dialogue: 0,0:07:58.01,0:07:59.82,Default,,0,0,0,,ki unhone prachin dastawez se nakal
+Dialogue: 0,0:07:59.82,0:08:00.12,Default,,0,0,0,,ki thi.
+Dialogue: 0,0:08:00.57,0:08:02.33,Default,,0,0,0,,Bhasha ke visheshagya kehte hain ki
+Dialogue: 0,0:08:02.33,0:08:04.08,Default,,0,0,0,,yeh shila-lekh lagbhag 700 BCE ka
+Dialogue: 0,0:08:04.08,0:08:04.24,Default,,0,0,0,,hai,
+Dialogue: 0,0:08:04.24,0:08:06.16,Default,,0,0,0,,aur itna purana nahi jitna dawa
+Dialogue: 0,0:08:06.16,0:08:06.64,Default,,0,0,0,,kiya gaya tha.
+Dialogue: 0,0:08:06.64,0:08:08.55,Default,,0,0,0,,Dharamik daawe aur vigyanik jaanch aksar
+Dialogue: 0,0:08:08.55,0:08:09.83,Default,,0,0,0,,aamne-saamne aa jaate hain.
+Dialogue: 0,0:08:10.28,0:08:11.56,Default,,0,0,0,,Asli baat yeh hai ki insaan
+Dialogue: 0,0:08:11.56,0:08:13.16,Default,,0,0,0,,ka dimaag kab prakriti ke aadar
+Dialogue: 0,0:08:13.16,0:08:14.44,Default,,0,0,0,,se pooja ki taraf muda,
+Dialogue: 0,0:08:14.44,0:08:15.40,Default,,0,0,0,,yeh koi nahi jaanta.
+Dialogue: 0,0:08:15.40,0:08:16.69,Default,,0,0,0,,Patthar ke nishaan milte hain,
+Dialogue: 0,0:08:16.69,0:08:17.97,Default,,0,0,0,,par mann ke vishwas ko napna
+Dialogue: 0,0:08:17.97,0:08:18.45,Default,,0,0,0,,mushkil hai.
+Dialogue: 0,0:08:18.90,0:08:21.31,Default,,0,0,0,,Puratattvavido ke mutabiq yeh vivad hi
+Dialogue: 0,0:08:21.31,0:08:22.69,Default,,0,0,0,,vigyan ki asli taqat hai,
+Dialogue: 0,0:08:22.69,0:08:24.42,Default,,0,0,0,,jahan har dawat sabut mangta hai.
+Dialogue: 0,0:08:24.42,0:08:25.97,Default,,0,0,0,,Toh aakhir aaj hum apni aankhon
+Dialogue: 0,0:08:25.97,0:08:27.01,Default,,0,0,0,,se kya dekh sakte hain?
+Dialogue: 0,0:08:27.46,0:08:29.83,Default,,0,0,0,,UNESCO ne 2018 mein Gobekli Tepe
+Dialogue: 0,0:08:29.83,0:08:31.35,Default,,0,0,0,,ko vishva dharohar ghosheet kiya,
+Dialogue: 0,0:08:31.35,0:08:33.56,Default,,0,0,0,,jise 9600 BCE tak purana maana
+Dialogue: 0,0:08:33.56,0:08:33.89,Default,,0,0,0,,gaya hai.
+Dialogue: 0,0:08:33.89,0:08:35.42,Default,,0,0,0,,Aaj koi bhi yatri Turkey jaakar
+Dialogue: 0,0:08:35.42,0:08:37.28,Default,,0,0,0,,is hairatangez jagah ko dekh sakta
+Dialogue: 0,0:08:37.28,0:08:37.45,Default,,0,0,0,,hai.
+Dialogue: 0,0:08:37.90,0:08:39.50,Default,,0,0,0,,Upar lagi vishal chhat ke niche
+Dialogue: 0,0:08:39.50,0:08:41.10,Default,,0,0,0,,khade hokar aap un patharon ko
+Dialogue: 0,0:08:41.10,0:08:41.74,Default,,0,0,0,,dekh sakte hain,
+Dialogue: 0,0:08:41.74,0:08:43.34,Default,,0,0,0,,jinhein shikaariyon ne tarasha tha.
+Dialogue: 0,0:08:43.34,0:08:44.62,Default,,0,0,0,,Un patharon ko dekh kar yeh
+Dialogue: 0,0:08:44.62,0:08:46.21,Default,,0,0,0,,ehsaas hota hai ki vishwas kitna
+Dialogue: 0,0:08:46.21,0:08:46.85,Default,,0,0,0,,purana hai.
+Dialogue: 0,0:08:47.30,0:08:48.80,Default,,0,0,0,,Wahi Sanliurfa ke naye museum mein
+Dialogue: 0,0:08:48.80,0:08:50.45,Default,,0,0,0,,Karahan Tepe se nikli moortiyan aur
+Dialogue: 0,0:08:50.45,0:08:51.80,Default,,0,0,0,,insaani chehre rakhe gaye hain.
+Dialogue: 0,0:08:51.80,0:08:53.00,Default,,0,0,0,,In chehron ko dekh kar lagta
+Dialogue: 0,0:08:53.00,0:08:54.35,Default,,0,0,0,,hai jaise woh aapse seedhi baat
+Dialogue: 0,0:08:54.35,0:08:54.95,Default,,0,0,0,,kar rahe hon.
+Dialogue: 0,0:08:55.40,0:08:57.43,Default,,0,0,0,,Malta mein Ggantija ke vishal darwaze
+Dialogue: 0,0:08:57.43,0:08:58.78,Default,,0,0,0,,aaj bhi asmaan ki taraf sar
+Dialogue: 0,0:08:58.78,0:09:00.30,Default,,0,0,0,,uthaye seena taan kar khade hain.
+Dialogue: 0,0:09:00.30,0:09:01.99,Default,,0,0,0,,Vahan jaakar pata chalta hai ki
+Dialogue: 0,0:09:01.99,0:09:03.51,Default,,0,0,0,,samundar ke dweep par bhi pooja
+Dialogue: 0,0:09:03.51,0:09:04.36,Default,,0,0,0,,kitni ahem thi.
+Dialogue: 0,0:09:04.80,0:09:05.40,Default,,0,0,0,,Har mandir,
+Dialogue: 0,0:09:05.40,0:09:07.19,Default,,0,0,0,,har vedi aur har prachin kabra
+Dialogue: 0,0:09:07.19,0:09:09.38,Default,,0,0,0,,humein yahi batati hai ki insaan
+Dialogue: 0,0:09:09.38,0:09:11.57,Default,,0,0,0,,shuru se kisi sahare ki talaash
+Dialogue: 0,0:09:11.57,0:09:11.97,Default,,0,0,0,,mein tha.
+Dialogue: 0,0:09:11.97,0:09:13.76,Default,,0,0,0,,Toofano aur maut ke beech usne
+Dialogue: 0,0:09:13.76,0:09:15.95,Default,,0,0,0,,hamesha upar wale ko pukara.
+Dialogue: 0,0:09:16.40,0:09:17.98,Default,,0,0,0,,Yeh khojein batati hain ki pooja
+Dialogue: 0,0:09:17.98,0:09:19.57,Default,,0,0,0,,shuru karne ka maksad dar nahi,
+Dialogue: 0,0:09:19.57,0:09:21.16,Default,,0,0,0,,balki aapas mein judkar rehna tha.
+Dialogue: 0,0:09:21.16,0:09:22.74,Default,,0,0,0,,Mandir ne hi humein kabile se
+Dialogue: 0,0:09:22.74,0:09:24.01,Default,,0,0,0,,nikal kar ek samaj banaya.
+Dialogue: 0,0:09:24.46,0:09:25.37,Default,,0,0,0,,Aapke mutabiq,
+Dialogue: 0,0:09:25.37,0:09:26.83,Default,,0,0,0,,insaan ne mandir kyon banaye,
+Dialogue: 0,0:09:26.83,0:09:28.65,Default,,0,0,0,,kisi anjaan shakti ke aadar mein
+Dialogue: 0,0:09:28.65,0:09:30.11,Default,,0,0,0,,ya samaj ko jodne ke liye?
+Dialogue: 0,0:09:30.11,0:09:31.93,Default,,0,0,0,,Apni rai comment mein zaroor batayein.
