@@ -164,17 +164,89 @@
  ],
  "id": "2026-12-14-sglearning-short",
  "ids": {
+  "audit": {
+   "faults": 3,
+   "score": 7,
+   "verdict": "publish"
+  },
   "budget": {
    "day": "2026-12-13",
    "drafts": 1,
    "research": 1
   },
   "cost": {
-   "inr": 15.0,
+   "inr": 18.0,
    "usd": 0.379496,
    "voice": 14
   },
   "drafts": 1,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.05,
+    "luma": 88.0
+   },
+   "cuts_per_10s": 1.9,
+   "dark_share": 0.03,
+   "lifted": 1.238,
+   "luma": 104.5,
+   "seconds": 96,
+   "slow": [
+    [
+     1,
+     0.62
+    ],
+    [
+     2,
+     0.6
+    ],
+    [
+     3,
+     0.63
+    ],
+    [
+     4,
+     0.6
+    ],
+    [
+     5,
+     0.5
+    ],
+    [
+     6,
+     0.62
+    ],
+    [
+     7,
+     0.66
+    ],
+    [
+     9,
+     0.65
+    ],
+    [
+     10,
+     0.66
+    ],
+    [
+     11,
+     0.65
+    ],
+    [
+     12,
+     0.51
+    ],
+    [
+     13,
+     0.6
+    ]
+   ]
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Cherry Blossom"
+  },
   "pictures": {
    "asks": [],
    "lifted": 0,
@@ -182,7 +254,25 @@
    "repainted": [],
    "seconds": []
   },
-  "seconds": []
+  "scene_clips": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "seconds": [],
+  "sound": "track",
+  "yt_id": "K-3cOGddqzY"
  },
  "kind": "short",
  "publish_day": "2026-12-14",
@@ -435,8 +525,23 @@
   },
   "title": "Aasman *neela* aur sooraj laal kyun? 🌇"
  },
- "status": "failed-art",
- "timings": [],
+ "status": "uploaded",
+ "timings": [
+  0.0,
+  6.494,
+  13.146,
+  19.474,
+  26.179,
+  34.203,
+  40.64,
+  46.658,
+  53.407,
+  59.597,
+  65.684,
+  71.828,
+  79.732,
+  86.361
+ ],
  "topic": {
   "allowed_sources": [
    "nih.gov",
@@ -455,6 +560,7 @@
   "hooks": [],
   "id": "founder-2026-12-14-sglearning-short-why",
   "locked": true,
+  "look": "claymation",
   "summary": "Why the sky is blue and sunsets red: Rayleigh scattering in plain words, why not violet, and why Mars's sky is the other way round. Our own research; check each claim against the study or record named, and say where the answer is not settled.",
   "target_minutes": null,
   "title": "Aasman neela aur sooraj doobte waqt laal kyun?",
@@ -462,6 +568,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-14T07:20:42+00:00",
+ "updated": "2026-12-14T09:36:56+00:00",
  "writer": "claude"
 }

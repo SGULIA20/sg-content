@@ -1,0 +1,27 @@
+{
+ "score": 7,
+ "verdict": "publish",
+ "faults": [
+  {
+   "at": 41,
+   "kind": "captions",
+   "what": "Captions partially overlap the subject's face and upper chest.",
+   "fix": "Reposition captions lower or reframe the visual subject."
+  },
+  {
+   "at": 131,
+   "kind": "captions",
+   "what": "Subtitle text sits directly across the child's chin and neck area.",
+   "fix": "Adjust safe margins to avoid covering the focal subject."
+  },
+  {
+   "at": 133,
+   "kind": "ending",
+   "what": "End card appears abruptly with no voiceover wrap-up.",
+   "fix": "Add a brief outro cue or fade transition."
+  }
+ ],
+ "strongest": "The milk-and-water scattering demonstration at 0:20 provides a clear, practical illustration of the core concept.",
+ "weakest": "The synthetic voice tone remains somewhat uniform throughout, reducing dramatic contrast during script transitions.",
+ "lines_heard": 14
+}
