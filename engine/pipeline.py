@@ -417,6 +417,43 @@ def _label_chips(piece: Piece, deps: Deps, out_dir: Path) -> dict:
 CLIPS_WAIT_HOURS = 20       # a Short's pictures are painted this long before its first slot at the latest (the evening before, about 19:00 WAT)
 
 
+def _session_script(piece: Piece, deps: "Deps", root: Path, prior: list) -> dict | None:
+    """The script Claude wrote for this video in a session on the founder's plan (founder, 15 Dec 2026: 'Set up option 1, you write the
+    scripts'; the API credit had run out and a chat costs nothing extra): inbox/scripts/<piece id>.json holds {"script": ..., "facts": [...], "topic": {...}}.
+    It passes the same gates as any draft. One that fails is tried once only (its hash is kept), so the usual writers take over until
+    Claude writes a new one."""
+    f = Path(root) / "inbox" / "scripts" / f"{piece.id}.json"
+    if not f.exists():
+        return None
+    import hashlib
+    raw = f.read_bytes()
+    tag = hashlib.sha1(raw).hexdigest()[:12]
+    if piece.ids.get("session_script") == tag:
+        return None
+    piece.ids["session_script"] = tag
+    try:
+        got = json.loads(raw)
+        draft, facts = got["script"], got.get("facts")
+    except Exception as e:                                         # noqa: BLE001  a broken file never stops the video
+        pieces.save(pieces.transition(piece, piece.status, f"session script unreadable: {type(e).__name__}: {str(e)[:120]}"), root)
+        return None
+    if facts:
+        piece.facts = facts
+    if got.get("topic") and not piece.topic:                         # a video the engine has not started yet: its topic comes with the script
+        piece.topic = got["topic"]
+    piece.script, piece.writer = draft, "claude-session"
+    reasons = deps.lint(piece, prior)
+    unmatched = deps.claims_check(piece)
+    if unmatched:
+        reasons.append("numbers without a source: " + ", ".join(f"{n:g}" for n in unmatched))
+    if reasons:
+        piece.script = None
+        pieces.save(pieces.transition(piece, "rejected", "session script: " + "; ".join(reasons)[:300]), root)
+        return None
+    pieces.save(pieces.transition(piece, "written", "script written by Claude in a session (founder's plan)"), root)
+    return piece.script
+
+
 def clip_scenes(piece: Piece) -> set:
     """The scenes the founder's own moving clips cover (inbox/scenes/<piece id>/<scene>.mp4). No picture is painted or redrawn for them
     (founder, 1 Dec 2026: 'Expenses are so much even we are not drawing images now': every scene was still painted, then hidden
@@ -630,6 +667,8 @@ def _make(piece: Piece, deps: Deps, root: Path = ROOT, dry_run: bool = False, pa
     out_dir.mkdir(parents=True, exist_ok=True)
     # 1-4: topic → research → write → gates, up to three topics (skipped when an accepted script already exists: resume)
     script = piece.script if (piece.script and piece.status in RESUMABLE) else None
+    if script is None:
+        script = _session_script(piece, deps, root, prior)
     sheet, revise = None, None
     resume_write = piece.status == PARKED_WRITE and bool(piece.topic.get("sheet"))
     if resume_write:                                                   # the draft is cooking in Claude's batch lane: same topic, same sheet

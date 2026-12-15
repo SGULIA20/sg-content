@@ -858,3 +858,30 @@ def test_a_fix_first_of_seven_or_more_still_goes_out(tmp_path):
     d, calls = deps(tmp_path, audit=lambda piece, video: _weak(8, "fix first"))
     assert pipeline.make(_piece(), d, tmp_path).status == "uploaded" and calls["upload"] == 1
     assert pipeline.audit_weak(_weak(6)) and pipeline.audit_weak(_weak(9, "remake")) and not pipeline.audit_weak(_weak(7)) and not pipeline.audit_weak({})
+
+
+def test_a_script_claude_wrote_in_a_session_is_used_without_the_api(tmp_path, monkeypatch):
+    """Founder, 15 Dec 2026: 'Set up option 1, you write the scripts' (the API credit had run out)."""
+    from engine import config
+    monkeypatch.setattr(config, "STORY_FORMAT", {("sglearning", "short"), ("arthvan", "short")})   # presenter-era long path
+    d, calls = deps(tmp_path)
+    p = _piece("long")
+    f = tmp_path / "inbox" / "scripts" / f"{p.id}.json"
+    f.parent.mkdir(parents=True)
+    f.write_text(json.dumps({"script": good_script(), "facts": [{"text": "a sourced fact", "url": "https://example.org"}]}))
+    p = pipeline.make(p, d, tmp_path)
+    assert p.status == "uploaded" and p.writer == "claude-session" and calls["write"] == 0 and calls["research"] == 0
+    assert p.facts == [{"text": "a sourced fact", "url": "https://example.org"}]
+
+
+def test_a_session_script_that_fails_the_checks_is_tried_once_then_the_usual_writers_take_over(tmp_path):
+    d, calls = deps(tmp_path, claims_check=lambda piece: [12.0] if piece.writer == "claude-session" else [])
+    p = _piece("long")
+    f = tmp_path / "inbox" / "scripts" / f"{p.id}.json"
+    f.parent.mkdir(parents=True)
+    f.write_text(json.dumps({"script": good_script()}))
+    p = pipeline.make(p, d, tmp_path)
+    assert any("session script: numbers without a source: 12" in r for r in p.reasons)
+    assert calls["write"] == 1 and p.writer == "claude"                 # the usual writer wrote it, the same run
+    p.status, p.script = "planned", None
+    assert pipeline._session_script(p, d, tmp_path, []) is None         # the same file is not tried again
