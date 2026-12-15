@@ -14,7 +14,7 @@ from datetime import date
 from pathlib import Path
 
 from . import costs, gemini, secrets
-from .config import BUDGETS, CACHE_DIR, CONTENT_DIR, LOGS_DIR, today_ist, today_pacific
+from .config import BUDGETS, voice_cap, CACHE_DIR, CONTENT_DIR, LOGS_DIR, today_ist, today_pacific
 
 MODEL = "gemini-3.8-flash-tts"
 VOICES_URL = "https://generativelanguage.googleapis.com/v1beta/voices"
@@ -145,8 +145,8 @@ def say(text: str, voice_id: str, out_wav: Path, *, key: str | None = None, cach
     cache_dir.mkdir(parents=True, exist_ok=True)
     cached = cache_path(text, voice_id, cache_dir, style)
     if not cached.exists():
-        if requests_today(budget, today) >= BUDGETS["voice_requests_per_day"]:
-            raise VoiceBudget(f"voice budget of {BUDGETS['voice_requests_per_day']} requests reached for {today}")
+        if requests_today(budget, today) >= voice_cap(today):
+            raise VoiceBudget(f"voice budget of {voice_cap(today)} requests reached for {today}")
         key = key or secrets.get("GEMINI_API_KEY")
         if plain and voice_id.startswith("voice"):                        # the batch lane's request, one line at a time
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"

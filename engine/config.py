@@ -94,6 +94,14 @@ INTRO_WAIT = False            # founder, 1 Dec 2026: 'do not wait for founder cl
                               # a finished video is audited and scheduled at once. Until then every Short and long waited until 3 hours
                               # before its slot (compulsory from 5 Nov, optional from late Nov). A clip he has already sent is still used.
 PLAYBOOK_FROM = "2026-12-02"                  # founder, 30 Nov 2026, on the comparison of 36 viral videos with ours: "yes, all ... just do best and best".
+VOICE_CAP_DAYS = {"2026-12-15": 250}   # founder, 15 Dec 2026: 'Yes raise voice cap to 250 for tomorrow', so 16-18 Dec are made overnight; the day is Pacific (ends 09:00 WAT 16 Dec), then 120 again
+
+
+def voice_cap(day) -> int:
+    """The day's voice request ceiling: BUDGETS, or a one-day raise the founder approved (VOICE_CAP_DAYS)."""
+    return VOICE_CAP_DAYS.get(str(day), BUDGETS["voice_requests_per_day"])
+
+
 PLAYBOOK_WORDS = {"sglearning": (200, 330), "arthvan": (170, 300)}     # Shorts of 75-120 s told in flowing sentences (in-field viral Shorts: 92-172 s; ours ran 47-91 s)
 
 

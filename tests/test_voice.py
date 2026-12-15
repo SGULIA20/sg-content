@@ -248,3 +248,9 @@ def test_a_cached_voice_line_is_not_transcribed_again(tmp_path):
     out = voice.verified_lines(["line one", "line two"], "v1", tmp_path / "vo", say_fn=say_fn, cache_dir=cache,
                                transcribe_fn=lambda wav: calls.append(wav.name) or "line two")
     assert len(out) == 2 and calls == ["vo01.wav"]                                     # only the new line is heard back
+
+
+def test_a_one_day_voice_cap_raise_applies_on_that_day_only():
+    from engine import config
+    assert config.voice_cap("2026-12-15") == 250
+    assert config.voice_cap("2026-12-16") == config.BUDGETS["voice_requests_per_day"] == 120
