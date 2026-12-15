@@ -370,9 +370,9 @@
    "research": 1
   },
   "cost": {
-   "inr": 132.0,
+   "inr": 171.0,
    "usd": 0.222668,
-   "voice": 70
+   "voice": 78
   },
   "drafts": 3,
   "music": {
@@ -439,7 +439,7 @@
    44,
    58
   ],
-  "session_script": "14dc4a660274",
+  "session_script": "bec9aa6ad778",
   "shotplan": {
    "scenes": {
     "0": {
@@ -738,7 +738,9 @@
   "try 3: length: 1313 words, allowed 1344-2016; opening: the first sentence has no name, no number and no 'this belief is wrong'. Open on the famous name and its biggest number (e.g. 'Voyager 1 dharti se 25.9 arab km door hai'), or say flatly that the famous belief is wrong",
   "no usable topic (for a mythology Short: its long is not made yet)",
   "script written by Claude in a session (founder's plan)",
-  "duration: 402.7s, allowed 420-780s"
+  "duration: 402.7s, allowed 420-780s",
+  "script written by Claude in a session (founder's plan)",
+  "image budget of ₹200 reached for 2026-12-15"
  ],
  "script": {
   "captions": {
@@ -790,7 +792,7 @@
     "label": "hook",
     "visual": {
      "card": null,
-     "prompt": "explaining_front. Show many people taking a test at desks while a smartphone lies face down next to each of them.",
+     "prompt": "explaining_front",
      "type": "avatar"
     },
     "vo": "Lagbhag 800 logon par hue ek experiment mein pata chala ki sirf phone ka paas pada hona hi dimaag ki capacity ghata deta hai."
@@ -909,7 +911,7 @@
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "A close up illustration of a human eye reflecting a lecture slide, bright and focused. Show a person intently focused on one task, with no text or letters anywhere.",
+     "prompt": "A close up illustration of a human eye reflecting a lecture slide, bright and focused",
      "type": "art"
     },
     "vo": "Memory ka pehla step hota hai attention, yaani dhyan. Agar dhyan nahi diya, toh dimaag use save hi nahi karega."
@@ -933,7 +935,7 @@
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "Glass spheres slipping and falling from hands onto a table, shattered reflections of phone screens. Show a person working at a desk while checking a phone, with a small glass jar overflowing with marbles beside them.",
+     "prompt": "Glass spheres slipping and falling from hands onto a table, shattered reflections of phone screens",
      "type": "art"
     },
     "vo": "Jab hum phone chalate hue saath mein kaam karte hain, toh yeh chhoti si jagah bahut jaldi bhar jaati hai."
@@ -973,6 +975,15 @@
      "type": "art"
     },
     "vo": "Is wajah se working memory kamzor padti hai, kyunki dimaag poori tarah present moment par dhyan nahi de pata."
+   },
+   {
+    "facts_used": [],
+    "visual": {
+     "card": null,
+     "prompt": "A person sitting at a desk with semi transparent thoughts scattered across the room",
+     "type": "art"
+    },
+    "vo": "Isiliye padhte waqt ya koi zaroori kaam karte waqt phone ka sirf saamne pada hona bhi aapka dhyan thoda thoda khaata rehta hai."
    },
    {
     "facts_used": [],
@@ -1087,6 +1098,15 @@
     "facts_used": [],
     "visual": {
      "card": null,
+     "prompt": "A quiet room where an empty digital cloud icon hangs softly over a study desk",
+     "type": "art"
+    },
+    "vo": "Matlab dimaag kamzor nahi hua, usne bas ek nayi aadat seekh li hai: yaad rakhne ka kaam phone ko saunp dena."
+   },
+   {
+    "facts_used": [],
+    "visual": {
+     "card": null,
      "prompt": "chapter_turn",
      "type": "avatar"
     },
@@ -1147,7 +1167,7 @@
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "Faded chalk writings on a blackboard where only a few faint formulas remain visible. Show a nearly empty notebook page or a fading, blurred study note on a desk, with no letters.",
+     "prompt": "Faded chalk writings on a blackboard where only a few faint formulas remain visible",
      "type": "art"
     },
     "vo": "Aur bina kisi revision ke, ek hafte ke baad dimaag mein sirf lagbhag 15 percent information hi bachti hai."
@@ -1169,7 +1189,7 @@
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "A person smiling in relief while closing a thick hardbound book at a sunlit wooden desk. Show one seamless scene of a person looking puzzled over an open book, with no text on the cover.",
+     "prompt": "A person smiling in relief while closing a thick hardbound book at a sunlit wooden desk",
      "type": "art"
     },
     "vo": "Iska matlab agar aap do din pehle padhi kitaab ka content bhool rahe hain, toh aapka dimaag kharab nahi hai."
@@ -1188,7 +1208,16 @@
     "facts_used": [],
     "visual": {
      "card": null,
-     "prompt": "explaining_front. Show a student studying actively with flashcards and taking notes at a desk.",
+     "prompt": "A conceptual glowing brain filtering floating bright particles while letting grey dust drift away",
+     "type": "art"
+    },
+    "vo": "Socho, agar dimaag har din ki har chhoti baat yaad rakhta, toh zaroori baatein dhoondhna kitna mushkil ho jaata."
+   },
+   {
+    "facts_used": [],
+    "visual": {
+     "card": null,
+     "prompt": "explaining_front",
      "type": "avatar"
     },
     "vo": "Toh agar padhi hui baat gayab ho rahi hai, toh pehle apne aap ko doshi mat maaniye, balki padhne ka tarika badaliye."
@@ -1208,7 +1237,7 @@
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "A brass key lying next to a vintage brass padlock on a wooden entryway console table. Show one seamless scene of an old key and padlock on a wooden table.",
+     "prompt": "A brass key lying next to a vintage brass padlock on a wooden entryway console table",
      "type": "art"
     },
     "vo": "Chabi kahan rakhi bhool jana aam baat hai. Lekin chabi se taala kaise khulta hai yeh bhool jana chinta ki baat hai."
@@ -1254,7 +1283,7 @@
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "A calendar showing pages flipping from year to year against a soft neutral background. Show an elderly person looking confused at home, with no calendar text or letters.",
+     "prompt": "A calendar showing pages flipping from year to year against a soft neutral background",
      "type": "art"
     },
     "vo": "Aur 5 saal ke andar lagbhag 50 percent clinical patients full dementia tak pahunchte hain."
@@ -1278,7 +1307,7 @@
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "A senior Indian grandfather receiving a health card document from a helpful officer at a desk. Show the same Indian hospital registration scene with an elderly man and a staff member, but with no signs or text.",
+     "prompt": "A senior Indian grandfather receiving a health card document from a helpful officer at a desk",
      "type": "art"
     },
     "vo": "Isliye sarkaar ki Ayushman Vay Vandana yojana mein 70 saal aur usse upar ke buzurgon ko har parivaar 5 lakh rupaye tak ka health cover saal ka milta hai."
@@ -1295,10 +1324,19 @@
    },
    {
     "facts_used": [],
+    "visual": {
+     "card": null,
+     "prompt": "A kind doctor listening attentively to an elderly patient in a modern clinic",
+     "type": "art"
+    },
+    "vo": "Aur agar ghar ke kisi buzurg mein aise badlav dikhein, toh unhe daantne ke bajaye pyaar se doctor ke paas le jaiye."
+   },
+   {
+    "facts_used": [],
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "chapter_turn. Show a tired person lying awake in bed at night, looking exhausted.",
+     "prompt": "chapter_turn",
      "type": "avatar"
     },
     "vo": "Lekin agar aap sirf baatein ya padhai bhoolte hain, toh aapka sabse bada dushman hai neend ki kami."
@@ -1350,6 +1388,15 @@
      "type": "art"
     },
     "vo": "Neend ke dauran hi hamara dimaag din bhar ki baaton ko short term se long term memory mein fix karta hai."
+   },
+   {
+    "facts_used": [],
+    "visual": {
+     "card": null,
+     "prompt": "Artistic rendering of peaceful neural waves settling and consolidating glowing memories during deep sleep",
+     "type": "art"
+    },
+    "vo": "Isiliye raat bhar jaagkar exam ki taiyaari karna aksar ulta padta hai, kyunki padha hua pakka hone ka waqt hi nahi milta."
    },
    {
     "facts_used": [
@@ -1455,6 +1502,15 @@
     "vo": "Jab bhi kuch padhein, book band karke khud se poochein, maine abhi kya seekha? Dimaag par zor padega toh memory pakki hogi."
    },
    {
+    "facts_used": [],
+    "visual": {
+     "card": null,
+     "prompt": "A focused Indian student thinking deeply with eyes looking upwards, connecting mental concepts",
+     "type": "art"
+    },
+    "vo": "Shuru mein yeh mushkil lagega, aur galtiyan bhi hongi, lekin wahi mehnat memory ko mazboot banati hai."
+   },
+   {
     "facts_used": [
      32
     ],
@@ -1496,6 +1552,15 @@
     "vo": "Rule number 3: Single tasking. Kaam karte waqt phone ko doosre kamre mein rakh dijiye."
    },
    {
+    "facts_used": [],
+    "visual": {
+     "card": null,
+     "prompt": "A clean wooden study desk with only a laptop and a notebook, completely free of any phones or clutter",
+     "type": "art"
+    },
+    "vo": "Notifications band kar dijiye, aur ek waqt mein sirf ek hi kaam ko poora dhyan dijiye."
+   },
+   {
     "facts_used": [
      9
     ],
@@ -1529,6 +1594,15 @@
      "type": "art"
     },
     "vo": "Aur Rule number 5: Har roz thodi physical exercise kijiye, jisse brain mein blood flow badhe aur cognitive fatigue door ho sake."
+   },
+   {
+    "facts_used": [],
+    "visual": {
+     "card": null,
+     "prompt": "A person jogging peacefully along a green park trail early in the morning with golden morning rays",
+     "type": "art"
+    },
+    "vo": "Roz ki ek chhoti si walk bhi kaafi hai. Badi gym ya mehenga saamaan zaroori nahi."
    },
    {
     "facts_used": [],
@@ -1577,7 +1651,7 @@
   },
   "title": "Aapko ab kuch yaad kyun nahi rehta? Wajah aur ilaaj"
  },
- "status": "planned",
+ "status": "failed-art",
  "timings": [
   0.0,
   6.72,
@@ -1674,6 +1748,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-15T14:40:44+00:00",
+ "updated": "2026-12-15T15:22:49+00:00",
  "writer": "claude-session"
 }
