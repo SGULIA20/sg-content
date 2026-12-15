@@ -3,143 +3,413 @@
  "facts": [
   {
    "label": "reported",
-   "number": 1935.0,
-   "quote": "In the 1935 study, however, Lewis and Pickering were studying patients with palsy of the median nerve when they discovered that skin wrinkling did not occur in the areas of the patients' skin normally innervated by the damaged nerve.",
-   "source_date": "2026-12-08",
+   "number": 2009.0,
+   "quote": "Start with Why: How Great Leaders Inspire Everyone to Take Action is a 2009 book by Simon Sinek.",
+   "source_date": "2009-10-29",
    "source_name": "Wikipedia",
-   "source_url": "https://en.wikipedia.org/wiki/Wrinkle",
-   "text": "In 1935, researchers Lewis and Pickering observed that skin did not wrinkle in water on fingers with severed median nerves, proving the phenomenon is controlled by the nervous system.",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhq_fgC_QFUH3NREHaLtx6Tyu2cw0yHsWgbF7ACLM3fJQQARYKPB7C5_yiWLZFh9Ci_G4GEJv4vBLYnvvrp2Y0N4boFj59Wm4JmIDsn5U0JO-GUtqcq3r0jatV3czWm8EP",
+   "text": "Simon Sinek published his influential business leadership book 'Start with Why: How Great Leaders Inspire Everyone to Take Action' introducing the Golden Circle concept in 2009.",
    "unit": "year"
   },
   {
    "label": "reported",
-   "number": 10.0,
-   "quote": "The fingers are placed in warm water for approximately 10–40 minutes.",
-   "source_date": "2024-08-12",
-   "source_name": "Wikipedia",
-   "source_url": "https://en.wikipedia.org/wiki/Wrinkle_test",
-   "text": "The clinical wrinkle test evaluates peripheral nerve function by immersing a patient's fingers in warm water for approximately 10 to 40 minutes.",
-   "unit": "minutes"
+   "number": 50000.0,
+   "quote": "Samuel Pierpont Langley was given 50,000 dollars by the War Department to figure out this flying machine.",
+   "source_date": "2009-09-01",
+   "source_name": "SalesSense",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbkn6to915F8_KtvGws6LLZsZCiBvDfB1nOZkk1RYhs-Z_y6bS-6AzE-V34mrniL9P5Tr_doUw6pJDFjJpCW0HvaK3tbMpdvUJzeZ02cuP4jQ7fqelRa2iidyDC-M=",
+   "text": "Smithsonian secretary Samuel Pierpont Langley received 50000 USD from the War Department to build a manned flying machine, yet failed to achieve powered flight before the Wright brothers.",
+   "unit": "USD"
   },
   {
    "label": "reported",
-   "number": 30.0,
-   "quote": "Wrinkling is often scored with immersion of the hands for 30 minutes in water or EMLA cream with measurements steps of 5 minutes, and counting the number of visible wrinkles in time.",
-   "source_date": "2026-12-08",
+   "number": 852.0,
+   "quote": "The airplane flew 852 ft (260 m) on its fourth and final flight, but was damaged on landing, and wrecked minutes later when powerful gusts blew it over.",
+   "source_date": "1903-12-17",
    "source_name": "Wikipedia",
-   "source_url": "https://en.wikipedia.org/wiki/Wrinkle",
-   "text": "Bedside nerve function assessment protocols often score digital wrinkling over 30 minutes of immersion with measurements taken every 5 minutes.",
-   "unit": "minutes"
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfyVEVBZdrErWclYk5V-dd48szUdyM-XSo_y0FGOBzS_uxm8_bJ_r70xebWtleDgEYwm-rPIo-FZLsrSCMlYasXbTWO4F-d7HySos1Ca7nNnPBFHaTgCShZNNSCuNMx4g=",
+   "text": "The Wright brothers achieved the first manned powered flight on December 17, 1903, traveling 852 feet on their final trial without government funding.",
+   "unit": "feet"
   },
   {
    "label": "reported",
-   "number": 12.0,
-   "quote": "With wrinkled fingers, transfer of submerged objects happened in 12 per cent (±2.3% s.e.m.) less time than with unwrinkled fingers.",
-   "source_date": "2013-01-08",
-   "source_name": "PMC - NIH",
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3639753/",
-   "text": "In a 2013 Newcastle University study, participants transferred wet submerged objects in 12 percent less time when their fingers were wrinkled.",
+   "number": 250000.0,
+   "quote": "Estimates of the number of participants varied from 200,000 to 300,000, but the most widely cited estimate is 250,000 people.",
+   "source_date": "1963-08-28",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHo5bNjQU56-vz4KzQWoN9Zb_qIMMF0RxfeK3DAhoAQvr_dTbRHd2O65yZ2BMZB_cMpMMs9--7jnih3XkYgIr0z8Q-215a4M1XeVTAOWxp9H_GdKJUAJSHNoHW05lT3e9aMn3voXAw=",
+   "text": "An estimated 250000 people attended the August 28, 1963 March on Washington where Martin Luther King Jr. delivered his address, illustrating mass alignment around a shared belief.",
+   "unit": "people"
+  },
+  {
+   "label": "reported",
+   "number": 13.5,
+   "quote": "Rogers proposes that adopters of any new innovation or idea can be categorized as innovators (2.5%), early adopters (13.5%), early majority (34%), late majority (34%) and laggards (16%), based on the mathematically based Bell curve.",
+   "source_date": "2003-08-16",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCPR_EkEbSDw160M1tDEwoeD8jCog7Rprvv6kZz-rLZfNRd0cPwh303LW-9_7W88sRhIUyjYkUrnTar_Iv21giBC-Cl9MDR9J_KG0rjKw_Ki2BuOFeIhN6bRSo_EiEZlOzfQ==",
+   "text": "Under Everett Rogers' diffusion of innovations curve referenced by Sinek, early adopters constitute 13.5 percent of a population and drive mass adoption.",
+   "unit": "pct"
+  },
+  {
+   "label": "official",
+   "number": 9.5,
+   "quote": "As per the latest survey conducted by the SEBI, despite growing awareness about securities market products, overall household penetration remained at 9.5 per cent (out of the 337.2 million total households), mainly arising from urban centres.",
+   "source_date": "2025-12-31",
+   "source_name": "RBI",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEDVSr4bYOyvBclvpSS1MWndVFzjsqH1AsHYLnMiOykHISrCVZCnozbuOqvgbnguUBRXwHYE_dUTnLRGQhuF0lQiuXHWOk0aswp5HRWj-0g_4Oz30RWUDXOIojH_8Idhl2hKiS2czrADNtDIWkGKKjst-TbSoxSp4=",
+   "text": "Despite growing market awareness, overall household participation in securities market financial products across India remained limited to 9.5 percent.",
+   "unit": "pct"
+  },
+  {
+   "label": "official",
+   "number": 37.8,
+   "quote": "As at end-March 2023, household financial assets stood at 135.0 per cent of GDP while their financial liabilities were 37.8 per cent of GDP; their net",
+   "source_date": "2024-07-18",
+   "source_name": "RBI",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpghBivHKooZMhPl0lklty94EdFNNCY6nAq6q2HLw29r9Q_t7TpVFAXfZmNZn6Dg_00LBSxyd40pJi6av9VefeavcX47zGn-E-7GZXokbwNxk-sV7jnkyvXNtZ4GnoZGTnaWcb-GTg_muQGUMP-5NOr7E=",
+   "text": "Outstanding financial liabilities of Indian households, comprising retail loans and borrowing commitments, reached 37.8 percent of GDP as of March 2023.",
+   "unit": "pct of GDP"
+  },
+  {
+   "label": "official",
+   "number": 7.6,
+   "quote": "Net household financial savings improved to 7.6 per cent of GDP in Q4:2024-25 on account of rise in financial assets and stabilisation of liabilities, while stock of gross financial assets remained steady above 100 per cent of GDP (Chart 1.50 a and b).",
+   "source_date": "2025-12-31",
+   "source_name": "RBI",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEDVSr4bYOyvBclvpSS1MWndVFzjsqH1AsHYLnMiOykHISrCVZCnozbuOqvgbnguUBRXwHYE_dUTnLRGQhuF0lQiuXHWOk0aswp5HRWj-0g_4Oz30RWUDXOIojH_8Idhl2hKiS2czrADNtDIWkGKKjst-TbSoxSp4=",
+   "text": "Net household financial savings in India improved to 7.6 percent of GDP in the fourth quarter of 2024-25 as asset accumulation outpaced borrowing obligations.",
+   "unit": "pct of GDP"
+  },
+  {
+   "label": "reported",
+   "number": 50000.0,
+   "quote": "In 1898, based on the success of his models, Langley received a War Department grant of $50,000 and $20,000 from the Smithsonian to develop a piloted airplane, which he called an \"Aerodrome\" (coined from Greek words roughly translated as \"air runner\").",
+   "source_date": "1906-02-27",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/Samuel_Langley",
+   "text": "In 1898, Samuel Pierpont Langley received a War Department grant of 50,000 USD to develop a piloted heavier-than-air flying machine.",
+   "unit": "USD"
+  },
+  {
+   "label": "reported",
+   "number": 9.0,
+   "quote": "Nine days after the December 8, 1903, failure, the Wright brothers conducted four successful flights near Kitty Hawk, North Carolina.",
+   "source_date": "1903-12-08",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/Langley_Aerodrome",
+   "text": "On December 8, 1903, Samuel Langley's second full-scale Aerodrome test flight failed in the Potomac River, exactly 9.0 days before the Wright brothers successfully achieved flight.",
+   "unit": "days"
+  },
+  {
+   "label": "reported",
+   "number": 120.0,
+   "quote": "120 feet (37 m) in 12 seconds, at a speed of only 6.8 miles per hour (10.9 km/h) over the ground, was recorded in a famous photograph.",
+   "source_date": "1903-12-17",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/Wright_brothers",
+   "text": "On December 17, 1903, Orville Wright piloted the first successful controlled powered flight in the Wright Flyer, covering 120.0 feet in 12 seconds.",
+   "unit": "feet"
+  },
+  {
+   "label": "reported",
+   "number": 2.5,
+   "quote": "Rogers proposes that adopters of any new innovation or idea can be categorized as innovators (2.5%), early adopters (13.5%), early majority (34%), late majority (34%) and laggards (16%), based on the mathematically based Bell curve.",
+   "source_date": "1962-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/Everett_Rogers",
+   "text": "In his 1962 theory on the diffusion of innovations, Everett Rogers identified innovators as representing the initial 2.5 percent of technology adopters.",
    "unit": "pct"
   },
   {
    "label": "reported",
-   "number": 2014.0,
-   "quote": "These results were called into question by a 2014 study that failed to reproduce any improvement of handling wet objects with wrinkled fingertips.",
-   "source_date": "2026-12-08",
+   "number": 13.5,
+   "quote": "Rogers proposes that adopters of any new innovation or idea can be categorized as innovators (2.5%), early adopters (13.5%), early majority (34%), late majority (34%) and laggards (16%), based on the mathematically based Bell curve.",
+   "source_date": "1962-01-01",
    "source_name": "Wikipedia",
-   "source_url": "https://en.wikipedia.org/wiki/Wrinkle",
-   "text": "The grip advantage theory was called into question after a 2014 study failed to reproduce any handling improvement with wrinkled fingertips.",
-   "unit": "year"
-  },
-  {
-   "label": "reported",
-   "number": 20.0,
-   "quote": "However, a 2021 study of gripping efficiency found that wrinkles decreased the force required to grip wet objects by 20%, supporting the traction hypothesis.",
-   "source_date": "2026-12-08",
-   "source_name": "Wikipedia",
-   "source_url": "https://en.wikipedia.org/wiki/Wrinkle",
-   "text": "A 2021 biomechanical study found that water-immersion wrinkling decreased the force required to grip wet objects by 20 percent.",
+   "source_url": "https://en.wikipedia.org/wiki/Everett_Rogers",
+   "text": "Everett Rogers' 1962 bell curve framework showed that early adopters represent 13.5 percent of market participants who embrace an innovation before mainstream adoption occurs.",
    "unit": "pct"
   },
   {
    "label": "reported",
-   "number": 1935.0,
-   "quote": "In the 1935 study, however, Lewis and Pickering were studying patients with palsy of the median nerve when they discovered that skin wrinkling did not occur in the areas of the patients' skin normally innervated by the damaged nerve.",
-   "source_date": "2026-07-18",
+   "number": 250000.0,
+   "quote": "Estimates of the number of participants varied from 200,000 to 300,000, but the most widely cited estimate is 250,000 people.",
+   "source_date": "1963-08-28",
    "source_name": "Wikipedia",
-   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFHwK9AgfuCTVzqAX0vjmKNWRQ1Ky2iZAVZT09fdI9mo7PLFWJlBRaiBO1aenrT819s2XzEnk-dNLhYQ_SewDMA1YZqCypT-Zd0IEOgXnPsi_uCjCQUwWUcFhW",
-   "text": "In a 1935 clinical study, researchers Lewis and Pickering discovered that water immersion did not cause wrinkling in skin areas innervated by a damaged median nerve.",
+   "source_url": "https://en.wikipedia.org/wiki/March_on_Washington",
+   "text": "On August 28, 1963, an estimated crowd of 250,000 people gathered in Washington D.C. where Martin Luther King Jr. delivered his historic address.",
+   "unit": "people"
+  },
+  {
+   "label": "reported",
+   "number": 1976.0,
+   "quote": "On April 1, 1976, Apple Computer Company was founded by Steve Jobs, Steve Wozniak, and Ronald Wayne.",
+   "source_date": "1976-04-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Apple_Inc.",
+   "text": "On April 1, 1976, Apple Computer Company was founded as an entrepreneurial partnership by Steve Jobs, Steve Wozniak, and Ronald Wayne.",
    "unit": "year"
   },
   {
    "label": "reported",
-   "number": 30.0,
-   "quote": "Wrinkling is often scored with immersion of the hands for 30 minutes in water or EMLA cream with measurements steps of 5 minutes, and counting the number of visible wrinkles in time.",
-   "source_date": "2026-07-18",
+   "number": 800.0,
+   "quote": "On April 12, less than two weeks after the company's formation, Wayne left Apple, selling his 10% share back to the two Steves for $800.",
+   "source_date": "1976-04-12",
    "source_name": "Wikipedia",
-   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFHwK9AgfuCTVzqAX0vjmKNWRQ1Ky2iZAVZT09fdI9mo7PLFWJlBRaiBO1aenrT819s2XzEnk-dNLhYQ_SewDMA1YZqCypT-Zd0IEOgXnPsi_uCjCQUwWUcFhW",
-   "text": "Clinical bedside tests evaluate autonomic sympathetic nerve function by immersing a patient's hands in water for 30 minutes to score visible skin wrinkling.",
-   "unit": "minutes"
+   "source_url": "https://en.wikipedia.org/wiki/History_of_Apple_Inc.",
+   "text": "On April 12, 1976, Apple co-founder Ronald Wayne sold back his 10 percent equity share for 800.0 USD.",
+   "unit": "USD"
   },
   {
    "label": "reported",
-   "number": 2011.0,
-   "quote": "In a pivotal 2011 study, participants picked up wet and dry objects using both wrinkled and dry fingers.",
-   "source_date": "2024-12-27",
-   "source_name": "The Observatory Wiki",
-   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSHZb6q0AsnJ9KIRhELd_d_LTyUYi2-N2HGG2GZs75pvyWxjP0TJPSGtTpRSczjSrqGC-Vpo--UA9hHMD8JnVGHPnXw4iRNPmkbonLH3Irk621vFBZek4rkBjWb2V1fPh69Vrm8sRjf6-5mlaNeLyjXNs549pjxSHeLA==",
-   "text": "In a 2011 evolutionary paper, researchers led by Mark Changizi proposed that wet fingertip wrinkles serve as rain treads to improve drainage and grip.",
+   "number": 2009.0,
+   "quote": "In 2009, thought leader Simon Sinek presented a speech called \"How Great Leaders Inspire Action\" at a TEDxPugetSound event.",
+   "source_date": "2009-09-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/Social_employee",
+   "text": "In 2009, Simon Sinek popularized his leadership model and the Golden Circle thesis during a presentation at TEDxPugetSound.",
    "unit": "year"
   },
   {
+   "label": "reported",
+   "number": 255.0,
+   "quote": "Start with Why: How Great Leaders Inspire Everyone to Take Action is a 2009 book by Simon Sinek... Pages, 255.",
+   "source_date": "2009-10-29",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/Start_with_Why",
+   "text": "Simon Sinek's foundational business book 'Start with Why' was published in 2009 with a length of 255.0 pages.",
+   "unit": "pages"
+  },
+  {
    "label": "official",
-   "number": 30.0,
-   "quote": "In the study, people picked up marbles of different sizes with normal hands or with wrinkled fingers after having soaked their hands in warm water for 30 minutes.",
-   "source_date": "2013-01-09",
-   "source_name": "Newcastle University",
-   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmpqzCXLGRDTsWD1MpuJUkd33aR8b1UHNJw4L26V_uU2hiE4yacM54boa0IQTM6N4bIm7e6Lulu6tJ4Xo1R4cUWY8s6v5Ixct3xwQMlHyphHEbUzcgLVW6Rjg7U-K20y-Bjx2qQF_zS5idH9H22lW-Us6qMEKYGipygzky19ZhpAX_okjddDswynPwIBgzqccmZc8FZIcL2XH4-rvcjPHC",
-   "text": "Newcastle University researchers soaked participants' hands in warm water for 30 minutes to induce fingertip pruning before testing dexterity.",
-   "unit": "minutes"
+   "number": 21285.0,
+   "quote": "The Periodic Labour Force Survey (PLFS) of India in its 2026 report states that the average earnings of workers in the January-December 2025 period were as follows: regular wage/salaried (₹21,285 per month), self-employed (₹12,144 per month) and casual (₹11,550 for 30 days).",
+   "source_date": "2026-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/Income_in_India",
+   "text": "In India, regular salaried workers earned an average monthly wage of 21,285.0 INR during the 2025 calendar period according to the Periodic Labour Force Survey report.",
+   "unit": "INR"
+  },
+  {
+   "label": "official",
+   "number": 150000.0,
+   "quote": "Tax Benefits: Investment of up to ₹1,50,000 every financial year is eligible for deduction under section 80C.",
+   "source_date": "2025-11-21",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/Equity_Linked_Savings_Scheme",
+   "text": "Under Section 80C of the Income Tax Act, salaried households investing via SIPs in Equity Linked Savings Schemes are eligible for tax deductions of up to 150,000.0 INR each financial year.",
+   "unit": "INR"
   },
   {
    "label": "reported",
-   "number": 20.0,
-   "quote": "In a behavioral study with 20 participants, they showed that subjects transferred submerged objects faster with wrinkled fingers than with non-wrinkled fingers.",
-   "source_date": "2014-01-08",
-   "source_name": "PLOS ONE",
-   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhX0_rjQUkItVwzBy5iVMYUk8P8Ig26x4HhsLDB74SmfmhJTso1uNxSiiL0qgtj_fpGQo6KKVdzxNbFoAFUv2ZPFn3bV3ROTiHvbwHtB7WnloEzoKOMJ368RRYwItLce2W4mdpICsLubPMsh5QRGhjqp6NqSoVKzmSJAUfoDXv",
-   "text": "The 2013 Newcastle University study tested object transfer speeds using a behavioral group of 20 participants.",
-   "unit": "participants"
+   "number": 2009.0,
+   "quote": "Start with Why: How Great Leaders Inspire Everyone to Take Action is a 2009 book by Simon Sinek.",
+   "source_date": "2009-10-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrcPQeNcLYHnbsrLA04WKvScXYN3fg3zHNvUBa5BJ8WqRypemqlfy3o7JAgQ-9sH-yP7AeIF7zb4KYQ3hK8a5Z88aivPLsfQK6xg_haaYVx8RGZgkPGhA-FKHTlBi41v5JtQ==",
+   "text": "Simon Sinek established in his 2009 work that communicating an underlying core purpose causes deeper loyalty and sustainable motivation than relying on transactional marketing or manipulation.",
+   "unit": "year"
+  },
+  {
+   "label": "reported",
+   "number": 50000.0,
+   "quote": "In 1898, based on the success of his models, Langley received a War Department grant of US$ 50,000 and US$ 20,000 from the Smithsonian to develop a piloted airplane, which was christened Aerodrome (Schmitt, 1990).",
+   "source_date": "2022-03-27",
+   "source_name": "Wikisource",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHq2fGAhjlb2d3qdywikEZwUkyl1nD0QXzKAIES0I_oqNchw4fDtPww4CsWbkeOwMgdbmmKPau3tKyda7lO6SZzGUWvvr3xL3iCYFM8_29B_o9K0gYRTWTD5NF7A4Gans1WRf94g8WujZo0ddfSDclPkLcoOe4eprJBaX46dmC9vTkTtWUEM53JV546OUP45A==",
+   "text": "Samuel Pierpont Langley failed to build the first functional manned airplane despite receiving a 50,000 USD grant from the War Department, illustrating that funding without purpose does not guarantee success.",
+   "unit": "USD"
+  },
+  {
+   "label": "reported",
+   "number": 4.0,
+   "quote": "The Wright brothers flew it four times in a location now part of the town of Kill Devil Hills, about 4 miles (6 kilometers) south of Kitty Hawk, North Carolina.",
+   "source_date": "1903-12-17",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsiKmsrB7DB1UKSVfwTGAXcbnHxJDQfwc5kgO_VyDFH7cJV36tpKvtoXp5xyqkFjq4AhKPUoOtY7128WEcQoKHeC2ApNNsj-xFHQ-s-3EHBXdA3fFMHDsnOAoEw6Ufq3E=",
+   "text": "The Wright brothers achieved the first successful piloted powered flights on 17 December 1903, conducting 4 test flights because their team's shared belief and purpose drove them through repeated crashes.",
+   "unit": "flights"
+  },
+  {
+   "label": "reported",
+   "number": 1962.0,
+   "quote": "The theory was popularized by Everett Rogers in his book Diffusion of Innovations, first published in 1962.",
+   "source_date": "1962-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvYF8qArJX-0HJ_fmgpVUlSsCo5APvqftMu0SJBsqbiOUxXzHgob-LWydId_JinWD4wlQ5zHZ0gYew8k3QbEvfJB7i11XBrO-2LIMmMSwKCv1Si9SM5HMPcTMmCOIDS_7oUC7bNakV1EmpJRI=",
+   "text": "Everett Rogers introduced the diffusion of innovations theory in 1962 to explain the social and psychological causes behind how new ideas reach critical mass across customer segments.",
+   "unit": "year"
+  },
+  {
+   "label": "reported",
+   "number": 250000.0,
+   "quote": "Estimates of the number of participants varied from 200,000 to 300,000, but the most widely cited estimate is 250,000 people.",
+   "source_date": "1963-08-28",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWBrEw7SizkPt9eTic4dgCnipYcSjsxLyGH29r6sAhP_qiW-TqE8-ORlGXDFS3AN9071Babx8St2FwYSAlFIH4I5VecFtvXFWp44L6LokJ0nZEpQPrkfm_gZuY2YNu8E1HSSk4AGGA",
+   "text": "Dr. Martin Luther King Jr. drew an estimated 250,000 people to the 1963 March on Washington because he articulated an inspiring shared vision rather than a bureaucratic list of demands.",
+   "unit": "people"
+  },
+  {
+   "label": "reported",
+   "number": 17.0,
+   "quote": "By 2012, a stock of about 17 million M-PESA accounts had been registered in Kenya.",
+   "source_date": "2012-12-31",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5zlw3J5phN_gJsfQHXKFKnTtBDbHr_806Gl6AQkrzw-SySw84953qyxR0OXfQHWORy572l4MySrdg_dPjBuDFLdUhYkjc-ULOZBXOTvpbjgkh5EHTiLSJsA4=",
+   "text": "M-Pesa reached 17 million registered accounts in Kenya by 2012 by directly solving the financial inclusion problem for unbanked households through simple mobile SMS transfers.",
+   "unit": "million accounts"
+  },
+  {
+   "label": "reported",
+   "number": 3.6,
+   "quote": "GCMMF is controlled by 3.6 million milk producers.",
+   "source_date": "2025-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYYaOWp2nCZ5C8Zq8aZiJhnK8ZAU3XcQ5Zv7XWy8Sz8ni0i-1nbhf47AP6x_H5_83q7Ss7k9iP8FlCZXqVHBaOBf6Egq88Z-kbW_wQjCzP-YhrNxlqfF-S",
+   "text": "Amul built enduring nationwide brand trust because its founding cooperative purpose was to eliminate middlemen and empower 3.6 million milk producers.",
+   "unit": "million milk producers"
   },
   {
    "label": "official",
-   "number": 12.0,
-   "quote": "They were 12% faster with the wet marbles if their fingers were wrinkled.",
-   "source_date": "2013-01-09",
-   "source_name": "Newcastle University",
-   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmpqzCXLGRDTsWD1MpuJUkd33aR8b1UHNJw4L26V_uU2hiE4yacM54boa0IQTM6N4bIm7e6Lulu6tJ4Xo1R4cUWY8s6v5Ixct3xwQMlHyphHEbUzcgLVW6Rjg7U-K20y-Bjx2qQF_zS5idH9H22lW-Us6qMEKYGipygzky19ZhpAX_okjddDswynPwIBgzqccmZc8FZIcL2XH4-rvcjPHC",
-   "text": "Newcastle University findings showed participants moved submerged marbles 12 percent faster when their fingers were wrinkled.",
+   "number": 7.0,
+   "quote": "I.4.1 Net Financial Saving, 5.2, 5.8, 7.0.",
+   "source_date": "2026-05-29",
+   "source_name": "RBI",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFa6ZwHaKWcycjunCUA1JX9wfMouQQUowb_FV8lNGmxfvS1HXdCzpiQjEsKkJiLxko9yn_PuJSsnnEaTisWKhznshbQLiFjaQ2fPRrkkKdiugabkHNKu8A614J03wgZJfexapsq0-uRFf8zs1jpuMiMXzKTmfQXRVQ=",
+   "text": "The Reserve Bank of India reported that net financial savings of the household sector stood at 7.0 percent of Gross National Disposable Income in 2024-25.",
+   "unit": "pct"
+  },
+  {
+   "label": "official",
+   "number": 11.0,
+   "quote": "UNIQUE INVESTOR BASE IN SIP CONTRIBUTIONS EXPANDED SHARPLY FROM AROUND 3.1 CRORE IN FY20 TO OVER 11 CRORE BY FY25",
+   "source_date": "2026-01-29",
+   "source_name": "PIB",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEK8MufOdMDXG48PXWcFK897AZV37Bus7zoJ_dtkjJSkdujFI0wMFf6VEqcpCX33qkfRoBq-y8v4wq58GHHceHm40gC5kW6cHkfdaKZwk1elCJMrQUYtfOBoha5ROeNpeAB7n1NfvQenwVagRBrsv7GxT4J9aHZ3Rpv6zSP",
+   "text": "The unique investor base participating in systematic investment plans expanded from 3.1 crore in FY20 to over 11 crore individuals by FY25 as households shifted toward structured financial planning.",
+   "unit": "crore investors"
+  },
+  {
+   "label": "reported",
+   "number": 50000.0,
+   "quote": "In 1898, based on the success of his models, Langley received a War Department grant of $50,000 and $20,000 from the Smithsonian to develop a piloted airplane, which he called an \"Aerodrome\" (coined from Greek words roughly translated as \"air runner\").",
+   "source_date": "1906-02-27",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH80MMyKP0aFttXzvkUsSIPIXaudy7NvvpgeKCF0y6T7vuxBjw5CcKIwVnDKyiyihT1oxEteNtd-L6ZgnZ2cIHB9crbwUhxY4wZ1ZtEgZxaft6d2gD06QvNy59v_8boM9mhcQ==",
+   "text": "Samuel Pierpont Langley was granted 50,000 USD by the U.S. War Department in 1898 to construct a piloted flying machine.",
+   "unit": "USD"
+  },
+  {
+   "label": "reported",
+   "number": 20000.0,
+   "quote": "In 1898, based on the success of his models, Langley received a War Department grant of $50,000 and $20,000 from the Smithsonian to develop a piloted airplane, which he called an \"Aerodrome\" (coined from Greek words roughly translated as \"air runner\").",
+   "source_date": "1906-02-27",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH80MMyKP0aFttXzvkUsSIPIXaudy7NvvpgeKCF0y6T7vuxBjw5CcKIwVnDKyiyihT1oxEteNtd-L6ZgnZ2cIHB9crbwUhxY4wZ1ZtEgZxaft6d2gD06QvNy59v_8boM9mhcQ==",
+   "text": "The Smithsonian Institution provided an additional 20,000 USD to Samuel Langley in 1898 to fund his Aerodrome aircraft project.",
+   "unit": "USD"
+  },
+  {
+   "label": "reported",
+   "number": 69.0,
+   "quote": "Sixty-nine days after the article's publication, American brothers Orville and Wilbur Wright successfully achieved the first heavier-than-air flight on December 17, 1903, at Kitty Hawk, North Carolina.",
+   "source_date": "1903-12-17",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGo4Pa8b_PkcPbftJiYq73449NYIyP0NGzJAwuORk8ToRjzT6AmtQDd-HFqlEcIcpmotBQMIwJU8p7ljaXXn3CYqtE7QiJJ5vGTkMPX2c6W_1hyeoCY1GzmcQxSzhcwJ1qOFw9VsWpNh8Wl1c7Pr6ct5lmNhg==",
+   "text": "Just 69 days after major press ridicule over Langley's crash, the Wright brothers achieved the first successful piloted heavier-than-air flight on December 17, 1903.",
+   "unit": "days"
+  },
+  {
+   "label": "reported",
+   "number": 120.0,
+   "quote": "The machine traveled 120 ft (36.6 m) in 12 seconds at 10:35 a.m. on 17 December 1903 at Kitty Hawk, North Carolina.",
+   "source_date": "1903-12-17",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1Z3cNacJYgFdRle8OfZDUIueHGJzVHpJU0HMT8XFfKgSS-UxceRqOnj14SYi29Dxl5Q4cYqIfYjoqaUzYBAmDKe8qOs9h9XKrYIzqa-Zhcp457eZUNMU1uS98FKj_z4znaVIBhj7enw==",
+   "text": "During their maiden flight on December 17, 1903, the Wright brothers flew a distance of 120 feet in 12 seconds.",
+   "unit": "feet"
+  },
+  {
+   "label": "reported",
+   "number": 852.0,
+   "quote": "The airplane flew 852 ft (260 m) on its fourth and final flight, but was damaged on landing, and wrecked minutes later when powerful gusts blew it over.",
+   "source_date": "1903-12-17",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuMK1hpoB9jGIshPN9KN2xCL0G-0Ccz4auSjSGinMeDR5UrmPTSj4UJ_7MeF9RUBDmQkuAslpsNxtBz-CUR6jHhEJtYPoSE5RugofQ6hWtxQmYOQyS1UaCoQICj1I10fs=",
+   "text": "On the fourth flight of December 17, 1903, the Wright Flyer covered 852 feet before being damaged.",
+   "unit": "feet"
+  },
+  {
+   "label": "reported",
+   "number": 100000.0,
+   "quote": "In 1909, they sold the patent to the newly-formed Wright Company in return for $100,000 in cash, 40% of the company's stock, and a 10% royalty on all aircraft sold.",
+   "source_date": "1909-11-22",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBgVrzmmlYhtf0Krn6XoMYCO8mFocDw5XTH3W5Wp9d5LGk_YE0sjoVtvJY-QYEsDTcqEeVLNGVc1mwKR8uIEO8T-U3qfPcXAmFh2JN-qvUHRTmkmr6Y4LOEVLmhoUlL2Q2eAhUbKfXC2DTyt8R6A==",
+   "text": "In 1909, the Wright brothers commercialized their invention by selling their patent for 100,000 USD in cash to the newly formed Wright Company.",
+   "unit": "USD"
+  },
+  {
+   "label": "reported",
+   "number": 250000.0,
+   "quote": "Estimates of the number of participants varied from 200,000 to 300,000, but the most widely cited estimate is 250,000 people.",
+   "source_date": "1963-08-28",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQED7osY5KbxGgC4dPfDjPBz0jl7dKydC2XWJNGMjCxyqetGtziM5q6n5pfPYslHoRFse-Nu6vJTmByew7iCiKtB0xWiYwyNLDj_SyIbOSnQKLg1GpC-7UFSAWcoTpl74aFPT3S2C7X7",
+   "text": "An estimated 250,000 people gathered at the Lincoln Memorial for the March on Washington on August 28, 1963.",
+   "unit": "people"
+  },
+  {
+   "label": "reported",
+   "number": 13.5,
+   "quote": "In terms of the S curve, innovators occupy 2.5%, early adopters 13.5%, early majority 34%, late majority 34%, and laggards 16%.",
+   "source_date": "2026-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjsSxS1DbF5elDXIJiPy63eXZCVFQIOzwD-PbS-hV6jKf-0p98JdB_ypjjEyh9lqerjd5aJ82CA9Vux5E3C4IOvBZBtmmKNG9G8jy8ZL29g9qPir1DXQGfVC7LIOkGu7jQXZA-Ej22ml4=",
+   "text": "Everett Rogers' model of innovation diffusion defines early adopters as representing 13.5 percent of the adopter distribution.",
    "unit": "pct"
   },
   {
    "label": "reported",
-   "number": 2014.0,
-   "quote": "However, a 2014 study attempting to reproduce these results was unable to demonstrate any improvement of handling wet objects with wrinkled fingertips.",
-   "source_date": "2026-07-18",
+   "number": 16.0,
+   "quote": "In terms of the S curve, innovators occupy 2.5%, early adopters 13.5%, early majority 34%, late majority 34%, and laggards 16%.",
+   "source_date": "2026-01-01",
    "source_name": "Wikipedia",
-   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDweTlzuTFjHSYXAPo8kXp3exlNpwgba59hSTpNugCdxnNIGQlQCz-QvEryc-cSQBARv9Ll35srIe0DVdepnRd5nFInZz0WH9bLwxv74oH-3UthmCz8uMLXmc=",
-   "text": "A replication study published in 2014 by German neuroscientists was unable to show any handling advantage from wrinkled fingers.",
-   "unit": "year"
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjsSxS1DbF5elDXIJiPy63eXZCVFQIOzwD-PbS-hV6jKf-0p98JdB_ypjjEyh9lqerjd5aJ82CA9Vux5E3C4IOvBZBtmmKNG9G8jy8ZL29g9qPir1DXQGfVC7LIOkGu7jQXZA-Ej22ml4=",
+   "text": "Under the classic technology adoption life cycle, the laggards group constitutes 16 percent of total market participants.",
+   "unit": "pct"
   },
   {
    "label": "official",
-   "number": 40.0,
-   "quote": "For their study the neuroscientists had asked 40 volunteers – mostly undergraduate and graduate students – to participate.",
-   "source_date": "2014-01-09",
-   "source_name": "Max Delbrück Center",
-   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFh-FY0gqTgha-cjlPQqJBGxOtj4GsyAsxeFyJGCI-k9HvAJRyDBOuNZW_m8jrxDV1mtegReU6IcqzO25U0o1UjdqdF8O6Lqy7S932eQQ0Ff5jNFI7TcnFRUWN5MGWHFMcnVOwGj3wQo449wy8vOG5pvOioFPGLhJFbzs1RYcfIpWZjdo4n02Og60qVBhydYSCQ5qcByQ==",
-   "text": "Researchers at the Max Delbrück Center expanded the test cohort to 40 volunteers to rigorously reassess manual dexterity and touch acuity.",
-   "unit": "subjects"
+   "number": 27000.0,
+   "quote": "Monthly flow through systematic investment plans (SIPs) has been recording fresh lifetime highs, crossing the ₹27,000 crore mark in June 2025, despite heightened volatility in Indian equity markets in the recent period due to geopolitical developments and trade related uncertainties.",
+   "source_date": "2025-08-28",
+   "source_name": "RBI",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFn_Vod214CEL77_DbL9h0A_P2lyrmiIxgjhYHqEoZj0lwU4gUJZyrBnRY5pH_pgb7SbKMcSwGi-54lKRlAcO9kmJW4JU4YUd9t4RW-NlvaGHIKuTw2XUtMmo1fASD-BevfGyZUIQ59ItISXqAt5FzO5X8=",
+   "text": "Indian household savings channeled through systematic investment plans crossed 27,000 crore INR in June 2025.",
+   "unit": "crore INR"
+  },
+  {
+   "label": "reported",
+   "number": 14.91,
+   "quote": "As at March 2012, there were 14.91 million customers actively using the M-PESA service.",
+   "source_date": "2012-03-31",
+   "source_name": "Safaricom annual report 2012",
+   "source_url": "https://www.safaricom.co.ke/safaricom_annual_report/pdfs/Sustained Revenue Generation.pdf",
+   "text": "As of March 2012, about 14.91 million customers were actively using M-Pesa in Kenya (Safaricom).",
+   "unit": "million customers"
+  },
+  {
+   "label": "reported",
+   "number": 100000.0,
+   "quote": "The Wrights received $100,000 in cash, 40 percent of the company's stock and a 10 percent royalty on every airplane sold.",
+   "source_date": "1909-11-22",
+   "source_name": "Library of Congress",
+   "source_url": "https://www.loc.gov/collections/wilbur-and-orville-wright-papers/articles-and-essays/the-wright-brothers-and-the-invention-of-the-aerial-age/",
+   "text": "In 1909 the Wright brothers transferred their US patent rights to the new Wright Company for 100,000 USD cash, 40 percent of its stock and a 10 percent royalty per aircraft.",
+   "unit": "USD"
   }
  ],
  "id": "2026-12-15-sglearning-short",
@@ -151,16 +421,15 @@
   },
   "audit_ok": true,
   "budget": {
-   "day": "2026-12-14",
-   "drafts": 3,
-   "research": 1
+   "day": "2026-12-15",
+   "drafts": 2
   },
   "cost": {
-   "inr": 3.0,
+   "inr": 6.0,
    "usd": 0.0,
-   "voice": 12
+   "voice": 24
   },
-  "drafts": 3,
+  "drafts": 5,
   "ig_story_id": "skipped: Reel over 60 s",
   "look": {
    "before": {
@@ -238,8 +507,9 @@
    11
   ],
   "seconds": [],
-  "session_script": "48ae639ecd85",
-  "sound": "track"
+  "session_script": "7c75dba4a20c",
+  "sound": "track",
+  "yt_id": "hcS-twtU0go"
  },
  "kind": "short",
  "publish_day": "2026-12-15",
@@ -252,246 +522,670 @@
   "try 3: length: 112 words, allowed 200-330; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken",
   "script written by Claude in a session (founder's plan)",
   "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: narration: Spoken word 'bante' used instead of 'bate' for divided opinions. -> Re-record line using 'bate hue hain'.; captions: Caption displays 'bante hue' following the mispronunciation. -> Update subtitle to 'bate hue'.; captions: Typo in caption displaying 'spunge'. -> Correct spelling to 'sponge'.; picture-words: Tree frog visual deviates from the car tire tread analogy. -> Show wet tire tread channeling water.; picture-words: Fisherman visual poorly represents a German laboratory replication study. -> Replace with laboratory or controlled test B-roll.",
-  "Claude, 15 Dec 2026, founder: 'Take action on audit on 15/12 reels': 'bante hue' -> 'do raay mein', 'spunge' -> 'sponge'; frog and fisherman shots replaced by the tyre, fingertip, lab and marble shots; released"
+  "Claude, 15 Dec 2026, founder: 'Take action on audit on 15/12 reels': 'bante hue' -> 'do raay mein', 'spunge' -> 'sponge'; frog and fisherman shots replaced by the tyre, fingertip, lab and marble shots; released",
+  "session script: originality: too close to an earlier script",
+  "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3LGjoPmWZH1exG3qBjL, path: /v1/messages, type: invali",
+  "try 1: disclaimer: this is not a money video, so take the investment disclaimer out of the spoken lines; length: 98 words, allowed 200-330; disclaimer: this is not a money video, so take the investment disclaimer out of the Instagram caption; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken",
+  "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3LKnNm485V5hnN4nJgW, path: /v1/messages, type: invali"
  ],
  "script": {
   "captions": {
    "instagram": {
-    "caption": "Paani mein ungliyan paani peekar nahi sikudti. 🌊\nYeh aapke nervous system ka signal hai: 1935 mein pata chala ki jin ungliyon ki nas toot jaaye, woh sikudti hi nahi.\nPakad ke liye? 2013 mein haan, 2014 mein na, 2021 mein phir haan.\nAapko kya lagta hai, pakad ke liye ya ittefaq?\nUs dost ko bhejo jo kehta hai ungliyan paani pee leti hain.",
+    "caption": "50,000 dollar lekar bhi America ka sabse bada scientist kyun haar gaya? Jabki cycle repair karne wale do Wright brothers ne itihaas bana diya.\n\nFark paise ka nahi, maksad ka tha. Log aapka product nahi, aapka 'kyun' khareedte hain.\n\nUs dost ko bhejo jo har kaam sirf paise ke liye karta hai.",
     "hashtags": [
      "#SeedhiBaat",
      "#LearningWithSG",
-     "#PaiseKiKhabar",
      "#MoneyTipsHindi",
-     "#HinglishFinance"
+     "#HinglishFinance",
+     "#PersonalFinanceIndia"
     ]
    },
    "threads": {
-    "text": "Paani mein ungliyan paani peekar nahi, nas ke signal se sikudti hain. 1935 mein saboot mila: kati nas wali ungli sikudti hi nahi. Pakad ke liye hain ya ittefaq? #PaiseKiKhabar #MoneyTipsHindi"
+    "text": "50,000 dollar aur sena ka saath lekar bhi Samuel Langley haare, par Wright brothers jeet gaye. Kyun? Kyunki log aapka kaam nahi, aapka maksad dekhte hain. #PaiseKiKhabar #MoneyTipsHindi"
    },
    "youtube": {
     "chapters": [],
-    "description": "Paani mein ungliyan paani peekar nahi sikudti. Nervous system khoon ki naliyon ko sikodta hai aur skin simat jaati hai. 1935 ka saboot, 2013 ka Newcastle test, 2014 ka ulta nateeja aur 2021 ki nayi study.",
+    "description": "50,000 dollar lekar bhi America ka sabse bada scientist kyun haar gaya? Jab maksad bada hota hai toh chhoti team bhi itihaas rach deti hai. Simon Sinek ke is sabak se samjhiye asli leadership ka raaz.\n\nShare karo us dost ko jo har kaam sirf paise ke liye karta hai.",
     "tags": [
-     "science",
-     "human body",
-     "biology",
-     "fingers",
-     "wrinkles",
-     "facts",
-     "hindi science"
+     "wright brothers",
+     "start with why",
+     "simon sinek",
+     "leadership",
+     "business story",
+     "samuel langley",
+     "motivation",
+     "learning with sg"
     ],
-    "title": "Paani mein ungliyan kyun sikudti hain? 1935 ka saboot"
+    "title": "Wright Brothers vs Langley: 50,000 Dollar Ka Sach?"
    }
   },
   "cards": [],
   "carousel": false,
-  "end_question": "Us dost ko bhejo jo kehta hai ungliyan paani pee leti hain.",
-  "hook": "Paani mein ungliyan isliye nahi sikudti ki skin paani pee leti hai.",
+  "end_question": "Yeh us dost ko bhejo, jo har kaam sirf paise ke liye karta hai.",
+  "hook": "50,000 dollar lekar bhi America ka sabse bada scientist kyun haar gaya?",
   "scenes": [
    {
     "facts_used": [
-     0
+     1
     ],
-    "label": "Wikipedia",
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Close-up of wrinkled human fingertips just lifted out of clear bath water, droplets falling, bright daylight.",
+     "prompt": "Dramatic view of a giant experimental early aircraft perched on a catapult houseboat on a wide misty river, vintage 1903 morning light, no text.",
      "type": "art"
     },
-    "vo": "Paani mein ungliyan isliye nahi sikudti ki skin paani pee leti hai. Bachpan se yahi suna hai, lekin yeh soch ulti hai."
+    "vo": "50,000 dollar lekar bhi America ka sabse bada scientist kyun haar gaya? Yeh sadiyon ki sabse hairatangez sachchi kahaani hai."
+   },
+   {
+    "facts_used": [
+     1
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "An elderly distinguished American scientist in a formal suit looking confident in a prestigious scientific laboratory filled with blueprints.",
+     "type": "art"
+    },
+    "vo": "Samuel Langley ke paas sena ka paisa tha, aur poore desh ka samman tha. Unka sapna tha insaan ko hawa mein udaana."
+   },
+   {
+    "facts_used": [],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "The massive Aerodrome aircraft with large fabric wings resting ready for launch on Potomac river waters, surrounded by official observers.",
+     "type": "art"
+    },
+    "vo": "Langley ne Potomac nadi ke kinare, ek vishaal udne wali machine taiyyar ki. Is machine ka naam unhone Aerodrome rakha tha."
+   },
+   {
+    "facts_used": [],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "A spectacular crash as the large aircraft plunges nose-first into the cold Potomac river water, splashing water high into the air.",
+     "type": "art"
+    },
+    "vo": "Lekin launch hote hi, machine seedha nadi ke gehre paani mein ja giri. Sarkar ka saara paisa aur saalon ki mehnat mitti mein mil gayi."
+   },
+   {
+    "facts_used": [
+     9
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "A vintage desk calendar page blowing in a coastal wind over sand dunes under a moody December sky.",
+     "type": "art"
+    },
+    "vo": "Ab aati hai sabse hairan karne wali ajeeb baat. Is badi haar ke theek 9 din baad, itihaas hamesha ke liye badal gaya."
+   },
+   {
+    "facts_used": [],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Two modest brothers in work clothes adjusting the wooden frame of a biplane inside a rustic bicycle repair workshop.",
+     "type": "art"
+    },
+    "vo": "Bicycle repair karne wale do Wright brothers ne kamaal kar diya. Unhone aisi machine bana di, jo sach mein aasmaan mein ud sakti thi."
+   },
+   {
+    "facts_used": [],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "The Wright brothers standing together on cold windy sand dunes at Kitty Hawk, holding their small wooden glider determinedly.",
+     "type": "art"
+    },
+    "vo": "Wright brothers ke paas na koi grant tha, na koi mashhoor sanstha saath thi. Unke paas bas ek behtar bhavishya ka atoot junoon tha."
+   },
+   {
+    "facts_used": [],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "The iconic Wright Flyer lifting into the air just feet above the sandy beach while one brother runs beside it watching in triumph.",
+     "type": "art"
+    },
+    "vo": "Kitty Hawk ke retile kinare par, unka hawai jahaaz aasmaan mein uda. Yeh poori duniya ki pehli kaamyaab udaan ban gayi."
    },
    {
     "facts_used": [
      0
     ],
-    "label": "Wikipedia",
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Glowing illustration of nerves in a human hand sending a signal to the fingertips, bright clean background.",
+     "prompt": "SG in his early forties with beard and striped shirt looking thoughtfully at camera against a clean graphic background showing concentric circles.",
      "type": "art"
     },
-    "vo": "Asli wajah aapka nervous system hai. Ungliyan der tak paani mein rahein, toh woh andar ki khoon ki naliyon ko sikodne ka signal bhejta hai."
+    "vo": "Saare resources aur sabse tez dimaag Langley ke paas the, phir bhi woh kyun haare? Yahan Simon Sinek leadership ka sabse bada niyam samjhate hain."
    },
    {
-    "facts_used": [
-     0
-    ],
-    "label": "Wikipedia",
+    "facts_used": [],
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Macro view of a fingertip's skin folding into ridges like ripples, soft bright light.",
+     "prompt": "Disappointed hired engineers packing their bags and walking away from the river dock after the crash, looking defeated and careless.",
      "type": "art"
     },
-    "vo": "Andar ka hissa thoda kam ho jaata hai, aur upar ki skin us par simat kar lehron jaisi jhurriyan bana leti hai."
+    "vo": "Langley ke sath kaam karne wale log, sirf achhi salary aur shohrat ke liye aaye the. Jab machine giri, toh sabka hosla pal bhar mein toot gaya."
    },
    {
-    "facts_used": [
-     0,
-     6
-    ],
-    "label": "Wikipedia",
+    "facts_used": [],
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A 1930s hospital ward with a doctor examining a patient's hand in a basin of water, warm daylight, vintage look.",
+     "prompt": "A dedicated small team of friends repairing broken wooden wings together by lantern light in a wooden shack, smiling with shared purpose.",
      "type": "art"
     },
-    "vo": "Iska saboot 1935 mein mila. Doctor Lewis aur Pickering ne dekha ki jin mareezon ki ungli ki nas toot chuki thi, unki ungliyan paani mein sikudti hi nahi thin."
+    "vo": "Wright brothers ki team daulat ke liye nahi, ek nek maksad ke liye ladi thi. Isliye har haadse ke baad, unki poori team dobara muskura kar khadi ho gayi."
    },
    {
-    "facts_used": [
-     1,
-     7
-    ],
-    "label": "Wikipedia",
+    "facts_used": [],
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A modern clinic, a patient's hand resting in a bowl of warm water while a doctor watches a timer, bright daylight.",
+     "prompt": "An inspiring silhouette of an early airplane soaring high above coastal clouds into a warm golden sunset sky.",
      "type": "art"
     },
-    "vo": "Isiliye doctor aaj bhi ise nas ki jaanch ki tarah istemal karte hain. Haath ko 30 minute garam paani mein rakhkar jhurriyan gini jaati hain."
-   },
-   {
-    "facts_used": [
-     8
-    ],
-    "label": "The Observatory Wiki",
-    "visual": {
-     "card": null,
-     "prompt": "A car tyre's deep tread pushing water aside on a wet road, beside a wrinkled fingertip, bright daylight.",
-     "type": "art"
-    },
-    "vo": "Phir sawaal aaya, sharir yeh mehnat karta kyun hai? 2011 mein ek team ne kaha, yeh jhurriyan baarish mein tyre ki lakeeron jaisi hain, jo paani nikaal kar pakad dilaati hain."
-   },
-   {
-    "facts_used": [
-     9,
-     11,
-     3
-    ],
-    "label": "Newcastle University",
-    "visual": {
-     "card": null,
-     "prompt": "Hands moving wet glass marbles from one tray of water to another in a bright university lab.",
-     "type": "art"
-    },
-    "vo": "2013 mein Newcastle University ne logon se paani mein pade kanche ek dibbe se doosre mein daalwaye. Sikudi ungliyon wale 12 percent tez nikle."
-   },
-   {
-    "facts_used": [
-     4,
-     12,
-     13
-    ],
-    "label": "Max Delbrück Center",
-    "visual": {
-     "card": null,
-     "prompt": "Scientists in a bright German lab comparing two sets of results on a screen, puzzled expressions, no readable text.",
-     "type": "art"
-    },
-    "vo": "Lekin twist yahan hai. 2014 mein German vaigyanikon ne 40 logon par yahi test dobara kiya, aur unhe koi fayda nahi mila."
-   },
-   {
-    "facts_used": [
-     5
-    ],
-    "label": "Wikipedia",
-    "visual": {
-     "card": null,
-     "prompt": "A wrinkled hand easily gripping a wet glass bottle beside a sink, water droplets, bright light.",
-     "type": "art"
-    },
-    "vo": "Kahani yahin khatam nahi hui. 2021 ki ek study ne paaya ki jhurriyon wali ungliyon ko geeli cheez pakadne mein 20 percent kam zor lagana padta hai."
-   },
-   {
-    "facts_used": [
-     4,
-     5
-    ],
-    "label": "Wikipedia",
-    "visual": {
-     "card": null,
-     "prompt": "Two groups of scientists debating at a whiteboard covered in hand sketches, bright room, no readable text.",
-     "type": "art"
-    },
-    "vo": "Matlab pakad wali baat par vaigyanik aaj bhi bante hue hain. Lekin ek baat pakki hai: yeh jhurriyan paani ka nahi, nas ka kaam hain."
-   },
-   {
-    "facts_used": [
-     0
-    ],
-    "label": "Wikipedia",
-    "visual": {
-     "card": null,
-     "prompt": "A child in a bath looking curiously at wrinkled fingertips, warm bright bathroom light.",
-     "type": "art"
-    },
-    "vo": "Toh agli baar nahate waqt ungliyan sikudein, toh samajhiye yeh aapke sharir ka apna signal hai, koi phoola hua spunge nahi."
-   },
-   {
-    "facts_used": [
-     5
-    ],
-    "label": "Wikipedia",
-    "visual": {
-     "card": null,
-     "prompt": "A wrinkled hand reaching for a wet river stone in a sunlit stream.",
-     "type": "art"
-    },
-    "vo": "Aapko kya lagta hai, yeh jhurriyan geeli pakad ke liye bani hain, ya bas ek ittefaq hain?"
+    "vo": "Duniya yeh nahi dekhti ki aap kya banate hain. Log hamesha yeh dekhte hain ki aap kyun banate hain. Paisa suvidha de sakta hai, par kisi ka saccha vishwas nahi khareed sakta."
    }
   ],
   "thumbnail": {
-   "name": "FINGERS",
-   "name_hi": "उंगलियां",
-   "scene": "A close-up of wrinkled human fingertips dripping with water under a focused diagnostic light in a laboratory.",
+   "name": "WHY",
+   "name_hi": "क्यों",
+   "scene": "A vintage wooden flying machine plunging dramatically nose-first into a wide misty river while a crowd watches in shock.",
    "words": [
-    "1935",
-    "MYTH?"
+    "50,000",
+    "DOOBA"
    ],
    "words_hi": [
-    "1935",
-    "झूठ?"
+    "50,000",
+    "डूबा"
    ]
   },
-  "title": "Paani mein ungliyan *sikud* kyun jaati hain? 🌊"
+  "title": "50,000 Dollar Baad Bhi *Kyun* Haare? ✈️"
  },
- "status": "planned",
+ "status": "uploaded",
  "timings": [
   0.0,
-  5.546,
-  12.05,
-  17.655,
-  26.109,
-  33.092,
-  42.256,
-  50.148,
-  57.202,
-  66.061,
-  72.672,
-  79.064
+  6.55,
+  13.148,
+  19.633,
+  27.309,
+  34.374,
+  41.023,
+  48.17,
+  54.386,
+  62.03,
+  69.269,
+  77.434
  ],
  "topic": {
-  "allowed_sources": [
-   "nih.gov",
-   "nature.com",
-   "science.org",
-   "britannica.com",
-   "en.wikipedia.org",
-   "smithsonianmag.com",
-   "a university or museum page"
+  "from_long": "2026-12-14-sglearning-long",
+  "hook": "8 December 1903. America ke bade scientist Samuel Langley ki machine, jis par sarkar ke 50,000 dollar lage the, Potomac nadi mein ja giri.",
+  "id": "founder-2026-12-14-sglearning-long#short",
+  "long_facts": [
+   {
+    "label": "reported",
+    "number": 2009.0,
+    "quote": "Start with Why: How Great Leaders Inspire Everyone to Take Action is a 2009 book by Simon Sinek.",
+    "source_date": "2009-10-29",
+    "source_name": "Wikipedia",
+    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhq_fgC_QFUH3NREHaLtx6Tyu2cw0yHsWgbF7ACLM3fJQQARYKPB7C5_yiWLZFh9Ci_G4GEJv4vBLYnvvrp2Y0N4boFj59Wm4JmIDsn5U0JO-GUtqcq3r0jatV3czWm8EP",
+    "text": "Simon Sinek published his influential business leadership book 'Start with Why: How Great Leaders Inspire Everyone to Take Action' introducing the Golden Circle concept in 2009.",
+    "unit": "year"
+   },
+   {
+    "label": "reported",
+    "number": 50000.0,
+    "quote": "Samuel Pierpont Langley was given 50,000 dollars by the War Department to figure out this flying machine.",
+    "source_date": "2009-09-01",
+    "source_name": "SalesSense",
+    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbkn6to915F8_KtvGws6LLZsZCiBvDfB1nOZkk1RYhs-Z_y6bS-6AzE-V34mrniL9P5Tr_doUw6pJDFjJpCW0HvaK3tbMpdvUJzeZ02cuP4jQ7fqelRa2iidyDC-M=",
+    "text": "Smithsonian secretary Samuel Pierpont Langley received 50000 USD from the War Department to build a manned flying machine, yet failed to achieve powered flight before the Wright brothers.",
+    "unit": "USD"
+   },
+   {
+    "label": "reported",
+    "number": 852.0,
+    "quote": "The airplane flew 852 ft (260 m) on its fourth and final flight, but was damaged on landing, and wrecked minutes later when powerful gusts blew it over.",
+    "source_date": "1903-12-17",
+    "source_name": "Wikipedia",
+    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfyVEVBZdrErWclYk5V-dd48szUdyM-XSo_y0FGOBzS_uxm8_bJ_r70xebWtleDgEYwm-rPIo-FZLsrSCMlYasXbTWO4F-d7HySos1Ca7nNnPBFHaTgCShZNNSCuNMx4g=",
+    "text": "The Wright brothers achieved the first manned powered flight on December 17, 1903, traveling 852 feet on their final trial without government funding.",
+    "unit": "feet"
+   },
+   {
+    "label": "reported",
+    "number": 250000.0,
+    "quote": "Estimates of the number of participants varied from 200,000 to 300,000, but the most widely cited estimate is 250,000 people.",
+    "source_date": "1963-08-28",
+    "source_name": "Wikipedia",
+    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHo5bNjQU56-vz4KzQWoN9Zb_qIMMF0RxfeK3DAhoAQvr_dTbRHd2O65yZ2BMZB_cMpMMs9--7jnih3XkYgIr0z8Q-215a4M1XeVTAOWxp9H_GdKJUAJSHNoHW05lT3e9aMn3voXAw=",
+    "text": "An estimated 250000 people attended the August 28, 1963 March on Washington where Martin Luther King Jr. delivered his address, illustrating mass alignment around a shared belief.",
+    "unit": "people"
+   },
+   {
+    "label": "reported",
+    "number": 13.5,
+    "quote": "Rogers proposes that adopters of any new innovation or idea can be categorized as innovators (2.5%), early adopters (13.5%), early majority (34%), late majority (34%) and laggards (16%), based on the mathematically based Bell curve.",
+    "source_date": "2003-08-16",
+    "source_name": "Wikipedia",
+    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCPR_EkEbSDw160M1tDEwoeD8jCog7Rprvv6kZz-rLZfNRd0cPwh303LW-9_7W88sRhIUyjYkUrnTar_Iv21giBC-Cl9MDR9J_KG0rjKw_Ki2BuOFeIhN6bRSo_EiEZlOzfQ==",
+    "text": "Under Everett Rogers' diffusion of innovations curve referenced by Sinek, early adopters constitute 13.5 percent of a population and drive mass adoption.",
+    "unit": "pct"
+   },
+   {
+    "label": "official",
+    "number": 9.5,
+    "quote": "As per the latest survey conducted by the SEBI, despite growing awareness about securities market products, overall household penetration remained at 9.5 per cent (out of the 337.2 million total households), mainly arising from urban centres.",
+    "source_date": "2025-12-31",
+    "source_name": "RBI",
+    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEDVSr4bYOyvBclvpSS1MWndVFzjsqH1AsHYLnMiOykHISrCVZCnozbuOqvgbnguUBRXwHYE_dUTnLRGQhuF0lQiuXHWOk0aswp5HRWj-0g_4Oz30RWUDXOIojH_8Idhl2hKiS2czrADNtDIWkGKKjst-TbSoxSp4=",
+    "text": "Despite growing market awareness, overall household participation in securities market financial products across India remained limited to 9.5 percent.",
+    "unit": "pct"
+   },
+   {
+    "label": "official",
+    "number": 37.8,
+    "quote": "As at end-March 2023, household financial assets stood at 135.0 per cent of GDP while their financial liabilities were 37.8 per cent of GDP; their net",
+    "source_date": "2024-07-18",
+    "source_name": "RBI",
+    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpghBivHKooZMhPl0lklty94EdFNNCY6nAq6q2HLw29r9Q_t7TpVFAXfZmNZn6Dg_00LBSxyd40pJi6av9VefeavcX47zGn-E-7GZXokbwNxk-sV7jnkyvXNtZ4GnoZGTnaWcb-GTg_muQGUMP-5NOr7E=",
+    "text": "Outstanding financial liabilities of Indian households, comprising retail loans and borrowing commitments, reached 37.8 percent of GDP as of March 2023.",
+    "unit": "pct of GDP"
+   },
+   {
+    "label": "official",
+    "number": 7.6,
+    "quote": "Net household financial savings improved to 7.6 per cent of GDP in Q4:2024-25 on account of rise in financial assets and stabilisation of liabilities, while stock of gross financial assets remained steady above 100 per cent of GDP (Chart 1.50 a and b).",
+    "source_date": "2025-12-31",
+    "source_name": "RBI",
+    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEDVSr4bYOyvBclvpSS1MWndVFzjsqH1AsHYLnMiOykHISrCVZCnozbuOqvgbnguUBRXwHYE_dUTnLRGQhuF0lQiuXHWOk0aswp5HRWj-0g_4Oz30RWUDXOIojH_8Idhl2hKiS2czrADNtDIWkGKKjst-TbSoxSp4=",
+    "text": "Net household financial savings in India improved to 7.6 percent of GDP in the fourth quarter of 2024-25 as asset accumulation outpaced borrowing obligations.",
+    "unit": "pct of GDP"
+   },
+   {
+    "label": "reported",
+    "number": 50000.0,
+    "quote": "In 1898, based on the success of his models, Langley received a War Department grant of $50,000 and $20,000 from the Smithsonian to develop a piloted airplane, which he called an \"Aerodrome\" (coined from Greek words roughly translated as \"air runner\").",
+    "source_date": "1906-02-27",
+    "source_name": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Samuel_Langley",
+    "text": "In 1898, Samuel Pierpont Langley received a War Department grant of 50,000 USD to develop a piloted heavier-than-air flying machine.",
+    "unit": "USD"
+   },
+   {
+    "label": "reported",
+    "number": 9.0,
+    "quote": "Nine days after the December 8, 1903, failure, the Wright brothers conducted four successful flights near Kitty Hawk, North Carolina.",
+    "source_date": "1903-12-08",
+    "source_name": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Langley_Aerodrome",
+    "text": "On December 8, 1903, Samuel Langley's second full-scale Aerodrome test flight failed in the Potomac River, exactly 9.0 days before the Wright brothers successfully achieved flight.",
+    "unit": "days"
+   },
+   {
+    "label": "reported",
+    "number": 120.0,
+    "quote": "120 feet (37 m) in 12 seconds, at a speed of only 6.8 miles per hour (10.9 km/h) over the ground, was recorded in a famous photograph.",
+    "source_date": "1903-12-17",
+    "source_name": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Wright_brothers",
+    "text": "On December 17, 1903, Orville Wright piloted the first successful controlled powered flight in the Wright Flyer, covering 120.0 feet in 12 seconds.",
+    "unit": "feet"
+   },
+   {
+    "label": "reported",
+    "number": 2.5,
+    "quote": "Rogers proposes that adopters of any new innovation or idea can be categorized as innovators (2.5%), early adopters (13.5%), early majority (34%), late majority (34%) and laggards (16%), based on the mathematically based Bell curve.",
+    "source_date": "1962-01-01",
+    "source_name": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Everett_Rogers",
+    "text": "In his 1962 theory on the diffusion of innovations, Everett Rogers identified innovators as representing the initial 2.5 percent of technology adopters.",
+    "unit": "pct"
+   },
+   {
+    "label": "reported",
+    "number": 13.5,
+    "quote": "Rogers proposes that adopters of any new innovation or idea can be categorized as innovators (2.5%), early adopters (13.5%), early majority (34%), late majority (34%) and laggards (16%), based on the mathematically based Bell curve.",
+    "source_date": "1962-01-01",
+    "source_name": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Everett_Rogers",
+    "text": "Everett Rogers' 1962 bell curve framework showed that early adopters represent 13.5 percent of market participants who embrace an innovation before mainstream adoption occurs.",
+    "unit": "pct"
+   },
+   {
+    "label": "reported",
+    "number": 250000.0,
+    "quote": "Estimates of the number of participants varied from 200,000 to 300,000, but the most widely cited estimate is 250,000 people.",
+    "source_date": "1963-08-28",
+    "source_name": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/March_on_Washington",
+    "text": "On August 28, 1963, an estimated crowd of 250,000 people gathered in Washington D.C. where Martin Luther King Jr. delivered his historic address.",
+    "unit": "people"
+   },
+   {
+    "label": "reported",
+    "number": 1976.0,
+    "quote": "On April 1, 1976, Apple Computer Company was founded by Steve Jobs, Steve Wozniak, and Ronald Wayne.",
+    "source_date": "1976-04-01",
+    "source_name": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/History_of_Apple_Inc.",
+    "text": "On April 1, 1976, Apple Computer Company was founded as an entrepreneurial partnership by Steve Jobs, Steve Wozniak, and Ronald Wayne.",
+    "unit": "year"
+   },
+   {
+    "label": "reported",
+    "number": 800.0,
+    "quote": "On April 12, less than two weeks after the company's formation, Wayne left Apple, selling his 10% share back to the two Steves for $800.",
+    "source_date": "1976-04-12",
+    "source_name": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/History_of_Apple_Inc.",
+    "text": "On April 12, 1976, Apple co-founder Ronald Wayne sold back his 10 percent equity share for 800.0 USD.",
+    "unit": "USD"
+   },
+   {
+    "label": "reported",
+    "number": 2009.0,
+    "quote": "In 2009, thought leader Simon Sinek presented a speech called \"How Great Leaders Inspire Action\" at a TEDxPugetSound event.",
+    "source_date": "2009-09-01",
+    "source_name": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Social_employee",
+    "text": "In 2009, Simon Sinek popularized his leadership model and the Golden Circle thesis during a presentation at TEDxPugetSound.",
+    "unit": "year"
+   },
+   {
+    "label": "reported",
+    "number": 255.0,
+    "quote": "Start with Why: How Great Leaders Inspire Everyone to Take Action is a 2009 book by Simon Sinek... Pages, 255.",
+    "source_date": "2009-10-29",
+    "source_name": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Start_with_Why",
+    "text": "Simon Sinek's foundational business book 'Start with Why' was published in 2009 with a length of 255.0 pages.",
+    "unit": "pages"
+   },
+   {
+    "label": "official",
+    "number": 21285.0,
+    "quote": "The Periodic Labour Force Survey (PLFS) of India in its 2026 report states that the average earnings of workers in the January-December 2025 period were as follows: regular wage/salaried (₹21,285 per month), self-employed (₹12,144 per month) and casual (₹11,550 for 30 days).",
+    "source_date": "2026-01-01",
+    "source_name": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Income_in_India",
+    "text": "In India, regular salaried workers earned an average monthly wage of 21,285.0 INR during the 2025 calendar period according to the Periodic Labour Force Survey report.",
+    "unit": "INR"
+   },
+   {
+    "label": "official",
+    "number": 150000.0,
+    "quote": "Tax Benefits: Investment of up to ₹1,50,000 every financial year is eligible for deduction under section 80C.",
+    "source_date": "2025-11-21",
+    "source_name": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Equity_Linked_Savings_Scheme",
+    "text": "Under Section 80C of the Income Tax Act, salaried households investing via SIPs in Equity Linked Savings Schemes are eligible for tax deductions of up to 150,000.0 INR each financial year.",
+    "unit": "INR"
+   },
+   {
+    "label": "reported",
+    "number": 2009.0,
+    "quote": "Start with Why: How Great Leaders Inspire Everyone to Take Action is a 2009 book by Simon Sinek.",
+    "source_date": "2009-10-01",
+    "source_name": "Wikipedia",
+    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrcPQeNcLYHnbsrLA04WKvScXYN3fg3zHNvUBa5BJ8WqRypemqlfy3o7JAgQ-9sH-yP7AeIF7zb4KYQ3hK8a5Z88aivPLsfQK6xg_haaYVx8RGZgkPGhA-FKHTlBi41v5JtQ==",
+    "text": "Simon Sinek established in his 2009 work that communicating an underlying core purpose causes deeper loyalty and sustainable motivation than relying on transactional marketing or manipulation.",
+    "unit": "year"
+   },
+   {
+    "label": "reported",
+    "number": 50000.0,
+    "quote": "In 1898, based on the success of his models, Langley received a War Department grant of US$ 50,000 and US$ 20,000 from the Smithsonian to develop a piloted airplane, which was christened Aerodrome (Schmitt, 1990).",
+    "source_date": "2022-03-27",
+    "source_name": "Wikisource",
+    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHq2fGAhjlb2d3qdywikEZwUkyl1nD0QXzKAIES0I_oqNchw4fDtPww4CsWbkeOwMgdbmmKPau3tKyda7lO6SZzGUWvvr3xL3iCYFM8_29B_o9K0gYRTWTD5NF7A4Gans1WRf94g8WujZo0ddfSDclPkLcoOe4eprJBaX46dmC9vTkTtWUEM53JV546OUP45A==",
+    "text": "Samuel Pierpont Langley failed to build the first functional manned airplane despite receiving a 50,000 USD grant from the War Department, illustrating that funding without purpose does not guarantee success.",
+    "unit": "USD"
+   },
+   {
+    "label": "reported",
+    "number": 4.0,
+    "quote": "The Wright brothers flew it four times in a location now part of the town of Kill Devil Hills, about 4 miles (6 kilometers) south of Kitty Hawk, North Carolina.",
+    "source_date": "1903-12-17",
+    "source_name": "Wikipedia",
+    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsiKmsrB7DB1UKSVfwTGAXcbnHxJDQfwc5kgO_VyDFH7cJV36tpKvtoXp5xyqkFjq4AhKPUoOtY7128WEcQoKHeC2ApNNsj-xFHQ-s-3EHBXdA3fFMHDsnOAoEw6Ufq3E=",
+    "text": "The Wright brothers achieved the first successful piloted powered flights on 17 December 1903, conducting 4 test flights because their team's shared belief and purpose drove them through repeated crashes.",
+    "unit": "flights"
+   },
+   {
+    "label": "reported",
+    "number": 1962.0,
+    "quote": "The theory was popularized by Everett Rogers in his book Diffusion of Innovations, first published in 1962.",
+    "source_date": "1962-01-01",
+    "source_name": "Wikipedia",
+    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvYF8qArJX-0HJ_fmgpVUlSsCo5APvqftMu0SJBsqbiOUxXzHgob-LWydId_JinWD4wlQ5zHZ0gYew8k3QbEvfJB7i11XBrO-2LIMmMSwKCv1Si9SM5HMPcTMmCOIDS_7oUC7bNakV1EmpJRI=",
+    "text": "Everett Rogers introduced the diffusion of innovations theory in 1962 to explain the social and psychological causes behind how new ideas reach critical mass across customer segments.",
+    "unit": "year"
+   },
+   {
+    "label": "reported",
+    "number": 250000.0,
+    "quote": "Estimates of the number of participants varied from 200,000 to 300,000, but the most widely cited estimate is 250,000 people.",
+    "source_date": "1963-08-28",
+    "source_name": "Wikipedia",
+    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWBrEw7SizkPt9eTic4dgCnipYcSjsxLyGH29r6sAhP_qiW-TqE8-ORlGXDFS3AN9071Babx8St2FwYSAlFIH4I5VecFtvXFWp44L6LokJ0nZEpQPrkfm_gZuY2YNu8E1HSSk4AGGA",
+    "text": "Dr. Martin Luther King Jr. drew an estimated 250,000 people to the 1963 March on Washington because he articulated an inspiring shared vision rather than a bureaucratic list of demands.",
+    "unit": "people"
+   },
+   {
+    "label": "reported",
+    "number": 17.0,
+    "quote": "By 2012, a stock of about 17 million M-PESA accounts had been registered in Kenya.",
+    "source_date": "2012-12-31",
+    "source_name": "Wikipedia",
+    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5zlw3J5phN_gJsfQHXKFKnTtBDbHr_806Gl6AQkrzw-SySw84953qyxR0OXfQHWORy572l4MySrdg_dPjBuDFLdUhYkjc-ULOZBXOTvpbjgkh5EHTiLSJsA4=",
+    "text": "M-Pesa reached 17 million registered accounts in Kenya by 2012 by directly solving the financial inclusion problem for unbanked households through simple mobile SMS transfers.",
+    "unit": "million accounts"
+   },
+   {
+    "label": "reported",
+    "number": 3.6,
+    "quote": "GCMMF is controlled by 3.6 million milk producers.",
+    "source_date": "2025-01-01",
+    "source_name": "Wikipedia",
+    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYYaOWp2nCZ5C8Zq8aZiJhnK8ZAU3XcQ5Zv7XWy8Sz8ni0i-1nbhf47AP6x_H5_83q7Ss7k9iP8FlCZXqVHBaOBf6Egq88Z-kbW_wQjCzP-YhrNxlqfF-S",
+    "text": "Amul built enduring nationwide brand trust because its founding cooperative purpose was to eliminate middlemen and empower 3.6 million milk producers.",
+    "unit": "million milk producers"
+   },
+   {
+    "label": "official",
+    "number": 7.0,
+    "quote": "I.4.1 Net Financial Saving, 5.2, 5.8, 7.0.",
+    "source_date": "2026-05-29",
+    "source_name": "RBI",
+    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFa6ZwHaKWcycjunCUA1JX9wfMouQQUowb_FV8lNGmxfvS1HXdCzpiQjEsKkJiLxko9yn_PuJSsnnEaTisWKhznshbQLiFjaQ2fPRrkkKdiugabkHNKu8A614J03wgZJfexapsq0-uRFf8zs1jpuMiMXzKTmfQXRVQ=",
+    "text": "The Reserve Bank of India reported that net financial savings of the household sector stood at 7.0 percent of Gross National Disposable Income in 2024-25.",
+    "unit": "pct"
+   },
+   {
+    "label": "official",
+    "number": 11.0,
+    "quote": "UNIQUE INVESTOR BASE IN SIP CONTRIBUTIONS EXPANDED SHARPLY FROM AROUND 3.1 CRORE IN FY20 TO OVER 11 CRORE BY FY25",
+    "source_date": "2026-01-29",
+    "source_name": "PIB",
+    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEK8MufOdMDXG48PXWcFK897AZV37Bus7zoJ_dtkjJSkdujFI0wMFf6VEqcpCX33qkfRoBq-y8v4wq58GHHceHm40gC5kW6cHkfdaKZwk1elCJMrQUYtfOBoha5ROeNpeAB7n1NfvQenwVagRBrsv7GxT4J9aHZ3Rpv6zSP",
+    "text": "The unique investor base participating in systematic investment plans expanded from 3.1 crore in FY20 to over 11 crore individuals by FY25 as households shifted toward structured financial planning.",
+    "unit": "crore investors"
+   },
+   {
+    "label": "reported",
+    "number": 50000.0,
+    "quote": "In 1898, based on the success of his models, Langley received a War Department grant of $50,000 and $20,000 from the Smithsonian to develop a piloted airplane, which he called an \"Aerodrome\" (coined from Greek words roughly translated as \"air runner\").",
+    "source_date": "1906-02-27",
+    "source_name": "Wikipedia",
+    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH80MMyKP0aFttXzvkUsSIPIXaudy7NvvpgeKCF0y6T7vuxBjw5CcKIwVnDKyiyihT1oxEteNtd-L6ZgnZ2cIHB9crbwUhxY4wZ1ZtEgZxaft6d2gD06QvNy59v_8boM9mhcQ==",
+    "text": "Samuel Pierpont Langley was granted 50,000 USD by the U.S. War Department in 1898 to construct a piloted flying machine.",
+    "unit": "USD"
+   },
+   {
+    "label": "reported",
+    "number": 20000.0,
+    "quote": "In 1898, based on the success of his models, Langley received a War Department grant of $50,000 and $20,000 from the Smithsonian to develop a piloted airplane, which he called an \"Aerodrome\" (coined from Greek words roughly translated as \"air runner\").",
+    "source_date": "1906-02-27",
+    "source_name": "Wikipedia",
+    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH80MMyKP0aFttXzvkUsSIPIXaudy7NvvpgeKCF0y6T7vuxBjw5CcKIwVnDKyiyihT1oxEteNtd-L6ZgnZ2cIHB9crbwUhxY4wZ1ZtEgZxaft6d2gD06QvNy59v_8boM9mhcQ==",
+    "text": "The Smithsonian Institution provided an additional 20,000 USD to Samuel Langley in 1898 to fund his Aerodrome aircraft project.",
+    "unit": "USD"
+   },
+   {
+    "label": "reported",
+    "number": 69.0,
+    "quote": "Sixty-nine days after the article's publication, American brothers Orville and Wilbur Wright successfully achieved the first heavier-than-air flight on December 17, 1903, at Kitty Hawk, North Carolina.",
+    "source_date": "1903-12-17",
+    "source_name": "Wikipedia",
+    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGo4Pa8b_PkcPbftJiYq73449NYIyP0NGzJAwuORk8ToRjzT6AmtQDd-HFqlEcIcpmotBQMIwJU8p7ljaXXn3CYqtE7QiJJ5vGTkMPX2c6W_1hyeoCY1GzmcQxSzhcwJ1qOFw9VsWpNh8Wl1c7Pr6ct5lmNhg==",
+    "text": "Just 69 days after major press ridicule over Langley's crash, the Wright brothers achieved the first successful piloted heavier-than-air flight on December 17, 1903.",
+    "unit": "days"
+   },
+   {
+    "label": "reported",
+    "number": 120.0,
+    "quote": "The machine traveled 120 ft (36.6 m) in 12 seconds at 10:35 a.m. on 17 December 1903 at Kitty Hawk, North Carolina.",
+    "source_date": "1903-12-17",
+    "source_name": "Wikipedia",
+    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1Z3cNacJYgFdRle8OfZDUIueHGJzVHpJU0HMT8XFfKgSS-UxceRqOnj14SYi29Dxl5Q4cYqIfYjoqaUzYBAmDKe8qOs9h9XKrYIzqa-Zhcp457eZUNMU1uS98FKj_z4znaVIBhj7enw==",
+    "text": "During their maiden flight on December 17, 1903, the Wright brothers flew a distance of 120 feet in 12 seconds.",
+    "unit": "feet"
+   },
+   {
+    "label": "reported",
+    "number": 852.0,
+    "quote": "The airplane flew 852 ft (260 m) on its fourth and final flight, but was damaged on landing, and wrecked minutes later when powerful gusts blew it over.",
+    "source_date": "1903-12-17",
+    "source_name": "Wikipedia",
+    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuMK1hpoB9jGIshPN9KN2xCL0G-0Ccz4auSjSGinMeDR5UrmPTSj4UJ_7MeF9RUBDmQkuAslpsNxtBz-CUR6jHhEJtYPoSE5RugofQ6hWtxQmYOQyS1UaCoQICj1I10fs=",
+    "text": "On the fourth flight of December 17, 1903, the Wright Flyer covered 852 feet before being damaged.",
+    "unit": "feet"
+   },
+   {
+    "label": "reported",
+    "number": 100000.0,
+    "quote": "In 1909, they sold the patent to the newly-formed Wright Company in return for $100,000 in cash, 40% of the company's stock, and a 10% royalty on all aircraft sold.",
+    "source_date": "1909-11-22",
+    "source_name": "Wikipedia",
+    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBgVrzmmlYhtf0Krn6XoMYCO8mFocDw5XTH3W5Wp9d5LGk_YE0sjoVtvJY-QYEsDTcqEeVLNGVc1mwKR8uIEO8T-U3qfPcXAmFh2JN-qvUHRTmkmr6Y4LOEVLmhoUlL2Q2eAhUbKfXC2DTyt8R6A==",
+    "text": "In 1909, the Wright brothers commercialized their invention by selling their patent for 100,000 USD in cash to the newly formed Wright Company.",
+    "unit": "USD"
+   },
+   {
+    "label": "reported",
+    "number": 250000.0,
+    "quote": "Estimates of the number of participants varied from 200,000 to 300,000, but the most widely cited estimate is 250,000 people.",
+    "source_date": "1963-08-28",
+    "source_name": "Wikipedia",
+    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQED7osY5KbxGgC4dPfDjPBz0jl7dKydC2XWJNGMjCxyqetGtziM5q6n5pfPYslHoRFse-Nu6vJTmByew7iCiKtB0xWiYwyNLDj_SyIbOSnQKLg1GpC-7UFSAWcoTpl74aFPT3S2C7X7",
+    "text": "An estimated 250,000 people gathered at the Lincoln Memorial for the March on Washington on August 28, 1963.",
+    "unit": "people"
+   },
+   {
+    "label": "reported",
+    "number": 13.5,
+    "quote": "In terms of the S curve, innovators occupy 2.5%, early adopters 13.5%, early majority 34%, late majority 34%, and laggards 16%.",
+    "source_date": "2026-01-01",
+    "source_name": "Wikipedia",
+    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjsSxS1DbF5elDXIJiPy63eXZCVFQIOzwD-PbS-hV6jKf-0p98JdB_ypjjEyh9lqerjd5aJ82CA9Vux5E3C4IOvBZBtmmKNG9G8jy8ZL29g9qPir1DXQGfVC7LIOkGu7jQXZA-Ej22ml4=",
+    "text": "Everett Rogers' model of innovation diffusion defines early adopters as representing 13.5 percent of the adopter distribution.",
+    "unit": "pct"
+   },
+   {
+    "label": "reported",
+    "number": 16.0,
+    "quote": "In terms of the S curve, innovators occupy 2.5%, early adopters 13.5%, early majority 34%, late majority 34%, and laggards 16%.",
+    "source_date": "2026-01-01",
+    "source_name": "Wikipedia",
+    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjsSxS1DbF5elDXIJiPy63eXZCVFQIOzwD-PbS-hV6jKf-0p98JdB_ypjjEyh9lqerjd5aJ82CA9Vux5E3C4IOvBZBtmmKNG9G8jy8ZL29g9qPir1DXQGfVC7LIOkGu7jQXZA-Ej22ml4=",
+    "text": "Under the classic technology adoption life cycle, the laggards group constitutes 16 percent of total market participants.",
+    "unit": "pct"
+   },
+   {
+    "label": "official",
+    "number": 27000.0,
+    "quote": "Monthly flow through systematic investment plans (SIPs) has been recording fresh lifetime highs, crossing the ₹27,000 crore mark in June 2025, despite heightened volatility in Indian equity markets in the recent period due to geopolitical developments and trade related uncertainties.",
+    "source_date": "2025-08-28",
+    "source_name": "RBI",
+    "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFn_Vod214CEL77_DbL9h0A_P2lyrmiIxgjhYHqEoZj0lwU4gUJZyrBnRY5pH_pgb7SbKMcSwGi-54lKRlAcO9kmJW4JU4YUd9t4RW-NlvaGHIKuTw2XUtMmo1fASD-BevfGyZUIQ59ItISXqAt5FzO5X8=",
+    "text": "Indian household savings channeled through systematic investment plans crossed 27,000 crore INR in June 2025.",
+    "unit": "crore INR"
+   },
+   {
+    "label": "reported",
+    "number": 14.91,
+    "quote": "As at March 2012, there were 14.91 million customers actively using the M-PESA service.",
+    "source_date": "2012-03-31",
+    "source_name": "Safaricom annual report 2012",
+    "source_url": "https://www.safaricom.co.ke/safaricom_annual_report/pdfs/Sustained Revenue Generation.pdf",
+    "text": "As of March 2012, about 14.91 million customers were actively using M-Pesa in Kenya (Safaricom).",
+    "unit": "million customers"
+   },
+   {
+    "label": "reported",
+    "number": 100000.0,
+    "quote": "The Wrights received $100,000 in cash, 40 percent of the company's stock and a 10 percent royalty on every airplane sold.",
+    "source_date": "1909-11-22",
+    "source_name": "Library of Congress",
+    "source_url": "https://www.loc.gov/collections/wilbur-and-orville-wright-papers/articles-and-essays/the-wright-brothers-and-the-invention-of-the-aerial-age/",
+    "text": "In 1909 the Wright brothers transferred their US patent rights to the new Wright Company for 100,000 USD cash, 40 percent of its stock and a 10 percent royalty per aircraft.",
+    "unit": "USD"
+   }
   ],
-  "follows": "The founder's choice (11 Dec 2026: 'yes 15, 19, 22, and replace 17 with Supermarket mein doodh...'). Replaces: GTA V ne sirf 3 din mein 1 arab dollar kaise kamaye?.",
-  "hooks": [],
-  "id": "founder-2026-12-15-sglearning-short-why",
-  "locked": true,
-  "summary": "Wrinkled fingers in water: not the skin soaking up water but the nervous system narrowing blood vessels (fingers with cut nerves do not wrinkle); the grip test that found wrinkled fingers handle wet objects faster (Newcastle University, 2013) and later studies that did not repeat it. First sentence: the belief that skin soaks water is wrong. Our own research; say where the answer is not settled.",
+  "long_scenes": [
+   {
+    "label": "reported",
+    "vo": "Jiske paas sabse zyada paisa ho, sabse bada naam ho, kya wahi pehla hawai jahaaz banayega? 1903 ki yeh sachchi kahaani kehti hai, bilkul nahi."
+   },
+   {
+    "label": "reported",
+    "vo": "Ek taraf the Samuel Pierpont Langley. America ke bade scientist, aur Smithsonian jaisi mashhoor sanstha ke mukhiya. Unka sapna tha, insaan ko lekar udne wali machine."
+   },
+   {
+    "label": "reported",
+    "vo": "Saal tha 1898. America ke War Department, yaani sena ke vibhaag, ne unhe 50,000 dollar ka grant diya. Upar se Smithsonian ne bhi apna paisa lagaya."
+   },
+   {
+    "label": "reported",
+    "vo": "Doosri taraf the Wright bhai, Wilbur aur Orville. Na koi sarkari paisa, na koi mashhoor sanstha saath. Simon Sinek ke hisaab se, unhe bas yakeen tha ki yeh machine duniya badal degi."
+   },
+   {
+    "label": "reported",
+    "vo": "Toh race kaisi chali? Langley ki badi machine ka naam tha Aerodrome, matlab hawa mein daudne wala. Use Potomac nadi ke upar udna tha, aur andar ek insaan baitha tha."
+   },
+   {
+    "label": "reported",
+    "vo": "December 1903. Aerodrome ko hawa mein chhoda gaya, aur woh seedha Potomac nadi mein ja gira. Yeh poori machine ki doosri koshish thi, aur yeh bhi naakaam rahi."
+   },
+   {
+    "label": "reported",
+    "vo": "Ab suniye sabse ajeeb baat. Sirf 9 din baad, North Carolina mein Kitty Hawk ke paas retile teelon par, Wright bhaiyon ki machine hawa mein thi."
+   },
+   {
+    "label": "reported",
+    "vo": "Pehli udaan sirf 12 second ki thi. Utni der aap saans rok sakte ho. Usi din aakhri udaan 852 feet gayi, aur machine utarte waqt toot gayi."
+   },
+   {
+    "label": "reported",
+    "vo": "Simon Sinek yahan ruk kar poochte hain: paisa aur naam Langley ke paas tha, toh haare kyun? Unka jawab: wahan log tankhwah ke liye the, Wright bhaiyon ke saath yakeen ke liye."
+   },
+   {
+    "label": "reported",
+    "vo": "Sinek ke mutabik, Wright bhaiyon ki machine bhi baar baar giri thi. Har baar team ko dobara khada kiya ek wajah ne. Paisa machine de sakta hai, wajah nahi deta."
+   }
+  ],
+  "look": "claymation",
   "target_minutes": null,
-  "title": "Paani mein ungliyan sikud kyun jaati hain?",
-  "viral": true,
-  "voice": "voice_g8azc8xcwhlu",
-  "weekly": true
+  "title": "Start With Why: log 'kya' nahi, 'kyun' kyun khareedte hain?",
+  "voice": "voice_g8azc8xcwhlu"
  },
- "updated": "2026-12-15T10:04:45+00:00",
- "writer": "claude-session"
+ "updated": "2026-12-15T10:17:55+00:00",
+ "writer": "gemini"
 }
