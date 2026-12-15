@@ -187,7 +187,8 @@ def test_the_myth_long_takes_the_proven_shorts_bank_topic_first_then_the_rotatio
     assert t["id"] == "ram-setu#long" and t["title_hi"] == "Ram Setu" and t["proven_short"] == "2026-10-21-arthvan-short"
     assert topics.next_myth_long(content, {"ram-setu#long"}, proven)["id"] == "mahabharata-date#long"
     assert topics.next_myth_long(content, {"ram-setu", "mahabharata-date", "ram-setu#long", "mahabharata-date#long"}, proven)["id"] == "other"
-    assert topics.next_myth_long(content, set(), [])["id"] in ("ram-setu", "other")
+    assert topics.next_myth_long(content, set(), [])["id"] in ("ram-setu", "mahabharata-date", "other")   # the rotation's order moves with
+    # the week's festivals (topicscore), so the test does not pin one: it failed every build on 15 Dec 2026 when the week changed it
 
 
 def test_every_other_learning_short_comes_from_the_money_history_bank():

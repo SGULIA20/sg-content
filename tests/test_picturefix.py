@@ -106,7 +106,9 @@ def test_the_budget_stops_the_second_pictures_not_the_video(tmp_path):
     assert done["seconds"] == []
 
 
-def test_a_short_is_checked_and_lifted_but_gets_no_second_pictures(tmp_path):
+def test_a_short_is_checked_and_lifted_but_gets_no_second_pictures(tmp_path, monkeypatch):
+    from engine import storyframe
+    monkeypatch.setattr(storyframe, "SCENE_CLIPS", tmp_path / "no-clips")   # never the real inbox: his clips for that day are there
     p, out, visuals = _long(tmp_path)
     p.kind, p.id = "short", "2026-12-15-arthvan-short"
     kinds = []
@@ -115,7 +117,9 @@ def test_a_short_is_checked_and_lifted_but_gets_no_second_pictures(tmp_path):
     assert done["seconds"] == [] and len(kinds) == 1 and done["lifted"] == 4
 
 
-def test_a_myth_shorts_real_place_photo_is_never_painted_over(tmp_path):
+def test_a_myth_shorts_real_place_photo_is_never_painted_over(tmp_path, monkeypatch):
+    from engine import storyframe
+    monkeypatch.setattr(storyframe, "SCENE_CLIPS", tmp_path / "no-clips")   # never the real inbox: his clips for that day are there
     p, out, visuals = _long(tmp_path)
     p.kind, p.id = "short", "2026-12-15-arthvan-short"
     p.script["scenes"][0]["credit"] = "X, CC BY 4.0, Wikimedia Commons"
