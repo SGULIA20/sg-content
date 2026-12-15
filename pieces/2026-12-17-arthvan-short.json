@@ -188,7 +188,8 @@
  "publish_day": "2026-12-17",
  "reasons": [
   "waiting for the founder's moving clips until 16 Dec 18:30 UTC; then the scenes without a clip are painted once",
-  "image budget of ₹200 reached for 2026-12-15"
+  "image budget of ₹200 reached for 2026-12-15",
+  "crashed: GeminiError: gemini-3.1-flash-lite-image failed (402): Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Learn more at https:/"
  ],
  "script": {
   "captions": {
@@ -395,7 +396,7 @@
   },
   "title": "Shaadi ke *7 phere* ya 7 kadam? 🤯"
  },
- "status": "failed-art",
+ "status": "failed-crash",
  "timings": [],
  "topic": {
   "allowed_sources": [
@@ -420,6 +421,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-15T16:08:28+00:00",
+ "updated": "2026-12-15T17:49:00+00:00",
  "writer": "claude"
 }
