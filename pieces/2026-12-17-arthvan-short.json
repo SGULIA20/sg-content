@@ -174,12 +174,21 @@
    "usd": 0.170698,
    "voice": 12
   },
-  "drafts": 1
+  "drafts": 1,
+  "pictures": {
+   "asks": [],
+   "lifted": 0,
+   "photos": 0,
+   "repainted": [],
+   "seconds": []
+  },
+  "seconds": []
  },
  "kind": "short",
  "publish_day": "2026-12-17",
  "reasons": [
-  "waiting for the founder's moving clips until 16 Dec 18:30 UTC; then the scenes without a clip are painted once"
+  "waiting for the founder's moving clips until 16 Dec 18:30 UTC; then the scenes without a clip are painted once",
+  "image budget of ₹200 reached for 2026-12-15"
  ],
  "script": {
   "captions": {
@@ -386,7 +395,7 @@
   },
   "title": "Shaadi ke *7 phere* ya 7 kadam? 🤯"
  },
- "status": "voiced",
+ "status": "failed-art",
  "timings": [],
  "topic": {
   "allowed_sources": [
@@ -411,6 +420,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-15T13:57:52+00:00",
+ "updated": "2026-12-15T16:08:28+00:00",
  "writer": "claude"
 }
