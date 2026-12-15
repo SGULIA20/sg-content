@@ -139,7 +139,8 @@
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3SSCMmT1Xqm5HhP3pfs, path: /v1/messages, type: invali",
   "try 2: disclaimer: this is not a money video, so take the investment disclaimer out of the spoken lines; disclaimer: this is not a money video, so take the investment disclaimer out of the Instagram caption",
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3SXxiQ4gigBVp1Dve7g, path: /v1/messages, type: invali",
-  "try 3: facts: only 1 different numbers or years spoken, need at least 2; put the strongest figures and dates of the fact sheet in the hook and the middle lines, in digits; length: 95 words, allowed 200-330; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken"
+  "try 3: facts: only 1 different numbers or years spoken, need at least 2; put the strongest figures and dates of the fact sheet in the hook and the middle lines, in digits; length: 95 words, allowed 200-330; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken",
+  "no usable topic (for a mythology Short: its long is not made yet)"
  ],
  "script": {
   "captions": {
@@ -279,7 +280,7 @@
   },
   "title": "Chai coffee se *neend* kyun bhaagti hai? ☕"
  },
- "status": "rejected",
+ "status": "failed-topic",
  "timings": [],
  "topic": {
   "allowed_sources": [
@@ -305,6 +306,6 @@
   "viral": true,
   "weekly": true
  },
- "updated": "2026-12-15T11:35:21+00:00",
+ "updated": "2026-12-15T13:49:48+00:00",
  "writer": "gemini"
 }
