@@ -1,0 +1,33 @@
+{
+ "score": 6,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 18,
+   "kind": "picture-words",
+   "what": "Angkor Wat temple is shown while discussing Sanchi archaeological evidence.",
+   "fix": "Replace with authentic imagery of Sanchi Stupa torana gates."
+  },
+  {
+   "at": 45,
+   "kind": "picture-words",
+   "what": "European medieval knight appears abruptly during Harappan script narration.",
+   "fix": "Use Indus Valley excavation or script seal visuals."
+  },
+  {
+   "at": 41,
+   "kind": "picture-words",
+   "what": "Desert handshake footage is irrelevant to Harappan greeting practices.",
+   "fix": "Show ancient Indian bowing figurines or archaeological sketches."
+  },
+  {
+   "at": 46,
+   "kind": "picture-words",
+   "what": "Footage of washing hands under a tap does not match acupressure concept.",
+   "fix": "Show pressing finger tips together in Anjali mudra."
+  }
+ ],
+ "strongest": "Clean pacing and clear narration throughout the cultural explanation.",
+ "weakest": "Mismatched stock footage cuts during the historical and scientific sections.",
+ "lines_heard": 11
+}

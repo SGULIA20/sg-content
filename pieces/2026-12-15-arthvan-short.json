@@ -114,17 +114,87 @@
  ],
  "id": "2026-12-15-arthvan-short",
  "ids": {
+  "audit": {
+   "faults": 4,
+   "score": 6,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-12-14",
    "drafts": 3,
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
+   "inr": 3.0,
    "usd": 0.0,
    "voice": 11
   },
-  "drafts": 3
+  "drafts": 3,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.06,
+    "luma": 87.0
+   },
+   "cuts_per_10s": 2.7,
+   "dark_share": 0.06,
+   "lifted": 1.252,
+   "luma": 103.8,
+   "seconds": 63,
+   "slow": [
+    [
+     2,
+     0.59
+    ],
+    [
+     3,
+     0.68
+    ],
+    [
+     5,
+     0.53
+    ],
+    [
+     6,
+     0.68
+    ],
+    [
+     7,
+     0.67
+    ],
+    [
+     9,
+     0.65
+    ]
+   ]
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Firesong"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 0,
+   "photos": 0,
+   "repainted": [],
+   "seconds": []
+  },
+  "scene_clips": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "seconds": [],
+  "sound": "track"
  },
  "kind": "short",
  "publish_day": "2026-12-15",
@@ -134,7 +204,8 @@
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci1nQ8MgRVSVDAA3oQ4Kf, path: /v1/messages, type: invali",
   "try 2: send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken",
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci1nTWv5M238tXRf2eY1q, path: /v1/messages, type: invali",
-  "waiting for the founder's moving clips until 14 Dec 18:30 UTC; then the scenes without a clip are painted once"
+  "waiting for the founder's moving clips until 14 Dec 18:30 UTC; then the scenes without a clip are painted once",
+  "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: picture-words: Angkor Wat temple is shown while discussing Sanchi archaeological evidence. -> Replace with authentic imagery of Sanchi Stupa torana gates.; picture-words: European medieval knight appears abruptly during Harappan script narration. -> Use Indus Valley excavation or script seal visuals.; picture-words: Desert handshake footage is irrelevant to Harappan greeting practices. -> Show ancient Indian bowing figurines or archaeological sketches.; picture-words: Footage of washing hands under a tap does not match acupressure concept. -> Show pressing finger tips together in Anjali mudra."
  ],
  "script": {
   "captions": {
@@ -324,8 +395,20 @@
   },
   "title": "Haath jodkar *Namaste* kyun karte hain? 🤯"
  },
- "status": "voiced",
- "timings": [],
+ "status": "held",
+ "timings": [
+  0.0,
+  2.874,
+  9.647,
+  15.523,
+  20.842,
+  28.432,
+  34.287,
+  40.219,
+  45.748,
+  51.88,
+  55.932
+ ],
  "topic": {
   "allowed_sources": [
    "en.wikipedia.org",
@@ -349,6 +432,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-14T14:37:32+00:00",
+ "updated": "2026-12-15T07:26:04+00:00",
  "writer": "gemini"
 }
