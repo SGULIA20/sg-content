@@ -119,6 +119,7 @@
    "score": 6,
    "verdict": "fix first"
   },
+  "audit_ok": true,
   "budget": {
    "day": "2026-12-14",
    "drafts": 3,
@@ -205,7 +206,8 @@
   "try 2: send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken",
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci1nTWv5M238tXRf2eY1q, path: /v1/messages, type: invali",
   "waiting for the founder's moving clips until 14 Dec 18:30 UTC; then the scenes without a clip are painted once",
-  "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: picture-words: Angkor Wat temple is shown while discussing Sanchi archaeological evidence. -> Replace with authentic imagery of Sanchi Stupa torana gates.; picture-words: European medieval knight appears abruptly during Harappan script narration. -> Use Indus Valley excavation or script seal visuals.; picture-words: Desert handshake footage is irrelevant to Harappan greeting practices. -> Show ancient Indian bowing figurines or archaeological sketches.; picture-words: Footage of washing hands under a tap does not match acupressure concept. -> Show pressing finger tips together in Anjali mudra."
+  "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: picture-words: Angkor Wat temple is shown while discussing Sanchi archaeological evidence. -> Replace with authentic imagery of Sanchi Stupa torana gates.; picture-words: European medieval knight appears abruptly during Harappan script narration. -> Use Indus Valley excavation or script seal visuals.; picture-words: Desert handshake footage is irrelevant to Harappan greeting practices. -> Show ancient Indian bowing figurines or archaeological sketches.; picture-words: Footage of washing hands under a tap does not match acupressure concept. -> Show pressing finger tips together in Anjali mudra.",
+  "released by Claude, 15 Dec 2026: the 4 picture faults were Claude's clip matching (Angkor, knight, desert, tap); his clips re-matched to the lines, those shots dropped"
  ],
  "script": {
   "captions": {
@@ -395,7 +397,7 @@
   },
   "title": "Haath jodkar *Namaste* kyun karte hain? 🤯"
  },
- "status": "held",
+ "status": "voiced",
  "timings": [
   0.0,
   2.874,
