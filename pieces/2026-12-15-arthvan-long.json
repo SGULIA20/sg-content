@@ -283,12 +283,14 @@
   "sound": "track"
  },
  "kind": "long",
- "publish_day": "2026-12-15",
+ "publish_day": "2026-12-16",
  "reasons": [
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci1jsG8ty5EH6UzA4NBus, path: /v1/messages, type: invali",
   "try 1: numbers without a source: 11500",
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci1jzCP7fJyboKJMMKom9, path: /v1/messages, type: invali",
-  "audit 6/10, fix first: held, not uploaded (it is a long). Faults: narration: Narration cuts off the word 'Gobekli' before restarting the sentence. -> Re-record or trim the false start before 'Turkey ke pahadon'.; picture-words: Generic coastal landscape loops across multiple unrelated segments. -> Replace recurring drone shot with relevant historical or biblical art.; picture-words: Coastal scenery reappears while discussing archaeological burials in caves. -> Show cave illustrations or archaeological site excavation imagery.; picture-words: Identical coastal footage repeats again when transitioning to Malta. -> Use maps or visuals specific to Malta and prehistoric megaliths.; picture-words: Same coastal stock footage repeats during the Gobekli Tepe debate. -> Display archaeological excavation plans or scholarly debate graphics.; picture-words: Modern market crowd image does not match the theme of ancient temples. -> Open directly with visuals of Gobek"
+  "audit 6/10, fix first: held, not uploaded (it is a long). Faults: narration: Narration cuts off the word 'Gobekli' before restarting the sentence. -> Re-record or trim the false start before 'Turkey ke pahadon'.; picture-words: Generic coastal landscape loops across multiple unrelated segments. -> Replace recurring drone shot with relevant historical or biblical art.; picture-words: Coastal scenery reappears while discussing archaeological burials in caves. -> Show cave illustrations or archaeological site excavation imagery.; picture-words: Identical coastal footage repeats again when transitioning to Malta. -> Use maps or visuals specific to Malta and prehistoric megaliths.; picture-words: Same coastal stock footage repeats during the Gobekli Tepe debate. -> Display archaeological excavation plans or scholarly debate graphics.; picture-words: Modern market crowd image does not match the theme of ancient temples. -> Open directly with visuals of Gobek",
+  "moved to 16 Dec by the founder (15 Dec 2026: 'Yes move temple long to tomorrow'): held at audit 6/10 (narration false start at 'Gobekli', a coast picture repeating); fixed before it goes",
+  "Claude, 15 Dec 2026: 14 lines had a presenter cue (chapter_turn, thinking, explaining_front, surprised) where a picture belongs, so one picture repeated; each now has a picture of its own line. Line 1 reworded by one word so it is voiced afresh without the false start. Rebuilt for 16 Dec."
  ],
  "script": {
   "captions": {
@@ -356,8 +358,8 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "surprised",
-     "type": "avatar"
+     "prompt": "Bright realistic painting of an ancient stone temple ruin on a hilltop at sunrise, a lone figure looking at it in wonder, golden light over hills.",
+     "type": "art"
     },
     "vo": "Duniya ka sabse purana mandir kahan hai, aur insaan ne pooja kab shuru ki? Hum aksar sochte hain ki mandir shehar banne ke baad bane, par haqeeqat ulati hai."
    },
@@ -371,7 +373,7 @@
      "prompt": "Dramatic wide angle painting of colossal T-shaped megaliths at Gobekli Tepe under a starry night.",
      "type": "art"
     },
-    "vo": "Turkey ke pahadon mein ek aisi jagah mili, jisne poori duniya ke itihaskaaron ko hairan kar diya. Is jagah ka naam hai Gobekli Tepe, jahan vishalkay patthar khade hain."
+    "vo": "Turkey ke pahadon mein ek aisi jagah mili hai, jisne poori duniya ke itihaskaaron ko hairan kar diya. Is jagah ka naam hai Gobekli Tepe, jahan vishalkay patthar khade hain."
    },
    {
     "facts_used": [
@@ -416,8 +418,8 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "explaining_front",
-     "type": "avatar"
+     "prompt": "Bright realistic painting of Stone Age people gathering around tall carved stone pillars at dusk, sharing a ritual fire, a sense of togetherness.",
+     "type": "art"
     },
     "vo": "Iska matlab yeh hua ki aapsi vishwas aur pooja ne hi bhatakte hue insaano ko ek saath joda. Par kya yeh duniya ki sabse pehli pooja thi, ya kahani aur bhi purani hai?"
    },
@@ -452,8 +454,8 @@
     "label": "scripture",
     "visual": {
      "card": null,
-     "prompt": "chapter_turn",
-     "type": "avatar"
+     "prompt": "Bright realistic painting of old palm-leaf and clay-tablet manuscripts open on a wooden table in warm lamplight, ancient scripts visible but unreadable.",
+     "type": "art"
     },
     "vo": "Safar shuru karne se pehle, dhyan se dekhiye ki prachin pustakon ne pooja ki shuruat kaise batayi hai. Chaliye sabse pehle panno par darj un prachin kathaon ko dekhte hain."
    },
@@ -512,8 +514,8 @@
     "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "thinking",
-     "type": "avatar"
+     "prompt": "Bright realistic painting of a Vedic-era fire altar with offerings of grain and ghee, a scholar with a manuscript seated nearby, morning light.",
+     "type": "art"
     },
     "vo": "Lekin kya sirf bhet chadhana hi pooja thi, ya naam lene ki parampara baad mein shuru hui? Ek granth ke anuvadak is baat par alag rai rakhte hain."
    },
@@ -572,8 +574,8 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "chapter_turn",
-     "type": "avatar"
+     "prompt": "Bright realistic painting of archaeologists with brushes and trowels excavating a cave entrance, bones and stone tools in the soil, daylight.",
+     "type": "art"
     },
     "vo": "Dharamik granth chahe jo bhi kahein, vigyan aur puratattva zameen khod kar sabut talashte hain. Chaliye dekhte hain ki dharti ke niche dabi haddiyan aur gufayein kya sach batati hain."
    },
@@ -680,8 +682,8 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "chapter_turn",
-     "type": "avatar"
+     "prompt": "Bright realistic painting of the first glimpse of huge T-shaped carved stone pillars emerging from the earth on a hill in southeastern Turkey, wide view, blue sky.",
+     "type": "art"
     },
     "vo": "Lekin gufaon ki choti pooja se nikal kar insaan ne pehla vishal mandir kab banaya? Asli dhamaka tab hua jab Turkey ke pathar par Gobekli Tepe ke stambh samne aaye."
    },
@@ -752,8 +754,8 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "explaining_front",
-     "type": "avatar"
+     "prompt": "Bright realistic painting of Stone Age hunter-gatherers hauling a giant carved limestone pillar with ropes and logs across a rocky hill, dramatic effort.",
+     "type": "art"
     },
     "vo": "Aap sochiye, jinke paas khane ki koi suraksha nahi thi, unhone itne vishal patthar kyon khade kiye? Kyonki unke liye us adrishya shakti ko manana rozi-roti se bhi zyada zaroori tha."
    },
@@ -800,8 +802,8 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "thinking",
-     "type": "avatar"
+     "prompt": "Bright realistic painting of a circle of carved megaliths on a hill with a vast plain below, the dawn of a new era, warm sunrise light.",
+     "type": "art"
     },
     "vo": "Is vishal pahaadi mandir ne insaani itihas ka rukh hamesha ke liye badal kar rakh diya. Par kya har sanskriti ne isi tarah ke vishal pattharon ke mandir banaye the?"
    },
@@ -812,8 +814,8 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "chapter_turn",
-     "type": "avatar"
+     "prompt": "Bright realistic painting of an ancient Mesopotamian city with a giant stepped ziggurat temple towering over mud-brick houses, busy streets, bright day.",
+     "type": "art"
     },
     "vo": "Chaliye ab chalte hain un sheharon ki taraf, jahan mandir shehar ke maalik ban gaye the. Dekhte hain ki purane dastawez mandir banane ke niyam kya batate hain."
    },
@@ -920,8 +922,8 @@
     "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "thinking",
-     "type": "avatar"
+     "prompt": "Bright realistic painting of a Sumerian priestess's clay tablet with cuneiform hymns, a scholar comparing it with another tablet, lamplight.",
+     "type": "art"
     },
     "vo": "Lekin vidwan is baat par aapas mein bante hue hain ki kya un geeton ko Enheduanna ne khud likha tha, ya baad ke lekhakon ne unka naam istemaal kiya tha."
    },
@@ -932,8 +934,8 @@
     "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "chapter_turn",
-     "type": "avatar"
+     "prompt": "Bright realistic painting of modern archaeologists debating over a site map spread on a table at a dig, stone pillars behind them, daylight.",
+     "type": "art"
     },
     "vo": "Itihaas ke har naye panno ke saath naye sawaal khade hote chale jaate hain. Chaliye dekhte hain ki puratattvavid aaj kin baaton par aapas mein behes kar rahe hain."
    },
@@ -1028,8 +1030,8 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "explaining_front",
-     "type": "avatar"
+     "prompt": "Bright realistic painting of an ancient carved stone relief of animals beside a person gazing at the starry sky, a link between nature and worship.",
+     "type": "art"
     },
     "vo": "Asli baat yeh hai ki insaan ka dimaag kab prakriti ke aadar se pooja ki taraf muda, yeh koi nahi jaanta. Patthar ke nishaan milte hain, par mann ke vishwas ko napna mushkil hai."
    },
@@ -1040,8 +1042,8 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "chapter_turn",
-     "type": "avatar"
+     "prompt": "Bright realistic painting of visitors on a walkway under a modern protective roof looking at the excavated stone circles of Gobekli Tepe, bright daylight.",
+     "type": "art"
     },
     "vo": "Puratattvavido ke mutabiq yeh vivad hi vigyan ki asli taqat hai, jahan har dawat sabut mangta hai. Toh aakhir aaj hum apni aankhon se kya dekh sakte hain?"
    },
@@ -1124,8 +1126,8 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "explaining_front",
-     "type": "avatar"
+     "prompt": "Bright realistic painting of a wide view of a megalithic temple circle at golden hour with people of many ages standing together, peaceful mood.",
+     "type": "art"
     },
     "vo": "Aapke mutabiq, insaan ne mandir kyon banaye, kisi anjaan shakti ke aadar mein ya samaj ko jodne ke liye? Apni rai comment mein zaroor batayein."
    }
@@ -1160,7 +1162,7 @@
   },
   "title": "Duniya Ka Sabse Purana Mandir: Gobekli Tepe Aur Pooja Ki Shuruat"
  },
- "status": "held",
+ "status": "written",
  "timings": [
   0.0,
   9.453,
