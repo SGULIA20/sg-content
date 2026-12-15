@@ -124,12 +124,98 @@
  ],
  "id": "2026-12-16-sglearning-short",
  "ids": {
+  "audit": {
+   "faults": 2,
+   "score": 8,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-12-15",
    "drafts": 3,
    "research": 1
   },
-  "drafts": 3
+  "cost": {
+   "inr": 3.0,
+   "usd": 0.062024,
+   "voice": 12
+  },
+  "drafts": 3,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.13,
+    "luma": 85.2
+   },
+   "cuts_per_10s": 2.9,
+   "dark_share": 0.08,
+   "lifted": 1.276,
+   "luma": 103.5,
+   "seconds": 77,
+   "slow": [
+    [
+     1,
+     0.59
+    ],
+    [
+     3,
+     0.57
+    ],
+    [
+     5,
+     0.59
+    ],
+    [
+     7,
+     0.65
+    ],
+    [
+     8,
+     0.61
+    ],
+    [
+     11,
+     0.58
+    ]
+   ]
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Numinous Shine"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 0,
+   "photos": 0,
+   "repainted": [],
+   "seconds": []
+  },
+  "redraw_asks": [],
+  "scene_clips": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "seconds": [],
+  "session_script": "b6b09933ee21",
+  "sound": "track",
+  "watch": {
+   "best_change": "Put the hook's number on screen in frame 1 (e.g., '5 ghante baad bhi aadha caffeine baaki!') so the surprise lands visually in the first second, not just in the voiceover.",
+   "issues": 2,
+   "opening": 7,
+   "verdict": "fix"
+  },
+  "watch_redo": [],
+  "yt_id": "lKwzIp2Jx_U"
  },
  "kind": "short",
  "publish_day": "2026-12-16",
@@ -140,12 +226,13 @@
   "try 2: disclaimer: this is not a money video, so take the investment disclaimer out of the spoken lines; disclaimer: this is not a money video, so take the investment disclaimer out of the Instagram caption",
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3SXxiQ4gigBVp1Dve7g, path: /v1/messages, type: invali",
   "try 3: facts: only 1 different numbers or years spoken, need at least 2; put the strongest figures and dates of the fact sheet in the hook and the middle lines, in digits; length: 95 words, allowed 200-330; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken",
-  "no usable topic (for a mythology Short: its long is not made yet)"
+  "no usable topic (for a mythology Short: its long is not made yet)",
+  "script written by Claude in a session (founder's plan)"
  ],
  "script": {
   "captions": {
    "instagram": {
-    "caption": "Coffee peete hi dimaag ki thakan achanak gayab kaise ho jaati hai?\n\nCaffeine aapke dimaag mein nayi energy nahi banati, balki adenosine chemical ke signals ko 5 ghante tak rokti hai. Asar khatam hote hi saari thakan ek saath wapas aati hai.\n\nAap din mein kitne cup chai ya coffee peete hain?\n\nShare karo us dost ko jo neend bhagane ke liye coffee peeta hai.",
+    "caption": "Chai-coffee neend ko bhagaati nahi, sirf thakaan ka signal chhupa deti hai. ☕\nCaffeine dimaag ke adenosine wale taale band karta hai, aur uska aadha asar lagbhag 5 ghante rehta hai.\nAap din ki aakhri chai kitne baje peete hain?\nUs dost ko bhejo jo raat ko coffee peekar kehta hai neend aa jayegi.",
     "hashtags": [
      "#SeedhiBaat",
      "#LearningWithSG",
@@ -155,133 +242,204 @@
     ]
    },
    "threads": {
-    "text": "Coffee peete hi thakan gayab kyun lagti hai? Asal mein caffeine koi nayi energy nahi deti, bas thakan ke signal ko lagbhag 5 ghante ke liye block kar deti hai. Kya aapko bhi coffee ke baad crash mehsus hota hai? #SeedhiBaat #LearningWithSG"
+    "text": "Chai-coffee neend nahi bhagaati, thakaan ka signal chhupati hai. Caffeine ka aadha asar lagbhag 5 ghante rehta hai. Aap aakhri chai kitne baje peete hain? #PaiseKiKhabar #MoneyTipsHindi"
    },
    "youtube": {
     "chapters": [],
-    "description": "Coffee peete hi dimaag ki thakan achanak gayab kaise ho jaati hai? Caffeine aapko koi nayi energy nahi deti, balki dimaag ke thakan wale signals ko temporary block kar deti hai. Share karo us dost ko jo raat ko chai ya coffee peeta hai.",
+    "description": "Chai-coffee neend ko bhagaati nahi: caffeine dimaag mein adenosine ke taale band kar deta hai. 30 se 45 minute mein asar, lagbhag 5 ghante mein aadha, aur shaam ki coffee se melatonin 40 minute peeche.",
     "tags": [
-     "coffee",
+     "science",
      "caffeine",
      "sleep",
-     "science",
      "chai",
-     "adenosine",
-     "health facts",
-     "daily habits"
+     "coffee",
+     "human body",
+     "hindi science"
     ],
-    "title": "Coffee se neend kyun udti hai? 5 ghante ka sach"
+    "title": "Chai-coffee se neend kyun bhaagti hai? 5 ghante ka sach"
    }
   },
   "cards": [],
   "carousel": false,
-  "end_question": "Yeh us dost ko bhejo jo neend bhagane ke liye coffee peeta hai.",
-  "hook": "Coffee peete hi dimaag ki thakan achanak gayab kaise ho jaati hai?",
+  "end_question": "Us dost ko bhejo jo raat ko coffee peekar kehta hai neend aa jayegi.",
+  "hook": "Chai-coffee neend ko bhagaati nahi, sirf thakaan ka signal chhupa deti hai.",
   "scenes": [
    {
-    "facts_used": [],
-    "label": null,
+    "facts_used": [
+     7
+    ],
+    "label": "StatPearls",
     "visual": {
      "card": null,
-     "prompt": "A warm ceramic mug of rich black coffee on a dark wooden desk, dramatic lighting with aromatic steam rising.",
+     "prompt": "Steaming glass of masala chai beside a cup of coffee on a sunny kitchen counter.",
      "type": "art"
     },
-    "vo": "Coffee peete hi dimaag ki thakan achanak gayab kaise ho jaati hai?"
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "BHAI sitting at an office cubicle in the late afternoon, tired eyes, smiling as he holds up a paper cup of chai.",
-     "type": "art"
-    },
-    "vo": "Aapko lagta hai chai ya coffee shareer ko nayi taakat deti hai."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "An artistic split visual of an empty energy gauge battery next to a stylized silhouette of a human head.",
-     "type": "art"
-    },
-    "vo": "Lekin sach yeh hai, caffeine aapko koi nayi energy nahi deti."
+    "vo": "Chai-coffee neend ko bhagaati nahi, sirf thakaan ka signal chhupa deti hai. Aur uska aadha asar lagbhag 5 ghante tak bacha rehta hai."
    },
    {
     "facts_used": [
      10
     ],
-    "label": null,
+    "label": "PubMed",
     "visual": {
      "card": null,
-     "prompt": "A stylized glowing brain illustration where soft blue fatigue particles slowly accumulate around brain cell docks.",
+     "prompt": "A sleepy student yawning at a study table, afternoon light.",
      "type": "art"
     },
-    "vo": "Din bhar kaam karke dimaag mein adenosine naam ka chemical banta hai."
+    "vo": "Subah se dimaag mein adenosine naam ka kemikal jamta rehta hai. Jitna zyada jamta hai, utni zyada neend aati hai."
    },
    {
     "facts_used": [
      10
     ],
-    "label": null,
+    "label": "PubMed",
     "visual": {
      "card": null,
-     "prompt": "Graphic illustration of sharp coffee molecule shapes plugging into neural receptors, blocking the blue fatigue dots.",
+     "prompt": "Coloured marbles rolling into small cups on a board and blocking them, macro shot.",
      "type": "art"
     },
-    "vo": "Caffeine bas un signals ke aage aakar nakli tala laga deti hai."
+    "vo": "Caffeine ki shakl adenosine jaisi hoti hai. Woh dimaag ke unhi taalon mein ghus kar baith jaata hai, jahan adenosine ko baithna tha."
+   },
+   {
+    "facts_used": [
+     10
+    ],
+    "label": "PubMed",
+    "visual": {
+     "card": null,
+     "prompt": "A realistic anatomical brain model on a white table, slowly turning, bright light.",
+     "type": "art"
+    },
+    "vo": "Ek study ke mutabiq, din bhar chai-coffee peene se dimaag ke aise 50 percent tak taale caffeine gher leta hai."
+   },
+   {
+    "facts_used": [
+     6
+    ],
+    "label": "StatPearls",
+    "visual": {
+     "card": null,
+     "prompt": "An office worker sipping coffee and sitting up straighter, alert, bright office.",
+     "type": "art"
+    },
+    "vo": "Taala band, toh thakaan ka sandesh pahunchta hi nahi. Isiliye cup peene ke 30 se 45 minute mein aap taaza mehsoos karte hain."
+   },
+   {
+    "facts_used": [
+     10
+    ],
+    "label": "PubMed",
+    "visual": {
+     "card": null,
+     "prompt": "A wall clock moving through the afternoon, time-lapse, a half-finished cup on the desk.",
+     "type": "art"
+    },
+    "vo": "Lekin twist yahan hai. Adenosine banna band nahi hota, woh peeche line mein khada hokar jamta rehta hai."
+   },
+   {
+    "facts_used": [
+     10
+    ],
+    "label": "PubMed",
+    "visual": {
+     "card": null,
+     "prompt": "A person's head nodding forward over an open book in the evening.",
+     "type": "art"
+    },
+    "vo": "Caffeine utarte hi woh jama hua adenosine ek saath taalon par aa jaata hai. Isiliye shaam ko achanak bhaari thakaan aati hai."
    },
    {
     "facts_used": [
      7
     ],
-    "label": null,
+    "label": "StatPearls",
     "visual": {
      "card": null,
-     "prompt": "A glowing digital clock face showing five hours elapsing while caffeine particles slowly diminish inside a bloodstream vessel.",
+     "prompt": "A man lying awake in bed at night, eyes open, staring at the ceiling.",
      "type": "art"
     },
-    "vo": "Shareer mein iska asar lagbhag 5 ghante tak rehta hai."
+    "vo": "Aur caffeine jaldi jaata bhi nahi. Ek aam vayask ke sharir mein uski aadhi maatra lagbhag 5 ghante baad bhi bachi rehti hai."
    },
    {
-    "facts_used": [],
-    "label": null,
+    "facts_used": [
+     0,
+     9
+    ],
+    "label": "Wikipedia",
     "visual": {
      "card": null,
-     "prompt": "BHAI slumping his head tiredly on the office keyboard under evening desk lamps as stacked fatigue returns.",
+     "prompt": "Two people drinking coffee side by side, one yawning, one fully alert, bright cafe.",
      "type": "art"
     },
-    "vo": "Jaise hi asar khatam hota hai, puraani thakan ek saath toot padti hai."
+    "vo": "Yeh har kisi mein alag hai, 3 se 7 ghante tak. Garbhavastha ke aakhri mahino mein yeh 15 ghante tak khinch sakta hai."
    },
    {
-    "facts_used": [],
-    "label": null,
+    "facts_used": [
+     7
+    ],
+    "label": "StatPearls",
     "visual": {
      "card": null,
-     "prompt": "explaining_front",
-     "type": "avatar"
+     "prompt": "A phone screen glowing in a dark bedroom late at night, the room still lit.",
+     "type": "art"
     },
-    "vo": "Yeh us dost ko bhejo jo neend bhagane ke liye coffee peeta hai."
+    "vo": "Matlab shaam ki coffee ka aadha hissa, sone ke waqt bhi aapke dimaag ke taalon par baitha ho sakta hai."
+   },
+   {
+    "facts_used": [
+     11
+    ],
+    "label": "PMC - NIH",
+    "visual": {
+     "card": null,
+     "prompt": "A bedside lamp being switched off at night, warm light.",
+     "type": "art"
+    },
+    "vo": "Ek study mein shaam ko lagbhag 200 milligram caffeine lene par sharir ki neend wali ghadi, melatonin, kareeb 40 minute peeche khisak gayi."
+   },
+   {
+    "facts_used": [
+     7
+    ],
+    "label": "StatPearls",
+    "visual": {
+     "card": null,
+     "prompt": "A person waking fresh and stretching by a sunny window.",
+     "type": "art"
+    },
+    "vo": "Toh neend chai-coffee se bhaagti nahi, bas line mein intezaar karti hai. Aap din ki aakhri chai kitne baje peete hain?"
    }
   ],
   "thumbnail": {
    "name": "CAFFEINE",
    "name_hi": "कैफीन",
-   "scene": "A glowing anatomical silhouette of a human brain where coffee molecules lock into neural docks and block fatigue signals from reaching the brain.",
+   "scene": "A steaming cup of chai and a cup of coffee in front of a wide-awake face at night, a clock showing late hours behind",
    "words": [
-    "5 GHANTE",
-    "SACH?"
+    "5 HOURS",
+    "MYTH?"
    ],
    "words_hi": [
     "5 घंटे",
-    "सच?"
+    "झूठ?"
    ]
   },
-  "title": "Chai coffee se *neend* kyun bhaagti hai? ☕"
+  "title": "Chai-coffee se *neend* kyun bhaagti hai? ☕"
  },
- "status": "planned",
- "timings": [],
+ "status": "uploaded",
+ "timings": [
+  0.0,
+  6.764,
+  12.271,
+  19.277,
+  24.673,
+  31.424,
+  36.715,
+  42.858,
+  49.418,
+  55.942,
+  61.2,
+  68.08
+ ],
  "topic": {
   "allowed_sources": [
    "nih.gov",
@@ -300,12 +458,14 @@
   "hooks": [],
   "id": "founder-2026-12-16-sglearning-short-why",
   "locked": true,
+  "look": "claymation",
   "summary": "Caffeine: how it blocks adenosine, how long it stays in the body (half-life about five hours), and why the tiredness returns. No health advice beyond the facts. Our own research; check each claim against the study or record named, and say where the answer is not settled.",
   "target_minutes": null,
   "title": "Chai-coffee se neend kyun bhaagti hai?",
   "viral": true,
+  "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-15T13:49:48+00:00",
- "writer": "gemini"
+ "updated": "2026-12-15T14:47:33+00:00",
+ "writer": "claude-session"
 }

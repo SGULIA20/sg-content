@@ -1,0 +1,68 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,422,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.62,Default,,0,0,0,,Chai-coffee neend ko bhagaati nahi,
+Dialogue: 0,0:00:01.62,0:00:03.24,Default,,0,0,0,,sirf thakaan ka signal chhupa deti
+Dialogue: 0,0:00:03.24,0:00:03.40,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:03.40,0:00:05.02,Default,,0,0,0,,Aur uska aadha asar lagbhag 5
+Dialogue: 0,0:00:05.02,0:00:06.31,Default,,0,0,0,,ghante tak bacha rehta hai.
+Dialogue: 0,0:00:06.76,0:00:08.45,Default,,0,0,0,,Subah se dimaag mein adenosine naam
+Dialogue: 0,0:00:08.45,0:00:09.71,Default,,0,0,0,,ka kemikal jamta rehta hai.
+Dialogue: 0,0:00:09.71,0:00:10.70,Default,,0,0,0,,Jitna zyada jamta hai,
+Dialogue: 0,0:00:10.70,0:00:11.82,Default,,0,0,0,,utni zyada neend aati hai.
+Dialogue: 0,0:00:12.27,0:00:14.51,Default,,0,0,0,,Caffeine ki shakl adenosine jaisi hoti
+Dialogue: 0,0:00:14.51,0:00:14.67,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:14.67,0:00:16.11,Default,,0,0,0,,Woh dimaag ke unhi taalon mein
+Dialogue: 0,0:00:16.11,0:00:17.07,Default,,0,0,0,,ghus kar baith jaata hai,
+Dialogue: 0,0:00:17.07,0:00:18.83,Default,,0,0,0,,jahan adenosine ko baithna tha.
+Dialogue: 0,0:00:19.28,0:00:20.30,Default,,0,0,0,,Ek study ke mutabiq,
+Dialogue: 0,0:00:20.30,0:00:21.75,Default,,0,0,0,,din bhar chai-coffee peene se dimaag
+Dialogue: 0,0:00:21.75,0:00:23.20,Default,,0,0,0,,ke aise 50 percent tak taale
+Dialogue: 0,0:00:23.20,0:00:24.22,Default,,0,0,0,,caffeine gher leta hai.
+Dialogue: 0,0:00:24.67,0:00:25.16,Default,,0,0,0,,Taala band,
+Dialogue: 0,0:00:25.16,0:00:26.77,Default,,0,0,0,,toh thakaan ka sandesh pahunchta hi
+Dialogue: 0,0:00:26.77,0:00:27.10,Default,,0,0,0,,nahi.
+Dialogue: 0,0:00:27.10,0:00:28.71,Default,,0,0,0,,Isiliye cup peene ke 30 se
+Dialogue: 0,0:00:28.71,0:00:30.49,Default,,0,0,0,,45 minute mein aap taaza mehsoos
+Dialogue: 0,0:00:30.49,0:00:30.97,Default,,0,0,0,,karte hain.
+Dialogue: 0,0:00:31.42,0:00:32.30,Default,,0,0,0,,Lekin twist yahan hai.
+Dialogue: 0,0:00:32.30,0:00:34.06,Default,,0,0,0,,Adenosine banna band nahi hota,
+Dialogue: 0,0:00:34.06,0:00:35.53,Default,,0,0,0,,woh peeche line mein khada hokar
+Dialogue: 0,0:00:35.53,0:00:36.27,Default,,0,0,0,,jamta rehta hai.
+Dialogue: 0,0:00:36.72,0:00:38.28,Default,,0,0,0,,Caffeine utarte hi woh jama hua
+Dialogue: 0,0:00:38.28,0:00:39.85,Default,,0,0,0,,adenosine ek saath taalon par aa
+Dialogue: 0,0:00:39.85,0:00:40.27,Default,,0,0,0,,jaata hai.
+Dialogue: 0,0:00:40.27,0:00:41.98,Default,,0,0,0,,Isiliye shaam ko achanak bhaari thakaan
+Dialogue: 0,0:00:41.98,0:00:42.41,Default,,0,0,0,,aati hai.
+Dialogue: 0,0:00:42.86,0:00:44.73,Default,,0,0,0,,Aur caffeine jaldi jaata bhi nahi.
+Dialogue: 0,0:00:44.73,0:00:45.91,Default,,0,0,0,,Ek aam vayask ke sharir mein
+Dialogue: 0,0:00:45.91,0:00:47.78,Default,,0,0,0,,uski aadhi maatra lagbhag 5 ghante
+Dialogue: 0,0:00:47.78,0:00:48.97,Default,,0,0,0,,baad bhi bachi rehti hai.
+Dialogue: 0,0:00:49.42,0:00:50.81,Default,,0,0,0,,Yeh har kisi mein alag hai,
+Dialogue: 0,0:00:50.81,0:00:51.85,Default,,0,0,0,,3 se 7 ghante tak.
+Dialogue: 0,0:00:51.85,0:00:53.93,Default,,0,0,0,,Garbhavastha ke aakhri mahino mein yeh
+Dialogue: 0,0:00:53.93,0:00:55.49,Default,,0,0,0,,15 ghante tak khinch sakta hai.
+Dialogue: 0,0:00:55.94,0:00:57.38,Default,,0,0,0,,Matlab shaam ki coffee ka aadha
+Dialogue: 0,0:00:57.38,0:00:57.70,Default,,0,0,0,,hissa,
+Dialogue: 0,0:00:57.70,0:00:59.15,Default,,0,0,0,,sone ke waqt bhi aapke dimaag
+Dialogue: 0,0:00:59.15,0:01:00.59,Default,,0,0,0,,ke taalon par baitha ho sakta
+Dialogue: 0,0:01:00.59,0:01:00.75,Default,,0,0,0,,hai.
+Dialogue: 0,0:01:01.20,0:01:02.37,Default,,0,0,0,,Ek study mein shaam ko lagbhag
+Dialogue: 0,0:01:02.37,0:01:04.42,Default,,0,0,0,,200 milligram caffeine lene par sharir
+Dialogue: 0,0:01:04.42,0:01:05.29,Default,,0,0,0,,ki neend wali ghadi,
+Dialogue: 0,0:01:05.29,0:01:05.88,Default,,0,0,0,,melatonin,
+Dialogue: 0,0:01:05.88,0:01:07.63,Default,,0,0,0,,kareeb 40 minute peeche khisak gayi.
+Dialogue: 0,0:01:08.08,0:01:09.59,Default,,0,0,0,,Toh neend chai-coffee se bhaagti nahi,
+Dialogue: 0,0:01:09.59,0:01:11.11,Default,,0,0,0,,bas line mein intezaar karti hai.
+Dialogue: 0,0:01:11.11,0:01:12.32,Default,,0,0,0,,Aap din ki aakhri chai kitne
+Dialogue: 0,0:01:12.32,0:01:13.08,Default,,0,0,0,,baje peete hain?

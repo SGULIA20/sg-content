@@ -1,0 +1,21 @@
+{
+ "score": 8,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 53,
+   "kind": "picture-words",
+   "what": "Narration specifically mentions pregnancy ('Garbhavastha ke aakhri mahino mein'), but the video shows an elderly man drinking tea in a garden.",
+   "fix": "Replace the footage of the elderly man with a pregnant woman or a medical graphic illustrating pregnancy."
+  },
+  {
+   "at": 3,
+   "kind": "captions",
+   "what": "The citation badge 'SARKARI • STATPEARLS - ...' has trailing dots and cuts off the source reference text.",
+   "fix": "Format the source citation label so the full citation text fits neatly without trailing ellipses."
+  }
+ ],
+ "strongest": "The pacing, crisp voiceover delivery, and clean visual metaphors like the marble puzzle and water diffusion explain the biochemical concept clearly to a general audience.",
+ "weakest": "Showing an elderly man drinking tea while discussing third-trimester pregnancy half-life breaks the visual relevance.",
+ "lines_heard": 12
+}
