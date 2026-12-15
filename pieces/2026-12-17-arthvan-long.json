@@ -261,14 +261,15 @@
   "cost": {
    "inr": 0.0,
    "usd": 0.948008,
-   "voice": 0
+   "voice": 1
   },
   "drafts": 1
  },
  "kind": "long",
  "publish_day": "2026-12-17",
  "reasons": [
-  "script written; waiting for the founder's yes until 16 Dec 07:30 UTC, then it is voiced and painted as written"
+  "script written; waiting for the founder's yes until 16 Dec 07:30 UTC, then it is voiced and painted as written",
+  "voice synthesis failed (402): Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Learn more at https://aistudio.google.com/docs/billing#prepay. "
  ],
  "script": {
   "captions": {
@@ -1169,7 +1170,7 @@
   },
   "title": "Punarjanm: 9 saal ki *Shanti Devi* ko pichhla janm yaad tha? 🤯"
  },
- "status": "written",
+ "status": "failed-voice",
  "timings": [],
  "topic": {
   "allowed_sources": [
@@ -1192,8 +1193,9 @@
   "target_minutes": 14,
   "title": "Punarjanm: log pichhle janm ki baatein kaise batate hain?",
   "viral": true,
+  "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-15T15:03:08+00:00",
+ "updated": "2026-12-15T17:49:04+00:00",
  "writer": "claude"
 }
