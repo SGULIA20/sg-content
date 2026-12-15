@@ -32,7 +32,7 @@ def needing(today: date | None = None, days: int = 3) -> list:
         if not p.publish_day or not (today <= p.publish_day <= today + timedelta(days=days)) or p.id != f"{p.publish_day}-{p.channel}-{p.kind}":
             continue
         has_file = (ROOT / "inbox" / "scripts" / f"{p.id}.json").exists()
-        if p.status in NEEDS and not (has_file and p.ids.get("session_script") is None):
+        if (p.status in NEEDS or p.status.startswith("failed-")) and not (has_file and p.ids.get("session_script") is None):
             out.append(p)
     return out
 

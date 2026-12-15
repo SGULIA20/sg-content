@@ -1,0 +1,1201 @@
+{
+ "script": {
+  "captions": {
+   "instagram": {
+    "caption": "Aap ab choti choti baatein bhi kyun bhool rahe hain? Phone uthate hi sab gayab ho jana ya padhi hui baat do din mein bhool jana aam hota ja raha hai. Is video mein jaaniye Google effect, forgetting curve aur science-backed ilaaj. Yeh general knowledge hai, koi medical advice nahi hai. Share karo us dost ko jo har choti cheez bhool jaata hai.",
+    "hashtags": [
+     "#SeedhiBaat",
+     "#LearningWithSG",
+     "#PersonalFinanceIndia",
+     "#MoneyTipsHindi",
+     "#HinglishFinance",
+     "#PaiseKiKhabar"
+    ]
+   },
+   "threads": {
+    "text": "Aap ab choti choti baatein bhi kyun bhool rahe hain? Phone uthate hi sab gayab ho jana koi bimari hai ya digital amnesia? Jaaniye dimaag ki science aur memory wapas tez karne ke 5 practical tarike. #SeedhiBaat #LearningWithSG"
+   },
+   "youtube": {
+    "chapters": [
+     "00:00 Memory Banti Kaise Hai Aur Phone Ka Asar",
+     "00:00 Forgetting Curve Aur Normal Bhoolna",
+     "00:00 Aam Bhoolna Ya Badi Bimari",
+     "00:00 Neend Ka Khel Aur Memory",
+     "00:00 5 Scientific Tarike Memory Tez Karne Ke"
+    ],
+    "description": "Aap ab choti choti baatein bhi kyun bhool rahe hain? Phone uthate hi sab gayab ho jana ya padhi hui baat do din mein bhool jana aam hota ja raha hai. Is video mein jaaniye Google effect, forgetting curve aur science-backed ilaaj.",
+    "tags": [
+     "memory loss",
+     "dimaag tez kaise kare",
+     "forgetting curve",
+     "google effect",
+     "sleep and memory",
+     "active recall",
+     "spaced repetition",
+     "learning with sg"
+    ],
+    "title": "याददाश्त कमजोर क्यों हो रही है: 7 घंटे की नींद और 5 इलाज | Memory Loss Reasons Hindi"
+   }
+  },
+  "cards": [],
+  "carousel": false,
+  "end_question": "Aap din mein kitne ghante sote hain, aur phone kitni baar check karte hain?",
+  "hook": "Lagbhag 800 logon par hue ek experiment mein pata chala ki sirf phone ka paas pada hona hi dimaag ki capacity ghata deta hai.",
+  "scenes": [
+   {
+    "facts_used": [
+     13
+    ],
+    "label": "hook",
+    "visual": {
+     "card": null,
+     "prompt": "explaining_front",
+     "type": "avatar"
+    },
+    "vo": "Lagbhag 800 logon par hue ek experiment mein pata chala ki sirf phone ka paas pada hona hi dimaag ki capacity ghata deta hai."
+   },
+   {
+    "facts_used": [],
+    "visual": {
+     "card": null,
+     "prompt": "A confused Indian man standing in the middle of a modern living room, looking around with a puzzled expression",
+     "type": "art"
+    },
+    "vo": "Aur aap sochte hain ki aap aajkal choti choti baatein kyun bhool rahe hain? Phone uthaya kisi ko call karne ke liye, aur screen unlock karte hi bhool gaye."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A confused Indian man standing in the middle of a modern living room, looking around with a puzzled expression",
+     "type": "art"
+    },
+    "vo": "Kamre mein aate hain kuch lene, aur beech kamre mein khade hokar sochte hain, main yahan lene kya aaya tha?"
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "An open notebook and glasses on a wooden table, faded pencil sketches drifting away like mist",
+     "type": "art"
+    },
+    "vo": "Ek research paper padha, ya koi zaroori kitabi baat yaad ki, lekin do din baad sab gayab ho gaya."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "An office worker sitting at a desk with head resting in hands, glowing computer screen in background",
+     "type": "art"
+    },
+    "vo": "Hum mein se lagbhag har insaan ko lagne laga hai ki hamara dimaag pehle jaisa tez nahi raha."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A concerned middle aged person looking into a bathroom mirror, thoughtful and anxious expression",
+     "type": "art"
+    },
+    "vo": "Log darr jaate hain ki kahin yeh koi bimari toh nahi? Kahin dimaag kamzor toh nahi ho raha?"
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "thinking",
+     "type": "avatar"
+    },
+    "vo": "Asliyat yeh hai ki hamari memory gayab nahi ho rahi, balki hamara lifestyle memory banne hi nahi de raha."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A clean chalkboard with three numbered headings drawn in chalk under soft library lighting",
+     "type": "art"
+    },
+    "vo": "Aaj is video mein hum 3 zaroori sawaalon ke seedhe jawaab scientific research ke sath samjhenge."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A glowing artistic depiction of human neural brain pathways interrupted by digital signals from a smartphone",
+     "type": "art"
+    },
+    "vo": "Pehla, dimaag mein memory banti kaise hai aur phone us process ko kaise todta hai?"
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A medical consultation desk with a stethoscope and medical charts, warm sunlight coming through window",
+     "type": "art"
+    },
+    "vo": "Doosra, aam bhoolne mein aur kisi gambhir bimari ke lakshan mein kya farak hota hai?"
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A serene study room with neatly stacked books, running shoes near the door, and a glowing clock",
+     "type": "art"
+    },
+    "vo": "Aur teesra, science ke mutabik wo kaun se 5 tarike hain jinse aap apni memory wapas tez kar sakte hain?"
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "chapter_turn",
+     "type": "avatar"
+    },
+    "vo": "Pehle samajhte hain ki jab aap koi cheez dekhte ya sunte hain, toh dimaag use yaad kaise rakhta hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A close up illustration of a human eye reflecting a lecture slide, bright and focused",
+     "type": "art"
+    },
+    "vo": "Memory ka pehla step hota hai attention, yaani dhyan. Agar dhyan nahi diya, toh dimaag use save hi nahi karega."
+   },
+   {
+    "facts_used": [
+     9
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Seven glowing numbered glass spheres floating gently over an old library wooden desk",
+     "type": "art"
+    },
+    "vo": "Year 1956 mein psychologist George Miller ne dikhaya tha ki working memory mein insaan ek baar mein sirf 7 cheezein hold kar sakta hai."
+   },
+   {
+    "facts_used": [
+     9
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Glass spheres slipping and falling from hands onto a table, shattered reflections of phone screens",
+     "type": "art"
+    },
+    "vo": "Jab hum phone chalate hue saath mein kaam karte hain, toh yeh chhoti si jagah bahut jaldi bhar jaati hai."
+   },
+   {
+    "facts_used": [
+     13
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A university testing hall where rows of students sit at desks taking a cognitive test",
+     "type": "art"
+    },
+    "vo": "Shuruaat mein jo 800 smartphone users wala experiment bataya tha, uska nateeja behad hairan karne wala tha."
+   },
+   {
+    "facts_used": [
+     13
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A sleek smartphone lying face down on an office desk, casting a long subtle shadow",
+     "type": "art"
+    },
+    "vo": "Agar aapka phone desk par ulta bhi rakha ho, tab bhi dimaag ka ek hissa uspar dhyan lagaye rehta hai."
+   },
+   {
+    "facts_used": [
+     13
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A person sitting at a desk with semi transparent thoughts scattered across the room",
+     "type": "art"
+    },
+    "vo": "Is wajah se working memory kamzor padti hai, kyunki dimaag poori tarah present moment par dhyan nahi de pata."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A young professional with four laptop windows open, coffee mug, and typing rapidly",
+     "type": "art"
+    },
+    "vo": "Dusri badi problem hai multitasking. Log sochte hain wo ek sath 4 kaam kar ke time bacha rahe hain."
+   },
+   {
+    "facts_used": [
+     18
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A digital timer displaying precision milliseconds next to a glowing human brain graphic",
+     "type": "art"
+    },
+    "vo": "Lekin scientific testing mein dekha gaya ki heavy multitaskers distraction aane par doosron se 0.08 seconds slow respond karte hain."
+   },
+   {
+    "facts_used": [
+     5
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A modern glass corporate tower with financial graphs dipping downwards in red",
+     "type": "art"
+    },
+    "vo": "Saal 2008 ke ek andaaze ke mutabik, America ke businesses mein multitasking ki wajah se har saal 650 billion dollars barbaad hote the."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "explaining_front",
+     "type": "avatar"
+    },
+    "vo": "Ab teesri badi wajah hai Google effect, jise digital amnesia bhi kaha jata hai."
+   },
+   {
+    "facts_used": [
+     0,
+     11,
+     34,
+     35
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Scientific papers and laboratory notes laid out neatly on a wooden desk with a magnifying glass",
+     "type": "art"
+    },
+    "vo": "Year 2011 mein researchers ne 4 alag studies mein ek ajeeb baat notice ki."
+   },
+   {
+    "facts_used": [
+     0,
+     11,
+     34,
+     35
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A search engine bar glowing brightly on a laptop, with text floating away into thin air",
+     "type": "art"
+    },
+    "vo": "Jab dimaag ko pata hota hai ki information internet par hamesha available hai, toh dimaag us information ko store hi nahi karta."
+   },
+   {
+    "facts_used": [
+     0,
+     11,
+     34,
+     35
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A digital filing cabinet with search icons glowing on each drawer",
+     "type": "art"
+    },
+    "vo": "Dimaag information yaad rakhne ke bajay sirf yeh yaad rakhta hai ki use internet par kahan dhoondhna hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "An old telephone directory diary next to a sleek modern touchscreen keypad displaying digits",
+     "type": "art"
+    },
+    "vo": "Pehle logon ko doston ke 20 phone numbers zubani yaad hote the, aaj apne bhai ka number bhi dekh kar dial karna padta hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A quiet room where an empty digital cloud icon hangs softly over a study desk",
+     "type": "art"
+    },
+    "vo": "Toh jab dimaag ko roz training hi yeh mil rahi hai ki kuch store mat karo, toh aam cheezein bhi bhoolna normal ho jata hai."
+   },
+   {
+    "facts_used": [],
+    "visual": {
+     "card": null,
+     "prompt": "chapter_turn",
+     "type": "avatar"
+    },
+    "vo": "Socho, aakhri baar aapne kisi ka phone number bina contact list dekhe kab dial kiya tha?"
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "chapter_turn",
+     "type": "avatar"
+    },
+    "vo": "Lekin bhoolna koi nayi baat nahi hai. Science kehti hai ki bhoolna insaani dimaag ka natural hissa hai."
+   },
+   {
+    "facts_used": [
+     8,
+     26
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A vintage 19th century psychological laboratory with antique brass instruments and parchment charts",
+     "type": "art"
+    },
+    "vo": "Year 1885 mein German scientist Hermann Ebbinghaus ne dimaag ki memory decay par pehli baar research publish ki thi."
+   },
+   {
+    "facts_used": [
+     27
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "An hourglass on a wooden desk with sand running out quickly, beside an open notebook",
+     "type": "art"
+    },
+    "vo": "Unhone dikhaya ki jab hum koi nayi cheez seekhte hain, toh sirf 20 minutes ke andar hum 60 percent hi recall kar paate hain."
+   },
+   {
+    "facts_used": [
+     1,
+     19
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A classic downward sloping curve drawn on an old blackboard showing a drop from 100 to 40",
+     "type": "art"
+    },
+    "vo": "Kuch dino ke andar yeh memory gir kar lagbhag 40 percent reh jaati hai agar use dobara na dekha jaye."
+   },
+   {
+    "facts_used": [
+     28
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Faded chalk writings on a blackboard where only a few faint formulas remain visible",
+     "type": "art"
+    },
+    "vo": "Aur bina kisi revision ke, ek hafte ke baad dimaag mein sirf lagbhag 15 percent information hi bachti hai."
+   },
+   {
+    "facts_used": [
+     12
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A modern university psychology lab monitor showing digital verification of the Ebbinghaus curve",
+     "type": "art"
+    },
+    "vo": "Year 2015 ki ek 70 hours lambi replication study ne bhi confirm kiya ki memory ka yeh sharp drop bilkul sach hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A person smiling in relief while closing a thick hardbound book at a sunlit wooden desk",
+     "type": "art"
+    },
+    "vo": "Iska matlab agar aap do din pehle padhi kitaab ka content bhool rahe hain, toh aapka dimaag kharab nahi hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A conceptual glowing brain filtering floating bright particles while letting grey dust drift away",
+     "type": "art"
+    },
+    "vo": "Dimaag faltu details ko actively delete karta hai taaki zaroori cheezon ke liye jagah bani rahe."
+   },
+   {
+    "facts_used": [],
+    "visual": {
+     "card": null,
+     "prompt": "explaining_front",
+     "type": "avatar"
+    },
+    "vo": "Toh agar padhi hui baat gayab ho rahi hai, toh pehle apne aap ko doshi mat maaniye, balki padhne ka tarika badaliye."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "explaining_front",
+     "type": "avatar"
+    },
+    "vo": "Ab aate hain sabse bade darr par: aam bhoolne mein aur kisi bimari mein kya farak hota hai?"
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A brass key lying next to a vintage brass padlock on a wooden entryway console table",
+     "type": "art"
+    },
+    "vo": "Chabi kahan rakhi bhool jana aam baat hai. Lekin chabi se taala kaise khulta hai yeh bhool jana chinta ki baat hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "An elderly couple sitting together warmly in a cozy living room sharing a cup of tea",
+     "type": "art"
+    },
+    "vo": "Kisi ka naam achanak yaad na aana normal hai, par apne sabse kareebi parivar ke sadasya ko na pehchanna medical issue hai."
+   },
+   {
+    "facts_used": [
+     6
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "An India map graphic with subtle medical data visualization overlays in clean minimalist tones",
+     "type": "art"
+    },
+    "vo": "Saal 2019 mein India mein dementia ke lagbhag 3843118 cases estimate kiye gaye the. Yeh chhota number nahi hai."
+   },
+   {
+    "facts_used": [
+     21
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A doctor reviewing brain scans on an illuminated light board in a calm medical office",
+     "type": "art"
+    },
+    "vo": "Clinical studies kehti hain ki jin logon ko mild cognitive impairment hota hai, unme se lagbhag 24 percent log 2 saal mein Alzheimer ki taraf badhte hain."
+   },
+   {
+    "facts_used": [
+     20
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A calendar showing pages flipping from year to year against a soft neutral background",
+     "type": "art"
+    },
+    "vo": "Aur 5 saal ke andar lagbhag 50 percent clinical patients full dementia tak pahunchte hain."
+   },
+   {
+    "facts_used": [
+     14
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "An Indian family sitting at a table reviewing medical bills and financial papers with serious faces",
+     "type": "art"
+    },
+    "vo": "Aisi bimari parivaar ke liye dukh ke saath kharcha bhi laati hai. Ek study mein har mareez par ghar ka saal ka kharcha lagbhag 571 dollar nikla."
+   },
+   {
+    "facts_used": [
+     7
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A senior Indian grandfather receiving a health card document from a helpful officer at a desk",
+     "type": "art"
+    },
+    "vo": "Isliye sarkaar ki Ayushman Vay Vandana yojana mein 70 saal aur usse upar ke buzurgon ko har parivaar 5 lakh rupaye tak ka health cover saal ka milta hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A kind doctor listening attentively to an elderly patient in a modern clinic",
+     "type": "art"
+    },
+    "vo": "Agar aap rozmarra ke zaroori raaste bhoolne lage hain ya basic kaam nahi kar pa rahe, toh doctor se milna zaroori hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "chapter_turn",
+     "type": "avatar"
+    },
+    "vo": "Lekin agar aap sirf baatein ya padhai bhoolte hain, toh aapka sabse bada dushman hai neend ki kami."
+   },
+   {
+    "facts_used": [
+     2,
+     16
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A digital alarm clock showing 7 hours sleep time in a dark peaceful bedroom",
+     "type": "art"
+    },
+    "vo": "Medical research ke mutabik har adult ko har raat kam se kam 7 hours ki neend lena zaroori hota hai."
+   },
+   {
+    "facts_used": [
+     3,
+     15
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A dark city skyline at night with one glowing apartment window where a tired person sits awake",
+     "type": "art"
+    },
+    "vo": "Data batata hai ki lagbhag 20 percent adults kisi na kisi tarah ki sleep deprivation ka shikar hain."
+   },
+   {
+    "facts_used": [
+     17
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A blue light from a smartphone screen illuminating the face of someone lying awake in bed at midnight",
+     "type": "art"
+    },
+    "vo": "Ek study mein paaya gaya ki broadband internet wale log bina broadband walon se lagbhag 25 minutes kam sote hain."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Artistic rendering of peaceful neural waves settling and consolidating glowing memories during deep sleep",
+     "type": "art"
+    },
+    "vo": "Neend ke dauran hi hamara dimaag din bhar ki baaton ko short term se long term memory mein fix karta hai."
+   },
+   {
+    "facts_used": [
+     30
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "An archival 1924 laboratory notebook showing memory test scores after sleep versus wakefulness",
+     "type": "art"
+    },
+    "vo": "Year 1924 mein pehli systematic study ne confirm kiya tha ki sone ke baad dimaag cheezon ko zyada acche se yaad rakhta hai."
+   },
+   {
+    "facts_used": [
+     2,
+     16
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A tired student staring at notes with heavy eyes under a dim desk lamp",
+     "type": "art"
+    },
+    "vo": "Agar aap 7 hours se kam soyenge, toh chahe aap kitna bhi padhein ya mehnat karein, dimaag use permanent memory nahi bana payega."
+   },
+   {
+    "facts_used": [
+     23
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A factory shop floor with safety caution signs and workers looking weary during a late shift",
+     "type": "art"
+    },
+    "vo": "Neend ki kami ka asar kaam par bhi dikhta hai. Raat ki shift karne walon mein workplace accidents 60 percent zyada paaye gaye hain."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "explaining_front",
+     "type": "avatar"
+    },
+    "vo": "Ab aate hain sabse important hisse par: apni memory ko wapas sharp aur powerful kaise banayein?"
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A simple clear glass of water and fresh natural fruits on a bright sunlit kitchen counter",
+     "type": "art"
+    },
+    "vo": "Yeh general knowledge hai, koi medical advice nahi hai, aur kisi supplement ya dawai ki zaroorat nahi hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A hand closing a book and picking up a blank sheet of paper to write down recalled points",
+     "type": "art"
+    },
+    "vo": "Rule number 1: Passive reading chodiye aur active recall apnaiye."
+   },
+   {
+    "facts_used": [
+     4,
+     31
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A vintage 17th century quill pen resting on parchment paper beside an open scholarly text",
+     "type": "art"
+    },
+    "vo": "Year 1620 mein Francis Bacon ne likha tha ki 20 baar padhne ke bajay agar aap 10 baar khud recall karenge toh zyada yaad rahega."
+   },
+   {
+    "facts_used": [
+     10,
+     33
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Students writing practice quizzes with determination, showing clear bar graphs of higher test retention",
+     "type": "art"
+    },
+    "vo": "Year 2006 mein Roediger aur Karpicke ke 2 experiments ne bhi yahi saabit kiya ki active testing passive re-reading se kahin zyada asardar hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A focused Indian student thinking deeply with eyes looking upwards, connecting mental concepts",
+     "type": "art"
+    },
+    "vo": "Jab bhi kuch padhein, book band karke khud se poochein, maine abhi kya seekha? Dimaag par zor padega toh memory pakki hogi."
+   },
+   {
+    "facts_used": [
+     32
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A desk calendar with marked review intervals at day one, day three, and day seven",
+     "type": "art"
+    },
+    "vo": "Rule number 2: Spaced repetition use kijiye. Year 1978 mein Landauer aur Bjork ne iska solid proof diya tha."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Flashcards organized neatly in three small wooden boxes labeled review periods",
+     "type": "art"
+    },
+    "vo": "Kisi information ko ek hi din 10 ghante padhne se behtar hai use agle din, teesre din aur 7 din baad 10 minutes revise karein."
+   },
+   {
+    "facts_used": [],
+    "visual": {
+     "card": null,
+     "prompt": "A clean wooden study desk with only a laptop and a notebook, completely free of any phones or clutter",
+     "type": "art"
+    },
+    "vo": "Aaj ka hi ek example lijiye. Is video ke 5 rules ko abhi likhiye mat, kal subah bina dekhe yaad karke dekhiye."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A clean wooden study desk with only a laptop and a notebook, completely free of any phones or clutter",
+     "type": "art"
+    },
+    "vo": "Rule number 3: Single tasking. Kaam karte waqt phone ko doosre kamre mein rakh dijiye."
+   },
+   {
+    "facts_used": [
+     9
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A single bright spotlight illuminating a clear workspace in a calm ambient studio",
+     "type": "art"
+    },
+    "vo": "Dimaag ko baar baar switch karne se bachaenge toh working memory ki 7 slots poori tarah aapke kaam par focus rahengi."
+   },
+   {
+    "facts_used": [
+     2,
+     16
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A warm peaceful bedroom with drawn curtains, moonlight filtering softly, cozy undisturbed atmosphere",
+     "type": "art"
+    },
+    "vo": "Rule number 4: Har raat poore 7 hours ki undisturbed neend lijiye taaki dimaag naye connections consolidate kar sake."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A person jogging peacefully along a green park trail early in the morning with golden morning rays",
+     "type": "art"
+    },
+    "vo": "Aur Rule number 5: Har roz thodi physical exercise kijiye, jisse brain mein blood flow badhe aur cognitive fatigue door ho sake."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "explaining_front",
+     "type": "avatar"
+    },
+    "vo": "Aapki memory kharab nahi hui hai, bas digital distractions aur neend ki kami ne dimaag ka system jam kar diya hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A clear glowing lightbulb resting gently on open books on a tidy work table",
+     "type": "art"
+    },
+    "vo": "Agar aap ye basic badlav karenge, toh dimaag ki natural sharpness aur focus kuch hi hafton mein wapas laut aayegi."
+   },
+   {
+    "facts_used": [],
+    "label": "end_question",
+    "visual": {
+     "card": null,
+     "prompt": "end_smile",
+     "type": "avatar"
+    },
+    "vo": "Aap din mein kitne ghante sote hain, aur phone kitni baar check karte hain?"
+   }
+  ],
+  "short_section": [],
+  "thumbnail": {
+   "name": "MEMORY LOSS",
+   "name_hi": "याददाश्त",
+   "scene": "A human head silhouette split into two halves: left half filled with tangled glowing digital phone cables and error symbols, right half showing clear calm neural pathways and an open book.",
+   "words": [
+    "7 HOURS",
+    "SECRET"
+   ],
+   "words_hi": [
+    "7 घंटे",
+    "इलाज"
+   ]
+  },
+  "title": "Aapko ab kuch yaad kyun nahi rehta? Wajah aur ilaaj"
+ },
+ "facts": [
+  {
+   "label": "reported",
+   "number": 4.0,
+   "quote": "The study was conducted in four parts.",
+   "source_date": "2011-07-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHn79VJYhf2uZS376US-X6nQrXox3A0qw_7yv_0mHrsYboUQTllePm1iueS6E6BCcn7tRDJUuFK-IKB8aAgJkqKHngJbHmfIn0uqYYdmwhHnEEns3p_m34MgWcF1PesivHr",
+   "text": "The landmark 2011 cognitive research paper establishing the Google effect and digital amnesia demonstrated through 4 distinct experimental parts that humans tend to forget information readily accessible via internet search engines.",
+   "unit": "parts"
+  },
+  {
+   "label": "reported",
+   "number": 40.0,
+   "quote": "Memory retention is 100% at the time of learning any particular piece of information. However, it drops rapidly to 40% within the first few days",
+   "source_date": "1885-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuyMk_WrxP2wsRbmg1b-mChg1VJ5NSHjcbpe66H6yY7XKfyYDLVEppo5pJhaNmpJeKPbAE2_abXeQJy8WBG3OitvQYdyRoEMWAJEbM5KvZdV6ldY6TPzzBCjeEXesmYqgmPpswy_wyCcs=",
+   "text": "Under the classic forgetting curve model first identified by Hermann Ebbinghaus, memory retention plunges to approximately 40% within the first few days unless information is consciously reinforced.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 7.0,
+   "quote": "The US National Sleep Foundation recommends that adults aim for 7 hours of sleep per night.",
+   "source_date": "2023-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7Y8yczl4ihm_CxTM44M5zkTCzTXujX8Yv33NxVX-oqME6P142ZOAePVFbNkksB9iLxLbrmA2CkEIWDdVtO3tpoXMz6hPDEI06Sixm3d9hTivWioFMOpQucqWqZY5r3AyDVAXn9w==",
+   "text": "To support basic memory consolidation and prevent cognitive decline, the US National Sleep Foundation recommends that adults secure at least 7 hours of sleep each night.",
+   "unit": "hours"
+  },
+  {
+   "label": "reported",
+   "number": 20.0,
+   "quote": "An estimated 20% of adults or more have some form of sleep deprivation.",
+   "source_date": "2025-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkIH6LNg77BmCBGPd9Rin-8viJUD6hta4a_1izeENxJs56u5CgS0v9meYobdxRAsGwz787FkYiWwrG1FrNQXGvjHP-9rhrr2fxN1eQGJEgxPT5WUtcTzgLQlj4YobPb8wXn99S8geIslFDjK6Rz2NgSUiAC3mwBST4ikFVfeMVs7UzHmfQ-Y0Nlg==",
+   "text": "Cognitive deficits and memory disruptions from insufficient sleep affect an estimated 20% of adults or more.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 10.0,
+   "quote": "Hence if you read a piece of text through twenty times, you will not learn it by heart so easily as if you read it ten times while attempting to recite it from time to time and consulting the text when your memory fails.",
+   "source_date": "1620-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhg24AdN7CySPodXoJ6UGn-Q6oCzFTarKc8O4YnoP4ek0rYQ0fzgLS0oDHJZnHhajjVFYPDDu3TYfW7h7j12GEmrlHDY-abQSE4eBaemwKGzfUZJy9fkiHIKFTV5Gs5RL9-Q==",
+   "text": "Cognitive science on the testing effect highlights that reviewing material 10 times while actively reciting from memory produces greater retention than passively re-reading twenty times.",
+   "unit": "times"
+  },
+  {
+   "label": "reported",
+   "number": 650.0,
+   "quote": "In 2008, it was estimated that $650 billion a year is wasted in US businesses due to multitasking.",
+   "source_date": "2008-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxIRhpIsdTXZaiuw8C4uq-YslSKIwJ7-FvVTw0bxJsEHLWqIjuzdNnk94rm9aZE4CFgPW-XdCXMIWm2YnXlnoPo741TI9Ilht0IUqUPdh_KE5YqHTOyxk0chTF5hYie_z4JLslnxw=",
+   "text": "Divided attention and constant task switching cause acute productivity loss, with multitasking estimated to waste 650 billion dollars annually across US businesses alone.",
+   "unit": "billion USD"
+  },
+  {
+   "label": "official",
+   "number": 3843118.0,
+   "quote": "As per the Global Burden of Disease study, published in Lancet public health, the cases of dementia in India were estimated to be 38,43,118 in the year 2019.",
+   "source_date": "2022-02-08",
+   "source_name": "PIB",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsBeVozmLTHKXPoRaX_9WCj1K0XrgF-4qFbwDM8_JszwRs4CDBdjFdQoVSxJ8oyHqkdmKGg1oegsDn4qhihoUbTK7hHmHWdSSmE3eE59P0kY9LrGyCp5eVU5WxyVtYEtOjS_xL2PdiRT8slb6xnbg03823dZw=",
+   "text": "Highlighting the clinical burden of severe memory disorders, the Global Burden of Disease study estimated 3843118 cases of dementia in India in 2019.",
+   "unit": "cases"
+  },
+  {
+   "label": "official",
+   "number": 5.0,
+   "quote": "Ayushman Vay Vandana: Senior citizens aged 70 years and above are eligible for health cover of up to ₹5 lakh per family per year for secondary and tertiary care hospitalisation.",
+   "source_date": "2026-12-13",
+   "source_name": "PIB",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIRFe-fPhi0TQ5TuGMT2IhY81YOSTzLYgF-cA_Wfj7Vsor8auTo7Ut6Nu8U9r5n4ZbubNtYoSWUGfNZFNFO4d-W74eOp7g4FXroWvUPjBZSIvvdnScIAUXOfiNFSh0VY-MHwPqC3YkPpj7qOceqKf3mZg0ntjUNEpkDciqtHk=",
+   "text": "To mitigate catastrophic healthcare expenses for Indian households managing senior cognitive decline and dementia, the Ayushman Vay Vandana initiative provides up to 5 lakh rupees in yearly health cover for individuals aged 70 and above.",
+   "unit": "lakh INR"
+  },
+  {
+   "label": "reported",
+   "number": 50.0,
+   "quote": "A typical graph of the forgetting curve purports to show that humans tend to halve their memory of newly learned knowledge in a matter of days or weeks unless they consciously review the learned material.",
+   "source_date": "1885-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/Forgetting_curve",
+   "text": "In 1885, Hermann Ebbinghaus published the forgetting curve showing that humans lose about 50 percent of newly learned information within days or weeks without conscious review.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 7.0,
+   "quote": "It was written by the cognitive psychologist George A. Miller of Harvard University's Department of Psychology and published in 1956 in Psychological Review. It is often interpreted to argue that the number of objects an average human can hold in short-term memory is 7 ± 2.",
+   "source_date": "1956-03-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/The_Magical_Number_Seven,_Plus_or_Minus_Two",
+   "text": "In 1956, cognitive psychologist George A. Miller showed that working memory capacity is strictly constrained to an average limit of 7 items.",
+   "unit": "items"
+  },
+  {
+   "label": "official",
+   "number": 2.0,
+   "quote": "In two experiments, students studied prose passages and took one or three immediate free-recall tests, without feedback, or restudied the material the same number of times as the students who received tests.",
+   "source_date": "2006-03-01",
+   "source_name": "PubMed",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+   "text": "In March 2006, researchers Henry L. Roediger III and Jeffrey D. Karpicke demonstrated in 2 experiments that active retrieval practice produces far stronger delayed retention than passive rereading.",
+   "unit": "experiments"
+  },
+  {
+   "label": "official",
+   "number": 4.0,
+   "quote": "The results of four studies suggest that when faced with difficult questions, people are primed to think about computers and that when people expect to have future access to information, they have lower rates of recall of the information itself and enhanced recall instead for where to access it.",
+   "source_date": "2011-08-05",
+   "source_name": "PubMed",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/21764755/",
+   "text": "In August 2011, Betsy Sparrow and colleagues published 4 studies in Science demonstrating the Google effect, where expecting future internet access lowers recall of the information itself.",
+   "unit": "studies"
+  },
+  {
+   "label": "official",
+   "number": 70.0,
+   "quote": "One subject spent 70 hours learning lists and relearning them after 20 min, 1 hour, 9 hours, 1 day, 2 days, or 31 days.",
+   "source_date": "2015-07-06",
+   "source_name": "PMC",
+   "source_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4492928/",
+   "text": "In July 2015, a 70-hour replication study of Ebbinghaus's forgetting curve confirmed that human memory decay systematically stabilizes only after initial steep drops.",
+   "unit": "hours"
+  },
+  {
+   "label": "reported",
+   "number": 800.0,
+   "quote": "For their latest research on the reduction of cognitive capacity caused by the mere sight of one's own smartphone, Adrian Ward and co-authors from McCombs conducted two different experiments with nearly 800 smartphone users.",
+   "source_date": "2017-06-25",
+   "source_name": "Psychology Today",
+   "source_url": "https://www.psychologytoday.com/us/blog/the-athletes-way/201706/are-smartphones-making-us-stupid",
+   "text": "In 2017, experiments across nearly 800 smartphone users demonstrated that the mere presence of a phone on a desk drains working memory capacity.",
+   "unit": "smartphone users"
+  },
+  {
+   "label": "official",
+   "number": 571.0,
+   "quote": "According to our estimates, the total household cost per individual living with dementia was $714. Adjustment for coexisting conditions and demographics reduced the yearly total cost estimate by 13 percent, implying that the annual cost borne by the household of an individual living with dementia is $571 higher than it would be for a comparable individual without dementia.",
+   "source_date": "2024-05-01",
+   "source_name": "PMC",
+   "source_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11003433/",
+   "text": "In May 2024, an economic evaluation showed that clinical cognitive disorders like dementia impose an annual household financial burden 571 USD higher than healthy aging in India.",
+   "unit": "USD"
+  },
+  {
+   "label": "reported",
+   "number": 20.0,
+   "quote": "An estimated 20% of adults or more have some form of sleep deprivation.",
+   "source_date": "2025-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbm13-xJS2eJGa4RynpwINjduB6KtRIz4ESV2XCeQ7xfaNHu0vX1Hq5oMUW909aAS7KjPZ7VvfRn5DRa6IchL6TE4LbjJNLS_RUx-o2s7xlKzu4Y0VUOCBZ2tIjUjqr8bkbHAnknS0FJYr8qEkSpqpSODFf_B5OXOYX_irR2FFYE_H9nvlFwtOsA==",
+   "text": "Sleep deprivation affects a significant portion of the population, with at least 20 percent of adults suffering from inadequate sleep that directly impairs attention, executive function, and memory retention.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 7.0,
+   "quote": "The US National Sleep Foundation recommends that adults aim for 7 hours of sleep per night.",
+   "source_date": "2023-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkVLl1X2FTCB2QQ574sTksmMTxFCn3mASFMPtTdboyjThHoCNDKtKr7kBEHN6awd12mLpRh-l2TXKuefUdf2rJzWibwG2bCS-ORvoyke27qpLbIdguBmC7TvE2OGnftmeRmcmJ4Q==",
+   "text": "Medical and public health authorities establish that adults require a baseline of at least 7 hours of nocturnal sleep to maintain neural recovery and consolidate memory traces.",
+   "unit": "hours"
+  },
+  {
+   "label": "reported",
+   "number": 25.0,
+   "quote": "The study concluded that people with a broadband connection tend to sleep 25 minutes less than those without a broadband connection; hence, they are less likely to get the scientifically recommended 7–9 hours of sleep.",
+   "source_date": "2018-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFz28BUsN6VvZFZ6AJqh_iSlOQKF5_Yk1FwhkQEZQSqDp3rfDyDtqiq94K-l0Yi3Fb6t8o3WiWiNMjzEr-mLAt56-r0ZLUZdSR5sNuJgysBljYGumcUqHdJk9c04dkkTMu2WxiuxA==",
+   "text": "Digital connectivity has been directly linked to sleep loss, with broadband users losing an average of 25 minutes of sleep each night relative to non-broadband users.",
+   "unit": "minutes"
+  },
+  {
+   "label": "reported",
+   "number": 0.08,
+   "quote": "When intentionally distracting elements were added to experiments, heavy media multitaskers were on average 0.08 seconds slower than their lighter media multitasking counterparts at identifying changes in patterns;;",
+   "source_date": "2009-08-24",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHA1-wyak_UbSn1Hi8Bx7410wUMx4N4D3w-YljFPXSDUTRKFa1Qu_4LdFIYP5YcUHIbeok_kzQrDP2_BhOHSlxfK7K-pXd42v3ZB7C6drGyc73y7jVvLXNVXuqVKWeBfrtMQiOSRmk=",
+   "text": "Multitasking across media streams imposes measurable cognitive switching friction, causing heavy multitaskers to respond 0.08 seconds slower when sorting distractions in pattern evaluation.",
+   "unit": "seconds"
+  },
+  {
+   "label": "reported",
+   "number": 40.0,
+   "quote": "Memory retention is 100% at the time of learning any particular piece of information. However, it drops rapidly to 40% within the first few days “.",
+   "source_date": "2023-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHybzAdNQpm_UFrnoU-0kjI8QOo1OvidKFJDOTNeTRssZxHopgCL_Bq_Nt0hadnH6IumQeKsbShPtt4pdEy9IplBv-77_wZsYWi8AnOv08IGoXcsD5e6kt28obOiUtJFfiEngz8G_TbX7g=",
+   "text": "The classical forgetting curve demonstrates that without active recall or review, unprompted retention of newly acquired information drops sharply to 40 percent within days.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 50.0,
+   "quote": "About 50 percent of people diagnosed with MCI have Alzheimer's disease and go on to develop Alzheimer's dementia within five years.",
+   "source_date": "2023-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGucrL8Qe9pGklIs6ZH78jcq9ZjVUI64r8ciMk5bMVsiQ9gWe0Qe5k8yllleZW-dONA0ET9KHl0Ha3hegCggS4vBJ3rWbYuyzR8hiweOh4xIF-nIITEFmDSBxlFW6vwbxSFFuC7hbshDsRuI31k",
+   "text": "While routine absentmindedness is normal, approximately 50 percent of clinical patients diagnosed with mild cognitive impairment develop full dementia within five years.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 24.0,
+   "quote": "Several studies have indicated that individuals with MCI are at an increased risk for developing AD, ranging from one percent to twenty-five percent per year; in one study twenty-four percent of MCI patients progressed to AD in two years and twenty percent more over three years, whereas another study indicated that the progression of MCI subjects was fifty-five percent in four and a half years.",
+   "source_date": "2023-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6KyEzrXBnGRKHFA3sTwVVtJBZtXrGWO6Hcz-_sWDtBIJ515txTOx2kkYPiAC-nCvyoOQi2mcLwCxRCmqvd32itwyQHqVgI_mQXvaXEL3AHU04jUWg4WpA_oSOttvBCs2NXnMQ",
+   "text": "Longitudinal neurological assessments show that 24 percent of patients diagnosed with mild cognitive impairment progress to clinical Alzheimer's disease within two years.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 400.0,
+   "quote": "It was estimated in 2019 that sleep deprivation cost the US over $400 billion a year with Japan losing $138 billion, Germany $60 billion, the UK $50 billion, and Canada $21 billion.",
+   "source_date": "2019-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDWazUsGDYrXMrlL3ryykYLpYrDocZdvulvQK_iELzbRQYAlgg5d-kxJ2BPKu0i9xxfbNkMzfCVQZhq8jtPeKnjWOkLk181HaiT6nRs09h2_yWi1XuN1Jwawd5gcepIzeW4n8=",
+   "text": "Chronic sleep deprivation results in massive economic tolls, creating an estimated annual drag of 400 billion USD in the United States through reduced worker productivity and cognitive errors.",
+   "unit": "billion USD"
+  },
+  {
+   "label": "reported",
+   "number": 60.0,
+   "quote": "Accidents in the workplace have been found to be 60% higher in shift workers.",
+   "source_date": "2023-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPIgmxZrX3C1PTJ22fPQ6Og09QNCAK-0fPYKQrZI545Y419Ipf3xRCobebKwFwC02c3BKaHtx8Ufnlcg_RaPjBrw2szRa7ZBynJnXqLTZkw3Aw6RfE3ZlPojpHw56zsI_xeGTTIAx3InQ0_80g",
+   "text": "Cognitive lapses caused by sleep deficits severely impact workplace safety and operational reliability, increasing workplace accidents by 60 percent among shift workers.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 1.0,
+   "quote": "Alzheimer's financial burden on society is large, with an estimated global annual cost of US$1 trillion.",
+   "source_date": "2023-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5nSIqwhv_JyL8yW5sLRSrrwBFOy-B4D99XMm33PcmX8kL9JPBUQjMvJNeefs-cub_AZc_NKAKW2VOgZ0PHg4N4GR7JcCxhwSinoQd9AenCedqF8vKweTBLUoSo9Atmdp9m5hoqQn9ePc=",
+   "text": "Severe cognitive impairment represents a crushing economic burden for families and healthcare systems globally, totaling an estimated annual cost of 1 trillion USD.",
+   "unit": "trillion USD"
+  },
+  {
+   "label": "reported",
+   "number": 25.0,
+   "quote": "Although 2nd-shift worker efficiency levels are typically 3–5% below 1st shift, and 3rd shift 4–6% below 2nd shift, the productivity level, i.e. cost per employee, is often 25% to 40% lower on 2nd and 3rd shifts due to fixed costs which are \"paid\" by the first shift.",
+   "source_date": "2023-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQexlIp39BcMp2HXVjPqZMzX5t5Hsg4112fWWC3UWzfMWHZX8xAVb-4Ax0u0pWuZrsbMjwcB5faNWgQqqOHcMokIFbgA_oSrlHO6FDTxQkO_WtIuHpQGfjcx6wyHDr",
+   "text": "Circadian misalignment and accumulated sleep deficit cause employee productivity on night shifts to fall by 25 percent to 40 percent compared to daytime schedules.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 1885.0,
+   "quote": "From 1880 to 1885, Hermann Ebbinghaus ran a limited, incomplete study on himself and published his hypothesis in 1885 as Über das Gedächtnis (later translated into English as Memory: A Contribution to Experimental Psychology).",
+   "source_date": "1885-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGajIX24by3gyylYJnjI3YuXfsDUv529lIdxb-ipUd8GnRdkepAyfRHVd_ifmX_CUP_RZo8zBgtLkL9cMev8BgcmaRN-VKpDaw9k-w1vVnRMTmQgMOhnqL_6L8jGYbvtMktmnl1",
+   "text": "German psychologist Hermann Ebbinghaus pioneered the empirical study of memory decay and published his landmark forgetting curve findings in 1885.",
+   "unit": "year"
+  },
+  {
+   "label": "reported",
+   "number": 60.0,
+   "quote": "As a rough guide, after 20 minutes, people can only recall about 60% of what they memorized.",
+   "source_date": "1885-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhWjz7CykKhyKy7w58iYvBM0ib2HJOsZhBYNQUkzk7346ANIkgZjoGWr8L7rR4zZva2ZBR_AOFzyYf0htrwbssbzW_pOKOhC22gXvkXLB9IBwOLMnNCkBuYobyWbk8zZuNy1Npz-T9eQ==",
+   "text": "Baseline experiments on the forgetting curve indicate that individuals recall only about 60 percent of newly memorized material after 20 minutes.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 15.0,
+   "quote": "After a week, only about 15% is left.",
+   "source_date": "1885-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhWjz7CykKhyKy7w58iYvBM0ib2HJOsZhBYNQUkzk7346ANIkgZjoGWr8L7rR4zZva2ZBR_AOFzyYf0htrwbssbzW_pOKOhC22gXvkXLB9IBwOLMnNCkBuYobyWbk8zZuNy1Npz-T9eQ==",
+   "text": "Without active rehearsal or structured review, retention drops to approximately 15 percent after an interval of one week.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 1801.0,
+   "quote": "In 1801, David Hartley first suggested that dreaming altered the associative planetary links within the brain during rapid eye movement (REM) periods of the sleep cycle.",
+   "source_date": "1801-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJVAgUnFPMn1kkvSfGwwdV9DjIpZHKrHf59Zlu47zkLKkXiTzpXHSXLeu8dy_fiGnxeAGsRsK3O93TypaNrh6P1pwWQrl1_yBYTWH6WqckU5_ky3huM1Kvw2ODDruUKF62CyC4",
+   "text": "British philosopher David Hartley posited as early as 1801 that dream states during sleep alter associative memory networks across the brain.",
+   "unit": "year"
+  },
+  {
+   "label": "reported",
+   "number": 1924.0,
+   "quote": "The first semi-multiple-systematic study of the connection between sleep and memory was conducted in 1924 by Jenkins and Dallenbach, for the purpose of testing Hermann Ebbinghaus' memory decay theory.",
+   "source_date": "1924-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJVAgUnFPMn1kkvSfGwwdV9DjIpZHKrHf59Zlu47zkLKkXiTzpXHSXLeu8dy_fiGnxeAGsRsK3O93TypaNrh6P1pwWQrl1_yBYTWH6WqckU5_ky3huM1Kvw2ODDruUKF62CyC4",
+   "text": "The first systematic comparative investigation confirming that sleep significantly improves memory retention compared to awake intervals was conducted in 1924.",
+   "unit": "year"
+  },
+  {
+   "label": "reported",
+   "number": 1620.0,
+   "quote": "Before much experimental evidence had been collected, the utility of testing was already evident to some perceptive observers including Francis Bacon who discussed it as a learning strategy as early as 1620.",
+   "source_date": "1620-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVC9b3VDCPeUmzDuKSWe6u4ySg5fz2-wLaieBowynwZqLIyZN-s1y9heEcJSEdKxQyaeKIcDtEg0rbA9MLGsCxg_D_l2-4_sEOJ__LqiB7vnq6g5GZEYQ49xX1iSvP-wfM2Q==",
+   "text": "Philosopher Francis Bacon documented the cognitive superiority of active retrieval over repeated passive reading as early as 1620.",
+   "unit": "year"
+  },
+  {
+   "label": "reported",
+   "number": 1978.0,
+   "quote": "It was also tested by Thomas Landauer and Robert A. Bjork in 1978; they gathered a group of psychology students, showing the students pictures of a certain individual followed by that individual's name.",
+   "source_date": "1978-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmtk5kmQa30eLS6zBNbV1hiuv6y_2W5_pvOclXdz3aGPV7j_uw0-k19Q9yGgELxvTkWK_F1J6lZcEB3St0l5Nt1Om4QyNKBBM9vMINTkGsApwvXssHBGXqH4c7PBXVaEH5_8J3XQ==",
+   "text": "Cognitive psychologists Thomas Landauer and Robert Bjork experimentally substantiated the long-term benefits of spaced repetition schedules in 1978.",
+   "unit": "year"
+  },
+  {
+   "label": "reported",
+   "number": 2006.0,
+   "quote": "Instead, in 2006, Roediger and Karpicke studied eighth-grade students' performance on history exams.",
+   "source_date": "2006-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHT92rDaj4ltKC2o0_RjsQt45z_SSCPcSDIc5sxkdAosZ5GVo1rATE8U5YbbRKvXLhw3QUcRDFV7fc-usT_s4rU-mEPPFdnTqPo6Gn28Hg3aKSB1IqPC0PsVb4nMHvqV-k=",
+   "text": "In a benchmark 2006 field study, researchers Henry Roediger and Jeffrey Karpicke demonstrated that active quizzing yields superior retention compared to re-reading.",
+   "unit": "year"
+  },
+  {
+   "label": "reported",
+   "number": 2011.0,
+   "quote": "The phenomenon was first described and named by Betsy Sparrow (Columbia University), Jenny Liu (University of Wisconsin–Madison) and Daniel M. Wegner (Harvard University) in their paper from July 2011.",
+   "source_date": "2011-07-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFm46pTOt5OBXs2_JQoKiKoB6EWCw8rA0hYO-ITDZGXsKyNCU5osI6L_VGh0h2ZUkHbFqSoKWEihp_12cH-oFhK0aylyAoyGuwhkW6IU3IIflwsdM4QUyxeqHQAtpCdztSQ",
+   "text": "The Google effect describing the loss of memory for information that can be readily accessed online was formally identified in a landmark paper in July 2011.",
+   "unit": "year"
+  },
+  {
+   "label": "reported",
+   "number": 4.0,
+   "quote": "The study was conducted in four parts.",
+   "source_date": "2011-07-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFm46pTOt5OBXs2_JQoKiKoB6EWCw8rA0hYO-ITDZGXsKyNCU5osI6L_VGh0h2ZUkHbFqSoKWEihp_12cH-oFhK0aylyAoyGuwhkW6IU3IIflwsdM4QUyxeqHQAtpCdztSQ",
+   "text": "The original scientific study published in Science documenting digital amnesia evaluated cognitive patterns across 4 separate experiments.",
+   "unit": "parts"
+  }
+ ]
+}

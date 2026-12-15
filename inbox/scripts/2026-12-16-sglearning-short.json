@@ -1,0 +1,320 @@
+{
+ "script": {
+  "cards": [],
+  "carousel": false,
+  "scenes": [
+   {
+    "facts_used": [
+     7
+    ],
+    "label": "StatPearls",
+    "visual": {
+     "card": null,
+     "prompt": "Steaming glass of masala chai beside a cup of coffee on a sunny kitchen counter.",
+     "type": "art"
+    },
+    "vo": "Chai-coffee neend ko bhagaati nahi, sirf thakaan ka signal chhupa deti hai. Aur uska aadha asar lagbhag 5 ghante tak bacha rehta hai."
+   },
+   {
+    "facts_used": [
+     10
+    ],
+    "label": "PubMed",
+    "visual": {
+     "card": null,
+     "prompt": "A sleepy student yawning at a study table, afternoon light.",
+     "type": "art"
+    },
+    "vo": "Subah se dimaag mein adenosine naam ka kemikal jamta rehta hai. Jitna zyada jamta hai, utni zyada neend aati hai."
+   },
+   {
+    "facts_used": [
+     10
+    ],
+    "label": "PubMed",
+    "visual": {
+     "card": null,
+     "prompt": "Coloured marbles rolling into small cups on a board and blocking them, macro shot.",
+     "type": "art"
+    },
+    "vo": "Caffeine ki shakl adenosine jaisi hoti hai. Woh dimaag ke unhi taalon mein ghus kar baith jaata hai, jahan adenosine ko baithna tha."
+   },
+   {
+    "facts_used": [
+     10
+    ],
+    "label": "PubMed",
+    "visual": {
+     "card": null,
+     "prompt": "A realistic anatomical brain model on a white table, slowly turning, bright light.",
+     "type": "art"
+    },
+    "vo": "Ek study ke mutabiq, din bhar chai-coffee peene se dimaag ke aise 50 percent tak taale caffeine gher leta hai."
+   },
+   {
+    "facts_used": [
+     6
+    ],
+    "label": "StatPearls",
+    "visual": {
+     "card": null,
+     "prompt": "An office worker sipping coffee and sitting up straighter, alert, bright office.",
+     "type": "art"
+    },
+    "vo": "Taala band, toh thakaan ka sandesh pahunchta hi nahi. Isiliye cup peene ke 30 se 45 minute mein aap taaza mehsoos karte hain."
+   },
+   {
+    "facts_used": [
+     10
+    ],
+    "label": "PubMed",
+    "visual": {
+     "card": null,
+     "prompt": "A wall clock moving through the afternoon, time-lapse, a half-finished cup on the desk.",
+     "type": "art"
+    },
+    "vo": "Lekin twist yahan hai. Adenosine banna band nahi hota, woh peeche line mein khada hokar jamta rehta hai."
+   },
+   {
+    "facts_used": [
+     10
+    ],
+    "label": "PubMed",
+    "visual": {
+     "card": null,
+     "prompt": "A person's head nodding forward over an open book in the evening.",
+     "type": "art"
+    },
+    "vo": "Caffeine utarte hi woh jama hua adenosine ek saath taalon par aa jaata hai. Isiliye shaam ko achanak bhaari thakaan aati hai."
+   },
+   {
+    "facts_used": [
+     7
+    ],
+    "label": "StatPearls",
+    "visual": {
+     "card": null,
+     "prompt": "A man lying awake in bed at night, eyes open, staring at the ceiling.",
+     "type": "art"
+    },
+    "vo": "Aur caffeine jaldi jaata bhi nahi. Ek aam vayask ke sharir mein uski aadhi maatra lagbhag 5 ghante baad bhi bachi rehti hai."
+   },
+   {
+    "facts_used": [
+     0,
+     9
+    ],
+    "label": "Wikipedia",
+    "visual": {
+     "card": null,
+     "prompt": "Two people drinking coffee side by side, one yawning, one fully alert, bright cafe.",
+     "type": "art"
+    },
+    "vo": "Yeh har kisi mein alag hai, 3 se 7 ghante tak. Garbhavastha ke aakhri mahino mein yeh 15 ghante tak khinch sakta hai."
+   },
+   {
+    "facts_used": [
+     7
+    ],
+    "label": "StatPearls",
+    "visual": {
+     "card": null,
+     "prompt": "A phone screen glowing in a dark bedroom late at night, the room still lit.",
+     "type": "art"
+    },
+    "vo": "Matlab shaam ki coffee ka aadha hissa, sone ke waqt bhi aapke dimaag ke taalon par baitha ho sakta hai."
+   },
+   {
+    "facts_used": [
+     11
+    ],
+    "label": "PMC - NIH",
+    "visual": {
+     "card": null,
+     "prompt": "A bedside lamp being switched off at night, warm light.",
+     "type": "art"
+    },
+    "vo": "Ek study mein shaam ko lagbhag 200 milligram caffeine lene par sharir ki neend wali ghadi, melatonin, kareeb 40 minute peeche khisak gayi."
+   },
+   {
+    "facts_used": [
+     7
+    ],
+    "label": "StatPearls",
+    "visual": {
+     "card": null,
+     "prompt": "A person waking fresh and stretching by a sunny window.",
+     "type": "art"
+    },
+    "vo": "Toh neend chai-coffee se bhaagti nahi, bas line mein intezaar karti hai. Aap din ki aakhri chai kitne baje peete hain?"
+   }
+  ],
+  "hook": "Chai-coffee neend ko bhagaati nahi, sirf thakaan ka signal chhupa deti hai.",
+  "end_question": "Us dost ko bhejo jo raat ko coffee peekar kehta hai neend aa jayegi.",
+  "title": "Chai-coffee se *neend* kyun bhaagti hai? ☕",
+  "thumbnail": {
+   "name": "CAFFEINE",
+   "name_hi": "कैफीन",
+   "scene": "A steaming cup of chai and a cup of coffee in front of a wide-awake face at night, a clock showing late hours behind",
+   "words": [
+    "5 HOURS",
+    "MYTH?"
+   ],
+   "words_hi": [
+    "5 घंटे",
+    "झूठ?"
+   ]
+  },
+  "captions": {
+   "instagram": {
+    "caption": "Chai-coffee neend ko bhagaati nahi, sirf thakaan ka signal chhupa deti hai. ☕\nCaffeine dimaag ke adenosine wale taale band karta hai, aur uska aadha asar lagbhag 5 ghante rehta hai.\nAap din ki aakhri chai kitne baje peete hain?\nUs dost ko bhejo jo raat ko coffee peekar kehta hai neend aa jayegi.",
+    "hashtags": [
+     "#SeedhiBaat",
+     "#LearningWithSG",
+     "#PaiseKiKhabar",
+     "#MoneyTipsHindi",
+     "#HinglishFinance"
+    ]
+   },
+   "threads": {
+    "text": "Chai-coffee neend nahi bhagaati, thakaan ka signal chhupati hai. Caffeine ka aadha asar lagbhag 5 ghante rehta hai. Aap aakhri chai kitne baje peete hain? #PaiseKiKhabar #MoneyTipsHindi"
+   },
+   "youtube": {
+    "chapters": [],
+    "description": "Chai-coffee neend ko bhagaati nahi: caffeine dimaag mein adenosine ke taale band kar deta hai. 30 se 45 minute mein asar, lagbhag 5 ghante mein aadha, aur shaam ki coffee se melatonin 40 minute peeche.",
+    "tags": [
+     "science",
+     "caffeine",
+     "sleep",
+     "chai",
+     "coffee",
+     "human body",
+     "hindi science"
+    ],
+    "title": "Chai-coffee se neend kyun bhaagti hai? 5 ghante ka sach"
+   }
+  }
+ },
+ "facts": [
+  {
+   "label": "reported",
+   "number": 5.0,
+   "quote": "In healthy adults, caffeine's half-life is between 3 and 7 hours.",
+   "source_date": "2026-12-15",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCncBBQzojDPxIUvrbcmHXwTYs7-KJ_kcMnubqX7rPz8fTYNs_DutFd_O9C2sLkI_WY_n4g6nlTb0UKfoU1x1kW-YW4YQCL_TQETxGzBC2mIzUfV2_-RMROfyn4Q==",
+   "text": "In healthy adults, the biological half-life of caffeine typically ranges between 3 and 7 hours.",
+   "unit": "hours"
+  },
+  {
+   "label": "official",
+   "number": 300.0,
+   "quote": "Essential Composition: It shall contain not less than 145mg per liter and not more than 300 mg per litre total caffeine from whatever sources it may be derived in the formulation of the product.",
+   "source_date": "2016-11-04",
+   "source_name": "FSSAI",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0yM2ho7CSOE-CsmNm_DZtcvodbR1A5mOWyby40a-9C4Xw-GlrCdc6SbzBh9cmPQowMCNE4Fzz6Awlc09f6VQQqLbS4yFECh0f3qJpgjpIteiHd3Z2e80KYnPI5JwS4pKQq45kzbUhzvV_EVtEAhfqZ5KCLD6xctiGRV2kFFXpdg==",
+   "text": "The Food Safety and Standards Authority of India sets an upper statutory limit of 300 milligrams per litre for caffeine in commercial caffeinated beverages.",
+   "unit": "mg/l"
+  },
+  {
+   "label": "reported",
+   "number": 56.0,
+   "quote": "Smoking tobacco has been shown to increase caffeine clearance by 56% as a result of polycyclic aromatic hydrocarbons inducing the CYP1A2 enzyme.",
+   "source_date": "2026-12-15",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhW3T-Sph2A1aWgj49oaU3sEk_iineEpCpph_mSEZwk_sTU3BFdNsjl8h2GsQQ_kZ-1fall780ssCbFg8XZ3HqZaOQep9uD--OJv1xP9knVmZBGgg4UlSBcQmh",
+   "text": "Cigarette smoking accelerates metabolic clearance of caffeine in the human body by 56 percent via enzyme induction.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 40.0,
+   "quote": "Birth control pills can extend the half-life of caffeine by as much as 40%, requiring greater attention to caffeine consumption.",
+   "source_date": "2026-12-15",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhW3T-Sph2A1aWgj49oaU3sEk_iineEpCpph_mSEZwk_sTU3BFdNsjl8h2GsQQ_kZ-1fall780ssCbFg8XZ3HqZaOQep9uD--OJv1xP9knVmZBGgg4UlSBcQmh",
+   "text": "Oral contraceptive medications can lengthen caffeine elimination half-life by up to 40 percent in women.",
+   "unit": "pct"
+  },
+  {
+   "label": "official",
+   "number": 11.09,
+   "quote": "In urban India, the contribution of food in MPCE in 2023-24 has been about 40% and similar to rural India, the contribution of beverages, refreshments and processed food has been the highest (11.09%) in food expenditure followed by milk & milk products (7.19%) and vegetables (4.12%).",
+   "source_date": "2025-01-30",
+   "source_name": "PIB",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtkAiO9uTVuE1mnkgdskn1Ws8ER0TPi5P0BZKndQ0gdLnWX77iYsorAdIJI8wOV4Gl31sgKN2szzb4zlfzMGvFxwhclGU_0mM6aE7EAIJGVbM76RrIrIBuGrGCioZ8NoUrv98fu6z7xeXMbPS3J7w=",
+   "text": "Urban Indian households allocate 11.09 percent of their total monthly consumption expenditure to beverages, refreshments, and processed foods.",
+   "unit": "pct"
+  },
+  {
+   "label": "official",
+   "number": 406.0,
+   "quote": "beverages, refreshments, processed food#. 406. 776. 9.84. 11.09",
+   "source_date": "2024-12-27",
+   "source_name": "MoSPI",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxjR30eNEYEcqFsq-u0n8iOxOTrzlhWdsk-z_MrRbUaySYA2RPzb1lnKFnOtbPyz9FXSm9KXCcTeVisO8-TY80-r66dVBAN4cOZPhmVilUtaFtmRKGxDIjsqklG-q3dTZqvSRtAYYBEeikSZxm-qvAhvZ_mJoxsZZhxGONv8nlYcpDmrAGo_BV0NtXCWYvnHcw2KElCQ==",
+   "text": "Rural Indian consumers spent an average of 406 rupees per capita every month on beverages, refreshments, and processed items in 2023-24.",
+   "unit": "INR"
+  },
+  {
+   "label": "official",
+   "number": 30.0,
+   "quote": "Following oral ingestion, caffeine is rapidly and completely absorbed, with peak plasma concentrations achieved within 30 to 45 minutes.",
+   "source_date": "2025-12-13",
+   "source_name": "StatPearls - NCBI Bookshelf",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEy0u7ya7qBtSBB1JKHu7UdIP6jayg8UDlRA5RD0ojxW5NJba_GB7ztjaFsEayqFEw6husZyCT379KL4XH3tPz1QRdIQKM_9Tak148SiyHys3ZvX3coHZe5IskWDcF1RV9OrSw=",
+   "text": "Peak plasma concentrations of caffeine are achieved within 30 to 45 minutes following oral ingestion.",
+   "unit": "minutes"
+  },
+  {
+   "label": "official",
+   "number": 5.0,
+   "quote": "Excretion: Although the half-life of caffeine in the average adult is approximately 5 hours, multiple factors can influence the metabolism and duration.",
+   "source_date": "2024-05-29",
+   "source_name": "StatPearls - NCBI Bookshelf",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJLQvIuvyKlD9_QbIG7_xCU0x1RoU6qzs_YoPd9hbLTqUSI4pkysjqQrHFEVLQFTVcuJSuN7kiYRPXCXXX11GC2hpY9RuDUB8vlkOE_vQDGEupFlQzaI7pYeVqo2BFZThHGrc=",
+   "text": "The elimination half-life of caffeine in the average healthy adult is approximately 5 hours.",
+   "unit": "hours"
+  },
+  {
+   "label": "official",
+   "number": 50.0,
+   "quote": "In smokers, the half-life is reduced by up to 50% compared to nonsmokers.",
+   "source_date": "2024-05-29",
+   "source_name": "StatPearls - NCBI Bookshelf",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJLQvIuvyKlD9_QbIG7_xCU0x1RoU6qzs_YoPd9hbLTqUSI4pkysjqQrHFEVLQFTVcuJSuN7kiYRPXCXXX11GC2hpY9RuDUB8vlkOE_vQDGEupFlQzaI7pYeVqo2BFZThHGrc=",
+   "text": "In tobacco smokers, the clearance half-life of caffeine is reduced by up to 50 percent compared to non-smokers.",
+   "unit": "pct"
+  },
+  {
+   "label": "official",
+   "number": 15.0,
+   "quote": "Conversely, pregnant patients, especially in the final trimester, may experience a prolonged half-life of up to 15 hours.",
+   "source_date": "2024-05-29",
+   "source_name": "StatPearls - NCBI Bookshelf",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJLQvIuvyKlD9_QbIG7_xCU0x1RoU6qzs_YoPd9hbLTqUSI4pkysjqQrHFEVLQFTVcuJSuN7kiYRPXCXXX11GC2hpY9RuDUB8vlkOE_vQDGEupFlQzaI7pYeVqo2BFZThHGrc=",
+   "text": "During the final trimester of pregnancy, caffeine clearance slows dramatically, extending its half-life up to 15 hours.",
+   "unit": "hours"
+  },
+  {
+   "label": "reported",
+   "number": 50.0,
+   "quote": "Given a biologic half-life of about 5 h, caffeine might therefore occupy up to 50% of the cerebral A(1)AR when caffeinated beverages are repeatedly consumed during a day.",
+   "source_date": "2012-09-10",
+   "source_name": "PubMed",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRgOmLIOTQ5T5O8jCkctgbn0xCeaNMnALSKHAzj4WNBOHyVjskGROjjmcPH1Var0eesRNr2EkxGYw2Vl8qzVYiqivheDqRBtRiGnTOo0MFyyJvPFSvrxX6OWk_fdkDDw==",
+   "text": "Caffeine can occupy up to 50 percent of cerebral A1 adenosine receptors when caffeinated beverages are consumed repeatedly during a day.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 40.0,
+   "quote": "In humans, ~200 mg caffeine ingested in the early evening delayed the endogenous melatonin rhythm by roughly 40 min, nearly half of the delay caused by bright",
+   "source_date": "2022-08-01",
+   "source_name": "PMC - NIH",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfKgeG6npo6AN-sZ4emydg-lVdhEiKhXEiSTJAcH9WgGyE10AzIQxmLhd5-lPQJMvj77-J1n534ImjM-IytLLRuz0c5S_kTzsMbHBqYbItwSWZY-yijBqwv9EgCkcWsw8oyMSFwNs9",
+   "text": "Ingestion of approximately 200 milligrams of caffeine in the early evening delayed the endogenous melatonin circadian phase by about 40 minutes.",
+   "unit": "minutes"
+  }
+ ]
+}
