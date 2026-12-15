@@ -437,6 +437,8 @@ def _session_script(piece: Piece, deps: "Deps", root: Path, prior: list) -> dict
     except Exception as e:                                         # noqa: BLE001  a broken file never stops the video
         pieces.save(pieces.transition(piece, piece.status, f"session script unreadable: {type(e).__name__}: {str(e)[:120]}"), root)
         return None
+    own = lint.script_text(piece) if piece.script else None          # 15 Dec 2026: a corrected script was turned down as 'too close' to
+    prior = [x for x in prior if x != own]                           # its own first version, and a fallback wrote another topic
     if facts:
         piece.facts = facts
     if got.get("topic") and not piece.topic:                         # a video the engine has not started yet: its topic comes with the script

@@ -885,3 +885,17 @@ def test_a_session_script_that_fails_the_checks_is_tried_once_then_the_usual_wri
     assert calls["write"] == 1 and p.writer == "claude"                 # the usual writer wrote it, the same run
     p.status, p.script = "planned", None
     assert pipeline._session_script(p, d, tmp_path, []) is None         # the same file is not tried again
+
+
+def test_a_corrected_session_script_is_not_turned_down_as_too_close_to_its_own_first_version(tmp_path):
+    from engine import lint
+    p = _piece("long")
+    p.script, p.status = good_script(), "planned"
+    first = lint.script_text(p)
+    seen = []
+    d, _calls = deps(tmp_path, lint=lambda piece, prior: seen.append(list(prior)) or [])
+    f = tmp_path / "inbox" / "scripts" / f"{p.id}.json"
+    f.parent.mkdir(parents=True)
+    f.write_text(json.dumps({"script": good_script()}))
+    assert pipeline._session_script(p, d, tmp_path, [first, "another video"]) is not None
+    assert seen == [["another video"]]
