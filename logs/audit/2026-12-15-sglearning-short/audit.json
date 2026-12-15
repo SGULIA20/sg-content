@@ -1,0 +1,39 @@
+{
+ "score": 6,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 67,
+   "kind": "narration",
+   "what": "Spoken word 'bante' used instead of 'bate' for divided opinions.",
+   "fix": "Re-record line using 'bate hue hain'."
+  },
+  {
+   "at": 107,
+   "kind": "captions",
+   "what": "Caption displays 'bante hue' following the mispronunciation.",
+   "fix": "Update subtitle to 'bate hue'."
+  },
+  {
+   "at": 118,
+   "kind": "captions",
+   "what": "Typo in caption displaying 'spunge'.",
+   "fix": "Correct spelling to 'sponge'."
+  },
+  {
+   "at": 38,
+   "kind": "picture-words",
+   "what": "Tree frog visual deviates from the car tire tread analogy.",
+   "fix": "Show wet tire tread channeling water."
+  },
+  {
+   "at": 54,
+   "kind": "picture-words",
+   "what": "Fisherman visual poorly represents a German laboratory replication study.",
+   "fix": "Replace with laboratory or controlled test B-roll."
+  }
+ ],
+ "strongest": "The animated anatomical diagram at 00:11 clearly explains vasoconstriction relative to the script.",
+ "weakest": "The stock footage of a fisherman during the mention of German researchers weakens visual context.",
+ "lines_heard": 12
+}

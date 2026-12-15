@@ -144,12 +144,101 @@
  ],
  "id": "2026-12-15-sglearning-short",
  "ids": {
+  "audit": {
+   "faults": 5,
+   "score": 6,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-12-14",
    "drafts": 3,
    "research": 1
   },
-  "drafts": 3
+  "cost": {
+   "inr": 3.0,
+   "usd": 0.0,
+   "voice": 12
+  },
+  "drafts": 3,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.07,
+    "luma": 91.6
+   },
+   "cuts_per_10s": 2.5,
+   "dark_share": 0.03,
+   "lifted": 1.192,
+   "luma": 105.0,
+   "seconds": 87,
+   "slow": [
+    [
+     2,
+     0.62
+    ],
+    [
+     4,
+     0.47
+    ],
+    [
+     5,
+     0.57
+    ],
+    [
+     6,
+     0.44
+    ],
+    [
+     7,
+     0.51
+    ],
+    [
+     8,
+     0.57
+    ],
+    [
+     9,
+     0.45
+    ],
+    [
+     10,
+     0.61
+    ],
+    [
+     11,
+     0.63
+    ]
+   ]
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Dreamer"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 0,
+   "photos": 0,
+   "repainted": [],
+   "seconds": []
+  },
+  "scene_clips": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "seconds": [],
+  "session_script": "48ae639ecd85",
+  "sound": "track"
  },
  "kind": "short",
  "publish_day": "2026-12-15",
@@ -159,12 +248,14 @@
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci1nxKBC4u2jd6vkiBh1e, path: /v1/messages, type: invali",
   "try 2: send: the send line is longer than 14 words",
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci1o1zwSn8Bzbh3xtgGR6, path: /v1/messages, type: invali",
-  "try 3: length: 112 words, allowed 200-330; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken"
+  "try 3: length: 112 words, allowed 200-330; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken",
+  "script written by Claude in a session (founder's plan)",
+  "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: narration: Spoken word 'bante' used instead of 'bate' for divided opinions. -> Re-record line using 'bate hue hain'.; captions: Caption displays 'bante hue' following the mispronunciation. -> Update subtitle to 'bate hue'.; captions: Typo in caption displaying 'spunge'. -> Correct spelling to 'sponge'.; picture-words: Tree frog visual deviates from the car tire tread analogy. -> Show wet tire tread channeling water.; picture-words: Fisherman visual poorly represents a German laboratory replication study. -> Replace with laboratory or controlled test B-roll."
  ],
  "script": {
   "captions": {
    "instagram": {
-    "caption": "Paani mein ungliyan skin mein paani bharne se nahi sikudti. Yeh aapke nervous system ka ek automatic reflex hai. Share karo us dost ko jo swimming ke baad ungliyan dekhta hai.",
+    "caption": "Paani mein ungliyan paani peekar nahi sikudti. 🌊\nYeh aapke nervous system ka signal hai: 1935 mein pata chala ki jin ungliyon ki nas toot jaaye, woh sikudti hi nahi.\nPakad ke liye? 2013 mein haan, 2014 mein na, 2021 mein phir haan.\nAapko kya lagta hai, pakad ke liye ya ittefaq?\nUs dost ko bhejo jo kehta hai ungliyan paani pee leti hain.",
     "hashtags": [
      "#SeedhiBaat",
      "#LearningWithSG",
@@ -174,11 +265,11 @@
     ]
    },
    "threads": {
-    "text": "Paani mein ungliyan paani bharne se nahi sikudti, balki nervous system ke reflex se sikudti hain. Kya aapko lagta hai isse grip behtar hoti hai? #PaiseKiKhabar #MoneyTipsHindi"
+    "text": "Paani mein ungliyan paani peekar nahi, nas ke signal se sikudti hain. 1935 mein saboot mila: kati nas wali ungli sikudti hi nahi. Pakad ke liye hain ya ittefaq? #PaiseKiKhabar #MoneyTipsHindi"
    },
    "youtube": {
     "chapters": [],
-    "description": "Paani mein ungliyan skin mein paani bharne se nahi sikudti. Yeh nervous system ka reflex hai jo blood vessels ko shrink karta hai. Share karo us dost ko jo swimming ke baad ungliyan dekhta hai.",
+    "description": "Paani mein ungliyan paani peekar nahi sikudti. Nervous system khoon ki naliyon ko sikodta hai aur skin simat jaati hai. 1935 ka saboot, 2013 ka Newcastle test, 2014 ka ulta nateeja aur 2021 ki nayi study.",
     "tags": [
      "science",
      "human body",
@@ -188,119 +279,164 @@
      "facts",
      "hindi science"
     ],
-    "title": "Ungliyan paani mein kyun sikudti hain? 12% grip"
+    "title": "Paani mein ungliyan kyun sikudti hain? 1935 ka saboot"
    }
   },
   "cards": [],
   "carousel": false,
-  "end_question": "Yeh us dost ko bhejo, jo swimming ke baad sikudi ungliyan dekhta hai.",
-  "hook": "Paani mein ungliyan skin mein paani bharne se nahi sikudti.",
+  "end_question": "Us dost ko bhejo jo kehta hai ungliyan paani pee leti hain.",
+  "hook": "Paani mein ungliyan isliye nahi sikudti ki skin paani pee leti hai.",
   "scenes": [
    {
     "facts_used": [
      0
     ],
-    "label": null,
+    "label": "Wikipedia",
     "visual": {
      "card": null,
-     "prompt": "A close-up view of human fingertips submerged in clear water with tiny air bubbles, showing wrinkled skin ridges.",
+     "prompt": "Close-up of wrinkled human fingertips just lifted out of clear bath water, droplets falling, bright daylight.",
      "type": "art"
     },
-    "vo": "Paani mein ungliyan skin mein paani bharne se nahi sikudti."
+    "vo": "Paani mein ungliyan isliye nahi sikudti ki skin paani pee leti hai. Bachpan se yahi suna hai, lekin yeh soch ulti hai."
    },
    {
     "facts_used": [
      0
     ],
-    "label": null,
+    "label": "Wikipedia",
     "visual": {
      "card": null,
-     "prompt": "A cutaway illustration of a human fingertip showing subcutaneous layers and tiny blood vessels.",
+     "prompt": "Glowing illustration of nerves in a human hand sending a signal to the fingertips, bright clean background.",
      "type": "art"
     },
-    "vo": "Aapko lagta hoga skin phool gayi, lekin sach bilkul ulta hai."
+    "vo": "Asli wajah aapka nervous system hai. Ungliyan der tak paani mein rahein, toh woh andar ki khoon ki naliyon ko sikodne ka signal bhejta hai."
    },
    {
     "facts_used": [
      0
     ],
-    "label": null,
+    "label": "Wikipedia",
     "visual": {
      "card": null,
-     "prompt": "An anatomical drawing showing nervous system pathways connecting the spinal cord down to hand fingertips.",
+     "prompt": "Macro view of a fingertip's skin folding into ridges like ripples, soft bright light.",
      "type": "art"
     },
-    "vo": "Asal mein, hamara nervous system ungliyon ki khoon naliyan sikod deta hai."
+    "vo": "Andar ka hissa thoda kam ho jaata hai, aur upar ki skin us par simat kar lehron jaisi jhurriyan bana leti hai."
    },
    {
     "facts_used": [
-     0
+     0,
+     6
     ],
-    "label": null,
+    "label": "Wikipedia",
     "visual": {
      "card": null,
-     "prompt": "A medical clinic setting where a doctor gently tests the sensation on a patient's hand.",
+     "prompt": "A 1930s hospital ward with a doctor examining a patient's hand in a basin of water, warm daylight, vintage look.",
      "type": "art"
     },
-    "vo": "Agar haath ki nerve damage ho, toh ungli paani mein bilkul nahi sikudti."
+    "vo": "Iska saboot 1935 mein mila. Doctor Lewis aur Pickering ne dekha ki jin mareezon ki ungli ki nas toot chuki thi, unki ungliyan paani mein sikudti hi nahi thin."
    },
    {
     "facts_used": [
-     3
+     1,
+     7
     ],
-    "label": null,
+    "label": "Wikipedia",
     "visual": {
      "card": null,
-     "prompt": "Two hands under clear water rapidly picking up wet glass marbles from a glass bowl.",
+     "prompt": "A modern clinic, a patient's hand resting in a bowl of warm water while a doctor watches a timer, bright daylight.",
      "type": "art"
     },
-    "vo": "Ek study ke mutabiq, wrinkled ungliyan geeli cheezein 12 percent tez pakadti hain."
+    "vo": "Isiliye doctor aaj bhi ise nas ki jaanch ki tarah istemal karte hain. Haath ko 30 minute garam paani mein rakhkar jhurriyan gini jaati hain."
    },
    {
     "facts_used": [
      8
     ],
-    "label": null,
+    "label": "The Observatory Wiki",
     "visual": {
      "card": null,
-     "prompt": "A macro view of wet car tyre treads displacing water on an asphalt road.",
+     "prompt": "A car tyre's deep tread pushing water aside on a wet road, beside a wrinkled fingertip, bright daylight.",
      "type": "art"
     },
-    "vo": "Jaise tyre ke grooves paani hata kar geeli sadak par grip banate hain."
+    "vo": "Phir sawaal aaya, sharir yeh mehnat karta kyun hai? 2011 mein ek team ne kaha, yeh jhurriyan baarish mein tyre ki lakeeron jaisi hain, jo paani nikaal kar pakad dilaati hain."
    },
    {
     "facts_used": [
-     4
+     9,
+     11,
+     3
     ],
-    "label": null,
+    "label": "Newcastle University",
     "visual": {
      "card": null,
-     "prompt": "Two scientists in lab coats comparing experimental test data on clipboards looking unconvinced.",
+     "prompt": "Hands moving wet glass marbles from one tray of water to another in a bright university lab.",
      "type": "art"
     },
-    "vo": "Lekin baad ki doosri research is grip wale fayde ko saabit nahi kar paayi."
+    "vo": "2013 mein Newcastle University ne logon se paani mein pade kanche ek dibbe se doosre mein daalwaye. Sikudi ungliyon wale 12 percent tez nikle."
    },
    {
     "facts_used": [
-     2
+     4,
+     12,
+     13
     ],
-    "label": null,
+    "label": "Max Delbrück Center",
     "visual": {
      "card": null,
-     "prompt": "A patient's hands resting in a shallow warm water bath with a clinical digital timer nearby.",
+     "prompt": "Scientists in a bright German lab comparing two sets of results on a screen, puzzled expressions, no readable text.",
      "type": "art"
     },
-    "vo": "Doctors ise nerves check karne ke liye 30 minute ka test banate hain."
+    "vo": "Lekin twist yahan hai. 2014 mein German vaigyanikon ne 40 logon par yahi test dobara kiya, aur unhe koi fayda nahi mila."
    },
    {
-    "facts_used": [],
-    "label": null,
+    "facts_used": [
+     5
+    ],
+    "label": "Wikipedia",
     "visual": {
      "card": null,
-     "prompt": "A smiling young person at the poolside showing pruny wet fingers to their curious friend.",
+     "prompt": "A wrinkled hand easily gripping a wet glass bottle beside a sink, water droplets, bright light.",
      "type": "art"
     },
-    "vo": "Yeh us dost ko bhejo, jo swimming ke baad sikudi ungliyan dekhta hai."
+    "vo": "Kahani yahin khatam nahi hui. 2021 ki ek study ne paaya ki jhurriyon wali ungliyon ko geeli cheez pakadne mein 20 percent kam zor lagana padta hai."
+   },
+   {
+    "facts_used": [
+     4,
+     5
+    ],
+    "label": "Wikipedia",
+    "visual": {
+     "card": null,
+     "prompt": "Two groups of scientists debating at a whiteboard covered in hand sketches, bright room, no readable text.",
+     "type": "art"
+    },
+    "vo": "Matlab pakad wali baat par vaigyanik aaj bhi bante hue hain. Lekin ek baat pakki hai: yeh jhurriyan paani ka nahi, nas ka kaam hain."
+   },
+   {
+    "facts_used": [
+     0
+    ],
+    "label": "Wikipedia",
+    "visual": {
+     "card": null,
+     "prompt": "A child in a bath looking curiously at wrinkled fingertips, warm bright bathroom light.",
+     "type": "art"
+    },
+    "vo": "Toh agli baar nahate waqt ungliyan sikudein, toh samajhiye yeh aapke sharir ka apna signal hai, koi phoola hua spunge nahi."
+   },
+   {
+    "facts_used": [
+     5
+    ],
+    "label": "Wikipedia",
+    "visual": {
+     "card": null,
+     "prompt": "A wrinkled hand reaching for a wet river stone in a sunlit stream.",
+     "type": "art"
+    },
+    "vo": "Aapko kya lagta hai, yeh jhurriyan geeli pakad ke liye bani hain, ya bas ek ittefaq hain?"
    }
   ],
   "thumbnail": {
@@ -308,18 +444,31 @@
    "name_hi": "उंगलियां",
    "scene": "A close-up of wrinkled human fingertips dripping with water under a focused diagnostic light in a laboratory.",
    "words": [
-    "12% FASTER",
-    "TRUTH"
+    "1935",
+    "MYTH?"
    ],
    "words_hi": [
-    "12% तेज",
-    "सच"
+    "1935",
+    "झूठ?"
    ]
   },
   "title": "Paani mein ungliyan *sikud* kyun jaati hain? 🌊"
  },
- "status": "rejected",
- "timings": [],
+ "status": "held",
+ "timings": [
+  0.0,
+  5.546,
+  12.05,
+  17.655,
+  26.109,
+  33.092,
+  42.256,
+  50.148,
+  57.202,
+  66.061,
+  72.672,
+  79.064
+ ],
  "topic": {
   "allowed_sources": [
    "nih.gov",
@@ -338,8 +487,9 @@
   "target_minutes": null,
   "title": "Paani mein ungliyan sikud kyun jaati hain?",
   "viral": true,
+  "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-14T14:43:03+00:00",
- "writer": "gemini"
+ "updated": "2026-12-15T10:04:45+00:00",
+ "writer": "claude-session"
 }

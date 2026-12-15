@@ -1,0 +1,73 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,422,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.75,Default,,0,0,0,,Paani mein ungliyan isliye nahi sikudti
+Dialogue: 0,0:00:01.75,0:00:02.91,Default,,0,0,0,,ki skin paani pee leti hai.
+Dialogue: 0,0:00:02.91,0:00:04.08,Default,,0,0,0,,Bachpan se yahi suna hai,
+Dialogue: 0,0:00:04.08,0:00:05.10,Default,,0,0,0,,lekin yeh soch ulti hai.
+Dialogue: 0,0:00:05.55,0:00:07.25,Default,,0,0,0,,Asli wajah aapka nervous system hai.
+Dialogue: 0,0:00:07.25,0:00:08.65,Default,,0,0,0,,Ungliyan der tak paani mein rahein,
+Dialogue: 0,0:00:08.65,0:00:09.74,Default,,0,0,0,,toh woh andar ki khoon ki
+Dialogue: 0,0:00:09.74,0:00:11.45,Default,,0,0,0,,naliyon ko sikodne ka signal bhejta
+Dialogue: 0,0:00:11.45,0:00:11.60,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:12.05,0:00:13.46,Default,,0,0,0,,Andar ka hissa thoda kam ho
+Dialogue: 0,0:00:13.46,0:00:13.92,Default,,0,0,0,,jaata hai,
+Dialogue: 0,0:00:13.92,0:00:15.02,Default,,0,0,0,,aur upar ki skin us par
+Dialogue: 0,0:00:15.02,0:00:16.74,Default,,0,0,0,,simat kar lehron jaisi jhurriyan bana
+Dialogue: 0,0:00:16.74,0:00:17.20,Default,,0,0,0,,leti hai.
+Dialogue: 0,0:00:17.66,0:00:19.42,Default,,0,0,0,,Iska saboot 1935 mein mila.
+Dialogue: 0,0:00:19.42,0:00:21.18,Default,,0,0,0,,Doctor Lewis aur Pickering ne dekha
+Dialogue: 0,0:00:21.18,0:00:22.62,Default,,0,0,0,,ki jin mareezon ki ungli ki
+Dialogue: 0,0:00:22.62,0:00:23.42,Default,,0,0,0,,nas toot chuki thi,
+Dialogue: 0,0:00:23.42,0:00:25.18,Default,,0,0,0,,unki ungliyan paani mein sikudti hi
+Dialogue: 0,0:00:25.18,0:00:25.66,Default,,0,0,0,,nahi thin.
+Dialogue: 0,0:00:26.11,0:00:27.66,Default,,0,0,0,,Isiliye doctor aaj bhi ise nas
+Dialogue: 0,0:00:27.66,0:00:29.22,Default,,0,0,0,,ki jaanch ki tarah istemal karte
+Dialogue: 0,0:00:29.22,0:00:29.38,Default,,0,0,0,,hain.
+Dialogue: 0,0:00:29.38,0:00:31.09,Default,,0,0,0,,Haath ko 30 minute garam paani
+Dialogue: 0,0:00:31.09,0:00:32.64,Default,,0,0,0,,mein rakhkar jhurriyan gini jaati hain.
+Dialogue: 0,0:00:33.09,0:00:33.79,Default,,0,0,0,,Phir sawaal aaya,
+Dialogue: 0,0:00:33.79,0:00:35.36,Default,,0,0,0,,sharir yeh mehnat karta kyun hai?
+Dialogue: 0,0:00:35.36,0:00:37.10,Default,,0,0,0,,2011 mein ek team ne kaha,
+Dialogue: 0,0:00:37.10,0:00:38.67,Default,,0,0,0,,yeh jhurriyan baarish mein tyre ki
+Dialogue: 0,0:00:38.67,0:00:39.72,Default,,0,0,0,,lakeeron jaisi hain,
+Dialogue: 0,0:00:39.72,0:00:41.63,Default,,0,0,0,,jo paani nikaal kar pakad dilaati
+Dialogue: 0,0:00:41.63,0:00:41.81,Default,,0,0,0,,hain.
+Dialogue: 0,0:00:42.26,0:00:44.79,Default,,0,0,0,,2013 mein Newcastle University ne logon
+Dialogue: 0,0:00:44.79,0:00:46.21,Default,,0,0,0,,se paani mein pade kanche ek
+Dialogue: 0,0:00:46.21,0:00:47.48,Default,,0,0,0,,dibbe se doosre mein daalwaye.
+Dialogue: 0,0:00:47.48,0:00:49.38,Default,,0,0,0,,Sikudi ungliyon wale 12 percent tez
+Dialogue: 0,0:00:49.38,0:00:49.70,Default,,0,0,0,,nikle.
+Dialogue: 0,0:00:50.15,0:00:51.14,Default,,0,0,0,,Lekin twist yahan hai.
+Dialogue: 0,0:00:51.14,0:00:53.45,Default,,0,0,0,,2014 mein German vaigyanikon ne 40
+Dialogue: 0,0:00:53.45,0:00:55.10,Default,,0,0,0,,logon par yahi test dobara kiya,
+Dialogue: 0,0:00:55.10,0:00:56.75,Default,,0,0,0,,aur unhe koi fayda nahi mila.
+Dialogue: 0,0:00:57.20,0:00:58.99,Default,,0,0,0,,Kahani yahin khatam nahi hui.
+Dialogue: 0,0:00:58.99,0:01:00.78,Default,,0,0,0,,2021 ki ek study ne paaya
+Dialogue: 0,0:01:00.78,0:01:02.57,Default,,0,0,0,,ki jhurriyon wali ungliyon ko geeli
+Dialogue: 0,0:01:02.57,0:01:04.36,Default,,0,0,0,,cheez pakadne mein 20 percent kam
+Dialogue: 0,0:01:04.36,0:01:05.61,Default,,0,0,0,,zor lagana padta hai.
+Dialogue: 0,0:01:06.06,0:01:07.94,Default,,0,0,0,,Matlab pakad wali baat par vaigyanik
+Dialogue: 0,0:01:07.94,0:01:08.97,Default,,0,0,0,,aaj bhi bante hue hain.
+Dialogue: 0,0:01:08.97,0:01:10.17,Default,,0,0,0,,Lekin ek baat pakki hai:
+Dialogue: 0,0:01:10.17,0:01:11.54,Default,,0,0,0,,yeh jhurriyan paani ka nahi,
+Dialogue: 0,0:01:11.54,0:01:12.22,Default,,0,0,0,,nas ka kaam hain.
+Dialogue: 0,0:01:12.67,0:01:14.32,Default,,0,0,0,,Toh agli baar nahate waqt ungliyan
+Dialogue: 0,0:01:14.32,0:01:14.82,Default,,0,0,0,,sikudein,
+Dialogue: 0,0:01:14.82,0:01:16.47,Default,,0,0,0,,toh samajhiye yeh aapke sharir ka
+Dialogue: 0,0:01:16.47,0:01:17.29,Default,,0,0,0,,apna signal hai,
+Dialogue: 0,0:01:17.29,0:01:18.61,Default,,0,0,0,,koi phoola hua spunge nahi.
+Dialogue: 0,0:01:19.06,0:01:20.13,Default,,0,0,0,,Aapko kya lagta hai,
+Dialogue: 0,0:01:20.13,0:01:21.73,Default,,0,0,0,,yeh jhurriyan geeli pakad ke liye
+Dialogue: 0,0:01:21.73,0:01:22.26,Default,,0,0,0,,bani hain,
+Dialogue: 0,0:01:22.26,0:01:23.50,Default,,0,0,0,,ya bas ek ittefaq hain?
