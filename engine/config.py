@@ -102,6 +102,13 @@ def voice_cap(day) -> int:
     return VOICE_CAP_DAYS.get(str(day), BUDGETS["voice_requests_per_day"])
 
 
+IMAGE_CAP_DAYS = {"2026-12-15": 500}   # founder, 15 Dec 2026: 'Yes raise picture cap to ₹500 for tonight' (Pacific day, ends 09:00 WAT 16 Dec), then ₹200 again
+
+
+def image_cap(day) -> float:
+    """The day's picture ceiling in rupees: BUDGETS, or a one-day raise the founder approved (IMAGE_CAP_DAYS)."""
+    return IMAGE_CAP_DAYS.get(str(day), BUDGETS["image_inr_per_day"])
+
 PLAYBOOK_WORDS = {"sglearning": (200, 330), "arthvan": (170, 300)}     # Shorts of 75-120 s told in flowing sentences (in-field viral Shorts: 92-172 s; ours ran 47-91 s)
 
 

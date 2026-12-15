@@ -110,3 +110,9 @@ def test_blank_share_flags_a_framed_panel_with_an_empty_box(tmp_path):
     ImageDraw.Draw(framed).rectangle((0, 220, 200, 300), fill=(30, 30, 30))
     framed.save(tmp_path / "framed.png")
     assert art.blank_share(tmp_path / "full.png") < art.BLANK_MAX < art.blank_share(tmp_path / "framed.png")
+
+
+def test_a_one_day_picture_cap_raise_applies_on_that_day_only():
+    from engine import config
+    assert config.image_cap("2026-12-15") == 500
+    assert config.image_cap("2026-12-16") == config.BUDGETS["image_inr_per_day"] == 200

@@ -16,7 +16,7 @@ from pathlib import Path
 import yaml
 
 from . import costs, gemini, secrets
-from .config import ASSETS_DIR, BUDGETS, CACHE_DIR, CONTENT_DIR, LOGS_DIR, today_ist, today_pacific
+from .config import ASSETS_DIR, BUDGETS, image_cap, CACHE_DIR, CONTENT_DIR, LOGS_DIR, today_ist, today_pacific
 
 MODEL = "gemini-3.1-flash-lite-image"
 INR_PER_IMAGE = {"gemini-3.1-flash-lite-image": 3.0, "gemini-3.1-flash-image": 6.0, "gemini-2.5-flash-image": 3.5}
@@ -83,8 +83,8 @@ def paint(prompt: str, out: Path, *, refs: list = (), key: str | None = None, mo
     tag = cache_tag(prompt, refs, aspect, model)
     cached = cache_dir / f"{tag}.png"
     if not cached.exists():
-        if spent_today(spend, today) >= BUDGETS["image_inr_per_day"]:
-            raise ImageBudget(f"image budget of ₹{BUDGETS['image_inr_per_day']} reached for {today}")
+        if spent_today(spend, today) >= image_cap(today):
+            raise ImageBudget(f"image budget of ₹{image_cap(today):.0f} reached for {today}")
         if spent_month(spend, today) >= BUDGETS["image_inr_per_month"]:
             raise ImageBudget(f"monthly picture ceiling of ₹{BUDGETS['image_inr_per_month']} reached ({today.strftime('%B')})")
         key = key or secrets.get("GEMINI_API_KEY")

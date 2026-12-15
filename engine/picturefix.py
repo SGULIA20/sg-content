@@ -130,9 +130,9 @@ def photo_fits(query: str, title: str) -> bool:
 
 def _room(n_more: int = 1, reserve: float = RESERVE_INR) -> bool:
     """Whether n_more synchronous pictures fit under today's cap with `reserve` rupees left for the other videos."""
-    from .config import BUDGETS
+    from .config import image_cap, today_pacific
     price = art.INR_PER_IMAGE.get(art.MODEL, 3.0)
-    return art.spent_today() + price * n_more <= BUDGETS["image_inr_per_day"] - reserve
+    return art.spent_today() + price * n_more <= image_cap(today_pacific()) - reserve
 
 
 def second_path(first: Path) -> Path:

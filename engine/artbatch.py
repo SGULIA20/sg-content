@@ -11,7 +11,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from . import art, gemini, secrets
-from .config import BUDGETS, CACHE_DIR, LOGS_DIR
+from .config import BUDGETS, CACHE_DIR, LOGS_DIR, image_cap
 
 BATCH_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:batchGenerateContent"
 GET_URL = "https://generativelanguage.googleapis.com/v1beta/{name}"
@@ -169,8 +169,8 @@ def paint_piece(piece, jobs: list, *, key: str | None = None, model: str = art.M
         wanted = {t: v for t, v in wanted.items() if not (Path(cache_dir) / f"{t}.png").exists()}
         if not wanted:
             return "ready"
-    if art.spent_today(spend, today) + INR_PER_IMAGE * len(wanted) > BUDGETS["image_inr_per_day"]:
-        raise art.ImageBudget(f"image budget of ₹{BUDGETS['image_inr_per_day']} would be passed by {len(wanted)} batch pictures on {today}")
+    if art.spent_today(spend, today) + INR_PER_IMAGE * len(wanted) > image_cap(today):
+        raise art.ImageBudget(f"image budget of ₹{image_cap(today):.0f} would be passed by {len(wanted)} batch pictures on {today}")
     if art.spent_month(spend, today) + INR_PER_IMAGE * len(wanted) > BUDGETS["image_inr_per_month"]:
         raise art.ImageBudget(f"monthly picture ceiling of ₹{BUDGETS['image_inr_per_month']} would be passed")
     key = key or secrets.get("GEMINI_API_KEY")
