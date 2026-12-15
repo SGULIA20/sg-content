@@ -379,7 +379,8 @@
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3TbAz2q8MW8PYQEsqE5, path: /v1/messages, type: invali",
   "try 2: length: 1341 words, allowed 1344-2016; hashtags: 2 Instagram tags, need 5-8",
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3TjvcqsRJ2Zg1VLt3V7, path: /v1/messages, type: invali",
-  "try 3: length: 1313 words, allowed 1344-2016; opening: the first sentence has no name, no number and no 'this belief is wrong'. Open on the famous name and its biggest number (e.g. 'Voyager 1 dharti se 25.9 arab km door hai'), or say flatly that the famous belief is wrong"
+  "try 3: length: 1313 words, allowed 1344-2016; opening: the first sentence has no name, no number and no 'this belief is wrong'. Open on the famous name and its biggest number (e.g. 'Voyager 1 dharti se 25.9 arab km door hai'), or say flatly that the famous belief is wrong",
+  "no usable topic (for a mythology Short: its long is not made yet)"
  ],
  "script": {
   "captions": {
@@ -1181,7 +1182,7 @@
   },
   "title": "Aapko ab kuch yaad kyun nahi rehta? Wajah aur ilaaj"
  },
- "status": "rejected",
+ "status": "failed-topic",
  "timings": [],
  "topic": {
   "allowed_sources": [
@@ -1206,6 +1207,6 @@
   "viral": true,
   "weekly": true
  },
- "updated": "2026-12-15T11:51:48+00:00",
+ "updated": "2026-12-15T13:49:45+00:00",
  "writer": "gemini"
 }
