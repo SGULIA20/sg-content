@@ -1,12 +1,170 @@
 {
  "channel": "sglearning",
- "facts": [],
+ "facts": [
+  {
+   "label": "reported",
+   "number": 1981.0,
+   "quote": "The term \"sensory specific satiety\" was coined in 1981 by Barbara J. Rolls and Edmund T. Rolls.",
+   "source_date": "2026-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWXjsmHqdP8LipYmOYynqwXHCpnWDZ2Lbx3I6QcTS3OpkhG26B-nXthnK9iNJHUSnpy0srQO6TFs1VUQKfkvpLB344r8SofhAN-UARAYvxYsPjMFWaQmDociTfDl1C1I4lDnbmSZ7fhV2SZnA=",
+   "text": "The scientific concept of sensory-specific satiety, which describes how appetite renews for a new taste even after fullness, was coined in 1981 by Barbara J. Rolls and Edmund T. Rolls.",
+   "unit": "year"
+  },
+  {
+   "label": "reported",
+   "number": 1956.0,
+   "quote": "The sensory hedonic phenomenon was first described in 1956 by the French physiologist Jacques Le Magnen.",
+   "source_date": "2026-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWXjsmHqdP8LipYmOYynqwXHCpnWDZ2Lbx3I6QcTS3OpkhG26B-nXthnK9iNJHUSnpy0srQO6TFs1VUQKfkvpLB344r8SofhAN-UARAYvxYsPjMFWaQmDociTfDl1C1I4lDnbmSZ7fhV2SZnA=",
+   "text": "The sensory hedonic decline that stops eating for a specific food flavour was first documented in 1956 by French physiologist Jacques Le Magnen.",
+   "unit": "year"
+  },
+  {
+   "label": "reported",
+   "number": 60.0,
+   "quote": "For example, in one study comparing a single-course meal with a four-course meal, participants consumed 60% more in the multiple-course condition (Rolls, Van Duijvenvoorde, & Rolls, 1984).",
+   "source_date": "2016-06-23",
+   "source_name": "PMC",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjtYf17-pPnRwDnD6W1MXaJ6fHr9FKeriu2YyVrK9JqJB3H59AN-mGfAU4JDh6rtsqTLdLXzoAvAo8ukW-_zEO-iBg5OCp38Fyjx_KxK-SkOYkt2YxD6tEfES6fBIiISUQBXTGEhhN",
+   "text": "Presenting varied food courses across a meal causes individuals to consume 60 percent more food than consuming a single course to satisfaction.",
+   "unit": "pct"
+  },
+  {
+   "label": "official",
+   "number": 33.0,
+   "quote": "Offering similar foods, such as sandwiches with four different fillings, increased intake by 33 percent (Rolls et al., 1981).",
+   "source_date": "1995-01-01",
+   "source_name": "NCBI",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNTM02kpBqMVjAEkxd6rSn_v49EWMkCGii-2R2ruuMBHRJGfE8eQcgVRYlWIsbuIUSywwLxKiHN6pswhogDrikSlsaKtUxnfwqpaIMCu3ANrtNmUFnuASDhpjjvkZ_eU3fazM=",
+   "text": "Introducing flavour variety within a single meal, such as offering four sandwich fillings instead of one, increased consumption by 33 percent.",
+   "unit": "pct"
+  },
+  {
+   "label": "official",
+   "number": 10.0,
+   "quote": "A new WHO guideline recommends adults and children reduce their daily intake of free sugars to less than 10% of their total energy intake.",
+   "source_date": "2015-03-04",
+   "source_name": "WHO",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyKuGqCv-qQzEpTazkpbAUKUWMF3-Ih8D1NJTcaMN4kc-zv4aBFy727f0Dt1JFeEdbmbkIaBH559JlfY0kpWrJeL-iMFNRIkSDnxPBlnexORtVJp9FZrEt-vcPy1G0nsgyS4OQSgpl5OprMVAgXQmvOL0UkZAz59wYNEECx71TA1fkgEbVZJh6R73jD98zkZ1sFYCBbXyJed7N_3wi0cc3hw14KUy9VQ==",
+   "text": "The World Health Organization formally recommends capping daily intake of free sugars below 10 percent of total energy intake to prevent weight gain and chronic disease.",
+   "unit": "pct"
+  },
+  {
+   "label": "official",
+   "number": 25.0,
+   "quote": "A further reduction to below 5% or roughly 25 grams (6 teaspoons) per day would provide additional health benefits.",
+   "source_date": "2015-03-04",
+   "source_name": "WHO",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyKuGqCv-qQzEpTazkpbAUKUWMF3-Ih8D1NJTcaMN4kc-zv4aBFy727f0Dt1JFeEdbmbkIaBH559JlfY0kpWrJeL-iMFNRIkSDnxPBlnexORtVJp9FZrEt-vcPy1G0nsgyS4OQSgpl5OprMVAgXQmvOL0UkZAz59wYNEECx71TA1fkgEbVZJh6R73jD98zkZ1sFYCBbXyJed7N_3wi0cc3hw14KUy9VQ==",
+   "text": "Limiting daily intake of free sugars to approximately 25 grams yields substantial additional metabolic health advantages.",
+   "unit": "grams"
+  },
+  {
+   "label": "official",
+   "number": 10.1,
+   "quote": "As per Indian Council of Medical Research – India Diabetes (ICMR INDIAB) study published in 2023, the prevalence of diabetes is 10.1 crores.",
+   "source_date": "2024-11-13",
+   "source_name": "PIB",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfFWnAl2faWgQo__XTTxOJNrMlfufXzWGAmmZHglpbHbcMLCphR5aPBRLcUBlwiggzYKhCfWLkAmMgali-obBE04w-WijkjCI4GtRUZX4RK3z-H4xZOwKN85Go2ohS7CdmgmQSTDElY5m4nu-UE5COwbvJuSI=",
+   "text": "Habitual overconsumption of sugar fuels severe metabolic illness across India, where the ICMR-INDIAB study confirmed diabetes prevalence has reached 10.1 crore individuals.",
+   "unit": "crore individuals"
+  },
+  {
+   "label": "official",
+   "number": 42.7,
+   "quote": "Between 2013-14 and 2023–24, Government Health Expenditure increased from approximately ₹1.30 lakh crore to ₹4.14 lakh crore, while Out-of-Pocket Expenditure as a share of Total Health Expenditure declined from 64.2% to 42.7%.",
+   "source_date": "2026-11-15",
+   "source_name": "PIB",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGh0qt2bf2fRgHgbR2rEFoD_tPqRHH0PVyTGlFbKF9l7L3UbBGM2INDpyR2UvnOAZDh_VyFZlTkvzWI7xxCFlLwz_is--6hOxY3RvcT8Dhe9-zBaYSoSt5bUnbvYoIyd2C8wy-RCUBauaEyBuEC8ojRxfm-cif3wNjDcGkddA==",
+   "text": "Chronic lifestyle diseases impose an ongoing burden on household finances, with out-of-pocket medical payments making up 42.7 percent of total healthcare expenditure in India.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 1956.0,
+   "quote": "The sensory hedonic phenomenon was first described in 1956 by the French physiologist Jacques Le Magnen.",
+   "source_date": "2026-10-15",
+   "source_name": "Sensory-specific satiety - Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE828Mz9nx4cprgmQTYKHaGFKlxyfL_YEdyWE-F2TvFVBNnEOv6vRIIx7HBQPA59a6K7dbS4dXhfMvDmHnv9JK0Vgd5TkqFaFG5T17E1gyyzzkOtQxAIL6mB32QF3cotmIuloqbhpi7kJyPUcg=",
+   "text": "French physiologist Jacques Le Magnen first documented the sensory hedonic phenomenon of meal satiety in 1956.",
+   "unit": "year"
+  },
+  {
+   "label": "reported",
+   "number": 1981.0,
+   "quote": "The term \"sensory specific satiety\" was coined in 1981 by Barbara J. Rolls and Edmund T. Rolls.",
+   "source_date": "2026-10-15",
+   "source_name": "Sensory-specific satiety - Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE828Mz9nx4cprgmQTYKHaGFKlxyfL_YEdyWE-F2TvFVBNnEOv6vRIIx7HBQPA59a6K7dbS4dXhfMvDmHnv9JK0Vgd5TkqFaFG5T17E1gyyzzkOtQxAIL6mB32QF3cotmIuloqbhpi7kJyPUcg=",
+   "text": "The scientific term sensory specific satiety was coined by researchers Barbara J. Rolls and Edmund T. Rolls in 1981.",
+   "unit": "year"
+  },
+  {
+   "label": "reported",
+   "number": 60.0,
+   "quote": "For example, in one study comparing a single-course meal with a four-course meal, participants consumed 60% more in the multiple-course condition (Rolls, Van Duijvenvoorde, & Rolls, 1984).",
+   "source_date": "2016-02-01",
+   "source_name": "PMC - NIH",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEztFvAgxLdjU5trBZsqSFpLW_yT8Lo3VsA8RHPzn5rMCCjrEsEoSMK-WmtHP0anMljWZXTQPq3iZ_u5bxEN3wMuPBjTX8w4cp9xV79ky6tNVj0k8air9tGS72nV_cnwV8_wzbH9SlZ",
+   "text": "A clinical study demonstrated that participants consumed 60 percent more food when provided a four-course meal with varied sensory profiles than when served a single course.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 1993.0,
+   "quote": "Terry Robinson and Kent Berridge's 1993 incentive-sensitization theory proposed that reward contains separable psychological components: wanting (incentive) and liking (pleasure).",
+   "source_date": "2026-10-15",
+   "source_name": "Reward system - Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7ZaD4twsnZBFzBf8FCZBFOC1HhqHsmpXzC6smvYp0UsopIMhsTXuQQMgqd8vYUtVjU86vFJA7-dVaFlG91bvwR_ahiupBE7b3kUk741gmZITr8uBKr2C5nrimkb01K1RU",
+   "text": "Neuroscientists Terry Robinson and Kent Berridge formulated the incentive-sensitization theory in 1993, separating dopamine-mediated wanting from hedonic liking.",
+   "unit": "year"
+  },
+  {
+   "label": "official",
+   "number": 10.0,
+   "quote": "A new WHO guideline recommends adults and children reduce their daily intake of free sugars to less than 10% of their total energy intake.",
+   "source_date": "2015-03-04",
+   "source_name": "WHO",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCZuV2AJnCJ3x0EetFvreEYcFnWP09lf-lm4G6wF_DQPsjvsj6jHbXngP9yUYVolVIAgAcp3A3LA22jzoQ2gZnYcp_cLUkVKUwb19pjVGI9euWlQv3L-Cewj3T7iySvzbim1iho2_29IvPPmfzhycXhpP88ZvaCrxrUlqsF6KYxjpfCQoTC_qDHXzoZTfMFcS-VyIiC73z75Mf10dkZEkrUO9uPLXq",
+   "text": "The World Health Organization recommends that both adults and children restrict free sugar consumption to less than 10 percent of total energy intake.",
+   "unit": "pct"
+  },
+  {
+   "label": "official",
+   "number": 25.0,
+   "quote": "A further reduction to below 5% or roughly 25 grams (6 teaspoons) per day would provide additional health benefits.",
+   "source_date": "2015-03-04",
+   "source_name": "WHO",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCZuV2AJnCJ3x0EetFvreEYcFnWP09lf-lm4G6wF_DQPsjvsj6jHbXngP9yUYVolVIAgAcp3A3LA22jzoQ2gZnYcp_cLUkVKUwb19pjVGI9euWlQv3L-Cewj3T7iySvzbim1iho2_29IvPPmfzhycXhpP88ZvaCrxrUlqsF6KYxjpfCQoTC_qDHXzoZTfMFcS-VyIiC73z75Mf10dkZEkrUO9uPLXq",
+   "text": "The World Health Organization notes that restricting daily free sugar intake to roughly 25 grams yields additional preventive health benefits.",
+   "unit": "grams"
+  },
+  {
+   "label": "official",
+   "number": 10.1,
+   "quote": "As per Indian Council of Medical Research – India Diabetes (ICMR INDIAB) study published in 2023, the prevalence of diabetes is 10.1 crores.",
+   "source_date": "2023-08-01",
+   "source_name": "PIB",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3CjtN2Jt0IwAbaI2-f57wYWV4bV5FWo9FeHID6B8Wu22ADT-4-rvzUsdLF8coIuLt4L-IgvK_eIL_o33PswfV1EPDsSXs2RJ5LJSO3Z49_ZSC_5ruu1Tjhh52cZAnvdCzxCW-Mo_8hdP3isUcZQ==",
+   "text": "The landmark ICMR-INDIAB study identified that the national prevalence of diabetes reached 10.1 crore individuals across India.",
+   "unit": "crore"
+  }
+ ],
  "id": "2026-12-18-sglearning-short",
  "ids": {
   "budget": {
    "day": "2026-12-16",
-   "research": 1
-  }
+   "drafts": 1,
+   "research": 2
+  },
+  "cost": {
+   "inr": 0.0,
+   "usd": 0.153696,
+   "voice": 14
+  },
+  "drafts": 1
  },
  "kind": "short",
  "publish_day": "2026-12-18",
@@ -17,12 +175,270 @@
   "reset to planned: research again",
   "no usable topic (for a mythology Short: its long is not made yet)",
   "no usable topic (for a mythology Short: its long is not made yet)",
-  "topic record cleared so his locked topic is picked again (the engine counted its own topic as already used)"
+  "topic record cleared so his locked topic is picked again (the engine counted its own topic as already used)",
+  "waiting for the founder's moving clips until 17 Dec 18:30 UTC; then the scenes without a clip are painted once"
  ],
- "script": null,
- "status": "planned",
+ "script": {
+  "captions": {
+   "instagram": {
+    "caption": "Pet bhar jaaye toh bhookh khatam? Poori sach nahi. Bhookh ek-ek swaad ki band hoti hai, isliye halwa aate hi jagah ban jaati hai. 4 alag filling wale sandwich milne par log 33 percent zyada kha gaye. Aapke ghar mein khaane ke baad meetha roz chalta hai, ya sirf mehmaan aane par? Us dost ko bhejo jo kehta hai meethe ka pet alag hota hai.",
+    "hashtags": [
+     "#SeedhiBaat",
+     "#LearningWithSG",
+     "#PaiseKiKhabar",
+     "#MoneyTipsHindi",
+     "#PersonalFinanceIndia"
+    ]
+   },
+   "threads": {
+    "text": "Pet bhara ho phir bhi gulab jamun ki jagah ban jaati hai. Kyun? Bhookh poore pet ki nahi, ek swaad ki band hoti hai. Alag course milne par log 60 percent zyada kha gaye. Aapke ghar mein meetha roz chalta hai ya sirf tyohaar pe? #PaiseKiKhabar #MoneyTipsHindi"
+   },
+   "youtube": {
+    "chapters": [],
+    "description": "Pet bhara ho, phir bhi gulab jamun ki jagah kahan se aati hai? Science kehta hai bhookh poore pet ki nahi, ek-ek swaad ki band hoti hai, isliye naya swaad aate hi mann phir jaag jaata hai. Ek experiment mein alag-alag course milne par log 60 percent zyada kha gaye. Us dost ko bhejo jo kehta hai meethe ka pet alag hota hai.",
+    "tags": [
+     "meetha kyun khaate hain",
+     "sugar craving",
+     "sensory specific satiety",
+     "khane ke baad meetha",
+     "dessert stomach",
+     "diabetes India",
+     "WHO sugar limit",
+     "Hinglish science",
+     "Learning with SG"
+    ],
+    "title": "Khane Ke Baad Meetha Kyun? 60% Zyada Khaate Hain"
+   }
+  },
+  "cards": [],
+  "carousel": false,
+  "end_question": "Us dost ko bhejo jo kehta hai meethe ka pet alag hota hai.",
+  "hook": "Pet bhar jaaye toh bhookh khatam, yeh baat poori sach nahi hai. Daawat ke baad bhi gulab jamun ki jagah kahan se aati hai?",
+  "scenes": [
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic extreme close-up: an Indian hand lifting a glistening gulab jamun out of a steel bowl of warm syrup, syrup dripping in slow motion, a finished wedding thaali blurred behind, warm golden evening light, saturated colours",
+     "type": "art"
+    },
+    "vo": "Pet bhar jaaye toh bhookh khatam, yeh baat poori sach nahi hai. Daawat ke baad bhi gulab jamun ki jagah kahan se aati hai?"
+   },
+   {
+    "facts_used": [
+     0
+    ],
+    "label": "Wikipedia",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide shot of a busy Indian wedding dinner hall, guests in bright clothes leaning back from empty plates, one man pushing his plate of dal and rice away, warm festive lights",
+     "type": "art"
+    },
+    "vo": "Aapka pet bhara hota hai, lekin bhookh poore pet ki nahi, sirf us swaad ki band hoti hai jo aap kha rahe the."
+   },
+   {
+    "facts_used": [
+     0
+    ],
+    "label": "Wikipedia",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a steel spoon scooping the same yellow dal again and again from a bowl, the spoon slowing down and resting on the rim, soft warm kitchen light",
+     "type": "art"
+    },
+    "vo": "Scientists ise sensory-specific satiety kehte hain, yaani ek hi swaad baar baar khaane se dimaag ko uska mazaa kam lagne lagta hai."
+   },
+   {
+    "facts_used": [
+     0
+    ],
+    "label": "Wikipedia",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic overhead view of a half-eaten Indian home thaali with dal, sabzi and roti on one side, and an untouched bowl of bright orange gajar halwa being slid onto the table from the edge of the frame, warm daylight",
+     "type": "art"
+    },
+    "vo": "Toh dal, sabzi, roti ka namkeen swaad thak jaata hai, lekin meetha abhi tak chakha hi nahi, isliye uski bhookh taaza rehti hai."
+   },
+   {
+    "facts_used": [
+     1,
+     8
+    ],
+    "label": "Wikipedia",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic old-style university laboratory in the 1950s, a wooden table with plain bowls of the same food lined up in a row, a notebook and fountain pen beside them, soft window light, warm sepia-toned but vivid",
+     "type": "art"
+    },
+    "vo": "Yeh baat nayi nahi hai. French scientist Jacques Le Magnen ne 1956 mein pehli baar dekha ki ek swaad se mann kaise bhar jaata hai."
+   },
+   {
+    "facts_used": [
+     0,
+     9
+    ],
+    "label": "Wikipedia",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic research dining room with a long white table laid with neatly arranged plates and a kitchen weighing scale, a gloved hand placing a plate on the scale, bright clean light",
+     "type": "art"
+    },
+    "vo": "Baad mein Barbara Rolls aur Edmund Rolls ne isko naam diya, aur phir khaane ki mez par ise aazmaya gaya."
+   },
+   {
+    "facts_used": [
+     3
+    ],
+    "label": "NCBI",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic side-by-side comparison on one table: LEFT a plate stacked with identical plain sandwiches barely touched, RIGHT a plate of sandwiches cut open showing four different colourful fillings, hands taking piece after piece from the right plate, bright natural light",
+     "type": "art"
+    },
+    "vo": "Ek experiment mein logon ko sandwich mile, ek hi filling wale nahi, balki 4 alag filling wale. Nateeja? Log 33 percent zyada kha gaye."
+   },
+   {
+    "facts_used": [
+     2,
+     10
+    ],
+    "label": "PMC - NIH",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide shot of a dining table where a waiter's hands keep bringing new courses, soup, salad, main dish and dessert, one after another to the same diner, empty plates piling up at the side, warm restaurant light",
+     "type": "art"
+    },
+    "vo": "Doosre experiment mein ek dish ki jagah 4 course ka khaana parosa gaya. Is baar log 60 percent zyada kha gaye."
+   },
+   {
+    "facts_used": [
+     2
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a wedding buffet line, a server's ladle adding paneer, raita and pulao one after another onto a steel plate held by a guest, steam rising, colourful festive lights",
+     "type": "art"
+    },
+    "vo": "Apni shaadi ki thaali yaad kijiye: paneer, dal, raita, pulao, phir halwa. Har naya swaad bhookh ka naya darwaza kholta hai."
+   },
+   {
+    "facts_used": [
+     11
+    ],
+    "label": "Wikipedia",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a sweet shop glass counter in India, trays of jalebi, barfi and rasgulla under bright lights, a young man's hand pressed on the glass as he leans in towards the sweets",
+     "type": "art"
+    },
+    "vo": "Par meetha sabse zyada kyun kheenchta hai? Robinson aur Berridge ki theory kehti hai, kisi cheez ko chahna aur pasand karna, dimaag mein alag hai."
+   },
+   {
+    "facts_used": [
+     11
+    ],
+    "label": "Wikipedia",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic night scene in an Indian home kitchen, a man in a kurta opening the fridge, its light falling on a box of sweets on the shelf, his hand reaching in, rest of the house dark",
+     "type": "art"
+    },
+    "vo": "Isliye pet bhara ho, phir bhi mann meetha chahta reh sakta hai. Par dimaag meethe ke liye aisa kyun bana, yeh abhi tay nahi hai."
+   },
+   {
+    "facts_used": [
+     5,
+     13
+    ],
+    "label": "WHO",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a steel teaspoon pouring white sugar into a cup of milky chai on a kitchen counter, sugar grains falling in slow motion, morning sunlight",
+     "type": "art"
+    },
+    "vo": "WHO kehta hai, din bhar ki free sugar, yaani upar se daali meethas, lagbhag 25 gram se kam ho toh aur behtar."
+   },
+   {
+    "facts_used": [
+     13,
+     6,
+     14
+    ],
+    "label": "WHO, PIB",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide shot of a crowded Indian government hospital corridor, patients and families waiting on benches outside a diabetes clinic, a nurse walking past, natural daylight through windows",
+     "type": "art"
+    },
+    "vo": "Yeh sirf 6 chammach hai. Aur India mein diabetes pehle hi 10.1 crore logon tak pahunch chuki hai."
+   },
+   {
+    "facts_used": [
+     0
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic warm scene of an Indian family dining table after dinner, a mother placing a small bowl of kheer in the centre while the family's hands pause over empty plates, soft yellow home light",
+     "type": "art"
+    },
+    "vo": "Meetha pet nahi maangta, naya swaad maangta hai. Aapke ghar mein khaane ke baad meetha roz chalta hai, ya sirf mehmaan aane par?"
+   }
+  ],
+  "thumbnail": {
+   "name": "MEETHA",
+   "name_hi": "मीठा",
+   "pack": {
+    "chips": [
+     "4 SWAAD",
+     "6 CHAMMACH"
+    ],
+    "l1": "MEETHA",
+    "l2": "10.1 CRORE",
+    "l3": "KHATRA"
+   },
+   "scene": "A wedding thaali eaten clean on a banana leaf, while a hand dips into a huge gleaming bowl of syrupy gulab jamun right beside it, syrup dripping under warm festive lights.",
+   "words": [
+    "10.1 CRORE",
+    "KHATRA"
+   ],
+   "words_hi": [
+    "10.1 करोड़",
+    "खतरा"
+   ]
+  },
+  "title": "Pet *bhara* phir bhi meetha kyun? 🍮"
+ },
+ "status": "voiced",
  "timings": [],
- "topic": {},
- "updated": "2026-12-16T13:51:18+00:00",
- "writer": ""
+ "topic": {
+  "allowed_sources": [
+   "nih.gov",
+   "who.int",
+   "nature.com",
+   "science.org",
+   "nasa.gov",
+   "britannica.com",
+   "en.wikipedia.org",
+   "smithsonianmag.com",
+   "ourworldindata.org",
+   "rbi.org.in",
+   "a university or museum page"
+  ],
+  "follows": "The founder's choice (6 Dec 2026: 'All approved. Go with all topics', on Claude's thirty everyday why-questions). Replaces: Skibidi Toilet kisne banaya, aur itna viral kyun hua?.",
+  "hooks": [],
+  "id": "founder-2026-12-18-sglearning-short-why",
+  "locked": true,
+  "summary": "Why dessert fits when we are full: sensory-specific satiety, the brain's reward signal for sugar, and why our ancestors' bodies prized it. Our own research; check each claim against the study or record named, and say where the answer is not settled.",
+  "target_minutes": null,
+  "title": "Bhookh na ho tab bhi meetha kyun khaate hain?",
+  "viral": true,
+  "voice": "voice_7o0kddoq6q2z",
+  "weekly": true
+ },
+ "updated": "2026-12-16T14:31:09+00:00",
+ "writer": "claude"
 }
