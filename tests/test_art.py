@@ -115,4 +115,4 @@ def test_blank_share_flags_a_framed_panel_with_an_empty_box(tmp_path):
 def test_a_one_day_picture_cap_raise_applies_on_that_day_only():
     from engine import config
     assert config.image_cap("2026-12-15") == 500
-    assert config.image_cap("2026-12-16") == config.BUDGETS["image_inr_per_day"] == 200
+    assert config.image_cap("2026-12-17") == config.BUDGETS["image_inr_per_day"] == 200

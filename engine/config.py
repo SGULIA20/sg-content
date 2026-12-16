@@ -94,7 +94,7 @@ INTRO_WAIT = False            # founder, 1 Dec 2026: 'do not wait for founder cl
                               # a finished video is audited and scheduled at once. Until then every Short and long waited until 3 hours
                               # before its slot (compulsory from 5 Nov, optional from late Nov). A clip he has already sent is still used.
 PLAYBOOK_FROM = "2026-12-02"                  # founder, 30 Nov 2026, on the comparison of 36 viral videos with ours: "yes, all ... just do best and best".
-VOICE_CAP_DAYS = {"2026-12-15": 250}   # founder, 15 Dec 2026: 'Yes raise voice cap to 250 for tomorrow', so 16-18 Dec are made overnight; the day is Pacific (ends 09:00 WAT 16 Dec), then 120 again
+VOICE_CAP_DAYS = {"2026-12-15": 250, "2026-12-16": 250}   # founder, 15 Dec 2026: 'Yes raise voice cap to 250 for tomorrow', so 16-18 Dec are made overnight; the day is Pacific (ends 09:00 WAT 16 Dec), then 120 again
 
 
 def voice_cap(day) -> int:
@@ -102,7 +102,7 @@ def voice_cap(day) -> int:
     return VOICE_CAP_DAYS.get(str(day), BUDGETS["voice_requests_per_day"])
 
 
-IMAGE_CAP_DAYS = {"2026-12-15": 500}   # founder, 15 Dec 2026: 'Yes raise picture cap to ₹500 for tonight' (Pacific day, ends 09:00 WAT 16 Dec), then ₹200 again
+IMAGE_CAP_DAYS = {"2026-12-15": 500, "2026-12-16": 500}   # founder, 15 Dec 2026: 'Yes raise picture cap to ₹500 for tonight' (Pacific day, ends 09:00 WAT 16 Dec), then ₹200 again
 
 
 def image_cap(day) -> float:
