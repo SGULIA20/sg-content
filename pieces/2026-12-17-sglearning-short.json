@@ -162,7 +162,7 @@
   "cost": {
    "inr": 0.0,
    "usd": 0.512204,
-   "voice": 4
+   "voice": 5
   },
   "drafts": 2
  },
@@ -171,6 +171,7 @@
  "reasons": [
   "try 1: length: 337 words, allowed 200-330; disclaimer: this is not a money video, so take the investment disclaimer out of the Instagram caption",
   "voice budget of 120 requests reached for 2026-12-15",
+  "voice synthesis failed (402): Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Learn more at https://aistudio.google.com/docs/billing#prepay. ",
   "voice synthesis failed (402): Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Learn more at https://aistudio.google.com/docs/billing#prepay. ",
   "voice synthesis failed (402): Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Learn more at https://aistudio.google.com/docs/billing#prepay. ",
   "voice synthesis failed (402): Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Learn more at https://aistudio.google.com/docs/billing#prepay. ",
@@ -408,6 +409,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-16T04:22:38+00:00",
+ "updated": "2026-12-16T06:52:50+00:00",
  "writer": "claude"
 }
