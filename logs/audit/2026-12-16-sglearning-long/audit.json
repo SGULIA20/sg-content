@@ -1,0 +1,27 @@
+{
+ "score": 6,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 443,
+   "kind": "picture-words",
+   "what": "Landscape b-roll repeats earlier mountain visuals while narrating sleep loss.",
+   "fix": "Use visuals showing fatigue or nighttime sleep."
+  },
+  {
+   "at": 354,
+   "kind": "captions",
+   "what": "Dementia case statistics shown as a raw unbroken integer string.",
+   "fix": "Format large number with standard commas or text breakdown."
+  },
+  {
+   "at": 722,
+   "kind": "ending",
+   "what": "Outro text banner appears abruptly over voiceover line.",
+   "fix": "Time the call to action graphic cleanly after audio ends."
+  }
+ ],
+ "strongest": "Clear conceptual pacing paired with clean voiceover articulation across the research points.",
+ "weakest": "Generic stock landscape loops disjoint from the specific physiological and sleep narrative.",
+ "lines_heard": 78
+}
