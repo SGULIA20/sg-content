@@ -264,9 +264,9 @@
    "research": 1
   },
   "cost": {
-   "inr": 216.0,
-   "usd": 1.361084,
-   "voice": 68
+   "inr": 267.0,
+   "usd": 1.670004,
+   "voice": 72
   },
   "drafts": 1,
   "look": {
@@ -283,48 +283,48 @@
   },
   "pictures": {
    "asks": [],
-   "lifted": 34,
-   "photos": 3,
+   "lifted": 36,
+   "photos": 1,
    "repainted": [
     {
-     "id": "38a",
-     "problem": "The tape recorder shows clear written brand and model text ('EICO', 'Model RP-100') on its front panel."
-    },
-    {
-     "id": "50a",
-     "problem": "The puzzle box edge shows a brand name in readable letters."
+     "id": "00a",
+     "problem": "The shop signboards on the buildings show garbled written lettering."
     },
     {
      "id": "00b",
-     "problem": "The photo has a printed caption label 'SUPREME FILM PACK' with readable text."
+     "problem": "The photo has printed text ('SUPREME FILM PACK') and readable shop signs."
     },
     {
      "id": "02b",
-     "problem": "It shows a seaside archaeological dig and a girl in khaki explorer clothes. Mathura is an inland town on the Yamuna, and Shanti Devi was a 9-year-old girl in 1935."
+     "problem": "Mathura is shown as seaside ruins with an excavation pit, and the girl is dressed like an archaeologist, not a 9-year-old 1935 girl."
     },
     {
      "id": "10b",
-     "problem": "It shows an Indian man drinking at a Hindu ghat with temples, but the line is about Plato's Greek myth of the River Lethe."
+     "problem": "Plato's Greek myth of Er is shown as an Indian man drinking at a Hindu ghat with Indian temples."
     },
     {
      "id": "16b",
-     "problem": "The report cover reads 'Report on the Ancient Maritime Trade Routes, Ministry of Culture India', which is wrong text for the 1936 Shanti Devi committee report."
+     "problem": "The report shows readable text about 'Ancient Maritime Routes, Ministry of Culture India', which is the wrong subject."
     },
     {
      "id": "18b",
-     "problem": "Modern motorbikes and scooters appear in a lane meant for the 1930s case."
+     "problem": "Modern motorbikes appear in a scene tied to the 1930s Shanti Devi case."
     },
     {
      "id": "20b",
-     "problem": "It shows an archaeologist in khaki and a girl examining a stone with a magnifier, which has nothing to do with a critic writing his report."
+     "problem": "The line quotes a skeptic's written report on the case, but the picture shows an archaeologist couple examining artifacts."
     },
     {
      "id": "24b",
-     "problem": "The file cards and wall posters contain readable lettering and script."
+     "problem": "The archive drawers and wall posters are covered in readable script and labels."
     },
     {
      "id": "26b",
-     "problem": "The researcher is drawn as a bearded Indian man in a kurta, but Ian Stevenson was a clean-shaven white North American psychiatrist."
+     "problem": "The researcher who collected 2,500+ cases worldwide (Ian Stevenson, a Canadian-American psychiatrist) is shown as an elderly Indian man in a kurta."
+    },
+    {
+     "id": "38b",
+     "problem": "The line describes a 1952 American hypnosis session, but the picture shows a woman in an Indian kurta in an Indian-style room, with an excavation and temple outside the window."
     }
    ],
    "seconds": [
@@ -699,7 +699,8 @@
    11,
    19,
    55
-  ]
+  ],
+  "yt_id": "30hBuKnR5cE"
  },
  "kind": "long",
  "publish_day": "2026-12-17",
@@ -771,7 +772,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, India 1935: a nine-year-old Indian girl in a plain cotton frock walks quickly ahead down a narrow dusty Mathura lane, one arm raised pointing forward, while a group of men in white dhotis and kurtas hurry behind her; old brick houses, warm morning light; the lower fifth is plain dusty ground.",
+     "prompt": "Photorealistic, India 1935: a nine-year-old Indian girl in a plain cotton frock walks quickly ahead down a narrow dusty Mathura lane, one arm raised pointing forward, while a group of men in white dhotis and kurtas hurry behind her; old brick houses, warm morning light; the lower fifth is plain dusty ground. Show the same 1935 Delhi street with the girl and the men in dhoti-kurta, but with plain signboards that have no letters.",
      "type": "art"
     },
     "vo": "Shanti Devi sirf 9 saal ki thi, jab 24 November 1935 ko ek committee use Delhi se Mathura le gayi. Jaanchna tha, kya yeh bachchi kisi mari hui aurat ka punarjanm hai?"
@@ -1403,6 +1404,7 @@
     "vo": "Toh aalochakon ki baat seedhi hai: bachcha jhooth nahi bol raha, uska dimaag suni hui baaton se kahani bana raha hai. Par yahan ek twist hai."
    },
    {
+    "credit": "Dan Lundberg, CC BY-SA 2.0, Wikimedia Commons",
     "facts_used": [
      21
     ],
@@ -1611,7 +1613,7 @@
   },
   "title": "Punarjanm: 9 saal ki *Shanti Devi* ko pichhla janm yaad tha? 🤯"
  },
- "status": "written",
+ "status": "uploaded",
  "timings": [
   0.0,
   10.28,
@@ -1697,6 +1699,7 @@
   "hooks": [],
   "id": "founder-2026-12-17-arthvan-long-why",
   "locked": true,
+  "look": "indian-comic",
   "script_ok": true,
   "summary": "Rebirth as the Gita and Upanishads tell it, then the documented cases: Shanti Devi (1930s, the committee Gandhi appointed), Ian Stevenson's and Jim Tucker's University of Virginia case files, and what critics and memory science say. The belief or custom is told with respect as the tradition tells it, then what texts, history or science show; nothing is mocked and no faith is called false.",
   "target_minutes": 14,
@@ -1705,6 +1708,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-16T11:30:10+00:00",
+ "updated": "2026-12-16T12:47:27+00:00",
  "writer": "claude"
 }
