@@ -259,7 +259,8 @@
   "topic record cleared so his locked topic is picked again (the engine counted its own topic as already used)",
   "waiting for the founder's moving clips until 17 Dec 18:30 UTC; then the scenes without a clip are painted once",
   "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: picture-words: Narration references a sandwich experiment, but footage displays Indian wedding desserts. -> Replace visuals with sandwich imagery or relevant study graphics.; picture-words: Narration discusses WHO sugar guidelines while visual shows plain water pouring into a glass. -> Show sugar intake, measured sugar spoons, or dietary graphics.; picture-words: Script lists thaali items ending with halwa, but visual displays jalebi frying. -> Align footage with a traditional thaali or halwa.",
-  "audit fixes: sandwich and 1956 lines painted, halwa and WHO lines re-cut from his clips; rebuilt"
+  "audit fixes: sandwich and 1956 lines painted, halwa and WHO lines re-cut from his clips; rebuilt",
+  "image budget of ₹500 reached for 2026-12-16"
  ],
  "script": {
   "captions": {
@@ -495,7 +496,7 @@
   },
   "title": "Pet *bhara* phir bhi meetha kyun? 🍮"
  },
- "status": "voiced",
+ "status": "failed-art",
  "timings": [
   0.0,
   6.551,
@@ -537,6 +538,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-16T15:14:00+00:00",
+ "updated": "2026-12-16T16:37:26+00:00",
  "writer": "claude"
 }
