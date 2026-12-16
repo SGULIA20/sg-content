@@ -739,7 +739,8 @@
  "reasons": [
   "try 1: disclaimer: this is not a money video, so take the investment disclaimer out of the spoken lines; disclaimer: this is not a money video, so take the investment disclaimer out of the Instagram caption",
   "script written; waiting for the founder's yes until 17 Dec 07:30 UTC, then it is voiced and painted as written",
-  "audit 6/10, publish: held, not uploaded (it is your approved script or uses your clips). Faults: picture-words: AI-generated illustration used instead of an authentic historical photo of Hani Motoko. -> Include real archival photographs of Hani Motoko and early Fujin no Tomo prints.; quality: Subtle AI visual artifacts visible on workers' faces and background machinery in factory shot. -> Replace with real B-roll of an automotive assembly line.; picture-words: Generic UN hall shot shown rather than footage of Wangari Maathai addressing the assembly. -> Use actual archival imagery or footage of Wangari Maathai.; quality: Crowd scene shows repeating faces and unnatural AI rendering of suits and umbrellas. -> Use licensed historical stock footage of 1989 Tokyo street crowds."
+  "audit 6/10, publish: held, not uploaded (it is your approved script or uses your clips). Faults: picture-words: AI-generated illustration used instead of an authentic historical photo of Hani Motoko. -> Include real archival photographs of Hani Motoko and early Fujin no Tomo prints.; quality: Subtle AI visual artifacts visible on workers' faces and background machinery in factory shot. -> Replace with real B-roll of an automotive assembly line.; picture-words: Generic UN hall shot shown rather than footage of Wangari Maathai addressing the assembly. -> Use actual archival imagery or footage of Wangari Maathai.; quality: Crowd scene shows repeating faces and unnatural AI rendering of suits and umbrellas. -> Use licensed historical stock footage of 1989 Tokyo street crowds.",
+  "audit fixes: five pictures re-prompted without people (Hani, the assembly line, the UN hall, the 1989 crowd, the rain street); rebuilt"
  ],
  "script": {
   "captions": {
@@ -911,7 +912,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view of a Meiji-era Japanese woman in kimono seen from behind, writing at a low desk by a paper window, brush and inkstone beside her, warm lamp light, calm tatami below",
+     "prompt": "Photorealistic: an old 1900s Japanese women's magazine lying open on a low wooden desk beside a brush, an inkstone and a household account ledger with neat columns, warm lamp light, no people, calm tatami below",
      "type": "art"
     },
     "vo": "Hani koi banker nahi thi, woh Japan ki pehli mahila journalist thi. Unka maqsad seedha tha, parivaar apne paise par khud kaabu paaye, bina kisi expert ke."
@@ -1166,7 +1167,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic wide view of a 1980s Japanese car assembly line, workers in caps seen from behind, robotic arms and neat yellow floor lines, bright factory light",
+     "prompt": "Photorealistic close-up of a neat Japanese workshop wall: tools hung on a pegboard inside painted outlines, a small notebook of daily improvement notes on the bench, bright even light, no people",
      "type": "art"
     },
     "vo": "Japan ki factories ka ek shabd hai kaizen, yaani har din thoda sa sudhaar. Masaaki Imai ki kitaab ne ise 1986 mein poori duniya mein mashhoor kar diya."
@@ -1230,7 +1231,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic wide view of a large international assembly hall with rows of delegates seen from behind and a distant speaker at the podium, soft hall lighting, carpeted floor below",
+     "prompt": "Photorealistic: a young tree sapling freshly planted in red earth in Kenya, a small watering can beside it, morning sun, green hills far behind, no people",
      "type": "art"
     },
     "vo": "Kenya ki Nobel puraskar vijeta Wangari Maathai ne 2005 mein United Nations mein yeh shabd duniya ke saamne rakha, paryavaran bachane ke naare ki tarah."
@@ -1363,7 +1364,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic late-1980s Tokyo street at night, glowing neon, crowds in suits seen from behind celebrating outside, wet street reflecting lights below",
+     "prompt": "Photorealistic: a vintage stock price board glowing with rows of numbers in a dark, empty trading room at night in 1989, reflections on the polished floor below, no people",
      "type": "art"
     },
     "vo": "Kyunki Japan ne share bazaar ka sabse bura daur dekha tha. 1989 ke aakhri dino mein Japan ka share bazaar apni sabse oonchi jagah par tha."
@@ -1375,7 +1376,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view of an empty Tokyo street in heavy rain in the 1990s, closed shops, a lone figure with an umbrella seen from behind, puddles in the lower fifth",
+     "prompt": "Photorealistic: an empty Tokyo shopping street in heavy rain in the 1990s, shop shutters pulled down, puddles reflecting grey sky in the lower fifth, no people",
      "type": "art"
     },
     "vo": "Phir woh girta gaya, saal dar saal. Oonchai se woh kareeb 82 percent neeche tak aa gaya, yaani lagaya hua zyadatar paisa saaf."
@@ -1580,7 +1581,7 @@
   },
   "title": "Japan ki aadatein: kam salary mein *ameer*? 💴"
  },
- "status": "held",
+ "status": "written",
  "timings": [
   0.0,
   5.915,
