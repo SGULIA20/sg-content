@@ -124,17 +124,110 @@
  ],
  "id": "2026-12-18-arthvan-short",
  "ids": {
+  "audit": {
+   "faults": 2,
+   "score": 8,
+   "verdict": "publish"
+  },
   "budget": {
    "day": "2026-12-16",
    "drafts": 1,
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.14817,
+   "inr": 1.5,
+   "usd": 0.209994,
    "voice": 13
   },
-  "drafts": 1
+  "drafts": 1,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.11,
+    "luma": 93.4
+   },
+   "cuts_per_10s": 2.6,
+   "dark_share": 0.07,
+   "lifted": 1.169,
+   "luma": 104.7,
+   "seconds": 85,
+   "slow": [
+    [
+     1,
+     0.64
+    ],
+    [
+     3,
+     0.61
+    ],
+    [
+     4,
+     0.68
+    ],
+    [
+     7,
+     0.59
+    ],
+    [
+     8,
+     0.56
+    ],
+    [
+     9,
+     0.55
+    ],
+    [
+     10,
+     0.62
+    ],
+    [
+     11,
+     0.6
+    ],
+    [
+     12,
+     0.58
+    ]
+   ]
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Darkness is Coming"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 0,
+   "photos": 0,
+   "repainted": [],
+   "seconds": []
+  },
+  "redraw_asks": [],
+  "scene_clips": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "seconds": [],
+  "sound": "track",
+  "watch": {
+   "best_change": "Replace the generic ocean opener with a Kumbh-plus-Jupiter visual and a question hook like 'Kumbh ki ghadi aasmaan mein chalti hai, kaise?' so the payoff is promised in the first second.",
+   "issues": 6,
+   "opening": 5,
+   "verdict": "fix"
+  },
+  "watch_redo": [],
+  "yt_id": "av94tWs9jGI"
  },
  "kind": "short",
  "publish_day": "2026-12-18",
@@ -359,8 +452,22 @@
   },
   "title": "*Kumbh* har 12 saal mein hi kyun? 🤯"
  },
- "status": "voiced",
- "timings": [],
+ "status": "uploaded",
+ "timings": [
+  0.0,
+  6.289,
+  11.611,
+  18.201,
+  24.061,
+  28.99,
+  33.804,
+  40.547,
+  47.693,
+  55.018,
+  61.494,
+  68.144,
+  75.068
+ ],
  "topic": {
   "allowed_sources": [
    "en.wikipedia.org",
@@ -377,6 +484,7 @@
   "hooks": [],
   "id": "founder-2026-12-18-arthvan-short-kumbh",
   "locked": true,
+  "look": "indian-comic",
   "summary": "Why the Kumbh Mela comes every 12 years: the samudra manthan story of the amrit kalash and the four places drops fell (Prayagraj, Haridwar, Ujjain, Nashik), the link to Jupiter's roughly 12-year orbit (Brihaspati entering a rashi) as the tradition reckons it, and the Ardh Kumbh and Maha Kumbh. The belief is told with respect as the tradition tells it, then what texts, history or astronomy show; nothing is mocked and no faith is called false.",
   "target_minutes": null,
   "title": "Kumbh har 12 saal mein hi kyun lagta hai?",
@@ -384,6 +492,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-16T11:39:11+00:00",
+ "updated": "2026-12-16T13:24:42+00:00",
  "writer": "claude"
 }

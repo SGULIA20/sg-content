@@ -1,0 +1,72 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,422,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.46,Default,,0,0,0,,Kumbh har 12 saal mein lagta
+Dialogue: 0,0:00:01.46,0:00:01.64,Default,,0,0,0,,hai,
+Dialogue: 0,0:00:01.64,0:00:03.47,Default,,0,0,0,,aur iski ghadi aasmaan mein chalti
+Dialogue: 0,0:00:03.47,0:00:03.65,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:03.65,0:00:05.84,Default,,0,0,0,,Kahani shuru hoti hai samundar se.
+Dialogue: 0,0:00:06.29,0:00:08.20,Default,,0,0,0,,Devta aur asur samundar mathte hain,
+Dialogue: 0,0:00:08.20,0:00:09.94,Default,,0,0,0,,aur lehron se amrit bhara sone
+Dialogue: 0,0:00:09.94,0:00:11.16,Default,,0,0,0,,ka kalash nikalta hai.
+Dialogue: 0,0:00:11.61,0:00:13.66,Default,,0,0,0,,Amrit yaani amar karne wala ras.
+Dialogue: 0,0:00:13.66,0:00:14.77,Default,,0,0,0,,Asur jhapatte hain,
+Dialogue: 0,0:00:14.77,0:00:16.45,Default,,0,0,0,,aur tabhi Indra ka beta Jayant
+Dialogue: 0,0:00:16.45,0:00:17.75,Default,,0,0,0,,kalash lekar bhaagta hai.
+Dialogue: 0,0:00:18.20,0:00:19.60,Default,,0,0,0,,Peeche asuron ki sena.
+Dialogue: 0,0:00:19.60,0:00:21.17,Default,,0,0,0,,Jayant dharti ke upar chakkar par
+Dialogue: 0,0:00:21.17,0:00:22.21,Default,,0,0,0,,chakkar lagata hai,
+Dialogue: 0,0:00:22.21,0:00:23.61,Default,,0,0,0,,par kalash chhalak raha hai.
+Dialogue: 0,0:00:24.06,0:00:25.69,Default,,0,0,0,,Amrit ki boond Prayag ke Sangam
+Dialogue: 0,0:00:25.69,0:00:26.50,Default,,0,0,0,,par girti hai,
+Dialogue: 0,0:00:26.50,0:00:27.32,Default,,0,0,0,,phir Haridwar,
+Dialogue: 0,0:00:27.32,0:00:28.54,Default,,0,0,0,,Ujjain aur Nashik mein.
+Dialogue: 0,0:00:28.99,0:00:30.56,Default,,0,0,0,,Inhi ghaaton par aaj Kumbh lagta
+Dialogue: 0,0:00:30.56,0:00:30.74,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:30.74,0:00:31.61,Default,,0,0,0,,Par aap poochenge,
+Dialogue: 0,0:00:31.61,0:00:33.01,Default,,0,0,0,,yeh daud 12 saal ki kaise
+Dialogue: 0,0:00:33.01,0:00:33.35,Default,,0,0,0,,ho gayi?
+Dialogue: 0,0:00:33.80,0:00:35.73,Default,,0,0,0,,Skanda Puran ke mutabiq yeh ladai
+Dialogue: 0,0:00:35.73,0:00:37.12,Default,,0,0,0,,devtaon ke 12 din chali.
+Dialogue: 0,0:00:37.12,0:00:38.17,Default,,0,0,0,,Aur devtaon ka 1 din,
+Dialogue: 0,0:00:38.17,0:00:39.92,Default,,0,0,0,,insaanon ka 1 poora saal hota
+Dialogue: 0,0:00:39.92,0:00:40.10,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:40.55,0:00:41.81,Default,,0,0,0,,Toh devtaon ke 12 din,
+Dialogue: 0,0:00:41.81,0:00:42.90,Default,,0,0,0,,dharti par 12 saal.
+Dialogue: 0,0:00:42.90,0:00:43.98,Default,,0,0,0,,Lekin twist yahan hai,
+Dialogue: 0,0:00:43.98,0:00:46.16,Default,,0,0,0,,aasmaan mein Brihaspati bhi lagbhag isi
+Dialogue: 0,0:00:46.16,0:00:47.24,Default,,0,0,0,,raftaar se ghoomta hai.
+Dialogue: 0,0:00:47.69,0:00:49.51,Default,,0,0,0,,Brihaspati yaani Jupiter.
+Dialogue: 0,0:00:49.51,0:00:51.13,Default,,0,0,0,,NASA ke naap mein yeh Suraj
+Dialogue: 0,0:00:51.13,0:00:52.75,Default,,0,0,0,,ka poora chakkar 11.86 saal mein
+Dialogue: 0,0:00:52.75,0:00:53.56,Default,,0,0,0,,lagata hai,
+Dialogue: 0,0:00:53.56,0:00:54.57,Default,,0,0,0,,yaani lagbhag 12.
+Dialogue: 0,0:00:55.02,0:00:56.69,Default,,0,0,0,,Paramparaa mein Kumbh tab lagta hai
+Dialogue: 0,0:00:56.69,0:00:58.53,Default,,0,0,0,,jab Brihaspati kisi khaas rashi mein
+Dialogue: 0,0:00:58.53,0:00:59.20,Default,,0,0,0,,pahunchta hai.
+Dialogue: 0,0:00:59.20,0:01:01.04,Default,,0,0,0,,Rashi yaani aasmaan ke 12 hisse.
+Dialogue: 0,0:01:01.49,0:01:03.73,Default,,0,0,0,,1695 ki Farsi itihaas ki kitaab
+Dialogue: 0,0:01:03.73,0:01:05.11,Default,,0,0,0,,mein Kumbh Mela naam ka sabse
+Dialogue: 0,0:01:05.11,0:01:06.66,Default,,0,0,0,,purana likha zikr milta hai,
+Dialogue: 0,0:01:06.66,0:01:07.69,Default,,0,0,0,,sirf Haridwar ke liye.
+Dialogue: 0,0:01:08.14,0:01:09.53,Default,,0,0,0,,Par kuch itihaaskar kehte hain,
+Dialogue: 0,0:01:09.53,0:01:11.53,Default,,0,0,0,,amrit ki kahani purane nadi melon
+Dialogue: 0,0:01:11.53,0:01:12.31,Default,,0,0,0,,se baad mein judi.
+Dialogue: 0,0:01:12.31,0:01:14.16,Default,,0,0,0,,Shraddhalu boondon ko shuru se pavitra
+Dialogue: 0,0:01:14.16,0:01:14.62,Default,,0,0,0,,maante hain.
+Dialogue: 0,0:01:15.07,0:01:16.54,Default,,0,0,0,,Yeh saare ghaat 12 saal ke
+Dialogue: 0,0:01:16.54,0:01:17.64,Default,,0,0,0,,chakkar mein kab bandhe,
+Dialogue: 0,0:01:17.64,0:01:18.74,Default,,0,0,0,,kahin likha nahi.
+Dialogue: 0,0:01:18.74,0:01:20.21,Default,,0,0,0,,Toh Kumbh ki ghadi aasmaan ne
+Dialogue: 0,0:01:20.21,0:01:20.58,Default,,0,0,0,,banayi,
+Dialogue: 0,0:01:20.58,0:01:21.50,Default,,0,0,0,,ya itihaas ne?
