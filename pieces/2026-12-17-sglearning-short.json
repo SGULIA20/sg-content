@@ -154,17 +154,102 @@
  ],
  "id": "2026-12-17-sglearning-short",
  "ids": {
+  "audit": {
+   "faults": 1,
+   "score": 9,
+   "verdict": "publish"
+  },
   "budget": {
    "day": "2026-12-15",
    "drafts": 2,
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.512204,
-   "voice": 5
+   "inr": 3.0,
+   "usd": 0.580428,
+   "voice": 18
   },
-  "drafts": 2
+  "drafts": 2,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.05,
+    "luma": 91.1
+   },
+   "cuts_per_10s": 3.3,
+   "dark_share": 0.04,
+   "lifted": 1.198,
+   "luma": 104.6,
+   "seconds": 79,
+   "slow": [
+    [
+     1,
+     0.57
+    ],
+    [
+     3,
+     0.58
+    ],
+    [
+     4,
+     0.49
+    ],
+    [
+     5,
+     0.69
+    ],
+    [
+     6,
+     0.65
+    ],
+    [
+     9,
+     0.62
+    ],
+    [
+     11,
+     0.65
+    ]
+   ]
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Sunshine"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 0,
+   "photos": 0,
+   "repainted": [],
+   "seconds": []
+  },
+  "redraw_asks": [],
+  "scene_clips": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "seconds": [],
+  "sound": "track",
+  "watch": {
+   "best_change": "Rebuild the first frame so it visually poses the question (milk glowing at the far end of a long aisle with a bold on-screen question), and turn the 40-60% cooling stat into a big on-screen number so the core reveal lands.",
+   "issues": 7,
+   "opening": 6,
+   "verdict": "fix"
+  },
+  "watch_redo": [],
+  "yt_id": "54snrbtbCZ8"
  },
  "kind": "short",
  "publish_day": "2026-12-17",
@@ -385,8 +470,22 @@
   },
   "title": "Supermarket mein *doodh* peeche kyun? 🥛"
  },
- "status": "failed-voice",
- "timings": [],
+ "status": "uploaded",
+ "timings": [
+  0.0,
+  6.988,
+  11.05,
+  17.939,
+  26.154,
+  31.979,
+  38.095,
+  43.229,
+  47.997,
+  54.413,
+  59.228,
+  65.404,
+  69.952
+ ],
  "topic": {
   "allowed_sources": [
    "nih.gov",
@@ -402,6 +501,7 @@
   "hooks": [],
   "id": "founder-2026-12-17-sglearning-short-why",
   "locked": true,
+  "look": "claymation",
   "summary": "Why milk and other daily needs sit at the back of a supermarket: the walk past other aisles and impulse buys, store-layout research and what retailers themselves say (cold chain and delivery doors are part of the reason). First sentence: the famous belief or a number. Our own research; check each claim against a named study or retailer statement.",
   "target_minutes": null,
   "title": "Supermarket mein doodh hamesha sabse peeche kyun rakha hota hai?",
@@ -409,6 +509,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-16T06:52:50+00:00",
+ "updated": "2026-12-16T10:53:04+00:00",
  "writer": "claude"
 }
