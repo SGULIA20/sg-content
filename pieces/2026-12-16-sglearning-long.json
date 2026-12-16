@@ -814,7 +814,8 @@
   "no usable topic (for a mythology Short: its long is not made yet)",
   "no usable topic (for a mythology Short: its long is not made yet)",
   "reset to written: the script was kept; a crash (Google credit out) had sent it to topic search",
-  "audit 6/10, fix first: held, not uploaded (it is a long). Faults: picture-words: Landscape b-roll repeats earlier mountain visuals while narrating sleep loss. -> Use visuals showing fatigue or nighttime sleep.; captions: Dementia case statistics shown as a raw unbroken integer string. -> Format large number with standard commas or text breakdown.; ending: Outro text banner appears abruptly over voiceover line. -> Time the call to action graphic cleanly after audio ends."
+  "audit 6/10, fix first: held, not uploaded (it is a long). Faults: picture-words: Landscape b-roll repeats earlier mountain visuals while narrating sleep loss. -> Use visuals showing fatigue or nighttime sleep.; captions: Dementia case statistics shown as a raw unbroken integer string. -> Format large number with standard commas or text breakdown.; ending: Outro text banner appears abruptly over voiceover line. -> Time the call to action graphic cleanly after audio ends.",
+  "audit fixes: two avatar cues given real pictures, the dementia figure written 38,43,118; rebuilt"
  ],
  "script": {
   "captions": {
@@ -1336,7 +1337,7 @@
      "prompt": "An India map graphic with subtle medical data visualization overlays in clean minimalist tones",
      "type": "art"
     },
-    "vo": "Saal 2019 mein India mein dementia ke lagbhag 3843118 cases estimate kiye gaye the. Yeh chhota number nahi hai."
+    "vo": "Saal 2019 mein India mein dementia ke lagbhag 38,43,118 cases estimate kiye gaye the. Yeh chhota number nahi hai."
    },
    {
     "facts_used": [
@@ -1410,8 +1411,8 @@
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "chapter_turn",
-     "type": "avatar"
+     "prompt": "A tired young man at a desk late at night, eyes heavy, an open textbook and a dim lamp, the clock showing past 2 am",
+     "type": "art"
     },
     "vo": "Lekin agar aap sirf baatein ya padhai bhoolte hain, toh aapka sabse bada dushman hai neend ki kami."
    },
@@ -1683,8 +1684,8 @@
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "explaining_front",
-     "type": "avatar"
+     "prompt": "A person sleeping peacefully in a dark bedroom with the phone face down and away on a far table",
+     "type": "art"
     },
     "vo": "Aapki memory kharab nahi hui hai, bas digital distractions aur neend ki kami ne dimaag ka system jam kar diya hai."
    },
@@ -1725,7 +1726,7 @@
   },
   "title": "Aapko ab kuch yaad kyun nahi rehta? Wajah aur ilaaj"
  },
- "status": "held",
+ "status": "written",
  "timings": [
   0.0,
   6.72,
