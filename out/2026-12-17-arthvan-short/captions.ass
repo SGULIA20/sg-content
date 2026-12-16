@@ -1,0 +1,77 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,422,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.10,Default,,0,0,0,,Shaadi ke 7 phere?
+Dialogue: 0,0:00:01.10,0:00:03.13,Default,,0,0,0,,Purane granthon mein phere 7 nahi
+Dialogue: 0,0:00:03.13,0:00:03.31,Default,,0,0,0,,the,
+Dialogue: 0,0:00:03.31,0:00:04.05,Default,,0,0,0,,kadam 7 the.
+Dialogue: 0,0:00:04.05,0:00:05.52,Default,,0,0,0,,Toh yeh 7 chakkar aaye kahan
+Dialogue: 0,0:00:05.52,0:00:05.70,Default,,0,0,0,,se?
+Dialogue: 0,0:00:06.15,0:00:07.92,Default,,0,0,0,,Vedic aangan mein agni jal rahi
+Dialogue: 0,0:00:07.92,0:00:08.10,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:08.10,0:00:09.70,Default,,0,0,0,,Dulha dulhan ka haath thaamta hai,
+Dialogue: 0,0:00:09.70,0:00:11.29,Default,,0,0,0,,'Saubhagya ke liye haath leta hoon,
+Dialogue: 0,0:00:11.29,0:00:12.53,Default,,0,0,0,,budhaape tak saath chalna.'
+Dialogue: 0,0:00:12.98,0:00:15.13,Default,,0,0,0,,Yeh sabse purane vivah mantra hain,
+Dialogue: 0,0:00:15.13,0:00:16.89,Default,,0,0,0,,lekin inmein na 7 kadam hain,
+Dialogue: 0,0:00:16.89,0:00:17.67,Default,,0,0,0,,na 7 phere.
+Dialogue: 0,0:00:17.67,0:00:18.45,Default,,0,0,0,,Toh 7 aaya kab?
+Dialogue: 0,0:00:18.90,0:00:20.57,Default,,0,0,0,,Sadiyon baad aaye Grihya Sutra,
+Dialogue: 0,0:00:20.57,0:00:22.25,Default,,0,0,0,,ghar ki rasmon ki kitaabein.
+Dialogue: 0,0:00:22.25,0:00:23.72,Default,,0,0,0,,Unmein hai saptapadi:
+Dialogue: 0,0:00:23.72,0:00:26.02,Default,,0,0,0,,dulha dulhan milkar 7 kadam chalte
+Dialogue: 0,0:00:26.02,0:00:26.23,Default,,0,0,0,,hain,
+Dialogue: 0,0:00:26.23,0:00:27.70,Default,,0,0,0,,uttar-poorab ki taraf.
+Dialogue: 0,0:00:28.15,0:00:29.85,Default,,0,0,0,,Har kadam ek dua hai:
+Dialogue: 0,0:00:29.85,0:00:30.42,Default,,0,0,0,,anna,
+Dialogue: 0,0:00:30.42,0:00:30.99,Default,,0,0,0,,taaqat,
+Dialogue: 0,0:00:30.99,0:00:31.84,Default,,0,0,0,,badhta dhan,
+Dialogue: 0,0:00:31.84,0:00:32.12,Default,,0,0,0,,sukh,
+Dialogue: 0,0:00:32.12,0:00:32.69,Default,,0,0,0,,santaan,
+Dialogue: 0,0:00:32.69,0:00:34.11,Default,,0,0,0,,har mausam mein saath.
+Dialogue: 0,0:00:34.11,0:00:36.95,Default,,0,0,0,,Par asli vaada aakhri kadam par
+Dialogue: 0,0:00:36.95,0:00:37.23,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:37.68,0:00:39.35,Default,,0,0,0,,Aur phir aata hai 7va kadam.
+Dialogue: 0,0:00:39.35,0:00:40.39,Default,,0,0,0,,Dulha kehta hai,
+Dialogue: 0,0:00:40.39,0:00:42.69,Default,,0,0,0,,'7 kadam chalkar mera sakha bano,
+Dialogue: 0,0:00:42.69,0:00:44.35,Default,,0,0,0,,yeh dosti kabhi na toote.'
+Dialogue: 0,0:00:44.80,0:00:46.63,Default,,0,0,0,,Sakha yaani jeevan bhar ka dost.
+Dialogue: 0,0:00:46.63,0:00:49.06,Default,,0,0,0,,Ek purana dharmashastra bhi kehta hai,
+Dialogue: 0,0:00:49.06,0:00:50.69,Default,,0,0,0,,mantra haath thaamne se shuru,
+Dialogue: 0,0:00:50.69,0:00:52.72,Default,,0,0,0,,lekin vivah poora 7ve kadam par.
+Dialogue: 0,0:00:53.17,0:00:54.64,Default,,0,0,0,,Lekin aaj har shaadi mein yeh
+Dialogue: 0,0:00:54.64,0:00:55.55,Default,,0,0,0,,sunai deta hai:
+Dialogue: 0,0:00:55.55,0:00:56.66,Default,,0,0,0,,agni ke 7 phere,
+Dialogue: 0,0:00:56.66,0:00:57.76,Default,,0,0,0,,aur 7 janam ka saath.
+Dialogue: 0,0:00:58.21,0:01:00.37,Default,,0,0,0,,Par itihaaskaar ne purane Grihya Sutra
+Dialogue: 0,0:01:00.37,0:01:00.70,Default,,0,0,0,,khole,
+Dialogue: 0,0:01:00.70,0:01:01.36,Default,,0,0,0,,toh twist mila.
+Dialogue: 0,0:01:01.36,0:01:02.69,Default,,0,0,0,,Kai granthon mein agni ke 4
+Dialogue: 0,0:01:02.69,0:01:03.19,Default,,0,0,0,,phere hain,
+Dialogue: 0,0:01:03.19,0:01:04.51,Default,,0,0,0,,aur 7 kadam bilkul alag.
+Dialogue: 0,0:01:04.96,0:01:05.91,Default,,0,0,0,,Unke mutabiq,
+Dialogue: 0,0:01:05.91,0:01:07.42,Default,,0,0,0,,waqt ke saath dono rasmein mil
+Dialogue: 0,0:01:07.42,0:01:07.61,Default,,0,0,0,,gayi,
+Dialogue: 0,0:01:07.61,0:01:08.93,Default,,0,0,0,,aur 7 kadam ban gaye 7
+Dialogue: 0,0:01:08.93,0:01:09.31,Default,,0,0,0,,phere.
+Dialogue: 0,0:01:09.31,0:01:10.06,Default,,0,0,0,,Kab aur kahan,
+Dialogue: 0,0:01:10.06,0:01:11.01,Default,,0,0,0,,koi nahi jaanta.
+Dialogue: 0,0:01:11.46,0:01:13.11,Default,,0,0,0,,Aur kanoon bhi kadam ginta hai.
+Dialogue: 0,0:01:13.11,0:01:15.49,Default,,0,0,0,,Hindu Marriage Act 1955 kehta hai,
+Dialogue: 0,0:01:15.49,0:01:17.50,Default,,0,0,0,,saptapadi ho toh shaadi 7ve kadam
+Dialogue: 0,0:01:17.50,0:01:18.05,Default,,0,0,0,,par poori.
+Dialogue: 0,0:01:18.50,0:01:20.09,Default,,0,0,0,,Toh agli baar aap shaadi mein
+Dialogue: 0,0:01:20.09,0:01:20.89,Default,,0,0,0,,phere dekhein,
+Dialogue: 0,0:01:20.89,0:01:22.29,Default,,0,0,0,,toh ek baat zaroor dekhna:
+Dialogue: 0,0:01:22.29,0:01:23.68,Default,,0,0,0,,kya woh 7 kadam bhi saath
+Dialogue: 0,0:01:23.68,0:01:24.28,Default,,0,0,0,,chale gaye?

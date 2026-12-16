@@ -164,17 +164,77 @@
  ],
  "id": "2026-12-17-arthvan-short",
  "ids": {
+  "audit": {
+   "faults": 2,
+   "score": 9,
+   "verdict": "publish"
+  },
   "budget": {
    "day": "2026-12-15",
    "drafts": 1,
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.170698,
+   "inr": 3.0,
+   "usd": 0.236262,
    "voice": 12
   },
   "drafts": 1,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.1,
+    "luma": 82.2
+   },
+   "cuts_per_10s": 2.7,
+   "dark_share": 0.03,
+   "lifted": 1.318,
+   "luma": 103.8,
+   "seconds": 88,
+   "slow": [
+    [
+     1,
+     0.65
+    ],
+    [
+     2,
+     0.59
+    ],
+    [
+     3,
+     0.68
+    ],
+    [
+     4,
+     0.65
+    ],
+    [
+     6,
+     0.56
+    ],
+    [
+     7,
+     0.48
+    ],
+    [
+     9,
+     0.59
+    ],
+    [
+     10,
+     0.62
+    ],
+    [
+     11,
+     0.57
+    ]
+   ]
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Constance"
+  },
   "pictures": {
    "asks": [],
    "lifted": 0,
@@ -182,7 +242,31 @@
    "repainted": [],
    "seconds": []
   },
-  "seconds": []
+  "redraw_asks": [],
+  "scene_clips": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "seconds": [],
+  "sound": "track",
+  "watch": {
+   "best_change": "Make the first frame show the contrast itself: a couple's feet taking steps beside a couple circling the fire, with big text '7 PHERE ❌ 7 KADAM ✅?', so the twist lands visually in the first second instead of on a generic wedding photo.",
+   "issues": 4,
+   "opening": 6,
+   "verdict": "fix"
+  },
+  "watch_redo": [],
+  "yt_id": "Qu2RNbqNG98"
  },
  "kind": "short",
  "publish_day": "2026-12-17",
@@ -403,8 +487,21 @@
   },
   "title": "Shaadi ke *7 phere* ya 7 kadam? 🤯"
  },
- "status": "written",
- "timings": [],
+ "status": "uploaded",
+ "timings": [
+  0.0,
+  6.152,
+  12.981,
+  18.897,
+  28.146,
+  37.683,
+  44.802,
+  53.166,
+  58.21,
+  64.962,
+  71.458,
+  78.501
+ ],
  "topic": {
   "allowed_sources": [
    "en.wikipedia.org",
@@ -421,6 +518,7 @@
   "hooks": [],
   "id": "founder-2026-12-17-arthvan-short-why",
   "locked": true,
+  "look": "indian-comic",
   "summary": "The saptapadi: what each of the seven steps promises in the Grihya Sutras, why the rite is the legal completion of a Hindu marriage (Hindu Marriage Act, 1955), and how regions differ (four pheras in some traditions). The belief or custom is told with respect as the tradition tells it, then what texts, history or science show; nothing is mocked and no faith is called false.",
   "target_minutes": null,
   "title": "Shaadi mein 7 phere hi kyun hote hain?",
@@ -428,6 +526,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-16T07:20:07+00:00",
+ "updated": "2026-12-16T10:46:43+00:00",
  "writer": "claude"
 }
