@@ -1,0 +1,21 @@
+{
+ "score": 9,
+ "verdict": "publish",
+ "faults": [
+  {
+   "at": 1,
+   "kind": "captions",
+   "what": "The on-screen subtitle shows 'Duniya ka sabse purana mandir kahan' but misses the spoken ending 'mila tha?'.",
+   "fix": "Update caption to include 'mila tha?' to match spoken narration."
+  },
+  {
+   "at": 33,
+   "kind": "quality",
+   "what": "The AI-generated illustration depicting workers erecting the megalithic pillar shows anatomically distorted hands and twisted limbs among the background figures.",
+   "fix": "Regenerate or retouch the crowd illustration to avoid distorted human anatomy."
+  }
+ ],
+ "strongest": "Seamless pacing that transitions smoothly from biblical and mythological origin narratives to real archaeological evidence and academic debate at Göbekli Tepe.",
+ "weakest": "The opening caption cuts off the final two spoken words of the hook question.",
+ "lines_heard": 11
+}
