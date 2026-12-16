@@ -465,3 +465,4 @@ line here (who, date) in the same change. Newest first.
 - Rebirth long (SG-MYTH, 17 Dec) script approved as written (founder, 15 Dec 2026: 'Rebirth yes'); topic.script_ok set so it is voiced and painted now.
 - Picture cap raised to ₹500 for one day, the Pacific day 15 Dec (to 09:00 WAT 16 Dec), so the 16-18 Dec videos are painted overnight (founder, 15 Dec 2026: 'Yes raise picture cap to ₹500 for tonight'); it falls back to ₹200 by itself (engine/config.py IMAGE_CAP_DAYS).
 - Raised caps kept one more day, the Pacific day 16 Dec (to 09:00 WAT 17 Dec): voice 250 requests, pictures ₹500 (founder, 16 Dec 2026: 'Topped up, keep caps raised for today', after topping up Google AI Studio credit). Then 120 / ₹200 again by themselves.
+- Japan money habits long (Learning, 18 Dec) script approved as written (founder, 16 Dec 2026: 'Japan yes'); topic.script_ok set so it is voiced and painted now.
