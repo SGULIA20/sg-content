@@ -262,7 +262,8 @@
   "try 1: send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken",
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3S1DAgmv7d8pkAydETg, path: /v1/messages, type: invali",
   "waiting for the founder's moving clips until 15 Dec 18:30 UTC; then the scenes without a clip are painted once",
-  "crashed: GeminiError: gemini-3.1-flash-lite-image failed (402): Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Learn more at https:/"
+  "crashed: GeminiError: gemini-3.1-flash-lite-image failed (402): Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Learn more at https:/",
+  "no usable topic (for a mythology Short: its long is not made yet)"
  ],
  "script": {
   "captions": {
@@ -451,7 +452,7 @@
   },
   "title": "Duniya ka sabse purana *mandir*? 😱"
  },
- "status": "failed-crash",
+ "status": "failed-topic",
  "timings": [],
  "topic": {
   "from_long": "2026-12-15-arthvan-long",
@@ -965,6 +966,6 @@
   "title": "Duniya Ka Sabse Purana Mandir: Gobekli Tepe Aur Pooja Ki Shuruat",
   "voice": "voice_g8azc8xcwhlu"
  },
- "updated": "2026-12-16T02:58:46+00:00",
+ "updated": "2026-12-16T03:16:06+00:00",
  "writer": "gemini"
 }
