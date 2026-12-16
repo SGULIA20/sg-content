@@ -1,0 +1,394 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,86,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.71,Default,,0,0,0,,Japan ab bachat ka champion nahi
+Dialogue: 0,0:00:01.71,0:00:02.05,Default,,0,0,0,,raha.
+Dialogue: 0,0:00:02.05,0:00:03.42,Default,,0,0,0,,Phir bhi roz video aata hai:
+Dialogue: 0,0:00:03.42,0:00:04.78,Default,,0,0,0,,Japan ki aadatein apnao,
+Dialogue: 0,0:00:04.78,0:00:05.46,Default,,0,0,0,,ameer bano.
+Dialogue: 0,0:00:05.92,0:00:07.31,Default,,0,0,0,,Lekin jis desh ki aadatein bechi
+Dialogue: 0,0:00:07.31,0:00:07.86,Default,,0,0,0,,ja rahi hain,
+Dialogue: 0,0:00:07.86,0:00:08.98,Default,,0,0,0,,wahan ke ghar khud ab mushkil
+Dialogue: 0,0:00:08.98,0:00:09.95,Default,,0,0,0,,se kuch bacha paate hain.
+Dialogue: 0,0:00:10.40,0:00:11.64,Default,,0,0,0,,Aur yeh sawaal aapka hai.
+Dialogue: 0,0:00:11.64,0:00:12.71,Default,,0,0,0,,Salary chhoti hai,
+Dialogue: 0,0:00:12.71,0:00:14.65,Default,,0,0,0,,toh mahine ka aakhri hafta kaisa
+Dialogue: 0,0:00:14.65,0:00:15.19,Default,,0,0,0,,beetta hai,
+Dialogue: 0,0:00:15.19,0:00:15.89,Default,,0,0,0,,aap jaante hain.
+Dialogue: 0,0:00:16.34,0:00:17.61,Default,,0,0,0,,Toh kya yeh aadatein sach mein
+Dialogue: 0,0:00:17.61,0:00:18.25,Default,,0,0,0,,kaam karti hain?
+Dialogue: 0,0:00:18.25,0:00:18.72,Default,,0,0,0,,Aakhir mein,
+Dialogue: 0,0:00:18.72,0:00:20.31,Default,,0,0,0,,Japan ka woh bazaar jise uthne
+Dialogue: 0,0:00:20.31,0:00:21.26,Default,,0,0,0,,mein 34 saal lage.
+Dialogue: 0,0:00:21.71,0:00:23.18,Default,,0,0,0,,Yeh kahani ek desh ki hai,
+Dialogue: 0,0:00:23.18,0:00:25.20,Default,,0,0,0,,jise duniya bachat ka ustaad maanti
+Dialogue: 0,0:00:25.20,0:00:25.38,Default,,0,0,0,,thi,
+Dialogue: 0,0:00:25.38,0:00:26.30,Default,,0,0,0,,aur ek sawaal ki:
+Dialogue: 0,0:00:26.30,0:00:28.32,Default,,0,0,0,,kya aadat akeli kisi ko ameer
+Dialogue: 0,0:00:28.32,0:00:29.23,Default,,0,0,0,,bana sakti hai?
+Dialogue: 0,0:00:29.68,0:00:30.89,Default,,0,0,0,,Isliye aaj bas yeh sawaal.
+Dialogue: 0,0:00:30.89,0:00:32.27,Default,,0,0,0,,Yeh aadatein kahan se aayi?
+Dialogue: 0,0:00:32.27,0:00:34.35,Default,,0,0,0,,Chhoti Indian salary par inka hisaab
+Dialogue: 0,0:00:34.35,0:00:35.04,Default,,0,0,0,,kya banta hai?
+Dialogue: 0,0:00:35.04,0:00:36.77,Default,,0,0,0,,Aur inki hadd kahan khatam hoti
+Dialogue: 0,0:00:36.77,0:00:36.94,Default,,0,0,0,,hai?
+Dialogue: 0,0:00:37.39,0:00:38.43,Default,,0,0,0,,Aadatein yeh hain:
+Dialogue: 0,0:00:38.43,0:00:40.73,Default,,0,0,0,,kakeibo yaani ghar ki hisaab diary,
+Dialogue: 0,0:00:40.73,0:00:42.41,Default,,0,0,0,,pehle khud ko paisa dena,
+Dialogue: 0,0:00:42.41,0:00:43.03,Default,,0,0,0,,lifafa,
+Dialogue: 0,0:00:43.03,0:00:43.45,Default,,0,0,0,,kaizen,
+Dialogue: 0,0:00:43.45,0:00:44.08,Default,,0,0,0,,mottainai,
+Dialogue: 0,0:00:44.08,0:00:45.54,Default,,0,0,0,,kamaai se kam mein jeena,
+Dialogue: 0,0:00:45.54,0:00:47.01,Default,,0,0,0,,aur lambi dheemi bachat.
+Dialogue: 0,0:00:47.46,0:00:48.69,Default,,0,0,0,,Inme se kuch sach mein Japan
+Dialogue: 0,0:00:48.69,0:00:49.00,Default,,0,0,0,,ki hain,
+Dialogue: 0,0:00:49.00,0:00:50.39,Default,,0,0,0,,aur kuch duniya bhar ki purani
+Dialogue: 0,0:00:50.39,0:00:51.63,Default,,0,0,0,,baatein hain jin par Japan ka
+Dialogue: 0,0:00:51.63,0:00:52.55,Default,,0,0,0,,label chipka diya gaya.
+Dialogue: 0,0:00:52.55,0:00:53.79,Default,,0,0,0,,Shuruaat sabse puraani se.
+Dialogue: 0,0:00:54.24,0:00:54.58,Default,,0,0,0,,Saal 1904.
+Dialogue: 0,0:00:54.58,0:00:56.59,Default,,0,0,0,,Japan ki ek mahilaon ki magazine
+Dialogue: 0,0:00:56.59,0:00:58.10,Default,,0,0,0,,mein pehli baar kakeibo chhapa,
+Dialogue: 0,0:00:58.10,0:00:59.78,Default,,0,0,0,,yaani ghar ka hisaab likhne wali
+Dialogue: 0,0:00:59.78,0:01:00.11,Default,,0,0,0,,diary.
+Dialogue: 0,0:01:00.11,0:01:02.29,Default,,0,0,0,,Ise banaya tha journalist Hani Motoko
+Dialogue: 0,0:01:02.29,0:01:02.46,Default,,0,0,0,,ne.
+Dialogue: 0,0:01:02.91,0:01:04.14,Default,,0,0,0,,Hani koi banker nahi thi,
+Dialogue: 0,0:01:04.14,0:01:05.97,Default,,0,0,0,,woh Japan ki pehli mahila journalist
+Dialogue: 0,0:01:05.97,0:01:06.13,Default,,0,0,0,,thi.
+Dialogue: 0,0:01:06.13,0:01:07.20,Default,,0,0,0,,Unka maqsad seedha tha,
+Dialogue: 0,0:01:07.20,0:01:08.89,Default,,0,0,0,,parivaar apne paise par khud kaabu
+Dialogue: 0,0:01:08.89,0:01:09.04,Default,,0,0,0,,paaye,
+Dialogue: 0,0:01:09.04,0:01:10.11,Default,,0,0,0,,bina kisi expert ke.
+Dialogue: 0,0:01:10.56,0:01:12.05,Default,,0,0,0,,Kakeibo ka dil hai 4 sawaal,
+Dialogue: 0,0:01:12.05,0:01:13.54,Default,,0,0,0,,jo har mahine apne aap se
+Dialogue: 0,0:01:13.54,0:01:14.36,Default,,0,0,0,,poochhe jaate hain.
+Dialogue: 0,0:01:14.36,0:01:15.85,Default,,0,0,0,,Inme koi formula nahi hai,
+Dialogue: 0,0:01:15.85,0:01:17.18,Default,,0,0,0,,sirf apni jeb se seedhi baat
+Dialogue: 0,0:01:17.18,0:01:17.34,Default,,0,0,0,,hai.
+Dialogue: 0,0:01:17.79,0:01:18.98,Default,,0,0,0,,Is mahine kitna aaya?
+Dialogue: 0,0:01:18.98,0:01:20.00,Default,,0,0,0,,Kitna bachana hai?
+Dialogue: 0,0:01:20.00,0:01:21.19,Default,,0,0,0,,Asal mein kitna kharch hua?
+Dialogue: 0,0:01:21.19,0:01:23.23,Default,,0,0,0,,Aur agle mahine behtar kaise karein?
+Dialogue: 0,0:01:23.23,0:01:24.75,Default,,0,0,0,,Aur har jawaab diary mein likhna
+Dialogue: 0,0:01:24.75,0:01:25.26,Default,,0,0,0,,hota hai.
+Dialogue: 0,0:01:25.71,0:01:26.89,Default,,0,0,0,,Phir har kharch ko ek dibbe
+Dialogue: 0,0:01:26.89,0:01:27.90,Default,,0,0,0,,mein daala jaata hai.
+Dialogue: 0,0:01:27.90,0:01:29.58,Default,,0,0,0,,Kakeibo mein aise 4 dibbe hain,
+Dialogue: 0,0:01:29.58,0:01:31.09,Default,,0,0,0,,aur asli khel inhi dibbon mein
+Dialogue: 0,0:01:31.09,0:01:31.60,Default,,0,0,0,,chhupa hai.
+Dialogue: 0,0:01:32.05,0:01:33.52,Default,,0,0,0,,Pehla dibba zaroorat ka,
+Dialogue: 0,0:01:33.52,0:01:34.25,Default,,0,0,0,,jaise khana,
+Dialogue: 0,0:01:34.25,0:01:35.17,Default,,0,0,0,,kapde aur kiraya.
+Dialogue: 0,0:01:35.17,0:01:37.00,Default,,0,0,0,,Doosra un cheezon ka jo zaroori
+Dialogue: 0,0:01:37.00,0:01:37.37,Default,,0,0,0,,nahi,
+Dialogue: 0,0:01:37.37,0:01:39.02,Default,,0,0,0,,jaise bahar se mangaya khana.
+Dialogue: 0,0:01:39.02,0:01:41.04,Default,,0,0,0,,Teesra kitaab aur museum jaisi cheezon
+Dialogue: 0,0:01:41.04,0:01:41.22,Default,,0,0,0,,ka.
+Dialogue: 0,0:01:41.67,0:01:43.61,Default,,0,0,0,,Aur chautha dibba anjaane kharche ka,
+Dialogue: 0,0:01:43.61,0:01:45.19,Default,,0,0,0,,jaise achanak doctor ka bill.
+Dialogue: 0,0:01:45.19,0:01:45.72,Default,,0,0,0,,Ab sochiye,
+Dialogue: 0,0:01:45.72,0:01:47.65,Default,,0,0,0,,aapke mahine ka sabse bada chhed
+Dialogue: 0,0:01:47.65,0:01:48.88,Default,,0,0,0,,in mein se kis dibbe mein
+Dialogue: 0,0:01:48.88,0:01:49.06,Default,,0,0,0,,hai?
+Dialogue: 0,0:01:49.51,0:01:50.84,Default,,0,0,0,,Ek Indian ghar mein yeh aise
+Dialogue: 0,0:01:50.84,0:01:51.33,Default,,0,0,0,,dikhta hai.
+Dialogue: 0,0:01:51.33,0:01:51.83,Default,,0,0,0,,Kirana,
+Dialogue: 0,0:01:51.83,0:01:53.49,Default,,0,0,0,,kiraya aur bijli pehle dibbe mein.
+Dialogue: 0,0:01:53.49,0:01:54.99,Default,,0,0,0,,Hafte ka bahar ka khana aur
+Dialogue: 0,0:01:54.99,0:01:56.65,Default,,0,0,0,,online order doosre dibbe mein.
+Dialogue: 0,0:01:57.10,0:01:58.61,Default,,0,0,0,,Mahine ke aakhir mein doosra dibba
+Dialogue: 0,0:01:58.61,0:01:59.97,Default,,0,0,0,,jodte hi aksar jhatka lagta hai,
+Dialogue: 0,0:01:59.97,0:02:01.62,Default,,0,0,0,,kyunki chhote chhote kharche alag alag
+Dialogue: 0,0:02:01.62,0:02:02.85,Default,,0,0,0,,kabhi bade dikhte hi nahi.
+Dialogue: 0,0:02:03.30,0:02:04.49,Default,,0,0,0,,Par kakeibo ki hadd bhi hai.
+Dialogue: 0,0:02:04.49,0:02:05.97,Default,,0,0,0,,Diary sirf dikhati hai ki paisa
+Dialogue: 0,0:02:05.97,0:02:06.42,Default,,0,0,0,,kahan gaya.
+Dialogue: 0,0:02:06.42,0:02:07.75,Default,,0,0,0,,Woh salary nahi badhati,
+Dialogue: 0,0:02:07.75,0:02:09.09,Default,,0,0,0,,aur kaatne ka faisla aapko hi
+Dialogue: 0,0:02:09.09,0:02:09.83,Default,,0,0,0,,lena padta hai.
+Dialogue: 0,0:02:10.28,0:02:11.82,Default,,0,0,0,,Toh is aadat ka hisaab seedha
+Dialogue: 0,0:02:11.82,0:02:11.99,Default,,0,0,0,,hai.
+Dialogue: 0,0:02:11.99,0:02:12.68,Default,,0,0,0,,Har kharch likho,
+Dialogue: 0,0:02:12.68,0:02:14.22,Default,,0,0,0,,use sahi dibbe mein daalo,
+Dialogue: 0,0:02:14.22,0:02:15.93,Default,,0,0,0,,aur mahine ke aakhir mein wahi
+Dialogue: 0,0:02:15.93,0:02:16.95,Default,,0,0,0,,sawaal phir se poochho.
+Dialogue: 0,0:02:17.40,0:02:19.30,Default,,0,0,0,,Lekin likhne se paisa bachta nahi,
+Dialogue: 0,0:02:19.30,0:02:19.99,Default,,0,0,0,,sirf dikhta hai.
+Dialogue: 0,0:02:19.99,0:02:21.54,Default,,0,0,0,,Bachaane ke liye ek aur aadat
+Dialogue: 0,0:02:21.54,0:02:21.88,Default,,0,0,0,,chahiye,
+Dialogue: 0,0:02:21.88,0:02:23.60,Default,,0,0,0,,jo salary aane wale din hi
+Dialogue: 0,0:02:23.60,0:02:24.29,Default,,0,0,0,,kaam karti hai.
+Dialogue: 0,0:02:24.74,0:02:26.26,Default,,0,0,0,,Zyada tar log salary aate hi
+Dialogue: 0,0:02:26.26,0:02:27.32,Default,,0,0,0,,kharch shuru kar dete hain,
+Dialogue: 0,0:02:27.32,0:02:28.69,Default,,0,0,0,,aur mahine ke aakhir mein jo
+Dialogue: 0,0:02:28.69,0:02:30.06,Default,,0,0,0,,bacha use bachat kehte hain.
+Dialogue: 0,0:02:30.06,0:02:31.27,Default,,0,0,0,,Aksar bachta hi kuch nahi.
+Dialogue: 0,0:02:31.72,0:02:32.97,Default,,0,0,0,,Pay yourself first ulta chalta hai.
+Dialogue: 0,0:02:32.97,0:02:34.64,Default,,0,0,0,,Salary aate hi pehle apna hissa
+Dialogue: 0,0:02:34.64,0:02:35.20,Default,,0,0,0,,alag karo,
+Dialogue: 0,0:02:35.20,0:02:36.73,Default,,0,0,0,,jaise kiraya sabse pehle dete ho,
+Dialogue: 0,0:02:36.73,0:02:38.12,Default,,0,0,0,,aur phir bache paise se mahina
+Dialogue: 0,0:02:38.12,0:02:38.40,Default,,0,0,0,,chalao.
+Dialogue: 0,0:02:38.85,0:02:40.15,Default,,0,0,0,,Ise ek ghade se samjhiye.
+Dialogue: 0,0:02:40.15,0:02:41.94,Default,,0,0,0,,Paani pehle chhote lote mein daalo,
+Dialogue: 0,0:02:41.94,0:02:42.91,Default,,0,0,0,,phir baaki baalti mein.
+Dialogue: 0,0:02:42.91,0:02:44.04,Default,,0,0,0,,Lota pehle bhara gaya,
+Dialogue: 0,0:02:44.04,0:02:45.83,Default,,0,0,0,,toh woh kabhi khaali nahi rahega.
+Dialogue: 0,0:02:46.28,0:02:47.35,Default,,0,0,0,,Kitna alag karein?
+Dialogue: 0,0:02:47.35,0:02:48.97,Default,,0,0,0,,Budget ka ek mashhoor niyam kehta
+Dialogue: 0,0:02:48.97,0:02:49.15,Default,,0,0,0,,hai,
+Dialogue: 0,0:02:49.15,0:02:50.76,Default,,0,0,0,,haath mein aayi salary ka 20
+Dialogue: 0,0:02:50.76,0:02:52.73,Default,,0,0,0,,percent seedha bachat mein jaana chahiye.
+Dialogue: 0,0:02:53.18,0:02:55.22,Default,,0,0,0,,Salary ka aadha zaroorat ke liye,
+Dialogue: 0,0:02:55.22,0:02:56.52,Default,,0,0,0,,aur jo bacha woh shauk ke
+Dialogue: 0,0:02:56.52,0:02:56.71,Default,,0,0,0,,liye.
+Dialogue: 0,0:02:56.71,0:02:57.27,Default,,0,0,0,,Dhyan rahe,
+Dialogue: 0,0:02:57.27,0:02:58.57,Default,,0,0,0,,yeh niyam Japan ka nahi,
+Dialogue: 0,0:02:58.57,0:03:00.43,Default,,0,0,0,,duniya bhar ki budget kitaabon ka
+Dialogue: 0,0:03:00.43,0:03:00.61,Default,,0,0,0,,hai.
+Dialogue: 0,0:03:01.06,0:03:02.82,Default,,0,0,0,,Chhoti salary par yeh hissa bhaari
+Dialogue: 0,0:03:02.82,0:03:03.30,Default,,0,0,0,,lagta hai,
+Dialogue: 0,0:03:03.30,0:03:04.91,Default,,0,0,0,,jab kiraya aur kirana hi zyada
+Dialogue: 0,0:03:04.91,0:03:05.55,Default,,0,0,0,,le jaate hain.
+Dialogue: 0,0:03:05.55,0:03:06.67,Default,,0,0,0,,Toh hissa chhota rakho,
+Dialogue: 0,0:03:06.67,0:03:07.95,Default,,0,0,0,,par alag pehle din karo.
+Dialogue: 0,0:03:08.40,0:03:09.87,Default,,0,0,0,,Agli aadat hai lifafa.
+Dialogue: 0,0:03:09.87,0:03:12.08,Default,,0,0,0,,Salary ke paise alag lifafon mein,
+Dialogue: 0,0:03:12.08,0:03:12.82,Default,,0,0,0,,kiraya ek mein,
+Dialogue: 0,0:03:12.82,0:03:13.93,Default,,0,0,0,,kirana doosre mein,
+Dialogue: 0,0:03:13.93,0:03:15.40,Default,,0,0,0,,bahar ka khana teesre mein.
+Dialogue: 0,0:03:15.40,0:03:16.32,Default,,0,0,0,,Lifafa khaali,
+Dialogue: 0,0:03:16.32,0:03:17.61,Default,,0,0,0,,toh us cheez ka kharcha band.
+Dialogue: 0,0:03:18.06,0:03:19.74,Default,,0,0,0,,Yeh aadat bhi sirf Japanese nahi
+Dialogue: 0,0:03:19.74,0:03:19.89,Default,,0,0,0,,hai.
+Dialogue: 0,0:03:19.89,0:03:21.41,Default,,0,0,0,,Hamare kai gharon mein aate ke
+Dialogue: 0,0:03:21.41,0:03:22.93,Default,,0,0,0,,dibbe mein chhupe paise aur alag
+Dialogue: 0,0:03:22.93,0:03:24.45,Default,,0,0,0,,alag potliyan isi ka desi roop
+Dialogue: 0,0:03:24.45,0:03:24.60,Default,,0,0,0,,thin.
+Dialogue: 0,0:03:25.05,0:03:26.18,Default,,0,0,0,,Aaj paisa UPI mein hai,
+Dialogue: 0,0:03:26.18,0:03:27.47,Default,,0,0,0,,toh lifafa dikhta nahi.
+Dialogue: 0,0:03:27.47,0:03:28.60,Default,,0,0,0,,Par kharch ka ek account aur
+Dialogue: 0,0:03:28.60,0:03:30.05,Default,,0,0,0,,bachat ka alag account rakhiye,
+Dialogue: 0,0:03:30.05,0:03:31.67,Default,,0,0,0,,aur woh wahi lifafe wala kaam
+Dialogue: 0,0:03:31.67,0:03:32.15,Default,,0,0,0,,karte hain.
+Dialogue: 0,0:03:32.60,0:03:34.20,Default,,0,0,0,,India ko yeh aadat kyun chahiye?
+Dialogue: 0,0:03:34.20,0:03:35.97,Default,,0,0,0,,Kyunki Indian gharon ki shuddh bachat,
+Dialogue: 0,0:03:35.97,0:03:37.75,Default,,0,0,0,,yaani jama paise mein se udhaar
+Dialogue: 0,0:03:37.75,0:03:38.28,Default,,0,0,0,,ghata kar,
+Dialogue: 0,0:03:38.28,0:03:40.06,Default,,0,0,0,,47 saal ke sabse neeche pahunch
+Dialogue: 0,0:03:40.06,0:03:40.41,Default,,0,0,0,,gayi thi.
+Dialogue: 0,0:03:40.86,0:03:42.60,Default,,0,0,0,,Wajah sirf kam kamaai nahi thi.
+Dialogue: 0,0:03:42.60,0:03:44.52,Default,,0,0,0,,Gharon ka udhaar tezi se badha,
+Dialogue: 0,0:03:44.52,0:03:45.87,Default,,0,0,0,,aur ghar ka karza desh ki
+Dialogue: 0,0:03:45.87,0:03:47.22,Default,,0,0,0,,saal bhar ki kul kamaai ke
+Dialogue: 0,0:03:47.22,0:03:48.76,Default,,0,0,0,,41 percent tak chala gaya.
+Dialogue: 0,0:03:49.21,0:03:50.88,Default,,0,0,0,,Matlab salary aane se pehle hi
+Dialogue: 0,0:03:50.88,0:03:52.41,Default,,0,0,0,,EMI apna hissa le jaati hai.
+Dialogue: 0,0:03:52.41,0:03:53.62,Default,,0,0,0,,Toh kya Japan ki koi aadat
+Dialogue: 0,0:03:53.62,0:03:54.84,Default,,0,0,0,,is daud ko dheema kar sakti
+Dialogue: 0,0:03:54.84,0:03:55.00,Default,,0,0,0,,hai?
+Dialogue: 0,0:03:55.00,0:03:56.52,Default,,0,0,0,,Jawaab ek factory se aata hai.
+Dialogue: 0,0:03:56.97,0:03:58.47,Default,,0,0,0,,Japan ki factories ka ek shabd
+Dialogue: 0,0:03:58.47,0:03:58.97,Default,,0,0,0,,hai kaizen,
+Dialogue: 0,0:03:58.97,0:04:00.47,Default,,0,0,0,,yaani har din thoda sa sudhaar.
+Dialogue: 0,0:04:00.47,0:04:02.31,Default,,0,0,0,,Masaaki Imai ki kitaab ne ise
+Dialogue: 0,0:04:02.31,0:04:04.31,Default,,0,0,0,,1986 mein poori duniya mein mashhoor
+Dialogue: 0,0:04:04.31,0:04:04.65,Default,,0,0,0,,kar diya.
+Dialogue: 0,0:04:05.10,0:04:06.85,Default,,0,0,0,,Kaizen ka matlab bada jhatka nahi
+Dialogue: 0,0:04:06.85,0:04:07.00,Default,,0,0,0,,hai.
+Dialogue: 0,0:04:07.00,0:04:08.28,Default,,0,0,0,,Ek din mein sab badalne ki
+Dialogue: 0,0:04:08.28,0:04:08.59,Default,,0,0,0,,jagah,
+Dialogue: 0,0:04:08.59,0:04:10.03,Default,,0,0,0,,har mahine ek chhoti cheez theek
+Dialogue: 0,0:04:10.03,0:04:10.34,Default,,0,0,0,,karo,
+Dialogue: 0,0:04:10.34,0:04:11.62,Default,,0,0,0,,aur use aadat bana do.
+Dialogue: 0,0:04:12.06,0:04:13.58,Default,,0,0,0,,Paise mein yeh aise chalta hai.
+Dialogue: 0,0:04:13.58,0:04:15.42,Default,,0,0,0,,Is mahine ek bekaar subscription band.
+Dialogue: 0,0:04:15.42,0:04:17.10,Default,,0,0,0,,Agle mahine bijli thodi kam.
+Dialogue: 0,0:04:17.10,0:04:17.77,Default,,0,0,0,,Phir jo bacha,
+Dialogue: 0,0:04:17.77,0:04:19.45,Default,,0,0,0,,use bachat wale hisse mein jod
+Dialogue: 0,0:04:19.45,0:04:19.62,Default,,0,0,0,,do.
+Dialogue: 0,0:04:20.07,0:04:21.42,Default,,0,0,0,,Kakeibo ka aakhri sawaal,
+Dialogue: 0,0:04:21.42,0:04:23.26,Default,,0,0,0,,agle mahine behtar kaise karein,
+Dialogue: 0,0:04:23.26,0:04:24.44,Default,,0,0,0,,asal mein kaizen hi hai.
+Dialogue: 0,0:04:24.44,0:04:26.29,Default,,0,0,0,,Diary batati hai paisa kahan gaya,
+Dialogue: 0,0:04:26.29,0:04:28.14,Default,,0,0,0,,kaizen batata hai agla kadam kya
+Dialogue: 0,0:04:28.14,0:04:28.30,Default,,0,0,0,,ho.
+Dialogue: 0,0:04:28.75,0:04:29.79,Default,,0,0,0,,Iski hadd bhi saaf hai.
+Dialogue: 0,0:04:29.79,0:04:31.52,Default,,0,0,0,,Chhote sudhaar tabhi kaam aate hain
+Dialogue: 0,0:04:31.52,0:04:32.56,Default,,0,0,0,,jab saalon tak chalein.
+Dialogue: 0,0:04:32.56,0:04:33.59,Default,,0,0,0,,Kuch hafton mein chhod diya,
+Dialogue: 0,0:04:33.59,0:04:35.15,Default,,0,0,0,,toh sab pehle jaisa ho jaata
+Dialogue: 0,0:04:35.15,0:04:35.32,Default,,0,0,0,,hai.
+Dialogue: 0,0:04:35.77,0:04:37.19,Default,,0,0,0,,Ab ek aur Japanese shabd,
+Dialogue: 0,0:04:37.19,0:04:37.73,Default,,0,0,0,,mottainai.
+Dialogue: 0,0:04:37.73,0:04:38.97,Default,,0,0,0,,Iska bhaav hai ki koi bhi
+Dialogue: 0,0:04:38.97,0:04:40.57,Default,,0,0,0,,cheez barbaad karna afsos ki baat
+Dialogue: 0,0:04:40.57,0:04:40.75,Default,,0,0,0,,hai,
+Dialogue: 0,0:04:40.75,0:04:41.64,Default,,0,0,0,,chahe khana ho,
+Dialogue: 0,0:04:41.64,0:04:42.71,Default,,0,0,0,,kapda ho ya bijli.
+Dialogue: 0,0:04:43.16,0:04:45.40,Default,,0,0,0,,Kenya ki Nobel puraskar vijeta Wangari
+Dialogue: 0,0:04:45.40,0:04:47.49,Default,,0,0,0,,Maathai ne 2005 mein United Nations
+Dialogue: 0,0:04:47.49,0:04:48.77,Default,,0,0,0,,mein yeh shabd duniya ke saamne
+Dialogue: 0,0:04:48.77,0:04:49.09,Default,,0,0,0,,rakha,
+Dialogue: 0,0:04:49.09,0:04:51.18,Default,,0,0,0,,paryavaran bachane ke naare ki tarah.
+Dialogue: 0,0:04:51.63,0:04:52.14,Default,,0,0,0,,Dhyan dijiye,
+Dialogue: 0,0:04:52.14,0:04:54.19,Default,,0,0,0,,mottainai asal mein barbaadi rokne ka
+Dialogue: 0,0:04:54.19,0:04:54.70,Default,,0,0,0,,vichaar hai,
+Dialogue: 0,0:04:54.70,0:04:56.06,Default,,0,0,0,,paise ka formula nahi.
+Dialogue: 0,0:04:56.06,0:04:57.94,Default,,0,0,0,,Lekin iska seedha asar aapki jeb
+Dialogue: 0,0:04:57.94,0:04:58.62,Default,,0,0,0,,par padta hai.
+Dialogue: 0,0:04:59.07,0:05:00.35,Default,,0,0,0,,Fridge mein sadti sabzi,
+Dialogue: 0,0:05:00.35,0:05:01.26,Default,,0,0,0,,raat bhar jalti light,
+Dialogue: 0,0:05:01.26,0:05:02.89,Default,,0,0,0,,mahino se band pada gym ka
+Dialogue: 0,0:05:02.89,0:05:03.44,Default,,0,0,0,,membership.
+Dialogue: 0,0:05:03.44,0:05:04.90,Default,,0,0,0,,Yeh sab paisa hai jo bina
+Dialogue: 0,0:05:04.90,0:05:05.81,Default,,0,0,0,,kuch diye chala gaya.
+Dialogue: 0,0:05:06.26,0:05:08.05,Default,,0,0,0,,Isse judi agli aadat hai kamaai
+Dialogue: 0,0:05:08.05,0:05:08.86,Default,,0,0,0,,se kam mein jeena.
+Dialogue: 0,0:05:08.86,0:05:09.67,Default,,0,0,0,,Salary badhi,
+Dialogue: 0,0:05:09.67,0:05:10.97,Default,,0,0,0,,toh kharch utna hi mat badhao.
+Dialogue: 0,0:05:10.97,0:05:11.78,Default,,0,0,0,,Jo farak bacha,
+Dialogue: 0,0:05:11.78,0:05:13.08,Default,,0,0,0,,wahi bachat ban jaata hai.
+Dialogue: 0,0:05:13.53,0:05:15.29,Default,,0,0,0,,Yeh bhi koi Japanese raaz nahi
+Dialogue: 0,0:05:15.29,0:05:15.47,Default,,0,0,0,,hai,
+Dialogue: 0,0:05:15.47,0:05:17.05,Default,,0,0,0,,har desh ke buzurg yahi kehte
+Dialogue: 0,0:05:17.05,0:05:17.40,Default,,0,0,0,,aaye hain.
+Dialogue: 0,0:05:17.40,0:05:18.99,Default,,0,0,0,,Fark itna hai ki ek zamaane
+Dialogue: 0,0:05:18.99,0:05:20.57,Default,,0,0,0,,mein Japan mein ise bahut log
+Dialogue: 0,0:05:20.57,0:05:21.10,Default,,0,0,0,,maante the.
+Dialogue: 0,0:05:21.55,0:05:22.65,Default,,0,0,0,,Par yahan ek jaal hai.
+Dialogue: 0,0:05:22.65,0:05:24.30,Default,,0,0,0,,Kam mein jeene ka matlab bhookha
+Dialogue: 0,0:05:24.30,0:05:25.04,Default,,0,0,0,,rehna nahi.
+Dialogue: 0,0:05:25.04,0:05:26.51,Default,,0,0,0,,Doctor ka bill ya bachchon ki
+Dialogue: 0,0:05:26.51,0:05:27.98,Default,,0,0,0,,padhai kaat kar bachaya paisa,
+Dialogue: 0,0:05:27.98,0:05:28.72,Default,,0,0,0,,bachat nahi,
+Dialogue: 0,0:05:28.72,0:05:29.27,Default,,0,0,0,,nuksaan hai.
+Dialogue: 0,0:05:29.72,0:05:31.02,Default,,0,0,0,,Ab ek sawaal baaki hai.
+Dialogue: 0,0:05:31.02,0:05:31.95,Default,,0,0,0,,Jo paisa bach gaya,
+Dialogue: 0,0:05:31.95,0:05:33.06,Default,,0,0,0,,woh rakha kahan jaaye?
+Dialogue: 0,0:05:33.06,0:05:34.92,Default,,0,0,0,,Yahi sawaal Japan ke liye sabse
+Dialogue: 0,0:05:34.92,0:05:35.85,Default,,0,0,0,,mehnga sabit hua.
+Dialogue: 0,0:05:36.30,0:05:37.70,Default,,0,0,0,,Kya Japan ke log sach mein
+Dialogue: 0,0:05:37.70,0:05:39.90,Default,,0,0,0,,duniya mein sabse zyada bachat karte
+Dialogue: 0,0:05:39.90,0:05:40.10,Default,,0,0,0,,hain?
+Dialogue: 0,0:05:40.10,0:05:41.90,Default,,0,0,0,,1975 mein jawaab haan tha.
+Dialogue: 0,0:05:41.90,0:05:44.10,Default,,0,0,0,,Tab Japanese ghar apni kamaai ka
+Dialogue: 0,0:05:44.10,0:05:45.49,Default,,0,0,0,,22.8 percent bachate the.
+Dialogue: 0,0:05:45.94,0:05:47.84,Default,,0,0,0,,Yeh ameer deshon mein sabse ooncha
+Dialogue: 0,0:05:47.84,0:05:48.03,Default,,0,0,0,,tha.
+Dialogue: 0,0:05:48.03,0:05:49.73,Default,,0,0,0,,Lekin haal ke aankdon mein Japan
+Dialogue: 0,0:05:49.73,0:05:52.01,Default,,0,0,0,,ki yahi gharelu bachat girte girte
+Dialogue: 0,0:05:52.01,0:05:53.33,Default,,0,0,0,,sirf 1.1 percent reh gayi hai.
+Dialogue: 0,0:05:53.78,0:05:54.51,Default,,0,0,0,,Aisa kyun hua?
+Dialogue: 0,0:05:54.51,0:05:56.34,Default,,0,0,0,,Japan ki aabadi buddhi ho gayi.
+Dialogue: 0,0:05:56.34,0:05:58.54,Default,,0,0,0,,Retire hue log apni purani bachat
+Dialogue: 0,0:05:58.54,0:05:59.63,Default,,0,0,0,,se ghar chalaate hain,
+Dialogue: 0,0:05:59.63,0:06:01.10,Default,,0,0,0,,aur upar se rehne ka kharch
+Dialogue: 0,0:06:01.10,0:06:01.64,Default,,0,0,0,,bhi badh gaya.
+Dialogue: 0,0:06:02.09,0:06:03.50,Default,,0,0,0,,Aur kamaai ne saath nahi diya.
+Dialogue: 0,0:06:03.50,0:06:05.26,Default,,0,0,0,,Lambi mandi ke dauraan Japan mein
+Dialogue: 0,0:06:05.26,0:06:05.96,Default,,0,0,0,,asli tankhwah,
+Dialogue: 0,0:06:05.96,0:06:07.90,Default,,0,0,0,,yaani mehngai ke hisaab se salary,
+Dialogue: 0,0:06:07.90,0:06:09.30,Default,,0,0,0,,kareeb 11 percent ghat gayi.
+Dialogue: 0,0:06:09.75,0:06:10.75,Default,,0,0,0,,Jo paisa bacha bhi,
+Dialogue: 0,0:06:10.75,0:06:11.92,Default,,0,0,0,,woh zyada tar bank mein soya
+Dialogue: 0,0:06:11.92,0:06:12.25,Default,,0,0,0,,raha.
+Dialogue: 0,0:06:12.25,0:06:14.25,Default,,0,0,0,,Japanese gharon ki aadhi se zyada
+Dialogue: 0,0:06:14.25,0:06:14.58,Default,,0,0,0,,daulat,
+Dialogue: 0,0:06:14.58,0:06:15.58,Default,,0,0,0,,lagbhag 53 percent,
+Dialogue: 0,0:06:15.58,0:06:16.75,Default,,0,0,0,,bank jama mein rakhi gayi,
+Dialogue: 0,0:06:16.75,0:06:17.58,Default,,0,0,0,,share mein nahi.
+Dialogue: 0,0:06:18.03,0:06:19.58,Default,,0,0,0,,Kyunki Japan ne share bazaar ka
+Dialogue: 0,0:06:19.58,0:06:20.82,Default,,0,0,0,,sabse bura daur dekha tha.
+Dialogue: 0,0:06:20.82,0:06:22.68,Default,,0,0,0,,1989 ke aakhri dino mein Japan
+Dialogue: 0,0:06:22.68,0:06:24.38,Default,,0,0,0,,ka share bazaar apni sabse oonchi
+Dialogue: 0,0:06:24.38,0:06:25.00,Default,,0,0,0,,jagah par tha.
+Dialogue: 0,0:06:25.45,0:06:26.34,Default,,0,0,0,,Phir woh girta gaya,
+Dialogue: 0,0:06:26.34,0:06:26.87,Default,,0,0,0,,saal dar saal.
+Dialogue: 0,0:06:26.87,0:06:28.65,Default,,0,0,0,,Oonchai se woh kareeb 82 percent
+Dialogue: 0,0:06:28.65,0:06:29.54,Default,,0,0,0,,neeche tak aa gaya,
+Dialogue: 0,0:06:29.54,0:06:31.49,Default,,0,0,0,,yaani lagaya hua zyadatar paisa saaf.
+Dialogue: 0,0:06:31.94,0:06:33.80,Default,,0,0,0,,Is bazaar ko apni purani oonchai
+Dialogue: 0,0:06:33.80,0:06:35.49,Default,,0,0,0,,wapas chhoone mein poore 34 saal
+Dialogue: 0,0:06:35.49,0:06:35.82,Default,,0,0,0,,lage.
+Dialogue: 0,0:06:35.82,0:06:37.35,Default,,0,0,0,,Ek poori peedhi ke liye share
+Dialogue: 0,0:06:37.35,0:06:38.70,Default,,0,0,0,,bazaar ka matlab hi dar ban
+Dialogue: 0,0:06:38.70,0:06:38.87,Default,,0,0,0,,gaya.
+Dialogue: 0,0:06:39.31,0:06:41.45,Default,,0,0,0,,Isiliye Japan ki sarkar ne 2014
+Dialogue: 0,0:06:41.45,0:06:42.44,Default,,0,0,0,,mein NISA shuru kiya,
+Dialogue: 0,0:06:42.44,0:06:43.59,Default,,0,0,0,,ek tax-free bachat khata,
+Dialogue: 0,0:06:43.59,0:06:45.07,Default,,0,0,0,,taaki log bank mein pade paise
+Dialogue: 0,0:06:45.07,0:06:46.55,Default,,0,0,0,,ko lambi muddat ke nivesh mein
+Dialogue: 0,0:06:46.55,0:06:46.87,Default,,0,0,0,,lagayein.
+Dialogue: 0,0:06:47.32,0:06:48.74,Default,,0,0,0,,Iski ek kism mein log 20
+Dialogue: 0,0:06:48.74,0:06:49.09,Default,,0,0,0,,saal tak,
+Dialogue: 0,0:06:49.09,0:06:50.32,Default,,0,0,0,,har saal ek tay seema ke
+Dialogue: 0,0:06:50.32,0:06:50.67,Default,,0,0,0,,andar,
+Dialogue: 0,0:06:50.67,0:06:52.44,Default,,0,0,0,,bina tax ke dheere dheere nivesh
+Dialogue: 0,0:06:52.44,0:06:53.14,Default,,0,0,0,,kar sakte the.
+Dialogue: 0,0:06:53.14,0:06:54.73,Default,,0,0,0,,Yeh dheemi bachat ki aadat thi.
+Dialogue: 0,0:06:55.18,0:06:55.99,Default,,0,0,0,,Aur log aaye bhi.
+Dialogue: 0,0:06:55.99,0:06:58.02,Default,,0,0,0,,NISA khaton ki ginti 23.2 million
+Dialogue: 0,0:06:58.02,0:06:58.83,Default,,0,0,0,,tak pahunch gayi,
+Dialogue: 0,0:06:58.83,0:07:00.66,Default,,0,0,0,,jo bank par tike rehne wale
+Dialogue: 0,0:07:00.66,0:07:02.08,Default,,0,0,0,,desh mein bada badlaav tha.
+Dialogue: 0,0:07:02.54,0:07:03.89,Default,,0,0,0,,Toh Japan ka sabak yeh hai:
+Dialogue: 0,0:07:03.89,0:07:05.92,Default,,0,0,0,,bachat ki aadat akeli kaafi nahi
+Dialogue: 0,0:07:05.92,0:07:06.09,Default,,0,0,0,,thi.
+Dialogue: 0,0:07:06.09,0:07:07.62,Default,,0,0,0,,Kamaai ruki aur paisa bank mein
+Dialogue: 0,0:07:07.62,0:07:08.12,Default,,0,0,0,,soya raha,
+Dialogue: 0,0:07:08.12,0:07:09.48,Default,,0,0,0,,toh mehnat ki bachat bhi badh
+Dialogue: 0,0:07:09.48,0:07:09.99,Default,,0,0,0,,nahi paayi.
+Dialogue: 0,0:07:10.44,0:07:12.32,Default,,0,0,0,,Indian salary par is aadat ka
+Dialogue: 0,0:07:12.32,0:07:14.02,Default,,0,0,0,,matlab hai har mahine ek tay
+Dialogue: 0,0:07:14.02,0:07:14.40,Default,,0,0,0,,rakam,
+Dialogue: 0,0:07:14.40,0:07:14.96,Default,,0,0,0,,saalon tak,
+Dialogue: 0,0:07:14.96,0:07:15.72,Default,,0,0,0,,bina tode.
+Dialogue: 0,0:07:15.72,0:07:17.42,Default,,0,0,0,,Par Japan ka 34 saal wala
+Dialogue: 0,0:07:17.42,0:07:18.93,Default,,0,0,0,,intezaar bhi saath yaad rakhiye.
+Dialogue: 0,0:07:19.38,0:07:20.99,Default,,0,0,0,,Isliye lambi bachat mein wahi paisa
+Dialogue: 0,0:07:20.99,0:07:22.45,Default,,0,0,0,,jaaye jiski agle kai saal zaroorat
+Dialogue: 0,0:07:22.45,0:07:22.74,Default,,0,0,0,,na ho.
+Dialogue: 0,0:07:22.74,0:07:24.35,Default,,0,0,0,,Aur pehle anjaane kharche ka dibba
+Dialogue: 0,0:07:24.35,0:07:24.79,Default,,0,0,0,,bhara ho,
+Dialogue: 0,0:07:24.79,0:07:26.25,Default,,0,0,0,,warna girte bazaar mein bechna pad
+Dialogue: 0,0:07:26.25,0:07:26.69,Default,,0,0,0,,sakta hai.
+Dialogue: 0,0:07:27.14,0:07:29.23,Default,,0,0,0,,Hani Motoko ne 1904 mein diary
+Dialogue: 0,0:07:29.23,0:07:30.68,Default,,0,0,0,,isliye nahi banayi thi ki log
+Dialogue: 0,0:07:30.68,0:07:31.80,Default,,0,0,0,,raaton raat ameer banein.
+Dialogue: 0,0:07:31.80,0:07:32.93,Default,,0,0,0,,Woh chahti thi ki ghar ka
+Dialogue: 0,0:07:32.93,0:07:34.21,Default,,0,0,0,,paisa ghar wale khud samjhein.
+Dialogue: 0,0:07:34.66,0:07:36.41,Default,,0,0,0,,Aur Japan ki kahani dikhati hai
+Dialogue: 0,0:07:36.41,0:07:37.36,Default,,0,0,0,,ki aadatein neev hain,
+Dialogue: 0,0:07:37.36,0:07:38.15,Default,,0,0,0,,poora ghar nahi.
+Dialogue: 0,0:07:38.15,0:07:39.58,Default,,0,0,0,,Ghar banta hai kamaai badhne se,
+Dialogue: 0,0:07:39.58,0:07:41.16,Default,,0,0,0,,aur bachaye paise ko sahi jagah
+Dialogue: 0,0:07:41.16,0:07:42.12,Default,,0,0,0,,kaam par lagane se.
+Dialogue: 0,0:07:42.56,0:07:44.38,Default,,0,0,0,,Isliye 'kam salary mein ameer' wala
+Dialogue: 0,0:07:44.38,0:07:45.37,Default,,0,0,0,,vaada aadha sach hai.
+Dialogue: 0,0:07:45.37,0:07:47.01,Default,,0,0,0,,Yeh aadatein aapko udhaar ke jaal
+Dialogue: 0,0:07:47.01,0:07:48.00,Default,,0,0,0,,se bacha sakti hain,
+Dialogue: 0,0:07:48.00,0:07:49.32,Default,,0,0,0,,aur yeh chhoti baat nahi hai.
+Dialogue: 0,0:07:49.77,0:07:50.66,Default,,0,0,0,,Toh jawaab yeh hai:
+Dialogue: 0,0:07:50.66,0:07:52.45,Default,,0,0,0,,ameer aadatein nahi banati,
+Dialogue: 0,0:07:52.45,0:07:54.24,Default,,0,0,0,,aadatein sirf aapka paisa ghar mein
+Dialogue: 0,0:07:54.24,0:07:54.77,Default,,0,0,0,,rokti hain,
+Dialogue: 0,0:07:54.77,0:07:56.38,Default,,0,0,0,,use aage kamaai aur waqt le
+Dialogue: 0,0:07:56.38,0:07:56.92,Default,,0,0,0,,jaate hain.
+Dialogue: 0,0:07:57.37,0:07:58.82,Default,,0,0,0,,Ab aapse ek aasaan sawaal.
+Dialogue: 0,0:07:58.82,0:08:00.63,Default,,0,0,0,,Aapke ghar mein mahine ka hisaab
+Dialogue: 0,0:08:00.63,0:08:01.35,Default,,0,0,0,,kaun rakhta hai,
+Dialogue: 0,0:08:01.35,0:08:02.25,Default,,0,0,0,,kisi diary mein,
+Dialogue: 0,0:08:02.25,0:08:02.80,Default,,0,0,0,,phone mein,
+Dialogue: 0,0:08:02.80,0:08:04.25,Default,,0,0,0,,ya bas Mummy ke dimaag mein?

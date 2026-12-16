@@ -1,0 +1,33 @@
+{
+ "score": 6,
+ "verdict": "publish",
+ "faults": [
+  {
+   "at": 54,
+   "kind": "picture-words",
+   "what": "AI-generated illustration used instead of an authentic historical photo of Hani Motoko.",
+   "fix": "Include real archival photographs of Hani Motoko and early Fujin no Tomo prints."
+  },
+  {
+   "at": 378,
+   "kind": "quality",
+   "what": "Subtle AI visual artifacts visible on workers' faces and background machinery in factory shot.",
+   "fix": "Replace with real B-roll of an automotive assembly line."
+  },
+  {
+   "at": 443,
+   "kind": "picture-words",
+   "what": "Generic UN hall shot shown rather than footage of Wangari Maathai addressing the assembly.",
+   "fix": "Use actual archival imagery or footage of Wangari Maathai."
+  },
+  {
+   "at": 618,
+   "kind": "quality",
+   "what": "Crowd scene shows repeating faces and unnatural AI rendering of suits and umbrellas.",
+   "fix": "Use licensed historical stock footage of 1989 Tokyo street crowds."
+  }
+ ],
+ "strongest": "Clear, engaging pacing with spot-on Hindi voiceover syncing seamlessly to cultural analogies.",
+ "weakest": "Over-reliance on synthetic AI imagery for key historical moments rather than authentic archival assets.",
+ "lines_heard": 64
+}

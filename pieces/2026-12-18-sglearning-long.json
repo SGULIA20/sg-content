@@ -374,23 +374,372 @@
  ],
  "id": "2026-12-18-sglearning-long",
  "ids": {
+  "audit": {
+   "faults": 4,
+   "score": 6,
+   "verdict": "publish"
+  },
   "budget": {
    "day": "2026-12-16",
    "drafts": 2,
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.931352,
-   "voice": 0
+   "inr": 96.0,
+   "usd": 1.204212,
+   "voice": 64
   },
-  "drafts": 2
+  "drafts": 2,
+  "look": {
+   "cuts_per_10s": 2.4,
+   "dark_share": 0.01,
+   "luma": 91.1,
+   "seconds": 488,
+   "slow": []
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Sunshine (version 2)"
+  },
+  "pictures": {
+   "asks": [
+    {
+     "prompt": "Photorealistic close-up of a white ceramic Japanese piggy bank cracking open on a low wooden table, a few coins sliding out, warm morning light, calm tatami floor in the lower fifth. Show the same cracked lucky-cat coin bank with coins spilling out, with plain painted patterns and no characters or writing.",
+     "scene": 0
+    },
+    {
+     "prompt": "Photorealistic close view of an Indian kitchen shelf near month end, almost empty steel dabbas and a half-full rice bag, a woman's hands lifting a lid, warm evening light, plain floor below. Show the same Indian kitchen with plain unlabelled steel spice tins and a plain jute rice sack with no printing.",
+     "scene": 2
+    },
+    {
+     "prompt": "Photorealistic close-up of four small wooden boxes in a row on a table, hands dropping folded paper receipts into them, bright daylight, plain wooden surface below. Show four plain unlabelled wooden boxes holding receipts, with no writing on them.",
+     "scene": 12
+    },
+    {
+     "prompt": "Photorealistic view of a small Indian clinic waiting room, a father seen from behind holding a child's hand at the counter, fluorescent light, clean tiled floor below. Show the same Indian clinic waiting area with a father and daughter at the counter, with plain walls and no signs or notices.",
+     "scene": 14
+    },
+    {
+     "prompt": "Photorealistic close-up of a pile of small paper receipts spilling out of a steel box onto a dining table, a hand spreading them out, warm lamp light, plain table edge below. Show a crumpled pile of blank paper receipts spilling from a tin box, with no printed text or brand names.",
+     "scene": 16
+    },
+    {
+     "prompt": "Photorealistic view of a busy Indian mall corridor on a weekend, shopping bags swinging in hands, bright shop lights, polished floor below. Show the same busy Indian mall with shoppers carrying bags, with blank shopfronts and no logos or lettering.",
+     "scene": 20
+    },
+    {
+     "prompt": "Photorealistic view of a showroom forecourt in an Indian town with a row of new scooters, a family seen from behind signing papers at a desk outside, bright daylight, paved ground below. Show an Indian family at a two-wheeler showroom table on loan paperwork, with plain unbranded banners and no lettering.",
+     "scene": 30
+    },
+    {
+     "prompt": "Photorealistic close-up of a hand switching off a ceiling fan switch on an old Indian switchboard, then a dim room, warm evening light, plain wall below. Show a single clean scene of a hand switching off a plain unlabelled switchboard on an Indian home wall.",
+     "scene": 34
+    },
+    {
+     "prompt": "Photorealistic view of an old Japanese bank building facade at night, heavy doors closed, a single street lamp, empty wet pavement in the lower fifth. Show the same old stone Japanese bank building at night on a wet street, with a blank stone panel above the door.",
+     "scene": 44
+    },
+    {
+     "prompt": "Photorealistic view of Japanese commuters seen from behind on a crowded train platform at night, tired posture, fluorescent light, platform floor below. Show the crowded Tokyo commuter platform with the signs and boards blank or blurred so no letters or numbers can be read.",
+     "scene": 48
+    }
+   ],
+   "lifted": 16,
+   "photos": 0,
+   "repainted": [],
+   "seconds": []
+  },
+  "redraw_asks": [
+   {
+    "prompt": "Photorealistic view of an Indian middle-class home doorway, a delivery parcel and a takeaway bag left on the doormat, a kirana bag inside, warm evening light, tiled floor below. Show a home table with labelled boxes or columns: kirana/kiraya/bijli in one, eating out and online orders in the other.",
+    "scene": 15
+   },
+   {
+    "prompt": "Photorealistic view of a showroom forecourt in an Indian town with a row of new scooters, a family seen from behind signing papers at a desk outside, bright daylight, paved ground below. Shorten the tag to fit, e.g. 'ETBFSI Research'.",
+    "scene": 30
+   }
+  ],
+  "seconds": [],
+  "shotplan": {
+   "scenes": {
+    "0": {
+     "photo": "",
+     "second": "A close detail of the few coins lying still on the low wooden table beside the cracked white ceramic piggy bank, warm morning light falling across the tatami."
+    },
+    "1": {
+     "photo": "",
+     "second": "The same elderly man seen from behind unlocking the door of a small Tokyo apartment at dusk, his shopping bag resting at his feet."
+    },
+    "10": {
+     "photo": "",
+     "second": "The pencil coming to rest at the edge of the open blank account book on the low Japanese table, morning light across the page."
+    },
+    "11": {
+     "photo": "",
+     "second": "A wider view of the same Japanese woman seen from behind at the kitchen table, writing in the ledger with steam rising from her tea."
+    },
+    "12": {
+     "photo": "",
+     "second": "A top-down view of the four small wooden boxes, each holding a few folded paper receipts, on the plain wooden surface."
+    },
+    "13": {
+     "photo": "",
+     "second": "A close detail of the takeaway food box resting on top of the stack of books beside the folded clothes on the wooden floor."
+    },
+    "14": {
+     "photo": "",
+     "second": "The same father and child seated on plastic chairs in the clinic waiting room, a paper bill held in his hand."
+    },
+    "15": {
+     "photo": "",
+     "second": "A hand picking up the delivery parcel and takeaway bag from the doormat of the same Indian home in warm evening light."
+    },
+    "16": {
+     "photo": "",
+     "second": "A close-up of the hand stacking the small paper receipts into a tall uneven pile on the same dining table under lamp light."
+    },
+    "17": {
+     "photo": "",
+     "second": "The hand finally resting on the closed account book instead of the rupee notes, soft side light on the wooden table."
+    },
+    "18": {
+     "photo": "",
+     "second": "A close-up over her shoulder of the same Indian woman's pen moving across the notebook page under the tube light."
+    },
+    "19": {
+     "photo": "",
+     "second": "A close view of a hand taking cash from the ATM slot inside the same crowded lobby on a salary-day morning."
+    },
+    "2": {
+     "photo": "",
+     "second": "The woman's hands tipping the half-full rice bag to measure out a small portion into a steel bowl in the same Indian kitchen at evening."
+    },
+    "20": {
+     "photo": "",
+     "second": "A close detail of a hand tapping a card at a shop counter in the same bright Indian mall on a weekend."
+    },
+    "21": {
+     "photo": "",
+     "second": "The small steel box being closed over the set-aside bundle of rupee notes while the rest stays spread on the bed."
+    },
+    "22": {
+     "photo": "",
+     "second": "A close-up of the small brass lota brimming with water beside the half-filled plastic bucket on the wet stone floor."
+    },
+    "23": {
+     "photo": "",
+     "second": "A top-down view of the steel thali with the small separate bowl set apart on the kitchen counter."
+    },
+    "24": {
+     "photo": "",
+     "second": "A close-up of the reader's hand turning a page of a budgeting book at a long wooden table in the same library."
+    },
+    "25": {
+     "photo": "",
+     "second": "The landlord's hand receiving folded rupee notes at the door in the same narrow building corridor at evening."
+    },
+    "26": {
+     "photo": "",
+     "second": "A close-up of one empty brown envelope lying flat beside the filled ones on the wooden table under warm lamp light."
+    },
+    "27": {
+     "photo": "",
+     "second": "The elderly woman's hands untying the cloth pouch to reveal folded notes in the same village kitchen."
+    },
+    "28": {
+     "photo": "",
+     "second": "A close view of the hand closing the lid on the right-hand steel cash box while the left one stays open on the shelf."
+    },
+    "29": {
+     "photo": "",
+     "second": "A closer view of rooftops with water tanks and drying clothes in the same dense Indian city at sunset."
+    },
+    "3": {
+     "photo": "",
+     "second": "A street-level view of the same misty Tokyo business district at dawn, glass towers rising above a lone early commuter seen from behind."
+    },
+    "30": {
+     "photo": "",
+     "second": "A close-up of the family's hand signing a loan form on the desk outside the scooter showroom in bright daylight."
+    },
+    "31": {
+     "photo": "",
+     "second": "A close view of boxes disappearing off the end of the conveyor belt into darkness in the same empty warehouse at night."
+    },
+    "32": {
+     "photo": "",
+     "second": "A close detail of a worker in a cap inspecting a car door panel on the same 1980s Japanese assembly line."
+    },
+    "33": {
+     "photo": "",
+     "second": "A wider view of the same Japanese worker seen from behind stepping back from the machine after tightening the bolt."
+    },
+    "34": {
+     "photo": "",
+     "second": "The same dim Indian room with the ceiling fan blades slowing to a stop in warm evening light."
+    },
+    "35": {
+     "photo": "",
+     "second": "A close detail of the person's foot stepping onto the next mossy stone step in the same Japanese temple garden."
+    },
+    "36": {
+     "photo": "",
+     "second": "A close-up of the wilted plant's drooping leaves touching the cracked soil beside the dry watering can."
+    },
+    "37": {
+     "photo": "",
+     "second": "A close detail of the needle and thread pulling through the patched indigo cloth in the grandmother's hands."
+    },
+    "38": {
+     "photo": "United Nations General Assembly Hall",
+     "second": "A side angle of the same assembly hall showing delegates listening with headphones toward the distant podium."
+    },
+    "39": {
+     "photo": "",
+     "second": "The lid being pressed onto the lunch box of leftover rice on the same Japanese kitchen counter."
+    },
+    "4": {
+     "photo": "",
+     "second": "A close detail of the parked bicycle and fallen autumn leaves beside the sliding paper doors of the same traditional Japanese house."
+    },
+    "40": {
+     "photo": "",
+     "second": "A hand lifting a soft tomato out of the same open refrigerator drawer in cold light."
+    },
+    "41": {
+     "photo": "",
+     "second": "A close view of the owner seen from behind wiping the seat of the modest two-wheeler outside the simple home at golden hour."
+    },
+    "42": {
+     "photo": "",
+     "second": "A close detail of the elderly man's hand resting on the lid of the steel trunk on the veranda in evening light."
+    },
+    "43": {
+     "photo": "",
+     "second": "The same Indian schoolchildren seen from behind entering the school gate together in morning light."
+    },
+    "44": {
+     "photo": "",
+     "second": "A close detail of the heavy closed doors of the old Japanese bank under the single street lamp at night."
+    },
+    "45": {
+     "photo": "",
+     "second": "A close-up of the family's hands sliding yen notes into the envelope on the low table in the 1970s living room."
+    },
+    "46": {
+     "photo": "",
+     "second": "A close-up of the single ceramic piggy bank on the bare table in cool grey daylight."
+    },
+    "47": {
+     "photo": "",
+     "second": "An elderly Japanese woman seen from behind paying at a small shop counter in the same quiet shopping street."
+    },
+    "48": {
+     "photo": "",
+     "second": "The same tired Japanese commuters seen from behind boarding a crowded train under fluorescent light at night."
+    },
+    "49": {
+     "photo": "",
+     "second": "A view inside the vault showing rows of closed safe deposit boxes in dim warm light."
+    },
+    "5": {
+     "photo": "",
+     "second": "A close view of a vendor's hands weighing vegetables on a scale at the cart in the same evening Indian bazaar lane."
+    },
+    "50": {
+     "photo": "Tokyo Stock Exchange",
+     "second": "A close view of men in suits seen from behind raising glasses under glowing neon on the same late-1980s Tokyo street."
+    },
+    "51": {
+     "photo": "",
+     "second": "A close detail of a closed shop shutter streaked with rain on the same empty 1990s Tokyo street."
+    },
+    "52": {
+     "photo": "",
+     "second": "A street-level view of the old office tower's weathered facade beside new glass towers in hazy winter light."
+    },
+    "53": {
+     "photo": "",
+     "second": "A close view of the stone steps and pine trees at the entrance of the same Tokyo government building in morning light."
+    },
+    "54": {
+     "photo": "",
+     "second": "A close-up of the young cedar sapling's needles beaded with dew in the misty Japanese forest."
+    },
+    "55": {
+     "photo": "",
+     "second": "The front of the same queue entering the bank branch doors on the sunny morning, people seen from behind."
+    },
+    "56": {
+     "photo": "",
+     "second": "A close detail of the old wooden boat's rope tied to a post at the edge of the still pond under grey sky."
+    },
+    "57": {
+     "photo": "",
+     "second": "A close-up of water from the woman's pot soaking into the earth around the mango sapling at sunrise."
+    },
+    "58": {
+     "photo": "",
+     "second": "A hand opening the small first-aid box on top of the locked steel almirah in warm evening light."
+    },
+    "59": {
+     "photo": "Hani Motoko",
+     "second": "A close detail of the open ledger's handwritten columns beside the brush, lit by afternoon light through the paper window."
+    },
+    "6": {
+     "photo": "",
+     "second": "A side angle of the same wooden table showing a hand placing the fountain pen on the cloth-bound notebook beside the blank envelopes and clay jar."
+    },
+    "60": {
+     "photo": "",
+     "second": "A close-up of the mason's hands laying a brick on the strong concrete foundation at golden hour."
+    },
+    "61": {
+     "photo": "",
+     "second": "The same young Indian couple seen from behind parting at the end of the clean lane in morning light, lunch box in hand."
+    },
+    "62": {
+     "photo": "",
+     "second": "A close view of water spilling over the small stone check-dam and flowing toward green fields at sunrise."
+    },
+    "63": {
+     "photo": "",
+     "second": "A close-up of a hand writing in the plain notebook beside cups of chai on the same family dining table at night."
+    },
+    "7": {
+     "photo": "",
+     "second": "A close-up of a hand pulling one worn cloth-bound book from the same old Japanese shelf, dust drifting in the ray of light."
+    },
+    "8": {
+     "photo": "Hani Motoko",
+     "second": "The same Meiji-era woman in kimono lifting a freshly printed magazine from the stack on the wooden press, soft window light on the pages."
+    },
+    "9": {
+     "photo": "Hani Motoko",
+     "second": "A close-up of her hand dipping the brush into the inkstone on the low desk by the paper window, warm lamp light."
+    }
+   },
+   "tag": "7f55de747ad2"
+  },
+  "sound": "track",
+  "watch": {
+   "best_change": "Change the picture within the first 10 seconds instead of holding the cracked cat for two lines, and remove or shrink the translucent SG watermark that sits over the subject in the centre of many frames.",
+   "issues": 6,
+   "opening": 7,
+   "verdict": "fix"
+  },
+  "watch_redo": [
+   15,
+   30
+  ]
  },
  "kind": "long",
  "publish_day": "2026-12-18",
  "reasons": [
   "try 1: disclaimer: this is not a money video, so take the investment disclaimer out of the spoken lines; disclaimer: this is not a money video, so take the investment disclaimer out of the Instagram caption",
-  "script written; waiting for the founder's yes until 17 Dec 07:30 UTC, then it is voiced and painted as written"
+  "script written; waiting for the founder's yes until 17 Dec 07:30 UTC, then it is voiced and painted as written",
+  "audit 6/10, publish: held, not uploaded (it is your approved script or uses your clips). Faults: picture-words: AI-generated illustration used instead of an authentic historical photo of Hani Motoko. -> Include real archival photographs of Hani Motoko and early Fujin no Tomo prints.; quality: Subtle AI visual artifacts visible on workers' faces and background machinery in factory shot. -> Replace with real B-roll of an automotive assembly line.; picture-words: Generic UN hall shot shown rather than footage of Wangari Maathai addressing the assembly. -> Use actual archival imagery or footage of Wangari Maathai.; quality: Crowd scene shows repeating faces and unnatural AI rendering of suits and umbrellas. -> Use licensed historical stock footage of 1989 Tokyo street crowds."
  ],
  "script": {
   "captions": {
@@ -1231,8 +1580,73 @@
   },
   "title": "Japan ki aadatein: kam salary mein *ameer*? 💴"
  },
- "status": "written",
- "timings": [],
+ "status": "held",
+ "timings": [
+  0.0,
+  5.915,
+  10.403,
+  16.344,
+  21.713,
+  29.683,
+  37.388,
+  47.456,
+  54.239,
+  62.911,
+  70.56,
+  77.793,
+  85.714,
+  92.05,
+  101.674,
+  109.507,
+  117.099,
+  123.3,
+  130.282,
+  137.402,
+  144.744,
+  151.721,
+  158.853,
+  166.278,
+  173.179,
+  181.063,
+  188.397,
+  198.062,
+  205.051,
+  212.602,
+  220.863,
+  229.206,
+  236.97,
+  245.098,
+  252.065,
+  260.073,
+  268.753,
+  275.771,
+  283.158,
+  291.63,
+  299.071,
+  306.259,
+  313.534,
+  321.546,
+  329.719,
+  336.301,
+  345.944,
+  353.783,
+  362.094,
+  369.753,
+  378.032,
+  385.453,
+  391.94,
+  399.315,
+  407.325,
+  415.178,
+  422.536,
+  430.436,
+  439.376,
+  447.141,
+  454.662,
+  462.565,
+  469.767,
+  477.37
+ ],
  "topic": {
   "allowed_sources": [
    "boj.or.jp",
@@ -1255,8 +1669,9 @@
   "target_minutes": 12,
   "title": "Kam salary mein ameer kaise banein? Japan ki 7 aadatein",
   "viral": true,
+  "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-16T11:58:42+00:00",
+ "updated": "2026-12-16T16:36:51+00:00",
  "writer": "claude"
 }
