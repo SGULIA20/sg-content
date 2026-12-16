@@ -740,7 +740,8 @@
   "try 1: disclaimer: this is not a money video, so take the investment disclaimer out of the spoken lines; disclaimer: this is not a money video, so take the investment disclaimer out of the Instagram caption",
   "script written; waiting for the founder's yes until 17 Dec 07:30 UTC, then it is voiced and painted as written",
   "audit 6/10, publish: held, not uploaded (it is your approved script or uses your clips). Faults: picture-words: AI-generated illustration used instead of an authentic historical photo of Hani Motoko. -> Include real archival photographs of Hani Motoko and early Fujin no Tomo prints.; quality: Subtle AI visual artifacts visible on workers' faces and background machinery in factory shot. -> Replace with real B-roll of an automotive assembly line.; picture-words: Generic UN hall shot shown rather than footage of Wangari Maathai addressing the assembly. -> Use actual archival imagery or footage of Wangari Maathai.; quality: Crowd scene shows repeating faces and unnatural AI rendering of suits and umbrellas. -> Use licensed historical stock footage of 1989 Tokyo street crowds.",
-  "audit fixes: five pictures re-prompted without people (Hani, the assembly line, the UN hall, the 1989 crowd, the rain street); rebuilt"
+  "audit fixes: five pictures re-prompted without people (Hani, the assembly line, the UN hall, the 1989 crowd, the rain street); rebuilt",
+  "image budget of ₹500 reached for 2026-12-16"
  ],
  "script": {
   "captions": {
@@ -1581,7 +1582,7 @@
   },
   "title": "Japan ki aadatein: kam salary mein *ameer*? 💴"
  },
- "status": "written",
+ "status": "failed-art",
  "timings": [
   0.0,
   5.915,
@@ -1673,6 +1674,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-16T16:36:51+00:00",
+ "updated": "2026-12-16T18:01:16+00:00",
  "writer": "claude"
 }
