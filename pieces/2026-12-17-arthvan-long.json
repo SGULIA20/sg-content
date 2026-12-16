@@ -253,23 +253,460 @@
  ],
  "id": "2026-12-17-arthvan-long",
  "ids": {
+  "audit": {
+   "faults": 5,
+   "score": 6,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-12-15",
    "drafts": 1,
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.948008,
-   "voice": 1
+   "inr": 216.0,
+   "usd": 1.361084,
+   "voice": 68
   },
-  "drafts": 1
+  "drafts": 1,
+  "look": {
+   "cuts_per_10s": 2.2,
+   "dark_share": 0.03,
+   "luma": 95.2,
+   "seconds": 597,
+   "slow": []
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Impending Boom"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 34,
+   "photos": 3,
+   "repainted": [
+    {
+     "id": "38a",
+     "problem": "The tape recorder shows clear written brand and model text ('EICO', 'Model RP-100') on its front panel."
+    },
+    {
+     "id": "50a",
+     "problem": "The puzzle box edge shows a brand name in readable letters."
+    },
+    {
+     "id": "00b",
+     "problem": "The photo has a printed caption label 'SUPREME FILM PACK' with readable text."
+    },
+    {
+     "id": "02b",
+     "problem": "It shows a seaside archaeological dig and a girl in khaki explorer clothes. Mathura is an inland town on the Yamuna, and Shanti Devi was a 9-year-old girl in 1935."
+    },
+    {
+     "id": "10b",
+     "problem": "It shows an Indian man drinking at a Hindu ghat with temples, but the line is about Plato's Greek myth of the River Lethe."
+    },
+    {
+     "id": "16b",
+     "problem": "The report cover reads 'Report on the Ancient Maritime Trade Routes, Ministry of Culture India', which is wrong text for the 1936 Shanti Devi committee report."
+    },
+    {
+     "id": "18b",
+     "problem": "Modern motorbikes and scooters appear in a lane meant for the 1930s case."
+    },
+    {
+     "id": "20b",
+     "problem": "It shows an archaeologist in khaki and a girl examining a stone with a magnifier, which has nothing to do with a critic writing his report."
+    },
+    {
+     "id": "24b",
+     "problem": "The file cards and wall posters contain readable lettering and script."
+    },
+    {
+     "id": "26b",
+     "problem": "The researcher is drawn as a bearded Indian man in a kurta, but Ian Stevenson was a clean-shaven white North American psychiatrist."
+    }
+   ],
+   "seconds": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28,
+    30,
+    32,
+    34,
+    36,
+    38,
+    40,
+    42,
+    44,
+    46,
+    48,
+    50,
+    52,
+    54,
+    56,
+    58,
+    60,
+    62
+   ]
+  },
+  "redraw_asks": [
+   {
+    "prompt": "Photorealistic, 1930s Mathura: an empty courtyard room of an old house, a folded saree and a brass lamp resting on a wooden cot, soft grey light through a carved window, a feeling of absence; lower fifth is a calm stone floor. Replace it with a new image for Lugdi Devi, such as a portrait of a young Mathura woman from the 1920s or a mourning scene in Mathura.",
+    "scene": 1
+   },
+   {
+    "prompt": "Photorealistic, ancient India: a yogi in a simple saffron cloth seated in deep meditation inside a rocky Himalayan cave, seen from the side, first light falling on the cave mouth; lower fifth is the smooth cave floor. Show a yogi in deep meditation, ideally with faint ghostly memory images around them.",
+    "scene": 11
+   },
+   {
+    "prompt": "Photorealistic, 1930s India: a small hand-operated printing press in a cramped workshop, a man in a kurta seen from behind pulling a fresh sheet off the press, ink-stained walls, lamp light; lower fifth is the workshop floor. Show an old Hindi booklet titled 'Punarjanma Ki Paryalochana' on a desk, or a man writing by lamplight.",
+    "scene": 19
+   },
+   {
+    "prompt": "Photorealistic split view: LEFT, a bright modern psychology lab with an empty chair and headphones; RIGHT, a sunlit village courtyard with a child sitting on a mat; lower fifth calm floor on both sides. Show a lab memory test with an adult and a child, or a split adult/child image in a lab setting.",
+    "scene": 55
+   }
+  ],
+  "seconds": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24,
+   26,
+   28,
+   30,
+   32,
+   34,
+   36,
+   38,
+   40,
+   42,
+   44,
+   46,
+   48,
+   50,
+   52,
+   54,
+   56,
+   58,
+   60,
+   62
+  ],
+  "shotplan": {
+   "scenes": {
+    "0": {
+     "photo": "Mathura old city street",
+     "second": "Close view of the nine-year-old girl's bare dusty feet hurrying over the lane in her plain cotton frock, the hems of the men's white dhotis close behind her."
+    },
+    "1": {
+     "photo": "Mathura Uttar Pradesh",
+     "second": "Close detail of the brass lamp, cold and unlit, beside the folded saree on the wooden cot, grey light falling across the carved window lattice."
+    },
+    "10": {
+     "photo": "Plato Silanion bust",
+     "second": "Close view of cupped hands lifting dark water from the still river, drops falling back as a robed figure bows to drink."
+    },
+    "11": {
+     "photo": "Yoga Sutras manuscript",
+     "second": "Close view of the yogi's resting hands in his lap and the folds of his saffron cloth, lit by the first light from the cave mouth."
+    },
+    "12": {
+     "photo": "Manusmriti manuscript",
+     "second": "Close view of the monk's ochre robe and still hands in meditation, banyan roots hanging behind him in golden light."
+    },
+    "13": {
+     "photo": "",
+     "second": "The adults in the lane outside, seen from the doorway past the girl's small shoulder, leaning close together in quiet conversation."
+    },
+    "14": {
+     "photo": "",
+     "second": "Close view of the long wooden table, hands of the seated men in kurtas passing papers between the stacks beneath the turning ceiling fan."
+    },
+    "15": {
+     "photo": "",
+     "second": "Several men in kurtas standing in the Mathura lane with notebooks open, watching the small girl ahead of them as she points at a house."
+    },
+    "16": {
+     "photo": "",
+     "second": "A hand untying the string around the freshly printed report on the wooden desk, the spectacles and inkpot beside it in morning light."
+    },
+    "17": {
+     "photo": "",
+     "second": "The faces of elders in sarees and dhotis, seen from the side, turning one after another as the girl walks past them across the courtyard."
+    },
+    "18": {
+     "photo": "",
+     "second": "Close view of the single lamp-lit window in the crowded row of old Mathura houses, a faint shadow of a figure moving behind it at dusk."
+    },
+    "19": {
+     "photo": "",
+     "second": "Close view of inked metal type locked in the frame of the small hand press, a fresh blank sheet ready beside it under lamp light."
+    },
+    "2": {
+     "photo": "Mathura old lanes",
+     "second": "The older couple on the step, seen past the girl's shoulder, raising their hands to their mouths in astonishment while the men in kurtas lean in to watch."
+    },
+    "20": {
+     "photo": "",
+     "second": "The thin yellowed booklet lying closed on the dark table beside the glowing kerosene lamp, a pair of spectacles folded on its cover."
+    },
+    "21": {
+     "photo": "",
+     "second": "Close view of the adult's hand pointing toward the house and the small girl's face in profile as she nods."
+    },
+    "22": {
+     "photo": "",
+     "second": "The small girl in the middle of the courtyard seen from the front at a distance, the family's hopeful faces leaning toward her in evening light."
+    },
+    "23": {
+     "photo": "",
+     "second": "Close view of the lamp glowing at the entrance of the lit alley, while the other alley beside it fades into darkness."
+    },
+    "24": {
+     "photo": "",
+     "second": "Close view of one file drawer pulled open, rows of tightly packed folders inside lit by the distant desk lamp."
+    },
+    "25": {
+     "photo": "University of Virginia Rotunda",
+     "second": "The man in the suit opening the tall wooden door at the top of the brick building's steps, autumn leaves blowing across the columns behind him."
+    },
+    "26": {
+     "photo": "",
+     "second": "Close view of the world map on the study wall, dotted with many coloured pins clustered across different continents in warm lamp light."
+    },
+    "27": {
+     "photo": "",
+     "second": "Close view of the researcher's hand writing in a notebook on his knee while the child beside him gestures as she speaks."
+    },
+    "28": {
+     "photo": "NIMHANS Bangalore",
+     "second": "The woman in the cotton saree seated at a desk inside the old stone building, opening the thick file beside a window full of trees."
+    },
+    "29": {
+     "photo": "",
+     "second": "An adult's fingertip gently pointing at the faint brown birthmark on the small child's forearm resting on the white sheet."
+    },
+    "3": {
+     "photo": "",
+     "second": "Close view of the two men's hands on the table, one pressing down on the thick bound report and the other pushing the thin booklet toward it."
+    },
+    "30": {
+     "photo": "",
+     "second": "One of the thick volumes lying open on the reading table under the green lamp, its pages showing only blurred pale photographs."
+    },
+    "31": {
+     "photo": "",
+     "second": "Close view of the faint mark near the child's hairline as a parent's hand gently brushes her hair aside in morning light."
+    },
+    "32": {
+     "photo": "",
+     "second": "Close view of the magnifying glass held over an open folder in the desk lamp's circle of light, rain streaking the dark window."
+    },
+    "33": {
+     "photo": "",
+     "second": "Close view of falling sand in the brass hourglass, the stack of case folders blurred behind it in evening light."
+    },
+    "34": {
+     "photo": "",
+     "second": "Close view of the empty wooden cradle's carved edge and a small folded blanket inside, the curtain's shadow moving across it at dawn."
+    },
+    "35": {
+     "photo": "",
+     "second": "Close view of the researcher's hand drawing one archive box out from the tall shelf in the dim office."
+    },
+    "36": {
+     "photo": "",
+     "second": "Close view of a scientist's gloved hand lifting one section away from the plastic brain model on the lab bench in cool daylight."
+    },
+    "37": {
+     "photo": "",
+     "second": "Close view of the man in the cardigan leaning in and speaking softly, his hand resting on the arm of the sofa beside the woman with closed eyes."
+    },
+    "38": {
+     "photo": "",
+     "second": "The woman lying on the sofa with eyes closed, seen past the microphone stand in the foreground, her lips parted as if speaking."
+    },
+    "39": {
+     "photo": "",
+     "second": "Close view of the woman's hands gripping the armrests of the armchair while her eyes stay closed in the lamp's long shadows."
+    },
+    "4": {
+     "photo": "",
+     "second": "A neighbour woman peers over the low mud wall of the courtyard at dusk, watching the small boy on the charpai speak to his family by lantern light."
+    },
+    "40": {
+     "photo": "Chicago brick houses",
+     "second": "One reporter in a hat stopping on the sidewalk to point across the street at a brick house while the other writes in his notebook."
+    },
+    "41": {
+     "photo": "",
+     "second": "Close view of the wooden front steps and door of the modest brick house, a worn welcome mat and a milk bottle on the top step."
+    },
+    "42": {
+     "photo": "",
+     "second": "The neighbour's house across the street seen over the little girl's shoulder, an older woman sweeping her front porch."
+    },
+    "43": {
+     "photo": "",
+     "second": "Close view of a hand lifting an old faded photograph out of the cardboard box in the beam of attic light."
+    },
+    "44": {
+     "photo": "Harvard William James Hall",
+     "second": "The researcher behind the glass partition, seen from behind, watching the participant in headphones through the window of the small grey room."
+    },
+    "45": {
+     "photo": "",
+     "second": "Close view of the soft lamp beside the reclining leather chair, its light falling across the empty seat in the curtained room."
+    },
+    "46": {
+     "photo": "",
+     "second": "Close view of the old lamp post at the fork in the foggy road, its glow blurred in the morning mist."
+    },
+    "47": {
+     "photo": "",
+     "second": "Close view of the old film projector's spinning reel and beam of light cutting through the dark room."
+    },
+    "48": {
+     "photo": "",
+     "second": "Close view of the man's hand writing at the desk among scattered papers, rows of books blurred behind him in overcast light."
+    },
+    "49": {
+     "photo": "",
+     "second": "Close view of the barefoot child's feet in the green grass, the grand arched haveli blurred in the distance."
+    },
+    "5": {
+     "photo": "",
+     "second": "The child, seen from behind at the window, tilts the faded blank photograph toward the light as dust drifts through the warm beam."
+    },
+    "50": {
+     "photo": "",
+     "second": "The jigsaw puzzle seen from above, many pieces placed and several dark gaps still empty under the lamp."
+    },
+    "51": {
+     "photo": "",
+     "second": "The child on the earthen step seen from behind at dusk, the horizon glowing orange beyond the village fields."
+    },
+    "52": {
+     "photo": "Sri Lanka village school",
+     "second": "Close view of a child in a white uniform raising a hand at a wooden desk, palm trees visible through the open window."
+    },
+    "53": {
+     "photo": "",
+     "second": "The child in a white uniform seen from the side, concentrating as she writes on the slate at her wooden desk in tropical daylight."
+    },
+    "54": {
+     "photo": "Lebanon mountain village",
+     "second": "Close view of the boy's hands resting on the rough stones of the old wall, olive leaves above him in the hazy light."
+    },
+    "55": {
+     "photo": "",
+     "second": "Close view of headphones lying on the desk of the empty psychology lab, a blurred sunlit window at the edge of the frame."
+    },
+    "56": {
+     "photo": "",
+     "second": "Small children seen from behind walking barefoot through the school doorway, leaving their sandals lined up on the veranda in the morning sun."
+    },
+    "57": {
+     "photo": "",
+     "second": "Close view of a child's small hands lighting a clay oil lamp in the temple courtyard at evening."
+    },
+    "58": {
+     "photo": "",
+     "second": "A scientist in the lecture hall seen in profile, writing notes while listening, pale light from the tall windows."
+    },
+    "59": {
+     "photo": "",
+     "second": "Close view of the single folder being drawn from the tall shelf, dust motes floating in the window light."
+    },
+    "6": {
+     "photo": "Chicago brick bungalows",
+     "second": "Close view of the single lit window in the brick house at dusk, a lace curtain glowing behind the glass while autumn leaves gather on the sill."
+    },
+    "60": {
+     "photo": "",
+     "second": "Close view of the sleeping child's face on the charpai, starlight softly touching the blanket in the open courtyard."
+    },
+    "61": {
+     "photo": "Mathura Vishram Ghat",
+     "second": "Close view of a carved wooden doorway in the old Mathura lane draped with fresh marigold garlands in morning light."
+    },
+    "62": {
+     "photo": "Kurukshetra Krishna Arjuna chariot",
+     "second": "Close view of the bronze horses at the front of the chariot sculpture, glowing in the sunset over the lake."
+    },
+    "63": {
+     "photo": "",
+     "second": "The library desk seen from across the room, the lamp lighting the report and booklet side by side among dark shelves."
+    },
+    "64": {
+     "photo": "Chicago residential street",
+     "second": "Close view of the single glowing porch light on a brick house at dusk, the empty steps below it."
+    },
+    "65": {
+     "photo": "",
+     "second": "Close view of the small oil lamp drifting away on the misty river, the elderly woman's hands still open at the water's edge."
+    },
+    "66": {
+     "photo": "",
+     "second": "Close view of the lamp glowing inside the old carved doorway, the girl's small shadow stretching across the stone threshold at dusk."
+    },
+    "7": {
+     "photo": "Kurukshetra Brahma Sarovar",
+     "second": "Close view of the chariot's bronze-fitted wheel and the hooves of white horses on the trampled earth between the armies at dawn."
+    },
+    "8": {
+     "photo": "Bhagavad Gita manuscript",
+     "second": "A hand lifting the fresh folded white cloth from the flat stone while the torn old garment stays behind on the riverbank at sunrise."
+    },
+    "9": {
+     "photo": "Bhagavad Gita manuscript",
+     "second": "The stone temple seen from its doorway, the oil lamp's small flame lighting the open palm-leaf manuscript on its carved stand in the darkness."
+    }
+   },
+   "tag": "26b95d06b9b9"
+  },
+  "sound": "track",
+  "watch": {
+   "best_change": "Open on a striking close-up of the 9-year-old Shanti Devi with the question 'Kya yeh bachchi ek mari hui aurat ka punarjanm hai?' as the very first spoken line, and leave the date and committee details for after.",
+   "issues": 8,
+   "opening": 6,
+   "verdict": "fix"
+  },
+  "watch_redo": [
+   1,
+   11,
+   19,
+   55
+  ]
  },
  "kind": "long",
  "publish_day": "2026-12-17",
  "reasons": [
   "script written; waiting for the founder's yes until 16 Dec 07:30 UTC, then it is voiced and painted as written",
-  "voice synthesis failed (402): Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Learn more at https://aistudio.google.com/docs/billing#prepay. "
+  "voice synthesis failed (402): Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Learn more at https://aistudio.google.com/docs/billing#prepay. ",
+  "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: quality: AI illustration displays distorted facial features and unnatural hand anatomy on background figures. -> Regenerate image with clean anatomy prompts or apply subtle crop/blur.; picture-words: Visual shifts to generic dusk townscape while narration raises specific critical questions about leading prompts. -> Use relevant imagery depicting questioning or document examination.; quality: Distorted world map graphic with altered continental coastlines. -> Replace with an accurate historical map graphic.; picture-words: Microscope/lab B-roll shown while narration discusses psychological interview methods. -> Use clinical interview or archival psychological evaluation visuals.; ending: Audio question trails off slightly abruptly into the end screen slate. -> Add a 0.5-second ambient decay before cutting to outro graphic."
  ],
  "script": {
   "captions": {
@@ -471,6 +908,7 @@
     "vo": "Phir bhi Patanjali ka Yog Sutra kehta hai, yaad laut sakti hai. Gehre dhyaan mein apne sanskar, yaani mann par pade purane anubhavon ke halke nishaan, seedhe dekh lo, toh pichhle janm ka gyaan milta hai."
    },
    {
+    "credit": "Ms Sarah Welch, CC BY-SA 4.0, Wikimedia Commons",
     "facts_used": [
      8,
      9
@@ -797,7 +1235,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic close view, 1950s: the reels of a tape recorder turning on a wooden table, a microphone on a stand beside it, lamplight; lower fifth is the table surface.",
+     "prompt": "Photorealistic close view, 1950s: the reels of a tape recorder turning on a wooden table, a microphone on a stand beside it, lamplight; lower fifth is the table surface. Show the same 1950s reel-to-reel tape recorder and microphone with a plain front panel and no letters, logos or labels.",
      "type": "art"
     },
     "vo": "1952 mein America mein Virginia Tighe naam ki ek aurat ko hypnosis mein le jaaya gaya. Aur us halat mein woh kisi doosri aurat ban kar bolne lagi, jiska naam tha Bridey Murphy."
@@ -815,6 +1253,7 @@
     "vo": "Ek aurat, jo apni hi zindagi jee rahi thi, hypnosis mein ek aur naam, ek aur zindagi ki baatein kar rahi thi. Kya yahi pichhle janm ka sabut tha?"
    },
    {
+    "credit": "Andrew Jameson, CC BY-SA 3.0, Wikimedia Commons",
     "facts_used": [
      22
     ],
@@ -944,7 +1383,7 @@
     "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic close view: a hand placing the last piece into a jigsaw puzzle on a table, several gaps still empty, warm lamp light; lower fifth is the plain table.",
+     "prompt": "Photorealistic close view: a hand placing the last piece into a jigsaw puzzle on a table, several gaps still empty, warm lamp light; lower fifth is the plain table. Show the same hand placing a puzzle piece on a plain puzzle with no lettering or brand name anywhere.",
      "type": "art"
     },
     "vo": "Ek aur researcher, Baker, ne in yaadon ko do cheezon ka mel bataya: chhupi hui yaad, aur confabulation, yaani dimaag ka khaali jagah ko apni banayi kahani se bhar dena."
@@ -987,6 +1426,7 @@
     "vo": "Inki bolne ki kshamta aur yaaddasht apne saathiyon se behtar thi, school mein yeh aage the, aur doosron ki baat jaldi maan lene wale bhi nahi the."
    },
    {
+    "credit": "Ghassan Mroue, CC BY-SA 3.0, Wikimedia Commons",
     "facts_used": [
      20
     ],
@@ -1170,8 +1610,76 @@
   },
   "title": "Punarjanm: 9 saal ki *Shanti Devi* ko pichhla janm yaad tha? 🤯"
  },
- "status": "failed-voice",
- "timings": [],
+ "status": "held",
+ "timings": [
+  0.0,
+  10.28,
+  18.202,
+  26.297,
+  35.218,
+  44.522,
+  53.064,
+  61.248,
+  69.981,
+  79.602,
+  89.507,
+  99.432,
+  109.839,
+  120.835,
+  131.29,
+  140.976,
+  148.77,
+  157.489,
+  166.226,
+  174.707,
+  184.185,
+  192.689,
+  199.558,
+  207.59,
+  217.401,
+  226.7,
+  236.44,
+  245.233,
+  255.32,
+  263.945,
+  272.605,
+  281.421,
+  289.62,
+  298.681,
+  307.535,
+  315.226,
+  325.444,
+  334.999,
+  344.399,
+  354.721,
+  363.918,
+  371.523,
+  379.963,
+  387.719,
+  396.099,
+  406.792,
+  416.344,
+  424.883,
+  434.578,
+  443.895,
+  453.428,
+  462.914,
+  469.706,
+  477.824,
+  485.823,
+  496.651,
+  505.66,
+  514.337,
+  521.72,
+  530.447,
+  538.627,
+  548.393,
+  554.533,
+  562.976,
+  571.357,
+  578.621,
+  589.029
+ ],
  "topic": {
   "allowed_sources": [
    "en.wikipedia.org",
@@ -1196,6 +1704,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-15T17:49:04+00:00",
+ "updated": "2026-12-16T11:30:10+00:00",
  "writer": "claude"
 }

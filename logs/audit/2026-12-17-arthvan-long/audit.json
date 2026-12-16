@@ -1,0 +1,39 @@
+{
+ "score": 6,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 135,
+   "kind": "quality",
+   "what": "AI illustration displays distorted facial features and unnatural hand anatomy on background figures.",
+   "fix": "Regenerate image with clean anatomy prompts or apply subtle crop/blur."
+  },
+  {
+   "at": 247,
+   "kind": "picture-words",
+   "what": "Visual shifts to generic dusk townscape while narration raises specific critical questions about leading prompts.",
+   "fix": "Use relevant imagery depicting questioning or document examination."
+  },
+  {
+   "at": 381,
+   "kind": "quality",
+   "what": "Distorted world map graphic with altered continental coastlines.",
+   "fix": "Replace with an accurate historical map graphic."
+  },
+  {
+   "at": 472,
+   "kind": "picture-words",
+   "what": "Microscope/lab B-roll shown while narration discusses psychological interview methods.",
+   "fix": "Use clinical interview or archival psychological evaluation visuals."
+  },
+  {
+   "at": 594,
+   "kind": "ending",
+   "what": "Audio question trails off slightly abruptly into the end screen slate.",
+   "fix": "Add a 0.5-second ambient decay before cutting to outro graphic."
+  }
+ ],
+ "strongest": "Well-balanced narrative arc integrating historical Indian records with Western scientific skepticism.",
+ "weakest": "Occasional reliance on generic AI illustrations featuring anatomical flaws during key historical transitions.",
+ "lines_heard": 67
+}

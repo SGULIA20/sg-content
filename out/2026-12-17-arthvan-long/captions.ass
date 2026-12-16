@@ -1,0 +1,464 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,86,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.48,Default,,0,0,0,,Shanti Devi sirf 9 saal ki
+Dialogue: 0,0:00:01.48,0:00:01.67,Default,,0,0,0,,thi,
+Dialogue: 0,0:00:01.67,0:00:03.90,Default,,0,0,0,,jab 24 November 1935 ko ek
+Dialogue: 0,0:00:03.90,0:00:06.12,Default,,0,0,0,,committee use Delhi se Mathura le
+Dialogue: 0,0:00:06.12,0:00:06.31,Default,,0,0,0,,gayi.
+Dialogue: 0,0:00:06.31,0:00:06.86,Default,,0,0,0,,Jaanchna tha,
+Dialogue: 0,0:00:06.86,0:00:08.53,Default,,0,0,0,,kya yeh bachchi kisi mari hui
+Dialogue: 0,0:00:08.53,0:00:09.83,Default,,0,0,0,,aurat ka punarjanm hai?
+Dialogue: 0,0:00:10.28,0:00:11.64,Default,,0,0,0,,Woh aurat thi Lugdi Devi,
+Dialogue: 0,0:00:11.64,0:00:13.17,Default,,0,0,0,,jo Mathura mein mar chuki thi.
+Dialogue: 0,0:00:13.17,0:00:14.53,Default,,0,0,0,,Aur Delhi ki yeh chhoti si
+Dialogue: 0,0:00:14.53,0:00:16.22,Default,,0,0,0,,ladki daawa karti thi ki pichhle
+Dialogue: 0,0:00:16.22,0:00:17.58,Default,,0,0,0,,janm mein woh khud Lugdi Devi
+Dialogue: 0,0:00:17.58,0:00:17.75,Default,,0,0,0,,thi.
+Dialogue: 0,0:00:18.20,0:00:19.10,Default,,0,0,0,,Mathura pahunch kar,
+Dialogue: 0,0:00:19.10,0:00:20.15,Default,,0,0,0,,committee ke mutabiq,
+Dialogue: 0,0:00:20.15,0:00:21.65,Default,,0,0,0,,usne wahan ki galiyan pehchaani,
+Dialogue: 0,0:00:21.65,0:00:23.15,Default,,0,0,0,,Mathura ki boli ke shabd bole,
+Dialogue: 0,0:00:23.15,0:00:24.80,Default,,0,0,0,,aur Lugdi Devi ke rishtedaaron ko
+Dialogue: 0,0:00:24.80,0:00:25.85,Default,,0,0,0,,ek ek karke pehchaan liya.
+Dialogue: 0,0:00:26.30,0:00:27.65,Default,,0,0,0,,1936 mein report aayi:
+Dialogue: 0,0:00:27.65,0:00:27.82,Default,,0,0,0,,haan,
+Dialogue: 0,0:00:27.82,0:00:29.52,Default,,0,0,0,,yeh Lugdi Devi ka punarjanm hai.
+Dialogue: 0,0:00:29.52,0:00:30.87,Default,,0,0,0,,Lekin usi daur mein Bal Chand
+Dialogue: 0,0:00:30.87,0:00:32.57,Default,,0,0,0,,Nahata ne likha ki in baaton
+Dialogue: 0,0:00:32.57,0:00:34.43,Default,,0,0,0,,se aisa koi nateeja nikalta hi
+Dialogue: 0,0:00:34.43,0:00:34.77,Default,,0,0,0,,nahi.
+Dialogue: 0,0:00:35.22,0:00:36.99,Default,,0,0,0,,Aapne bhi shayad kisi bachche ke
+Dialogue: 0,0:00:36.99,0:00:38.17,Default,,0,0,0,,baare mein suna ho,
+Dialogue: 0,0:00:38.17,0:00:39.94,Default,,0,0,0,,jo pichhle janm ki baatein karta
+Dialogue: 0,0:00:39.94,0:00:40.14,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:40.14,0:00:41.12,Default,,0,0,0,,Ghar wale hairaan,
+Dialogue: 0,0:00:41.12,0:00:42.10,Default,,0,0,0,,padosi hairaan,
+Dialogue: 0,0:00:42.10,0:00:42.89,Default,,0,0,0,,aur sach kya hai,
+Dialogue: 0,0:00:42.89,0:00:44.07,Default,,0,0,0,,yeh koi nahi jaanta.
+Dialogue: 0,0:00:44.52,0:00:45.73,Default,,0,0,0,,Toh asli sawaal yeh hai:
+Dialogue: 0,0:00:45.73,0:00:47.45,Default,,0,0,0,,ek bachcha kisi aur ki zindagi
+Dialogue: 0,0:00:47.45,0:00:49.17,Default,,0,0,0,,ki baatein kaise bata deta hai?
+Dialogue: 0,0:00:49.17,0:00:50.55,Default,,0,0,0,,Kya yeh sach mein purani yaad
+Dialogue: 0,0:00:50.55,0:00:50.72,Default,,0,0,0,,hai,
+Dialogue: 0,0:00:50.72,0:00:52.27,Default,,0,0,0,,ya yaad jaisi dikhne wali koi
+Dialogue: 0,0:00:52.27,0:00:52.62,Default,,0,0,0,,aur cheez?
+Dialogue: 0,0:00:53.06,0:00:54.38,Default,,0,0,0,,Jawaab granthon mein bhi hai,
+Dialogue: 0,0:00:54.38,0:00:55.52,Default,,0,0,0,,aur ek lab ke test mein
+Dialogue: 0,0:00:55.52,0:00:55.70,Default,,0,0,0,,bhi.
+Dialogue: 0,0:00:55.70,0:00:56.46,Default,,0,0,0,,Aur aakhir mein,
+Dialogue: 0,0:00:56.46,0:00:58.16,Default,,0,0,0,,Chicago ki ek gali ka woh
+Dialogue: 0,0:00:58.16,0:00:58.35,Default,,0,0,0,,ghar,
+Dialogue: 0,0:00:58.35,0:01:00.04,Default,,0,0,0,,jisne ek aur mashhoor pichhle janm
+Dialogue: 0,0:01:00.04,0:01:00.80,Default,,0,0,0,,ka raaz khol diya.
+Dialogue: 0,0:01:01.25,0:01:03.00,Default,,0,0,0,,Punarjanm ka vishvas koi mohalle ki
+Dialogue: 0,0:01:03.00,0:01:03.96,Default,,0,0,0,,kahani nahi hai.
+Dialogue: 0,0:01:03.96,0:01:05.55,Default,,0,0,0,,Yeh Bhagavad Gita mein likha hai,
+Dialogue: 0,0:01:05.55,0:01:07.14,Default,,0,0,0,,aur iska sabse mashhoor vachan yuddh
+Dialogue: 0,0:01:07.14,0:01:07.78,Default,,0,0,0,,se theek pehle,
+Dialogue: 0,0:01:07.78,0:01:09.53,Default,,0,0,0,,Kurukshetra ke maidan par bola gaya.
+Dialogue: 0,0:01:09.98,0:01:11.08,Default,,0,0,0,,Gita ke adhyay 2,
+Dialogue: 0,0:01:11.08,0:01:12.73,Default,,0,0,0,,shlok 22 mein Krishna kehte hain:
+Dialogue: 0,0:01:12.73,0:01:14.93,Default,,0,0,0,,jaise insaan purane kapde utaar kar
+Dialogue: 0,0:01:14.93,0:01:15.85,Default,,0,0,0,,naye pehenta hai,
+Dialogue: 0,0:01:15.85,0:01:17.87,Default,,0,0,0,,waise hi aatma purana shareer chhod
+Dialogue: 0,0:01:17.87,0:01:19.15,Default,,0,0,0,,kar naya shareer leti hai.
+Dialogue: 0,0:01:19.60,0:01:21.63,Default,,0,0,0,,Lekin agar pehenne wala wahi hai,
+Dialogue: 0,0:01:21.63,0:01:23.32,Default,,0,0,0,,toh use purana kapda yaad kyun
+Dialogue: 0,0:01:23.32,0:01:23.65,Default,,0,0,0,,nahi?
+Dialogue: 0,0:01:23.65,0:01:25.34,Default,,0,0,0,,Gita mein aage Krishna khud kehte
+Dialogue: 0,0:01:25.34,0:01:25.51,Default,,0,0,0,,hain,
+Dialogue: 0,0:01:25.51,0:01:27.20,Default,,0,0,0,,'Tumhare aur mere bahut janm beet
+Dialogue: 0,0:01:27.20,0:01:27.71,Default,,0,0,0,,chuke hain.
+Dialogue: 0,0:01:27.71,0:01:29.06,Default,,0,0,0,,Main sab jaanta hoon, tum nahi.'
+Dialogue: 0,0:01:29.51,0:01:31.12,Default,,0,0,0,,Bhoolne ki yahi baat Greece mein
+Dialogue: 0,0:01:31.12,0:01:32.90,Default,,0,0,0,,Plato ki kitaab Republic mein bhi
+Dialogue: 0,0:01:32.90,0:01:33.44,Default,,0,0,0,,milti hai.
+Dialogue: 0,0:01:33.44,0:01:35.05,Default,,0,0,0,,Er ki kahani mein aatmayein naye
+Dialogue: 0,0:01:35.05,0:01:36.48,Default,,0,0,0,,janm se pehle Lethe naam ki
+Dialogue: 0,0:01:36.48,0:01:37.91,Default,,0,0,0,,nadi ka paani peeti hain,
+Dialogue: 0,0:01:37.91,0:01:38.98,Default,,0,0,0,,aur sab bhool jaati hain.
+Dialogue: 0,0:01:39.43,0:01:41.18,Default,,0,0,0,,Phir bhi Patanjali ka Yog Sutra
+Dialogue: 0,0:01:41.18,0:01:41.70,Default,,0,0,0,,kehta hai,
+Dialogue: 0,0:01:41.70,0:01:42.58,Default,,0,0,0,,yaad laut sakti hai.
+Dialogue: 0,0:01:42.58,0:01:43.97,Default,,0,0,0,,Gehre dhyaan mein apne sanskar,
+Dialogue: 0,0:01:43.97,0:01:46.25,Default,,0,0,0,,yaani mann par pade purane anubhavon
+Dialogue: 0,0:01:46.25,0:01:47.12,Default,,0,0,0,,ke halke nishaan,
+Dialogue: 0,0:01:47.12,0:01:47.82,Default,,0,0,0,,seedhe dekh lo,
+Dialogue: 0,0:01:47.82,0:01:49.22,Default,,0,0,0,,toh pichhle janm ka gyaan milta
+Dialogue: 0,0:01:49.22,0:01:49.39,Default,,0,0,0,,hai.
+Dialogue: 0,0:01:49.84,0:01:51.09,Default,,0,0,0,,Manusmriti kehti hai,
+Dialogue: 0,0:01:51.09,0:01:51.63,Default,,0,0,0,,Ved padhne,
+Dialogue: 0,0:01:51.63,0:01:52.34,Default,,0,0,0,,pavitrata,
+Dialogue: 0,0:01:52.34,0:01:53.59,Default,,0,0,0,,tap aur kisi jeev ko chot
+Dialogue: 0,0:01:53.59,0:01:55.38,Default,,0,0,0,,na pahunchane se pichhla janm yaad
+Dialogue: 0,0:01:55.38,0:01:55.92,Default,,0,0,0,,aata hai.
+Dialogue: 0,0:01:55.92,0:01:57.70,Default,,0,0,0,,Aur Digha Nikaya mein bhikshu gehre
+Dialogue: 0,0:01:57.70,0:01:59.31,Default,,0,0,0,,dhyaan mein apna purana naam aur
+Dialogue: 0,0:01:59.31,0:02:00.39,Default,,0,0,0,,kul tak yaad karta hai.
+Dialogue: 0,0:02:00.83,0:02:02.42,Default,,0,0,0,,Matlab granthon mein yaad ek lambi
+Dialogue: 0,0:02:02.42,0:02:03.29,Default,,0,0,0,,saadhna ka phal hai.
+Dialogue: 0,0:02:03.29,0:02:05.05,Default,,0,0,0,,Lekin jab koi chhota bachcha apne
+Dialogue: 0,0:02:05.05,0:02:06.80,Default,,0,0,0,,aap pichhli zindagi ki baat kare,
+Dialogue: 0,0:02:06.80,0:02:07.15,Default,,0,0,0,,tab kya?
+Dialogue: 0,0:02:07.15,0:02:08.91,Default,,0,0,0,,Shanti Devi ke case mein yahi
+Dialogue: 0,0:02:08.91,0:02:10.49,Default,,0,0,0,,jaanchne ka kaam ek committee ko
+Dialogue: 0,0:02:10.49,0:02:10.84,Default,,0,0,0,,mila.
+Dialogue: 0,0:02:11.29,0:02:12.94,Default,,0,0,0,,Delhi mein bani is committee mein
+Dialogue: 0,0:02:12.94,0:02:13.60,Default,,0,0,0,,15 log the.
+Dialogue: 0,0:02:13.60,0:02:14.26,Default,,0,0,0,,Kaam simple tha,
+Dialogue: 0,0:02:14.26,0:02:14.92,Default,,0,0,0,,lekin bhaari:
+Dialogue: 0,0:02:14.92,0:02:16.40,Default,,0,0,0,,bachchi ko Mathura le jaana,
+Dialogue: 0,0:02:16.40,0:02:17.39,Default,,0,0,0,,use bolne dena,
+Dialogue: 0,0:02:17.39,0:02:19.04,Default,,0,0,0,,aur dekhna ki uski baatein zameen
+Dialogue: 0,0:02:19.04,0:02:20.53,Default,,0,0,0,,par sach nikalti hain ya nahi.
+Dialogue: 0,0:02:20.98,0:02:22.77,Default,,0,0,0,,Researchers Rawat aur Rivas likhte hain
+Dialogue: 0,0:02:22.77,0:02:24.57,Default,,0,0,0,,ki Mathura mein committee ne use
+Dialogue: 0,0:02:24.57,0:02:25.71,Default,,0,0,0,,bahut kareeb se dekha,
+Dialogue: 0,0:02:25.71,0:02:26.69,Default,,0,0,0,,aur uski har harkat,
+Dialogue: 0,0:02:26.69,0:02:28.16,Default,,0,0,0,,har baat apne notes mein utaar
+Dialogue: 0,0:02:28.16,0:02:28.32,Default,,0,0,0,,li.
+Dialogue: 0,0:02:28.77,0:02:30.27,Default,,0,0,0,,Phir 1936 mein report chhapi.
+Dialogue: 0,0:02:30.27,0:02:31.03,Default,,0,0,0,,Nateeja saaf tha:
+Dialogue: 0,0:02:31.03,0:02:32.98,Default,,0,0,0,,rishtedaaron aur jagahon ki sahi pehchaan
+Dialogue: 0,0:02:32.98,0:02:34.63,Default,,0,0,0,,uske daawe ko sahi saabit karti
+Dialogue: 0,0:02:34.63,0:02:34.78,Default,,0,0,0,,hai,
+Dialogue: 0,0:02:34.78,0:02:36.29,Default,,0,0,0,,aur Shanti Devi hi Lugdi Devi
+Dialogue: 0,0:02:36.29,0:02:37.04,Default,,0,0,0,,ka punarjanm hai.
+Dialogue: 0,0:02:37.49,0:02:38.35,Default,,0,0,0,,Ek likhit report,
+Dialogue: 0,0:02:38.35,0:02:39.56,Default,,0,0,0,,kai logon ki gawahi,
+Dialogue: 0,0:02:39.56,0:02:41.29,Default,,0,0,0,,aur ek bachchi jo anjaane shahar
+Dialogue: 0,0:02:41.29,0:02:43.01,Default,,0,0,0,,ki galiyon mein raasta bata rahi
+Dialogue: 0,0:02:43.01,0:02:43.19,Default,,0,0,0,,hai.
+Dialogue: 0,0:02:43.19,0:02:44.91,Default,,0,0,0,,Kisi ko bhi lagega ki case
+Dialogue: 0,0:02:44.91,0:02:45.78,Default,,0,0,0,,yahin band ho gaya.
+Dialogue: 0,0:02:46.23,0:02:47.49,Default,,0,0,0,,Lekin case band nahi hua.
+Dialogue: 0,0:02:47.49,0:02:49.06,Default,,0,0,0,,Ek sawaal hawa mein latka raha:
+Dialogue: 0,0:02:49.06,0:02:50.32,Default,,0,0,0,,kya bachchi ko yeh sab pehle
+Dialogue: 0,0:02:50.32,0:02:51.42,Default,,0,0,0,,se kisi ne bataya tha,
+Dialogue: 0,0:02:51.42,0:02:52.84,Default,,0,0,0,,ya sawaal hi aise poochhe gaye
+Dialogue: 0,0:02:52.84,0:02:54.26,Default,,0,0,0,,ki jawaab apne aap nikal aaye?
+Dialogue: 0,0:02:54.71,0:02:56.44,Default,,0,0,0,,Yahi sawaal Bal Chand Nahata ne
+Dialogue: 0,0:02:56.44,0:02:56.79,Default,,0,0,0,,uthaya.
+Dialogue: 0,0:02:56.79,0:02:58.53,Default,,0,0,0,,Unhone is case ki jaanch karke
+Dialogue: 0,0:02:58.53,0:03:00.26,Default,,0,0,0,,Hindi mein ek chhoti kitaab chhapi,
+Dialogue: 0,0:03:00.26,0:03:02.35,Default,,0,0,0,,naam tha 'Punarjanma Ki Paryalochana',
+Dialogue: 0,0:03:02.35,0:03:03.74,Default,,0,0,0,,yaani punarjanm ki parakh.
+Dialogue: 0,0:03:04.19,0:03:05.23,Default,,0,0,0,,Usmein unhone likha:
+Dialogue: 0,0:03:05.23,0:03:06.87,Default,,0,0,0,,'Jo bhi saamagri hamare saamne aayi
+Dialogue: 0,0:03:06.87,0:03:07.02,Default,,0,0,0,,hai,
+Dialogue: 0,0:03:07.02,0:03:08.81,Default,,0,0,0,,usse yeh nateeja nahi nikalta ki
+Dialogue: 0,0:03:08.81,0:03:10.15,Default,,0,0,0,,Shanti Devi ko pichhle janm ki
+Dialogue: 0,0:03:10.15,0:03:10.45,Default,,0,0,0,,yaad hai,
+Dialogue: 0,0:03:10.45,0:03:12.09,Default,,0,0,0,,ya yeh case punarjanm saabit karta
+Dialogue: 0,0:03:12.09,0:03:12.24,Default,,0,0,0,,hai.'
+Dialogue: 0,0:03:12.69,0:03:14.45,Default,,0,0,0,,Unki pehli dikkat thi leading sawaal.
+Dialogue: 0,0:03:14.45,0:03:16.38,Default,,0,0,0,,Leading sawaal yaani aisa sawaal jismein
+Dialogue: 0,0:03:16.38,0:03:17.66,Default,,0,0,0,,jawab pehle se chhupa ho,
+Dialogue: 0,0:03:17.66,0:03:18.95,Default,,0,0,0,,aur bachche ko bas haan kehna
+Dialogue: 0,0:03:18.95,0:03:19.11,Default,,0,0,0,,ho.
+Dialogue: 0,0:03:19.56,0:03:21.26,Default,,0,0,0,,Doosri dikkat thi parivaar ki ummeed.
+Dialogue: 0,0:03:21.26,0:03:22.34,Default,,0,0,0,,Nahata ke mutabiq,
+Dialogue: 0,0:03:22.34,0:03:23.74,Default,,0,0,0,,bachchi ki baaton par ghar walon
+Dialogue: 0,0:03:23.74,0:03:24.97,Default,,0,0,0,,ki ummeedon ka asar tha,
+Dialogue: 0,0:03:24.97,0:03:26.37,Default,,0,0,0,,aur kai daawe kabhi alag se
+Dialogue: 0,0:03:26.37,0:03:27.14,Default,,0,0,0,,check hi nahi hue.
+Dialogue: 0,0:03:27.59,0:03:28.56,Default,,0,0,0,,Toh ek hi bachchi,
+Dialogue: 0,0:03:28.56,0:03:29.34,Default,,0,0,0,,ek hi shahar,
+Dialogue: 0,0:03:29.34,0:03:31.10,Default,,0,0,0,,aur do bilkul ulte nateeje.
+Dialogue: 0,0:03:31.10,0:03:33.05,Default,,0,0,0,,Ek taraf committee kehti hai yaad
+Dialogue: 0,0:03:33.05,0:03:33.44,Default,,0,0,0,,sach hai,
+Dialogue: 0,0:03:33.44,0:03:35.98,Default,,0,0,0,,doosri taraf Nahata kehte hain sawaalon
+Dialogue: 0,0:03:35.98,0:03:36.95,Default,,0,0,0,,ne yaad bana di.
+Dialogue: 0,0:03:37.40,0:03:38.96,Default,,0,0,0,,Ek case se yeh jhagda kabhi
+Dialogue: 0,0:03:38.96,0:03:40.18,Default,,0,0,0,,nahi sulajh sakta tha.
+Dialogue: 0,0:03:40.18,0:03:41.74,Default,,0,0,0,,Iske liye chahiye tha koi aisa
+Dialogue: 0,0:03:41.74,0:03:42.09,Default,,0,0,0,,insaan,
+Dialogue: 0,0:03:42.09,0:03:43.82,Default,,0,0,0,,jo bahut saare bachchon ke cases
+Dialogue: 0,0:03:43.82,0:03:45.21,Default,,0,0,0,,ek hi tareeke se jaanche,
+Dialogue: 0,0:03:45.21,0:03:46.25,Default,,0,0,0,,aur phir pattern dhoonde.
+Dialogue: 0,0:03:46.70,0:03:49.19,Default,,0,0,0,,America ki University of Virginia mein
+Dialogue: 0,0:03:49.19,0:03:51.01,Default,,0,0,0,,psychiatrist Ian Stevenson ne yahi kiya.
+Dialogue: 0,0:03:51.01,0:03:52.67,Default,,0,0,0,,Psychiatrist yaani mann aur dimaag ki
+Dialogue: 0,0:03:52.67,0:03:53.67,Default,,0,0,0,,bimaariyon ka doctor,
+Dialogue: 0,0:03:53.67,0:03:55.16,Default,,0,0,0,,jo yahan bachchon ki yaadon ki
+Dialogue: 0,0:03:55.16,0:03:55.99,Default,,0,0,0,,jaanch kar raha tha.
+Dialogue: 0,0:03:56.44,0:03:57.89,Default,,0,0,0,,Dashkon tak duniya bhar mein ghoom
+Dialogue: 0,0:03:57.89,0:04:00.07,Default,,0,0,0,,kar unhone aise cases ikattha kiye,
+Dialogue: 0,0:04:00.07,0:04:01.52,Default,,0,0,0,,aur unki file mein 2,500 se
+Dialogue: 0,0:04:01.52,0:04:02.61,Default,,0,0,0,,zyada bachche jud gaye,
+Dialogue: 0,0:04:02.61,0:04:04.24,Default,,0,0,0,,jo kehte the ki unhe pichhla
+Dialogue: 0,0:04:04.24,0:04:04.78,Default,,0,0,0,,janm yaad hai.
+Dialogue: 0,0:04:05.23,0:04:06.61,Default,,0,0,0,,Tareeka tha field mein jaana:
+Dialogue: 0,0:04:06.61,0:04:08.16,Default,,0,0,0,,bachche ki baatein pehle likhna,
+Dialogue: 0,0:04:08.16,0:04:09.53,Default,,0,0,0,,phir us mare hue insaan ko
+Dialogue: 0,0:04:09.53,0:04:09.88,Default,,0,0,0,,dhoondhna,
+Dialogue: 0,0:04:09.88,0:04:11.08,Default,,0,0,0,,aur dono ko milana.
+Dialogue: 0,0:04:11.08,0:04:12.81,Default,,0,0,0,,Aalochak bhi maante the ki unka
+Dialogue: 0,0:04:12.81,0:04:14.35,Default,,0,0,0,,field ka kaam asaadharan roop se
+Dialogue: 0,0:04:14.35,0:04:14.87,Default,,0,0,0,,bareek tha.
+Dialogue: 0,0:04:15.32,0:04:17.15,Default,,0,0,0,,Bharat mein yahi kaam Bangalore ke
+Dialogue: 0,0:04:17.15,0:04:17.82,Default,,0,0,0,,NIMHANS mein hua.
+Dialogue: 0,0:04:17.82,0:04:20.32,Default,,0,0,0,,Wahan ki clinical psychologist Satwant Pasricha
+Dialogue: 0,0:04:20.32,0:04:22.16,Default,,0,0,0,,ne lagbhag 500 aise bachchon ke
+Dialogue: 0,0:04:22.16,0:04:23.50,Default,,0,0,0,,cases ki jaanch mein hissa liya.
+Dialogue: 0,0:04:23.94,0:04:25.45,Default,,0,0,0,,Lekin baatein toh koi bhi suna
+Dialogue: 0,0:04:25.45,0:04:25.96,Default,,0,0,0,,sakta hai,
+Dialogue: 0,0:04:25.96,0:04:26.96,Default,,0,0,0,,ya sikha sakta hai.
+Dialogue: 0,0:04:26.96,0:04:28.64,Default,,0,0,0,,Stevenson ko aisa kuch chahiye tha
+Dialogue: 0,0:04:28.64,0:04:30.14,Default,,0,0,0,,jo bachcha bana hi na sake.
+Dialogue: 0,0:04:30.14,0:04:31.32,Default,,0,0,0,,Aur unhone woh dhoondha,
+Dialogue: 0,0:04:31.32,0:04:32.15,Default,,0,0,0,,seedha shareer par.
+Dialogue: 0,0:04:32.61,0:04:34.61,Default,,0,0,0,,Unki do hisson wali moti kitaab
+Dialogue: 0,0:04:34.61,0:04:36.97,Default,,0,0,0,,'Reincarnation and Biology' mein 75 aise
+Dialogue: 0,0:04:36.97,0:04:37.52,Default,,0,0,0,,cases the,
+Dialogue: 0,0:04:37.52,0:04:39.15,Default,,0,0,0,,jismein bachche ke sir ya gardan
+Dialogue: 0,0:04:39.15,0:04:40.43,Default,,0,0,0,,par janm se koi nishaan ya
+Dialogue: 0,0:04:40.43,0:04:40.97,Default,,0,0,0,,kami thi.
+Dialogue: 0,0:04:41.42,0:04:42.68,Default,,0,0,0,,Aur daawa yeh tha ki yeh
+Dialogue: 0,0:04:42.68,0:04:43.58,Default,,0,0,0,,nishaan wahin the,
+Dialogue: 0,0:04:43.58,0:04:45.20,Default,,0,0,0,,jahan us mare hue insaan ko
+Dialogue: 0,0:04:45.20,0:04:46.83,Default,,0,0,0,,jaan lene wali chot lagi thi,
+Dialogue: 0,0:04:46.83,0:04:48.63,Default,,0,0,0,,jiski zindagi ki baat bachcha kar
+Dialogue: 0,0:04:48.63,0:04:49.17,Default,,0,0,0,,raha tha.
+Dialogue: 0,0:04:49.62,0:04:52.15,Default,,0,0,0,,University of Virginia ke researchers kehte
+Dialogue: 0,0:04:52.15,0:04:52.32,Default,,0,0,0,,hain,
+Dialogue: 0,0:04:52.32,0:04:53.17,Default,,0,0,0,,aise kuch cases,
+Dialogue: 0,0:04:53.17,0:04:55.02,Default,,0,0,0,,jahan nishaan aur chhoti chhoti baatein
+Dialogue: 0,0:04:55.02,0:04:56.04,Default,,0,0,0,,dono mel khaati hain,
+Dialogue: 0,0:04:56.04,0:04:57.89,Default,,0,0,0,,aam psychology se samjhaaye nahi ja
+Dialogue: 0,0:04:57.89,0:04:58.23,Default,,0,0,0,,sakte.
+Dialogue: 0,0:04:58.68,0:05:00.48,Default,,0,0,0,,Phir inhi records mein ek ajeeb
+Dialogue: 0,0:05:00.48,0:05:01.28,Default,,0,0,0,,pattern dikha.
+Dialogue: 0,0:05:01.28,0:05:03.08,Default,,0,0,0,,1,075 cases mein hisaab lagaya gaya:
+Dialogue: 0,0:05:03.08,0:05:04.68,Default,,0,0,0,,mare hue insaan ki maut aur
+Dialogue: 0,0:05:04.68,0:05:06.29,Default,,0,0,0,,bachche ke janm ke beech kitna
+Dialogue: 0,0:05:06.29,0:05:07.08,Default,,0,0,0,,samay beeta?
+Dialogue: 0,0:05:07.54,0:05:09.16,Default,,0,0,0,,Jahan maut ki pehle se ummeed
+Dialogue: 0,0:05:09.16,0:05:09.35,Default,,0,0,0,,thi,
+Dialogue: 0,0:05:09.35,0:05:10.98,Default,,0,0,0,,wahan beech ka aam samay 21
+Dialogue: 0,0:05:10.98,0:05:11.88,Default,,0,0,0,,mahine nikla.
+Dialogue: 0,0:05:11.88,0:05:13.33,Default,,0,0,0,,Aur jahan maut achaanak hui,
+Dialogue: 0,0:05:13.33,0:05:14.78,Default,,0,0,0,,wahan sirf 12 mahine.
+Dialogue: 0,0:05:15.23,0:05:16.92,Default,,0,0,0,,Yaani achaanak maut ke baad yeh
+Dialogue: 0,0:05:16.92,0:05:18.23,Default,,0,0,0,,doori lagbhag 40% chhoti.
+Dialogue: 0,0:05:18.23,0:05:18.42,Default,,0,0,0,,Kyun,
+Dialogue: 0,0:05:18.42,0:05:19.55,Default,,0,0,0,,yeh koi nahi jaanta.
+Dialogue: 0,0:05:19.55,0:05:20.49,Default,,0,0,0,,Lekin yaad rahe,
+Dialogue: 0,0:05:20.49,0:05:22.93,Default,,0,0,0,,yeh unhi researchers ka apna database
+Dialogue: 0,0:05:22.93,0:05:23.12,Default,,0,0,0,,hai,
+Dialogue: 0,0:05:23.12,0:05:24.99,Default,,0,0,0,,jo punarjanm ke cases jodte hain.
+Dialogue: 0,0:05:25.44,0:05:27.05,Default,,0,0,0,,Mainstream vaigyanik sehmat nahi.
+Dialogue: 0,0:05:27.05,0:05:27.94,Default,,0,0,0,,Unka kehna hai,
+Dialogue: 0,0:05:27.94,0:05:29.19,Default,,0,0,0,,gawahi baad mein li gayi,
+Dialogue: 0,0:05:29.19,0:05:30.44,Default,,0,0,0,,sanskriti ka asar tha,
+Dialogue: 0,0:05:30.44,0:05:32.41,Default,,0,0,0,,aur bachche tak jaankari pahunchne ka
+Dialogue: 0,0:05:32.41,0:05:34.37,Default,,0,0,0,,har raasta band karna lagbhag naamumkin
+Dialogue: 0,0:05:34.37,0:05:34.55,Default,,0,0,0,,hai.
+Dialogue: 0,0:05:35.00,0:05:36.75,Default,,0,0,0,,Kya hypnosis se kisi ko apna
+Dialogue: 0,0:05:36.75,0:05:38.16,Default,,0,0,0,,pichhla janm yaad aa sakta hai?
+Dialogue: 0,0:05:38.16,0:05:39.56,Default,,0,0,0,,Hypnosis yaani ek gehri,
+Dialogue: 0,0:05:39.56,0:05:40.44,Default,,0,0,0,,neend jaisi halat,
+Dialogue: 0,0:05:40.44,0:05:42.55,Default,,0,0,0,,jismein insaan aankhen band karke sawaalon
+Dialogue: 0,0:05:42.55,0:05:43.95,Default,,0,0,0,,ka jawab deta rehta hai.
+Dialogue: 0,0:05:44.40,0:05:47.14,Default,,0,0,0,,1952 mein America mein Virginia Tighe
+Dialogue: 0,0:05:47.14,0:05:48.79,Default,,0,0,0,,naam ki ek aurat ko hypnosis
+Dialogue: 0,0:05:48.79,0:05:49.52,Default,,0,0,0,,mein le jaaya gaya.
+Dialogue: 0,0:05:49.52,0:05:50.98,Default,,0,0,0,,Aur us halat mein woh kisi
+Dialogue: 0,0:05:50.98,0:05:52.81,Default,,0,0,0,,doosri aurat ban kar bolne lagi,
+Dialogue: 0,0:05:52.81,0:05:54.27,Default,,0,0,0,,jiska naam tha Bridey Murphy.
+Dialogue: 0,0:05:54.72,0:05:55.33,Default,,0,0,0,,Ek aurat,
+Dialogue: 0,0:05:55.33,0:05:57.37,Default,,0,0,0,,jo apni hi zindagi jee rahi
+Dialogue: 0,0:05:57.37,0:05:57.57,Default,,0,0,0,,thi,
+Dialogue: 0,0:05:57.57,0:05:58.99,Default,,0,0,0,,hypnosis mein ek aur naam,
+Dialogue: 0,0:05:58.99,0:06:00.82,Default,,0,0,0,,ek aur zindagi ki baatein kar
+Dialogue: 0,0:06:00.82,0:06:01.43,Default,,0,0,0,,rahi thi.
+Dialogue: 0,0:06:01.43,0:06:03.26,Default,,0,0,0,,Kya yahi pichhle janm ka sabut
+Dialogue: 0,0:06:03.26,0:06:03.47,Default,,0,0,0,,tha?
+Dialogue: 0,0:06:03.92,0:06:05.78,Default,,0,0,0,,Phir khoji patrakaaron ne Virginia Tighe
+Dialogue: 0,0:06:05.78,0:06:06.64,Default,,0,0,0,,ka bachpan khangaala.
+Dialogue: 0,0:06:06.64,0:06:08.07,Default,,0,0,0,,Woh Chicago mein pali-badhi thi,
+Dialogue: 0,0:06:08.07,0:06:09.50,Default,,0,0,0,,aur unki nazar uske bachpan ke
+Dialogue: 0,0:06:09.50,0:06:10.64,Default,,0,0,0,,ghar ke theek saamne wale ghar
+Dialogue: 0,0:06:10.64,0:06:11.07,Default,,0,0,0,,par padi.
+Dialogue: 0,0:06:11.52,0:06:13.01,Default,,0,0,0,,Us ghar mein ek Irish aurat
+Dialogue: 0,0:06:13.01,0:06:13.57,Default,,0,0,0,,rehti thi,
+Dialogue: 0,0:06:13.57,0:06:15.24,Default,,0,0,0,,jo bahar se aakar basi thi.
+Dialogue: 0,0:06:15.24,0:06:17.10,Default,,0,0,0,,Uska naam tha Bridie Murphy Corkell.
+Dialogue: 0,0:06:17.10,0:06:17.28,Default,,0,0,0,,Haan,
+Dialogue: 0,0:06:17.28,0:06:17.84,Default,,0,0,0,,wahi naam,
+Dialogue: 0,0:06:17.84,0:06:19.51,Default,,0,0,0,,jo hypnosis mein bol raha tha.
+Dialogue: 0,0:06:19.96,0:06:20.52,Default,,0,0,0,,Toh yaad thi,
+Dialogue: 0,0:06:20.52,0:06:22.02,Default,,0,0,0,,lekin pichhle janm ki nahi.
+Dialogue: 0,0:06:22.02,0:06:24.08,Default,,0,0,0,,Yeh bachpan mein saamne wali padosan
+Dialogue: 0,0:06:24.08,0:06:24.65,Default,,0,0,0,,ki yaad thi,
+Dialogue: 0,0:06:24.65,0:06:25.21,Default,,0,0,0,,jo bhool gayi,
+Dialogue: 0,0:06:25.21,0:06:26.71,Default,,0,0,0,,aur phir ek nayi kahani ban
+Dialogue: 0,0:06:26.71,0:06:27.27,Default,,0,0,0,,kar laut aayi.
+Dialogue: 0,0:06:27.72,0:06:29.50,Default,,0,0,0,,Ise kehte hain cryptomnesia,
+Dialogue: 0,0:06:29.50,0:06:30.69,Default,,0,0,0,,yaani chhupi hui yaad:
+Dialogue: 0,0:06:30.69,0:06:32.48,Default,,0,0,0,,koi cheez kabhi suni ya padhi,
+Dialogue: 0,0:06:32.48,0:06:32.87,Default,,0,0,0,,bhool gaye,
+Dialogue: 0,0:06:32.87,0:06:33.86,Default,,0,0,0,,aur jab woh lauti,
+Dialogue: 0,0:06:33.86,0:06:35.65,Default,,0,0,0,,toh laga yeh aapki apni hai.
+Dialogue: 0,0:06:36.10,0:06:38.56,Default,,0,0,0,,2009 mein Harvard ke psychologists ne
+Dialogue: 0,0:06:38.56,0:06:39.70,Default,,0,0,0,,ise lab mein parkha.
+Dialogue: 0,0:06:39.70,0:06:41.03,Default,,0,0,0,,Shabdon ki list sunayi gayi,
+Dialogue: 0,0:06:41.03,0:06:42.74,Default,,0,0,0,,aur pichhle janm ki yaad batane
+Dialogue: 0,0:06:42.74,0:06:44.63,Default,,0,0,0,,wale logon ne aise shabd zyada
+Dialogue: 0,0:06:44.63,0:06:45.77,Default,,0,0,0,,'yaad' kiye jo list mein the
+Dialogue: 0,0:06:45.77,0:06:46.34,Default,,0,0,0,,hi nahi.
+Dialogue: 0,0:06:46.79,0:06:48.85,Default,,0,0,0,,Aur 2017 ke ek medical paper
+Dialogue: 0,0:06:48.85,0:06:49.71,Default,,0,0,0,,ne chetavni di:
+Dialogue: 0,0:06:49.71,0:06:51.60,Default,,0,0,0,,hypnosis mein sabse bada khatra yeh
+Dialogue: 0,0:06:51.60,0:06:53.49,Default,,0,0,0,,hai ki hypnosis karne wala nakli
+Dialogue: 0,0:06:53.49,0:06:54.00,Default,,0,0,0,,yaad daal de,
+Dialogue: 0,0:06:54.00,0:06:55.72,Default,,0,0,0,,aur insaan use bilkul asli maan
+Dialogue: 0,0:06:55.72,0:06:55.89,Default,,0,0,0,,le.
+Dialogue: 0,0:06:56.34,0:06:58.09,Default,,0,0,0,,Toh Bridey Murphy ki kahani yahi
+Dialogue: 0,0:06:58.09,0:06:58.72,Default,,0,0,0,,batati hai:
+Dialogue: 0,0:06:58.72,0:06:59.68,Default,,0,0,0,,yaad kitni bhi saaf ho,
+Dialogue: 0,0:06:59.68,0:07:01.26,Default,,0,0,0,,uska source galat ho sakta hai.
+Dialogue: 0,0:07:01.26,0:07:02.37,Default,,0,0,0,,Lekin un bachchon ka kya,
+Dialogue: 0,0:07:02.37,0:07:03.96,Default,,0,0,0,,jo bina hypnosis ke apne aap
+Dialogue: 0,0:07:03.96,0:07:04.43,Default,,0,0,0,,bolte hain?
+Dialogue: 0,0:07:04.88,0:07:06.56,Default,,0,0,0,,Psychology mein iska ek naam aur
+Dialogue: 0,0:07:06.56,0:07:06.73,Default,,0,0,0,,hai,
+Dialogue: 0,0:07:06.73,0:07:08.08,Default,,0,0,0,,source-monitoring error.
+Dialogue: 0,0:07:08.08,0:07:08.92,Default,,0,0,0,,Baat sahi yaad hai,
+Dialogue: 0,0:07:08.92,0:07:09.59,Default,,0,0,0,,kisi kitaab,
+Dialogue: 0,0:07:09.59,0:07:10.43,Default,,0,0,0,,film ya baatcheet se,
+Dialogue: 0,0:07:10.43,0:07:12.28,Default,,0,0,0,,lekin dimaag use galti se apni
+Dialogue: 0,0:07:12.28,0:07:14.13,Default,,0,0,0,,zindagi ki kahani maan leta hai.
+Dialogue: 0,0:07:14.58,0:07:16.48,Default,,0,0,0,,Philosopher Paul Edwards ne Stevenson ke
+Dialogue: 0,0:07:16.48,0:07:17.59,Default,,0,0,0,,cases par yahi kaha.
+Dialogue: 0,0:07:17.59,0:07:18.38,Default,,0,0,0,,Unke mutabiq,
+Dialogue: 0,0:07:18.38,0:07:19.33,Default,,0,0,0,,maa baap ke ishaare,
+Dialogue: 0,0:07:19.33,0:07:21.07,Default,,0,0,0,,leading sawaal aur sanskriti ka vishvas
+Dialogue: 0,0:07:21.07,0:07:22.81,Default,,0,0,0,,milkar bachche ki kahani ko pakka
+Dialogue: 0,0:07:22.81,0:07:23.45,Default,,0,0,0,,kar dete hain.
+Dialogue: 0,0:07:23.89,0:07:25.38,Default,,0,0,0,,Lekhak Ian Wilson ne ek aur
+Dialogue: 0,0:07:25.38,0:07:26.31,Default,,0,0,0,,ajeeb baat pakdi.
+Dialogue: 0,0:07:26.31,0:07:27.23,Default,,0,0,0,,Unke mutabiq,
+Dialogue: 0,0:07:27.23,0:07:29.27,Default,,0,0,0,,Stevenson ke bahut saare cases mein
+Dialogue: 0,0:07:29.27,0:07:31.31,Default,,0,0,0,,gareeb bachche ameer zindagi yaad kar
+Dialogue: 0,0:07:31.31,0:07:31.87,Default,,0,0,0,,rahe the.
+Dialogue: 0,0:07:31.87,0:07:32.98,Default,,0,0,0,,Kya yeh sirf sanyog tha?
+Dialogue: 0,0:07:33.43,0:07:34.33,Default,,0,0,0,,Ek aur researcher,
+Dialogue: 0,0:07:34.33,0:07:34.69,Default,,0,0,0,,Baker,
+Dialogue: 0,0:07:34.69,0:07:36.14,Default,,0,0,0,,ne in yaadon ko do cheezon
+Dialogue: 0,0:07:36.14,0:07:36.86,Default,,0,0,0,,ka mel bataya:
+Dialogue: 0,0:07:36.86,0:07:37.58,Default,,0,0,0,,chhupi hui yaad,
+Dialogue: 0,0:07:37.58,0:07:38.67,Default,,0,0,0,,aur confabulation,
+Dialogue: 0,0:07:38.67,0:07:40.48,Default,,0,0,0,,yaani dimaag ka khaali jagah ko
+Dialogue: 0,0:07:40.48,0:07:42.46,Default,,0,0,0,,apni banayi kahani se bhar dena.
+Dialogue: 0,0:07:42.91,0:07:44.42,Default,,0,0,0,,Toh aalochakon ki baat seedhi hai:
+Dialogue: 0,0:07:44.42,0:07:45.63,Default,,0,0,0,,bachcha jhooth nahi bol raha,
+Dialogue: 0,0:07:45.63,0:07:47.14,Default,,0,0,0,,uska dimaag suni hui baaton se
+Dialogue: 0,0:07:47.14,0:07:48.35,Default,,0,0,0,,kahani bana raha hai.
+Dialogue: 0,0:07:48.35,0:07:49.25,Default,,0,0,0,,Par yahan ek twist hai.
+Dialogue: 0,0:07:49.71,0:07:51.21,Default,,0,0,0,,Agar yeh bachche bas sujhaav maan
+Dialogue: 0,0:07:51.21,0:07:52.21,Default,,0,0,0,,lene wale hote,
+Dialogue: 0,0:07:52.21,0:07:53.54,Default,,0,0,0,,toh test mein kamzor nikalte.
+Dialogue: 0,0:07:53.54,0:07:55.21,Default,,0,0,0,,Sri Lanka mein aise 23 bachchon
+Dialogue: 0,0:07:55.21,0:07:55.71,Default,,0,0,0,,ke test hue,
+Dialogue: 0,0:07:55.71,0:07:57.37,Default,,0,0,0,,aur nateeja bilkul ulta nikla.
+Dialogue: 0,0:07:57.82,0:07:59.71,Default,,0,0,0,,Inki bolne ki kshamta aur yaaddasht
+Dialogue: 0,0:07:59.71,0:08:01.22,Default,,0,0,0,,apne saathiyon se behtar thi,
+Dialogue: 0,0:08:01.22,0:08:02.35,Default,,0,0,0,,school mein yeh aage the,
+Dialogue: 0,0:08:02.35,0:08:03.86,Default,,0,0,0,,aur doosron ki baat jaldi maan
+Dialogue: 0,0:08:03.86,0:08:05.37,Default,,0,0,0,,lene wale bhi nahi the.
+Dialogue: 0,0:08:05.82,0:08:08.02,Default,,0,0,0,,Lebanon mein University of Iceland ke
+Dialogue: 0,0:08:08.02,0:08:09.91,Default,,0,0,0,,Erlendur Haraldsson ne 30 bachchon ko
+Dialogue: 0,0:08:09.91,0:08:10.23,Default,,0,0,0,,parkha.
+Dialogue: 0,0:08:10.23,0:08:11.64,Default,,0,0,0,,Yeh khayalon mein zyada khote the,
+Dialogue: 0,0:08:11.64,0:08:12.74,Default,,0,0,0,,aur kabhi aas paas se kat
+Dialogue: 0,0:08:12.74,0:08:13.21,Default,,0,0,0,,jaate the,
+Dialogue: 0,0:08:13.21,0:08:14.63,Default,,0,0,0,,jise dissociation kehte hain,
+Dialogue: 0,0:08:14.63,0:08:16.20,Default,,0,0,0,,par sujhaav jaldi nahi maante the.
+Dialogue: 0,0:08:16.65,0:08:18.22,Default,,0,0,0,,Yaani Harvard ke lab mein bado
+Dialogue: 0,0:08:18.22,0:08:19.62,Default,,0,0,0,,ki yaad dhokha deti dikhi,
+Dialogue: 0,0:08:19.62,0:08:21.19,Default,,0,0,0,,lekin in bachchon mein woh aasaan
+Dialogue: 0,0:08:21.19,0:08:22.24,Default,,0,0,0,,jhukaav nahi mila.
+Dialogue: 0,0:08:22.24,0:08:23.46,Default,,0,0,0,,Dono nateeje sach hain,
+Dialogue: 0,0:08:23.46,0:08:25.21,Default,,0,0,0,,aur dono aapas mein takraate hain.
+Dialogue: 0,0:08:25.66,0:08:26.38,Default,,0,0,0,,Aur ek baat aur.
+Dialogue: 0,0:08:26.38,0:08:28.34,Default,,0,0,0,,78 studies ki ek badi samiksha
+Dialogue: 0,0:08:28.34,0:08:29.77,Default,,0,0,0,,mein 84% cases bachchon ke the.
+Dialogue: 0,0:08:29.77,0:08:32.10,Default,,0,0,0,,Pichhli zindagi ki baatein zyaadatar chhote
+Dialogue: 0,0:08:32.10,0:08:33.17,Default,,0,0,0,,bachche hi karte hain,
+Dialogue: 0,0:08:33.17,0:08:33.89,Default,,0,0,0,,bade nahi.
+Dialogue: 0,0:08:34.34,0:08:35.75,Default,,0,0,0,,Aur yeh cases zyaadatar Asia ke
+Dialogue: 0,0:08:35.75,0:08:36.88,Default,,0,0,0,,un ilaakon se aate hain,
+Dialogue: 0,0:08:36.88,0:08:38.72,Default,,0,0,0,,jahan punarjanm ki parampara pehle se
+Dialogue: 0,0:08:38.72,0:08:39.15,Default,,0,0,0,,gehri hai.
+Dialogue: 0,0:08:39.15,0:08:40.85,Default,,0,0,0,,Aalochakon ke liye yahi sanskriti ka
+Dialogue: 0,0:08:40.85,0:08:41.27,Default,,0,0,0,,asar hai.
+Dialogue: 0,0:08:41.72,0:08:43.04,Default,,0,0,0,,Toh ab tak kya pakka hai?
+Dialogue: 0,0:08:43.04,0:08:44.54,Default,,0,0,0,,Mainstream vaigyanik kehte hain,
+Dialogue: 0,0:08:44.54,0:08:45.67,Default,,0,0,0,,bhooli hui jaankari,
+Dialogue: 0,0:08:45.67,0:08:47.74,Default,,0,0,0,,galat source aur sanskriti ka asar
+Dialogue: 0,0:08:47.74,0:08:49.43,Default,,0,0,0,,milkar aisi har yaad ko samjha
+Dialogue: 0,0:08:49.43,0:08:50.00,Default,,0,0,0,,dete hain.
+Dialogue: 0,0:08:50.45,0:08:52.66,Default,,0,0,0,,Aur University of Virginia ke researchers
+Dialogue: 0,0:08:52.66,0:08:53.13,Default,,0,0,0,,kehte hain,
+Dialogue: 0,0:08:53.13,0:08:53.44,Default,,0,0,0,,nahi,
+Dialogue: 0,0:08:53.44,0:08:54.86,Default,,0,0,0,,kuch cases mein shareer ke nishaan
+Dialogue: 0,0:08:54.86,0:08:56.13,Default,,0,0,0,,aur aisi bareek baatein hain,
+Dialogue: 0,0:08:56.13,0:08:57.70,Default,,0,0,0,,jo in tareekon se samjhaayi nahi
+Dialogue: 0,0:08:57.70,0:08:58.18,Default,,0,0,0,,ja sakin.
+Dialogue: 0,0:08:58.63,0:09:00.06,Default,,0,0,0,,Jo sach mein koi nahi jaanta,
+Dialogue: 0,0:09:00.06,0:09:00.60,Default,,0,0,0,,woh yeh hai:
+Dialogue: 0,0:09:00.60,0:09:01.67,Default,,0,0,0,,bachpan ki yeh gehri,
+Dialogue: 0,0:09:01.67,0:09:03.46,Default,,0,0,0,,apne aap aane wali yaadein sirf
+Dialogue: 0,0:09:03.46,0:09:04.90,Default,,0,0,0,,aas paas ki baaton se banti
+Dialogue: 0,0:09:04.90,0:09:05.08,Default,,0,0,0,,hain,
+Dialogue: 0,0:09:05.08,0:09:06.51,Default,,0,0,0,,ya dimaag mein kuch aisa hai
+Dialogue: 0,0:09:06.51,0:09:07.94,Default,,0,0,0,,jo abhi samjha nahi gaya?
+Dialogue: 0,0:09:08.39,0:09:10.07,Default,,0,0,0,,Mathura ki galiyan aaj bhi wahin
+Dialogue: 0,0:09:10.07,0:09:10.23,Default,,0,0,0,,hain,
+Dialogue: 0,0:09:10.23,0:09:11.91,Default,,0,0,0,,jahan 1935 mein ek 9 saal
+Dialogue: 0,0:09:11.91,0:09:13.58,Default,,0,0,0,,ki bachchi ne committee ko raasta
+Dialogue: 0,0:09:13.58,0:09:14.08,Default,,0,0,0,,dikhaya tha.
+Dialogue: 0,0:09:14.53,0:09:16.76,Default,,0,0,0,,Gita kehti hai aatma kapde badalti
+Dialogue: 0,0:09:16.76,0:09:16.95,Default,,0,0,0,,hai,
+Dialogue: 0,0:09:16.95,0:09:18.81,Default,,0,0,0,,aur Arjun ko bhi apne purane
+Dialogue: 0,0:09:18.81,0:09:19.74,Default,,0,0,0,,janm yaad nahi the.
+Dialogue: 0,0:09:19.74,0:09:21.23,Default,,0,0,0,,Granth ke hisaab se bhoolna hi
+Dialogue: 0,0:09:21.23,0:09:21.60,Default,,0,0,0,,niyam hai,
+Dialogue: 0,0:09:21.60,0:09:22.53,Default,,0,0,0,,yaad aana apvaad.
+Dialogue: 0,0:09:22.98,0:09:24.50,Default,,0,0,0,,Aur Shanti Devi ke case mein
+Dialogue: 0,0:09:24.50,0:09:25.85,Default,,0,0,0,,dono kaagaz aaj bhi saath saath
+Dialogue: 0,0:09:25.85,0:09:26.35,Default,,0,0,0,,khade hain:
+Dialogue: 0,0:09:26.35,0:09:27.70,Default,,0,0,0,,ek report jo kehti hai woh
+Dialogue: 0,0:09:27.70,0:09:28.54,Default,,0,0,0,,Lugdi Devi thi,
+Dialogue: 0,0:09:28.54,0:09:29.89,Default,,0,0,0,,aur ek kitaab jo kehti hai
+Dialogue: 0,0:09:29.89,0:09:30.91,Default,,0,0,0,,yeh saabit nahi hua.
+Dialogue: 0,0:09:31.36,0:09:32.91,Default,,0,0,0,,Chicago ki ek gali ne dikhaya
+Dialogue: 0,0:09:32.91,0:09:34.14,Default,,0,0,0,,ki ek padosan ka naam bhi
+Dialogue: 0,0:09:34.14,0:09:35.23,Default,,0,0,0,,pichhla janm ban sakta hai.
+Dialogue: 0,0:09:35.23,0:09:36.47,Default,,0,0,0,,Lekin har bachche ke ghar ke
+Dialogue: 0,0:09:36.47,0:09:38.17,Default,,0,0,0,,saamne koi Bridie Murphy nahi milti.
+Dialogue: 0,0:09:38.62,0:09:40.81,Default,,0,0,0,,Shayad isliye yeh sawaal itna purana
+Dialogue: 0,0:09:40.81,0:09:41.01,Default,,0,0,0,,hai,
+Dialogue: 0,0:09:41.01,0:09:42.40,Default,,0,0,0,,aur aaj bhi itna zinda.
+Dialogue: 0,0:09:42.40,0:09:44.40,Default,,0,0,0,,Kyunki iske jawaab mein sirf vigyan
+Dialogue: 0,0:09:44.40,0:09:44.79,Default,,0,0,0,,nahi,
+Dialogue: 0,0:09:44.79,0:09:46.79,Default,,0,0,0,,insaan ki sabse gehri ummeed bhi
+Dialogue: 0,0:09:46.79,0:09:47.38,Default,,0,0,0,,chhupi hai:
+Dialogue: 0,0:09:47.38,0:09:47.78,Default,,0,0,0,,ki ant,
+Dialogue: 0,0:09:47.78,0:09:48.58,Default,,0,0,0,,ant nahi hai.
+Dialogue: 0,0:09:49.03,0:09:50.72,Default,,0,0,0,,Aapke hisaab se Shanti Devi ki
+Dialogue: 0,0:09:50.72,0:09:51.73,Default,,0,0,0,,yaad kahan se aayi thi,
+Dialogue: 0,0:09:51.73,0:09:52.41,Default,,0,0,0,,pichhle janm se,
+Dialogue: 0,0:09:52.41,0:09:53.76,Default,,0,0,0,,ya kisi suni hui baat se?
