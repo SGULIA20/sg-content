@@ -1,0 +1,1261 @@
+{
+ "channel": "sglearning",
+ "facts": [
+  {
+   "label": "reported",
+   "number": 1904.0,
+   "quote": "Kakeibo was developed by the Japanese journalist Motoko Hani who published the first Kakeibo in a women's magazine in 1904.",
+   "source_date": "1904-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/Kakeibo",
+   "text": "The kakeibo household ledger system was first introduced by Japanese journalist Motoko Hani in 1904.",
+   "unit": "year"
+  },
+  {
+   "label": "reported",
+   "number": 4.0,
+   "quote": "The whole method revolves around four main questions: How much income? How much to save? How much is spent? How to improve?",
+   "source_date": "1904-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/Kakeibo",
+   "text": "The kakeibo financial method is organized around four core self-reflection questions regarding household income, savings targets, expenditure, and improvement.",
+   "unit": "questions"
+  },
+  {
+   "label": "reported",
+   "number": 4.0,
+   "quote": "Furthermore, expenses can be grouped into four categories: Essentials (e.g. food, clothes, rent); Non-essentials needs (e.g. takeout meals); Cultural (e.g. museum, books); Non-anticipated (e.g. health appointment).",
+   "source_date": "1904-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/Kakeibo",
+   "text": "The kakeibo budgeting framework sorts all household spending into four distinct categories: essentials, non-essential needs, cultural pursuits, and unexpected expenses.",
+   "unit": "categories"
+  },
+  {
+   "label": "reported",
+   "number": 24.0,
+   "quote": "Hani became Japan's first female journalist in 1897 at the age of 24.",
+   "source_date": "1897-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/Hani_Motoko",
+   "text": "Journalist Motoko Hani became Japan's first female journalist at age 24 in 1897 before pioneering modern domestic budgeting tools.",
+   "unit": "years of age"
+  },
+  {
+   "label": "reported",
+   "number": 20.0,
+   "quote": "50% of one's net income then goes towards needs, 30% towards wants, and 20% towards savings.",
+   "source_date": "2024-05-10",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/Personal_budget",
+   "text": "In popular rule-based household budgeting systems like the 50/30/20 framework, 20 percent of net disposable income is set aside directly for savings.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 2014.0,
+   "quote": "NISA was created in 2014 as a way to encourage more people to save for retirement with investments.",
+   "source_date": "2014-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/Nippon_individual_savings_account",
+   "text": "Japan established the Nippon Individual Savings Account framework in 2014 to prompt citizens to shift household cash reserves into long-term retirement investments.",
+   "unit": "year"
+  },
+  {
+   "label": "reported",
+   "number": 1200000.0,
+   "quote": "Each account is only allowed to invest ¥1,200,000 each year with a total maximum limit of ¥6,000,000 after which anything contributed and any capital gains over the limit is fully taxed.",
+   "source_date": "2024-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/Nippon_individual_savings_account",
+   "text": "Japan's standard NISA program permitted retail investors an annual tax-free allowance of 1,200,000 yen under a five-year rolling exemption window.",
+   "unit": "JPY"
+  },
+  {
+   "label": "reported",
+   "number": 400000.0,
+   "quote": "A new type of NISA account that was introduced in 2018 that has a 20-year tax-exempt with a yearly contribution limit of ¥400,000.",
+   "source_date": "2018-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/Nippon_individual_savings_account",
+   "text": "Japan's long-term recurring Tsumitate NISA account introduced an annual investment contribution limit of 400,000 yen for mutual funds over a 20-year horizon.",
+   "unit": "JPY"
+  },
+  {
+   "label": "official",
+   "number": 1.7,
+   "quote": "The household savings in mutual funds has increased to 1.7 per cent of GDP in Q1:2020-21 from (-) 0.9 per cent in Q4:2019-20 and 0.2 per cent in Q1:2019-20.",
+   "source_date": "2020-11-11",
+   "source_name": "RBI",
+   "source_url": "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=18994",
+   "text": "Indian household financial savings directed into mutual funds stood at 1.7 percent of GDP in the first quarter of fiscal year 2020-21.",
+   "unit": "pct of GDP"
+  },
+  {
+   "label": "official",
+   "number": 3.3,
+   "quote": "Household savings in insurance products is estimated to have increased to 3.3 per cent from 0.7 per cent and 2.3 per cent, respectively, over the same period.",
+   "source_date": "2020-11-11",
+   "source_name": "RBI",
+   "source_url": "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=18994",
+   "text": "Indian household financial allocations towards insurance products accounted for 3.3 percent of GDP during the first quarter of fiscal year 2020-21.",
+   "unit": "pct of GDP"
+  },
+  {
+   "label": "reported",
+   "number": 1904.0,
+   "quote": "Kakeibo was developed by the Japanese journalist Motoko Hani who published the first Kakeibo in a women's magazine in 1904.",
+   "source_date": "1904-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgo70UCLbOckA1vGOmlM5drrzYkrME9Ct2X4DZ0pN_epUQtL9e8E34p0nnz__b2e0MwnZm5ZK5ci1uwj3cwSYpzCXX4lVoCMIW7GLvD_Fed0Inv584PwiwO304",
+   "text": "The Japanese budgeting ledger method known as kakeibo was first published in a women's magazine in the year 1904 by Japanese journalist Motoko Hani.",
+   "unit": "year"
+  },
+  {
+   "label": "reported",
+   "number": 1986.0,
+   "quote": "In 1986 Imai published Kaizen, The Key to Japan's Competitive Success, which was an instant global bestseller, firmly embedding the word kaizen in the corporate lexicon.",
+   "source_date": "1986-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFT4lR2ThsF6gKSl8Jzkc6QU43uWLCrvqhlpMw31eRSs9owyd68JzCdJnVGAyfhOwE2VRXtjQjeKTKeIPaYeXfmsk23iSxepC5Bkv4EGt3DCy5es9ivXk5MmkiRYlK1t4E=",
+   "text": "The continuous-improvement philosophy of kaizen gained worldwide recognition when consultant Masaaki Imai published his foundational book on the subject in 1986.",
+   "unit": "year"
+  },
+  {
+   "label": "reported",
+   "number": 2005.0,
+   "quote": "At a session of the United Nations, Kenyan environmentalist Wangari Maathai introduced the word mottainai as a slogan for environmental protection.",
+   "source_date": "2005-11-09",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpC47cTsidM0jGgfFNUdOlXvRdWMAkSzdsOwtubvE8mW_bm5oIa5fbi8Hm65zPsqtun4TaZy_3WnN-jcdQbl5c4XZCOnEosZRZICmUftX_ENK8CV5znoEgHU2I8Ls=",
+   "text": "Kenyan Nobel laureate Wangari Maathai introduced the traditional Japanese anti-waste concept of mottainai to an international audience at the United Nations in 2005.",
+   "unit": "year"
+  },
+  {
+   "label": "reported",
+   "number": 1200000.0,
+   "quote": "Each account is only allowed to invest ¥1,200,000 each year with a total maximum limit of ¥6,000,000 after which anything contributed and any capital gains over the limit is fully taxed.",
+   "source_date": "2014-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFw_o1IKuIhjiR-S72xSuQqwzkwUQ_n0EJUawJb_-8ZrcMUcVCNpG9Fsfout7O6v-6BJZ4hrB_heH0LfwBBKNew9SrE3krT0FAwwRK-7JaxTGJoHRkLmsmOeT9maSHKO-QmfJ23meaZ93p8KvWkVr5gD4ZNwVs=",
+   "text": "Japan introduced its Nippon Individual Savings Account program in 2014 with an initial annual tax-free contribution cap of 1,200,000 yen.",
+   "unit": "JPY"
+  },
+  {
+   "label": "official",
+   "number": 5.0,
+   "quote": "The Reserve Bank of India (RBI) recently reported that net household financial savings slightly increased to 5.3% of GDP in FY24, up from a 47-year low of 5% in FY23.",
+   "source_date": "2025-01-16",
+   "source_name": "The Economic Times",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjrPrG0cez9MUPwU_g_1B5XKUR27qG4O8R7MjaRpmcmyPaTSAwP-cSuREiNFuK9McDdQr4rwc-0SyZEL2tzbj7gQ9sxHgkplnsAOC_JqNXz6L8XPMEChoVclgwDxff78sc8LBOIem6BwkT8yCO9l2kLpyUc-2RCg93DWfmqXShReDBWxIFyhSi2CXW1AvUDrQ_NqIga58o0xaXULXiapSFJWw-D6zqPyS4C0poY1T6Ady7pGojr_Qc7Fgm",
+   "text": "Reserve Bank of India data revealed that Indian net household financial savings dropped to a 47-year low of 5.0 percent of GDP in fiscal year 2023.",
+   "unit": "pct of GDP"
+  },
+  {
+   "label": "official",
+   "number": 18.0,
+   "quote": "Maximum investment quota. (Total quota). 18 million yen.",
+   "source_date": "2025-05-21",
+   "source_name": "Financial Services Agency of Japan",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeq70DEBAvIT8jTUShSmwWSqemTVG4w3z0dlB5hMOn9cpEL8y_LCocbS6rjAuAQC2StZ-krJ3GqghYkMwcLYRIyxUk7nBGwJ5qpKTKbqpZnbd71pynLC8Kqf0hNkWO96qio2HqYUGb6pvnMD82dpDF",
+   "text": "Japan's Financial Services Agency overhauled the NISA framework in January 2024, expanding the permanent tax-exempt lifetime investment limit to 18 million yen.",
+   "unit": "million JPY"
+  },
+  {
+   "label": "reported",
+   "number": 41.0,
+   "quote": "Household debt surged to 41.0% of GDP in FY24, compared to 37.9% in FY23, and continued to climb to 43.5% in 1HFY25.",
+   "source_date": "2025-01-08",
+   "source_name": "ETBFSI Research",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsw_Ve8p-Qlz73qGIvbvoXj0wmdvFCgI748_o-zFC0bKCPsooZBi-HAotRfK1HNvVafAPTIHnWizpGR4BOuwi5qMQMQ_BNmP4p870oH1MFxZaMJCQUKq05MAFs8Uu-9vrAjRRmchJ5Q7pYV6zZlZLY0wwhPkuUajjbI4NqpHhYUCTJqoqHOS7E2EMttALDLqMjyXp07My8oUdLjIpIXvG770-c6g9r8mmeHDsRdJ2ec17QHKGBH-cptQLpOfu7M1ke1Vk1",
+   "text": "Driven by retail credit expansion and borrowing for consumption, Indian household debt climbed to 41.0 percent of GDP in fiscal year 2024.",
+   "unit": "pct of GDP"
+  },
+  {
+   "label": "official",
+   "number": 1.1,
+   "quote": "Japan's household saving rate was only 1.1% in 2024, but as Table 5 shows, it is projected to decline even further during the next 50 years, to 0.1% in 2030, -6.4% in 2040, -11.7% in 2050, -11.8% in 2060, and -12.9% in 2070 because rapid population aging is projected to continue during this time period.",
+   "source_date": "2026-01-13",
+   "source_name": "Kobe University / ESRI Cabinet Office",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLhJVvHG6xQrGQUWUOBjURkVmIKu1-3cFw_ENZaEDezl0pQskunzge14fGjxAqKucilsgoj2ZwITHVyEIaOFdBom12OXZOM7-_K0jbdDsC5DKCN9k9UV8VKH9GFJe2gMmPU988GnsDsjN6zfsDyKt6T8yUpjXPphg=",
+   "text": "Reflecting the impact of an aging society and rising living expenses, Japan's national household saving rate sank to just 1.1 percent in 2024.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 1904.0,
+   "quote": "Kakeibo was developed by the Japanese journalist Motoko Hani who published the first Kakeibo in a women's magazine in 1904.",
+   "source_date": "2025-02-22",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaqWC_Pm1ANM_iftXhIhTXc8-17teQMwNZVujMRqUPElb-fY1Wk-W3undeiSJf4qMEkUTabzapqgxhdw72vUkuTVuD5ejXoZe6Mu-QYLEo8Zci2UzveByzAqk=",
+   "text": "Japanese journalist Motoko Hani created the kakeibo household ledger system in 1904 to help families gain control over their personal finances.",
+   "unit": "year"
+  },
+  {
+   "label": "reported",
+   "number": 4.0,
+   "quote": "The whole method revolves around four main questions: How much income? How much to save? How much is spent? How to improve?",
+   "source_date": "2025-02-22",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaqWC_Pm1ANM_iftXhIhTXc8-17teQMwNZVujMRqUPElb-fY1Wk-W3undeiSJf4qMEkUTabzapqgxhdw72vUkuTVuD5ejXoZe6Mu-QYLEo8Zci2UzveByzAqk=",
+   "text": "The kakeibo financial accounting method requires users to answer 4 fundamental questions each month regarding income, savings targets, actual spending, and improvement areas.",
+   "unit": "questions"
+  },
+  {
+   "label": "reported",
+   "number": 4.0,
+   "quote": "Furthermore, expenses can be grouped into four categories: Essentials (e.g. food, clothes, rent); Non-essentials needs (e.g. takeout meals); Cultural (e.g. museum, books); Non-anticipated (e.g. health appointment).",
+   "source_date": "2025-02-22",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaqWC_Pm1ANM_iftXhIhTXc8-17teQMwNZVujMRqUPElb-fY1Wk-W3undeiSJf4qMEkUTabzapqgxhdw72vUkuTVuD5ejXoZe6Mu-QYLEo8Zci2UzveByzAqk=",
+   "text": "The kakeibo framework groups all family spending into 4 distinct categories to identify and curtail unnecessary expenditures.",
+   "unit": "categories"
+  },
+  {
+   "label": "reported",
+   "number": 20.0,
+   "quote": "50% of one's net income then goes towards needs, 30% towards wants, and 20% towards savings.",
+   "source_date": "2026-11-29",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuQTKSu9BrtUxV8ldb8WThWlbBOnciZ6Yw4PdfXNVyw34CcTdqQOLZ8nWsQeiCuhVVI021_Dj7CnLtKcllkU-XccxHofTcAgeyVZJn5vllV4C6AxvkLygxFOePMbGiN8MA_g==",
+   "text": "Under standard household budgeting methods, earners are directed to allocate 20% of net income directly towards savings.",
+   "unit": "pct"
+  },
+  {
+   "label": "analyst-view",
+   "number": 53.0,
+   "quote": "Traditionally, Japanese households have been known for saving: Over half of their assets (53%) have been held in bank deposits and only 13% have been invested in equities.",
+   "source_date": "2025-06-03",
+   "source_name": "Lazard Asset Management",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdD8AzZ-XJVfnmhMUi_cLmYuL74yTep4lmAfMmx-RnrDBoRuqODwLDBJcNFY-OlfVbxyzhCAfX0WDqCQXEgbSjetwVFKOvIsZ5T8Xcetj3FCU-MeMKm-Iu1X5PdaK72p1hM_nlFn5VuWVDcGHGh3g-VBNSrZD1NaxlJTabBEi4YA-Qper-96KpK3h6uxMsXfF3O-8seLsJrNeKldeg72dmrmJCI2lIB85WqyhX7qjZmRG0pGVn5WCqLRXadGSpIhWiUBXxSI1wqi7-VbeHWIs=",
+   "text": "Over half of Japanese household financial assets, or 53%, were traditionally kept in bank deposits rather than invested in growth-oriented assets like equities.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 2014.0,
+   "quote": "In 2014, Japan launched the NISA (Nippon Individual Savings Account), modelled on the UK's ISA, to encourage household asset formation through tax-exempt investing.",
+   "source_date": "2026-10-27",
+   "source_name": "Lazard Asset Management",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-pCCLgELmF2myw_OGcloKjyWiUXPnmAS5agktAULdcvnfmGx97qJyNrl2h8sAry2xIIkzynh2eLpd6mx8NHsZBRbJeL_Y6M7zKxco6BuHoz_a2FtkSiBOxzgvvzvcaqIkwzoxDSbz61F40-DYJfPU-tnakOn3cR3wcKR_wzVUAox0DYsdLyRijiO8_p6FbyUVIFMxOncw7t7f-2fQxZ11dy1QBNrEtx_XNcMmexsWj74CGfucnQ==",
+   "text": "Japan established the tax-free Nippon Individual Savings Account program in 2014 to encourage families to shift money from idle cash into investments.",
+   "unit": "year"
+  },
+  {
+   "label": "official",
+   "number": 5.2,
+   "quote": "Net household financial savings improved marginally to 5.2 per cent of GDP from 5.0 per cent last year, mainly due to uptick in financial assets of households (Table III.6).",
+   "source_date": "2025-04-22",
+   "source_name": "RBI",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHExhBqUmxzP9ERq1buD-_kpGOeRwFzngfwUmtlDdwo88uDfQb7CytNml3MEAkhxFMO6TF-woHXkoADoTV5E3vbOAhRyv9g9Q9fyv--fyRLdS2bIl1cIvXgGSQz5Om-e6ejO5DxzmzBygns2zLcXf8o",
+   "text": "The Reserve Bank of India reported that net household financial savings stood at 5.2% of GDP as asset accumulation witnessed a modest pickup.",
+   "unit": "pct of GDP"
+  },
+  {
+   "label": "official",
+   "number": 23.2,
+   "quote": "As of March 31, 2024, there were approximately 23.2 million NISA accounts* in total, and approximately 41.6 trillion yen in purchases.",
+   "source_date": "2024-06-21",
+   "source_name": "Financial Services Agency",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQES1OZ1ransF5IURz2-9jUiIrS_akagHN-asPyaBI6HFq1oNh-CEawxxMXYuQLw-3kE_vfvPIE3a6Z5gMbPnDJYP_eW-dLArX6h0LKswK-IuWDR1cjJjPpkibK8SPruuGkJe1lOiGOgt8oC-2xb",
+   "text": "Japan's Financial Services Agency reported that total NISA investment accounts held by citizens reached 23.2 million by March 2024.",
+   "unit": "million accounts"
+  },
+  {
+   "label": "reported",
+   "number": 1904.0,
+   "quote": "Kakeibo was developed by the Japanese journalist Motoko Hani who published the first Kakeibo in a women's magazine in 1904.",
+   "source_date": "2024-08-27",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnn2_0asvcPrC_LLkWfcLvjevYveFfwfXIX2wDWHTPv5XwdXpiGmhD_mv_NhBxPD5Qv1FJOUe5hP-x3SWLDrwdkcRZwlBXFVafsdAsXRJDguBeGat9IAWL7LM=",
+   "text": "The Japanese budgeting ledger method known as Kakeibo was created by journalist Motoko Hani in the year 1904.",
+   "unit": "year"
+  },
+  {
+   "label": "reported",
+   "number": 38915.87,
+   "quote": "During the Japanese asset price bubble, the average hit its bubble-era record high on 29 December 1989, when it reached an intraday high of 38,957.44, before closing at 38,915.87, having grown sixfold during the decade.",
+   "source_date": "2024-02-22",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGghnmC4qm3MgQGfXACFERVnFUu-RFsKxXQQpvL5Vkd3FXAtkqHGOD-aFoYWSZh0Z9Zlhnho8mWoLs_Iz92ysL_pIiJwohxgrOfwrFmZyWgI-aZVAm19X_vI0QrDPQ=",
+   "text": "At the height of Japan's asset price bubble on December 29, 1989, the benchmark Nikkei 225 closed at an all-time record of 38,915.87 points.",
+   "unit": "points"
+  },
+  {
+   "label": "reported",
+   "number": 82.0,
+   "quote": "Subsequently, it lost nearly all these gains, reaching a post-bubble intraday low of 6,994.90 on 28 October 2008 — 82% below its peak nearly 19 years earlier.",
+   "source_date": "2024-02-22",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGghnmC4qm3MgQGfXACFERVnFUu-RFsKxXQQpvL5Vkd3FXAtkqHGOD-aFoYWSZh0Z9Zlhnho8mWoLs_Iz92ysL_pIiJwohxgrOfwrFmZyWgI-aZVAm19X_vI0QrDPQ=",
+   "text": "Following the bursting of Japan's asset price bubble, the Nikkei 225 plummeted 82 percent to an intraday low of 6,994.90 in October 2008.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 34.0,
+   "quote": "The 1989 record high held for 34 years, until it was surpassed in 2024 (see below).",
+   "source_date": "2024-02-22",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGghnmC4qm3MgQGfXACFERVnFUu-RFsKxXQQpvL5Vkd3FXAtkqHGOD-aFoYWSZh0Z9Zlhnho8mWoLs_Iz92ysL_pIiJwohxgrOfwrFmZyWgI-aZVAm19X_vI0QrDPQ=",
+   "text": "Japan's equity market took 34 years to recover and finally surpass its December 1989 bubble peak in 2024.",
+   "unit": "years"
+  },
+  {
+   "label": "reported",
+   "number": 1.14,
+   "quote": "From 1991 to 2003, the Japanese economy, as measured by GDP, grew only 1.14% annually, while the average real growth rate between 2000 and 2010 was about 1%, both well below other industrialized nations.",
+   "source_date": "2024-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0zO7ZkVsp6zJOqK3lwrBVZ3Y4-qIscKGYi1rFWCuoMtyLxRtASCikwAGXbTOpP2dU1UAgt1FFxGWT98tyyW1TJQc01L6dhGMUPPyMmV6dzrmTWSkMadTcQGNKQTiseWo=",
+   "text": "During Japan's initial Lost Decade from 1991 to 2003, annual economic growth averaged only 1.14 percent.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 11.0,
+   "quote": "Broadly affecting the entire Japanese economy, over the period of 1995 to 2025, the country's nominal GDP fell from $5.55 trillion to $4.27 trillion, real wages fell around 11%, while the country experienced a stagnant or decreasing price level.",
+   "source_date": "2024-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0zO7ZkVsp6zJOqK3lwrBVZ3Y4-qIscKGYi1rFWCuoMtyLxRtASCikwAGXbTOpP2dU1UAgt1FFxGWT98tyyW1TJQc01L6dhGMUPPyMmV6dzrmTWSkMadTcQGNKQTiseWo=",
+   "text": "During the protracted multi-decade stagnation in Japan, real wages for households declined by roughly 11 percent.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 22.8,
+   "quote": "highest (22.8%) among OECD countries in 1975, with this rate dropping to 2.4% in 2015.",
+   "source_date": "2024-11-14",
+   "source_name": "University of Sheffield",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuMCdBe5EV6kc-46HtKO_7wrVHI3wogdnACsgBt6VEH95ew28BZeN4OCeRMcsIAJWF0W7htFGAolju_lpssmQiYUrscy7FGGOSHhjR_R-_O87-gv9_YgI6QX-FDA6hInIaxFw4mNDExug3UJoi",
+   "text": "Japan's household saving rate peaked at 22.8 percent in 1975 before declining to 2.4 percent by 2015 as the population aged.",
+   "unit": "pct"
+  },
+  {
+   "label": "official",
+   "number": 15.4,
+   "quote": "Gross household financial savings, which had surged to 15.4 per cent of GDP in 2020-21 (pandemic peak year), supported by large precautionary savings, fell to 11.1 per cent in 2021-22 and further to 10.9 per cent in 2022-23, reverting to its pre-pandemic trend (viz., an average of 11.0 per cent during 2011-12 to 2019-20).",
+   "source_date": "2023-12-28",
+   "source_name": "RBI",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcY34y1xM8gmhlZQnw8SzXQdxkWLPNysYcqF9Yo72GjdqST0keJMcTn1jwsofxFFnjgth0LP1PKWcX_RtsRyI_YyHd-Isuj3cRmcbnfp1wqhO8lykHmpfcTfIyF17UoA3PkO2IIugCCS-i52Sh8yNzAKYklfcwfnurOcebZkX-Ma6Nvg==",
+   "text": "India's gross household financial savings surged to a temporary peak of 15.4 percent of GDP in 2020-21 before reverting to long-term trends.",
+   "unit": "pct of GDP"
+  },
+  {
+   "label": "official",
+   "number": 5.1,
+   "quote": "Household net financial savings (HNFS), however, fell sharply to 5.1 per cent of GDP in 2022-23 from 11.5 per cent in 2020-21, well below its long-run annual average of 7.0-7.5 per cent.",
+   "source_date": "2023-12-28",
+   "source_name": "RBI",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcY34y1xM8gmhlZQnw8SzXQdxkWLPNysYcqF9Yo72GjdqST0keJMcTn1jwsofxFFnjgth0LP1PKWcX_RtsRyI_YyHd-Isuj3cRmcbnfp1wqhO8lykHmpfcTfIyF17UoA3PkO2IIugCCS-i52Sh8yNzAKYklfcwfnurOcebZkX-Ma6Nvg==",
+   "text": "Indian household net financial savings collapsed from 11.5 percent of GDP in 2020-21 to 5.1 percent in 2022-23.",
+   "unit": "pct of GDP"
+  },
+  {
+   "label": "official",
+   "number": 5.8,
+   "quote": "The fall in HNFS was driven by a rapid rise in financial liabilities from 3.8 per cent of GDP in 2021-22 to 5.8 per cent in 2022-23 even as financial assets moderated only marginally to 10.9 per cent in 2022-23 from 11.1 per cent in 2021-22 (Chart 1.56).",
+   "source_date": "2023-12-28",
+   "source_name": "RBI",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcY34y1xM8gmhlZQnw8SzXQdxkWLPNysYcqF9Yo72GjdqST0keJMcTn1jwsofxFFnjgth0LP1PKWcX_RtsRyI_YyHd-Isuj3cRmcbnfp1wqhO8lykHmpfcTfIyF17UoA3PkO2IIugCCS-i52Sh8yNzAKYklfcwfnurOcebZkX-Ma6Nvg==",
+   "text": "A sharp rise in household borrowing and financial liabilities to 5.8 percent of GDP in 2022-23 drove down net financial savings in India.",
+   "unit": "pct of GDP"
+  },
+  {
+   "label": "reported",
+   "number": 2014.0,
+   "quote": "NISA was created in 2014 as a way to encourage more people to save for retirement with investments.",
+   "source_date": "2024-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEe8VsxwppZJghtSZ_hwc-S4MKMNvmIrax40cNso5evYaieEYngtojq1t5C4o5RUEPO45niI2efYddV6U-O7ZKauayHqPOO1-v3M0Fa3h1uDwTl35zi-Zw4ElBrIM7cpqMOqjhhz4xAqeMmZ4_9_1fqcSGj9yE=",
+   "text": "Japan created the Nippon Individual Savings Account system in 2014 to prompt households to convert idle cash deposits into market investments.",
+   "unit": "year"
+  }
+ ],
+ "id": "2026-12-18-sglearning-long",
+ "ids": {
+  "budget": {
+   "day": "2026-12-16",
+   "drafts": 2,
+   "research": 1
+  },
+  "cost": {
+   "inr": 0.0,
+   "usd": 0.931352,
+   "voice": 0
+  },
+  "drafts": 2
+ },
+ "kind": "long",
+ "publish_day": "2026-12-18",
+ "reasons": [
+  "try 1: disclaimer: this is not a money video, so take the investment disclaimer out of the spoken lines; disclaimer: this is not a money video, so take the investment disclaimer out of the Instagram caption",
+  "script written; waiting for the founder's yes until 17 Dec 07:30 UTC, then it is voiced and painted as written"
+ ],
+ "script": {
+  "captions": {
+   "instagram": {
+    "caption": "Japan ab bachat ka champion nahi raha. 1975 mein Japanese ghar kamaai ka 22.8% bachate the, haal ke aankdon mein sirf 1.1%.\nPhir bhi kakeibo, kaizen aur mottainai jaisi aadatein chhoti salary mein kaam aa sakti hain, bas unki hadd samajhni hogi.\nAapke ghar ka hisaab kaun rakhta hai?\nUs dost ko bhejo jo har mahine poochhta hai salary kahan gayi.",
+    "hashtags": [
+     "#LearningWithSG",
+     "#SeedhiBaat",
+     "#MoneyTipsHindi",
+     "#PersonalFinanceIndia",
+     "#HinglishFinance",
+     "#PaiseKiKhabar"
+    ]
+   },
+   "threads": {
+    "text": "Japan ab bachat ka champion nahi raha: 22.8% se 1.1% tak. Toh kya uski kakeibo aur kaizen wali aadatein kam salary mein kaam karti hain? Aapke ghar ka hisaab kaun rakhta hai? #PaiseKiKhabar #MoneyTipsHindi"
+   },
+   "youtube": {
+    "chapters": [
+     "00:00 Japan ki bachat ka sach",
+     "00:00 Kakeibo: 1904 ki hisaab diary",
+     "00:00 Pehle khud ko paisa, phir lifafa",
+     "00:00 Kaizen, Mottainai aur kam mein jeena",
+     "00:00 Japan ka 34 saal ka sabak"
+    ],
+    "description": "Japan ab bachat ka champion nahi raha, phir bhi uski aadatein har jagah bik rahi hain. Kakeibo diary se NISA tak, humne har aadat ka asli Japan aur chhoti Indian salary par uska hisaab dekha. Kaunsi aadat kaam karti hai aur kahan uski hadd hai, seedhi baat mein. Yeh video us dost ko bhejo jo har mahine kehta hai salary kahan gayi pata hi nahi chala.",
+    "tags": [
+     "japanese money habits",
+     "kakeibo",
+     "kaizen",
+     "mottainai",
+     "kam salary mein bachat",
+     "saving tips hindi",
+     "budget kaise banaye",
+     "NISA Japan",
+     "personal finance india",
+     "Learning with SG"
+    ],
+    "title": "जापानी आदतें: कम सैलरी में अमीर कैसे बनें? 1904 की काकेबो डायरी | Japanese Money Habits Hindi"
+   }
+  },
+  "cards": [
+   {
+    "big_number": "1.1%",
+    "line": "Japan ki gharelu bachat",
+    "source": "Kobe University / ESRI Cabinet Office"
+   },
+   {
+    "big_number": "34 saal",
+    "line": "Bazaar ko wapas uthne mein",
+    "source": "Wikipedia"
+   },
+   {
+    "big_number": "1904",
+    "line": "Pehla kakeibo chhapa",
+    "source": "Wikipedia"
+   }
+  ],
+  "carousel": false,
+  "end_question": "Aapke ghar mein mahine ka hisaab kaun rakhta hai: diary, phone ya Mummy ka dimaag?",
+  "hook": "Japan ab bachat ka champion nahi raha. Phir bhi roz video aata hai: Japan ki aadatein apnao, ameer bano.",
+  "scenes": [
+   {
+    "facts_used": [
+     17
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a white ceramic Japanese piggy bank cracking open on a low wooden table, a few coins sliding out, warm morning light, calm tatami floor in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Japan ab bachat ka champion nahi raha. Phir bhi roz video aata hai: Japan ki aadatein apnao, ameer bano."
+   },
+   {
+    "facts_used": [
+     17
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide view of a quiet Tokyo residential street at dusk, small apartment windows lit, an elderly man seen from behind carrying a shopping bag, calm pavement in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Lekin jis desh ki aadatein bechi ja rahi hain, wahan ke ghar khud ab mushkil se kuch bacha paate hain."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of an Indian kitchen shelf near month end, almost empty steel dabbas and a half-full rice bag, a woman's hands lifting a lid, warm evening light, plain floor below",
+     "type": "art"
+    },
+    "vo": "Aur yeh sawaal aapka hai. Salary chhoti hai, toh mahine ka aakhri hafta kaisa beetta hai, aap jaante hain."
+   },
+   {
+    "facts_used": [
+     29
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic aerial view of a Tokyo business district at dawn, tall towers in mist, empty wide road in the lower fifth, dramatic soft light",
+     "type": "art"
+    },
+    "vo": "Toh kya yeh aadatein sach mein kaam karti hain? Aakhir mein, Japan ka woh bazaar jise uthne mein 34 saal lage."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a traditional Japanese house with sliding paper doors in a quiet lane, autumn leaves, a bicycle parked outside, calm stone path in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Yeh kahani ek desh ki hai, jise duniya bachat ka ustaad maanti thi, aur ek sawaal ki: kya aadat akeli kisi ko ameer bana sakti hai?"
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a busy Indian bazaar lane in the evening, shoppers seen from behind, a vegetable cart and lit shop fronts, calm road in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Isliye aaj bas yeh sawaal. Yeh aadatein kahan se aayi? Chhoti Indian salary par inka hisaab kya banta hai? Aur inki hadd kahan khatam hoti hai?"
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic top-down still life on a wooden table: a plain cloth-bound notebook, a fountain pen, a few blank paper envelopes, a small clay jar, a folded cloth, soft daylight",
+     "type": "art"
+    },
+    "vo": "Aadatein yeh hain: kakeibo yaani ghar ki hisaab diary, pehle khud ko paisa dena, lifafa, kaizen, mottainai, kamaai se kam mein jeena, aur lambi dheemi bachat."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of an old Japanese wooden bookshelf with worn cloth-bound books and a brass lamp, dust in a ray of light, plain wooden floor below",
+     "type": "art"
+    },
+    "vo": "Inme se kuch sach mein Japan ki hain, aur kuch duniya bhar ki purani baatein hain jin par Japan ka label chipka diya gaya. Shuruaat sabse puraani se."
+   },
+   {
+    "facts_used": [
+     0,
+     10,
+     18,
+     26
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic scene of an early 1900s Japanese printing room, stacks of freshly printed magazines on a wooden press, a woman in a Meiji-era kimono seen from behind, soft window light, plain floorboards below",
+     "type": "art"
+    },
+    "vo": "Saal 1904. Japan ki ek mahilaon ki magazine mein pehli baar kakeibo chhapa, yaani ghar ka hisaab likhne wali diary. Ise banaya tha journalist Hani Motoko ne."
+   },
+   {
+    "facts_used": [
+     3,
+     18
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a Meiji-era Japanese woman in kimono seen from behind, writing at a low desk by a paper window, brush and inkstone beside her, warm lamp light, calm tatami below",
+     "type": "art"
+    },
+    "vo": "Hani koi banker nahi thi, woh Japan ki pehli mahila journalist thi. Unka maqsad seedha tha, parivaar apne paise par khud kaabu paaye, bina kisi expert ke."
+   },
+   {
+    "facts_used": [
+     1,
+     19
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a hand opening a blank handwritten-style account book on a low Japanese table, a pencil rolling across the page, morning light, plain wood below",
+     "type": "art"
+    },
+    "vo": "Kakeibo ka dil hai 4 sawaal, jo har mahine apne aap se poochhe jaate hain. Inme koi formula nahi hai, sirf apni jeb se seedhi baat hai."
+   },
+   {
+    "facts_used": [
+     1,
+     19
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of a Japanese woman's hands writing in a ledger at a kitchen table, a cup of green tea steaming beside it, evening light, calm table surface below",
+     "type": "art"
+    },
+    "vo": "Is mahine kitna aaya? Kitna bachana hai? Asal mein kitna kharch hua? Aur agle mahine behtar kaise karein? Aur har jawaab diary mein likhna hota hai."
+   },
+   {
+    "facts_used": [
+     2,
+     20
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of four small wooden boxes in a row on a table, hands dropping folded paper receipts into them, bright daylight, plain wooden surface below",
+     "type": "art"
+    },
+    "vo": "Phir har kharch ko ek dibbe mein daala jaata hai. Kakeibo mein aise 4 dibbe hain, aur asli khel inhi dibbon mein chhupa hai."
+   },
+   {
+    "facts_used": [
+     2
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic still life: a bag of rice and folded clothes, a takeaway food box, and a stack of books side by side on a wooden floor, warm afternoon light",
+     "type": "art"
+    },
+    "vo": "Pehla dibba zaroorat ka, jaise khana, kapde aur kiraya. Doosra un cheezon ka jo zaroori nahi, jaise bahar se mangaya khana. Teesra kitaab aur museum jaisi cheezon ka."
+   },
+   {
+    "facts_used": [
+     2
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a small Indian clinic waiting room, a father seen from behind holding a child's hand at the counter, fluorescent light, clean tiled floor below",
+     "type": "art"
+    },
+    "vo": "Aur chautha dibba anjaane kharche ka, jaise achanak doctor ka bill. Ab sochiye, aapke mahine ka sabse bada chhed in mein se kis dibbe mein hai?"
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of an Indian middle-class home doorway, a delivery parcel and a takeaway bag left on the doormat, a kirana bag inside, warm evening light, tiled floor below",
+     "type": "art"
+    },
+    "vo": "Ek Indian ghar mein yeh aise dikhta hai. Kirana, kiraya aur bijli pehle dibbe mein. Hafte ka bahar ka khana aur online order doosre dibbe mein."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a pile of small paper receipts spilling out of a steel box onto a dining table, a hand spreading them out, warm lamp light, plain table edge below",
+     "type": "art"
+    },
+    "vo": "Mahine ke aakhir mein doosra dibba jodte hi aksar jhatka lagta hai, kyunki chhote chhote kharche alag alag kabhi bade dikhte hi nahi."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close view of a closed account book resting on a table beside a small stack of rupee notes, a hand hesitating above them, soft side light, calm wooden surface below",
+     "type": "art"
+    },
+    "vo": "Par kakeibo ki hadd bhi hai. Diary sirf dikhati hai ki paisa kahan gaya. Woh salary nahi badhati, aur kaatne ka faisla aapko hi lena padta hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of an Indian woman seen from behind sitting cross-legged on a mat, writing in a notebook under a tube light, steel tumbler beside her, calm floor below",
+     "type": "art"
+    },
+    "vo": "Toh is aadat ka hisaab seedha hai. Har kharch likho, use sahi dibbe mein daalo, aur mahine ke aakhir mein wahi sawaal phir se poochho."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide view of a crowded ATM lobby entrance in an Indian city on a salary day morning, people queuing seen from behind, bright light, wet pavement below",
+     "type": "art"
+    },
+    "vo": "Lekin likhne se paisa bachta nahi, sirf dikhta hai. Bachaane ke liye ek aur aadat chahiye, jo salary aane wale din hi kaam karti hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a busy Indian mall corridor on a weekend, shopping bags swinging in hands, bright shop lights, polished floor below",
+     "type": "art"
+    },
+    "vo": "Zyada tar log salary aate hi kharch shuru kar dete hain, aur mahine ke aakhir mein jo bacha use bachat kehte hain. Aksar bachta hi kuch nahi."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of hands counting rupee notes on a bed and placing one bundle aside into a small steel box first, morning light, plain bedsheet below",
+     "type": "art"
+    },
+    "vo": "Pay yourself first ulta chalta hai. Salary aate hi pehle apna hissa alag karo, jaise kiraya sabse pehle dete ho, aur phir bache paise se mahina chalao."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a clay pot pouring water first into a small brass lota until full, then into a large plastic bucket beside it, bright courtyard light, wet stone floor below",
+     "type": "art"
+    },
+    "vo": "Ise ek ghade se samjhiye. Paani pehle chhote lote mein daalo, phir baaki baalti mein. Lota pehle bhara gaya, toh woh kabhi khaali nahi rahega."
+   },
+   {
+    "facts_used": [
+     4,
+     21
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a round steel thali divided into sections with rice, dal, sabzi and one small separate bowl, a hand sliding the small bowl aside, warm kitchen light",
+     "type": "art"
+    },
+    "vo": "Kitna alag karein? Budget ka ek mashhoor niyam kehta hai, haath mein aayi salary ka 20 percent seedha bachat mein jaana chahiye."
+   },
+   {
+    "facts_used": [
+     4
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a public library reading room with tall shelves and long wooden tables, a reader seen from behind, soft daylight, polished floor below",
+     "type": "art"
+    },
+    "vo": "Salary ka aadha zaroorat ke liye, aur jo bacha woh shauk ke liye. Dhyan rahe, yeh niyam Japan ka nahi, duniya bhar ki budget kitaabon ka hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a young Indian man seen from behind paying rent at a landlord's door in a narrow building corridor, evening light, plain concrete floor below",
+     "type": "art"
+    },
+    "vo": "Chhoti salary par yeh hissa bhaari lagta hai, jab kiraya aur kirana hi zyada le jaate hain. Toh hissa chhota rakho, par alag pehle din karo."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of plain brown paper envelopes lined up on a table, hands sliding rupee notes into each one, warm lamp light, plain wooden surface below",
+     "type": "art"
+    },
+    "vo": "Agli aadat hai lifafa. Salary ke paise alag lifafon mein, kiraya ek mein, kirana doosre mein, bahar ka khana teesre mein. Lifafa khaali, toh us cheez ka kharcha band."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of an elderly Indian woman's hands lifting a folded cloth pouch of money out of a steel flour container in a village kitchen, warm window light",
+     "type": "art"
+    },
+    "vo": "Yeh aadat bhi sirf Japanese nahi hai. Hamare kai gharon mein aate ke dibbe mein chhupe paise aur alag alag potliyan isi ka desi roop thin."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of two separate steel cash boxes on a shelf in an Indian home, a hand dropping money into the one on the right, soft daylight, calm wall and floor below",
+     "type": "art"
+    },
+    "vo": "Aaj paisa UPI mein hai, toh lifafa dikhta nahi. Par kharch ka ek account aur bachat ka alag account rakhiye, aur woh wahi lifafe wala kaam karte hain."
+   },
+   {
+    "facts_used": [
+     14
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic aerial view of dense Indian city housing blocks at sunset, water tanks on rooftops, haze over the skyline, calm sky in the frame",
+     "type": "art"
+    },
+    "vo": "India ko yeh aadat kyun chahiye? Kyunki Indian gharon ki shuddh bachat, yaani jama paise mein se udhaar ghata kar, 47 saal ke sabse neeche pahunch gayi thi."
+   },
+   {
+    "facts_used": [
+     16,
+     35
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a showroom forecourt in an Indian town with a row of new scooters, a family seen from behind signing papers at a desk outside, bright daylight, paved ground below",
+     "type": "art"
+    },
+    "vo": "Wajah sirf kam kamaai nahi thi. Gharon ka udhaar tezi se badha, aur ghar ka karza desh ki saal bhar ki kul kamaai ke 41 percent tak chala gaya."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a treadmill-like conveyor belt in an empty Indian warehouse at night, boxes moving away into darkness, single overhead light, concrete floor below",
+     "type": "art"
+    },
+    "vo": "Matlab salary aane se pehle hi EMI apna hissa le jaati hai. Toh kya Japan ki koi aadat is daud ko dheema kar sakti hai? Jawaab ek factory se aata hai."
+   },
+   {
+    "facts_used": [
+     11
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide view of a 1980s Japanese car assembly line, workers in caps seen from behind, robotic arms and neat yellow floor lines, bright factory light",
+     "type": "art"
+    },
+    "vo": "Japan ki factories ka ek shabd hai kaizen, yaani har din thoda sa sudhaar. Masaaki Imai ki kitaab ne ise 1986 mein poori duniya mein mashhoor kar diya."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a Japanese worker's gloved hand tightening a single small bolt on a machine, sparks of light on metal, calm grey floor below",
+     "type": "art"
+    },
+    "vo": "Kaizen ka matlab bada jhatka nahi hai. Ek din mein sab badalne ki jagah, har mahine ek chhoti cheez theek karo, aur use aadat bana do."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a hand switching off a ceiling fan switch on an old Indian switchboard, then a dim room, warm evening light, plain wall below",
+     "type": "art"
+    },
+    "vo": "Paise mein yeh aise chalta hai. Is mahine ek bekaar subscription band. Agle mahine bijli thodi kam. Phir jo bacha, use bachat wale hisse mein jod do."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a stone staircase in a Japanese temple garden, steps rising gently through green moss, a person seen from behind climbing, soft morning light",
+     "type": "art"
+    },
+    "vo": "Kakeibo ka aakhri sawaal, agle mahine behtar kaise karein, asal mein kaizen hi hai. Diary batati hai paisa kahan gaya, kaizen batata hai agla kadam kya ho."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a small garden bed with a young plant wilting beside a dry watering can, afternoon sun, cracked soil in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Iski hadd bhi saaf hai. Chhote sudhaar tabhi kaam aate hain jab saalon tak chalein. Kuch hafton mein chhod diya, toh sab pehle jaisa ho jaata hai."
+   },
+   {
+    "facts_used": [
+     12
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a Japanese grandmother's hands mending a worn indigo cloth with careful stitches, natural window light, plain wooden floor below",
+     "type": "art"
+    },
+    "vo": "Ab ek aur Japanese shabd, mottainai. Iska bhaav hai ki koi bhi cheez barbaad karna afsos ki baat hai, chahe khana ho, kapda ho ya bijli."
+   },
+   {
+    "facts_used": [
+     12
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide view of a large international assembly hall with rows of delegates seen from behind and a distant speaker at the podium, soft hall lighting, carpeted floor below",
+     "type": "art"
+    },
+    "vo": "Kenya ki Nobel puraskar vijeta Wangari Maathai ne 2005 mein United Nations mein yeh shabd duniya ke saamne rakha, paryavaran bachane ke naare ki tarah."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of leftover rice being packed neatly into a lunch box in a Japanese kitchen, steam rising, warm light, plain counter below",
+     "type": "art"
+    },
+    "vo": "Dhyan dijiye, mottainai asal mein barbaadi rokne ka vichaar hai, paise ka formula nahi. Lekin iska seedha asar aapki jeb par padta hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of an open Indian refrigerator drawer with wilted spinach and soft tomatoes, cold light spilling out, kitchen floor below",
+     "type": "art"
+    },
+    "vo": "Fridge mein sadti sabzi, raat bhar jalti light, mahino se band pada gym ka membership. Yeh sab paisa hai jo bina kuch diye chala gaya."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a modest Indian two-wheeler parked outside a simple home while a neighbour's big car passes in the street, golden hour light, dusty road below",
+     "type": "art"
+    },
+    "vo": "Isse judi agli aadat hai kamaai se kam mein jeena. Salary badhi, toh kharch utna hi mat badhao. Jo farak bacha, wahi bachat ban jaata hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of an elderly Indian man in a kurta seen from behind on a veranda, a steel trunk beside him, evening light, swept courtyard floor below",
+     "type": "art"
+    },
+    "vo": "Yeh bhi koi Japanese raaz nahi hai, har desh ke buzurg yahi kehte aaye hain. Fark itna hai ki ek zamaane mein Japan mein ise bahut log maante the."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of Indian schoolchildren seen from behind walking to a school gate with bags, morning light, dusty road in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Par yahan ek jaal hai. Kam mein jeene ka matlab bhookha rehna nahi. Doctor ka bill ya bachchon ki padhai kaat kar bachaya paisa, bachat nahi, nuksaan hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of an old Japanese bank building facade at night, heavy doors closed, a single street lamp, empty wet pavement in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Ab ek sawaal baaki hai. Jo paisa bach gaya, woh rakha kahan jaaye? Yahi sawaal Japan ke liye sabse mehnga sabit hua."
+   },
+   {
+    "facts_used": [
+     32
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic 1970s Japanese living room, a family seen from behind around a low table counting yen notes into an envelope, warm lamp light, tatami floor below",
+     "type": "art"
+    },
+    "vo": "Kya Japan ke log sach mein duniya mein sabse zyada bachat karte hain? 1975 mein jawaab haan tha. Tab Japanese ghar apni kamaai ka 22.8 percent bachate the."
+   },
+   {
+    "facts_used": [
+     17
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of the same kind of Japanese living room today, nearly empty, a single ceramic piggy bank on the table, cool grey daylight, tatami below",
+     "type": "art"
+    },
+    "vo": "Yeh ameer deshon mein sabse ooncha tha. Lekin haal ke aankdon mein Japan ki yahi gharelu bachat girte girte sirf 1.1 percent reh gayi hai."
+   },
+   {
+    "facts_used": [
+     17
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of elderly Japanese people seen from behind walking slowly in a quiet shopping street, shutters half down, soft afternoon light, clean pavement below",
+     "type": "art"
+    },
+    "vo": "Aisa kyun hua? Japan ki aabadi buddhi ho gayi. Retire hue log apni purani bachat se ghar chalaate hain, aur upar se rehne ka kharch bhi badh gaya."
+   },
+   {
+    "facts_used": [
+     31,
+     30
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of Japanese commuters seen from behind on a crowded train platform at night, tired posture, fluorescent light, platform floor below",
+     "type": "art"
+    },
+    "vo": "Aur kamaai ne saath nahi diya. Lambi mandi ke dauraan Japan mein asli tankhwah, yaani mehngai ke hisaab se salary, kareeb 11 percent ghat gayi."
+   },
+   {
+    "facts_used": [
+     22
+    ],
+    "label": "analyst-view",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a heavy steel bank vault door slowly closing in a Japanese bank, dim warm light, polished floor below",
+     "type": "art"
+    },
+    "vo": "Jo paisa bacha bhi, woh zyada tar bank mein soya raha. Japanese gharon ki aadhi se zyada daulat, lagbhag 53 percent, bank jama mein rakhi gayi, share mein nahi."
+   },
+   {
+    "facts_used": [
+     27
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic late-1980s Tokyo street at night, glowing neon, crowds in suits seen from behind celebrating outside, wet street reflecting lights below",
+     "type": "art"
+    },
+    "vo": "Kyunki Japan ne share bazaar ka sabse bura daur dekha tha. 1989 ke aakhri dino mein Japan ka share bazaar apni sabse oonchi jagah par tha."
+   },
+   {
+    "facts_used": [
+     28
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of an empty Tokyo street in heavy rain in the 1990s, closed shops, a lone figure with an umbrella seen from behind, puddles in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Phir woh girta gaya, saal dar saal. Oonchai se woh kareeb 82 percent neeche tak aa gaya, yaani lagaya hua zyadatar paisa saaf."
+   },
+   {
+    "facts_used": [
+     29
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic split-feel view of a Tokyo skyline in hazy winter light, an old office tower beside new glass towers, a long empty road in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Is bazaar ko apni purani oonchai wapas chhoone mein poore 34 saal lage. Ek poori peedhi ke liye share bazaar ka matlab hi dar ban gaya."
+   },
+   {
+    "facts_used": [
+     5,
+     23,
+     36
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a Japanese government building in Tokyo with stone steps and pine trees, clear morning light, empty plaza in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Isiliye Japan ki sarkar ne 2014 mein NISA shuru kiya, ek tax-free bachat khata, taaki log bank mein pade paise ko lambi muddat ke nivesh mein lagayein."
+   },
+   {
+    "facts_used": [
+     7
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a young cedar sapling beside a tall old cedar in a Japanese forest, morning mist, mossy ground in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Iski ek kism mein log 20 saal tak, har saal ek tay seema ke andar, bina tax ke dheere dheere nivesh kar sakte the. Yeh dheemi bachat ki aadat thi."
+   },
+   {
+    "facts_used": [
+     25
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a long queue of Japanese people of all ages seen from behind outside a bank branch on a sunny morning, clean pavement below",
+     "type": "art"
+    },
+    "vo": "Aur log aaye bhi. NISA khaton ki ginti 23.2 million tak pahunch gayi, jo bank par tike rehne wale desh mein bada badlaav tha."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a still Japanese pond with an old wooden boat tied at the edge, no wind, grey sky, calm water in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Toh Japan ka sabak yeh hai: bachat ki aadat akeli kaafi nahi thi. Kamaai ruki aur paisa bank mein soya raha, toh mehnat ki bachat bhi badh nahi paayi."
+   },
+   {
+    "facts_used": [
+     29
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of an Indian woman seen from behind watering a mango sapling in a village courtyard at sunrise, a grown mango tree in the background, earthen ground below",
+     "type": "art"
+    },
+    "vo": "Indian salary par is aadat ka matlab hai har mahine ek tay rakam, saalon tak, bina tode. Par Japan ka 34 saal wala intezaar bhi saath yaad rakhiye."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a locked steel almirah in an Indian bedroom with a small first-aid box on top, warm evening light, plain tiled floor below",
+     "type": "art"
+    },
+    "vo": "Isliye lambi bachat mein wahi paisa jaaye jiski agle kai saal zaroorat na ho. Aur pehle anjaane kharche ka dibba bhara ho, warna girte bazaar mein bechna pad sakta hai."
+   },
+   {
+    "facts_used": [
+     0,
+     18
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of an old cloth-bound ledger lying open on a low Japanese desk beside a brush and inkstone, late afternoon light through a paper window",
+     "type": "art"
+    },
+    "vo": "Hani Motoko ne 1904 mein diary isliye nahi banayi thi ki log raaton raat ameer banein. Woh chahti thi ki ghar ka paisa ghar wale khud samjhein."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a house under construction in an Indian town, strong concrete foundation and first walls rising, a mason seen from behind, golden hour light, dusty ground below",
+     "type": "art"
+    },
+    "vo": "Aur Japan ki kahani dikhati hai ki aadatein neev hain, poora ghar nahi. Ghar banta hai kamaai badhne se, aur bachaye paise ko sahi jagah kaam par lagane se."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a young Indian couple seen from behind walking out of a small rented home into morning light, a lunch box in hand, clean lane below",
+     "type": "art"
+    },
+    "vo": "Isliye 'kam salary mein ameer' wala vaada aadha sach hai. Yeh aadatein aapko udhaar ke jaal se bacha sakti hain, aur yeh chhoti baat nahi hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of a river at sunrise in India, a small stone check-dam holding water that then flows onward into green fields, calm water in the lower fifth",
+     "type": "art"
+    },
+    "vo": "Toh jawaab yeh hai: ameer aadatein nahi banati, aadatein sirf aapka paisa ghar mein rokti hain, use aage kamaai aur waqt le jaate hain."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view of an Indian family dining table at night with a plain notebook, a pen and cups of chai, family members seen from behind, warm lamp light, calm floor below",
+     "type": "art"
+    },
+    "vo": "Ab aapse ek aasaan sawaal. Aapke ghar mein mahine ka hisaab kaun rakhta hai, kisi diary mein, phone mein, ya bas Mummy ke dimaag mein?"
+   }
+  ],
+  "short_section": [
+   46,
+   57
+  ],
+  "thumbnail": {
+   "name": "JAPAN",
+   "name_hi": "जापान",
+   "pack": {
+    "chips": [
+     "1904 की डायरी का तरीका",
+     "सैलरी आते ही पहला कदम",
+     "34 साल का बाज़ार सबक"
+    ],
+    "doc": {
+     "rows": [
+      [
+       "ज़रूरत",
+       "खाना, किराया"
+      ],
+      [
+       "शौक़",
+       "बाहर का खाना"
+      ],
+      [
+       "संस्कृति",
+       "किताब, म्यूज़ियम"
+      ],
+      [
+       "अनजाना",
+       "डॉक्टर का बिल"
+      ]
+     ],
+     "title": "KAKEIBO 1904",
+     "total": [
+      "हर महीने सवाल",
+      "4"
+     ]
+    },
+    "inset": [
+     {
+      "label": "जापान बचत\n1975",
+      "value": 22.8
+     },
+     {
+      "label": "जापान बचत\nअब",
+      "value": 1.1
+     }
+    ],
+    "l1": "बचत **22.8%** थी",
+    "l2": "अब सिर्फ **1.1%**?",
+    "l3": "जापानी आदतें **काम करती हैं?**"
+   },
+   "scene": "LEFT: a 1970s Japanese living room with a family's account book and neat stacks of yen notes on a low table; RIGHT: the same room today, an elderly couple seen from behind beside a nearly empty cracked ceramic piggy bank",
+   "words": [
+    "1.1%",
+    "SACH?"
+   ],
+   "words_hi": [
+    "1.1%",
+    "सच?"
+   ]
+  },
+  "title": "Japan ki aadatein: kam salary mein *ameer*? 💴"
+ },
+ "status": "written",
+ "timings": [],
+ "topic": {
+  "allowed_sources": [
+   "boj.or.jp",
+   "fsa.go.jp",
+   "stat.go.jp",
+   "oecd.org",
+   "worldbank.org",
+   "rbi.org.in",
+   "sebi.gov.in",
+   "britannica.com",
+   "en.wikipedia.org",
+   "a university or museum page"
+  ],
+  "follows": "The founder's own topic (6 Dec 2026), from a 3.2M-view Hindi video one month old ('7 Japanese Secret Become Rich (on a Low Salary)'). Replaces the mutual fund long the planner had picked.",
+  "hooks": [],
+  "id": "founder-2026-12-18-sglearning-long",
+  "locked": true,
+  "summary": "Seven Japanese money habits a person on a small salary can use, each checked for what it really is in Japan: kakeibo (the household account book, Hani Motoko, 1904), paying yourself first, the envelope habit, kaizen applied to saving, mottainai (waste nothing), living below your means, and long steady investing (Japan's NISA accounts as the example). For each: where it comes from, the plain arithmetic on an Indian salary, and its limit. Honest side: Japan's own savings rate has fallen and habits alone do not make anyone rich; no promise of wealth, no named scheme or return recommended. Our own research and telling.",
+  "target_minutes": 12,
+  "title": "Kam salary mein ameer kaise banein? Japan ki 7 aadatein",
+  "viral": true,
+  "weekly": true
+ },
+ "updated": "2026-12-16T11:58:42+00:00",
+ "writer": "claude"
+}
