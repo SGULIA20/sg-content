@@ -706,7 +706,8 @@
  "reasons": [
   "script written; waiting for the founder's yes until 16 Dec 07:30 UTC, then it is voiced and painted as written",
   "voice synthesis failed (402): Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Learn more at https://aistudio.google.com/docs/billing#prepay. ",
-  "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: quality: AI illustration displays distorted facial features and unnatural hand anatomy on background figures. -> Regenerate image with clean anatomy prompts or apply subtle crop/blur.; picture-words: Visual shifts to generic dusk townscape while narration raises specific critical questions about leading prompts. -> Use relevant imagery depicting questioning or document examination.; quality: Distorted world map graphic with altered continental coastlines. -> Replace with an accurate historical map graphic.; picture-words: Microscope/lab B-roll shown while narration discusses psychological interview methods. -> Use clinical interview or archival psychological evaluation visuals.; ending: Audio question trails off slightly abruptly into the end screen slate. -> Add a 0.5-second ambient decay before cutting to outro graphic."
+  "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: quality: AI illustration displays distorted facial features and unnatural hand anatomy on background figures. -> Regenerate image with clean anatomy prompts or apply subtle crop/blur.; picture-words: Visual shifts to generic dusk townscape while narration raises specific critical questions about leading prompts. -> Use relevant imagery depicting questioning or document examination.; quality: Distorted world map graphic with altered continental coastlines. -> Replace with an accurate historical map graphic.; picture-words: Microscope/lab B-roll shown while narration discusses psychological interview methods. -> Use clinical interview or archival psychological evaluation visuals.; ending: Audio question trails off slightly abruptly into the end screen slate. -> Add a 0.5-second ambient decay before cutting to outro graphic.",
+  "audit fixes: four pictures repainted (committee table without faces, questioning, case files without a map, an interview); rebuilt"
  ],
  "script": {
   "captions": {
@@ -941,7 +942,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, 1930s Delhi: a long wooden table in a high-ceilinged room, a group of men in kurtas and dhotis seated around it with stacks of paper, seen from across the room, ceiling fan and window light; lower fifth is a plain tiled floor.",
+     "prompt": "Photorealistic, 1930s Delhi: a long wooden table seen from above in a high-ceilinged room, fifteen empty wooden chairs around it, papers, fountain pens, an inkpot and a brass bell on the table, soft window light, no people",
      "type": "art"
     },
     "vo": "Delhi mein bani is committee mein 15 log the. Kaam simple tha, lekin bhaari: bachchi ko Mathura le jaana, use bolne dena, aur dekhna ki uski baatein zameen par sach nikalti hain ya nahi."
@@ -990,7 +991,7 @@
     "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: dusk over the rooftops of old Mathura, temple spires dark against an orange sky, a single lamp-lit window in a crowded row of houses; lower fifth is a flat rooftop in shadow.",
+     "prompt": "Photorealistic, 1930s India: a notebook lying open on a wooden desk with handwritten lines and one question circled in pencil, a magnifying glass and a pair of reading glasses beside it, lamp light, no people",
      "type": "art"
     },
     "vo": "Lekin case band nahi hua. Ek sawaal hawa mein latka raha: kya bachchi ko yeh sab pehle se kisi ne bataya tha, ya sawaal hi aise poochhe gaye ki jawaab apne aap nikal aaye?"
@@ -1089,7 +1090,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, 1970s study: a cluttered desk buried under manila case folders, a large world map pinned to the wall behind, a coffee cup and a typewriter, warm lamp light, no readable writing; lower fifth is the dark wooden desk edge.",
+     "prompt": "Photorealistic, 1970s study: a cluttered desk buried under manila case folders and index cards, a small brass globe in the corner, a desk lamp and a coffee mug, no maps on the wall, no people",
      "type": "art"
     },
     "vo": "Dashkon tak duniya bhar mein ghoom kar unhone aise cases ikattha kiye, aur unki file mein 2,500 se zyada bachche jud gaye, jo kehte the ki unhe pichhla janm yaad hai."
@@ -1211,7 +1212,7 @@
     "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: a modern neuroscience lab, two scientists in white coats seen from behind studying a plastic brain model on a bench, cool daylight; lower fifth is the clean lab floor.",
+     "prompt": "Photorealistic: a simple Indian home, an interviewer seen from behind with a notebook sitting on a mat across from a mother and her small child, both seen from a distance and softly out of focus, daylight from a door",
      "type": "art"
     },
     "vo": "Mainstream vaigyanik sehmat nahi. Unka kehna hai, gawahi baad mein li gayi, sanskriti ka asar tha, aur bachche tak jaankari pahunchne ka har raasta band karna lagbhag naamumkin hai."
@@ -1610,7 +1611,7 @@
   },
   "title": "Punarjanm: 9 saal ki *Shanti Devi* ko pichhla janm yaad tha? 🤯"
  },
- "status": "held",
+ "status": "written",
  "timings": [
   0.0,
   10.28,
