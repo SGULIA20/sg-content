@@ -374,10 +374,17 @@
    "drafts": 3,
    "research": 1
   },
+  "captions": {
+   "en": "AUieDaaD4ap8v7kRTOyewCKTLZwXLffyn1ZPxLdPCwjIIDEroKhkri5F",
+   "gu": "AUieDaaf-6mD3FWpT5ZCMuYkIzUTYxWO-0PpMU9WmhQTPLwX1QztRWrzF-hZE31IeM63fXOXka8",
+   "hi": "AUieDaYyKoFpQTO64SMzTs_akZm3zRTF2bfbsj4_eCuj-ssHZauzJKGFXS9Ixt7adBmj1Ak",
+   "mr": "AUieDaZrzKcBVy_1sSoXjIRP9yeqLpJoB6ooZZXvx0DWw5-cGx9eWxo_lF5SVzUEE-Q",
+   "ta": "AUieDaYVrxrAYYXo-kkxB2KXchuiXYznBr6hS0gwe5O4fxl86_fu3MVxoSdeT1SPubw"
+  },
   "cost": {
-   "inr": 213.0,
-   "usd": 0.519196,
-   "voice": 78
+   "inr": 249.0,
+   "usd": 1.10996,
+   "voice": 83
   },
   "drafts": 3,
   "look": {
@@ -394,48 +401,48 @@
   },
   "pictures": {
    "asks": [],
-   "lifted": 13,
-   "photos": 0,
+   "lifted": 19,
+   "photos": 1,
    "repainted": [
     {
-     "id": "00a",
-     "problem": "Shows a tour guide talking to tourists in a European square, with no phone and no experiment as the line describes."
+     "id": "06a",
+     "problem": "A hiker on a mountain trail shows a healthy outdoor lifestyle, the opposite of a lifestyle that stops memories from forming."
     },
     {
      "id": "12a",
-     "problem": "The reflection in the eye contains readable text ('NEURAL NETWORKS & DEEP LEARNING')."
+     "problem": "The image is garbled: a close-up eye is spliced onto the lower half of a different person's face."
     },
     {
-     "id": "18a",
-     "problem": "The thought bubbles contain written words and a formula ('DEADLINES', 'COFFEE', 'E=MC²'), and no phone is visible."
+     "id": "14a",
+     "problem": "Smashed glass and falling marbles over broken phones suggest phones shattering, not a small mental space filling up."
     },
     {
      "id": "20a",
-     "problem": "A large digital display shows numbers ('01:45:29.684') that do not match the 0.08-second line."
-    },
-    {
-     "id": "22a",
-     "problem": "Repeats the tour-guide street scene, which has nothing to do with the Google effect or digital amnesia."
-    },
-    {
-     "id": "24a",
-     "problem": "The laptop screen and the floating letters show readable text ('ASTROPHYSICS OF NEUTRON STARS')."
-    },
-    {
-     "id": "26a",
-     "problem": "The keypad shows readable digits and letters, and the address book has a printed cover and pages."
+     "problem": "The display shows readable text and numbers ('187 ms 45')."
     },
     {
      "id": "34a",
-     "problem": "The chalkboard is filled with written equations and text."
+     "problem": "The chalkboard is covered in written equations and text."
     },
     {
      "id": "36a",
-     "problem": "A visible white seam cuts across the image and repeats a strip of the table, a clear image glitch."
+     "problem": "The same woman appears twice in a split, duplicated image."
     },
     {
-     "id": "40a",
-     "problem": "Repeats the tour-guide street scene, which is unrelated to the line about normal forgetting versus disease."
+     "id": "56a",
+     "problem": "The open book shows readable headings, chart labels and written text."
+    },
+    {
+     "id": "58a",
+     "problem": "There are readable warning signs ('SAFETY FIRST', 'CAUTION MOVING MACHINERY'), and a white band cuts across the image like a glitch."
+    },
+    {
+     "id": "66a",
+     "problem": "The calendar shows readable text and numbers ('NOVEMBER 2024', 'Meeting'), and the picture is split into two unrelated parts with a garden strip at the bottom."
+    },
+    {
+     "id": "74a",
+     "problem": "The line talks about a small daily walk, but the woman is clearly jogging."
     }
    ],
    "seconds": [
@@ -466,318 +473,318 @@
    "scenes": {
     "0": {
      "photo": "",
-     "second": "A smartphone resting face down beside a person working at a desk, their brow slightly furrowed in strain."
+     "second": "A close detail of a participant's hand gripping a pencil over a test sheet, a face-down smartphone resting just beside the paper in the psychology lab."
     },
     "1": {
      "photo": "",
-     "second": "Close-up of the Indian man holding an unlocked phone, staring blankly at the screen as if he has forgotten why he picked it up."
+     "second": "The same Indian man in the modern living room staring blankly at an unlocked phone in his hand, his thumb frozen above the screen."
     },
     "10": {
      "photo": "",
-     "second": "The running shoes by the door of the serene study room, with the neatly stacked books visible in the background."
+     "second": "Another angle of the serene study room showing the running shoes by the door and soft morning light falling on the stacked books."
     },
     "11": {
      "photo": "",
-     "second": "A person watching a sunset and listening to music, faint glowing threads drifting from their eyes and ears toward their head."
+     "second": "A person attentively watching and listening to a speaker, with a soft glowing outline of their brain absorbing the scene."
     },
     "12": {
      "photo": "",
-     "second": "A student in a lecture hall leaning forward, eyes fixed intently on the presentation screen."
+     "second": "A student leaning forward at a desk with fully focused eyes on an open book, everything around softly blurred."
     },
     "13": {
      "photo": "",
-     "second": "Close-up of a single glowing glass sphere hovering above the old wooden library desk, the others softly blurred behind it."
+     "second": "A close detail of a hand gently holding one of the seven glowing glass spheres above the old wooden library desk."
     },
     "14": {
      "photo": "",
-     "second": "Hands juggling a phone and a stack of papers while glass spheres roll off the edge of the table."
+     "second": "A person at a desk juggling a phone and papers while glowing glass spheres overflow from a small bowl and roll off the table."
     },
     "15": {
      "photo": "",
-     "second": "Close-up of a student in the university testing hall frowning at a test sheet with a phone lying nearby."
+     "second": "A researcher walking between the rows of students in the university testing hall, observing them as they work on their tests."
     },
     "16": {
      "photo": "",
-     "second": "A person working at the office desk while their eyes glance sideways toward the face-down smartphone."
+     "second": "A person working at the same office desk, their eyes drifting sideways toward the face-down smartphone beside the keyboard."
     },
     "17": {
      "photo": "",
-     "second": "Close-up of the person at the desk reaching for one of the semi-transparent thoughts as it drifts away."
+     "second": "A close detail of the person's face at the desk, eyes unfocused, while faint transparent thought shapes drift around their head."
     },
     "18": {
      "photo": "",
-     "second": "A student reading a textbook at the desk with a phone lying in front of them, faint thoughts drifting toward the phone."
+     "second": "The same student at the desk reaching halfway toward the nearby smartphone, the open textbook left unattended."
     },
     "19": {
      "photo": "",
-     "second": "Close-up of the young professional's hands typing quickly while a phone buzzes beside the coffee mug."
+     "second": "The same young professional looking frazzled, the phone buzzing beside the laptop and the coffee spilling slightly from the mug."
     },
     "2": {
      "photo": "",
-     "second": "The same Indian man scratching his head in a modern living room doorway, half turned back as if retracing his steps."
+     "second": "The same Indian man scratching his head in the doorway of the modern living room, glancing back at the hallway he just came from."
     },
     "20": {
      "photo": "",
-     "second": "A person at a desk reacting a fraction late to a sudden alert, the glowing brain graphic flickering beside them."
+     "second": "A close detail of the person's finger hovering late over the reaction button while their eyes dart toward the lit-up phone."
     },
     "21": {
      "photo": "",
-     "second": "Inside the glass corporate tower, distracted office workers juggling phones, emails and meetings at once."
+     "second": "Inside the corporate tower, distracted office workers switching between phones and screens across a large open-plan floor."
     },
     "22": {
      "photo": "",
-     "second": "A person tapping a search bar on their phone while a faint glowing memory dissolves above their head."
+     "second": "A close detail of the person's thumb tapping the phone screen as a memory fades like smoke above their head."
     },
     "23": {
      "photo": "",
-     "second": "Close-up of the magnifying glass held over the laboratory notes on the wooden desk."
+     "second": "Researchers in a lab discussing printouts of graphs around a table, one pointing at a chart with a puzzled look."
     },
     "24": {
      "photo": "",
-     "second": "A person reading a laptop screen as glowing fragments of information float past their head without entering it."
+     "second": "A person closing the laptop while glowing light particles drift away from their head and toward the screen."
     },
     "25": {
      "photo": "",
-     "second": "A hand pulling open one drawer of the digital filing cabinet to reveal only a glowing search icon inside."
+     "second": "A hand pulling open one glowing drawer of the digital filing cabinet, revealing only a bright pointing arrow of light."
     },
     "26": {
      "photo": "",
-     "second": "An Indian man scrolling his phone contact list with a puzzled look while an old handwritten diary lies closed nearby."
+     "second": "A man squinting at his smartphone contact list while an old pocket diary lies forgotten in a drawer beside him."
     },
     "27": {
      "photo": "",
-     "second": "A person at the study desk handing a glowing memory orb up to the empty digital cloud floating above."
+     "second": "A close detail of the empty digital cloud icon glowing faintly above an untouched notebook on the study desk."
     },
     "28": {
      "photo": "",
-     "second": "A smartphone on the study desk glowing like a vault, holding small memory lights while the person relaxes beside it."
+     "second": "A person at the same study desk handing a small glowing light from their head over to their smartphone."
     },
     "29": {
      "photo": "",
-     "second": "A person holding a phone and hesitating over the keypad, trying to recall a number from memory."
+     "second": "A person holding a phone and hesitating over the keypad, trying to recall a number from memory with a thoughtful frown."
     },
     "3": {
      "photo": "",
-     "second": "Close-up of the open notebook pages on the wooden table, the faded sketches almost vanished into soft mist."
+     "second": "A close detail of a printed research paper on the same wooden table, its lines dissolving into soft mist near the glasses."
     },
     "30": {
      "photo": "",
-     "second": "Autumn leaves gently falling from a tree, a calm reminder of a natural process of letting go."
+     "second": "A calm conceptual image of leaves gently falling from a glowing tree shaped like a human brain."
     },
     "31": {
      "photo": "Hermann Ebbinghaus",
-     "second": "A bearded nineteenth-century German scholar writing in a notebook in the vintage laboratory among brass instruments."
+     "second": "A nineteenth-century scholar in a dark suit at a lamp-lit desk in the vintage laboratory, studying lists on parchment beside brass instruments."
     },
     "32": {
      "photo": "",
-     "second": "Close-up of the open notebook beside the hourglass, its writing beginning to fade as the sand falls."
+     "second": "A close detail of the last grains of sand falling through the hourglass, the open notebook blurred behind it."
     },
     "33": {
      "photo": "",
-     "second": "A hand tracing the downward curve on the old blackboard with a piece of chalk."
+     "second": "A hand tracing the downward curve on the old blackboard with chalk, without any numbers."
     },
     "34": {
      "photo": "",
-     "second": "A chalk eraser resting on the blackboard ledge beside a mostly wiped board."
+     "second": "A close detail of the last faint chalk marks on the blackboard being slowly wiped away by an eraser."
     },
     "35": {
      "photo": "",
-     "second": "Researchers in the modern university psychology lab reviewing a forgetting curve on their monitor together."
+     "second": "A researcher in the modern psychology lab carefully recording results at the monitor late in the day, coffee cup beside the keyboard."
     },
     "36": {
      "photo": "",
-     "second": "Close-up of the person's hand resting calmly on the closed hardbound book in the sunlit room."
+     "second": "The same person at the sunlit wooden desk leaning back with a relaxed smile, the thick book resting closed in front of them."
     },
     "37": {
      "photo": "",
-     "second": "Close-up of grey dust particles drifting away from the glowing brain while bright particles settle inside."
+     "second": "A close detail of bright particles being kept inside the glowing brain while grey dust drifts out and fades."
     },
     "38": {
      "photo": "",
-     "second": "A cluttered mountain of tiny glowing memories piled inside a brain, with one important light lost among them."
+     "second": "A person buried under a mountain of floating papers and objects, searching through the clutter for one small glowing item."
     },
     "39": {
      "photo": "",
-     "second": "A student setting aside a highlighter and switching to writing notes from memory with a calm expression."
+     "second": "A student switching from passively flipping book pages to writing notes from memory on a blank sheet with a confident look."
     },
     "4": {
      "photo": "",
-     "second": "The office worker at the desk rubbing his temples, a stack of untouched papers beside the glowing computer screen."
+     "second": "The same office worker rubbing his temples while staring tiredly at the glowing computer screen, sticky notes scattered on the desk without writing."
     },
     "40": {
      "photo": "",
-     "second": "An anxious adult sitting on a sofa holding the hand of an elderly parent, both looking thoughtful."
+     "second": "The doctor in the calm clinic reassuring the worried middle-aged person, gesturing gently with open hands."
     },
     "41": {
      "photo": "",
-     "second": "A hand fitting the brass key into the vintage brass padlock on the wooden entryway console."
+     "second": "A hand turning the brass key inside the vintage brass padlock on the wooden entryway console table."
     },
     "42": {
      "photo": "",
-     "second": "The elderly man in the cozy living room looking uncertainly at his wife as she gently holds his hand."
+     "second": "A close detail of the elderly couple's hands holding the tea cups together in the cozy living room."
     },
     "43": {
      "photo": "",
-     "second": "Elderly Indian people sitting together on a bench in a park, softly lit in calm minimalist tones."
+     "second": "An elderly Indian man sitting quietly on a veranda with a caregiver gently holding his hand."
     },
     "44": {
      "photo": "",
-     "second": "Close-up of the doctor's finger pointing to an area on an illuminated brain scan."
+     "second": "A close detail of the doctor's finger pointing at one region of a brain scan on the illuminated light board."
     },
     "45": {
      "photo": "",
-     "second": "An elderly person sitting by a window as seasons change outside, from spring blossoms to winter frost."
+     "second": "An elderly patient looking out of a window as seasons change outside, from bare trees to blossoms."
     },
     "46": {
      "photo": "",
-     "second": "Close-up of the Indian family's hands sorting medical bills on the table beside a pill box."
+     "second": "A close detail of the Indian family's hands spreading out bills and a calculator on the table, a pen resting nearby."
     },
     "47": {
      "photo": "",
-     "second": "The senior Indian grandfather smiling as he holds the health card, his family standing beside him."
+     "second": "The senior Indian grandfather smiling and showing his new health card to his family at home."
     },
     "48": {
      "photo": "",
-     "second": "The elderly patient describing their difficulties to the kind doctor, who takes notes in the modern clinic."
+     "second": "The same kind doctor checking the elderly patient's pulse in the modern clinic, a family member sitting beside them."
     },
     "49": {
      "photo": "",
-     "second": "An adult child gently holding the arm of an elderly parent as they walk into the modern clinic."
+     "second": "A young Indian woman gently holding her elderly father's arm as they walk together into the modern clinic."
     },
     "5": {
      "photo": "",
-     "second": "Close-up of the middle-aged person's worried reflection in the bathroom mirror, one hand touching the forehead."
+     "second": "A close detail of the same middle-aged person's worried eyes reflected in the bathroom mirror, one hand touching their forehead."
     },
     "50": {
      "photo": "",
-     "second": "A young person yawning over a textbook late at night under a small lamp."
+     "second": "A close detail of the tired young man's heavy-lidded eyes in the dim lamp light, his head nodding over the open textbook."
     },
     "51": {
      "photo": "",
-     "second": "An adult sleeping peacefully in the dark bedroom with the alarm clock softly glowing on the nightstand."
+     "second": "A person sleeping soundly under a warm blanket in the dark peaceful bedroom, the alarm clock glowing softly on the nightstand."
     },
     "52": {
      "photo": "",
-     "second": "Close-up of the tired person by the glowing apartment window, rubbing their eyes in the late night."
+     "second": "A close view through the glowing apartment window of the tired person sitting on the edge of the bed, unable to sleep."
     },
     "53": {
      "photo": "",
-     "second": "A Wi-Fi router blinking in a dark bedroom while a person scrolls their phone under the blanket."
+     "second": "A close detail of a hand holding the glowing smartphone above the pillow in the dark bedroom at midnight."
     },
     "54": {
      "photo": "",
-     "second": "A person sleeping peacefully while soft glowing memory lights drift down and settle into their head."
+     "second": "A person sleeping peacefully as soft glowing threads of light settle into a calm brain shape above their head."
     },
     "55": {
      "photo": "",
-     "second": "A student slumped over textbooks at dawn after an all-night study session, coffee cups around them."
+     "second": "A student asleep on scattered exam notes at dawn, while faint glowing memories drift away unsettled."
     },
     "56": {
      "photo": "",
-     "second": "A 1920s researcher in a waistcoat watching a sleeping volunteer in a vintage laboratory."
+     "second": "Two 1920s researchers in suits and white coats at a wooden desk, comparing handwritten notes beside a sleeping volunteer on a cot."
     },
     "57": {
      "photo": "",
-     "second": "Close-up of the tired student's head nodding forward over notes under the dim desk lamp."
+     "second": "The same tired student rubbing their eyes under the dim desk lamp, notes slipping from their hand."
     },
     "58": {
      "photo": "",
-     "second": "A weary factory worker on the late shift rubbing his eyes beside heavy machinery."
+     "second": "A close detail of a weary night-shift worker in a hard hat yawning beside heavy machinery on the factory floor."
     },
     "59": {
      "photo": "",
-     "second": "A bright glowing brain surrounded by sparkling light, symbolising renewed sharpness."
+     "second": "A confident person standing in morning light with a bright glowing brain outline above their head, ready to begin."
     },
     "6": {
      "photo": "",
-     "second": "A person in a busy room surrounded by glowing phone screens, a faint fragile memory light fading before it can form."
+     "second": "A busy person at a cluttered desk surrounded by a glowing phone, a coffee cup and late-night lamp light, looking thoughtful about their lifestyle."
     },
     "60": {
      "photo": "",
-     "second": "A hand reaching for an apple beside the glass of water on the sunlit kitchen counter."
+     "second": "A close detail of a hand picking a fresh apple from the fruits beside the glass of water on the sunlit counter."
     },
     "61": {
      "photo": "",
-     "second": "Close-up of the hand writing recalled points on the blank sheet beside the closed book."
+     "second": "A close detail of a hand writing recalled points on the blank sheet of paper, the closed book resting beside it."
     },
     "62": {
      "photo": "Francis Bacon portrait",
-     "second": "A seventeenth-century English scholar in a ruff collar writing with a quill by candlelight."
+     "second": "A seventeenth-century scholar in a dark robe and ruff collar writing with a quill by candlelight at a wooden desk."
     },
     "63": {
      "photo": "",
-     "second": "A student closing a textbook and confidently answering a practice quiz while classmates write nearby."
+     "second": "A student in the same classroom smiling as they finish a practice quiz, pen set down beside the page."
     },
     "64": {
      "photo": "",
-     "second": "The Indian student closing the book and quietly speaking to themselves, recalling what they just learned."
+     "second": "The same Indian student with the book closed on the desk, mouthing answers to himself while counting on his fingers."
     },
     "65": {
      "photo": "",
-     "second": "The Indian student crossing out a wrong answer and rewriting it with a determined expression."
+     "second": "The same Indian student crossing out a mistake and rewriting it with determination, the closed book beside him."
     },
     "66": {
      "photo": "",
-     "second": "A hand marking a circle on the desk calendar, with a pile of flashcards nearby."
+     "second": "A close detail of a hand drawing a circle around a date on the desk calendar with a pen, without visible numbers."
     },
     "67": {
      "photo": "",
-     "second": "A hand pulling a flashcard from one of the small wooden boxes for a quick review."
+     "second": "A hand pulling a single flashcard from one of the small wooden boxes for a quick review session."
     },
     "68": {
      "photo": "",
-     "second": "A person lying in bed in the morning, eyes closed, trying to recall what they learned the day before."
+     "second": "A person waking in the morning, sitting up in bed with eyes closed, trying to recall what they learned the day before."
     },
     "69": {
      "photo": "",
-     "second": "A hand placing a smartphone on a shelf in another room, the door half closed behind it."
+     "second": "A hand placing a smartphone on a shelf in another room before closing the door behind it."
     },
     "7": {
      "photo": "",
-     "second": "Close-up of a piece of chalk resting on the ledge of the clean chalkboard in the soft library lighting."
+     "second": "A hand holding a piece of chalk near the clean chalkboard in the softly lit library, chalk dust drifting in the light."
     },
     "70": {
      "photo": "",
-     "second": "A person working calmly at the clean wooden desk, fully absorbed in the notebook."
+     "second": "A person sitting at the clean wooden desk fully absorbed in writing in the notebook, calm and focused."
     },
     "71": {
      "photo": "",
-     "second": "A person seated in the spotlight at the clear workspace, writing with deep concentration."
+     "second": "A close detail of hands working on a single task inside the bright spotlight, with everything around them in soft darkness."
     },
     "72": {
      "photo": "",
-     "second": "A person sleeping soundly under a soft blanket in the moonlit bedroom."
+     "second": "A person sleeping deeply under a cozy blanket in the same moonlit bedroom, the curtains drawn."
     },
     "73": {
      "photo": "",
-     "second": "Close-up of running shoes on the green park trail, golden morning light behind them."
+     "second": "A close detail of running shoes striking the green park trail in golden morning light."
     },
     "74": {
      "photo": "",
-     "second": "An Indian elder walking briskly along a tree-lined park path in the early morning sun."
+     "second": "An older person walking leisurely along the same green park trail in the morning sun, smiling."
     },
     "75": {
      "photo": "",
-     "second": "Tangled glowing wires knotted around a brain, with a hand beginning to unravel them."
+     "second": "A close detail of the face-down phone on the far table in the dark bedroom while the sleeper rests peacefully in the background."
     },
     "76": {
      "photo": "",
-     "second": "A person smiling at the tidy work table, reading easily beside the glowing lightbulb."
+     "second": "A refreshed person sitting at the tidy work table reading the open books with bright, alert eyes."
     },
     "77": {
      "photo": "",
-     "second": "A person in bed at night setting their phone aside on the nightstand and smiling before sleep."
+     "second": "A smiling person resting a phone on a bedside table at night, with a cozy bed ready behind them."
     },
     "8": {
      "photo": "",
-     "second": "Close-up of glowing neural pathways in the brain where a bright connection is cut by a jagged digital spark from a phone."
+     "second": "A close detail of glowing neural pathways in the brain breaking apart where a bright smartphone signal wave crosses them."
     },
     "9": {
      "photo": "",
-     "second": "Close-up of the stethoscope on the consultation desk beside a chart of the brain, warm sunlight across the wood."
+     "second": "A doctor's hand resting on a stethoscope beside blank medical charts on the same sunlit consultation desk."
     }
    },
-   "tag": "54bed5bcc489"
+   "tag": "bd65bde550d5"
   },
   "sound": "track",
   "watch": {
@@ -790,7 +797,8 @@
    1,
    3,
    13
-  ]
+  ],
+  "yt_id": "o1KebHef1Lk"
  },
  "kind": "long",
  "publish_day": "2026-12-16",
@@ -926,7 +934,7 @@
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "thinking",
+     "prompt": "thinking. Show a person absorbed in endless phone scrolling while life passes around them, looking distracted and absent.",
      "type": "avatar"
     },
     "vo": "Asliyat yeh hai ki hamari memory gayab nahi ho rahi, balki hamara lifestyle memory banne hi nahi de raha."
@@ -986,7 +994,7 @@
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "A close up illustration of a human eye reflecting a lecture slide, bright and focused. Show a close-up of a focused eye looking at a task, with a plain soft reflection and no text.",
+     "prompt": "A close up illustration of a human eye reflecting a lecture slide, bright and focused. Show a close-up of a focused eye looking at a task, with a plain soft reflection and no text. Show one clean extreme close-up of a focused human eye, with no split or second face.",
      "type": "art"
     },
     "vo": "Memory ka pehla step hota hai attention, yaani dhyan. Agar dhyan nahi diya, toh dimaag use save hi nahi karega."
@@ -1010,7 +1018,7 @@
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "Glass spheres slipping and falling from hands onto a table, shattered reflections of phone screens",
+     "prompt": "Glass spheres slipping and falling from hands onto a table, shattered reflections of phone screens. Show a small glass jar overflowing with marbles beside a person juggling a phone and work, as a metaphor for limited working memory filling fast.",
      "type": "art"
     },
     "vo": "Jab hum phone chalate hue saath mein kaam karte hain, toh yeh chhoti si jagah bahut jaldi bhar jaati hai."
@@ -1077,7 +1085,7 @@
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "A digital timer displaying precision milliseconds next to a glowing human brain graphic. Show a person at a reaction-time test pressing a button while a phone notification lights up beside them, with no readable numbers.",
+     "prompt": "A digital timer displaying precision milliseconds next to a glowing human brain graphic. Show a person at a reaction-time test pressing a button while a phone notification lights up beside them, with no readable numbers. Show the reaction-time test with the screen displaying only a simple graphic, such as a brain icon or a light, with no numbers or letters.",
      "type": "art"
     },
     "vo": "Lekin scientific testing mein dekha gaya ki heavy multitaskers distraction aane par doosron se 0.08 seconds slow respond karte hain."
@@ -1242,7 +1250,7 @@
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "Faded chalk writings on a blackboard where only a few faint formulas remain visible. Show an open notebook whose pages gradually fade to blank, with no readable writing.",
+     "prompt": "Faded chalk writings on a blackboard where only a few faint formulas remain visible. Show an open notebook whose pages gradually fade to blank, with no readable writing. Show the open notebook on a desk in front of a blank or softly blurred chalkboard with no writing.",
      "type": "art"
     },
     "vo": "Aur bina kisi revision ke, ek hafte ke baad dimaag mein sirf lagbhag 15 percent information hi bachti hai."
@@ -1264,7 +1272,7 @@
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "A person smiling in relief while closing a thick hardbound book at a sunlit wooden desk. Show the same woman reading a book at a wooden table as one seamless image with no band or text on the cover.",
+     "prompt": "A person smiling in relief while closing a thick hardbound book at a sunlit wooden desk. Show the same woman reading a book at a wooden table as one seamless image with no band or text on the cover. Show a single woman reading a book at a table, looking slightly puzzled as she tries to recall it.",
      "type": "art"
     },
     "vo": "Iska matlab agar aap do din pehle padhi kitaab ka content bhool rahe hain, toh aapka dimaag kharab nahi hai."
@@ -1480,7 +1488,7 @@
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "An archival 1924 laboratory notebook showing memory test scores after sleep versus wakefulness",
+     "prompt": "An archival 1924 laboratory notebook showing memory test scores after sleep versus wakefulness. Show an old 1920s lab notebook with blank or blurred pages and simple hand-drawn graph lines, with no readable letters.",
      "type": "art"
     },
     "vo": "Year 1924 mein pehli systematic study ne confirm kiya tha ki sone ke baad dimaag cheezon ko zyada acche se yaad rakhta hai."
@@ -1505,7 +1513,7 @@
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "A factory shop floor with safety caution signs and workers looking weary during a late shift",
+     "prompt": "A factory shop floor with safety caution signs and workers looking weary during a late shift. Show a whole, unbroken night-shift factory floor with tired workers in safety vests and no signs or lettering.",
      "type": "art"
     },
     "vo": "Neend ki kami ka asar kaam par bhi dikhta hai. Raat ki shift karne walon mein workplace accidents 60 percent zyada paaye gaye hain."
@@ -1541,6 +1549,7 @@
     "vo": "Rule number 1: Passive reading chodiye aur active recall apnaiye."
    },
    {
+    "credit": "Reginald Gray, CC BY-SA 3.0, Wikimedia Commons",
     "facts_used": [
      4,
      31
@@ -1592,7 +1601,7 @@
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "A desk calendar with marked review intervals at day one, day three, and day seven",
+     "prompt": "A desk calendar with marked review intervals at day one, day three, and day seven. Show one complete scene of a desk with a blank calendar that has a few simple circled marks spaced apart, with no letters or numbers.",
      "type": "art"
     },
     "vo": "Rule number 2: Spaced repetition use kijiye. Year 1978 mein Landauer aur Bjork ne iska solid proof diya tha."
@@ -1674,7 +1683,7 @@
     "facts_used": [],
     "visual": {
      "card": null,
-     "prompt": "A person jogging peacefully along a green park trail early in the morning with golden morning rays",
+     "prompt": "A person jogging peacefully along a green park trail early in the morning with golden morning rays. Show a person taking a relaxed, easy walk along a park or forest path.",
      "type": "art"
     },
     "vo": "Roz ki ek chhoti si walk bhi kaafi hai. Badi gym ya mehenga saamaan zaroori nahi."
@@ -1726,7 +1735,7 @@
   },
   "title": "Aapko ab kuch yaad kyun nahi rehta? Wajah aur ilaaj"
  },
- "status": "written",
+ "status": "uploaded",
  "timings": [
   0.0,
   6.72,
@@ -1772,40 +1781,40 @@
   221.93,
   228.075,
   234.518,
-  242.701,
-  250.826,
-  255.866,
-  263.304,
-  271.593,
-  277.528,
-  282.894,
-  288.076,
-  292.774,
-  297.676,
-  303.942,
-  308.867,
-  314.554,
-  320.714,
-  327.061,
-  333.239,
-  338.025,
-  342.782,
-  346.854,
-  354.495,
-  362.006,
-  368.259,
-  373.54,
-  380.337,
-  387.284,
-  393.836,
-  398.612,
-  403.248,
-  409.208,
-  415.754,
-  423.017,
-  427.156,
-  432.829,
-  438.372
+  241.738,
+  249.863,
+  254.903,
+  262.341,
+  270.63,
+  276.565,
+  281.931,
+  287.113,
+  291.811,
+  296.713,
+  302.979,
+  307.904,
+  313.591,
+  319.751,
+  326.098,
+  332.276,
+  337.062,
+  341.819,
+  345.891,
+  353.532,
+  361.042,
+  367.295,
+  372.576,
+  379.374,
+  386.321,
+  392.872,
+  397.649,
+  402.285,
+  408.245,
+  414.791,
+  422.054,
+  426.193,
+  431.866,
+  437.408
  ],
  "topic": {
   "allowed_sources": [
@@ -1824,6 +1833,7 @@
   "hooks": [],
   "id": "founder-2026-12-16-sglearning-long",
   "locked": true,
+  "look": "claymation",
   "summary": "Why people feel they cannot remember things any more, and what helps: how memory is made (attention, encoding, sleep's role in fixing it), what the research says about phones and constant switching, the 'Google effect' of not storing what we can look up, stress and poor sleep, and what is normal forgetting against a sign to see a doctor. Then the fixes that have evidence: spaced repetition, recalling instead of re-reading, sleep, exercise, one task at a time. Our own research and telling. This is general knowledge, not medical advice: say so once, name no medicine or supplement, and check each study against the journal.",
   "target_minutes": 12,
   "title": "Aapko ab kuch yaad kyun nahi rehta? Wajah aur ilaaj",
@@ -1831,6 +1841,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-16T10:41:34+00:00",
+ "updated": "2026-12-16T12:19:52+00:00",
  "writer": "claude-session"
 }
