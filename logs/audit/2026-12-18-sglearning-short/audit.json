@@ -1,0 +1,27 @@
+{
+ "score": 6,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 39,
+   "kind": "picture-words",
+   "what": "Narration references a sandwich experiment, but footage displays Indian wedding desserts.",
+   "fix": "Replace visuals with sandwich imagery or relevant study graphics."
+  },
+  {
+   "at": 74,
+   "kind": "picture-words",
+   "what": "Narration discusses WHO sugar guidelines while visual shows plain water pouring into a glass.",
+   "fix": "Show sugar intake, measured sugar spoons, or dietary graphics."
+  },
+  {
+   "at": 54,
+   "kind": "picture-words",
+   "what": "Script lists thaali items ending with halwa, but visual displays jalebi frying.",
+   "fix": "Align footage with a traditional thaali or halwa."
+  }
+ ],
+ "strongest": "The hook effectively connects an everyday dining habit to sensory-specific satiety.",
+ "weakest": "Stock footage disconnect during the scientific experiment references weakens visual credibility.",
+ "lines_heard": 14
+}

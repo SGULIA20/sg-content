@@ -154,17 +154,114 @@
  ],
  "id": "2026-12-18-sglearning-short",
  "ids": {
+  "audit": {
+   "faults": 3,
+   "score": 6,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-12-16",
    "drafts": 1,
    "research": 2
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.153696,
+   "inr": 3.0,
+   "usd": 0.214836,
    "voice": 14
   },
-  "drafts": 1
+  "drafts": 1,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.04,
+    "luma": 90.0
+   },
+   "cuts_per_10s": 2.6,
+   "dark_share": 0.03,
+   "lifted": 1.212,
+   "luma": 104.8,
+   "seconds": 95,
+   "slow": [
+    [
+     1,
+     0.61
+    ],
+    [
+     2,
+     0.67
+    ],
+    [
+     3,
+     0.55
+    ],
+    [
+     4,
+     0.61
+    ],
+    [
+     5,
+     0.57
+    ],
+    [
+     7,
+     0.49
+    ],
+    [
+     8,
+     0.69
+    ],
+    [
+     9,
+     0.56
+    ],
+    [
+     10,
+     0.54
+    ],
+    [
+     12,
+     0.66
+    ]
+   ]
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Somewhere Sunny (ver 2)"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 0,
+   "photos": 0,
+   "repainted": [],
+   "seconds": []
+  },
+  "redraw_asks": [],
+  "scene_clips": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "seconds": [],
+  "sound": "track",
+  "watch": {
+   "best_change": "Make the first second visual match the hook: a full stomach and plate, plus a gulab jamun, with the question on screen.",
+   "issues": 7,
+   "opening": 6,
+   "verdict": "fix"
+  },
+  "watch_redo": []
  },
  "kind": "short",
  "publish_day": "2026-12-18",
@@ -176,7 +273,8 @@
   "no usable topic (for a mythology Short: its long is not made yet)",
   "no usable topic (for a mythology Short: its long is not made yet)",
   "topic record cleared so his locked topic is picked again (the engine counted its own topic as already used)",
-  "waiting for the founder's moving clips until 17 Dec 18:30 UTC; then the scenes without a clip are painted once"
+  "waiting for the founder's moving clips until 17 Dec 18:30 UTC; then the scenes without a clip are painted once",
+  "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: picture-words: Narration references a sandwich experiment, but footage displays Indian wedding desserts. -> Replace visuals with sandwich imagery or relevant study graphics.; picture-words: Narration discusses WHO sugar guidelines while visual shows plain water pouring into a glass. -> Show sugar intake, measured sugar spoons, or dietary graphics.; picture-words: Script lists thaali items ending with halwa, but visual displays jalebi frying. -> Align footage with a traditional thaali or halwa."
  ],
  "script": {
   "captions": {
@@ -412,8 +510,23 @@
   },
   "title": "Pet *bhara* phir bhi meetha kyun? 🍮"
  },
- "status": "voiced",
- "timings": [],
+ "status": "held",
+ "timings": [
+  0.0,
+  6.551,
+  12.538,
+  19.858,
+  26.428,
+  33.46,
+  38.939,
+  47.072,
+  52.858,
+  60.008,
+  67.399,
+  74.008,
+  80.088,
+  85.662
+ ],
  "topic": {
   "allowed_sources": [
    "nih.gov",
@@ -439,6 +552,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-16T14:31:09+00:00",
+ "updated": "2026-12-16T15:14:00+00:00",
  "writer": "claude"
 }

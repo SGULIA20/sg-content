@@ -1,0 +1,87 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,422,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.29,Default,,0,0,0,,Pet bhar jaaye toh bhookh khatam,
+Dialogue: 0,0:00:01.29,0:00:02.77,Default,,0,0,0,,yeh baat poori sach nahi hai.
+Dialogue: 0,0:00:02.77,0:00:04.44,Default,,0,0,0,,Daawat ke baad bhi gulab jamun
+Dialogue: 0,0:00:04.44,0:00:06.10,Default,,0,0,0,,ki jagah kahan se aati hai?
+Dialogue: 0,0:00:06.55,0:00:07.98,Default,,0,0,0,,Aapka pet bhara hota hai,
+Dialogue: 0,0:00:07.98,0:00:09.59,Default,,0,0,0,,lekin bhookh poore pet ki nahi,
+Dialogue: 0,0:00:09.59,0:00:10.84,Default,,0,0,0,,sirf us swaad ki band hoti
+Dialogue: 0,0:00:10.84,0:00:12.09,Default,,0,0,0,,hai jo aap kha rahe the.
+Dialogue: 0,0:00:12.54,0:00:15.36,Default,,0,0,0,,Scientists ise sensory-specific satiety kehte hain,
+Dialogue: 0,0:00:15.36,0:00:16.59,Default,,0,0,0,,yaani ek hi swaad baar baar
+Dialogue: 0,0:00:16.59,0:00:18.35,Default,,0,0,0,,khaane se dimaag ko uska mazaa
+Dialogue: 0,0:00:18.35,0:00:19.41,Default,,0,0,0,,kam lagne lagta hai.
+Dialogue: 0,0:00:19.86,0:00:20.20,Default,,0,0,0,,Toh dal,
+Dialogue: 0,0:00:20.20,0:00:20.54,Default,,0,0,0,,sabzi,
+Dialogue: 0,0:00:20.54,0:00:22.07,Default,,0,0,0,,roti ka namkeen swaad thak jaata
+Dialogue: 0,0:00:22.07,0:00:22.24,Default,,0,0,0,,hai,
+Dialogue: 0,0:00:22.24,0:00:23.94,Default,,0,0,0,,lekin meetha abhi tak chakha hi
+Dialogue: 0,0:00:23.94,0:00:24.28,Default,,0,0,0,,nahi,
+Dialogue: 0,0:00:24.28,0:00:25.98,Default,,0,0,0,,isliye uski bhookh taaza rehti hai.
+Dialogue: 0,0:00:26.43,0:00:27.52,Default,,0,0,0,,Yeh baat nayi nahi hai.
+Dialogue: 0,0:00:27.52,0:00:29.17,Default,,0,0,0,,French scientist Jacques Le Magnen ne
+Dialogue: 0,0:00:29.17,0:00:31.18,Default,,0,0,0,,1956 mein pehli baar dekha ki
+Dialogue: 0,0:00:31.18,0:00:32.46,Default,,0,0,0,,ek swaad se mann kaise bhar
+Dialogue: 0,0:00:32.46,0:00:33.01,Default,,0,0,0,,jaata hai.
+Dialogue: 0,0:00:33.46,0:00:35.14,Default,,0,0,0,,Baad mein Barbara Rolls aur Edmund
+Dialogue: 0,0:00:35.14,0:00:36.25,Default,,0,0,0,,Rolls ne isko naam diya,
+Dialogue: 0,0:00:36.25,0:00:37.56,Default,,0,0,0,,aur phir khaane ki mez par
+Dialogue: 0,0:00:37.56,0:00:38.49,Default,,0,0,0,,ise aazmaya gaya.
+Dialogue: 0,0:00:38.94,0:00:40.95,Default,,0,0,0,,Ek experiment mein logon ko sandwich
+Dialogue: 0,0:00:40.95,0:00:41.32,Default,,0,0,0,,mile,
+Dialogue: 0,0:00:41.32,0:00:42.78,Default,,0,0,0,,ek hi filling wale nahi,
+Dialogue: 0,0:00:42.78,0:00:44.43,Default,,0,0,0,,balki 4 alag filling wale.
+Dialogue: 0,0:00:44.43,0:00:44.98,Default,,0,0,0,,Nateeja?
+Dialogue: 0,0:00:44.98,0:00:46.62,Default,,0,0,0,,Log 33 percent zyada kha gaye.
+Dialogue: 0,0:00:47.07,0:00:48.69,Default,,0,0,0,,Doosre experiment mein ek dish ki
+Dialogue: 0,0:00:48.69,0:00:50.47,Default,,0,0,0,,jagah 4 course ka khaana parosa
+Dialogue: 0,0:00:50.47,0:00:50.63,Default,,0,0,0,,gaya.
+Dialogue: 0,0:00:50.63,0:00:52.09,Default,,0,0,0,,Is baar log 60 percent zyada
+Dialogue: 0,0:00:52.09,0:00:52.41,Default,,0,0,0,,kha gaye.
+Dialogue: 0,0:00:52.86,0:00:54.95,Default,,0,0,0,,Apni shaadi ki thaali yaad kijiye:
+Dialogue: 0,0:00:54.95,0:00:55.37,Default,,0,0,0,,paneer,
+Dialogue: 0,0:00:55.37,0:00:55.58,Default,,0,0,0,,dal,
+Dialogue: 0,0:00:55.58,0:00:56.00,Default,,0,0,0,,raita,
+Dialogue: 0,0:00:56.00,0:00:56.42,Default,,0,0,0,,pulao,
+Dialogue: 0,0:00:56.42,0:00:57.05,Default,,0,0,0,,phir halwa.
+Dialogue: 0,0:00:57.05,0:00:58.30,Default,,0,0,0,,Har naya swaad bhookh ka naya
+Dialogue: 0,0:00:58.30,0:00:59.56,Default,,0,0,0,,darwaza kholta hai.
+Dialogue: 0,0:01:00.01,0:01:01.70,Default,,0,0,0,,Par meetha sabse zyada kyun kheenchta
+Dialogue: 0,0:01:01.70,0:01:01.87,Default,,0,0,0,,hai?
+Dialogue: 0,0:01:01.87,0:01:03.90,Default,,0,0,0,,Robinson aur Berridge ki theory kehti
+Dialogue: 0,0:01:03.90,0:01:04.07,Default,,0,0,0,,hai,
+Dialogue: 0,0:01:04.07,0:01:05.59,Default,,0,0,0,,kisi cheez ko chahna aur pasand
+Dialogue: 0,0:01:05.59,0:01:05.93,Default,,0,0,0,,karna,
+Dialogue: 0,0:01:05.93,0:01:06.95,Default,,0,0,0,,dimaag mein alag hai.
+Dialogue: 0,0:01:07.40,0:01:08.42,Default,,0,0,0,,Isliye pet bhara ho,
+Dialogue: 0,0:01:08.42,0:01:09.79,Default,,0,0,0,,phir bhi mann meetha chahta reh
+Dialogue: 0,0:01:09.79,0:01:10.31,Default,,0,0,0,,sakta hai.
+Dialogue: 0,0:01:10.31,0:01:11.85,Default,,0,0,0,,Par dimaag meethe ke liye aisa
+Dialogue: 0,0:01:11.85,0:01:12.36,Default,,0,0,0,,kyun bana,
+Dialogue: 0,0:01:12.36,0:01:13.56,Default,,0,0,0,,yeh abhi tay nahi hai.
+Dialogue: 0,0:01:14.01,0:01:14.73,Default,,0,0,0,,WHO kehta hai,
+Dialogue: 0,0:01:14.73,0:01:15.82,Default,,0,0,0,,din bhar ki free sugar,
+Dialogue: 0,0:01:15.82,0:01:17.46,Default,,0,0,0,,yaani upar se daali meethas,
+Dialogue: 0,0:01:17.46,0:01:18.91,Default,,0,0,0,,lagbhag 25 gram se kam ho
+Dialogue: 0,0:01:18.91,0:01:19.64,Default,,0,0,0,,toh aur behtar.
+Dialogue: 0,0:01:20.09,0:01:21.23,Default,,0,0,0,,Yeh sirf 6 chammach hai.
+Dialogue: 0,0:01:21.23,0:01:23.12,Default,,0,0,0,,Aur India mein diabetes pehle hi
+Dialogue: 0,0:01:23.12,0:01:25.02,Default,,0,0,0,,10.1 crore logon tak pahunch chuki
+Dialogue: 0,0:01:25.02,0:01:25.21,Default,,0,0,0,,hai.
+Dialogue: 0,0:01:25.66,0:01:26.99,Default,,0,0,0,,Meetha pet nahi maangta,
+Dialogue: 0,0:01:26.99,0:01:27.94,Default,,0,0,0,,naya swaad maangta hai.
+Dialogue: 0,0:01:27.94,0:01:29.47,Default,,0,0,0,,Aapke ghar mein khaane ke baad
+Dialogue: 0,0:01:29.47,0:01:30.61,Default,,0,0,0,,meetha roz chalta hai,
+Dialogue: 0,0:01:30.61,0:01:31.94,Default,,0,0,0,,ya sirf mehmaan aane par?
