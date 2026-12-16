@@ -1,0 +1,46 @@
+{
+ "channel": "sglearning",
+ "facts": [],
+ "id": "2026-12-18-sglearning-short",
+ "ids": {
+  "budget": {
+   "day": "2026-12-16",
+   "research": 1
+  }
+ },
+ "kind": "short",
+ "publish_day": "2026-12-18",
+ "reasons": [
+  "try 1: empty reply from the research model",
+  "no usable topic (for a mythology Short: its long is not made yet)"
+ ],
+ "script": null,
+ "status": "failed-topic",
+ "timings": [],
+ "topic": {
+  "allowed_sources": [
+   "nih.gov",
+   "who.int",
+   "nature.com",
+   "science.org",
+   "nasa.gov",
+   "britannica.com",
+   "en.wikipedia.org",
+   "smithsonianmag.com",
+   "ourworldindata.org",
+   "rbi.org.in",
+   "a university or museum page"
+  ],
+  "follows": "The founder's choice (6 Dec 2026: 'All approved. Go with all topics', on Claude's thirty everyday why-questions). Replaces: Skibidi Toilet kisne banaya, aur itna viral kyun hua?.",
+  "hooks": [],
+  "id": "founder-2026-12-18-sglearning-short-why",
+  "locked": true,
+  "summary": "Why dessert fits when we are full: sensory-specific satiety, the brain's reward signal for sugar, and why our ancestors' bodies prized it. Our own research; check each claim against the study or record named, and say where the answer is not settled.",
+  "target_minutes": null,
+  "title": "Bhookh na ho tab bhi meetha kyun khaate hain?",
+  "viral": true,
+  "weekly": true
+ },
+ "updated": "2026-12-16T11:40:46+00:00",
+ "writer": ""
+}
