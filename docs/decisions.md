@@ -468,3 +468,4 @@ line here (who, date) in the same change. Newest first.
 - Japan money habits long (Learning, 18 Dec) script approved as written (founder, 16 Dec 2026: 'Japan yes'); topic.script_ok set so it is voiced and painted now.
 - Gita long (SG-MYTH, 19 Dec) script approved as written (founder, 16 Dec 2026: 'GITA yes'); topic.script_ok set so it is voiced and painted now.
 - 17 Dec 2026 (founder): 'Yes change engine, build all with clips now': a Short whose 6 clips are all in is built up to 7 days ahead, not only 3; voice cap 250 and picture cap ₹500 for the Pacific day 17 Dec (ends 09:00 WAT 18 Dec).
+- 17 Dec 2026 (founder): 'Saved clips till 22 Dec, so schedule all long and shorts on YouTube and insta till 22 Dec': longs up to 22 Dec (money, Great Zimbabwe) go ahead without waiting for a script read.
