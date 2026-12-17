@@ -364,10 +364,17 @@
    "drafts": 2,
    "research": 1
   },
+  "captions": {
+   "en": "AUieDaZv6f8Blbg8mMDrCTdu-wURVMxiC4vJ-MSHgUHQYziPW8Ak-oRB",
+   "gu": "AUieDaaAPcBmWTVk4teGjHhsK59nN6V656pi_B9xk9PZKb47oBqxhA8fFbbEhoCIYi1wBomc_Fk",
+   "hi": "AUieDaZNxdrBdGIjcdnmezGYZz5cCLdErAls16zpC8mn4Hzo2zSAjmXH4J7xayounS-NHQQ",
+   "mr": "AUieDaZecqXuHWdXdLvQebdhR_X9J_Lsr4c9c4F2cisRkM22H9UGeLvxH1Leatu8s9Q",
+   "ta": "AUieDabvyoUSeNe_BreY2XHSyy8fayDval1K2QJXlncMjOQ-XVMJhY2WPxEFaIpYEn4"
+  },
   "cost": {
-   "inr": 139.5,
-   "usd": 1.323328,
-   "voice": 65
+   "inr": 160.5,
+   "usd": 1.802948,
+   "voice": 69
   },
   "drafts": 2,
   "look": {
@@ -383,73 +390,46 @@
    "title": "Somewhere Sunny (ver 2)"
   },
   "pictures": {
-   "asks": [],
-   "lifted": 28,
+   "asks": [
+    {
+     "prompt": "Photorealistic wide view of an Indian city crossing at night, rows of glowing shops with small payment speaker boxes on their counters, pavement below. Show the busy Indian night street with plain, unlettered shop signs or signs too blurred to read.",
+     "scene": 50
+    },
+    {
+     "prompt": "Photorealistic Indian chai stall at dawn, the vendor pouring tea from height into glasses, customers waiting, steam in the light, road below. Show the chai tapri scene with plain, unlettered boards or no signboards at all.",
+     "scene": 62
+    },
+    {
+     "prompt": "Photorealistic Indian home entrance at evening, a purse, a set of keys and a steel tiffin on a small shelf by the door, warm light, tiled floor below. Show the Indian home entrance with a plain doormat and a blank nameplate with no letters.",
+     "scene": 64
+    }
+   ],
+   "lifted": 23,
    "photos": 1,
    "repainted": [
     {
-     "id": "00a",
-     "problem": "The banknotes carry garbled printed text and do not look like Indian ₹500 notes. A blurred duplicate strip runs across the bottom of the frame."
-    },
-    {
      "id": "04a",
-     "problem": "The black box is not a phone, there is no paper money, and a duplicated landscape strip runs across the bottom."
+     "problem": "The bottom of the image is a broken repeated strip of the landscape, and the black box does not read as a phone, so the grain-to-phone sequence is unclear."
     },
     {
      "id": "14a",
-     "problem": "Sardis appears as a modern town with modern houses and a brightly lit modern building, wrong for 6th-century BCE Lydia."
+     "problem": "The town looks like a modern Mediterranean village with multi-storey houses, not ancient Lydian Sardis."
     },
     {
-     "id": "22a",
-     "problem": "The scene shows a medieval Rajasthani hill fort and Rajput-style red turbans, wrong for the Sunga period of the 2nd century BCE."
-    },
-    {
-     "id": "24a",
-     "problem": "The street has signs with written Chinese characters, and some men wear Western fedora-style hats wrong for Song China."
-    },
-    {
-     "id": "30a",
-     "problem": "The vault door shows readable text 'SECURITY TRUST CO. 1964'."
-    },
-    {
-     "id": "32a",
-     "problem": "The gold bar has engraved lettering."
-    },
-    {
-     "id": "34a",
-     "problem": "Readable signs ('CANNED FOODS', 'SOUPS', 'VEGETABLES') and can labels show written text."
-    },
-    {
-     "id": "44a",
-     "problem": "The ledger spine shows lettering, and a blurred duplicate strip runs across the bottom."
+     "id": "42a",
+     "problem": "The mailbox shows written numbers ('1458')."
     },
     {
      "id": "46a",
-     "problem": "The jar label and the QR stand carry printed text, and a duplicated strip runs across the bottom."
+     "problem": "A white horizontal glitch line runs across the whole image."
+    },
+    {
+     "id": "48a",
+     "problem": "A wide blank white band cuts across the middle of the picture, and the product packets carry written letters."
     }
    ],
    "seconds": [
-    4,
-    6,
-    8,
-    12,
-    16,
-    18,
-    20,
-    22,
-    24,
-    26,
-    28,
-    34,
-    36,
-    38,
-    40,
-    42,
-    48,
-    50,
-    52,
-    58,
-    62
+    38
    ]
   },
   "redraw_asks": [
@@ -471,27 +451,7 @@
    }
   ],
   "seconds": [
-   4,
-   6,
-   8,
-   12,
-   16,
-   18,
-   20,
-   22,
-   24,
-   26,
-   28,
-   34,
-   36,
-   38,
-   40,
-   42,
-   48,
-   50,
-   52,
-   58,
-   62
+   38
   ],
   "shotplan": {
    "scenes": {
@@ -770,7 +730,8 @@
    1,
    11,
    19
-  ]
+  ],
+  "yt_id": "38dQNRtC3As"
  },
  "kind": "long",
  "publish_day": "2026-12-21",
@@ -900,7 +861,7 @@
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "Photorealistic still life on a rough stone ledge: a jute sack of wheat, a small pile of old silver coins and a small blank modern payment speaker box side by side, golden evening light, plain stone below. Show a grain sack, a few gold coins, a paper banknote and a smartphone in a row on the stone ledge, as one clean frame.",
+     "prompt": "Photorealistic still life on a rough stone ledge: a jute sack of wheat, a small pile of old silver coins and a small blank modern payment speaker box side by side, golden evening light, plain stone below. Show a grain sack, a few gold coins, a paper banknote and a smartphone in a row on the stone ledge, as one clean frame. Show one clean, unbroken scene with a grain sack, gold coins, a paper banknote and a smartphone showing a payment screen in a row on a stone ledge.",
      "type": "art"
     },
     "vo": "Yeh kahani bharose ki hai. Insaan ne pehle anaaj ka bora chhoda, phir sona chhoda, phir kagaz bhi, aur aaj phone par ek payment se dukaan ka hisaab ho jaata hai."
@@ -1020,7 +981,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic wide view of the ancient Lydian capital Sardis at dusk, river plain and hills, oxcarts on a road, quiet fields in the lower part. Show ancient Sardis with mud-brick and stone houses, an acropolis on the hill, and no modern buildings or lights.",
+     "prompt": "Photorealistic wide view of the ancient Lydian capital Sardis at dusk, river plain and hills, oxcarts on a road, quiet fields in the lower part. Show ancient Sardis with mud-brick and stone houses, an acropolis on the hill, and no modern buildings or lights. Show ancient Sardis around 600 BC: mud-brick and stone houses below a fortified acropolis hill, the Pactolus stream and people in ancient Lydian dress.",
      "type": "art"
     },
     "vo": "Lydia ki raajdhani Sardis aur aas-paas ke ilaakon mein yeh ulajhan lagbhag 80 saal chali. Phir raja Croesus ne iska ek seedha ilaaj nikala."
@@ -1305,6 +1266,7 @@
     "vo": "Ek jhatke mein duniya ke paise ki neev hil gayi. Jis dollar ke peeche kal tak sona khada tha, uske peeche ab sirf America ka vaada bacha."
    },
    {
+    "credit": "Geiserich77, CC BY-SA 3.0, Wikimedia Commons",
     "facts_used": [
      31
     ],
@@ -1358,7 +1320,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic 1958 Fresno California street of small houses, a uniformed postman dropping envelopes into mailboxes, bright sunny morning, sidewalk below.",
+     "prompt": "Photorealistic 1958 Fresno California street of small houses, a uniformed postman dropping envelopes into mailboxes, bright sunny morning, sidewalk below. Show the same 1958 Fresno street with a mailman delivering envelopes, with no numbers or writing on the mailbox or anywhere else.",
      "type": "art"
     },
     "vo": "18 September 1958 ko America ke Fresno shahar mein Bank of America ne ek ajeeb kaam kiya. Bina maange, logon ke ghar credit card daak se bhej diye."
@@ -1406,7 +1368,7 @@
     "label": "official",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic Indian chai stall counter with a small QR stand beside glass jars of biscuits, a customer's hand holding up a phone towards it with the screen turned away, steam rising, wooden counter below. Show the chai stall with a customer scanning a plain QR code stand and an unlabeled biscuit jar, as one clean frame with no text.",
+     "prompt": "Photorealistic Indian chai stall counter with a small QR stand beside glass jars of biscuits, a customer's hand holding up a phone towards it with the screen turned away, steam rising, wooden counter below. Show the chai stall with a customer scanning a plain QR code stand and an unlabeled biscuit jar, as one clean frame with no text. Show the same Indian tea stall with a customer scanning the QR stand with a phone, with no lines or artifacts across the picture.",
      "type": "art"
     },
     "vo": "UPI yaani ek aisa raasta, jis par kisi bhi bank ka paisa kisi bhi doosre bank mein, ek QR ya number se, seedha pahunch jaata hai."
@@ -1431,7 +1393,7 @@
     "label": "official",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic Indian kirana shop counter piled with rice sacks, oil tins and biscuit packets, the shopkeeper packing goods into a bag, warm light, counter below.",
+     "prompt": "Photorealistic Indian kirana shop counter piled with rice sacks, oil tins and biscuit packets, the shopkeeper packing goods into a bag, warm light, counter below. Show the same Indian kirana shop as one complete image with no white band, using plain packets and tins with no lettering.",
      "type": "art"
     },
     "vo": "In sab len-den ki kul rakam lagbhag 314 lakh crore rupaye thi. Chai ki tapri se lekar kiraane ki dukaan tak, sab isi raaste se guzra."
@@ -1686,7 +1648,7 @@
   },
   "title": "Paisa kisne banaya? Sikke se UPI tak"
  },
- "status": "voiced",
+ "status": "uploaded",
  "timings": [
   0.0,
   4.662,
@@ -1772,6 +1734,7 @@
   "hooks": [],
   "id": "founder-2026-12-21-sglearning-long-why",
   "locked": true,
+  "look": "claymation",
   "script_ok": true,
   "summary": "The story of money: barter and its problem, the first coins of Lydia and India's punch-marked coins, China's paper money, the gold standard and its end in 1971, cards, and UPI's numbers today. Our own research; check each claim against the study or record named, and say where the answer is not settled.",
   "target_minutes": 12,
@@ -1780,6 +1743,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-17T22:49:09+00:00",
+ "updated": "2026-12-17T23:09:24+00:00",
  "writer": "claude"
 }
