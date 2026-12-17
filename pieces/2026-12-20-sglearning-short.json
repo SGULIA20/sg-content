@@ -154,22 +154,87 @@
  ],
  "id": "2026-12-20-sglearning-short",
  "ids": {
+  "audit": {
+   "faults": 4,
+   "score": 6,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-12-17",
    "drafts": 1,
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.100622,
+   "inr": 18.0,
+   "usd": 0.189062,
    "voice": 13
   },
-  "drafts": 1
+  "drafts": 1,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.03,
+    "luma": 92.2
+   },
+   "cuts_per_10s": 3.4,
+   "dark_share": 0.03,
+   "lifted": 1.184,
+   "luma": 104.6,
+   "seconds": 86,
+   "slow": []
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Sunshine (version 2)"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 4,
+   "photos": 0,
+   "repainted": [
+    {
+     "id": "06a",
+     "problem": "The front truck has clearly readable painted lettering ('HORN PLEASE') across its top."
+    },
+    {
+     "id": "08a",
+     "problem": "The grain sack in the lower left has printed letters on it."
+    }
+   ],
+   "seconds": []
+  },
+  "redraw_asks": [
+   {
+    "prompt": "Photorealistic high overhead drone view of two side-by-side lanes of an Indian expressway: in one lane cars packed tightly bumper to bumper, in the other lane cars moving with wide gaps between them, sharp morning light, clear contrast between the two lanes, no text, no markings with words. Cite the actual study or outlet (e.g., the Redelmeier & Tibshirani study), or drop the tag on these frames.",
+    "scene": 4
+   }
+  ],
+  "scene_clips": [
+   0,
+   1,
+   3,
+   7,
+   9,
+   12
+  ],
+  "seconds": [],
+  "sound": "track",
+  "watch": {
+   "best_change": "Open on a split image of you stuck while the next line or lane visibly moves, with a direct on-screen hook like 'Aapki line hi hamesha slow kyun?', so the first second shows the frustration instead of describing it.",
+   "issues": 2,
+   "opening": 6,
+   "verdict": "fix"
+  },
+  "watch_redo": [
+   4
+  ]
  },
  "kind": "short",
  "publish_day": "2026-12-20",
  "reasons": [
-  "waiting for the founder's moving clips until 19 Dec 18:30 UTC; then the scenes without a clip are painted once"
+  "waiting for the founder's moving clips until 19 Dec 18:30 UTC; then the scenes without a clip are painted once",
+  "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: picture-words: Footage shows pedestrians walking rather than cars changing lanes as discussed. -> Replace with vehicle lane-changing footage.; picture-words: Visual shows illegal shoulder overtaking rather than the mentioned simulation. -> Use lane simulation or controlled highway footage.; quality: Garbled AI text artifacts visible on airport signage. -> Replace or clean up display graphic.; quality: Slight AI motion warping around cashier scanning items. -> Use cleaner footage."
  ],
  "script": {
   "captions": {
@@ -286,7 +351,7 @@
     "label": "Traffic simulation example (reported)",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic low angle shot from the roadside of a single red car briefly overtaking a slow bunched row of trucks on an Indian two-lane highway, late afternoon sun, dust kicked up, no text, no logos",
+     "prompt": "Photorealistic low angle shot from the roadside of a single red car briefly overtaking a slow bunched row of trucks on an Indian two-lane highway, late afternoon sun, dust kicked up, no text, no logos. Show the same red car overtaking the decorated trucks on the rural road, with the truck panels painted in colourful patterns and no letters or words.",
      "type": "art"
     },
     "vo": "Woh khud sirf lagbhag 35 second doosron se aage raha, jabki dono taraf utni hi gaadiyan nikli. Peeche chhootne ka waqt lamba lagta hai."
@@ -308,7 +373,7 @@
     "label": "Loss aversion, Wikipedia",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic close-up of an old brass weighing scale on a kirana shop counter, one pan sinking heavily while the other rises, warm yellow shop light, sacks of grain blurred behind, no text, no numbers",
+     "prompt": "Photorealistic close-up of an old brass weighing scale on a kirana shop counter, one pan sinking heavily while the other rises, warm yellow shop light, sacks of grain blurred behind, no text, no numbers. Show the brass balance scale with grain on the shop counter, with plain unmarked jute sacks in the background and no lettering anywhere.",
      "type": "art"
     },
     "vo": "Upar se dimaag ka khel hai. Research kehti hai ki nuksaan humein barabar ke faayde se lagbhag 2 guna bhaari lagta hai."
@@ -377,8 +442,22 @@
   },
   "title": "Doosri line *tez* kyun lagti hai? 🚗"
  },
- "status": "voiced",
- "timings": [],
+ "status": "held",
+ "timings": [
+  0.0,
+  6.121,
+  11.859,
+  17.312,
+  23.866,
+  30.224,
+  36.439,
+  42.997,
+  51.349,
+  57.761,
+  63.345,
+  70.179,
+  76.545
+ ],
  "topic": {
   "allowed_sources": [
    "nih.gov",
@@ -404,6 +483,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-17T10:54:33+00:00",
+ "updated": "2026-12-17T11:38:53+00:00",
  "writer": "claude"
 }

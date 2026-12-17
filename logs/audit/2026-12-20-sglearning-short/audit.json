@@ -1,0 +1,33 @@
+{
+ "score": 6,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 17,
+   "kind": "picture-words",
+   "what": "Footage shows pedestrians walking rather than cars changing lanes as discussed.",
+   "fix": "Replace with vehicle lane-changing footage."
+  },
+  {
+   "at": 36,
+   "kind": "picture-words",
+   "what": "Visual shows illegal shoulder overtaking rather than the mentioned simulation.",
+   "fix": "Use lane simulation or controlled highway footage."
+  },
+  {
+   "at": 121,
+   "kind": "quality",
+   "what": "Garbled AI text artifacts visible on airport signage.",
+   "fix": "Replace or clean up display graphic."
+  },
+  {
+   "at": 4,
+   "kind": "quality",
+   "what": "Slight AI motion warping around cashier scanning items.",
+   "fix": "Use cleaner footage."
+  }
+ ],
+ "strongest": "The opening retail queue visuals clearly establish the core concept immediately.",
+ "weakest": "The pedestrian street clip disrupts the vehicular traffic context established in the narrative.",
+ "lines_heard": 13
+}
