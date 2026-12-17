@@ -1,0 +1,33 @@
+{
+ "score": 6,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 279,
+   "kind": "respect",
+   "what": "Claymation character distinctly replicates the likeness of Rowan Atkinson / Mr. Bean.",
+   "fix": "Replace with an original, generic stylized character."
+  },
+  {
+   "at": 404,
+   "kind": "picture-words",
+   "what": "Vault visual shows Euro banknotes while voiceover discusses Indian Rupee currency in circulation.",
+   "fix": "Use Indian Rupee notes or neutral currency imagery."
+  },
+  {
+   "at": 428,
+   "kind": "picture-words",
+   "what": "US Dollar bill appears on the scale while discussing Indian Government and RBI inflation targets.",
+   "fix": "Replace US currency visual with Indian Rupee notes or RBI reference."
+  },
+  {
+   "at": 262,
+   "kind": "quality",
+   "what": "Exaggerated AI distortion and uncanny facial warping on the woman in the grocery scene.",
+   "fix": "Regenerate character keyframes for natural expressions."
+  }
+ ],
+ "strongest": "The opening cleanly hooks the viewer by challenging the assumed intrinsic value of a common 500-rupee note.",
+ "weakest": "Stock visuals of foreign banknotes clash directly with the narration regarding Indian monetary statistics.",
+ "lines_heard": 65
+}

@@ -354,23 +354,430 @@
  ],
  "id": "2026-12-21-sglearning-long",
  "ids": {
+  "audit": {
+   "faults": 4,
+   "score": 6,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-12-17",
    "drafts": 2,
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.94786,
-   "voice": 0
+   "inr": 139.5,
+   "usd": 1.323328,
+   "voice": 65
   },
-  "drafts": 2
+  "drafts": 2,
+  "look": {
+   "cuts_per_10s": 2.3,
+   "dark_share": 0.04,
+   "luma": 91.9,
+   "seconds": 508,
+   "slow": []
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Somewhere Sunny (ver 2)"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 28,
+   "photos": 1,
+   "repainted": [
+    {
+     "id": "00a",
+     "problem": "The banknotes carry garbled printed text and do not look like Indian ₹500 notes. A blurred duplicate strip runs across the bottom of the frame."
+    },
+    {
+     "id": "04a",
+     "problem": "The black box is not a phone, there is no paper money, and a duplicated landscape strip runs across the bottom."
+    },
+    {
+     "id": "14a",
+     "problem": "Sardis appears as a modern town with modern houses and a brightly lit modern building, wrong for 6th-century BCE Lydia."
+    },
+    {
+     "id": "22a",
+     "problem": "The scene shows a medieval Rajasthani hill fort and Rajput-style red turbans, wrong for the Sunga period of the 2nd century BCE."
+    },
+    {
+     "id": "24a",
+     "problem": "The street has signs with written Chinese characters, and some men wear Western fedora-style hats wrong for Song China."
+    },
+    {
+     "id": "30a",
+     "problem": "The vault door shows readable text 'SECURITY TRUST CO. 1964'."
+    },
+    {
+     "id": "32a",
+     "problem": "The gold bar has engraved lettering."
+    },
+    {
+     "id": "34a",
+     "problem": "Readable signs ('CANNED FOODS', 'SOUPS', 'VEGETABLES') and can labels show written text."
+    },
+    {
+     "id": "44a",
+     "problem": "The ledger spine shows lettering, and a blurred duplicate strip runs across the bottom."
+    },
+    {
+     "id": "46a",
+     "problem": "The jar label and the QR stand carry printed text, and a duplicated strip runs across the bottom."
+    }
+   ],
+   "seconds": [
+    4,
+    6,
+    8,
+    12,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28,
+    34,
+    36,
+    38,
+    40,
+    42,
+    48,
+    50,
+    52,
+    58,
+    62
+   ]
+  },
+  "redraw_asks": [
+   {
+    "prompt": "Photorealistic extreme close-up of a man's fingers pulling a folded Indian banknote out of a worn brown leather wallet, printed side turned away, warm window light, plain wooden table filling the lower part of the frame. Show a worn leather wallet holding plain stone-grey Indian ₹500 notes with no readable text, and remove the bottom strip. Open on a clear, recognizable ₹500 note in close-up, ideally being held up or flipped to show there's 'nothing behind it'.",
+    "scene": 0
+   },
+   {
+    "prompt": "Photorealistic close view of a vegetable vendor's hand taking a folded banknote over a basket of bright red tomatoes at a busy Indian morning market, soft sunlight, stone ground in the lower part. Cut to a vegetable vendor taking a note from a customer without checking it.",
+    "scene": 1
+   },
+   {
+    "prompt": "Photorealistic ancient Lydian city of Sardis in Anatolia, terraced stone buildings below a rocky hill, citizens in Lydian robes walking, morning sunlight, open stone plaza below. Show ancient electrum or Lydian coins, or an ancient Anatolian mint or market.",
+    "scene": 11
+   },
+   {
+    "prompt": "Photorealistic ancient Indian marketplace, a trader in a dhoti counting small rectangular silver punch-marked coins on a cloth, clay pots around, warm afternoon light, earthen ground below. Show irregular, punch-marked Indian silver coins.",
+    "scene": 19
+   }
+  ],
+  "seconds": [
+   4,
+   6,
+   8,
+   12,
+   16,
+   18,
+   20,
+   22,
+   24,
+   26,
+   28,
+   34,
+   36,
+   38,
+   40,
+   42,
+   48,
+   50,
+   52,
+   58,
+   62
+  ],
+  "shotplan": {
+   "scenes": {
+    "0": {
+     "photo": "",
+     "second": "Photorealistic close view of the same man's hand unfolding the banknote above the worn leather wallet on the wooden table, printed side still turned away, warm window light."
+    },
+    "1": {
+     "photo": "",
+     "second": "Photorealistic view of the vegetable vendor tucking the folded note into a cloth pouch at his waist without looking at it, tomato baskets around him in the morning market."
+    },
+    "10": {
+     "photo": "",
+     "second": "Photorealistic side view from sea level of the container ship's tall hull cutting through calm blue water, spray at the bow."
+    },
+    "11": {
+     "photo": "Sardis ruins Turkey",
+     "second": "Photorealistic view of Lydian citizens in robes gathered at a stone market stall in Sardis, the rocky hill rising behind them in morning sunlight."
+    },
+    "12": {
+     "photo": "Lydian electrum coin",
+     "second": "Photorealistic close-up of a Lydian worker's tongs lifting a freshly struck pale yellow electrum coin off the dark anvil."
+    },
+    "13": {
+     "photo": "",
+     "second": "Photorealistic close-up of the Lydian merchant biting the edge of one pale coin under the oil lamp, frowning, market stall behind."
+    },
+    "14": {
+     "photo": "Sardis ancient city",
+     "second": "Photorealistic view of a crowded Sardis market lane at dusk, Lydian traders arguing over small coins on a stall table."
+    },
+    "15": {
+     "photo": "",
+     "second": "Photorealistic close-up of a Lydian worker's hand placing a gold coin on one side of a small balance against a fixed bronze weight in the mint."
+    },
+    "16": {
+     "photo": "Croeseid gold coin",
+     "second": "Photorealistic macro view of the rough reverse side of the same ancient gold coin showing two punched square marks on dark cloth, raking light."
+    },
+    "17": {
+     "photo": "",
+     "second": "Photorealistic close-up of the robed merchant holding the newly stamped gold coin up to the light in the palace courtyard, the official watching."
+    },
+    "18": {
+     "photo": "",
+     "second": "Photorealistic close-up of a merchant's fingers counting a short row of stamped coins on the same wooden counter, the balance scale pushed aside."
+    },
+    "19": {
+     "photo": "punch-marked coin India",
+     "second": "Photorealistic close-up of an ancient Indian coin maker hammering a small symbol punch onto a silver piece on a stone block, clay pots nearby."
+    },
+    "2": {
+     "photo": "",
+     "second": "Photorealistic close-up of a woman's hands untying a rubber band from a bundle of notes beside the open steel cash box on the cotton bedsheet, warm lamp light."
+    },
+    "20": {
+     "photo": "Kosala punch-marked coin",
+     "second": "Photorealistic view of a dhoti-clad buyer handing a few small silver punch-marked coins to a grain seller in an ancient Indian bazaar, no scale in sight."
+    },
+    "21": {
+     "photo": "Lydian coin",
+     "second": "Photorealistic close-up of the punch-marked silver coin in the same museum case, spotlight catching its punched symbols on dark velvet."
+    },
+    "22": {
+     "photo": "Shunga karshapana coin",
+     "second": "Photorealistic close-up of a turbaned trader on the ancient highway paying a toll keeper with silver coins from a cloth pouch beside a bullock cart."
+    },
+    "23": {
+     "photo": "",
+     "second": "Photorealistic view of a man straining to lift the heavy bulging coin bag off the stone floor of the dim storeroom."
+    },
+    "24": {
+     "photo": "Jiaozi Song dynasty",
+     "second": "Photorealistic close-up of a Song dynasty merchant's hands unfolding a paper slip at a wooden shopfront, a silk-robed buyer waiting in the morning mist."
+    },
+    "25": {
+     "photo": "",
+     "second": "Photorealistic close-up of a Song dynasty customer setting copper coin strings on the clerk's desk while the clerk blows on the wet ink of a slip, lamp light."
+    },
+    "26": {
+     "photo": "Jiaozi paper money",
+     "second": "Photorealistic close-up of a Song dynasty worker lifting a freshly printed sheet off a carved wooden block in the printing hall, soft daylight."
+    },
+    "27": {
+     "photo": "Song dynasty copper coins",
+     "second": "Photorealistic close-up of a Song dynasty merchant's hand picking up the thin paper note, leaving the coin heap behind on the table, warm lamp light."
+    },
+    "28": {
+     "photo": "Song dynasty copper coins",
+     "second": "Photorealistic close-up of the Song dynasty official sliding a paper note across the wooden counter to the customer, the small coin heap kept aside."
+    },
+    "29": {
+     "photo": "",
+     "second": "Photorealistic view of the paper note blown off the desk drifting toward the dark wooden floor of the empty Song dynasty room at dusk."
+    },
+    "3": {
+     "photo": "",
+     "second": "Photorealistic close-up of the bronze balance scale's pans coming level on the dark wooden counter, dust drifting in the beam of light."
+    },
+    "30": {
+     "photo": "",
+     "second": "Photorealistic close-up of a 1960s bank guard's gloved hands lifting one gold bar from the rows inside the open vault, cool light."
+    },
+    "31": {
+     "photo": "Mount Washington Hotel Bretton Woods",
+     "second": "Photorealistic exterior view of the large white 1940s mountain hotel with red roofs below forested peaks, delegates' cars parked in front."
+    },
+    "32": {
+     "photo": "",
+     "second": "Photorealistic close-up of a 1960s official's hands sliding the gold bar into a wooden crate inside the vault, banknote stack beside it."
+    },
+    "33": {
+     "photo": "",
+     "second": "Photorealistic macro close-up of the cracked rusting chain link, flakes of rust falling in the dramatic side light."
+    },
+    "34": {
+     "photo": "",
+     "second": "Photorealistic view of the late-1960s shopper at the checkout looking surprised into her open purse, groceries on the counter."
+    },
+    "35": {
+     "photo": "",
+     "second": "Photorealistic close-up of the father in the 1971 living room leaning forward in his armchair toward the glowing wooden television, lamp light."
+    },
+    "36": {
+     "photo": "",
+     "second": "Photorealistic view of a 1970s customer standing at the shut brass-barred bank window with an envelope in hand, dim light."
+    },
+    "37": {
+     "photo": "",
+     "second": "Photorealistic close-up of a crack running through the base of a tall marble column in the empty bank hall, cold light."
+    },
+    "38": {
+     "photo": "Smithsonian Institution Building",
+     "second": "Photorealistic view of 1971 delegates in winter coats and suits walking up to the red sandstone building's entrance on a grey December day."
+    },
+    "39": {
+     "photo": "",
+     "second": "Photorealistic close-up of a 1970s clerk's hand changing rows of rate cards on a wall board above the exchange counter, cards seen from the back."
+    },
+    "4": {
+     "photo": "",
+     "second": "Photorealistic close-up of a hand lifting one old silver coin off the small pile beside the jute wheat sack on the stone ledge, golden evening light."
+    },
+    "40": {
+     "photo": "",
+     "second": "Photorealistic close-up of dust on an empty steel vault shelf under the hanging bulb, a faint rectangular mark where a gold bar once sat."
+    },
+    "41": {
+     "photo": "",
+     "second": "Photorealistic close-up of a 1950s hand pulling the blank plastic card out of the leather wallet slot, warm light."
+    },
+    "42": {
+     "photo": "Fresno California 1950s",
+     "second": "Photorealistic view of a 1958 woman on her Fresno porch opening an envelope and lifting out a blank plastic card, sunny morning."
+    },
+    "43": {
+     "photo": "",
+     "second": "Photorealistic close-up of the 1950s clerk pressing the plain card in a manual imprint machine at the department store counter."
+    },
+    "44": {
+     "photo": "",
+     "second": "Photorealistic view of a 1950s bank clerk sliding the large ledger back onto a tall shelf of identical ledgers, lamp light."
+    },
+    "45": {
+     "photo": "",
+     "second": "Photorealistic view inside the small Indian town bank branch, a customer at the counter holding up a phone with the screen turned away, morning light."
+    },
+    "46": {
+     "photo": "",
+     "second": "Photorealistic close-up of the chai vendor glancing at a small speaker box on his counter as he hands a glass of tea to the customer, steam rising."
+    },
+    "47": {
+     "photo": "",
+     "second": "Photorealistic street-level view of the crowded Indian market at dusk, shoppers holding phones toward shop counters under lit awnings."
+    },
+    "48": {
+     "photo": "",
+     "second": "Photorealistic close-up of the kirana shopkeeper handing the packed bag across the counter to a customer, warm light."
+    },
+    "49": {
+     "photo": "",
+     "second": "Photorealistic view of the auto-rickshaw driver holding out his phone, screen turned away, toward the vegetable vendor's QR stand on the cart, golden morning light."
+    },
+    "5": {
+     "photo": "",
+     "second": "Photorealistic view of the same dhoti-clad villager wiping his brow beside the grain sack he has set down in the dusty lane, thatched huts behind."
+    },
+    "50": {
+     "photo": "",
+     "second": "Photorealistic close-up of a small payment speaker box glowing on a shop counter at night as a customer walks off with a bag."
+    },
+    "51": {
+     "photo": "",
+     "second": "Photorealistic close-up of a woman's hand sliding a banknote back between the folded sarees in the steel almirah, warm light."
+    },
+    "52": {
+     "photo": "",
+     "second": "Photorealistic view of bank staff wheeling a trolley stacked with sealed note bundles between rows in the currency chest, overhead light."
+    },
+    "53": {
+     "photo": "",
+     "second": "Photorealistic close-up of a woman's hand pulling a folded note from an old handbag on a home table, warm light."
+    },
+    "54": {
+     "photo": "",
+     "second": "Photorealistic close-up of the folded banknote resting alone in the scale pan, the pan barely dipping, dramatic side light."
+    },
+    "55": {
+     "photo": "Reserve Bank of India Mumbai",
+     "second": "Photorealistic close view of the stone colonial-era central bank building's columned entrance in Mumbai at dawn, empty steps."
+    },
+    "56": {
+     "photo": "",
+     "second": "Photorealistic close-up of one hesitant customer at the cart putting an onion back on the pile, late afternoon light."
+    },
+    "57": {
+     "photo": "",
+     "second": "Photorealistic close-up of the same saree-clad woman looking at a single folded note in her palm beside the half-empty cloth bag, evening light."
+    },
+    "58": {
+     "photo": "",
+     "second": "Photorealistic close view of a vendor in the calm morning market calmly handing a bag of produce to a smiling shopper, swept ground below."
+    },
+    "59": {
+     "photo": "",
+     "second": "Photorealistic view of an Indian couple at the same lamp-lit dining table, the husband tapping the calculator while the wife turns a notebook page."
+    },
+    "6": {
+     "photo": "",
+     "second": "Photorealistic close-up of the cobbler shaking his head and pointing past the farmer's wheat sacks toward a distant stall in the village square, morning light."
+    },
+    "60": {
+     "photo": "",
+     "second": "Photorealistic view of a busy Indian bazaar where an old man hands a folded note to a young shopkeeper, smiling, warm light."
+    },
+    "61": {
+     "photo": "",
+     "second": "Photorealistic close-up of an Indian hand resting a phone, screen down, beside the small payment speaker box on the same wooden table, coin and paper note behind."
+    },
+    "62": {
+     "photo": "",
+     "second": "Photorealistic close-up of a customer's hand taking a steaming glass of tea from the vendor at the dawn chai stall."
+    },
+    "63": {
+     "photo": "",
+     "second": "Photorealistic view of the shopkeeper placing the received folded note into a drawer while the stranger walks away with his coins, warm light."
+    },
+    "64": {
+     "photo": "",
+     "second": "Photorealistic view of a woman at the same home entrance picking up the purse and tiffin from the shelf before stepping out, warm evening light."
+    },
+    "7": {
+     "photo": "",
+     "second": "Photorealistic close-up of wheat grains slipping through the cupped fingers while the other hands pull the sandals back, earthen floor below."
+    },
+    "8": {
+     "photo": "",
+     "second": "Photorealistic view of the tired farmer finally reaching the salt seller's stall at dusk, setting down his sack before white heaps of salt."
+    },
+    "9": {
+     "photo": "",
+     "second": "Photorealistic close view of dock workers in hard hats guiding a swinging cargo net of sacks onto the quay between the two ships, overcast morning."
+    }
+   },
+   "tag": "7dc8907a5247"
+  },
+  "sound": "track",
+  "watch": {
+   "best_change": "Replace the opening wallet shot with a sharp, recognizable ₹500 note close-up and cut to a new image on every line in the first 15 seconds so the hook doesn't sit on repeated frames.",
+   "issues": 8,
+   "opening": 6,
+   "verdict": "fix"
+  },
+  "watch_redo": [
+   0,
+   1,
+   11,
+   19
+  ]
  },
  "kind": "long",
  "publish_day": "2026-12-21",
  "reasons": [
   "try 1: advice: guarantee; disclaimer: this is not a money video, so take the investment disclaimer out of the spoken lines; disclaimer: this is not a money video, so take the investment disclaimer out of the Instagram caption",
-  "script written; waiting for the founder's yes until 20 Dec 07:30 UTC, then it is voiced and painted as written"
+  "script written; waiting for the founder's yes until 20 Dec 07:30 UTC, then it is voiced and painted as written",
+  "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: respect: Claymation character distinctly replicates the likeness of Rowan Atkinson / Mr. Bean. -> Replace with an original, generic stylized character.; picture-words: Vault visual shows Euro banknotes while voiceover discusses Indian Rupee currency in circulation. -> Use Indian Rupee notes or neutral currency imagery.; picture-words: US Dollar bill appears on the scale while discussing Indian Government and RBI inflation targets. -> Replace US currency visual with Indian Rupee notes or RBI reference.; quality: Exaggerated AI distortion and uncanny facial warping on the woman in the grocery scene. -> Regenerate character keyframes for natural expressions."
  ],
  "script": {
   "captions": {
@@ -452,7 +859,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic extreme close-up of a man's fingers pulling a folded Indian banknote out of a worn brown leather wallet, printed side turned away, warm window light, plain wooden table filling the lower part of the frame.",
+     "prompt": "Photorealistic extreme close-up of a man's fingers pulling a folded Indian banknote out of a worn brown leather wallet, printed side turned away, warm window light, plain wooden table filling the lower part of the frame. Show a worn leather wallet holding plain stone-grey Indian ₹500 notes with no readable text, and remove the bottom strip.",
      "type": "art"
     },
     "vo": "Aapke 500 ke note ke peeche sona nahi hai. Koi tijori nahi. Koi chandi nahi."
@@ -492,7 +899,7 @@
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "Photorealistic still life on a rough stone ledge: a jute sack of wheat, a small pile of old silver coins and a small blank modern payment speaker box side by side, golden evening light, plain stone below.",
+     "prompt": "Photorealistic still life on a rough stone ledge: a jute sack of wheat, a small pile of old silver coins and a small blank modern payment speaker box side by side, golden evening light, plain stone below. Show a grain sack, a few gold coins, a paper banknote and a smartphone in a row on the stone ledge, as one clean frame.",
      "type": "art"
     },
     "vo": "Yeh kahani bharose ki hai. Insaan ne pehle anaaj ka bora chhoda, phir sona chhoda, phir kagaz bhi, aur aaj phone par ek payment se dukaan ka hisaab ho jaata hai."
@@ -580,6 +987,7 @@
     "vo": "Jawaab chamakti dhaatu mein mila. Aaj ke Turkey ke paas Lydia naam ka ek rajya tha, aur wahin lagbhag 600 BC mein duniya ke sabse purane jaane-maane sikke dhale gaye."
    },
    {
+    "credit": "Unknown / Photography by CNG coins, CC BY-SA 3.0, Wikimedia Commons",
     "facts_used": [
      18,
      26
@@ -611,7 +1019,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic wide view of the ancient Lydian capital Sardis at dusk, river plain and hills, oxcarts on a road, quiet fields in the lower part.",
+     "prompt": "Photorealistic wide view of the ancient Lydian capital Sardis at dusk, river plain and hills, oxcarts on a road, quiet fields in the lower part. Show ancient Sardis with mud-brick and stone houses, an acropolis on the hill, and no modern buildings or lights.",
      "type": "art"
     },
     "vo": "Lydia ki raajdhani Sardis aur aas-paas ke ilaakon mein yeh ulajhan lagbhag 80 saal chali. Phir raja Croesus ne iska ek seedha ilaaj nikala."
@@ -710,7 +1118,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic ancient Indian highway, bullock carts moving towards distant hill forts, traders in dhotis and turbans, wide golden landscape, dusty road below.",
+     "prompt": "Photorealistic ancient Indian highway, bullock carts moving towards distant hill forts, traders in dhotis and turbans, wide golden landscape, dusty road below. Show an ancient north Indian market town of the 2nd century BCE with simple timber and brick buildings and traders in plain dhotis and cloth wraps exchanging silver karshapana coins.",
      "type": "art"
     },
     "vo": "Yeh karshapana kai rajyon mein chale. Baad ke Sunga raaj ka ek karshapana lagbhag 3.5 gram ka mila hai, yaani raja badle, vazan badla, par chalan wahi raha."
@@ -732,7 +1140,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic Song dynasty Chinese market street, merchants in silk robes exchanging folded paper slips, wooden shopfronts with tiled roofs, morning mist, stone street below.",
+     "prompt": "Photorealistic Song dynasty Chinese market street, merchants in silk robes exchanging folded paper slips, wooden shopfronts with tiled roofs, morning mist, stone street below. Show a Song-dynasty market street with plain blank banners and people in Song robes and futou caps, with no writing anywhere.",
      "type": "art"
     },
     "vo": "Song vansh ke China mein sikkon ki jagah kagaz ki parchiyan chalne lagin. Inhe jiaozi kehte the, aur shuru mein inki koi tay keemat nahi hoti thi."
@@ -804,7 +1212,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic heavy steel vault door of a 1960s American bank swinging open on rows of gold bars, cool light, polished floor below.",
+     "prompt": "Photorealistic heavy steel vault door of a 1960s American bank swinging open on rows of gold bars, cool light, polished floor below. Show the same round steel vault door and gold-bar shelves with no lettering on the door.",
      "type": "art"
     },
     "vo": "Kya kabhi sach mein dollar ke badle sona milta tha? Haan, aur yahi intezaam duniya ke paise ki neev tha, 15 August 1971 tak."
@@ -829,7 +1237,7 @@
     "label": "official",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic 1960s vault, a single gold bar placed on a balance beside a thin stack of banknotes lying face down, polished floor below.",
+     "prompt": "Photorealistic 1960s vault, a single gold bar placed on a balance beside a thin stack of banknotes lying face down, polished floor below. Show a plain unmarked gold bar on one pan of the scale balanced against a stack of dollar bills with no readable text.",
      "type": "art"
     },
     "vo": "Rate tay tha, 35 dollar ke badle ek ounce sona. Matlab koi desh apne dollar lekar America ke paas jaaye, toh badle mein use sona milta."
@@ -853,7 +1261,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic late-1960s American supermarket aisle, a shopper in period clothes reaching for a can, price tags turned away, linoleum floor below.",
+     "prompt": "Photorealistic late-1960s American supermarket aisle, a shopper in period clothes reaching for a can, price tags turned away, linoleum floor below. Show the 1960s American supermarket aisle with blank aisle signs and plain colored can labels without letters.",
      "type": "art"
     },
     "vo": "Mehngai yaani cheezon ke daam lagaataar badhna. America mein 1969 tak yeh 4.7 percent pahunch gayi, jo Korea ke yuddh ke baad sabse oonchi thi."
@@ -973,7 +1381,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic close-up of a hand writing an entry with a fountain pen into a large old bank ledger, lamp light, unreadable handwriting, wooden desk below.",
+     "prompt": "Photorealistic close-up of a hand writing an entry with a fountain pen into a large old bank ledger, lamp light, unreadable handwriting, wooden desk below. Show a hand writing in a plain leather bank ledger with a blank spine, as one clean frame with no bottom strip.",
      "type": "art"
     },
     "vo": "Credit card yaani bank ka udhaar, jo aap baad mein chukaate hain. Paisa ab haath mein dikhta bhi nahi tha, bas bank ke hisaab mein ek entry ban jaata."
@@ -997,7 +1405,7 @@
     "label": "official",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic Indian chai stall counter with a small QR stand beside glass jars of biscuits, a customer's hand holding up a phone towards it with the screen turned away, steam rising, wooden counter below.",
+     "prompt": "Photorealistic Indian chai stall counter with a small QR stand beside glass jars of biscuits, a customer's hand holding up a phone towards it with the screen turned away, steam rising, wooden counter below. Show the chai stall with a customer scanning a plain QR code stand and an unlabeled biscuit jar, as one clean frame with no text.",
      "type": "art"
     },
     "vo": "UPI yaani ek aisa raasta, jis par kisi bhi bank ka paisa kisi bhi doosre bank mein, ek QR ya number se, seedha pahunch jaata hai."
@@ -1277,8 +1685,74 @@
   },
   "title": "Paisa kisne banaya? Sikke se UPI tak"
  },
- "status": "written",
- "timings": [],
+ "status": "held",
+ "timings": [
+  0.0,
+  4.662,
+  8.761,
+  12.401,
+  17.47,
+  26.754,
+  33.167,
+  40.847,
+  48.055,
+  55.863,
+  64.432,
+  71.714,
+  81.079,
+  88.683,
+  96.768,
+  103.448,
+  112.211,
+  120.568,
+  127.948,
+  136.297,
+  145.509,
+  153.992,
+  162.082,
+  171.076,
+  179.632,
+  187.389,
+  195.429,
+  204.447,
+  212.01,
+  219.851,
+  228.016,
+  235.198,
+  241.528,
+  248.714,
+  257.424,
+  266.944,
+  275.455,
+  283.625,
+  291.4,
+  299.699,
+  307.843,
+  315.741,
+  322.932,
+  331.844,
+  339.717,
+  347.075,
+  354.395,
+  361.607,
+  371.364,
+  380.03,
+  387.595,
+  395.929,
+  403.176,
+  412.679,
+  420.75,
+  428.115,
+  435.681,
+  442.49,
+  451.038,
+  459.79,
+  467.727,
+  474.988,
+  482.392,
+  490.452,
+  497.788
+ ],
  "topic": {
   "allowed_sources": [
    "nih.gov",
@@ -1302,8 +1776,9 @@
   "target_minutes": 12,
   "title": "Paisa kisne banaya? Sikke se UPI tak",
   "viral": true,
+  "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-17T10:02:19+00:00",
+ "updated": "2026-12-17T22:37:07+00:00",
  "writer": "claude"
 }

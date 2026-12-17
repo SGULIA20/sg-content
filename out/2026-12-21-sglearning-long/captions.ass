@@ -1,0 +1,392 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,86,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.72,Default,,0,0,0,,Aapke 500 ke note ke peeche
+Dialogue: 0,0:00:01.72,0:00:02.50,Default,,0,0,0,,sona nahi hai.
+Dialogue: 0,0:00:02.50,0:00:03.43,Default,,0,0,0,,Koi tijori nahi.
+Dialogue: 0,0:00:03.43,0:00:04.21,Default,,0,0,0,,Koi chandi nahi.
+Dialogue: 0,0:00:04.66,0:00:06.57,Default,,0,0,0,,Lekin sabziwala phir bhi le leta
+Dialogue: 0,0:00:06.57,0:00:06.75,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:06.75,0:00:07.44,Default,,0,0,0,,Bina sawaal.
+Dialogue: 0,0:00:07.44,0:00:08.14,Default,,0,0,0,,Bina tole.
+Dialogue: 0,0:00:08.14,0:00:08.31,Default,,0,0,0,,Kyun?
+Dialogue: 0,0:00:08.76,0:00:10.43,Default,,0,0,0,,Aapki poori kamai isi bharose par
+Dialogue: 0,0:00:10.43,0:00:10.84,Default,,0,0,0,,tiki hai.
+Dialogue: 0,0:00:10.84,0:00:11.95,Default,,0,0,0,,Woh bharosa aaya kahan se?
+Dialogue: 0,0:00:12.40,0:00:13.43,Default,,0,0,0,,Paisa kisne banaya?
+Dialogue: 0,0:00:13.43,0:00:14.11,Default,,0,0,0,,Aur aakhir mein,
+Dialogue: 0,0:00:14.11,0:00:15.48,Default,,0,0,0,,woh ek vaada jo aaj aapke
+Dialogue: 0,0:00:15.48,0:00:17.02,Default,,0,0,0,,note ki keemat bachata hai.
+Dialogue: 0,0:00:17.47,0:00:19.13,Default,,0,0,0,,Yeh kahani bharose ki hai.
+Dialogue: 0,0:00:19.13,0:00:20.97,Default,,0,0,0,,Insaan ne pehle anaaj ka bora
+Dialogue: 0,0:00:20.97,0:00:21.34,Default,,0,0,0,,chhoda,
+Dialogue: 0,0:00:21.34,0:00:22.25,Default,,0,0,0,,phir sona chhoda,
+Dialogue: 0,0:00:22.25,0:00:22.99,Default,,0,0,0,,phir kagaz bhi,
+Dialogue: 0,0:00:22.99,0:00:24.46,Default,,0,0,0,,aur aaj phone par ek payment
+Dialogue: 0,0:00:24.46,0:00:26.12,Default,,0,0,0,,se dukaan ka hisaab ho jaata
+Dialogue: 0,0:00:26.12,0:00:26.30,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:26.75,0:00:28.04,Default,,0,0,0,,Har kadam par logon ne ek
+Dialogue: 0,0:00:28.04,0:00:29.49,Default,,0,0,0,,bhaari cheez chhodi aur ek halki
+Dialogue: 0,0:00:29.49,0:00:30.30,Default,,0,0,0,,cheez par yakeen kiya.
+Dialogue: 0,0:00:30.30,0:00:31.59,Default,,0,0,0,,Shuru karte hain wahan se,
+Dialogue: 0,0:00:31.59,0:00:32.72,Default,,0,0,0,,jab paisa tha hi nahi.
+Dialogue: 0,0:00:33.17,0:00:34.29,Default,,0,0,0,,Ek gaon ka kisaan lijiye,
+Dialogue: 0,0:00:34.29,0:00:35.74,Default,,0,0,0,,jiske paas gehun hai aur use
+Dialogue: 0,0:00:35.74,0:00:36.38,Default,,0,0,0,,joote chahiye.
+Dialogue: 0,0:00:36.38,0:00:37.51,Default,,0,0,0,,Mochi ke paas joote hain,
+Dialogue: 0,0:00:37.51,0:00:38.79,Default,,0,0,0,,lekin use gehun nahi,
+Dialogue: 0,0:00:38.79,0:00:39.43,Default,,0,0,0,,namak chahiye.
+Dialogue: 0,0:00:39.43,0:00:40.40,Default,,0,0,0,,Ab sauda kaise ho?
+Dialogue: 0,0:00:40.85,0:00:42.83,Default,,0,0,0,,Arthshastri ise 'coincidence of wants' ki
+Dialogue: 0,0:00:42.83,0:00:43.65,Default,,0,0,0,,kami kehte hain,
+Dialogue: 0,0:00:43.65,0:00:44.97,Default,,0,0,0,,yaani dono ko ek saath ek
+Dialogue: 0,0:00:44.97,0:00:46.12,Default,,0,0,0,,doosre ki cheez chahiye ho.
+Dialogue: 0,0:00:46.12,0:00:47.60,Default,,0,0,0,,Aisa milan roz nahi hota.
+Dialogue: 0,0:00:48.05,0:00:49.46,Default,,0,0,0,,Toh saamaan ke badle saamaan ka
+Dialogue: 0,0:00:49.46,0:00:50.40,Default,,0,0,0,,sauda atak jaata.
+Dialogue: 0,0:00:50.40,0:00:52.12,Default,,0,0,0,,Kisaan ko pehle namak wala dhoondhna
+Dialogue: 0,0:00:52.12,0:00:52.44,Default,,0,0,0,,padta,
+Dialogue: 0,0:00:52.44,0:00:54.16,Default,,0,0,0,,phir namak dekar joote lene padte,
+Dialogue: 0,0:00:54.16,0:00:55.41,Default,,0,0,0,,aur poora din nikal jaata.
+Dialogue: 0,0:00:55.86,0:00:57.70,Default,,0,0,0,,Lekin yeh tareeka kabhi poori tarah
+Dialogue: 0,0:00:57.70,0:00:58.31,Default,,0,0,0,,mara nahi.
+Dialogue: 0,0:00:58.31,0:00:59.39,Default,,0,0,0,,Aaj ke zamaane mein bhi,
+Dialogue: 0,0:00:59.39,0:01:00.61,Default,,0,0,0,,jab kisi desh ke paas dollar
+Dialogue: 0,0:01:00.61,0:01:02.30,Default,,0,0,0,,jaisi mazboot currency nahi hoti,
+Dialogue: 0,0:01:02.30,0:01:03.83,Default,,0,0,0,,woh saamaan ke badle saamaan karta
+Dialogue: 0,0:01:03.83,0:01:03.98,Default,,0,0,0,,hai.
+Dialogue: 0,0:01:04.43,0:01:06.25,Default,,0,0,0,,Ek andaaze se antarrashtriya vyapar ka
+Dialogue: 0,0:01:06.25,0:01:07.92,Default,,0,0,0,,25 percent tak hissa kabhi isi
+Dialogue: 0,0:01:07.92,0:01:08.23,Default,,0,0,0,,tarah,
+Dialogue: 0,0:01:08.23,0:01:09.44,Default,,0,0,0,,bina paise ke chala hai.
+Dialogue: 0,0:01:09.44,0:01:10.81,Default,,0,0,0,,Toh phir duniya ko paisa chahiye
+Dialogue: 0,0:01:10.81,0:01:11.26,Default,,0,0,0,,hi kyun tha?
+Dialogue: 0,0:01:11.71,0:01:13.46,Default,,0,0,0,,Jawaab chamakti dhaatu mein mila.
+Dialogue: 0,0:01:13.46,0:01:14.86,Default,,0,0,0,,Aaj ke Turkey ke paas Lydia
+Dialogue: 0,0:01:14.86,0:01:15.91,Default,,0,0,0,,naam ka ek rajya tha,
+Dialogue: 0,0:01:15.91,0:01:17.66,Default,,0,0,0,,aur wahin lagbhag 600 BC mein
+Dialogue: 0,0:01:17.66,0:01:20.11,Default,,0,0,0,,duniya ke sabse purane jaane-maane sikke
+Dialogue: 0,0:01:20.11,0:01:20.63,Default,,0,0,0,,dhale gaye.
+Dialogue: 0,0:01:21.08,0:01:22.44,Default,,0,0,0,,Yeh sikke electrum ke the,
+Dialogue: 0,0:01:22.44,0:01:24.31,Default,,0,0,0,,yaani sona aur chandi ka kudrati
+Dialogue: 0,0:01:24.31,0:01:24.49,Default,,0,0,0,,mel.
+Dialogue: 0,0:01:24.49,0:01:26.19,Default,,0,0,0,,Ek sikke mein lagbhag 54 percent
+Dialogue: 0,0:01:26.19,0:01:26.87,Default,,0,0,0,,sona hota,
+Dialogue: 0,0:01:26.87,0:01:28.23,Default,,0,0,0,,aur baaki zyaadatar chandi.
+Dialogue: 0,0:01:28.68,0:01:29.72,Default,,0,0,0,,Par yahin dikkat thi.
+Dialogue: 0,0:01:29.72,0:01:31.11,Default,,0,0,0,,Yeh mel har sikke mein thoda
+Dialogue: 0,0:01:31.11,0:01:31.81,Default,,0,0,0,,badal jaata,
+Dialogue: 0,0:01:31.81,0:01:33.37,Default,,0,0,0,,toh vyapaari ko kabhi theek se
+Dialogue: 0,0:01:33.37,0:01:34.93,Default,,0,0,0,,pata nahi chalta ki haath mein
+Dialogue: 0,0:01:34.93,0:01:36.32,Default,,0,0,0,,asal mein kitna sona hai.
+Dialogue: 0,0:01:36.77,0:01:38.36,Default,,0,0,0,,Lydia ki raajdhani Sardis aur aas-paas
+Dialogue: 0,0:01:38.36,0:01:39.95,Default,,0,0,0,,ke ilaakon mein yeh ulajhan lagbhag
+Dialogue: 0,0:01:39.95,0:01:40.68,Default,,0,0,0,,80 saal chali.
+Dialogue: 0,0:01:40.68,0:01:41.98,Default,,0,0,0,,Phir raja Croesus ne iska ek
+Dialogue: 0,0:01:41.98,0:01:43.00,Default,,0,0,0,,seedha ilaaj nikala.
+Dialogue: 0,0:01:43.45,0:01:45.22,Default,,0,0,0,,Lagbhag 550 BC mein Croesus ne
+Dialogue: 0,0:01:45.22,0:01:46.99,Default,,0,0,0,,mila-jula electrum hata diya.
+Dialogue: 0,0:01:46.99,0:01:48.75,Default,,0,0,0,,Ab sone ka sikka alag dhalta,
+Dialogue: 0,0:01:48.75,0:01:49.64,Default,,0,0,0,,chandi ka alag,
+Dialogue: 0,0:01:49.64,0:01:51.23,Default,,0,0,0,,aur dono ka vazan pehle se
+Dialogue: 0,0:01:51.23,0:01:51.76,Default,,0,0,0,,tay hota.
+Dialogue: 0,0:01:52.21,0:01:53.59,Default,,0,0,0,,Sone ka bhaari sikka,
+Dialogue: 0,0:01:53.59,0:01:54.98,Default,,0,0,0,,jise Croeseid kehte the,
+Dialogue: 0,0:01:54.98,0:01:56.16,Default,,0,0,0,,10.76 gram ka rakha gaya.
+Dialogue: 0,0:01:56.16,0:01:57.94,Default,,0,0,0,,Har vyapaari jaanta tha ki is
+Dialogue: 0,0:01:57.94,0:01:59.92,Default,,0,0,0,,mohar ke peeche itna hi sona
+Dialogue: 0,0:01:59.92,0:02:00.12,Default,,0,0,0,,hai.
+Dialogue: 0,0:02:00.57,0:02:02.17,Default,,0,0,0,,Mohar ka matlab tha ki raja
+Dialogue: 0,0:02:02.17,0:02:03.06,Default,,0,0,0,,khud keh raha hai,
+Dialogue: 0,0:02:03.06,0:02:04.66,Default,,0,0,0,,is sikke mein itna sona hai.
+Dialogue: 0,0:02:04.66,0:02:06.61,Default,,0,0,0,,Pehli baar bharosa dhaatu se hatkar
+Dialogue: 0,0:02:06.61,0:02:07.50,Default,,0,0,0,,ek nishaan par aaya.
+Dialogue: 0,0:02:07.95,0:02:09.53,Default,,0,0,0,,Ise ek taraazu se samjhiye.
+Dialogue: 0,0:02:09.53,0:02:11.46,Default,,0,0,0,,Pehle har sauda taraazu par hota,
+Dialogue: 0,0:02:11.46,0:02:12.69,Default,,0,0,0,,aur dhaatu tauli jaati.
+Dialogue: 0,0:02:12.69,0:02:14.62,Default,,0,0,0,,Mohar wala sikka matlab taul pehle
+Dialogue: 0,0:02:14.62,0:02:15.15,Default,,0,0,0,,ho chuka,
+Dialogue: 0,0:02:15.15,0:02:15.85,Default,,0,0,0,,bas gin lijiye.
+Dialogue: 0,0:02:16.30,0:02:16.96,Default,,0,0,0,,Aur ab Bharat.
+Dialogue: 0,0:02:16.96,0:02:18.78,Default,,0,0,0,,Lagbhag usi daur mein hamare yahan
+Dialogue: 0,0:02:18.78,0:02:20.59,Default,,0,0,0,,chandi ke karshapana chal rahe the,
+Dialogue: 0,0:02:20.59,0:02:22.58,Default,,0,0,0,,jin par alag-alag nishaan thoke jaate,
+Dialogue: 0,0:02:22.58,0:02:24.56,Default,,0,0,0,,isliye inhe aahat ya punch-marked sikke
+Dialogue: 0,0:02:24.56,0:02:25.06,Default,,0,0,0,,kehte hain.
+Dialogue: 0,0:02:25.51,0:02:27.78,Default,,0,0,0,,Kosala rajya ke karshapana ka ausat
+Dialogue: 0,0:02:27.78,0:02:28.65,Default,,0,0,0,,vazan 2.70 gram tha.
+Dialogue: 0,0:02:28.65,0:02:30.22,Default,,0,0,0,,Matlab baazaar mein har baar chandi
+Dialogue: 0,0:02:30.22,0:02:31.45,Default,,0,0,0,,tolne ki jhanjhat khatam,
+Dialogue: 0,0:02:31.45,0:02:33.19,Default,,0,0,0,,sikka dekhkar hi keemat samajh aa
+Dialogue: 0,0:02:33.19,0:02:33.54,Default,,0,0,0,,jaati.
+Dialogue: 0,0:02:33.99,0:02:34.64,Default,,0,0,0,,Toh pehla kaun?
+Dialogue: 0,0:02:34.64,0:02:36.59,Default,,0,0,0,,Lydia ka sikka sabse purana maana
+Dialogue: 0,0:02:36.59,0:02:37.08,Default,,0,0,0,,jaata hai,
+Dialogue: 0,0:02:37.08,0:02:38.38,Default,,0,0,0,,par Bharat ke sikke bhi 6th
+Dialogue: 0,0:02:38.38,0:02:39.84,Default,,0,0,0,,century BC ke aas-paas ke hain,
+Dialogue: 0,0:02:39.84,0:02:41.47,Default,,0,0,0,,isliye yeh bahas abhi band nahi
+Dialogue: 0,0:02:41.47,0:02:41.63,Default,,0,0,0,,hui.
+Dialogue: 0,0:02:42.08,0:02:44.08,Default,,0,0,0,,Yeh karshapana kai rajyon mein chale.
+Dialogue: 0,0:02:44.08,0:02:45.35,Default,,0,0,0,,Baad ke Sunga raaj ka ek
+Dialogue: 0,0:02:45.35,0:02:47.35,Default,,0,0,0,,karshapana lagbhag 3.5 gram ka mila
+Dialogue: 0,0:02:47.35,0:02:47.54,Default,,0,0,0,,hai,
+Dialogue: 0,0:02:47.54,0:02:48.63,Default,,0,0,0,,yaani raja badle,
+Dialogue: 0,0:02:48.63,0:02:49.35,Default,,0,0,0,,vazan badla,
+Dialogue: 0,0:02:49.35,0:02:50.63,Default,,0,0,0,,par chalan wahi raha.
+Dialogue: 0,0:02:51.08,0:02:52.76,Default,,0,0,0,,Lekin sikka bhi aakhir dhaatu hi
+Dialogue: 0,0:02:52.76,0:02:52.93,Default,,0,0,0,,tha.
+Dialogue: 0,0:02:52.93,0:02:54.45,Default,,0,0,0,,Bharosa ab bhi us chandi par
+Dialogue: 0,0:02:54.45,0:02:55.81,Default,,0,0,0,,tha jo sikke ke andar thi.
+Dialogue: 0,0:02:55.81,0:02:57.32,Default,,0,0,0,,Agla kadam China ne uthaya,
+Dialogue: 0,0:02:57.32,0:02:59.01,Default,,0,0,0,,aur woh kahin zyaada himmat wala
+Dialogue: 0,0:02:59.01,0:02:59.18,Default,,0,0,0,,tha.
+Dialogue: 0,0:02:59.63,0:03:01.02,Default,,0,0,0,,Song vansh ke China mein sikkon
+Dialogue: 0,0:03:01.02,0:03:02.76,Default,,0,0,0,,ki jagah kagaz ki parchiyan chalne
+Dialogue: 0,0:03:02.76,0:03:03.11,Default,,0,0,0,,lagin.
+Dialogue: 0,0:03:03.11,0:03:04.33,Default,,0,0,0,,Inhe jiaozi kehte the,
+Dialogue: 0,0:03:04.33,0:03:05.72,Default,,0,0,0,,aur shuru mein inki koi tay
+Dialogue: 0,0:03:05.72,0:03:06.94,Default,,0,0,0,,keemat nahi hoti thi.
+Dialogue: 0,0:03:07.39,0:03:09.13,Default,,0,0,0,,Kharidne wale ki zaroorat jitni,
+Dialogue: 0,0:03:09.13,0:03:10.24,Default,,0,0,0,,utne ki parchi banti,
+Dialogue: 0,0:03:10.24,0:03:11.66,Default,,0,0,0,,500 wen se shuru hokar.
+Dialogue: 0,0:03:11.66,0:03:13.24,Default,,0,0,0,,Wen yaani us zamaane ka chhota
+Dialogue: 0,0:03:13.24,0:03:13.56,Default,,0,0,0,,sikka,
+Dialogue: 0,0:03:13.56,0:03:14.98,Default,,0,0,0,,jaise hamare yahan rupaya.
+Dialogue: 0,0:03:15.43,0:03:17.26,Default,,0,0,0,,Yeh parchiyan itni kaam ki nikli
+Dialogue: 0,0:03:17.26,0:03:19.10,Default,,0,0,0,,ki sarkar ne inhe khud chhapna
+Dialogue: 0,0:03:19.10,0:03:19.92,Default,,0,0,0,,shuru kar diya.
+Dialogue: 0,0:03:19.92,0:03:20.53,Default,,0,0,0,,Saal tha 1024,
+Dialogue: 0,0:03:20.53,0:03:22.57,Default,,0,0,0,,aur yeh duniya ka pehla sarkari
+Dialogue: 0,0:03:22.57,0:03:24.00,Default,,0,0,0,,kagazi paisa bana.
+Dialogue: 0,0:03:24.45,0:03:25.54,Default,,0,0,0,,Is badlaav ko samjhiye.
+Dialogue: 0,0:03:25.54,0:03:27.37,Default,,0,0,0,,Kal tak bharosa chandi ke vazan
+Dialogue: 0,0:03:27.37,0:03:27.73,Default,,0,0,0,,par tha.
+Dialogue: 0,0:03:27.73,0:03:28.82,Default,,0,0,0,,Ab ek kagaz par tha,
+Dialogue: 0,0:03:28.82,0:03:30.47,Default,,0,0,0,,jiski apni koi keemat nahi,
+Dialogue: 0,0:03:30.47,0:03:31.56,Default,,0,0,0,,bas sarkar ka naam tha.
+Dialogue: 0,0:03:32.01,0:03:33.63,Default,,0,0,0,,Aur yeh suvidha muft nahi thi.
+Dialogue: 0,0:03:33.63,0:03:35.80,Default,,0,0,0,,Sikke dekar jiaozi lene par sarkari
+Dialogue: 0,0:03:35.80,0:03:36.52,Default,,0,0,0,,daftar har guan,
+Dialogue: 0,0:03:36.52,0:03:37.96,Default,,0,0,0,,yaani sikkon ki ek ladi,
+Dialogue: 0,0:03:37.96,0:03:39.40,Default,,0,0,0,,par 30 wen fees leta tha.
+Dialogue: 0,0:03:39.85,0:03:41.32,Default,,0,0,0,,Matlab pehle din se ek baat
+Dialogue: 0,0:03:41.32,0:03:41.69,Default,,0,0,0,,saaf thi.
+Dialogue: 0,0:03:41.69,0:03:43.71,Default,,0,0,0,,Kagaz ki keemat uske peeche khade
+Dialogue: 0,0:03:43.71,0:03:45.36,Default,,0,0,0,,daftar ke vaade se aati thi.
+Dialogue: 0,0:03:45.36,0:03:47.20,Default,,0,0,0,,Lekin agar daftar hi vaada tod
+Dialogue: 0,0:03:47.20,0:03:47.38,Default,,0,0,0,,de,
+Dialogue: 0,0:03:47.38,0:03:47.57,Default,,0,0,0,,toh?
+Dialogue: 0,0:03:48.02,0:03:49.40,Default,,0,0,0,,Kya kabhi sach mein dollar ke
+Dialogue: 0,0:03:49.40,0:03:50.60,Default,,0,0,0,,badle sona milta tha?
+Dialogue: 0,0:03:50.60,0:03:50.78,Default,,0,0,0,,Haan,
+Dialogue: 0,0:03:50.78,0:03:52.68,Default,,0,0,0,,aur yahi intezaam duniya ke paise
+Dialogue: 0,0:03:52.68,0:03:53.19,Default,,0,0,0,,ki neev tha,
+Dialogue: 0,0:03:53.19,0:03:54.75,Default,,0,0,0,,15 August 1971 tak.
+Dialogue: 0,0:03:55.20,0:03:56.56,Default,,0,0,0,,Doosre Vishva Yuddh ke baad Bretton
+Dialogue: 0,0:03:56.56,0:03:57.91,Default,,0,0,0,,Woods naam ka ek samjhauta bana.
+Dialogue: 0,0:03:57.91,0:03:59.57,Default,,0,0,0,,Deshon ki currency dollar se bandhi,
+Dialogue: 0,0:03:59.57,0:04:01.08,Default,,0,0,0,,aur dollar seedha sone se bandha.
+Dialogue: 0,0:04:01.53,0:04:02.16,Default,,0,0,0,,Rate tay tha,
+Dialogue: 0,0:04:02.16,0:04:03.72,Default,,0,0,0,,35 dollar ke badle ek ounce
+Dialogue: 0,0:04:03.72,0:04:04.03,Default,,0,0,0,,sona.
+Dialogue: 0,0:04:04.03,0:04:05.60,Default,,0,0,0,,Matlab koi desh apne dollar lekar
+Dialogue: 0,0:04:05.60,0:04:06.70,Default,,0,0,0,,America ke paas jaaye,
+Dialogue: 0,0:04:06.70,0:04:08.26,Default,,0,0,0,,toh badle mein use sona milta.
+Dialogue: 0,0:04:08.71,0:04:10.70,Default,,0,0,0,,Poora bharosa isi zanjeer par tika
+Dialogue: 0,0:04:10.70,0:04:10.86,Default,,0,0,0,,tha.
+Dialogue: 0,0:04:10.86,0:04:12.68,Default,,0,0,0,,Aapki currency dollar ke bharose,
+Dialogue: 0,0:04:12.68,0:04:14.00,Default,,0,0,0,,dollar sone ke bharose.
+Dialogue: 0,0:04:14.00,0:04:15.49,Default,,0,0,0,,Lekin is zanjeer ki ek kadi
+Dialogue: 0,0:04:15.49,0:04:16.97,Default,,0,0,0,,andar se kamzor ho rahi thi.
+Dialogue: 0,0:04:17.42,0:04:19.80,Default,,0,0,0,,Mehngai yaani cheezon ke daam lagaataar
+Dialogue: 0,0:04:19.80,0:04:20.23,Default,,0,0,0,,badhna.
+Dialogue: 0,0:04:20.23,0:04:22.82,Default,,0,0,0,,America mein 1969 tak yeh 4.7
+Dialogue: 0,0:04:22.82,0:04:23.90,Default,,0,0,0,,percent pahunch gayi,
+Dialogue: 0,0:04:23.90,0:04:25.42,Default,,0,0,0,,jo Korea ke yuddh ke baad
+Dialogue: 0,0:04:25.42,0:04:26.49,Default,,0,0,0,,sabse oonchi thi.
+Dialogue: 0,0:04:26.94,0:04:29.00,Default,,0,0,0,,Is mehngai se America ki arthvyavastha
+Dialogue: 0,0:04:29.00,0:04:30.42,Default,,0,0,0,,mein bada asantulan bana.
+Dialogue: 0,0:04:30.42,0:04:32.63,Default,,0,0,0,,Phir 15 August 1971 ko America
+Dialogue: 0,0:04:32.63,0:04:33.90,Default,,0,0,0,,ki sarkar ne ek elaan kiya
+Dialogue: 0,0:04:33.90,0:04:35.00,Default,,0,0,0,,jisne duniya hila di.
+Dialogue: 0,0:04:35.45,0:04:36.77,Default,,0,0,0,,Elaan tha ki ab dollar ke
+Dialogue: 0,0:04:36.77,0:04:38.58,Default,,0,0,0,,badle seedha sona nahi milega.
+Dialogue: 0,0:04:38.58,0:04:40.22,Default,,0,0,0,,Ise gold window band karna kaha
+Dialogue: 0,0:04:40.22,0:04:40.38,Default,,0,0,0,,gaya.
+Dialogue: 0,0:04:40.38,0:04:42.02,Default,,0,0,0,,Saath mein videshi saamaan par 10
+Dialogue: 0,0:04:42.02,0:04:43.18,Default,,0,0,0,,percent extra shulk laga.
+Dialogue: 0,0:04:43.62,0:04:45.23,Default,,0,0,0,,Ek jhatke mein duniya ke paise
+Dialogue: 0,0:04:45.23,0:04:45.95,Default,,0,0,0,,ki neev hil gayi.
+Dialogue: 0,0:04:45.95,0:04:47.38,Default,,0,0,0,,Jis dollar ke peeche kal tak
+Dialogue: 0,0:04:47.38,0:04:48.27,Default,,0,0,0,,sona khada tha,
+Dialogue: 0,0:04:48.27,0:04:50.24,Default,,0,0,0,,uske peeche ab sirf America ka
+Dialogue: 0,0:04:50.24,0:04:50.95,Default,,0,0,0,,vaada bacha.
+Dialogue: 0,0:04:51.40,0:04:53.18,Default,,0,0,0,,Deshon ne isse jodne ki koshish
+Dialogue: 0,0:04:53.18,0:04:53.36,Default,,0,0,0,,ki.
+Dialogue: 0,0:04:53.36,0:04:56.04,Default,,0,0,0,,December 1971 mein Smithsonian samjhauta hua,
+Dialogue: 0,0:04:56.04,0:04:58.00,Default,,0,0,0,,aur sone ka sarkari daam badhakar
+Dialogue: 0,0:04:58.00,0:04:59.25,Default,,0,0,0,,38 dollar kar diya gaya.
+Dialogue: 0,0:04:59.70,0:05:01.10,Default,,0,0,0,,Lekin yeh jod tika nahi.
+Dialogue: 0,0:05:01.10,0:05:03.20,Default,,0,0,0,,1973 tak tay rate wala poora
+Dialogue: 0,0:05:03.20,0:05:04.07,Default,,0,0,0,,intezaam toot gaya,
+Dialogue: 0,0:05:04.07,0:05:05.82,Default,,0,0,0,,aur currency ki keemat roz baazaar
+Dialogue: 0,0:05:05.82,0:05:07.39,Default,,0,0,0,,mein upar-neeche hone lagi.
+Dialogue: 0,0:05:07.84,0:05:09.57,Default,,0,0,0,,Toh 1971 ke baad paisa sirf
+Dialogue: 0,0:05:09.57,0:05:10.10,Default,,0,0,0,,kagaz hai?
+Dialogue: 0,0:05:10.10,0:05:10.27,Default,,0,0,0,,Haan.
+Dialogue: 0,0:05:10.27,0:05:12.00,Default,,0,0,0,,Aaj ki currency ke peeche sone
+Dialogue: 0,0:05:12.00,0:05:12.69,Default,,0,0,0,,ka dher nahi,
+Dialogue: 0,0:05:12.69,0:05:14.08,Default,,0,0,0,,sarkar aur desh ke central bank
+Dialogue: 0,0:05:14.08,0:05:15.29,Default,,0,0,0,,ka bharosa khada hai.
+Dialogue: 0,0:05:15.74,0:05:17.27,Default,,0,0,0,,Lekin sone se rishta tootne se
+Dialogue: 0,0:05:17.27,0:05:18.50,Default,,0,0,0,,pehle hi paisa ek naya roop
+Dialogue: 0,0:05:18.50,0:05:19.11,Default,,0,0,0,,le chuka tha.
+Dialogue: 0,0:05:19.11,0:05:20.49,Default,,0,0,0,,Woh jeb ke note se nikalkar
+Dialogue: 0,0:05:20.49,0:05:22.02,Default,,0,0,0,,ek plastic ke tukde mein samaane
+Dialogue: 0,0:05:22.02,0:05:22.48,Default,,0,0,0,,laga tha.
+Dialogue: 0,0:05:22.93,0:05:25.63,Default,,0,0,0,,18 September 1958 ko America ke
+Dialogue: 0,0:05:25.63,0:05:27.61,Default,,0,0,0,,Fresno shahar mein Bank of America
+Dialogue: 0,0:05:27.61,0:05:28.69,Default,,0,0,0,,ne ek ajeeb kaam kiya.
+Dialogue: 0,0:05:28.69,0:05:29.41,Default,,0,0,0,,Bina maange,
+Dialogue: 0,0:05:29.41,0:05:30.85,Default,,0,0,0,,logon ke ghar credit card daak
+Dialogue: 0,0:05:30.85,0:05:31.39,Default,,0,0,0,,se bhej diye.
+Dialogue: 0,0:05:31.84,0:05:33.37,Default,,0,0,0,,Ek saath 60,000 logon ke paas
+Dialogue: 0,0:05:33.37,0:05:34.25,Default,,0,0,0,,card pahunch gaye.
+Dialogue: 0,0:05:34.25,0:05:36.21,Default,,0,0,0,,Ab dukaan par na note chahiye
+Dialogue: 0,0:05:36.21,0:05:36.43,Default,,0,0,0,,tha,
+Dialogue: 0,0:05:36.43,0:05:37.08,Default,,0,0,0,,na sikka,
+Dialogue: 0,0:05:37.08,0:05:38.83,Default,,0,0,0,,bas ek card dikhaaiye aur saamaan
+Dialogue: 0,0:05:38.83,0:05:39.27,Default,,0,0,0,,le jaaiye.
+Dialogue: 0,0:05:39.72,0:05:41.27,Default,,0,0,0,,Credit card yaani bank ka udhaar,
+Dialogue: 0,0:05:41.27,0:05:42.65,Default,,0,0,0,,jo aap baad mein chukaate hain.
+Dialogue: 0,0:05:42.65,0:05:44.04,Default,,0,0,0,,Paisa ab haath mein dikhta bhi
+Dialogue: 0,0:05:44.04,0:05:44.55,Default,,0,0,0,,nahi tha,
+Dialogue: 0,0:05:44.55,0:05:45.76,Default,,0,0,0,,bas bank ke hisaab mein ek
+Dialogue: 0,0:05:45.76,0:05:46.63,Default,,0,0,0,,entry ban jaata.
+Dialogue: 0,0:05:47.07,0:05:48.70,Default,,0,0,0,,Bharat mein asli chhalaang card se
+Dialogue: 0,0:05:48.70,0:05:49.06,Default,,0,0,0,,nahi,
+Dialogue: 0,0:05:49.06,0:05:49.97,Default,,0,0,0,,kahin aur se aayi.
+Dialogue: 0,0:05:49.97,0:05:52.14,Default,,0,0,0,,April 2016 mein UPI ka pilot
+Dialogue: 0,0:05:52.14,0:05:53.76,Default,,0,0,0,,sirf 21 bankon ke saath shuru
+Dialogue: 0,0:05:53.76,0:05:53.94,Default,,0,0,0,,hua.
+Dialogue: 0,0:05:54.39,0:05:56.00,Default,,0,0,0,,UPI yaani ek aisa raasta,
+Dialogue: 0,0:05:56.00,0:05:57.24,Default,,0,0,0,,jis par kisi bhi bank ka
+Dialogue: 0,0:05:57.24,0:05:58.84,Default,,0,0,0,,paisa kisi bhi doosre bank mein,
+Dialogue: 0,0:05:58.84,0:05:59.91,Default,,0,0,0,,ek QR ya number se,
+Dialogue: 0,0:05:59.91,0:06:01.16,Default,,0,0,0,,seedha pahunch jaata hai.
+Dialogue: 0,0:06:01.61,0:06:04.71,Default,,0,0,0,,Phir raftaar aisi badhi ki ginti
+Dialogue: 0,0:06:04.71,0:06:05.95,Default,,0,0,0,,mushkil ho gayi.
+Dialogue: 0,0:06:05.95,0:06:08.12,Default,,0,0,0,,Saal 2025-26 mein UPI par 24,162
+Dialogue: 0,0:06:08.12,0:06:09.67,Default,,0,0,0,,crore len-den hue,
+Dialogue: 0,0:06:09.67,0:06:10.92,Default,,0,0,0,,sirf ek saal mein.
+Dialogue: 0,0:06:11.36,0:06:12.97,Default,,0,0,0,,In sab len-den ki kul rakam
+Dialogue: 0,0:06:12.97,0:06:15.17,Default,,0,0,0,,lagbhag 314 lakh crore rupaye thi.
+Dialogue: 0,0:06:15.17,0:06:17.18,Default,,0,0,0,,Chai ki tapri se lekar kiraane
+Dialogue: 0,0:06:17.18,0:06:17.98,Default,,0,0,0,,ki dukaan tak,
+Dialogue: 0,0:06:17.98,0:06:19.58,Default,,0,0,0,,sab isi raaste se guzra.
+Dialogue: 0,0:06:20.03,0:06:21.39,Default,,0,0,0,,Aur zyaadatar sauda chhote hain.
+Dialogue: 0,0:06:21.39,0:06:23.21,Default,,0,0,0,,Dukaanon par hone wale UPI payment
+Dialogue: 0,0:06:23.21,0:06:24.87,Default,,0,0,0,,ka bada hissa 500 rupaye se
+Dialogue: 0,0:06:24.87,0:06:25.63,Default,,0,0,0,,kam ka hota hai,
+Dialogue: 0,0:06:25.63,0:06:26.39,Default,,0,0,0,,yaani roz ki chai,
+Dialogue: 0,0:06:26.39,0:06:27.14,Default,,0,0,0,,sabzi aur auto.
+Dialogue: 0,0:06:27.60,0:06:29.71,Default,,0,0,0,,2025 ke doosre hisse mein desh
+Dialogue: 0,0:06:29.71,0:06:31.63,Default,,0,0,0,,ke saare digital payment mein se
+Dialogue: 0,0:06:31.63,0:06:32.98,Default,,0,0,0,,85.5 percent UPI se hue.
+Dialogue: 0,0:06:32.98,0:06:35.09,Default,,0,0,0,,Card aur baaki tareeke bahut peeche
+Dialogue: 0,0:06:35.09,0:06:35.48,Default,,0,0,0,,chhoot gaye.
+Dialogue: 0,0:06:35.93,0:06:37.19,Default,,0,0,0,,Ab aap sochenge ki cash toh
+Dialogue: 0,0:06:37.19,0:06:38.14,Default,,0,0,0,,khatam ho gaya hoga.
+Dialogue: 0,0:06:38.14,0:06:39.88,Default,,0,0,0,,Lekin yahin is kahani ka sabse
+Dialogue: 0,0:06:39.88,0:06:40.83,Default,,0,0,0,,ulta sach chhupa hai.
+Dialogue: 0,0:06:40.83,0:06:42.25,Default,,0,0,0,,Note aaj bhi gharon mein bhare
+Dialogue: 0,0:06:42.25,0:06:42.73,Default,,0,0,0,,pade hain.
+Dialogue: 0,0:06:43.18,0:06:44.94,Default,,0,0,0,,Desh mein chal rahe noton aur
+Dialogue: 0,0:06:44.94,0:06:46.93,Default,,0,0,0,,sikkon ki kul keemat 43,64,058 crore
+Dialogue: 0,0:06:46.93,0:06:47.59,Default,,0,0,0,,rupaye hai.
+Dialogue: 0,0:06:47.59,0:06:50.46,Default,,0,0,0,,Yeh aankda 31 October 2026 ka
+Dialogue: 0,0:06:50.46,0:06:50.68,Default,,0,0,0,,hai,
+Dialogue: 0,0:06:50.68,0:06:52.23,Default,,0,0,0,,UPI ke isi daur ka.
+Dialogue: 0,0:06:52.68,0:06:54.31,Default,,0,0,0,,Is cash ka lagbhag 95 percent
+Dialogue: 0,0:06:54.31,0:06:55.76,Default,,0,0,0,,hissa aam gharon ke paas hai.
+Dialogue: 0,0:06:55.76,0:06:56.31,Default,,0,0,0,,Almaari,
+Dialogue: 0,0:06:56.31,0:06:57.21,Default,,0,0,0,,gullak aur purse,
+Dialogue: 0,0:06:57.21,0:06:59.03,Default,,0,0,0,,wahi jagah jahan aapka bhi kuch
+Dialogue: 0,0:06:59.03,0:07:00.30,Default,,0,0,0,,cash zaroor rakha hoga.
+Dialogue: 0,0:07:00.75,0:07:01.74,Default,,0,0,0,,Toh sawaal wahi hai.
+Dialogue: 0,0:07:01.74,0:07:02.89,Default,,0,0,0,,Jab peeche sona nahi,
+Dialogue: 0,0:07:02.89,0:07:04.37,Default,,0,0,0,,toh aapke note ki keemat ko
+Dialogue: 0,0:07:04.37,0:07:05.20,Default,,0,0,0,,sambhaalta kaun hai?
+Dialogue: 0,0:07:05.20,0:07:06.51,Default,,0,0,0,,Jawaab hai mehngai par lagaam,
+Dialogue: 0,0:07:06.51,0:07:07.67,Default,,0,0,0,,aur ek likha hua vaada.
+Dialogue: 0,0:07:08.12,0:07:09.89,Default,,0,0,0,,Bharat sarkar ne RBI ko nishaana
+Dialogue: 0,0:07:09.89,0:07:11.32,Default,,0,0,0,,diya hai ki mehngai 4 percent
+Dialogue: 0,0:07:11.32,0:07:12.21,Default,,0,0,0,,ke aas-paas rahe.
+Dialogue: 0,0:07:12.21,0:07:14.16,Default,,0,0,0,,Yeh vaada 31 March 2031 tak
+Dialogue: 0,0:07:14.16,0:07:15.23,Default,,0,0,0,,ke liye likha gaya hai.
+Dialogue: 0,0:07:15.68,0:07:17.23,Default,,0,0,0,,Iski upar ki seema 6 percent
+Dialogue: 0,0:07:17.23,0:07:17.39,Default,,0,0,0,,hai.
+Dialogue: 0,0:07:17.39,0:07:18.63,Default,,0,0,0,,RBI ka kehna hai ki mehngai
+Dialogue: 0,0:07:18.63,0:07:19.40,Default,,0,0,0,,isse upar gayi,
+Dialogue: 0,0:07:19.40,0:07:20.80,Default,,0,0,0,,toh desh ki asli tarakki ko
+Dialogue: 0,0:07:20.80,0:07:22.04,Default,,0,0,0,,saaf nuksaan hone lagta hai.
+Dialogue: 0,0:07:22.49,0:07:23.35,Default,,0,0,0,,Yeh aapke liye kyun?
+Dialogue: 0,0:07:23.35,0:07:24.38,Default,,0,0,0,,Kyunki mehngai badhi,
+Dialogue: 0,0:07:24.38,0:07:26.11,Default,,0,0,0,,toh wahi 500 ka note kam
+Dialogue: 0,0:07:26.11,0:07:26.97,Default,,0,0,0,,sabzi laata hai.
+Dialogue: 0,0:07:26.97,0:07:27.66,Default,,0,0,0,,Note wahi,
+Dialogue: 0,0:07:27.66,0:07:28.18,Default,,0,0,0,,taakat kam.
+Dialogue: 0,0:07:28.18,0:07:30.42,Default,,0,0,0,,Yahi kagazi paise ki asli kamzori
+Dialogue: 0,0:07:30.42,0:07:30.59,Default,,0,0,0,,hai.
+Dialogue: 0,0:07:31.04,0:07:32.62,Default,,0,0,0,,Aur yeh vaada kaam bhi karta
+Dialogue: 0,0:07:32.62,0:07:33.01,Default,,0,0,0,,dikha.
+Dialogue: 0,0:07:33.01,0:07:34.40,Default,,0,0,0,,Jis daur ko RBI ne parkha,
+Dialogue: 0,0:07:34.40,0:07:36.38,Default,,0,0,0,,usme Bharat mein mehngai ka ausat
+Dialogue: 0,0:07:36.38,0:07:37.36,Default,,0,0,0,,3.9 percent raha,
+Dialogue: 0,0:07:37.36,0:07:39.34,Default,,0,0,0,,aur daamon ka uchhalna bhi ghata.
+Dialogue: 0,0:07:39.79,0:07:41.04,Default,,0,0,0,,Mehngai kaabu mein rahe,
+Dialogue: 0,0:07:41.04,0:07:42.29,Default,,0,0,0,,toh ghar ka roz ka kharcha
+Dialogue: 0,0:07:42.29,0:07:43.53,Default,,0,0,0,,aur loan ki EMI bhi kam
+Dialogue: 0,0:07:43.53,0:07:44.25,Default,,0,0,0,,uchhalti hai.
+Dialogue: 0,0:07:44.25,0:07:45.85,Default,,0,0,0,,Isliye yeh ek nishaana har ghar
+Dialogue: 0,0:07:45.85,0:07:47.28,Default,,0,0,0,,ke budget tak pahunchta hai.
+Dialogue: 0,0:07:47.73,0:07:48.86,Default,,0,0,0,,Toh paisa kisne banaya?
+Dialogue: 0,0:07:48.86,0:07:50.32,Default,,0,0,0,,Kisi ek raja ya kisi ek
+Dialogue: 0,0:07:50.32,0:07:50.97,Default,,0,0,0,,bank ne nahi.
+Dialogue: 0,0:07:50.97,0:07:52.27,Default,,0,0,0,,Ise un logon ne banaya,
+Dialogue: 0,0:07:52.27,0:07:54.21,Default,,0,0,0,,jinhone ek doosre par bharosa karna
+Dialogue: 0,0:07:54.21,0:07:54.54,Default,,0,0,0,,seekha.
+Dialogue: 0,0:07:54.99,0:07:56.81,Default,,0,0,0,,Lydia ka vyapaari raja ki mohar
+Dialogue: 0,0:07:56.81,0:07:57.80,Default,,0,0,0,,par yakeen karta tha,
+Dialogue: 0,0:07:57.80,0:07:59.79,Default,,0,0,0,,China ka vyapaari sarkari kagaz par.
+Dialogue: 0,0:07:59.79,0:08:00.95,Default,,0,0,0,,Aap aaj ek payment ki beep
+Dialogue: 0,0:08:00.95,0:08:01.94,Default,,0,0,0,,par yakeen karte hain.
+Dialogue: 0,0:08:02.39,0:08:03.91,Default,,0,0,0,,Yeh bharosa dikhta nahi,
+Dialogue: 0,0:08:03.91,0:08:05.44,Default,,0,0,0,,par roz aapke saath dukaan tak
+Dialogue: 0,0:08:05.44,0:08:06.01,Default,,0,0,0,,jaata hai.
+Dialogue: 0,0:08:06.01,0:08:06.39,Default,,0,0,0,,Har chai,
+Dialogue: 0,0:08:06.39,0:08:06.96,Default,,0,0,0,,har sabzi,
+Dialogue: 0,0:08:06.96,0:08:09.24,Default,,0,0,0,,har kiraya isi ek ansune samjhaute
+Dialogue: 0,0:08:09.24,0:08:10.00,Default,,0,0,0,,par chalta hai.
+Dialogue: 0,0:08:10.45,0:08:11.96,Default,,0,0,0,,Aur yeh samjhauta sirf sarkar ka
+Dialogue: 0,0:08:11.96,0:08:12.30,Default,,0,0,0,,nahi,
+Dialogue: 0,0:08:12.30,0:08:12.97,Default,,0,0,0,,aapka bhi hai.
+Dialogue: 0,0:08:12.97,0:08:13.98,Default,,0,0,0,,Aap note lete hain,
+Dialogue: 0,0:08:13.98,0:08:15.66,Default,,0,0,0,,kyunki aapko yakeen hai ki agla
+Dialogue: 0,0:08:15.66,0:08:17.34,Default,,0,0,0,,insaan bhi use khushi se lega.
+Dialogue: 0,0:08:17.79,0:08:19.31,Default,,0,0,0,,Paisa dhaatu se kagaz aur kagaz
+Dialogue: 0,0:08:19.31,0:08:20.38,Default,,0,0,0,,se phone tak pahuncha,
+Dialogue: 0,0:08:20.38,0:08:21.76,Default,,0,0,0,,par chalta aaj bhi bharose par
+Dialogue: 0,0:08:21.76,0:08:21.91,Default,,0,0,0,,hai.
+Dialogue: 0,0:08:21.91,0:08:23.28,Default,,0,0,0,,Aapke ghar ka kaunsa kharcha aaj
+Dialogue: 0,0:08:23.28,0:08:24.35,Default,,0,0,0,,bhi sirf cash se hota hai?
