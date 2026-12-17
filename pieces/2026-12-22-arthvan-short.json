@@ -68,17 +68,78 @@
  ],
  "id": "2026-12-22-arthvan-short",
  "ids": {
+  "audit": {
+   "faults": 3,
+   "score": 8,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-12-17",
    "drafts": 1,
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.121688,
+   "inr": 15.0,
+   "usd": 0.20938,
    "voice": 13
   },
-  "drafts": 1
+  "drafts": 1,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.05,
+    "luma": 86.3
+   },
+   "cuts_per_10s": 3.1,
+   "dark_share": 0.04,
+   "lifted": 1.261,
+   "luma": 104.0,
+   "seconds": 84,
+   "slow": []
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Truth of the Legend"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 6,
+   "photos": 0,
+   "repainted": [
+    {
+     "id": "07a",
+     "problem": "The picture is split into two stacked panels that repeat the same harbor scene, which looks like a generation error instead of one image."
+    }
+   ],
+   "seconds": []
+  },
+  "redraw_asks": [
+   {
+    "prompt": "Photorealistic laboratory close-up of a scientist's gloved hand holding a sliced green chilli over a glass dish where a small insect walks right up to it, cool clean light, no screens, no text. Change the tag to 'SCIENCE'.",
+    "scene": 9
+   }
+  ],
+  "scene_clips": [
+   0,
+   4,
+   8,
+   10,
+   11,
+   12
+  ],
+  "seconds": [],
+  "sound": "track",
+  "watch": {
+   "best_change": "Replace the off-topic foreign visuals in frames 5, 9 and 12 with Indian scenes that show the exact thing being said, so the strong hook isn't undercut mid-story.",
+   "issues": 5,
+   "opening": 8,
+   "verdict": "fix"
+  },
+  "watch_redo": [
+   9
+  ],
+  "yt_id": "Oy3E_xidVXE"
  },
  "kind": "short",
  "publish_day": "2026-12-22",
@@ -216,7 +277,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view of a weathered ship's logbook lying open on a wooden table beside a heap of fresh red chillies, with tall Portuguese sailing ships anchored off the Calicut coast through a window, golden afternoon light, no readable lettering",
+     "prompt": "Photorealistic view of a weathered ship's logbook lying open on a wooden table beside a heap of fresh red chillies, with tall Portuguese sailing ships anchored off the Calicut coast through a window, golden afternoon light, no readable lettering. Paint one single scene: a heap of red chillies on a wooden ledge, with early 1500s Portuguese sailing ships anchored off the Calicut coast behind it.",
      "type": "art"
     },
     "vo": "Aur ho bhi kaise? Mirchi toh South America ki fasal thi, jo Portuguese jahazon ke saath Calicut ke raaste India pahunchi."
@@ -300,8 +361,22 @@
   },
   "title": "Nimbu-mirchi ka *Nazar* se kya rishta? 🤯"
  },
- "status": "voiced",
- "timings": [],
+ "status": "uploaded",
+ "timings": [
+  0.0,
+  6.777,
+  12.371,
+  17.79,
+  23.426,
+  29.164,
+  34.909,
+  42.35,
+  48.217,
+  55.077,
+  61.302,
+  68.586,
+  75.137
+ ],
  "topic": {
   "allowed_sources": [
    "en.wikipedia.org",
@@ -318,6 +393,7 @@
   "hooks": [],
   "id": "founder-2026-12-22-arthvan-short-why",
   "locked": true,
+  "look": "indian-comic",
   "summary": "The evil eye belief across cultures (India's nazar, Turkey's nazar boncugu, the Mediterranean), where nimbu-mirchi comes from, and what psychologists say about why the belief lasts. The belief or custom is told with respect as the tradition tells it, then what texts, history or science show; nothing is mocked and no faith is called false.",
   "target_minutes": null,
   "title": "Nazar kyun lagti hai? Nimbu-mirchi ka sach",
@@ -325,6 +401,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-17T14:27:56+00:00",
+ "updated": "2026-12-17T22:47:12+00:00",
  "writer": "claude"
 }

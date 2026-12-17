@@ -1,0 +1,27 @@
+{
+ "score": 8,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 55,
+   "kind": "captions",
+   "what": "Category badge displays 'ARCHAEOLOGY' during discussion of chemical capsaicin properties and socio-economic belief studies",
+   "fix": "Change category tag to 'SCIENCE' or 'RESEARCH'"
+  },
+  {
+   "at": 6,
+   "kind": "respect",
+   "what": "Prominent commercial Tata vehicle emblem clearly visible on truck front grill",
+   "fix": "Blur or crop out the trademarked Tata logo"
+  },
+  {
+   "at": 13,
+   "kind": "quality",
+   "what": "AI-generated hands stringing the lemons show slight finger morphing and blending artifacts",
+   "fix": "Replace with real B-roll of stringing nimbu-mirchi or regenerate hand motion cleanly"
+  }
+ ],
+ "strongest": "Compelling historical narrative connecting Portuguese trade in 1498 with traditional folklore and ancient texts.",
+ "weakest": "Mislabeled 'ARCHAEOLOGY' tag over modern biochemical and sociological explanations breaks contextual accuracy.",
+ "lines_heard": 13
+}
