@@ -1,0 +1,88 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,422,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.54,Default,,0,0,0,,Phone ka notification aapko nahi uthata,
+Dialogue: 0,0:00:02.54,0:00:03.89,Default,,0,0,0,,aap khud phone uthate ho.
+Dialogue: 0,0:00:03.89,0:00:05.25,Default,,0,0,0,,Aankh khulte hi haath takiye ke
+Dialogue: 0,0:00:05.25,0:00:06.60,Default,,0,0,0,,paas phone dhoondhne lagta hai,
+Dialogue: 0,0:00:06.60,0:00:07.28,Default,,0,0,0,,bina soche.
+Dialogue: 0,0:00:07.73,0:00:09.20,Default,,0,0,0,,Aur yeh sirf aap nahi karte.
+Dialogue: 0,0:00:09.20,0:00:10.30,Default,,0,0,0,,Ek survey kehta hai,
+Dialogue: 0,0:00:10.30,0:00:12.13,Default,,0,0,0,,70 percent log uthne ke ghante
+Dialogue: 0,0:00:12.13,0:00:13.78,Default,,0,0,0,,bhar ke andar phone check karte
+Dialogue: 0,0:00:13.78,0:00:13.97,Default,,0,0,0,,hain.
+Dialogue: 0,0:00:14.42,0:00:15.65,Default,,0,0,0,,Aur jo sabse ajeeb hai,
+Dialogue: 0,0:00:15.65,0:00:17.23,Default,,0,0,0,,ek study mein 89 percent baar
+Dialogue: 0,0:00:17.23,0:00:18.64,Default,,0,0,0,,phone log khud uthate the,
+Dialogue: 0,0:00:18.64,0:00:19.88,Default,,0,0,0,,bina kisi alert ke.
+Dialogue: 0,0:00:20.32,0:00:21.69,Default,,0,0,0,,Toh haath apne aap kyun chalta
+Dialogue: 0,0:00:21.69,0:00:21.86,Default,,0,0,0,,hai?
+Dialogue: 0,0:00:21.86,0:00:23.05,Default,,0,0,0,,Kyunki yeh faisla nahi,
+Dialogue: 0,0:00:23.05,0:00:24.07,Default,,0,0,0,,aadat ka chakkar hai.
+Dialogue: 0,0:00:24.52,0:00:25.74,Default,,0,0,0,,Pehle cue aata hai,
+Dialogue: 0,0:00:25.74,0:00:26.76,Default,,0,0,0,,yaani ishaara,
+Dialogue: 0,0:00:26.76,0:00:27.77,Default,,0,0,0,,jaise aankh khulna.
+Dialogue: 0,0:00:27.77,0:00:28.38,Default,,0,0,0,,Phir craving,
+Dialogue: 0,0:00:28.38,0:00:30.20,Default,,0,0,0,,yaani kuch naya dekhne ki khujli.
+Dialogue: 0,0:00:30.20,0:00:32.03,Default,,0,0,0,,Phir haath phone utha leta hai.
+Dialogue: 0,0:00:32.48,0:00:33.76,Default,,0,0,0,,Aakhir mein inaam milta hai,
+Dialogue: 0,0:00:33.76,0:00:34.41,Default,,0,0,0,,koi message,
+Dialogue: 0,0:00:34.41,0:00:34.89,Default,,0,0,0,,koi photo,
+Dialogue: 0,0:00:34.89,0:00:35.37,Default,,0,0,0,,koi khabar.
+Dialogue: 0,0:00:35.37,0:00:36.98,Default,,0,0,0,,Wahi inaam agli subah haath ko
+Dialogue: 0,0:00:36.98,0:00:38.42,Default,,0,0,0,,phir phone ki taraf bhejta hai.
+Dialogue: 0,0:00:38.87,0:00:39.96,Default,,0,0,0,,Lekin twist yahan hai,
+Dialogue: 0,0:00:39.96,0:00:41.41,Default,,0,0,0,,inaam har baar nahi milta.
+Dialogue: 0,0:00:41.41,0:00:42.49,Default,,0,0,0,,Machhuare ki tarah,
+Dialogue: 0,0:00:42.49,0:00:43.76,Default,,0,0,0,,kabhi machhli phansti hai,
+Dialogue: 0,0:00:43.76,0:00:44.84,Default,,0,0,0,,kabhi kaanta khaali,
+Dialogue: 0,0:00:44.84,0:00:46.29,Default,,0,0,0,,phir bhi dori baar baar daalta
+Dialogue: 0,0:00:46.29,0:00:46.47,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:46.92,0:00:47.74,Default,,0,0,0,,Yahi kabhi haan,
+Dialogue: 0,0:00:47.74,0:00:49.39,Default,,0,0,0,,kabhi na wala inaam aadat ko
+Dialogue: 0,0:00:49.39,0:00:50.22,Default,,0,0,0,,pakka karta hai.
+Dialogue: 0,0:00:50.22,0:00:52.03,Default,,0,0,0,,Isiliye ek survey mein 75 percent
+Dialogue: 0,0:00:52.03,0:00:54.00,Default,,0,0,0,,log naya notification kuch hi minute
+Dialogue: 0,0:00:54.00,0:00:54.83,Default,,0,0,0,,mein khol lete hain.
+Dialogue: 0,0:00:55.27,0:00:56.61,Default,,0,0,0,,Toh nayi aadat pakki hone mein
+Dialogue: 0,0:00:56.61,0:00:57.50,Default,,0,0,0,,kitna waqt lagta hai?
+Dialogue: 0,0:00:57.50,0:00:58.84,Default,,0,0,0,,London ki ek study mein logon
+Dialogue: 0,0:00:58.84,0:01:00.32,Default,,0,0,0,,ko average 66 din lage.
+Dialogue: 0,0:01:00.77,0:01:02.47,Default,,0,0,0,,Kisi ki aadat sirf 18 din
+Dialogue: 0,0:01:02.47,0:01:03.03,Default,,0,0,0,,mein ban gayi.
+Dialogue: 0,0:01:03.03,0:01:04.72,Default,,0,0,0,,Kisi aur ko 254 din lag
+Dialogue: 0,0:01:04.72,0:01:04.91,Default,,0,0,0,,gaye,
+Dialogue: 0,0:01:04.91,0:01:06.80,Default,,0,0,0,,toh average ko pakka niyam mat
+Dialogue: 0,0:01:06.80,0:01:07.17,Default,,0,0,0,,samjhiye.
+Dialogue: 0,0:01:07.62,0:01:08.43,Default,,0,0,0,,Toh badlein kaise?
+Dialogue: 0,0:01:08.43,0:01:10.05,Default,,0,0,0,,Habit reversal training naam ka ek
+Dialogue: 0,0:01:10.05,0:01:11.03,Default,,0,0,0,,tested tareeka hai,
+Dialogue: 0,0:01:11.03,0:01:12.81,Default,,0,0,0,,jo pehle aapko apna cue pakadna
+Dialogue: 0,0:01:12.81,0:01:13.46,Default,,0,0,0,,sikhata hai,
+Dialogue: 0,0:01:13.46,0:01:14.27,Default,,0,0,0,,ki haath kab chala.
+Dialogue: 0,0:01:14.72,0:01:16.59,Default,,0,0,0,,Phir usi cue par ek doosra
+Dialogue: 0,0:01:16.59,0:01:17.53,Default,,0,0,0,,kaam rakhna hai.
+Dialogue: 0,0:01:17.53,0:01:17.99,Default,,0,0,0,,Maan lo,
+Dialogue: 0,0:01:17.99,0:01:20.10,Default,,0,0,0,,aankh khulte hi phone ki jagah
+Dialogue: 0,0:01:20.10,0:01:21.50,Default,,0,0,0,,paani ka glass uthaya,
+Dialogue: 0,0:01:21.50,0:01:21.74,Default,,0,0,0,,roz,
+Dialogue: 0,0:01:21.74,0:01:22.20,Default,,0,0,0,,baar baar.
+Dialogue: 0,0:01:22.66,0:01:24.17,Default,,0,0,0,,Yeh tareeka baar baar ki aadaton
+Dialogue: 0,0:01:24.17,0:01:25.52,Default,,0,0,0,,par kaafi asardaar mila hai.
+Dialogue: 0,0:01:25.52,0:01:26.73,Default,,0,0,0,,Par subah ke phone par yeh
+Dialogue: 0,0:01:26.73,0:01:28.39,Default,,0,0,0,,abhi poori tarah sabit nahi hua.
+Dialogue: 0,0:01:28.84,0:01:30.15,Default,,0,0,0,,Toh phone aapko nahi kheenchta,
+Dialogue: 0,0:01:30.15,0:01:31.60,Default,,0,0,0,,cue aur kabhi kabhi milne wala
+Dialogue: 0,0:01:31.60,0:01:32.32,Default,,0,0,0,,inaam kheenchta hai.
+Dialogue: 0,0:01:32.32,0:01:33.77,Default,,0,0,0,,Aapke ghar mein subah sabse pehle
+Dialogue: 0,0:01:33.77,0:01:34.79,Default,,0,0,0,,phone kaun uthata hai?

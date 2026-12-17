@@ -1,0 +1,33 @@
+{
+ "score": 6,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 73,
+   "kind": "quality",
+   "what": "Reaching hand distorts and warps unnaturally due to AI generation artifacts.",
+   "fix": "Replace clip with clean footage of a hand reaching."
+  },
+  {
+   "at": 87,
+   "kind": "quality",
+   "what": "Woman's face noticeably glitches and warps while stretching.",
+   "fix": "Trim before the artifact occurs or use clean b-roll."
+  },
+  {
+   "at": 119,
+   "kind": "picture-words",
+   "what": "Voiceover mentions drinking a glass of water, but visual shows opening a window.",
+   "fix": "Cut to b-roll of someone drinking water."
+  },
+  {
+   "at": 43,
+   "kind": "quality",
+   "what": "Fisherman's arm and rod exhibit minor AI blending artifacts.",
+   "fix": "Swap with realistic fishing footage."
+  }
+ ],
+ "strongest": "The opening hook effectively pairs relatable morning smartphone visuals with a strong script delivery.",
+ "weakest": "Severe AI warping artifacts on hands and faces break visual credibility in the second half.",
+ "lines_heard": 14
+}
