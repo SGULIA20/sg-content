@@ -155,8 +155,8 @@
    "research": 1
   },
   "cost": {
-   "inr": 18.0,
-   "usd": 0.23363,
+   "inr": 28.5,
+   "usd": 0.256578,
    "voice": 14
   },
   "drafts": 1,
@@ -180,16 +180,12 @@
   },
   "pictures": {
    "asks": [],
-   "lifted": 2,
+   "lifted": 1,
    "photos": 0,
    "repainted": [
     {
-     "id": "02a",
-     "problem": "The picture is broken: the kitchen scene stops two-thirds down and an unrelated empty tiled floor fills the bottom third."
-    },
-    {
-     "id": "09a",
-     "problem": "The young man drinking water is a pasted rectangle that cuts off mid-frame over a different bed scene, so the collage looks visibly glitched."
+     "id": "06a",
+     "problem": "The line describes a hook and fishing line (kaanta, dori) that comes up empty, but the picture shows a man throwing a cast net."
     }
    ],
    "seconds": []
@@ -214,7 +210,6 @@
    3,
    4,
    5,
-   11,
    13
   ],
   "seconds": [],
@@ -229,7 +224,8 @@
    2,
    6,
    7
-  ]
+  ],
+  "yt_id": "pOFYtP0X054"
  },
  "kind": "short",
  "publish_day": "2026-12-21",
@@ -353,7 +349,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic wide shot of an Indian fisherman standing in a small wooden boat on a calm Kerala backwater at sunrise, holding up an empty fishing net, water dripping, palm trees behind, no text, no logos",
+     "prompt": "Photorealistic wide shot of an Indian fisherman standing in a small wooden boat on a calm Kerala backwater at sunrise, holding up an empty fishing net, water dripping, palm trees behind, no text, no logos. Show the fisherman in the canoe casting a fishing rod or hand line with a hook, the line arcing into the water.",
      "type": "art"
     },
     "vo": "Lekin twist yahan hai, inaam har baar nahi milta. Machhuare ki tarah, kabhi machhli phansti hai, kabhi kaanta khaali, phir bhi dori baar baar daalta hai."
@@ -460,7 +456,7 @@
   },
   "title": "Subah phone uthana *aadat* hai, faisla nahi 📱"
  },
- "status": "voiced",
+ "status": "uploaded",
  "timings": [
   0.0,
   7.729,
@@ -495,6 +491,7 @@
   "hooks": [],
   "id": "founder-2026-12-21-sglearning-short-why",
   "locked": true,
+  "look": "claymation",
   "summary": "How a habit forms: cue, routine and reward, the variable-reward pull of notifications, how long a habit takes to form (Lally 2009: 66 days on average), and one tested way to change it. Our own research; check each claim against the study or record named, and say where the answer is not settled.",
   "target_minutes": null,
   "title": "Subah uthte hi phone kyun dekhte hain? Aadat kaise banti hai",
@@ -502,6 +499,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-17T11:55:35+00:00",
+ "updated": "2026-12-17T12:11:43+00:00",
  "writer": "claude"
 }
