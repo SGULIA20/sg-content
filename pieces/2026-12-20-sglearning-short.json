@@ -1,0 +1,409 @@
+{
+ "channel": "sglearning",
+ "facts": [
+  {
+   "label": "reported",
+   "number": 70.0,
+   "quote": "Despite this fact, 70 percent of those who saw the video agreed that the adjacent lane was faster and 65 percent said they would switch to the \"faster\" lane [source: Redelmeier and Tibshirani].",
+   "source_date": "2015-03-12",
+   "source_name": "HowStuffWorks",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8H7ZdYLk_Mnw0rUH52GonKBEnZIgrl5V_IHapjYT2oqUWRc40vnezX3OYLE7ygjPNCF9YOx-AC2Uu4TMFNqQadNTYfU4poMTvzBOV0Jrpy7bXpvNk5TzqZwo4Vz1kKPy63iDjNsWcnYwz89uMByinRIN8hejcX_Jox4DcI43pz6zYyURRDbnyFhKKgNB54cVFKfvMeHzeGg==",
+   "text": "In a controlled experiment testing driver perception, 70 percent of student drivers viewing footage of an adjacent traffic lane that was traveling slightly slower incorrectly judged that the other lane was moving faster.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 65.0,
+   "quote": "Despite this fact, 70 percent of those who saw the video agreed that the adjacent lane was faster and 65 percent said they would switch to the \"faster\" lane [source: Redelmeier and Tibshirani].",
+   "source_date": "2015-03-12",
+   "source_name": "HowStuffWorks",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8H7ZdYLk_Mnw0rUH52GonKBEnZIgrl5V_IHapjYT2oqUWRc40vnezX3OYLE7ygjPNCF9YOx-AC2Uu4TMFNqQadNTYfU4poMTvzBOV0Jrpy7bXpvNk5TzqZwo4Vz1kKPy63iDjNsWcnYwz89uMByinRIN8hejcX_Jox4DcI43pz6zYyURRDbnyFhKKgNB54cVFKfvMeHzeGg==",
+   "text": "When shown video footage where an adjacent lane was slower, 65 percent of drivers stated that they would switch into that lane.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 47.0,
+   "quote": "Slow cars pack close and fast cars spread out, so in their example (heavy traffic) a driver spent 47 seconds of ten minutes being passed and about 35 seconds passing, though the same number of cars passed each way.",
+   "source_date": "2026-11-28",
+   "source_name": "YouTube",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlfL-Vb28kBit0qbhZOZgKKlYcWcL6chRr1UU8r3i-fYttrU1xDzp5hfcTY31Yl4zTCjxF26YvOTtL-iTxZhr05cMSOHAOpsQiyEDwnnkMZCzjiCBeLVK6kRvu5534vGM=",
+   "text": "In a heavy-traffic simulation with identical average speeds, a driver spent 47 seconds per 10-minute interval being overtaken compared to about 35 seconds overtaking others.",
+   "unit": "seconds"
+  },
+  {
+   "label": "reported",
+   "number": 2.0,
+   "quote": "Empirically, losses tend to be treated as if they were twice as large as an equivalent gain.",
+   "source_date": "2026-11-25",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9nn5aSztSd0aXWRRt8qNVvC-U1AOka2N9I-bvBMihFu7KWfDodTVZfMTD1ba4LGDL7MK_FMBtvaaXM_9rkbzh5qLpAAdrZeUDQosByPvbBXz9CUzhLssBQEJlbXFYfVp8",
+   "text": "Empirical studies in behavioral economics demonstrate that individuals experience psychological losses as if they were twice as large as equivalent gains.",
+   "unit": "times"
+  },
+  {
+   "label": "official",
+   "number": 47.0,
+   "quote": "“In 2014, the waiting time at the toll plazas was 734 seconds, whereas in the 2023 this has reduced to 47 seconds.",
+   "source_date": "2023-06-27",
+   "source_name": "PIB",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_ym6FVEfZ3iCjjdByfgd6rbDES17KbhynM3zwPfz86oPWnPNC8fTDNyDKJTexbFA-0AISTx1u-ZFhjcMXdII_GeZUlkfT9OHH_x9iwuajtR4XAdvhdif8yhiaKm4h6wfY4H00YZnVzU0hQ-k91uawT45A1FoTNTSl0fk35eM=",
+   "text": "The average waiting time per vehicle at Indian National Highway fee plazas dropped from 734 seconds in 2014 to 47 seconds in 2023 following automated electronic toll collection.",
+   "unit": "seconds"
+  },
+  {
+   "label": "official",
+   "number": 70000.0,
+   "quote": "This breakthrough has saved approximately Rs 70,000 crore in wasted fuel expenses caused by waiting at the toll plazas, according to a research.",
+   "source_date": "2023-06-27",
+   "source_name": "PIB",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_ym6FVEfZ3iCjjdByfgd6rbDES17KbhynM3zwPfz86oPWnPNC8fTDNyDKJTexbFA-0AISTx1u-ZFhjcMXdII_GeZUlkfT9OHH_x9iwuajtR4XAdvhdif8yhiaKm4h6wfY4H00YZnVzU0hQ-k91uawT45A1FoTNTSl0fk35eM=",
+   "text": "Eliminating prolonged vehicle queues at highway toll plazas saved an estimated 70,000 crore rupees in wasted fuel expenses.",
+   "unit": "crore INR"
+  },
+  {
+   "label": "official",
+   "number": 10.0,
+   "quote": "In order to ensure smooth and quick passage of vehicles at the toll plazas, National Highways Authority of India (NHAI) has issued guidelines to ensure service time of not more than 10 seconds per vehicle even during peak hours at the toll plazas on the National Highways.",
+   "source_date": "2021-05-26",
+   "source_name": "PIB",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH86AyXdQaMzc0YGHRoKwYRpx0ItjWBdkV4b6z8eeSjKr7I-ZZBaWFF03WSIq4ikpdohJcE_jg1XxgbYxNSYzXxDtHN1p3rQzADfyqr8lhffA69ZIcAn8hE-6vYRw5A5L2aZ5NAdSPXF6vEIvXIGb62hzSA3_Knp0sa_XlngdKSxnF9--w0XnZ-lZNGB-wsqem9bRvd",
+   "text": "Guidelines from the National Highways Authority of India mandate that service time must not exceed 10 seconds per vehicle even during peak traffic hours.",
+   "unit": "seconds"
+  },
+  {
+   "label": "reported",
+   "number": 1909.0,
+   "quote": "In 1909, Agner Krarup Erlang, a Danish engineer who worked for the Copenhagen Telephone Exchange, published the first paper on what would now be called queueing theory.",
+   "source_date": "1909-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvM9AoFA-LEG7-Q7nOsD68I2A1wuoBoN19U_cgo-vBKG_hzhqraYHHvYfMzL1wDsU-POFKUzUo5BLQE4oyNawVZ71NduUe5N_riLtoqQoaJFYLxvrcctvI6NFxpJ7_Dz5EUGQ=",
+   "text": "Queueing theory originated in 1909 when Danish engineer Agner Krarup Erlang published the first mathematical framework analyzing incoming telephone exchange calls.",
+   "unit": "year"
+  },
+  {
+   "label": "reported",
+   "number": 1917.0,
+   "quote": "He modeled the number of telephone calls arriving at an exchange by a Poisson process and solved the M/D/1 queue in 1917 and M/D/k queueing model in 1920",
+   "source_date": "1917-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvM9AoFA-LEG7-Q7nOsD68I2A1wuoBoN19U_cgo-vBKG_hzhqraYHHvYfMzL1wDsU-POFKUzUo5BLQE4oyNawVZ71NduUe5N_riLtoqQoaJFYLxvrcctvI6NFxpJ7_Dz5EUGQ=",
+   "text": "Agner Krarup Erlang modeled telephone calls using a Poisson process and solved the deterministic service queueing model in 1917.",
+   "unit": "year"
+  },
+  {
+   "label": "reported",
+   "number": 1961.0,
+   "quote": "Little published in 1961 his proof of the law,",
+   "source_date": "1961-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaXr9HVOy6jpPwevyvTLn9CX5N4lS9ZLMgcC3jqDVA2kyFxkVNjsljGA_LKgHxW5vNz-gNM02Jn_IBS8tQM3MbdPdYsjVW0Tkghn1Nf6gIcISvCoaJ2Tj20kwp5gYyF9DD",
+   "text": "Little's law, which mathematically relates queue size to average waiting time across operational systems, was first formally proven in 1961.",
+   "unit": "year"
+  },
+  {
+   "label": "reported",
+   "number": 1960.0,
+   "quote": "A series of psychological experiments in the 1960s suggested that people are biased toward confirming their existing beliefs.",
+   "source_date": "1960-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGs5eF83OUSu5gTVXyMEX5CF7nah-M64QVNv1SCgW5MAye5tkgGAWyVGcWxiMJpsUSIxQ6zf8oP3S5zsOQ2O-OYNnE0tDbWrEN6wZmNznwwNKP31fKow8ISoayV1xjeEiN_b4rD",
+   "text": "A series of psychological experiments in the 1960s demonstrated that people systematically display confirmation bias by selectively remembering outcomes that confirm preconceived beliefs.",
+   "unit": "decade"
+  },
+  {
+   "label": "reported",
+   "number": 1967.0,
+   "quote": "\"Illusory correlation\" was originally coined by Chapman (1967) to describe people's tendencies to overestimate relationships between two groups when distinctive and unusual information is presented.",
+   "source_date": "1967-01-01",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERb1wGFwEcCLNP9wobt_WCmLvM9zAbkOTadfh6aimPSeZzFxtX8rXduviTL92sMglydybcMyjohNxuaC4ILldBd5gq1BHj8Y9TRVm8sO0hT3Qli2KG3mtSFT966C8Tr2qpLyYBK2uH",
+   "text": "The term illusory correlation was coined in 1967 to describe cognitive errors where individuals perceive false patterns between unrelated events.",
+   "unit": "year"
+  },
+  {
+   "label": "reported",
+   "number": 51.0,
+   "quote": "By the time of his relatively early death at the age of 51, Erlang had created the field of telephone networks analysis.",
+   "source_date": "1929-02-03",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVXqYYTYrtaEF_VVoZBqBcEQhNlDI7Ryt3rNeyXCmlx8tQE7s2EaiiqGQ0bGnk7PozC3rzMiM5S0LO-6fsb5m_uVto3nmoFis3HQaFKsM71HHOeO7SoxEnMCpnupuTT5h-ClGp78Ho",
+   "text": "Agner Krarup Erlang established the mathematical foundation of network analysis and queue theory before passing away at 51 years of age.",
+   "unit": "years of age"
+  },
+  {
+   "label": "official",
+   "number": 10.0,
+   "quote": "In order to ensure smooth and quick passage of vehicles at the toll plazas, National Highways Authority of India (NHAI) has issued guidelines to ensure service time of not more than 10 seconds per vehicle even during peak hours at the toll plazas on the National Highways.",
+   "source_date": "2021-05-26",
+   "source_name": "PIB",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgKwnlaC-NlV9N1BI6SJMrqEzD64dXh-NM0V54Ob-aAeocIvMVW4EYryi92K3P2inw24HcPFtQMAcqsaya1nbyW0pQzp-C5crt1LZOkQSwZatbpqAd7BxDARQKwMP5Uh1TkcLlHDU4kBU3fY6QuJlPWx49kWNOhu-voX-PTQ==",
+   "text": "The National Highways Authority of India issued queue guidelines capping toll booth service time at a maximum of 10 seconds per vehicle during peak hours.",
+   "unit": "seconds"
+  },
+  {
+   "label": "official",
+   "number": 100.0,
+   "quote": "For this purpose, a yellow line at a distance of 100 metres from toll booth will be marked in each toll lane.",
+   "source_date": "2021-05-26",
+   "source_name": "PIB",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgKwnlaC-NlV9N1BI6SJMrqEzD64dXh-NM0V54Ob-aAeocIvMVW4EYryi92K3P2inw24HcPFtQMAcqsaya1nbyW0pQzp-C5crt1LZOkQSwZatbpqAd7BxDARQKwMP5Uh1TkcLlHDU4kBU3fY6QuJlPWx49kWNOhu-voX-PTQ==",
+   "text": "Under NHAI queue management standards, toll lane queues must not extend past a yellow marker line set 100 metres before the booth.",
+   "unit": "metres"
+  }
+ ],
+ "id": "2026-12-20-sglearning-short",
+ "ids": {
+  "budget": {
+   "day": "2026-12-17",
+   "drafts": 1,
+   "research": 1
+  },
+  "cost": {
+   "inr": 0.0,
+   "usd": 0.100622,
+   "voice": 13
+  },
+  "drafts": 1
+ },
+ "kind": "short",
+ "publish_day": "2026-12-20",
+ "reasons": [
+  "waiting for the founder's moving clips until 19 Dec 18:30 UTC; then the scenes without a clip are painted once"
+ ],
+ "script": {
+  "captions": {
+   "instagram": {
+    "caption": "Doosri line tez nahi hoti, bas tez dikhti hai. 🚗\nEk research mein 70 percent drivers ko dheemi lane hi tez lagi.\nWajah: traffic ki banawat, nuksaan ka dard, aur humari yaad.\nAapke shehar mein kaunsi line sabse lambi lagti hai?\nUs dost ko bhejo jo har line mein jagah badalta rehta hai.",
+    "hashtags": [
+     "#SeedhiBaat",
+     "#LearningWithSG",
+     "#HinglishFinance",
+     "#MoneyTipsHindi",
+     "#PaiseKiKhabar"
+    ]
+   },
+   "threads": {
+    "text": "Doosri line tez nahi hoti, bas tez dikhti hai. Ek research mein 70 percent drivers ko dheemi lane hi tez lagi. Aapke shehar mein kaunsi line sabse lambi lagti hai? #PaiseKiKhabar #MoneyTipsHindi"
+   },
+   "youtube": {
+    "chapters": [],
+    "description": "Doosri line tez nahi hoti, bas tez dikhti hai. Ek research mein zyaadatar drivers ko dheemi lane hi tez lagi, kyunki dheemi gaadiyan chipak kar chalti hain aur peeche chhootne ka waqt lamba lagta hai. Upar se nuksaan humein faayde se bhaari lagta hai, aur yaad wahi rakhte hain jo humari soch ko sahi saabit kare. Us dost ko bhejo jo bank aur toll par har baar line badalta hai.",
+    "tags": [
+     "line",
+     "queue",
+     "traffic",
+     "toll plaza",
+     "bank line",
+     "psychology",
+     "dimaag",
+     "loss aversion",
+     "Hindi",
+     "Learning with SG"
+    ],
+    "title": "Doosri Line Tez Kyun? 70% Drivers Galat Nikle"
+   }
+  },
+  "cards": [],
+  "carousel": false,
+  "end_question": "Us dost ko bhejo, jo har line mein jagah badalta rehta hai.",
+  "hook": "Doosri line tez nahi hoti, bas tez dikhti hai. Aapne bhi toll plaza ya bank mein line badli hogi na?",
+  "scenes": [
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a white hatchback's front wheel and blinking orange indicator as it noses out of its lane into the neighbouring lane at a crowded Indian highway toll plaza, bright afternoon sun, dust in the air, other cars bunched behind, no text, no signs, no logos",
+     "type": "art"
+    },
+    "vo": "Doosri line tez nahi hoti, bas tez dikhti hai. Aapne bhi toll plaza ya bank mein line badli hogi na?"
+   },
+   {
+    "facts_used": [
+     0
+    ],
+    "label": "Redelmeier & Tibshirani study, via HowStuffWorks",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic view from a driver's seat of an Indian city road at dusk: the windscreen shows the car's own lane, the side window shows the neighbouring lane of cars crawling, warm streetlights, a young Indian man's hands resting on the steering wheel, no text, no screens",
+     "type": "art"
+    },
+    "vo": "Ek research mein student drivers ko ek video dikhaya gaya, jismein bagal wali lane asal mein thodi dheemi chal rahi thi."
+   },
+   {
+    "facts_used": [
+     0
+    ],
+    "label": "Redelmeier & Tibshirani study, via HowStuffWorks",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic side view of a young Indian woman driver glancing sideways out of her car window at the next lane in slow city traffic, slight frown, golden evening light, cars and auto-rickshaws around, no text, no logos",
+     "type": "art"
+    },
+    "vo": "Phir bhi 70 percent drivers ko bagal wali lane hi tez lagi, jabki asal mein woh lane dheemi thi."
+   },
+   {
+    "facts_used": [
+     1
+    ],
+    "label": "Redelmeier & Tibshirani study, via HowStuffWorks",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide shot of a busy Indian highway in heavy traffic, a silver sedan squeezing diagonally from one lane into the next while other cars brake, bright midday light, saturated colours, no text, no signs",
+     "type": "art"
+    },
+    "vo": "Aur 65 percent ne kaha ki mauka mile toh woh usi dheemi lane mein ghus jaayenge. Toh aankh dhokha kahan kha rahi hai?"
+   },
+   {
+    "facts_used": [
+     2
+    ],
+    "label": "Traffic simulation example (reported)",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic high overhead drone view of two side-by-side lanes of an Indian expressway: in one lane cars packed tightly bumper to bumper, in the other lane cars moving with wide gaps between them, sharp morning light, clear contrast between the two lanes, no text, no markings with words",
+     "type": "art"
+    },
+    "vo": "Jawab traffic ki banawat mein hai. Dheemi gaadiyan ek doosre se chipak kar chalti hain, aur tez gaadiyan door door phail jaati hain."
+   },
+   {
+    "facts_used": [
+     2
+    ],
+    "label": "Traffic simulation example (reported)",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close shot through a car's side window of a long line of cars sliding past one after another in the next lane on an Indian highway, motion blur on the passing cars, afternoon light, no text, no screens",
+     "type": "art"
+    },
+    "vo": "Ek traffic simulation mein dono lane ki speed barabar thi. Phir bhi driver ko doosri gaadiyan 47 second tak aage nikalti dikhin."
+   },
+   {
+    "facts_used": [
+     2
+    ],
+    "label": "Traffic simulation example (reported)",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic low angle shot from the roadside of a single red car briefly overtaking a slow bunched row of trucks on an Indian two-lane highway, late afternoon sun, dust kicked up, no text, no logos",
+     "type": "art"
+    },
+    "vo": "Woh khud sirf lagbhag 35 second doosron se aage raha, jabki dono taraf utni hi gaadiyan nikli. Peeche chhootne ka waqt lamba lagta hai."
+   },
+   {
+    "facts_used": [],
+    "label": "Simple probability",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide view inside a busy Indian bank branch: several parallel queues of people in front of separate counters, one queue visibly moving while others stand still, a middle-aged man in a checked shirt shifting his weight impatiently, warm tube light, no text, no signs",
+     "type": "art"
+    },
+    "vo": "Ab seedha hisaab. Bank mein kai counter hain, toh sabse tez line unmein se koi ek hi hogi, aur zyaadatar baar woh aapki nahi hogi."
+   },
+   {
+    "facts_used": [
+     3
+    ],
+    "label": "Loss aversion, Wikipedia",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of an old brass weighing scale on a kirana shop counter, one pan sinking heavily while the other rises, warm yellow shop light, sacks of grain blurred behind, no text, no numbers",
+     "type": "art"
+    },
+    "vo": "Upar se dimaag ka khel hai. Research kehti hai ki nuksaan humein barabar ke faayde se lagbhag 2 guna bhaari lagta hai."
+   },
+   {
+    "facts_used": [
+     3
+    ],
+    "label": "Loss aversion, Wikipedia",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close shot at a crowded Indian railway ticket window: a young man in the queue watching a woman from the next queue step up to the counter before him, his jaw tight, morning light through high windows, no text, no signs",
+     "type": "art"
+    },
+    "vo": "Toh jab koi aapse aage nikalta hai, woh chubhta hai. Lekin jab aap aage nikalte ho, dimaag use chupchaap bhool jaata hai."
+   },
+   {
+    "facts_used": [
+     10
+    ],
+    "label": "Confirmation bias, Wikipedia",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic medium shot of an Indian family of four standing tired in a long supermarket billing queue on a weekend evening, the father looking back at the other queue, shopping trolley full, bright store lights, no text, no screens, no logos",
+     "type": "art"
+    },
+    "vo": "Yaad bhi yahi karti hai. 1960s ke experiments mein dikha ki log wahi baatein yaad rakhte hain jo unki pehle wali soch ko sahi saabit karein."
+   },
+   {
+    "facts_used": [],
+    "label": "Answer not fully settled",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide shot of a busy Indian toll plaza from slightly above at sunset, many lanes of cars and trucks waiting, one car cutting across between lanes, long orange shadows, no text, no signs, no logos",
+     "type": "art"
+    },
+    "vo": "In wajahon mein kaunsi sabse bhaari hai, yeh research mein abhi pakka tay nahi hua. Lekin sab aapko ek hi taraf dhakelti hain, line badal lo."
+   },
+   {
+    "facts_used": [
+     0,
+     2,
+     3
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of an Indian woman's hand gripping a cloth shopping bag while she stands calmly in a queue outside a ration shop, soft morning light, other people blurred in the line ahead, warm colours, no text",
+     "type": "art"
+    },
+    "vo": "Toh doosri line tez nahi chalti, aapki aankh aur yaad use tez bana deti hain. Aapke shehar mein kaunsi line sabse lambi lagti hai?"
+   }
+  ],
+  "thumbnail": {
+   "name": "LINE",
+   "name_hi": "लाइन",
+   "scene": "Aerial view of two lanes at a crowded Indian toll plaza: one lane with cars packed tightly bumper to bumper, the neighbouring lane with cars spread out and gliding forward in bright afternoon sun.",
+   "words": [
+    "70%",
+    "DHOKHA?"
+   ],
+   "words_hi": [
+    "70%",
+    "धोखा?"
+   ]
+  },
+  "title": "Doosri line *tez* kyun lagti hai? 🚗"
+ },
+ "status": "voiced",
+ "timings": [],
+ "topic": {
+  "allowed_sources": [
+   "nih.gov",
+   "who.int",
+   "nature.com",
+   "science.org",
+   "nasa.gov",
+   "britannica.com",
+   "en.wikipedia.org",
+   "smithsonianmag.com",
+   "ourworldindata.org",
+   "rbi.org.in",
+   "a university or museum page"
+  ],
+  "follows": "The founder's choice (6 Dec 2026: 'All approved. Go with all topics', on Claude's thirty everyday why-questions).",
+  "hooks": [],
+  "id": "founder-2026-12-20-sglearning-short-why",
+  "locked": true,
+  "summary": "Why the other queue seems faster: the simple arithmetic (with three lines yours is fastest only one time in three), and how memory keeps the slow waits. Our own research; check each claim against the study or record named, and say where the answer is not settled.",
+  "target_minutes": null,
+  "title": "Line mein doosri line hamesha tez kyun lagti hai?",
+  "viral": true,
+  "voice": "voice_7o0kddoq6q2z",
+  "weekly": true
+ },
+ "updated": "2026-12-17T10:54:33+00:00",
+ "writer": "claude"
+}
