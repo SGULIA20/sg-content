@@ -384,9 +384,16 @@
    "drafts": 2,
    "research": 1
   },
+  "captions": {
+   "en": "AUieDaYKUfBw2fPYo-tWyEB6awN-tC5rSVDSzDWWbBXdj79YLRrmc4vo",
+   "gu": "AUieDaa-kIGWSVpoNw5bJsCx5cR6-yufEWSoyXpQao99WlJ_UdZ9915OzB5FRHISVA53YHCYJLM",
+   "hi": "AUieDaZqX0WrUp5v4r7ErNA4Ibl_fN4cx4AAZUz6PG1KPdJjxhTGxRp2u372fP5e7jBDH2o",
+   "mr": "AUieDaauC5ALeZ3gqQhDV1GPxvzj3-ZW3nPnooE8NIVyET5so99w2iKz14E3lxeYj_c",
+   "ta": "AUieDaYytXtalKKQF5nYwmcF4M2AVXDYyorgfqVeb6Rr7q4e1DkTQgyyyJe2y_jWO3I"
+  },
   "cost": {
-   "inr": 96.0,
-   "usd": 1.204212,
+   "inr": 189.0,
+   "usd": 1.70902,
    "voice": 64
   },
   "drafts": 2,
@@ -403,52 +410,72 @@
    "title": "Sunshine (version 2)"
   },
   "pictures": {
-   "asks": [
+   "asks": [],
+   "lifted": 27,
+   "photos": 1,
+   "repainted": [
     {
-     "prompt": "Photorealistic close-up of a white ceramic Japanese piggy bank cracking open on a low wooden table, a few coins sliding out, warm morning light, calm tatami floor in the lower fifth. Show the same cracked lucky-cat coin bank with coins spilling out, with plain painted patterns and no characters or writing.",
-     "scene": 0
+     "id": "00a",
+     "problem": "The broken maneki-neko coin bank has painted Japanese characters on its body."
     },
     {
-     "prompt": "Photorealistic close view of an Indian kitchen shelf near month end, almost empty steel dabbas and a half-full rice bag, a woman's hands lifting a lid, warm evening light, plain floor below. Show the same Indian kitchen with plain unlabelled steel spice tins and a plain jute rice sack with no printing.",
-     "scene": 2
+     "id": "02a",
+     "problem": "The spice tins and rice sack carry readable labels such as JEERA, HALDI, NAMAK and BASMATI."
     },
     {
-     "prompt": "Photorealistic close-up of four small wooden boxes in a row on a table, hands dropping folded paper receipts into them, bright daylight, plain wooden surface below. Show four plain unlabelled wooden boxes holding receipts, with no writing on them.",
-     "scene": 12
+     "id": "12a",
+     "problem": "The boxes have English text labels (BILLS, RECEIPTS, EXPENSES, TRAVEL) that are not kakeibo's four categories."
     },
     {
-     "prompt": "Photorealistic view of a small Indian clinic waiting room, a father seen from behind holding a child's hand at the counter, fluorescent light, clean tiled floor below. Show the same Indian clinic waiting area with a father and daughter at the counter, with plain walls and no signs or notices.",
-     "scene": 14
+     "id": "16a",
+     "problem": "The receipts show readable text, including the UK store name TESCO."
     },
     {
-     "prompt": "Photorealistic close-up of a pile of small paper receipts spilling out of a steel box onto a dining table, a hand spreading them out, warm lamp light, plain table edge below. Show a crumpled pile of blank paper receipts spilling from a tin box, with no printed text or brand names.",
-     "scene": 16
+     "id": "20a",
+     "problem": "The mall shows readable store brand signs such as Reliance, Westside and Trends."
     },
     {
-     "prompt": "Photorealistic view of a busy Indian mall corridor on a weekend, shopping bags swinging in hands, bright shop lights, polished floor below. Show the same busy Indian mall with shoppers carrying bags, with blank shopfronts and no logos or lettering.",
-     "scene": 20
+     "id": "30a",
+     "problem": "The scene is covered in readable brand text (HERO MOTOCORP signs and banners)."
     },
     {
-     "prompt": "Photorealistic view of a showroom forecourt in an Indian town with a row of new scooters, a family seen from behind signing papers at a desk outside, bright daylight, paved ground below. Show an Indian family at a two-wheeler showroom table on loan paperwork, with plain unbranded banners and no lettering.",
-     "scene": 30
+     "id": "34a",
+     "problem": "The switchboard shows printed text, and the image is split awkwardly into a pasted-in upper panel over an empty lower area."
     },
     {
-     "prompt": "Photorealistic close-up of a hand switching off a ceiling fan switch on an old Indian switchboard, then a dim room, warm evening light, plain wall below. Show a single clean scene of a hand switching off a plain unlabelled switchboard on an Indian home wall.",
-     "scene": 34
+     "id": "44a",
+     "problem": "The bank building facade carries a sign with Japanese written characters."
     },
     {
-     "prompt": "Photorealistic view of an old Japanese bank building facade at night, heavy doors closed, a single street lamp, empty wet pavement in the lower fifth. Show the same old stone Japanese bank building at night on a wet street, with a blank stone panel above the door.",
-     "scene": 44
+     "id": "52a",
+     "problem": "A large sign with written lettering is clearly visible on the tall building at left."
     },
     {
-     "prompt": "Photorealistic view of Japanese commuters seen from behind on a crowded train platform at night, tired posture, fluorescent light, platform floor below. Show the crowded Tokyo commuter platform with the signs and boards blank or blurred so no letters or numbers can be read.",
-     "scene": 48
+     "id": "58a",
+     "problem": "The red box on the cabinet has readable 'FIRST AID' text and other lettering."
     }
    ],
-   "lifted": 16,
-   "photos": 0,
-   "repainted": [],
-   "seconds": []
+   "seconds": [
+    4,
+    6,
+    8,
+    14,
+    24,
+    26,
+    28,
+    30,
+    32,
+    34,
+    38,
+    42,
+    46,
+    48,
+    54,
+    56,
+    58,
+    60,
+    62
+   ]
   },
   "redraw_asks": [
    {
@@ -460,7 +487,27 @@
     "scene": 30
    }
   ],
-  "seconds": [],
+  "seconds": [
+   4,
+   6,
+   8,
+   14,
+   24,
+   26,
+   28,
+   30,
+   32,
+   34,
+   38,
+   42,
+   46,
+   48,
+   54,
+   56,
+   58,
+   60,
+   62
+  ],
   "shotplan": {
    "scenes": {
     "0": {
@@ -732,7 +779,8 @@
   "watch_redo": [
    15,
    30
-  ]
+  ],
+  "yt_id": "4nfG_l6z9YE"
  },
  "kind": "long",
  "publish_day": "2026-12-18",
@@ -816,7 +864,7 @@
     "label": "official",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic close-up of a white ceramic Japanese piggy bank cracking open on a low wooden table, a few coins sliding out, warm morning light, calm tatami floor in the lower fifth",
+     "prompt": "Photorealistic close-up of a white ceramic Japanese piggy bank cracking open on a low wooden table, a few coins sliding out, warm morning light, calm tatami floor in the lower fifth. Show the same cracked maneki-neko coin bank with spilled coins, with plain floral decoration and no written characters.",
      "type": "art"
     },
     "vo": "Japan ab bachat ka champion nahi raha. Phir bhi roz video aata hai: Japan ki aadatein apnao, ameer bano."
@@ -838,7 +886,7 @@
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "Photorealistic close view of an Indian kitchen shelf near month end, almost empty steel dabbas and a half-full rice bag, a woman's hands lifting a lid, warm evening light, plain floor below",
+     "prompt": "Photorealistic close view of an Indian kitchen shelf near month end, almost empty steel dabbas and a half-full rice bag, a woman's hands lifting a lid, warm evening light, plain floor below. Show the same Indian kitchen shelf with plain unlabeled steel tins and a plain jute sack.",
      "type": "art"
     },
     "vo": "Aur yeh sawaal aapka hai. Salary chhoti hai, toh mahine ka aakhri hafta kaisa beetta hai, aap jaante hain."
@@ -957,7 +1005,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic close-up of four small wooden boxes in a row on a table, hands dropping folded paper receipts into them, bright daylight, plain wooden surface below",
+     "prompt": "Photorealistic close-up of four small wooden boxes in a row on a table, hands dropping folded paper receipts into them, bright daylight, plain wooden surface below. Show four plain unlabeled wooden boxes with receipts being sorted into them.",
      "type": "art"
     },
     "vo": "Phir har kharch ko ek dibbe mein daala jaata hai. Kakeibo mein aise 4 dibbe hain, aur asli khel inhi dibbon mein chhupa hai."
@@ -1001,7 +1049,7 @@
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "Photorealistic close-up of a pile of small paper receipts spilling out of a steel box onto a dining table, a hand spreading them out, warm lamp light, plain table edge below",
+     "prompt": "Photorealistic close-up of a pile of small paper receipts spilling out of a steel box onto a dining table, a hand spreading them out, warm lamp light, plain table edge below. Show a pile of crumpled blank receipts spilling from a tin box on an Indian home table, with no readable printing.",
      "type": "art"
     },
     "vo": "Mahine ke aakhir mein doosra dibba jodte hi aksar jhatka lagta hai, kyunki chhote chhote kharche alag alag kabhi bade dikhte hi nahi."
@@ -1041,7 +1089,7 @@
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view of a busy Indian mall corridor on a weekend, shopping bags swinging in hands, bright shop lights, polished floor below",
+     "prompt": "Photorealistic view of a busy Indian mall corridor on a weekend, shopping bags swinging in hands, bright shop lights, polished floor below. Show a busy Indian mall with shoppers carrying bags, with blank or blurred storefront signs.",
      "type": "art"
     },
     "vo": "Zyada tar log salary aate hi kharch shuru kar dete hain, aur mahine ke aakhir mein jo bacha use bachat kehte hain. Aksar bachta hi kuch nahi."
@@ -1151,7 +1199,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view of a showroom forecourt in an Indian town with a row of new scooters, a family seen from behind signing papers at a desk outside, bright daylight, paved ground below",
+     "prompt": "Photorealistic view of a showroom forecourt in an Indian town with a row of new scooters, a family seen from behind signing papers at a desk outside, bright daylight, paved ground below. Show an Indian family signing loan papers at a two-wheeler dealership with plain, unbranded signage.",
      "type": "art"
     },
     "vo": "Wajah sirf kam kamaai nahi thi. Gharon ka udhaar tezi se badha, aur ghar ka karza desh ki saal bhar ki kul kamaai ke 41 percent tak chala gaya."
@@ -1193,7 +1241,7 @@
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "Photorealistic close-up of a hand switching off a ceiling fan switch on an old Indian switchboard, then a dim room, warm evening light, plain wall below",
+     "prompt": "Photorealistic close-up of a hand switching off a ceiling fan switch on an old Indian switchboard, then a dim room, warm evening light, plain wall below. Show a single continuous shot of a hand switching off a plain unlabeled light switch in a dim Indian home.",
      "type": "art"
     },
     "vo": "Paise mein yeh aise chalta hai. Is mahine ek bekaar subscription band. Agle mahine bijli thodi kam. Phir jo bacha, use bachat wale hisse mein jod do."
@@ -1231,6 +1279,7 @@
     "vo": "Ab ek aur Japanese shabd, mottainai. Iska bhaav hai ki koi bhi cheez barbaad karna afsos ki baat hai, chahe khana ho, kapda ho ya bijli."
    },
    {
+    "credit": "Jakub Hałun, CC BY 4.0, Wikimedia Commons",
     "facts_used": [
      12
     ],
@@ -1297,7 +1346,7 @@
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "Photorealistic view of an old Japanese bank building facade at night, heavy doors closed, a single street lamp, empty wet pavement in the lower fifth",
+     "prompt": "Photorealistic view of an old Japanese bank building facade at night, heavy doors closed, a single street lamp, empty wet pavement in the lower fifth. Show the same old Japanese stone bank building at night with a blank plaque over the door.",
      "type": "art"
     },
     "vo": "Ab ek sawaal baaki hai. Jo paisa bach gaya, woh rakha kahan jaaye? Yahi sawaal Japan ke liye sabse mehnga sabit hua."
@@ -1394,7 +1443,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic split-feel view of a Tokyo skyline in hazy winter light, an old office tower beside new glass towers, a long empty road in the lower fifth",
+     "prompt": "Photorealistic split-feel view of a Tokyo skyline in hazy winter light, an old office tower beside new glass towers, a long empty road in the lower fifth. Show the same Tokyo street and expressway with no signs or lettering on any building.",
      "type": "art"
     },
     "vo": "Is bazaar ko apni purani oonchai wapas chhoone mein poore 34 saal lage. Ek poori peedhi ke liye share bazaar ka matlab hi dar ban gaya."
@@ -1464,7 +1513,7 @@
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "Photorealistic close-up of a locked steel almirah in an Indian bedroom with a small first-aid box on top, warm evening light, plain tiled floor below",
+     "prompt": "Photorealistic close-up of a locked steel almirah in an Indian bedroom with a small first-aid box on top, warm evening light, plain tiled floor below. Show a plain red tin box with no writing on top of the locked cabinet.",
      "type": "art"
     },
     "vo": "Isliye lambi bachat mein wahi paisa jaaye jiski agle kai saal zaroorat na ho. Aur pehle anjaane kharche ka dibba bhara ho, warna girte bazaar mein bechna pad sakta hai."
@@ -1587,7 +1636,7 @@
   },
   "title": "Japan ki aadatein: kam salary mein *ameer*? 💴"
  },
- "status": "failed-art",
+ "status": "uploaded",
  "timings": [
   0.0,
   5.915,
@@ -1671,6 +1720,7 @@
   "hooks": [],
   "id": "founder-2026-12-18-sglearning-long",
   "locked": true,
+  "look": "claymation",
   "script_ok": true,
   "summary": "Seven Japanese money habits a person on a small salary can use, each checked for what it really is in Japan: kakeibo (the household account book, Hani Motoko, 1904), paying yourself first, the envelope habit, kaizen applied to saving, mottainai (waste nothing), living below your means, and long steady investing (Japan's NISA accounts as the example). For each: where it comes from, the plain arithmetic on an Indian salary, and its limit. Honest side: Japan's own savings rate has fallen and habits alone do not make anyone rich; no promise of wealth, no named scheme or return recommended. Our own research and telling.",
   "target_minutes": 12,
@@ -1679,6 +1729,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-17T07:21:31+00:00",
+ "updated": "2026-12-17T08:42:24+00:00",
  "writer": "claude"
 }
