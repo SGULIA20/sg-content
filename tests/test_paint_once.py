@@ -139,7 +139,7 @@ def test_a_piece_keeps_the_voice_it_was_first_voiced_in(monkeypatch):
 def test_a_long_shows_each_painted_picture_for_two_lines(tmp_path, monkeypatch):
     """Founder, 13 Dec 2026 ('Do all'): a long's painted picture stays on screen for two lines, about half its picture bill."""
     monkeypatch.setattr(storyframe, "SCENE_CLIPS", tmp_path / "scenes")
-    p = P(day="2026-12-31", kind="long", n=7)                                     # no thumbnail of his for this day: one is painted
+    p = P(day="2027-06-30", kind="long", n=7)                                     # no thumbnail of his for this day: one is painted
     assert pipeline.shared_scenes(p) == {1: 0, 3: 2, 5: 4}
     _clip(tmp_path / "scenes" / p.id / "02.mp4")                                  # his clip is never shared, nor paired over
     assert pipeline.shared_scenes(p) == {1: 0, 4: 3, 6: 5}
