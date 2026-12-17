@@ -104,17 +104,94 @@
  ],
  "id": "2026-12-19-sglearning-short",
  "ids": {
+  "audit": {
+   "faults": 3,
+   "score": 8,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-12-17",
    "drafts": 1,
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.11465,
+   "inr": 30.0,
+   "usd": 0.221422,
    "voice": 14
   },
-  "drafts": 1
+  "drafts": 1,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.03,
+    "luma": 94.0
+   },
+   "cuts_per_10s": 2.4,
+   "dark_share": 0.03,
+   "lifted": 1.162,
+   "luma": 104.9,
+   "seconds": 90,
+   "slow": []
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Dreamer"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 3,
+   "photos": 0,
+   "repainted": [
+    {
+     "id": "06a",
+     "problem": "The shop signs and boards along the street carry readable and garbled written text."
+    },
+    {
+     "id": "10a",
+     "problem": "The image is visibly split: the top half (scooter and dewy grass) does not join the bottom half, so it looks like two pictures stitched together."
+    },
+    {
+     "id": "12a",
+     "problem": "The platform number, departure boards and the '10:08 OCT 2026' display show written text, and the white puff comes from beside her rather than from her mouth."
+    },
+    {
+     "id": "13a",
+     "problem": "The shop sign shows garbled Hindi lettering."
+    }
+   ],
+   "seconds": []
+  },
+  "redraw_asks": [
+   {
+    "prompt": "Photorealistic close-up of an Indian woman in a shawl exhaling on a warm sunny afternoon terrace, her breath completely invisible, bright clear air, marigold pots behind her. Show clear breath on a warm day (nothing visible) or a split of warm vs cold breath to set up the question.",
+    "scene": 2
+   },
+   {
+    "prompt": "Photorealistic close-up of an Indian mother's hand resting on her sleeping child's forehead under a thick razai, warm lamp light, a cosy winter bedroom at night. Keep the realistic style and use a neutral body-warmth visual, such as a thermometer at 37° or warm breath inside a scarf.",
+    "scene": 4
+   }
+  ],
+  "scene_clips": [
+   0,
+   1,
+   3,
+   7,
+   8
+  ],
+  "seconds": [],
+  "sound": "track",
+  "watch": {
+   "best_change": "Put the payoff on screen in the very first second, e.g. bold text 'Yeh dhuan nahi, BAADAL hai ☁️' over the breath shot, instead of the slow setup caption.",
+   "issues": 5,
+   "opening": 7,
+   "verdict": "fix"
+  },
+  "watch_redo": [
+   2,
+   4
+  ],
+  "yt_id": "-KW15iBuIiw"
  },
  "kind": "short",
  "publish_day": "2026-12-19",
@@ -236,7 +313,7 @@
     "label": "Wikipedia",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic wide shot of a hot bright summer afternoon in an Indian town, a sugarcane juice cart under a big umbrella, people in cotton clothes, shimmering heat haze over the road",
+     "prompt": "Photorealistic wide shot of a hot bright summer afternoon in an Indian town, a sugarcane juice cart under a big umbrella, people in cotton clothes, shimmering heat haze over the road. Show the same hot, sunny Indian street with the sugarcane juice cart, but with plain signboards that have no letters or writing.",
      "type": "art"
     },
     "vo": "Garmi ke 30 degree wale din ki baat lijiye. Tab ek cubic metre hawa lagbhag 28 gram paani sambhal leti hai."
@@ -286,7 +363,7 @@
     "label": "National Weather Service",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic close-up of dew drops forming on green grass blades and a parked scooter seat in an Indian colony at early winter dawn, soft pink light",
+     "prompt": "Photorealistic close-up of dew drops forming on green grass blades and a parked scooter seat in an Indian colony at early winter dawn, soft pink light. Show one continuous early-morning scene of a parked scooter and grass covered in dew drops, with no break across the frame.",
      "type": "art"
     },
     "vo": "Jis tapmaan par hawa aur bhaap nahi sambhal paati, use dew point kehte hain, yaani os banne ka tapmaan."
@@ -310,7 +387,7 @@
     "label": "TrailTrack",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic close-up sequence feel of a white breath cloud thinning and dissolving into clear crisp air beside a railway platform on a cold sunny morning, wind moving a shawl",
+     "prompt": "Photorealistic close-up sequence feel of a white breath cloud thinning and dissolving into clear crisp air beside a railway platform on a cold sunny morning, wind moving a shawl. Show a woman in winter clothes on a cold morning, her small white breath cloud fading into the air in front of her mouth, with no signs or text in the scene.",
      "type": "art"
     },
     "vo": "Aur kuch second mein gayab kyun? Kyunki aas-paas ki sookhi hawa un boondon ko wapas bhaap bana leti hai."
@@ -322,7 +399,7 @@
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "Photorealistic wide shot of an Indian family of four walking on a misty winter morning lane, all four breathing small white clouds, warm sunrise light behind them, a tea stall glowing in the background",
+     "prompt": "Photorealistic wide shot of an Indian family of four walking on a misty winter morning lane, all four breathing small white clouds, warm sunrise light behind them, a tea stall glowing in the background. Show the same family walking on a cold, misty morning lane with a plain, text-free shop front, and small white breath clouds at their mouths.",
      "type": "art"
     },
     "vo": "Toh munh se dhuan nahi, aapki saans ka paani chhota baadal banke nikalta hai. Aapke shehar mein is saal pehli baar yeh baadal kab dikha?"
@@ -343,8 +420,23 @@
   },
   "title": "Munh se nikla *dhuan* asal mein baadal hai ☁️"
  },
- "status": "voiced",
- "timings": [],
+ "status": "uploaded",
+ "timings": [
+  0.0,
+  6.218,
+  12.018,
+  17.61,
+  24.795,
+  30.992,
+  37.827,
+  44.311,
+  49.919,
+  56.231,
+  62.063,
+  67.974,
+  73.993,
+  79.584
+ ],
  "topic": {
   "allowed_sources": [
    "nih.gov",
@@ -360,6 +452,7 @@
   "hooks": [],
   "id": "founder-2026-12-19-sglearning-short-why",
   "locked": true,
+  "look": "claymation",
   "summary": "The 'smoke' from the mouth in winter is not smoke: warm, wet breath meets cold air and its water vapour condenses into tiny droplets, a small cloud; the dew point, why it shows below about 7-10 C, why it vanishes in seconds. First sentence: the belief is wrong. Our own research.",
   "target_minutes": null,
   "title": "Sardi mein munh se dhuan kyun nikalta hai?",
@@ -367,6 +460,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-17T09:40:56+00:00",
+ "updated": "2026-12-17T10:43:43+00:00",
  "writer": "claude"
 }

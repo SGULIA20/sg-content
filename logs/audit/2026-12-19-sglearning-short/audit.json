@@ -1,0 +1,27 @@
+{
+ "score": 8,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 25,
+   "kind": "picture-words",
+   "what": "Visual depicts clay/animated figures of a sick child being comforted in bed when discussing internal body temperature of 37 degrees, which looks slightly jarring and stylistically inconsistent with the rest of the live-action video",
+   "fix": "Replace with a medical/anatomical graphic or realistic footage representing human body warmth and respiration"
+  },
+  {
+   "at": 102,
+   "kind": "picture-words",
+   "what": "A parked scooter in an alleyway is shown while explaining the scientific concept of 'dew point'",
+   "fix": "Show close-up morning dew on grass, cold leaves, or a physical demonstration of condensation to match the definition"
+  },
+  {
+   "at": 38,
+   "kind": "respect",
+   "what": "Visible Activa brand name on scooter front during street scenes at 38s and 102s",
+   "fix": "Blur or crop out the visible brand logo"
+  }
+ ],
+ "strongest": "The visual analogy of pouring water into a glass while explaining air temperature and water capacity is exceptionally clear and engaging.",
+ "weakest": "The clay doll aesthetic shot at 0:25 clashes sharply with the realistic documentary style used throughout the rest of the clip.",
+ "lines_heard": 14
+}

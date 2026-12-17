@@ -1,0 +1,78 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,422,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.75,Default,,0,0,0,,Sardi mein munh se nikalne wala
+Dialogue: 0,0:00:01.75,0:00:01.92,Default,,0,0,0,,dhuan,
+Dialogue: 0,0:00:01.92,0:00:02.80,Default,,0,0,0,,dhuan hai hi nahi.
+Dialogue: 0,0:00:02.80,0:00:04.20,Default,,0,0,0,,Yeh ek chhota sa baadal hai.
+Dialogue: 0,0:00:04.20,0:00:05.77,Default,,0,0,0,,Toh yeh baadal banta kaise hai?
+Dialogue: 0,0:00:06.22,0:00:07.75,Default,,0,0,0,,Bachpan mein aapne bhi thandi subah
+Dialogue: 0,0:00:07.75,0:00:08.51,Default,,0,0,0,,'dhuan' udaya hoga,
+Dialogue: 0,0:00:08.51,0:00:09.89,Default,,0,0,0,,aur socha hoga ki andar se
+Dialogue: 0,0:00:09.89,0:00:11.41,Default,,0,0,0,,garam hawa ya dhuan nikal raha
+Dialogue: 0,0:00:11.41,0:00:11.57,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:12.02,0:00:13.38,Default,,0,0,0,,Aapki saans mein lagbhag 4 percent
+Dialogue: 0,0:00:13.38,0:00:14.59,Default,,0,0,0,,carbon dioxide hoti hai,
+Dialogue: 0,0:00:14.59,0:00:15.95,Default,,0,0,0,,lekin woh gas dikhti hi nahi.
+Dialogue: 0,0:00:15.95,0:00:17.16,Default,,0,0,0,,Toh safed rang aaya kahan se?
+Dialogue: 0,0:00:17.61,0:00:18.52,Default,,0,0,0,,Jawaab hai paani.
+Dialogue: 0,0:00:18.52,0:00:19.98,Default,,0,0,0,,Aapki naak aur saans ki nali
+Dialogue: 0,0:00:19.98,0:00:21.98,Default,,0,0,0,,andar jaati hawa ko poori tarah
+Dialogue: 0,0:00:21.98,0:00:23.07,Default,,0,0,0,,geela kar deti hai,
+Dialogue: 0,0:00:23.07,0:00:24.35,Default,,0,0,0,,jismein bhaap bhar jaati hai.
+Dialogue: 0,0:00:24.80,0:00:26.66,Default,,0,0,0,,Andar aapka sharir lagbhag 37 degree
+Dialogue: 0,0:00:26.66,0:00:27.43,Default,,0,0,0,,garam rehta hai,
+Dialogue: 0,0:00:27.43,0:00:28.83,Default,,0,0,0,,aur itni garmi mein yeh paani
+Dialogue: 0,0:00:28.83,0:00:30.39,Default,,0,0,0,,bhaap bankar hawa mein ghula rehta
+Dialogue: 0,0:00:30.39,0:00:30.54,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:30.99,0:00:32.54,Default,,0,0,0,,Ab hawa ko ek glass samjhiye.
+Dialogue: 0,0:00:32.54,0:00:34.09,Default,,0,0,0,,Garam hawa bada glass hai,
+Dialogue: 0,0:00:34.09,0:00:35.64,Default,,0,0,0,,jo khoob bhaap sambhal leta hai.
+Dialogue: 0,0:00:35.64,0:00:37.38,Default,,0,0,0,,Thandi hawa ek chhota glass hai.
+Dialogue: 0,0:00:37.83,0:00:39.60,Default,,0,0,0,,Garmi ke 30 degree wale din
+Dialogue: 0,0:00:39.60,0:00:40.31,Default,,0,0,0,,ki baat lijiye.
+Dialogue: 0,0:00:40.31,0:00:42.09,Default,,0,0,0,,Tab ek cubic metre hawa lagbhag
+Dialogue: 0,0:00:42.09,0:00:43.86,Default,,0,0,0,,28 gram paani sambhal leti hai.
+Dialogue: 0,0:00:44.31,0:00:45.81,Default,,0,0,0,,Lekin jab hawa 8 degree tak
+Dialogue: 0,0:00:45.81,0:00:46.47,Default,,0,0,0,,thandi ho jaaye?
+Dialogue: 0,0:00:46.47,0:00:47.97,Default,,0,0,0,,Tab wahi ek cubic metre sirf
+Dialogue: 0,0:00:47.97,0:00:49.47,Default,,0,0,0,,8 gram paani pakad paata hai.
+Dialogue: 0,0:00:49.92,0:00:50.92,Default,,0,0,0,,Toh jab aapki garam,
+Dialogue: 0,0:00:50.92,0:00:52.26,Default,,0,0,0,,geeli saans bahar ki thand se
+Dialogue: 0,0:00:52.26,0:00:52.77,Default,,0,0,0,,milti hai,
+Dialogue: 0,0:00:52.77,0:00:54.11,Default,,0,0,0,,woh pal bhar mein thandi hoti
+Dialogue: 0,0:00:54.11,0:00:55.61,Default,,0,0,0,,hai aur chhota glass chhalak jaata
+Dialogue: 0,0:00:55.61,0:00:55.78,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:56.23,0:00:57.25,Default,,0,0,0,,Jo bhaap fit nahi hoti,
+Dialogue: 0,0:00:57.25,0:00:58.56,Default,,0,0,0,,woh hawa mein hi nanhi boondon
+Dialogue: 0,0:00:58.56,0:00:59.43,Default,,0,0,0,,mein badal jaati hai.
+Dialogue: 0,0:00:59.43,0:01:01.03,Default,,0,0,0,,Yahi boondein milkar woh safed baadal
+Dialogue: 0,0:01:01.03,0:01:01.61,Default,,0,0,0,,banati hain.
+Dialogue: 0,0:01:02.06,0:01:03.57,Default,,0,0,0,,Jis tapmaan par hawa aur bhaap
+Dialogue: 0,0:01:03.57,0:01:04.70,Default,,0,0,0,,nahi sambhal paati,
+Dialogue: 0,0:01:04.70,0:01:06.02,Default,,0,0,0,,use dew point kehte hain,
+Dialogue: 0,0:01:06.02,0:01:07.52,Default,,0,0,0,,yaani os banne ka tapmaan.
+Dialogue: 0,0:01:07.97,0:01:09.77,Default,,0,0,0,,Isliye yeh baadal aksar tab dikhta
+Dialogue: 0,0:01:09.77,0:01:09.95,Default,,0,0,0,,hai,
+Dialogue: 0,0:01:09.95,0:01:11.57,Default,,0,0,0,,jab bahar lagbhag 7 degree se
+Dialogue: 0,0:01:11.57,0:01:11.93,Default,,0,0,0,,kam ho.
+Dialogue: 0,0:01:11.93,0:01:13.54,Default,,0,0,0,,Par yeh pakki seema nahi hai.
+Dialogue: 0,0:01:13.99,0:01:15.28,Default,,0,0,0,,Aur kuch second mein gayab kyun?
+Dialogue: 0,0:01:15.28,0:01:17.11,Default,,0,0,0,,Kyunki aas-paas ki sookhi hawa un
+Dialogue: 0,0:01:17.11,0:01:18.95,Default,,0,0,0,,boondon ko wapas bhaap bana leti
+Dialogue: 0,0:01:18.95,0:01:19.13,Default,,0,0,0,,hai.
+Dialogue: 0,0:01:19.58,0:01:20.72,Default,,0,0,0,,Toh munh se dhuan nahi,
+Dialogue: 0,0:01:20.72,0:01:22.60,Default,,0,0,0,,aapki saans ka paani chhota baadal
+Dialogue: 0,0:01:22.60,0:01:23.73,Default,,0,0,0,,banke nikalta hai.
+Dialogue: 0,0:01:23.73,0:01:25.43,Default,,0,0,0,,Aapke shehar mein is saal pehli
+Dialogue: 0,0:01:25.43,0:01:26.75,Default,,0,0,0,,baar yeh baadal kab dikha?
