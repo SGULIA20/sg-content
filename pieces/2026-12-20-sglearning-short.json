@@ -165,8 +165,8 @@
    "research": 1
   },
   "cost": {
-   "inr": 18.0,
-   "usd": 0.189062,
+   "inr": 24.0,
+   "usd": 0.209534,
    "voice": 13
   },
   "drafts": 1,
@@ -192,16 +192,7 @@
    "asks": [],
    "lifted": 4,
    "photos": 0,
-   "repainted": [
-    {
-     "id": "06a",
-     "problem": "The front truck has clearly readable painted lettering ('HORN PLEASE') across its top."
-    },
-    {
-     "id": "08a",
-     "problem": "The grain sack in the lower left has printed letters on it."
-    }
-   ],
+   "repainted": [],
    "seconds": []
   },
   "redraw_asks": [
@@ -213,7 +204,6 @@
   "scene_clips": [
    0,
    1,
-   3,
    7,
    9,
    12
@@ -228,7 +218,8 @@
   },
   "watch_redo": [
    4
-  ]
+  ],
+  "yt_id": "HE5UYaxF78I"
  },
  "kind": "short",
  "publish_day": "2026-12-20",
@@ -443,7 +434,7 @@
   },
   "title": "Doosri line *tez* kyun lagti hai? 🚗"
  },
- "status": "voiced",
+ "status": "uploaded",
  "timings": [
   0.0,
   6.121,
@@ -477,6 +468,7 @@
   "hooks": [],
   "id": "founder-2026-12-20-sglearning-short-why",
   "locked": true,
+  "look": "claymation",
   "summary": "Why the other queue seems faster: the simple arithmetic (with three lines yours is fastest only one time in three), and how memory keeps the slow waits. Our own research; check each claim against the study or record named, and say where the answer is not settled.",
   "target_minutes": null,
   "title": "Line mein doosri line hamesha tez kyun lagti hai?",
@@ -484,6 +476,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-17T11:55:35+00:00",
+ "updated": "2026-12-17T12:05:48+00:00",
  "writer": "claude"
 }
