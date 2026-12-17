@@ -73,7 +73,7 @@ What the video is about:
 - What happens in the brain when we lie
 Picture: a bright, realistic close-up of a wooden puppet-style figure with a growing nose beside a lie-detector graph on paper. No real faces, no logos.
 Huge bold yellow title, top right, with a thick black outline: "HUM JHOOTH KYUN BOLTE HAIN?"
-Red brush-stroke band across the lower middle, white text: "ROZ 1-2 JHOOTH"
+Red brush-stroke band across the lower middle, white text: "SACH YA JHOOTH?"
 Yellow torn-paper tag, bottom left, black text: "DIMAAG KA KHEL"
 A thick red arrow pointing from the tag to the lie-detector graph.
 Caption: thumb 2027-01-01-sglearning-long
