@@ -1,0 +1,456 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,86,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.15,Default,,0,0,0,,Bhagavad Gita ke 700 shlok kisi
+Dialogue: 0,0:00:02.15,0:00:03.05,Default,,0,0,0,,ashram mein nahi,
+Dialogue: 0,0:00:03.05,0:00:04.48,Default,,0,0,0,,yudh ke maidan par bole gaye.
+Dialogue: 0,0:00:04.48,0:00:05.91,Default,,0,0,0,,Mahabharat ke mutabiq,
+Dialogue: 0,0:00:05.91,0:00:08.60,Default,,0,0,0,,Kurukshetra mein dono senayein aamne-saamne khadi
+Dialogue: 0,0:00:08.60,0:00:08.78,Default,,0,0,0,,thi.
+Dialogue: 0,0:00:09.23,0:00:10.83,Default,,0,0,0,,Lekin pehla teer chalne se pehle
+Dialogue: 0,0:00:10.83,0:00:10.99,Default,,0,0,0,,hi,
+Dialogue: 0,0:00:10.99,0:00:12.43,Default,,0,0,0,,prince Arjun ke haath se dhanush
+Dialogue: 0,0:00:12.43,0:00:13.07,Default,,0,0,0,,chhoot jaata hai,
+Dialogue: 0,0:00:13.07,0:00:14.35,Default,,0,0,0,,aur woh ladne se saaf mana
+Dialogue: 0,0:00:14.35,0:00:14.99,Default,,0,0,0,,kar deta hai.
+Dialogue: 0,0:00:15.44,0:00:17.51,Default,,0,0,0,,Saamne uske apne rishtedaar aur guru
+Dialogue: 0,0:00:17.51,0:00:18.02,Default,,0,0,0,,khade hain.
+Dialogue: 0,0:00:18.02,0:00:19.23,Default,,0,0,0,,Aur us pal Krishna ne jo
+Dialogue: 0,0:00:19.23,0:00:19.74,Default,,0,0,0,,jawab diya,
+Dialogue: 0,0:00:19.74,0:00:21.29,Default,,0,0,0,,wahi aaj aapke ghar ki Gita
+Dialogue: 0,0:00:21.29,0:00:21.98,Default,,0,0,0,,mein chhapa hai.
+Dialogue: 0,0:00:22.43,0:00:24.14,Default,,0,0,0,,Toh kya Kurukshetra ki mitti is
+Dialogue: 0,0:00:24.14,0:00:25.51,Default,,0,0,0,,yudh ki gawahi deti hai?
+Dialogue: 0,0:00:25.51,0:00:26.20,Default,,0,0,0,,Aur aakhir mein,
+Dialogue: 0,0:00:26.20,0:00:27.91,Default,,0,0,0,,Vidisha ka woh pathar ka khamba,
+Dialogue: 0,0:00:27.91,0:00:29.28,Default,,0,0,0,,jis par ek videshi doot ne
+Dialogue: 0,0:00:29.28,0:00:31.00,Default,,0,0,0,,khud ko Vasudeva ka bhakt likhwaya.
+Dialogue: 0,0:00:31.45,0:00:33.15,Default,,0,0,0,,Asli kahani ek sawaal ki hai:
+Dialogue: 0,0:00:33.15,0:00:35.20,Default,,0,0,0,,zindagi ka sabse gehra updesh maar-kaat
+Dialogue: 0,0:00:35.20,0:00:36.39,Default,,0,0,0,,se thik pehle kyun diya gaya,
+Dialogue: 0,0:00:36.39,0:00:38.10,Default,,0,0,0,,aur yeh Mahabharat ke andar kab
+Dialogue: 0,0:00:38.10,0:00:39.12,Default,,0,0,0,,aur kaise pahuncha?
+Dialogue: 0,0:00:39.57,0:00:41.30,Default,,0,0,0,,Iska jawab purani pothiyon mein,
+Dialogue: 0,0:00:41.30,0:00:42.50,Default,,0,0,0,,Pune ke ek sansthan mein,
+Dialogue: 0,0:00:42.50,0:00:44.57,Default,,0,0,0,,Kurukshetra ke teelon mein aur vidwanon
+Dialogue: 0,0:00:44.57,0:00:46.13,Default,,0,0,0,,ki ek lambi bahas mein bikhra
+Dialogue: 0,0:00:46.13,0:00:46.30,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:46.30,0:00:46.82,Default,,0,0,0,,Par shuruaat,
+Dialogue: 0,0:00:46.82,0:00:47.33,Default,,0,0,0,,maidan se.
+Dialogue: 0,0:00:47.78,0:00:49.67,Default,,0,0,0,,Mahabharat ke Bhishma Parva mein yeh
+Dialogue: 0,0:00:49.67,0:00:50.53,Default,,0,0,0,,poora haal Sanjaya,
+Dialogue: 0,0:00:50.53,0:00:52.41,Default,,0,0,0,,raja Dhritarashtra ko sunata hai.
+Dialogue: 0,0:00:52.41,0:00:53.96,Default,,0,0,0,,Yaani hum yeh yudh ek kahani
+Dialogue: 0,0:00:53.96,0:00:56.02,Default,,0,0,0,,sunane wale ki zubaani dekhte hain.
+Dialogue: 0,0:00:56.47,0:00:57.16,Default,,0,0,0,,Senayein taiyaar hain,
+Dialogue: 0,0:00:57.16,0:00:59.08,Default,,0,0,0,,tabhi Arjun apne saarthi Krishna se
+Dialogue: 0,0:00:59.08,0:00:59.60,Default,,0,0,0,,kehta hai,
+Dialogue: 0,0:00:59.60,0:01:00.99,Default,,0,0,0,,rath ko dono senaon ke beech
+Dialogue: 0,0:01:00.99,0:01:01.51,Default,,0,0,0,,le chalo,
+Dialogue: 0,0:01:01.51,0:01:03.25,Default,,0,0,0,,main dekhna chahta hoon mujhe kisse
+Dialogue: 0,0:01:03.25,0:01:03.77,Default,,0,0,0,,ladna hai.
+Dialogue: 0,0:01:04.22,0:01:05.58,Default,,0,0,0,,Krishna rath ko beech maidan mein
+Dialogue: 0,0:01:05.58,0:01:06.25,Default,,0,0,0,,le aate hain.
+Dialogue: 0,0:01:06.25,0:01:08.11,Default,,0,0,0,,Arjun ki nazar saamne wali sena
+Dialogue: 0,0:01:08.11,0:01:08.78,Default,,0,0,0,,par padti hai,
+Dialogue: 0,0:01:08.78,0:01:10.31,Default,,0,0,0,,aur tabhi uske andar kuch toot
+Dialogue: 0,0:01:10.31,0:01:10.81,Default,,0,0,0,,jaata hai.
+Dialogue: 0,0:01:11.26,0:01:13.42,Default,,0,0,0,,Wahan koi ajnabi dushman nahi khade.
+Dialogue: 0,0:01:13.42,0:01:15.04,Default,,0,0,0,,Wahan uske bade-buzurg hain,
+Dialogue: 0,0:01:15.04,0:01:16.84,Default,,0,0,0,,woh guru hain jinse usne seekha,
+Dialogue: 0,0:01:16.84,0:01:18.28,Default,,0,0,0,,aur uske apne bhai-bandhu,
+Dialogue: 0,0:01:18.28,0:01:19.53,Default,,0,0,0,,jinke saath woh bada hua.
+Dialogue: 0,0:01:19.98,0:01:21.44,Default,,0,0,0,,Granth ke mutabiq Arjun gehre dukh
+Dialogue: 0,0:01:21.44,0:01:22.17,Default,,0,0,0,,mein doob jaata hai.
+Dialogue: 0,0:01:22.17,0:01:23.33,Default,,0,0,0,,Woh Krishna se kehta hai ki
+Dialogue: 0,0:01:23.33,0:01:24.50,Default,,0,0,0,,apnon ko maar kar mila raaj,
+Dialogue: 0,0:01:24.50,0:01:26.10,Default,,0,0,0,,use kisi keemat par nahi chahiye.
+Dialogue: 0,0:01:26.55,0:01:27.61,Default,,0,0,0,,Aur phir woh rath mein baith
+Dialogue: 0,0:01:27.61,0:01:28.13,Default,,0,0,0,,jaata hai,
+Dialogue: 0,0:01:28.13,0:01:29.54,Default,,0,0,0,,dhanush aur teer neeche rakh kar.
+Dialogue: 0,0:01:29.54,0:01:31.12,Default,,0,0,0,,Yudh shuru hone se pehle hi,
+Dialogue: 0,0:01:31.12,0:01:32.88,Default,,0,0,0,,ek bada yoddha himmat haar chuka
+Dialogue: 0,0:01:32.88,0:01:33.06,Default,,0,0,0,,hai.
+Dialogue: 0,0:01:33.51,0:01:35.42,Default,,0,0,0,,Yahin se Gita shuru hoti hai.
+Dialogue: 0,0:01:35.42,0:01:37.53,Default,,0,0,0,,Ek taraf vishaal senayein intezaar mein
+Dialogue: 0,0:01:37.53,0:01:38.10,Default,,0,0,0,,khadi hain,
+Dialogue: 0,0:01:38.10,0:01:39.64,Default,,0,0,0,,aur beech maidan mein ek saarthi
+Dialogue: 0,0:01:39.64,0:01:41.36,Default,,0,0,0,,aur ek toota hua dhanurdhar baat
+Dialogue: 0,0:01:41.36,0:01:42.13,Default,,0,0,0,,kar rahe hain.
+Dialogue: 0,0:01:42.58,0:01:44.27,Default,,0,0,0,,Krishna pehle aatma ki baat karte
+Dialogue: 0,0:01:44.27,0:01:44.44,Default,,0,0,0,,hain:
+Dialogue: 0,0:01:44.44,0:01:45.29,Default,,0,0,0,,sharir marta hai,
+Dialogue: 0,0:01:45.29,0:01:46.31,Default,,0,0,0,,aatma nahi marti.
+Dialogue: 0,0:01:46.31,0:01:47.66,Default,,0,0,0,,Yaani jis maut se Arjun kaanp
+Dialogue: 0,0:01:47.66,0:01:48.17,Default,,0,0,0,,raha hai,
+Dialogue: 0,0:01:48.17,0:01:49.70,Default,,0,0,0,,woh poori kahani nahi hai.
+Dialogue: 0,0:01:50.15,0:01:51.57,Default,,0,0,0,,Phir aata hai nishkaam karm,
+Dialogue: 0,0:01:51.57,0:01:53.39,Default,,0,0,0,,yaani bina phal ki chinta kiye
+Dialogue: 0,0:01:53.39,0:01:54.40,Default,,0,0,0,,apna kaam karna.
+Dialogue: 0,0:01:54.40,0:01:55.01,Default,,0,0,0,,Kaam karo,
+Dialogue: 0,0:01:55.01,0:01:56.83,Default,,0,0,0,,lekin jeet-haar ke laalach ya darr
+Dialogue: 0,0:01:56.83,0:01:58.86,Default,,0,0,0,,ko apne upar haavi mat hone
+Dialogue: 0,0:01:58.86,0:01:59.06,Default,,0,0,0,,do.
+Dialogue: 0,0:01:59.51,0:02:00.13,Default,,0,0,0,,Aur phir dharma,
+Dialogue: 0,0:02:00.13,0:02:01.22,Default,,0,0,0,,yaani apna kartavya.
+Dialogue: 0,0:02:01.22,0:02:02.62,Default,,0,0,0,,Krishna samjhate hain ki dukh se
+Dialogue: 0,0:02:02.62,0:02:04.17,Default,,0,0,0,,bachne ke liye apna kartavya chhod
+Dialogue: 0,0:02:04.17,0:02:04.49,Default,,0,0,0,,dena,
+Dialogue: 0,0:02:04.49,0:02:05.58,Default,,0,0,0,,sahi rasta nahi hai.
+Dialogue: 0,0:02:06.02,0:02:07.38,Default,,0,0,0,,Granth ke ant tak Arjun ka
+Dialogue: 0,0:02:07.38,0:02:09.12,Default,,0,0,0,,bhram toot-ta hai aur woh dobara
+Dialogue: 0,0:02:09.12,0:02:10.28,Default,,0,0,0,,dhanush uthata hai.
+Dialogue: 0,0:02:10.28,0:02:11.64,Default,,0,0,0,,Par asli sawaal yeh hai:
+Dialogue: 0,0:02:11.64,0:02:12.80,Default,,0,0,0,,itna gehra darshan,
+Dialogue: 0,0:02:12.80,0:02:14.15,Default,,0,0,0,,thik yudh se pehle hi kyun?
+Dialogue: 0,0:02:14.60,0:02:16.57,Default,,0,0,0,,Itihaskar Upinder Singh ki kitab ke
+Dialogue: 0,0:02:16.57,0:02:17.06,Default,,0,0,0,,mutabiq,
+Dialogue: 0,0:02:17.06,0:02:18.20,Default,,0,0,0,,Mahabharat mein dharma,
+Dialogue: 0,0:02:18.20,0:02:18.53,Default,,0,0,0,,hinsa,
+Dialogue: 0,0:02:18.53,0:02:19.84,Default,,0,0,0,,yudh aur tyaag ke sawaalon ka
+Dialogue: 0,0:02:19.84,0:02:21.97,Default,,0,0,0,,sabse taqatwar darshanik jawab Gita mein
+Dialogue: 0,0:02:21.97,0:02:22.62,Default,,0,0,0,,hi milta hai.
+Dialogue: 0,0:02:23.07,0:02:24.65,Default,,0,0,0,,Aur yeh sawaal sabse tez kab
+Dialogue: 0,0:02:24.65,0:02:25.24,Default,,0,0,0,,chubhte hain?
+Dialogue: 0,0:02:25.24,0:02:27.20,Default,,0,0,0,,Shaanti mein yeh kitaabi lagte hain,
+Dialogue: 0,0:02:27.20,0:02:28.97,Default,,0,0,0,,lekin haath mein hathiyar aur saamne
+Dialogue: 0,0:02:28.97,0:02:29.76,Default,,0,0,0,,apne log hon,
+Dialogue: 0,0:02:29.76,0:02:31.33,Default,,0,0,0,,toh jaan ka sawaal ban jaate
+Dialogue: 0,0:02:31.33,0:02:31.53,Default,,0,0,0,,hain.
+Dialogue: 0,0:02:31.98,0:02:33.79,Default,,0,0,0,,Unke hisaab se maidan sirf background
+Dialogue: 0,0:02:33.79,0:02:34.34,Default,,0,0,0,,nahi hai.
+Dialogue: 0,0:02:34.34,0:02:36.34,Default,,0,0,0,,Yahin raja aur yoddha ka kartavya,
+Dialogue: 0,0:02:36.34,0:02:37.80,Default,,0,0,0,,aur hinsa se door rehne aur
+Dialogue: 0,0:02:37.80,0:02:38.89,Default,,0,0,0,,sab tyaag dene ki soch,
+Dialogue: 0,0:02:38.89,0:02:40.34,Default,,0,0,0,,ek doosre se takrate hain.
+Dialogue: 0,0:02:40.79,0:02:42.05,Default,,0,0,0,,Par yahan vidwan bant jaate hain.
+Dialogue: 0,0:02:42.05,0:02:43.17,Default,,0,0,0,,Kuch kehte hain Gita baad mein
+Dialogue: 0,0:02:43.17,0:02:44.15,Default,,0,0,0,,Mahabharat mein judi,
+Dialogue: 0,0:02:44.15,0:02:45.26,Default,,0,0,0,,kuch kehte hain yeh shuru se
+Dialogue: 0,0:02:45.26,0:02:46.38,Default,,0,0,0,,kahani ki jadon mein hai.
+Dialogue: 0,0:02:46.83,0:02:48.42,Default,,0,0,0,,Richard Garbe aur Rudolf Otto ka
+Dialogue: 0,0:02:48.42,0:02:49.69,Default,,0,0,0,,tark tha ki Gita ek alag
+Dialogue: 0,0:02:49.69,0:02:50.49,Default,,0,0,0,,darshanik granth tha,
+Dialogue: 0,0:02:50.49,0:02:51.92,Default,,0,0,0,,jise baad mein kahani ke beech
+Dialogue: 0,0:02:51.92,0:02:52.40,Default,,0,0,0,,daal diya gaya,
+Dialogue: 0,0:02:52.40,0:02:53.83,Default,,0,0,0,,yaani baad ka joda hua hissa.
+Dialogue: 0,0:02:54.28,0:02:55.06,Default,,0,0,0,,Doosri taraf J.
+Dialogue: 0,0:02:55.06,0:02:55.22,Default,,0,0,0,,A.
+Dialogue: 0,0:02:55.22,0:02:55.37,Default,,0,0,0,,B.
+Dialogue: 0,0:02:55.37,0:02:56.46,Default,,0,0,0,,van Buitenen ne kaha,
+Dialogue: 0,0:02:56.46,0:02:58.18,Default,,0,0,0,,Gita Mahabharat mein itni kas kar
+Dialogue: 0,0:02:58.18,0:02:59.43,Default,,0,0,0,,buni hai ki yeh bahar se
+Dialogue: 0,0:02:59.43,0:03:00.99,Default,,0,0,0,,aakar ghusi hui lagti hi nahi.
+Dialogue: 0,0:03:01.44,0:03:03.51,Default,,0,0,0,,Aur Angelika Malinar Arjun ke sankat
+Dialogue: 0,0:03:03.51,0:03:04.94,Default,,0,0,0,,ko Udyog Parva se jodti hain,
+Dialogue: 0,0:03:04.94,0:03:06.37,Default,,0,0,0,,jahan yudh se pehle shaanti aur
+Dialogue: 0,0:03:06.37,0:03:07.81,Default,,0,0,0,,yudh par lambi bahas chalti hai.
+Dialogue: 0,0:03:07.81,0:03:09.40,Default,,0,0,0,,Yaani maidan ka sawaal pehle se
+Dialogue: 0,0:03:09.40,0:03:10.03,Default,,0,0,0,,pak raha tha.
+Dialogue: 0,0:03:10.48,0:03:11.77,Default,,0,0,0,,Toh Gita shuru se thi ya
+Dialogue: 0,0:03:11.77,0:03:12.42,Default,,0,0,0,,baad mein judi?
+Dialogue: 0,0:03:12.42,0:03:14.03,Default,,0,0,0,,Iska ek suraag shlokon ki ginti
+Dialogue: 0,0:03:14.03,0:03:14.68,Default,,0,0,0,,mein chhupa hai,
+Dialogue: 0,0:03:14.68,0:03:15.97,Default,,0,0,0,,aur woh ginti har pothi mein
+Dialogue: 0,0:03:15.97,0:03:16.94,Default,,0,0,0,,ek jaisi nahi hai.
+Dialogue: 0,0:03:17.39,0:03:19.23,Default,,0,0,0,,Bhagavad Gita mein asal mein kitne
+Dialogue: 0,0:03:19.23,0:03:19.57,Default,,0,0,0,,shlok hain?
+Dialogue: 0,0:03:19.57,0:03:20.91,Default,,0,0,0,,Zyadatar log kahenge 700,
+Dialogue: 0,0:03:20.91,0:03:23.26,Default,,0,0,0,,lekin Mahabharat ki kuch purani uttari
+Dialogue: 0,0:03:23.26,0:03:24.77,Default,,0,0,0,,pothiyon mein jawab kuch aur likha
+Dialogue: 0,0:03:24.77,0:03:24.94,Default,,0,0,0,,hai.
+Dialogue: 0,0:03:25.39,0:03:26.93,Default,,0,0,0,,Bhishma Parva ki in pothiyon mein
+Dialogue: 0,0:03:26.93,0:03:28.31,Default,,0,0,0,,ek shlok aata hai jo Gita
+Dialogue: 0,0:03:28.31,0:03:29.68,Default,,0,0,0,,ka poora hisaab deta hai:
+Dialogue: 0,0:03:29.68,0:03:30.54,Default,,0,0,0,,kaun kitna bola,
+Dialogue: 0,0:03:30.54,0:03:32.25,Default,,0,0,0,,aur kul milakar kitne shlok bane.
+Dialogue: 0,0:03:32.70,0:03:34.49,Default,,0,0,0,,Is hisaab se Gita 745 shlokon
+Dialogue: 0,0:03:34.49,0:03:34.82,Default,,0,0,0,,ki hai.
+Dialogue: 0,0:03:34.82,0:03:36.28,Default,,0,0,0,,Sabse zyada Krishna bolte hain,
+Dialogue: 0,0:03:36.28,0:03:36.77,Default,,0,0,0,,phir Sanjaya,
+Dialogue: 0,0:03:36.77,0:03:37.25,Default,,0,0,0,,phir Arjun,
+Dialogue: 0,0:03:37.25,0:03:39.04,Default,,0,0,0,,aur raja Dhritarashtra ke hisse bas
+Dialogue: 0,0:03:39.04,0:03:40.18,Default,,0,0,0,,pehla sawaal aata hai.
+Dialogue: 0,0:03:40.63,0:03:41.74,Default,,0,0,0,,Lekin Adi Shankara,
+Dialogue: 0,0:03:41.74,0:03:43.47,Default,,0,0,0,,jinki Gita par tika yaani vyakhya
+Dialogue: 0,0:03:43.47,0:03:45.21,Default,,0,0,0,,parampara ki neev maani jaati hai,
+Dialogue: 0,0:03:45.21,0:03:46.63,Default,,0,0,0,,likhte hain ki Vyasa ne Krishna
+Dialogue: 0,0:03:46.63,0:03:48.37,Default,,0,0,0,,ka updesh 700 shlokon mein baandha.
+Dialogue: 0,0:03:48.82,0:03:50.47,Default,,0,0,0,,Toh pothi ka hisaab ek kehta
+Dialogue: 0,0:03:50.47,0:03:50.65,Default,,0,0,0,,hai,
+Dialogue: 0,0:03:50.65,0:03:51.56,Default,,0,0,0,,Shankara doosra.
+Dialogue: 0,0:03:51.56,0:03:53.02,Default,,0,0,0,,Yeh extra shlok kahan se aaye?
+Dialogue: 0,0:03:53.02,0:03:55.21,Default,,0,0,0,,Kya alag-alag ilaaqon mein Gita ke
+Dialogue: 0,0:03:55.21,0:03:56.49,Default,,0,0,0,,alag roop chal rahe the?
+Dialogue: 0,0:03:56.94,0:03:58.75,Default,,0,0,0,,Vidwan Friedrich Otto Schrader ne Kashmir
+Dialogue: 0,0:03:58.75,0:04:00.06,Default,,0,0,0,,ki pothiyon mein Gita ka ek
+Dialogue: 0,0:04:00.06,0:04:01.05,Default,,0,0,0,,alag roop pehchana,
+Dialogue: 0,0:04:01.05,0:04:02.20,Default,,0,0,0,,jisme 714 shlok the.
+Dialogue: 0,0:04:02.20,0:04:03.51,Default,,0,0,0,,Aur unka daawa bada tha.
+Dialogue: 0,0:04:03.96,0:04:05.77,Default,,0,0,0,,Schrader ke mutabiq yeh Kashmiri roop
+Dialogue: 0,0:04:05.77,0:04:07.74,Default,,0,0,0,,ek alag aur purani parampara thi.
+Dialogue: 0,0:04:07.74,0:04:09.05,Default,,0,0,0,,Ise recension kehte hain,
+Dialogue: 0,0:04:09.05,0:04:10.36,Default,,0,0,0,,yaani ek hi granth ka kisi
+Dialogue: 0,0:04:10.36,0:04:12.16,Default,,0,0,0,,ilaaqe mein bana apna sanskaran.
+Dialogue: 0,0:04:12.62,0:04:12.95,Default,,0,0,0,,Par S.
+Dialogue: 0,0:04:12.95,0:04:13.12,Default,,0,0,0,,K.
+Dialogue: 0,0:04:13.12,0:04:14.98,Default,,0,0,0,,Belvalkar aur Franklin Edgerton ne yeh
+Dialogue: 0,0:04:14.98,0:04:15.66,Default,,0,0,0,,nahi maana.
+Dialogue: 0,0:04:15.66,0:04:17.52,Default,,0,0,0,,Unke mutabiq Kashmir ke extra shlok
+Dialogue: 0,0:04:17.52,0:04:19.04,Default,,0,0,0,,baad mein ilaaqai taur par jode
+Dialogue: 0,0:04:19.04,0:04:19.37,Default,,0,0,0,,gaye the,
+Dialogue: 0,0:04:19.37,0:04:20.39,Default,,0,0,0,,purani jad nahi.
+Dialogue: 0,0:04:20.84,0:04:21.87,Default,,0,0,0,,Toh faisla kaise ho?
+Dialogue: 0,0:04:21.87,0:04:24.43,Default,,0,0,0,,Pune ke Bhandarkar Oriental Research Institute
+Dialogue: 0,0:04:24.43,0:04:26.49,Default,,0,0,0,,ne dashakon tak poore Mahabharat ki
+Dialogue: 0,0:04:26.49,0:04:28.20,Default,,0,0,0,,1,200 se zyada pothiyan ek-ek karke
+Dialogue: 0,0:04:28.20,0:04:29.05,Default,,0,0,0,,aapas mein milayi.
+Dialogue: 0,0:04:29.50,0:04:31.40,Default,,0,0,0,,Is kaam ko Critical Edition kehte
+Dialogue: 0,0:04:31.40,0:04:31.57,Default,,0,0,0,,hain,
+Dialogue: 0,0:04:31.57,0:04:33.30,Default,,0,0,0,,yaani sab pothiyon ko milakar granth
+Dialogue: 0,0:04:33.30,0:04:35.03,Default,,0,0,0,,ka sabse purana bacha hua roop
+Dialogue: 0,0:04:35.03,0:04:35.37,Default,,0,0,0,,dhoondhna,
+Dialogue: 0,0:04:35.37,0:04:35.89,Default,,0,0,0,,shabd dar shabd.
+Dialogue: 0,0:04:36.34,0:04:38.15,Default,,0,0,0,,Aur yahan sabse chaunkane wali baat
+Dialogue: 0,0:04:38.15,0:04:38.48,Default,,0,0,0,,nikli.
+Dialogue: 0,0:04:38.48,0:04:40.77,Default,,0,0,0,,Mahabharat ki baaki kahaniyan ilaaqe ke
+Dialogue: 0,0:04:40.77,0:04:42.09,Default,,0,0,0,,hisaab se badalti rahi,
+Dialogue: 0,0:04:42.09,0:04:43.56,Default,,0,0,0,,lekin Gita granth ke sabse sthir
+Dialogue: 0,0:04:43.56,0:04:44.38,Default,,0,0,0,,hisson mein nikli.
+Dialogue: 0,0:04:44.83,0:04:45.85,Default,,0,0,0,,Sansthan ke mutabiq,
+Dialogue: 0,0:04:45.85,0:04:47.89,Default,,0,0,0,,sabse purane bache roop mein Bhagavad
+Dialogue: 0,0:04:47.89,0:04:49.25,Default,,0,0,0,,Gita ke 700 shlok hain.
+Dialogue: 0,0:04:49.25,0:04:50.94,Default,,0,0,0,,Yaani door-door ke ilaaqon mein bhi
+Dialogue: 0,0:04:50.94,0:04:52.30,Default,,0,0,0,,log Krishna ke yeh shabd lagbhag
+Dialogue: 0,0:04:52.30,0:04:53.66,Default,,0,0,0,,waise hi sambhale rahe.
+Dialogue: 0,0:04:54.11,0:04:55.28,Default,,0,0,0,,Par aaj haath mein pakdi ja
+Dialogue: 0,0:04:55.28,0:04:57.46,Default,,0,0,0,,sakne wali sabse purani poori Gita
+Dialogue: 0,0:04:57.46,0:04:57.96,Default,,0,0,0,,kahan hai?
+Dialogue: 0,0:04:57.96,0:04:58.96,Default,,0,0,0,,Jawab chaunkata hai:
+Dialogue: 0,0:04:58.96,0:04:59.80,Default,,0,0,0,,Bharat mein nahi,
+Dialogue: 0,0:04:59.80,0:05:02.14,Default,,0,0,0,,Oxford University ki Bodleian Library mein.
+Dialogue: 0,0:05:02.59,0:05:04.47,Default,,0,0,0,,Yeh 83 taad-patron par likhi hai,
+Dialogue: 0,0:05:04.47,0:05:05.97,Default,,0,0,0,,yaani taad ke ped ke sukhaaye
+Dialogue: 0,0:05:05.97,0:05:06.53,Default,,0,0,0,,hue patte.
+Dialogue: 0,0:05:06.53,0:05:08.41,Default,,0,0,0,,Har patte ke dono taraf likha
+Dialogue: 0,0:05:08.41,0:05:08.60,Default,,0,0,0,,hai,
+Dialogue: 0,0:05:08.60,0:05:09.91,Default,,0,0,0,,aur lipi hai Newari.
+Dialogue: 0,0:05:10.36,0:05:11.73,Default,,0,0,0,,Aur is pothi par taareekh hai
+Dialogue: 0,0:05:11.73,0:05:11.91,Default,,0,0,0,,1492.
+Dialogue: 0,0:05:11.91,0:05:13.45,Default,,0,0,0,,Matlab jo Gita aaj gharon mein
+Dialogue: 0,0:05:13.45,0:05:14.30,Default,,0,0,0,,padhi jaati hai,
+Dialogue: 0,0:05:14.30,0:05:16.19,Default,,0,0,0,,uski ek poori nakal sadiyon pehle
+Dialogue: 0,0:05:16.19,0:05:18.24,Default,,0,0,0,,kisi ne patte-patte par utaari thi.
+Dialogue: 0,0:05:18.69,0:05:19.78,Default,,0,0,0,,Lekin pothi ki umar,
+Dialogue: 0,0:05:19.78,0:05:21.02,Default,,0,0,0,,granth ki umar nahi hoti.
+Dialogue: 0,0:05:21.02,0:05:22.56,Default,,0,0,0,,Shankara ki tika is pothi se
+Dialogue: 0,0:05:22.56,0:05:23.49,Default,,0,0,0,,kahin pehle ki hai,
+Dialogue: 0,0:05:23.49,0:05:24.89,Default,,0,0,0,,toh granth isse bhi purana hai.
+Dialogue: 0,0:05:25.34,0:05:26.31,Default,,0,0,0,,Toh agla sawaal:
+Dialogue: 0,0:05:26.31,0:05:27.67,Default,,0,0,0,,jis maidan par yeh baat hui,
+Dialogue: 0,0:05:27.67,0:05:29.23,Default,,0,0,0,,kya woh maidan khud kuch bolta
+Dialogue: 0,0:05:29.23,0:05:29.42,Default,,0,0,0,,hai?
+Dialogue: 0,0:05:29.42,0:05:31.17,Default,,0,0,0,,Iske liye chaliye Kurukshetra,
+Dialogue: 0,0:05:31.17,0:05:32.92,Default,,0,0,0,,jahan zameen sach mein khodi gayi.
+Dialogue: 0,0:05:33.37,0:05:35.68,Default,,0,0,0,,1975 mein Archaeological Survey of India
+Dialogue: 0,0:05:35.68,0:05:37.68,Default,,0,0,0,,ke Jagat Pati Joshi Kurukshetra zile
+Dialogue: 0,0:05:37.68,0:05:38.90,Default,,0,0,0,,ke Bhagwanpura pahunche,
+Dialogue: 0,0:05:38.90,0:05:40.29,Default,,0,0,0,,aur wahan ek teele ki khudai
+Dialogue: 0,0:05:40.29,0:05:40.75,Default,,0,0,0,,shuru ki.
+Dialogue: 0,0:05:41.20,0:05:43.00,Default,,0,0,0,,Khudai mein zameen parton mein khulti
+Dialogue: 0,0:05:43.00,0:05:43.18,Default,,0,0,0,,hai.
+Dialogue: 0,0:05:43.18,0:05:44.44,Default,,0,0,0,,Har daur apni ek tah chhod
+Dialogue: 0,0:05:44.44,0:05:44.98,Default,,0,0,0,,jaata hai,
+Dialogue: 0,0:05:44.98,0:05:45.88,Default,,0,0,0,,neeche purani,
+Dialogue: 0,0:05:45.88,0:05:46.42,Default,,0,0,0,,upar nayi.
+Dialogue: 0,0:05:46.42,0:05:48.22,Default,,0,0,0,,Isi ko stratigraphy kehte hain.
+Dialogue: 0,0:05:48.67,0:05:50.60,Default,,0,0,0,,Bhagwanpura mein pehli baar aisi parten
+Dialogue: 0,0:05:50.60,0:05:52.20,Default,,0,0,0,,mili jahan Late Harappan log,
+Dialogue: 0,0:05:52.20,0:05:53.97,Default,,0,0,0,,yaani Sindhu sabhyata ke aakhri daur
+Dialogue: 0,0:05:53.97,0:05:54.29,Default,,0,0,0,,wale,
+Dialogue: 0,0:05:54.29,0:05:55.74,Default,,0,0,0,,aur Painted Grey Ware wale log
+Dialogue: 0,0:05:55.74,0:05:56.38,Default,,0,0,0,,ek saath dikhe.
+Dialogue: 0,0:05:56.83,0:05:58.34,Default,,0,0,0,,Painted Grey Ware yaani sleti rang
+Dialogue: 0,0:05:58.34,0:05:59.09,Default,,0,0,0,,ke patle bartan,
+Dialogue: 0,0:05:59.09,0:06:00.60,Default,,0,0,0,,jin par kaali lakeeron ke design
+Dialogue: 0,0:06:00.60,0:06:01.35,Default,,0,0,0,,bane hote hain.
+Dialogue: 0,0:06:01.35,0:06:03.16,Default,,0,0,0,,Yahi bartan aage poori kahani ki
+Dialogue: 0,0:06:03.16,0:06:03.91,Default,,0,0,0,,chaabi banenge.
+Dialogue: 0,0:06:04.36,0:06:06.23,Default,,0,0,0,,ASI ke mutabiq yeh mel lagbhag
+Dialogue: 0,0:06:06.23,0:06:08.28,Default,,0,0,0,,1400 BCE se shuru hota hai.
+Dialogue: 0,0:06:08.28,0:06:10.15,Default,,0,0,0,,Matlab Kurukshetra mein us daur mein
+Dialogue: 0,0:06:10.15,0:06:11.09,Default,,0,0,0,,log bas chuke the,
+Dialogue: 0,0:06:11.09,0:06:12.77,Default,,0,0,0,,ghar aur bartan bana rahe the.
+Dialogue: 0,0:06:13.22,0:06:13.58,Default,,0,0,0,,Phir B.
+Dialogue: 0,0:06:13.58,0:06:13.76,Default,,0,0,0,,B.
+Dialogue: 0,0:06:13.76,0:06:15.21,Default,,0,0,0,,Lal ki khudaiyon ne ek badi
+Dialogue: 0,0:06:15.21,0:06:15.76,Default,,0,0,0,,baat dikhayi:
+Dialogue: 0,0:06:15.76,0:06:18.12,Default,,0,0,0,,Mahabharat ki kahani se jude jitne
+Dialogue: 0,0:06:18.12,0:06:18.66,Default,,0,0,0,,bhi sthan hain,
+Dialogue: 0,0:06:18.66,0:06:20.48,Default,,0,0,0,,un sabko jodne wali saanjhi cheez
+Dialogue: 0,0:06:20.48,0:06:21.93,Default,,0,0,0,,yahi Painted Grey Ware hai.
+Dialogue: 0,0:06:22.38,0:06:24.19,Default,,0,0,0,,Yaani kahani ke shaharon ki zameen
+Dialogue: 0,0:06:24.19,0:06:25.39,Default,,0,0,0,,ek hi daur ke bartanon se
+Dialogue: 0,0:06:25.39,0:06:25.84,Default,,0,0,0,,judti hai.
+Dialogue: 0,0:06:25.84,0:06:27.19,Default,,0,0,0,,Par bartan basti ka sabut hain.
+Dialogue: 0,0:06:27.19,0:06:28.24,Default,,0,0,0,,Kya yudh ka bhi koi sabut
+Dialogue: 0,0:06:28.24,0:06:28.54,Default,,0,0,0,,mila?
+Dialogue: 0,0:06:28.99,0:06:30.60,Default,,0,0,0,,Kurukshetra mein Harsh Ka Tila naam
+Dialogue: 0,0:06:30.60,0:06:31.73,Default,,0,0,0,,ka ek bada teela hai.
+Dialogue: 0,0:06:31.73,0:06:33.18,Default,,0,0,0,,1987 se ASI ke B.
+Dialogue: 0,0:06:33.18,0:06:33.35,Default,,0,0,0,,M.
+Dialogue: 0,0:06:33.35,0:06:35.12,Default,,0,0,0,,Pandey ne wahan lagataar kai mausam
+Dialogue: 0,0:06:35.12,0:06:35.60,Default,,0,0,0,,khudai ki.
+Dialogue: 0,0:06:36.05,0:06:37.63,Default,,0,0,0,,Wahan parten Isa se pehle ke
+Dialogue: 0,0:06:37.63,0:06:39.04,Default,,0,0,0,,daur se lekar angrezi raj ke
+Dialogue: 0,0:06:39.04,0:06:40.77,Default,,0,0,0,,zamane tak bina toote chalti hain.
+Dialogue: 0,0:06:40.77,0:06:42.50,Default,,0,0,0,,Yaani yeh zameen kabhi khaali nahi
+Dialogue: 0,0:06:42.50,0:06:42.82,Default,,0,0,0,,rahi,
+Dialogue: 0,0:06:42.82,0:06:43.92,Default,,0,0,0,,log yahan baste rahe.
+Dialogue: 0,0:06:44.37,0:06:45.53,Default,,0,0,0,,Aur ab woh baat jo sabse
+Dialogue: 0,0:06:45.53,0:06:47.18,Default,,0,0,0,,zyada sochne par majboor karti hai.
+Dialogue: 0,0:06:47.18,0:06:48.67,Default,,0,0,0,,Lagbhag 40 saal ki khudai mein
+Dialogue: 0,0:06:48.67,0:06:50.16,Default,,0,0,0,,ASI ko yahan bastiyan mili,
+Dialogue: 0,0:06:50.16,0:06:51.31,Default,,0,0,0,,lohe ke hathiyar mile,
+Dialogue: 0,0:06:51.31,0:06:51.98,Default,,0,0,0,,bartan mile.
+Dialogue: 0,0:06:52.43,0:06:53.88,Default,,0,0,0,,Lekin ek cheez nahi mili.
+Dialogue: 0,0:06:53.88,0:06:55.15,Default,,0,0,0,,Koi samoohik kabr nahi,
+Dialogue: 0,0:06:55.15,0:06:56.97,Default,,0,0,0,,yaani bahut saare logon ki ek
+Dialogue: 0,0:06:56.97,0:06:58.06,Default,,0,0,0,,saath bani kabr nahi,
+Dialogue: 0,0:06:58.06,0:07:00.06,Default,,0,0,0,,aur koi jali-tooti parat nahi jo
+Dialogue: 0,0:07:00.06,0:07:01.52,Default,,0,0,0,,bade yudh ki gawahi de.
+Dialogue: 0,0:07:01.97,0:07:03.07,Default,,0,0,0,,Toh kya yeh faisla hai?
+Dialogue: 0,0:07:03.07,0:07:03.44,Default,,0,0,0,,Nahi.
+Dialogue: 0,0:07:03.44,0:07:05.46,Default,,0,0,0,,Archaeology bas itna kehti hai ki
+Dialogue: 0,0:07:05.46,0:07:06.93,Default,,0,0,0,,ab tak ki khudai mein zameen
+Dialogue: 0,0:07:06.93,0:07:08.59,Default,,0,0,0,,ne kisi bade yudh ki parat
+Dialogue: 0,0:07:08.59,0:07:09.32,Default,,0,0,0,,nahi dikhayi.
+Dialogue: 0,0:07:09.32,0:07:09.87,Default,,0,0,0,,Na milna,
+Dialogue: 0,0:07:09.87,0:07:11.16,Default,,0,0,0,,sabit hona nahi hai.
+Dialogue: 0,0:07:11.61,0:07:13.26,Default,,0,0,0,,Aur yahan ek dilchasp mod aata
+Dialogue: 0,0:07:13.26,0:07:13.45,Default,,0,0,0,,hai.
+Dialogue: 0,0:07:13.45,0:07:14.74,Default,,0,0,0,,Kurukshetra se alag,
+Dialogue: 0,0:07:14.74,0:07:16.21,Default,,0,0,0,,pashchimi Uttar Pradesh mein,
+Dialogue: 0,0:07:16.21,0:07:18.23,Default,,0,0,0,,zameen se pahiye wale vaahan nikle.
+Dialogue: 0,0:07:18.23,0:07:19.34,Default,,0,0,0,,Par kya woh sach mein rath
+Dialogue: 0,0:07:19.34,0:07:19.52,Default,,0,0,0,,the?
+Dialogue: 0,0:07:19.97,0:07:22.37,Default,,0,0,0,,2018 mein Sanauli mein ASI ke
+Dialogue: 0,0:07:22.37,0:07:24.18,Default,,0,0,0,,Sanjay Manjul ki team ne yoddhaon
+Dialogue: 0,0:07:24.18,0:07:25.18,Default,,0,0,0,,ki kabren khodin,
+Dialogue: 0,0:07:25.18,0:07:26.78,Default,,0,0,0,,aur unke saath dafnaaye gaye thos
+Dialogue: 0,0:07:26.78,0:07:27.98,Default,,0,0,0,,pahiyon wale vaahan.
+Dialogue: 0,0:07:28.43,0:07:29.29,Default,,0,0,0,,Radiocarbon jaanch,
+Dialogue: 0,0:07:29.29,0:07:31.18,Default,,0,0,0,,yaani purani cheez mein bache carbon
+Dialogue: 0,0:07:31.18,0:07:32.56,Default,,0,0,0,,se uski umar ka hisaab,
+Dialogue: 0,0:07:32.56,0:07:34.44,Default,,0,0,0,,in kabron ko lagbhag 1900 BCE
+Dialogue: 0,0:07:34.44,0:07:35.30,Default,,0,0,0,,ka batati hai.
+Dialogue: 0,0:07:35.30,0:07:37.19,Default,,0,0,0,,Yeh Bhagwanpura se bhi purana daur
+Dialogue: 0,0:07:37.19,0:07:37.37,Default,,0,0,0,,hai.
+Dialogue: 0,0:07:37.81,0:07:39.20,Default,,0,0,0,,Sanjay Manjul ne inhe yudh ke
+Dialogue: 0,0:07:39.20,0:07:39.66,Default,,0,0,0,,rath bataya.
+Dialogue: 0,0:07:39.66,0:07:41.97,Default,,0,0,0,,Lekin bhasha-vigyani Asko Parpola ne kaha,
+Dialogue: 0,0:07:41.97,0:07:43.36,Default,,0,0,0,,kai sanket batate hain ki yeh
+Dialogue: 0,0:07:43.36,0:07:45.05,Default,,0,0,0,,bailon se khinchi jaane wali gaadiyan
+Dialogue: 0,0:07:45.05,0:07:45.21,Default,,0,0,0,,thi.
+Dialogue: 0,0:07:45.66,0:07:46.38,Default,,0,0,0,,Pahiye thos the,
+Dialogue: 0,0:07:46.38,0:07:47.66,Default,,0,0,0,,poori gol takhti jaise,
+Dialogue: 0,0:07:47.66,0:07:48.75,Default,,0,0,0,,aaro wale nahi.
+Dialogue: 0,0:07:48.75,0:07:50.02,Default,,0,0,0,,Ek paksh inme yudh ka rath
+Dialogue: 0,0:07:50.02,0:07:50.57,Default,,0,0,0,,dekhta hai,
+Dialogue: 0,0:07:50.57,0:07:51.48,Default,,0,0,0,,doosra bailgaadi.
+Dialogue: 0,0:07:51.48,0:07:53.12,Default,,0,0,0,,Bahas abhi khatam nahi hui.
+Dialogue: 0,0:07:53.57,0:07:54.21,Default,,0,0,0,,Aur yaad rahe,
+Dialogue: 0,0:07:54.21,0:07:55.82,Default,,0,0,0,,Sanauli Kurukshetra nahi hai.
+Dialogue: 0,0:07:55.82,0:07:56.95,Default,,0,0,0,,Yeh kabren sirf us daur ki
+Dialogue: 0,0:07:56.95,0:07:57.59,Default,,0,0,0,,ek jhalak hain,
+Dialogue: 0,0:07:57.59,0:07:59.52,Default,,0,0,0,,ki yahan kabhi yoddha apne vaahanon
+Dialogue: 0,0:07:59.52,0:08:00.33,Default,,0,0,0,,ke saath dafnaaye gaye.
+Dialogue: 0,0:08:00.78,0:08:02.15,Default,,0,0,0,,Toh mitti basti deti hai,
+Dialogue: 0,0:08:02.15,0:08:03.01,Default,,0,0,0,,bartan dete hain,
+Dialogue: 0,0:08:03.01,0:08:03.87,Default,,0,0,0,,vaahan dete hain,
+Dialogue: 0,0:08:03.87,0:08:05.42,Default,,0,0,0,,par Krishna ka naam kahin nahi
+Dialogue: 0,0:08:05.42,0:08:05.76,Default,,0,0,0,,likhti.
+Dialogue: 0,0:08:05.76,0:08:07.31,Default,,0,0,0,,Toh Krishna ki bhakti ka sabse
+Dialogue: 0,0:08:07.31,0:08:09.03,Default,,0,0,0,,purana likha sabut kahan hai?
+Dialogue: 0,0:08:09.48,0:08:10.90,Default,,0,0,0,,Woh sabut Vidisha mein hai:
+Dialogue: 0,0:08:10.90,0:08:11.96,Default,,0,0,0,,ek pathar ka khamba,
+Dialogue: 0,0:08:11.96,0:08:13.73,Default,,0,0,0,,jo lagbhag 113 BCE mein khada
+Dialogue: 0,0:08:13.73,0:08:14.08,Default,,0,0,0,,kiya gaya,
+Dialogue: 0,0:08:14.08,0:08:16.21,Default,,0,0,0,,aur jise aaj Heliodorus Pillar kaha
+Dialogue: 0,0:08:16.21,0:08:16.74,Default,,0,0,0,,jaata hai.
+Dialogue: 0,0:08:17.19,0:08:19.22,Default,,0,0,0,,Heliodorus ek Indo-Greek rajdoot tha,
+Dialogue: 0,0:08:19.22,0:08:20.69,Default,,0,0,0,,yaani Greek mool ke raja ka
+Dialogue: 0,0:08:20.69,0:08:21.43,Default,,0,0,0,,bheja hua doot.
+Dialogue: 0,0:08:21.43,0:08:22.91,Default,,0,0,0,,Aur is khambe par usne khud
+Dialogue: 0,0:08:22.91,0:08:24.75,Default,,0,0,0,,ko Vasudeva ka Bhagavata,
+Dialogue: 0,0:08:24.75,0:08:25.31,Default,,0,0,0,,yaani bhakt,
+Dialogue: 0,0:08:25.31,0:08:25.68,Default,,0,0,0,,likhwaya.
+Dialogue: 0,0:08:26.12,0:08:27.12,Default,,0,0,0,,Ek videshi rajdoot,
+Dialogue: 0,0:08:27.12,0:08:29.29,Default,,0,0,0,,jo Krishna-Vasudeva ki bhakti ko itna
+Dialogue: 0,0:08:29.29,0:08:30.95,Default,,0,0,0,,apna leta hai ki apni pehchaan
+Dialogue: 0,0:08:30.95,0:08:32.28,Default,,0,0,0,,pathar par khudwa deta hai.
+Dialogue: 0,0:08:32.28,0:08:34.61,Default,,0,0,0,,Krishna-bhakti ka yahi sabse purana khuda
+Dialogue: 0,0:08:34.61,0:08:35.27,Default,,0,0,0,,hua sabut hai.
+Dialogue: 0,0:08:35.72,0:08:37.50,Default,,0,0,0,,Aur khambe ki Brahmi lipi mein
+Dialogue: 0,0:08:37.50,0:08:39.28,Default,,0,0,0,,amar pad tak le jaane wale
+Dialogue: 0,0:08:39.28,0:08:40.27,Default,,0,0,0,,kadam likhe hain:
+Dialogue: 0,0:08:40.27,0:08:40.67,Default,,0,0,0,,'dama,
+Dialogue: 0,0:08:40.67,0:08:41.06,Default,,0,0,0,,chaga,
+Dialogue: 0,0:08:41.06,0:08:43.04,Default,,0,0,0,,apramada.' Yaani khud par kaabu,
+Dialogue: 0,0:08:43.04,0:08:44.82,Default,,0,0,0,,tyaag aur hamesha saavdhan rehna.
+Dialogue: 0,0:08:45.27,0:08:47.44,Default,,0,0,0,,ASI ke mutabiq yeh gun Mahabharat
+Dialogue: 0,0:08:47.44,0:08:49.07,Default,,0,0,0,,ki naitik seekh se kaafi milte
+Dialogue: 0,0:08:49.07,0:08:49.25,Default,,0,0,0,,hain.
+Dialogue: 0,0:08:49.25,0:08:51.05,Default,,0,0,0,,Yaani yudh ka maidan chahe mitti
+Dialogue: 0,0:08:51.05,0:08:51.96,Default,,0,0,0,,mein na mila ho,
+Dialogue: 0,0:08:51.96,0:08:53.22,Default,,0,0,0,,yeh soch pathar par mil gayi.
+Dialogue: 0,0:08:53.67,0:08:55.37,Default,,0,0,0,,Yahi woh pathar tha jiska vaada
+Dialogue: 0,0:08:55.37,0:08:56.23,Default,,0,0,0,,shuru mein kiya tha.
+Dialogue: 0,0:08:56.23,0:08:57.76,Default,,0,0,0,,Zameen ne yudh ka sabut nahi
+Dialogue: 0,0:08:57.76,0:08:57.93,Default,,0,0,0,,diya,
+Dialogue: 0,0:08:57.93,0:08:59.46,Default,,0,0,0,,lekin pathar ne Krishna ke ek
+Dialogue: 0,0:08:59.46,0:09:00.65,Default,,0,0,0,,bhakt ka naam bhi aur uski
+Dialogue: 0,0:09:00.65,0:09:01.85,Default,,0,0,0,,seekh bhi bacha kar rakhi.
+Dialogue: 0,0:09:02.30,0:09:03.74,Default,,0,0,0,,Toh ab bhi kya nahi pata?
+Dialogue: 0,0:09:03.74,0:09:05.37,Default,,0,0,0,,Yeh nahi pata ki Gita ek
+Dialogue: 0,0:09:05.37,0:09:06.82,Default,,0,0,0,,asli takkar ki yaad hai jo
+Dialogue: 0,0:09:06.82,0:09:07.90,Default,,0,0,0,,kavita mein bachi,
+Dialogue: 0,0:09:07.90,0:09:08.62,Default,,0,0,0,,ya ek darshan,
+Dialogue: 0,0:09:08.62,0:09:10.25,Default,,0,0,0,,jisne yudh ki ghadi ko apna
+Dialogue: 0,0:09:10.25,0:09:10.79,Default,,0,0,0,,manch banaya.
+Dialogue: 0,0:09:11.24,0:09:12.94,Default,,0,0,0,,Aaj Kurukshetra mein Harsh Ka Tila
+Dialogue: 0,0:09:12.94,0:09:13.96,Default,,0,0,0,,ka teela dikhta hai,
+Dialogue: 0,0:09:13.96,0:09:15.82,Default,,0,0,0,,Vidisha mein Heliodorus ka khamba,
+Dialogue: 0,0:09:15.82,0:09:17.35,Default,,0,0,0,,aur Oxford mein woh 83 patton
+Dialogue: 0,0:09:17.35,0:09:18.70,Default,,0,0,0,,wali pothi surakshit hai.
+Dialogue: 0,0:09:19.15,0:09:20.15,Default,,0,0,0,,Aur kahani mein,
+Dialogue: 0,0:09:20.15,0:09:22.34,Default,,0,0,0,,sabse bada sawaal wahin poochha gaya
+Dialogue: 0,0:09:22.34,0:09:23.93,Default,,0,0,0,,jahan sabse bada daav tha:
+Dialogue: 0,0:09:23.93,0:09:24.93,Default,,0,0,0,,apnon ke saamne,
+Dialogue: 0,0:09:24.93,0:09:25.73,Default,,0,0,0,,haath mein dhanush,
+Dialogue: 0,0:09:25.73,0:09:27.12,Default,,0,0,0,,aur ek saarthi jo ruk kar
+Dialogue: 0,0:09:27.12,0:09:28.12,Default,,0,0,0,,jawab deta hai.
+Dialogue: 0,0:09:28.57,0:09:29.63,Default,,0,0,0,,Ilaaqe badle,
+Dialogue: 0,0:09:29.63,0:09:30.48,Default,,0,0,0,,lipiyan badli,
+Dialogue: 0,0:09:30.48,0:09:31.33,Default,,0,0,0,,sadiyan badli,
+Dialogue: 0,0:09:31.33,0:09:33.03,Default,,0,0,0,,par pothiyon mein Gita ke shabd
+Dialogue: 0,0:09:33.03,0:09:34.09,Default,,0,0,0,,sabse kam badle.
+Dialogue: 0,0:09:34.09,0:09:34.94,Default,,0,0,0,,Wahi sawaal,
+Dialogue: 0,0:09:34.94,0:09:35.79,Default,,0,0,0,,wahi jawab,
+Dialogue: 0,0:09:35.79,0:09:37.28,Default,,0,0,0,,Arjun ke rath se aaj ke
+Dialogue: 0,0:09:37.28,0:09:37.92,Default,,0,0,0,,gharon tak.
+Dialogue: 0,0:09:38.37,0:09:39.38,Default,,0,0,0,,Toh aap kya maante hain:
+Dialogue: 0,0:09:39.38,0:09:41.23,Default,,0,0,0,,Kurukshetra ka maidan ek asli yudh
+Dialogue: 0,0:09:41.23,0:09:41.73,Default,,0,0,0,,ki yaad hai,
+Dialogue: 0,0:09:41.73,0:09:43.24,Default,,0,0,0,,ya har insaan ke andar chalne
+Dialogue: 0,0:09:43.24,0:09:44.42,Default,,0,0,0,,wali ladai ka darpan?

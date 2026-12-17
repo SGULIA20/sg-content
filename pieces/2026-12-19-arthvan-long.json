@@ -194,17 +194,410 @@
  ],
  "id": "2026-12-19-arthvan-long",
  "ids": {
+  "audit": {
+   "faults": 3,
+   "score": 9,
+   "verdict": "publish"
+  },
   "budget": {
    "day": "2026-12-16",
    "drafts": 1,
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.519922,
-   "voice": 0
+   "inr": 69.0,
+   "usd": 1.313152,
+   "voice": 76
   },
-  "drafts": 1
+  "drafts": 1,
+  "look": {
+   "cuts_per_10s": 1.6,
+   "dark_share": 0.01,
+   "luma": 101.4,
+   "seconds": 588,
+   "slow": []
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Darkness is Coming"
+  },
+  "pictures": {
+   "asks": [
+    {
+     "prompt": "Photorealistic: a field in western Uttar Pradesh with a tarpaulin-shaded dig, the round outline of a large wheel emerging from the earth, workers kneeling with brushes, soil at the bottom. Show archaeologists uncovering a solid, disc-shaped wooden wheel with no spokes, beside a burial pit.",
+     "scene": 54
+    },
+    {
+     "prompt": "Photorealistic reconstruction: an Indo-Greek envoy in a Hellenistic cloak and sandals seen from behind, watching Indian labourers with ropes raise a stone pillar in ancient Vidisha, ground at the bottom. Replace the background with simple mud-brick and wooden buildings and thatched roofs of a 2nd-century-BCE Indian town.",
+     "scene": 62
+    },
+    {
+     "prompt": "Photorealistic macro view of weathered ancient letters carved in sandstone, worn and unreadable, raking sunlight across the grooves, plain stone base at the bottom. Show a soft-focus close-up of a weathered sandstone pillar band with faint worn engraved marks and no readable letters.",
+     "scene": 64
+    },
+    {
+     "prompt": "Photorealistic split view: LEFT an empty bare field in Kurukshetra; RIGHT the Vidisha stone pillar standing tall; both in the same golden evening light, ground across the bottom. Show one continuous golden-hour view of the lone stone pillar standing in an open grassy field.",
+     "scene": 66
+    },
+    {
+     "prompt": "Photorealistic: a modern Indian home at dawn, a small worn book on a shelf beside a brass oil lamp, a hand reaching for it, tiled floor at the bottom. Show the book with a plain cloth-wrapped cover and no letters, next to the brass lamp and marigold.",
+     "scene": 70
+    }
+   ],
+   "lifted": 15,
+   "photos": 2,
+   "repainted": [
+    {
+     "id": "06a",
+     "problem": "Dhritarashtra and Sanjaya wear Mughal/Rajput-era turbans and robes in a Mughal-style palace, which is far too late for the Mahabharata setting."
+    },
+    {
+     "id": "10a",
+     "problem": "The grieving warrior wears a peacock-feather crown, which is Krishna's sign, so viewers will read him as Krishna rather than Arjun."
+    },
+    {
+     "id": "16a",
+     "problem": "Arjun is shown as a Roman/Greek soldier with Roman armour and a red cape, surrounded by Greco-Roman troops, which is the wrong culture."
+    },
+    {
+     "id": "18a",
+     "problem": "The warriors look like Greek hoplites or Central Asian soldiers with plumed helmets and round shields, which is wrong for the Kurukshetra context."
+    },
+    {
+     "id": "30a",
+     "problem": "The building has a sign with written letters on it."
+    }
+   ],
+   "seconds": [
+    0,
+    64
+   ]
+  },
+  "redraw_asks": [
+   {
+    "prompt": "Photorealistic close view of a large wooden longbow falling onto the floor boards of an ancient Indian chariot, a warrior's hand with a bronze armlet opening above it, warm gold morning light, plain chariot floor in the lower fifth. Use a new shot of Arjun slumping with the bow falling from his hand.",
+    "scene": 1
+   },
+   {
+    "prompt": "Photorealistic view of a tall weathered sandstone pillar standing alone in an open green field near Vidisha in central India, stormy evening sky behind it, low sun lighting one side, grass across the lower fifth. Replace it with a quick cut of an excavation trench and the Vidisha pillar.",
+    "scene": 3
+   },
+   {
+    "prompt": "Photorealistic: an excavated burial pit showing the outline of a solid disk wheel and the traces of a vehicle frame in the soil, copper fittings glinting, archaeologists' tools resting nearby, earth at the bottom. Show a solid disc wheel like the one in frame 18, or a real Sanauli chariot-burial photo.",
+    "scene": 55
+   }
+  ],
+  "seconds": [
+   0,
+   64
+  ],
+  "shotplan": {
+   "scenes": {
+    "0": {
+     "photo": "Kurukshetra Haryana",
+     "second": "Close view of the young warrior prince's fingers loosening around the longbow grip on the wooden chariot, his bronze armlet catching the golden dawn light, dust drifting past."
+    },
+    "1": {
+     "photo": "",
+     "second": "The young warrior prince in bronze armour and dhoti turning his face away from the battlefield, one open palm raised in refusal toward his charioteer, golden morning light."
+    },
+    "10": {
+     "photo": "",
+     "second": "The young warrior prince in bronze helmet gripping the chariot rail with both hands, head bowed, as dust drifts through the warm light."
+    },
+    "11": {
+     "photo": "",
+     "second": "Close view of the longbow and quiver of arrows lying abandoned on the wooden chariot boards beside the young warrior's bare feet."
+    },
+    "12": {
+     "photo": "",
+     "second": "Ground-level view toward the small chariot in the middle of the plain, the two figures tiny against the endless lines of soldiers in the golden haze."
+    },
+    "13": {
+     "photo": "",
+     "second": "Close view of the steady oil lamp flame on the stone ledge as a gust of battlefield dust sweeps past without touching it."
+    },
+    "14": {
+     "photo": "",
+     "second": "Close view of the ancient Indian farmer's hands gripping the wooden plough handle as the oxen pull it through the turned soil at dawn."
+    },
+    "15": {
+     "photo": "",
+     "second": "The young warrior on the chariot step looking up toward the charioteer in yellow, who stands seen from behind with his hand resting on the warrior's shoulder, dust shining in the sunlight."
+    },
+    "16": {
+     "photo": "",
+     "second": "Close view of the young warrior prince's hand firmly closing around the longbow grip again, his bronze armlet glinting in the morning sun breaking through the dust."
+    },
+    "17": {
+     "photo": "",
+     "second": "Close view of the reading glasses resting on the open Sanskrit volume on the university library desk, afternoon light falling across the blurred pages."
+    },
+    "18": {
+     "photo": "",
+     "second": "Close view of the ancient Indian soldier's hand trembling on his spear shaft as he faces his kinsman across the dust."
+    },
+    "19": {
+     "photo": "",
+     "second": "Close view of the rishi in saffron meditating in the quiet forest hermitage, seen through the stone archway with the jewelled king blurred in the foreground."
+    },
+    "2": {
+     "photo": "",
+     "second": "Close view of the white-haired teacher holding his bow in the ancient Indian army ranks, his calm eyes looking straight ahead through the drifting dust."
+    },
+    "20": {
+     "photo": "",
+     "second": "Close view of stacked Sanskrit manuscripts and old books on the long reading-room table, dust floating in the window light between the two empty chairs."
+    },
+    "21": {
+     "photo": "",
+     "second": "The early twentieth century scholar seen from behind holding the loose palm leaf up to the lamp before inserting it into the manuscript bundle."
+    },
+    "22": {
+     "photo": "",
+     "second": "Close view of the bright thread disappearing into the dense weave of the hand-woven cloth on the traditional Indian wooden loom, warm light."
+    },
+    "23": {
+     "photo": "",
+     "second": "The messenger at the door of the ancient Indian council hall seen from behind, looking in at the elders and envoys arguing on floor mats under burning oil lamps."
+    },
+    "24": {
+     "photo": "",
+     "second": "A hand running along the row of palm-leaf manuscript bundles on the wooden shelf, fingers pausing at the thickest one in the warm lamp light."
+    },
+    "25": {
+     "photo": "Mahabharata manuscript",
+     "second": "Close view of the hands separating and counting the old palm leaves one by one on the low wooden desk in soft window light."
+    },
+    "26": {
+     "photo": "",
+     "second": "The old archivist in a kurta seen from behind, laying the single palm leaf back down onto a bundle on the table in the dark archive room."
+    },
+    "27": {
+     "photo": "",
+     "second": "Close view of the villagers' faces lit by oil lamps as they listen to the storyteller under the great banyan tree in the evening."
+    },
+    "28": {
+     "photo": "",
+     "second": "Close view of the young saffron-robed monk's hand guiding the stylus across a palm leaf in the early medieval South Indian monastery courtyard."
+    },
+    "29": {
+     "photo": "",
+     "second": "Low side view of the two palm-leaf bundles on the woven mat, the difference in their thickness clear in the raking lamp light."
+    },
+    "3": {
+     "photo": "Heliodorus pillar Vidisha",
+     "second": "Low-angle view of the weathered sandstone pillar near Vidisha with storm clouds gathering above it and the low evening sun striking its carved top."
+    },
+    "30": {
+     "photo": "",
+     "second": "Close view of the scholar's gloved hands in an early twentieth century overcoat holding the manuscript bundles against the snowy Kashmir valley."
+    },
+    "31": {
+     "photo": "Kashmir birch bark manuscript",
+     "second": "Close view of the curling edge of an old birch-bark manuscript leaf from Kashmir in the cold blue window light."
+    },
+    "32": {
+     "photo": "",
+     "second": "The mid-twentieth century scholar seen from behind at the desk, leaning over the piles of notes and manuscripts under the desk lamp."
+    },
+    "33": {
+     "photo": "Bhandarkar Oriental Research Institute",
+     "second": "Close view of a scholar in mid-twentieth century Indian dress untying the cord of a manuscript bundle on a long table in the Pune library hall."
+    },
+    "34": {
+     "photo": "Mahabharata critical edition",
+     "second": "Wide view down the long table of palm-leaf and paper manuscripts arranged in rows, a scholar seen from behind leaning over them in warm light."
+    },
+    "35": {
+     "photo": "",
+     "second": "Close view of one slim manuscript bundle glowing in the beam of sunlight among the uneven stacks, dust motes floating around it."
+    },
+    "36": {
+     "photo": "",
+     "second": "Close view of the children's faces in the village courtyard as they listen to the elderly woman in a cotton saree reading at dawn."
+    },
+    "37": {
+     "photo": "Bodleian Library Oxford",
+     "second": "Close view of a glowing arched window on the old stone library in Oxford with rain streaking down the glass."
+    },
+    "38": {
+     "photo": "Newar palm leaf manuscript",
+     "second": "Close view of a single dried palm leaf turned over in the archive box, showing the dark script on its other side, blurred and unreadable."
+    },
+    "39": {
+     "photo": "",
+     "second": "Close view of the late medieval scribe's hand pressing the stylus into the palm leaf by oil lamp in the Kathmandu valley, the carved wooden window behind."
+    },
+    "4": {
+     "photo": "",
+     "second": "Close view of the oil lamp flame beside the corded palm-leaf bundle on its carved wooden stand in the dark stone temple, battlefield dust glowing in the doorway beyond."
+    },
+    "40": {
+     "photo": "",
+     "second": "Close view of the weathered surface of the older stone fragment beside the edge of the palm-leaf bundle on the museum table in soft gallery light."
+    },
+    "41": {
+     "photo": "Kurukshetra Haryana",
+     "second": "Ground-level view along the dirt track leading toward the large earthen mound in the flat Kurukshetra farmland in early morning haze."
+    },
+    "42": {
+     "photo": "",
+     "second": "Close view of the 1970s archaeologist's hands in khaki hammering a wooden peg into the dusty ground at the edge of the trench beside the village mound."
+    },
+    "43": {
+     "photo": "",
+     "second": "Wide view of the trench showing its layered soil walls in bright sunlight, with the trowel lying on the trench floor."
+    },
+    "44": {
+     "photo": "Late Harappan pottery",
+     "second": "Close view of the soft brush sweeping earth away from a thin grey ware fragment lying next to a thick red ware sherd in the trench."
+    },
+    "45": {
+     "photo": "Painted Grey Ware",
+     "second": "Top-down view into the restored thin grey clay bowl, showing the black painted lines and dots on its inner surface under the soft spot light."
+    },
+    "46": {
+     "photo": "",
+     "second": "Close view of a potter's hands shaping a thin grey bowl on a wheel outside a mud-walled hut in the ancient Haryana village."
+    },
+    "47": {
+     "photo": "Painted Grey Ware",
+     "second": "Close view of one grey painted pottery shard lifted between two fingers above the neat rows on the archaeologist's field table in sunlight."
+    },
+    "48": {
+     "photo": "",
+     "second": "Close view of a single grey pottery shard half buried in the dusty soil at dusk beside the base of the upright spade."
+    },
+    "49": {
+     "photo": "Harsh Ka Tila Kurukshetra",
+     "second": "Ground-level view of the late 1980s excavation team carrying baskets of soil up the stepped trenches of the large mound in morning haze."
+    },
+    "5": {
+     "photo": "Harsh Ka Tila Kurukshetra",
+     "second": "Ground-level view of the string grid over the small excavation trench on an earthen mound in Kurukshetra, morning mist lifting off the surrounding green fields."
+    },
+    "50": {
+     "photo": "Harsh Ka Tila",
+     "second": "Close view of the joint where an older brick wall sits beneath a newer one in the excavated section, warm sunlight on the bricks."
+    },
+    "51": {
+     "photo": "",
+     "second": "Close view of a single rusted iron spearhead lying on the cloth with the brush resting beside it at the dig site."
+    },
+    "52": {
+     "photo": "",
+     "second": "Close view of the smooth, undisturbed earth at the bottom of an empty excavation trench in Kurukshetra at golden hour."
+    },
+    "53": {
+     "photo": "",
+     "second": "Close view of the kneeling archaeologist's hand resting on the trench edge, with plain layered soil dropping away below in the evening light."
+    },
+    "54": {
+     "photo": "Sanauli excavation",
+     "second": "Close view of the brushes uncovering the curved rim of the large wheel emerging from the earth under the tarpaulin shade."
+    },
+    "55": {
+     "photo": "Sanauli chariot",
+     "second": "Close view of the copper fittings glinting in the soil along the traced frame of the buried vehicle in the burial pit."
+    },
+    "56": {
+     "photo": "",
+     "second": "Close view of the scientist's gloved fingers holding the small glass vial with the charred sample up under the lamp."
+    },
+    "57": {
+     "photo": "bullock cart India",
+     "second": "Close view of the solid wooden wheel of the bull-drawn cart rolling through the dust, the driver's dhoti visible at its side."
+    },
+    "58": {
+     "photo": "Sanauli chariot",
+     "second": "Wide view of the half-cleaned solid disk wheel lying in the excavation pit, with archaeologists' tools set on the soil around it."
+    },
+    "59": {
+     "photo": "",
+     "second": "Close view of torchlight flickering on the wheeled vehicle beside the burial pit as the mourners in white stand at the edge at dusk."
+    },
+    "6": {
+     "photo": "",
+     "second": "The courtier in white dhoti seen from the side with his eyes half closed as he describes the distant battle, the old king's hand tightly gripping the carved arm of his throne in oil-lamp light."
+    },
+    "60": {
+     "photo": "",
+     "second": "Close view of the blank surface of the sandstone block in the ancient workshop, with the chisel tip resting on it in warm light."
+    },
+    "61": {
+     "photo": "Heliodorus pillar Vidisha",
+     "second": "Close view of the low railing around the base of the sandstone pillar near Vidisha, sunrise light on the green grass."
+    },
+    "62": {
+     "photo": "Heliodorus pillar",
+     "second": "Close view of the Indian labourers straining on the ropes as the stone pillar rises, with the Indo-Greek envoy's Hellenistic cloak blurred in the foreground."
+    },
+    "63": {
+     "photo": "Heliodorus pillar",
+     "second": "Close view of the ancient Indian mason's chisel biting into the pillar's surface, stone dust flying in the light."
+    },
+    "64": {
+     "photo": "Heliodorus pillar inscription",
+     "second": "A wider view of the weathered carved band on the sandstone pillar, with raking sunlight showing the worn grooves of unreadable letters."
+    },
+    "65": {
+     "photo": "Heliodorus pillar",
+     "second": "The full sandstone pillar seen from a distance standing in its green field under the deep blue sky, the flock of birds passing above."
+    },
+    "66": {
+     "photo": "Heliodorus pillar Vidisha",
+     "second": "The Vidisha stone pillar casting a long shadow across the grass in golden evening light."
+    },
+    "67": {
+     "photo": "",
+     "second": "Close view of the empty chariot's floor boards and rail wet with dew on the misty plain, the grazing horses blurred behind."
+    },
+    "68": {
+     "photo": "Harsh Ka Tila Kurukshetra",
+     "second": "A family seen from behind pausing at the edge of the excavated mound in Kurukshetra at sunset, looking down at the old brick ruins."
+    },
+    "69": {
+     "photo": "",
+     "second": "Close view of the charioteer's calm hand resting on the chariot rail beside the young warrior's hand on his longbow, dust glowing in the gold light."
+    },
+    "7": {
+     "photo": "",
+     "second": "Close view of the charioteer's hands in yellow sleeves pulling the reins of the four white horses, their hooves kicking up dust."
+    },
+    "70": {
+     "photo": "",
+     "second": "Close view of the hand opening the small worn book beside the lit brass oil lamp in the modern Indian home at dawn."
+    },
+    "71": {
+     "photo": "Kurukshetra Haryana",
+     "second": "Close view of the lone figure's long shadow stretching across the Kurukshetra field toward the sunset horizon."
+    },
+    "8": {
+     "photo": "",
+     "second": "Close view of the halted chariot's wooden wheel resting in the settling dust, with the still banners of the two armies blurred far behind."
+    },
+    "9": {
+     "photo": "",
+     "second": "Close view of the bare dusty feet of the front-rank warriors standing in a line, spear butts planted in the ground beside them."
+    }
+   },
+   "tag": "cbd1edd73d6b"
+  },
+  "sound": "track",
+  "watch": {
+   "best_change": "Open on the moment Arjun drops his bow with a question line like 'Duniya ka sabse bada updesh yudh ke beech kyun diya gaya?' instead of a fact, so the first second poses the mystery.",
+   "issues": 3,
+   "opening": 7,
+   "verdict": "fix"
+  },
+  "watch_redo": [
+   1,
+   3,
+   55
+  ],
+  "yt_id": "Gmjmp0ulwEY"
  },
  "kind": "long",
  "publish_day": "2026-12-19",
@@ -304,6 +697,7 @@
   "hook": "Bhagavad Gita ke 700 shlok kisi ashram mein nahi, yudh ke maidan par bole gaye.",
   "scenes": [
    {
+    "credit": "Joy1963, CC BY-SA 3.0, Wikimedia Commons",
     "facts_used": [
      13
     ],
@@ -386,7 +780,7 @@
     "label": "scripture",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic ancient Indian palace chamber lit by oil lamps: an old king on a carved wooden throne seen from behind, listening intently, a courtier in a white dhoti standing beside him and gesturing as he describes something far away, stone floor at the bottom",
+     "prompt": "Photorealistic ancient Indian palace chamber lit by oil lamps: an old king on a carved wooden throne seen from behind, listening intently, a courtier in a white dhoti standing beside him and gesturing as he describes something far away, stone floor at the bottom. Show the blind king Dhritarashtra in an ancient Indian crown, dhoti and uttariya, on a simple throne in an early Indian palace, with Sanjaya in plain ancient dress narrating beside him.",
      "type": "art"
     },
     "vo": "Mahabharat ke Bhishma Parva mein yeh poora haal Sanjaya, raja Dhritarashtra ko sunata hai. Yaani hum yeh yudh ek kahani sunane wale ki zubaani dekhte hain."
@@ -434,7 +828,7 @@
     "label": "scripture",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic close view of a young ancient Indian warrior prince's face in anguish, eyes wet, bronze helmet, dust drifting in warm light, the chariot rail across the bottom of the frame",
+     "prompt": "Photorealistic close view of a young ancient Indian warrior prince's face in anguish, eyes wet, bronze helmet, dust drifting in warm light, the chariot rail across the bottom of the frame. Show Arjun without peacock feathers, in a warrior's crown and armour, grief-stricken in the chariot with his bow Gandiva lowered.",
      "type": "art"
     },
     "vo": "Granth ke mutabiq Arjun gehre dukh mein doob jaata hai. Woh Krishna se kehta hai ki apnon ko maar kar mila raaj, use kisi keemat par nahi chahiye."
@@ -506,7 +900,7 @@
     "label": "scripture",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: the young warrior prince rising to his feet on the chariot and lifting his longbow again, spears raised in the ranks behind, morning sun breaking through the dust, chariot floor at the bottom",
+     "prompt": "Photorealistic: the young warrior prince rising to his feet on the chariot and lifting his longbow again, spears raised in the ranks behind, morning sun breaking through the dust, chariot floor at the bottom. Show Arjun in ancient Indian armour and crown, raising his bow Gandiva on a Mahabharata-style chariot with Indian armies behind him.",
      "type": "art"
     },
     "vo": "Granth ke ant tak Arjun ka bhram toot-ta hai aur woh dobara dhanush uthata hai. Par asli sawaal yeh hai: itna gehra darshan, thik yudh se pehle hi kyun?"
@@ -530,7 +924,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: an ancient Indian soldier gripping a spear, standing face to face with a kinsman in the opposing line, both hesitating, dust between them, bare ground at the bottom",
+     "prompt": "Photorealistic: an ancient Indian soldier gripping a spear, standing face to face with a kinsman in the opposing line, both hesitating, dust between them, bare ground at the bottom. Show ancient Indian warriors in Mahabharata-era dress and armour facing each other with bows, maces and spears on the Kurukshetra field.",
      "type": "art"
     },
     "vo": "Aur yeh sawaal sabse tez kab chubhte hain? Shaanti mein yeh kitaabi lagte hain, lekin haath mein hathiyar aur saamne apne log hon, toh jaan ka sawaal ban jaate hain."
@@ -677,7 +1071,7 @@
     "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: a snowy Kashmir valley with an old wooden library building, a scholar in an early twentieth century overcoat seen from behind carrying manuscript bundles up the steps, snow across the lower fifth",
+     "prompt": "Photorealistic: a snowy Kashmir valley with an old wooden library building, a scholar in an early twentieth century overcoat seen from behind carrying manuscript bundles up the steps, snow across the lower fifth. Show the same snowy Kashmiri wooden house with no signboard or any visible text.",
      "type": "art"
     },
     "vo": "Vidwan Friedrich Otto Schrader ne Kashmir ki pothiyon mein Gita ka ek alag roop pehchana, jisme 714 shlok the. Aur unka daawa bada tha."
@@ -1085,6 +1479,7 @@
     "vo": "Ek videshi rajdoot, jo Krishna-Vasudeva ki bhakti ko itna apna leta hai ki apni pehchaan pathar par khudwa deta hai. Krishna-bhakti ka yahi sabse purana khuda hua sabut hai."
    },
    {
+    "credit": "Unknown sketch artist, ASI (published: 1913), Public domain, Wikimedia Commons",
     "facts_used": [
      7,
      2
@@ -1205,8 +1600,81 @@
   },
   "title": "Kurukshetra mein *Gita* kyun? Kahani aur sabut 🤯"
  },
- "status": "written",
- "timings": [],
+ "status": "uploaded",
+ "timings": [
+  0.0,
+  9.232,
+  15.442,
+  22.431,
+  31.446,
+  39.57,
+  47.784,
+  56.466,
+  64.223,
+  71.262,
+  79.985,
+  86.55,
+  93.507,
+  102.575,
+  110.15,
+  119.511,
+  126.024,
+  134.602,
+  143.073,
+  151.976,
+  160.795,
+  166.829,
+  174.278,
+  181.444,
+  190.481,
+  197.388,
+  205.39,
+  212.702,
+  220.63,
+  228.824,
+  236.939,
+  243.963,
+  252.615,
+  260.838,
+  269.502,
+  276.342,
+  284.834,
+  294.11,
+  302.59,
+  310.364,
+  318.694,
+  325.338,
+  333.369,
+  341.2,
+  348.666,
+  356.832,
+  364.362,
+  373.217,
+  382.382,
+  388.991,
+  396.052,
+  404.371,
+  412.426,
+  421.969,
+  431.609,
+  439.97,
+  448.432,
+  457.815,
+  465.657,
+  473.566,
+  480.776,
+  489.481,
+  497.191,
+  506.125,
+  515.722,
+  525.273,
+  533.67,
+  542.298,
+  551.244,
+  559.152,
+  568.57,
+  578.369
+ ],
  "topic": {
   "allowed_sources": [
    "asi.nic.in",
@@ -1225,13 +1693,15 @@
   "hooks": [],
   "id": "founder-2026-12-19-arthvan-long",
   "locked": true,
+  "look": "indian-comic",
   "script_ok": true,
   "summary": "Why the Gita is spoken on the battlefield of Kurukshetra as the Mahabharata's Bhishma Parva tells it: Arjuna's refusal to fight, Krishna's answer, and what the setting means in the tradition. Then what scholars say about when and how the Gita came into the epic. Told with respect: the story as its own tradition tells it, then what texts, digs or records show; no faith is called false and nothing is mocked.",
   "target_minutes": 14,
   "title": "Bhagavad Gita: Yudh ke maidan mein Krishna ne Gita kyun sunayi?",
   "viral": true,
+  "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-16T13:02:06+00:00",
+ "updated": "2026-12-17T09:26:24+00:00",
  "writer": "claude"
 }
