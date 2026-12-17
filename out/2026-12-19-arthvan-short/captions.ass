@@ -1,0 +1,79 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,422,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.99,Default,,0,0,0,,Tulsi 24 ghante oxygen deti hai,
+Dialogue: 0,0:00:01.99,0:00:02.82,Default,,0,0,0,,yeh baat galat hai.
+Dialogue: 0,0:00:02.82,0:00:04.15,Default,,0,0,0,,Toh phir har Indian aangan mein
+Dialogue: 0,0:00:04.15,0:00:05.48,Default,,0,0,0,,Tulsi kyun rakhi jaati hai?
+Dialogue: 0,0:00:05.93,0:00:07.61,Default,,0,0,0,,Jawab ek stree ki kahani mein
+Dialogue: 0,0:00:07.61,0:00:07.80,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:07.80,0:00:08.92,Default,,0,0,0,,Puran ke mutabiq,
+Dialogue: 0,0:00:08.92,0:00:10.04,Default,,0,0,0,,uska naam tha Vrinda,
+Dialogue: 0,0:00:10.04,0:00:11.17,Default,,0,0,0,,ek pativrata bhakt.
+Dialogue: 0,0:00:11.62,0:00:13.56,Default,,0,0,0,,Lekin Vrinda ke saath anyay hota
+Dialogue: 0,0:00:13.56,0:00:13.76,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:13.76,0:00:15.12,Default,,0,0,0,,Woh gehra dukh sehti hai,
+Dialogue: 0,0:00:15.12,0:00:17.07,Default,,0,0,0,,aur usmein uski koi galti nahi
+Dialogue: 0,0:00:17.07,0:00:17.46,Default,,0,0,0,,hoti.
+Dialogue: 0,0:00:17.91,0:00:19.57,Default,,0,0,0,,Tabhi Vishnu ko sach samajh aata
+Dialogue: 0,0:00:19.57,0:00:19.73,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:19.73,0:00:20.73,Default,,0,0,0,,Woh vardaan dete hain:
+Dialogue: 0,0:00:20.73,0:00:22.22,Default,,0,0,0,,tum dharti par Tulsi banogi,
+Dialogue: 0,0:00:22.22,0:00:23.88,Default,,0,0,0,,aur sab tumhari pooja karenge.
+Dialogue: 0,0:00:24.33,0:00:26.19,Default,,0,0,0,,Par pooja mandir tak nahi rukti.
+Dialogue: 0,0:00:26.19,0:00:27.11,Default,,0,0,0,,Puran kehte hain,
+Dialogue: 0,0:00:27.11,0:00:28.41,Default,,0,0,0,,jis ghar mein Tulsi ka jhund
+Dialogue: 0,0:00:28.41,0:00:28.60,Default,,0,0,0,,ho,
+Dialogue: 0,0:00:28.60,0:00:29.90,Default,,0,0,0,,woh ghar teerth ban jaata hai.
+Dialogue: 0,0:00:30.35,0:00:31.79,Default,,0,0,0,,Aur wahan Yamraj ke doot,
+Dialogue: 0,0:00:31.79,0:00:32.83,Default,,0,0,0,,yaani maut ke doot,
+Dialogue: 0,0:00:32.83,0:00:34.27,Default,,0,0,0,,kadam bhi nahi rakhte.
+Dialogue: 0,0:00:34.27,0:00:35.51,Default,,0,0,0,,Ek aur baat likhi hai,
+Dialogue: 0,0:00:35.51,0:00:36.13,Default,,0,0,0,,khushboo ki.
+Dialogue: 0,0:00:36.58,0:00:38.61,Default,,0,0,0,,Hawa jahan tak Tulsi ki khushboo
+Dialogue: 0,0:00:38.61,0:00:39.02,Default,,0,0,0,,le jaye,
+Dialogue: 0,0:00:39.02,0:00:40.64,Default,,0,0,0,,woh jagah shuddh ho jaati hai,
+Dialogue: 0,0:00:40.64,0:00:42.27,Default,,0,0,0,,aur jeev buraiyon se chhoot jaate
+Dialogue: 0,0:00:42.27,0:00:42.47,Default,,0,0,0,,hain.
+Dialogue: 0,0:00:42.92,0:00:43.96,Default,,0,0,0,,Ab Ayurved kholo.
+Dialogue: 0,0:00:43.96,0:00:46.03,Default,,0,0,0,,Charak Samhita mein Tulsi ka naam
+Dialogue: 0,0:00:46.03,0:00:46.86,Default,,0,0,0,,hai Surasa,
+Dialogue: 0,0:00:46.86,0:00:47.27,Default,,0,0,0,,khansi,
+Dialogue: 0,0:00:47.27,0:00:48.93,Default,,0,0,0,,hichki aur ghar ki badboo ke
+Dialogue: 0,0:00:48.93,0:00:49.14,Default,,0,0,0,,liye.
+Dialogue: 0,0:00:49.59,0:00:50.81,Default,,0,0,0,,Lekin yahan twist hai.
+Dialogue: 0,0:00:50.81,0:00:53.05,Default,,0,0,0,,Tulsi ki laung jaisi khushboo eugenol
+Dialogue: 0,0:00:53.05,0:00:53.87,Default,,0,0,0,,se aati hai,
+Dialogue: 0,0:00:53.87,0:00:55.70,Default,,0,0,0,,yaani patton mein chhupa ek tez
+Dialogue: 0,0:00:55.70,0:00:55.90,Default,,0,0,0,,tel.
+Dialogue: 0,0:00:56.35,0:00:57.90,Default,,0,0,0,,Yahi tel machhar aur makkhi ko
+Dialogue: 0,0:00:57.90,0:00:58.76,Default,,0,0,0,,door bhagata hai.
+Dialogue: 0,0:00:58.76,0:01:00.13,Default,,0,0,0,,Lab mein patton ka ras machhar
+Dialogue: 0,0:01:00.13,0:01:00.65,Default,,0,0,0,,ke bachche,
+Dialogue: 0,0:01:00.65,0:01:01.33,Default,,0,0,0,,yaani larva,
+Dialogue: 0,0:01:01.33,0:01:01.85,Default,,0,0,0,,tak maar gaya.
+Dialogue: 0,0:01:02.30,0:01:04.33,Default,,0,0,0,,Kuch kitaabein 24 ghante oxygen ka
+Dialogue: 0,0:01:04.33,0:01:05.18,Default,,0,0,0,,daawa karti hain.
+Dialogue: 0,0:01:05.18,0:01:06.54,Default,,0,0,0,,Lekin plant scientists kehte hain,
+Dialogue: 0,0:01:06.54,0:01:08.23,Default,,0,0,0,,raat mein Tulsi bhi oxygen chhodna
+Dialogue: 0,0:01:08.23,0:01:08.91,Default,,0,0,0,,band karti hai.
+Dialogue: 0,0:01:09.36,0:01:10.81,Default,,0,0,0,,Toh Vrinda ki katha aastha hai,
+Dialogue: 0,0:01:10.81,0:01:12.26,Default,,0,0,0,,khushboo ka asar lab mein naapa
+Dialogue: 0,0:01:12.26,0:01:12.42,Default,,0,0,0,,gaya,
+Dialogue: 0,0:01:12.42,0:01:13.70,Default,,0,0,0,,aur yeh koi ilaaj ka vaada
+Dialogue: 0,0:01:13.70,0:01:14.03,Default,,0,0,0,,nahi.
+Dialogue: 0,0:01:14.47,0:01:15.80,Default,,0,0,0,,Par ek sawaal ab bhi khula
+Dialogue: 0,0:01:15.80,0:01:15.97,Default,,0,0,0,,hai.
+Dialogue: 0,0:01:15.97,0:01:16.97,Default,,0,0,0,,Bina kisi lab ke,
+Dialogue: 0,0:01:16.97,0:01:18.96,Default,,0,0,0,,purane logon ne khushboo wala yahi
+Dialogue: 0,0:01:18.96,0:01:20.62,Default,,0,0,0,,paudha aangan ke beech kaise chuna?

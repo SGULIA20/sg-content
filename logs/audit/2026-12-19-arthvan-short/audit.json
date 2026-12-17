@@ -1,0 +1,27 @@
+{
+ "score": 9,
+ "verdict": "publish",
+ "faults": [
+  {
+   "at": 6,
+   "kind": "narration",
+   "what": "The narrator omits the auxiliary verb 'hai' from the script line, saying 'Jawab ek stree ki kahani mein' instead of 'Jawab ek stree ki kahani mein hai'.",
+   "fix": "Retain or re-record to match the exact script phrasing if strict verbatim compliance is required."
+  },
+  {
+   "at": 43,
+   "kind": "quality",
+   "what": "The ancient palm-leaf manuscript shows AI-generated pseudo-Sanskrit glyphs rather than readable Devanagari text for Charaka Samhita.",
+   "fix": "Use an authentic historical manuscript image or properly typeset Sanskrit text."
+  },
+  {
+   "at": 114,
+   "kind": "captions",
+   "what": "The category pill tag displays 'DISPUTED' without an accompanying citation label unlike the earlier source tags.",
+   "fix": "Add the specific topic or source name alongside 'DISPUTED' to maintain visual consistency."
+  }
+ ],
+ "strongest": "The day-and-night split screen visual at 1:03 perfectly complements the scientific debunking of the 24-hour oxygen myth.",
+ "weakest": "The synthetic palm leaf manuscript at 0:43 breaks immersion with unreadable AI-hallucinated script.",
+ "lines_heard": 13
+}

@@ -124,17 +124,87 @@
  ],
  "id": "2026-12-19-arthvan-short",
  "ids": {
+  "audit": {
+   "faults": 3,
+   "score": 9,
+   "verdict": "publish"
+  },
   "budget": {
    "day": "2026-12-17",
    "drafts": 1,
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.119228,
+   "inr": 16.5,
+   "usd": 0.217712,
    "voice": 13
   },
-  "drafts": 1
+  "drafts": 1,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.04,
+    "luma": 88.9
+   },
+   "cuts_per_10s": 2.1,
+   "dark_share": 0.04,
+   "lifted": 1.227,
+   "luma": 104.4,
+   "seconds": 84,
+   "slow": []
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Ossuary 4 - Animate"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 5,
+   "photos": 0,
+   "repainted": [
+    {
+     "id": "03a",
+     "problem": "The divine figure looks like Jesus (white robe, long hair, halo, raised blessing hand). The kneeling woman wears Western clothes in a European-looking landscape, which is wrong for Vishnu and Vrinda."
+    }
+   ],
+   "seconds": []
+  },
+  "redraw_asks": [
+   {
+    "prompt": "Photorealistic scene in ancient India: the same woman stands alone at the edge of a riverbank at dusk, seen from behind, her saree end lifting in the wind, her oil lamp blown out at her feet, storm clouds gathering, warm gold fading to grey. Use a short, correct tag such as 'PARAMPARA • PURANA'.",
+    "scene": 2
+   },
+   {
+    "prompt": "Photorealistic night scene: dark shadowy silhouettes of messengers stop at the wooden gate of a lamp-lit Indian courtyard full of Tulsi plants, unable to step in, mist on the ground, one warm gold accent from the lamps. Brighten the shot and make the messengers clearly otherworldly, held back at the threshold by the Tulsi.",
+    "scene": 5
+   },
+   {
+    "prompt": "Photorealistic wide view of an ancient Indian village at morning: wind bends a Tulsi plant, leaves flutter, the breeze sweeps across thatched huts, cows and birds in soft golden haze. Show a clear Tulsi plant with a visible fragrance drift, and shorten the tag.",
+    "scene": 6
+   }
+  ],
+  "scene_clips": [
+   0,
+   4,
+   7,
+   8,
+   11
+  ],
+  "seconds": [],
+  "sound": "track",
+  "watch": {
+   "best_change": "Open on a striking visual that busts the myth, such as Tulsi at night with a bold red 'GALAT' over '24 ghante oxygen', and fix the cut-off, mismatched source tags that clutter almost every frame.",
+   "issues": 8,
+   "opening": 6,
+   "verdict": "fix"
+  },
+  "watch_redo": [
+   2,
+   5,
+   6
+  ],
+  "yt_id": "xuCCGnu5b4g"
  },
  "kind": "short",
  "publish_day": "2026-12-19",
@@ -225,7 +295,7 @@
     "label": "scripture",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic wide view: a tall divine figure seen only from behind at a distance, glowing softly, raising one hand in blessing over the kneeling woman on the riverbank, golden light breaking through the clouds onto her",
+     "prompt": "Photorealistic wide view: a tall divine figure seen only from behind at a distance, glowing softly, raising one hand in blessing over the kneeling woman on the riverbank, golden light breaking through the clouds onto her. Show four-armed, blue-skinned Vishnu with a golden crown and yellow dhoti, holding conch and chakra, blessing Vrinda, who kneels in a saree on an Indian riverbank.",
      "type": "art"
     },
     "vo": "Tabhi Vishnu ko sach samajh aata hai. Woh vardaan dete hain: tum dharti par Tulsi banogi, aur sab tumhari pooja karenge."
@@ -356,8 +426,22 @@
   },
   "title": "Tulsi *aangan* mein kyun? Katha aur sabut 🤯"
  },
- "status": "voiced",
- "timings": [],
+ "status": "uploaded",
+ "timings": [
+  0.0,
+  5.931,
+  11.616,
+  17.91,
+  24.331,
+  30.346,
+  36.583,
+  42.92,
+  49.589,
+  56.353,
+  62.297,
+  69.36,
+  74.475
+ ],
  "topic": {
   "allowed_sources": [
    "en.wikipedia.org",
@@ -374,6 +458,7 @@
   "hooks": [],
   "id": "founder-2026-12-19-arthvan-short-why",
   "locked": true,
+  "look": "indian-comic",
   "summary": "Tulsi in the home: the Vrinda story as the Puranas tell it, the daily worship, and what is actually known about the plant (Ocimum tenuiflorum) and its compounds, with no health promise. The belief or custom is told with respect as the tradition tells it, then what texts, history or science show; nothing is mocked and no faith is called false.",
   "target_minutes": null,
   "title": "Tulsi ka paudha ghar mein kyun rakhte hain?",
@@ -381,6 +466,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-17T09:00:14+00:00",
+ "updated": "2026-12-17T10:35:28+00:00",
  "writer": "claude"
 }
