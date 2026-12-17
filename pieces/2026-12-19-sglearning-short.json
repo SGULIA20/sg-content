@@ -1,0 +1,372 @@
+{
+ "channel": "sglearning",
+ "facts": [
+  {
+   "label": "reported",
+   "number": 37.5,
+   "quote": "The normal human body temperature is often stated as 36.5–37.5 °C (97.7–99.5 °F).",
+   "source_date": "2026-12-17",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGc-0kREJq9ZWjNfyMguLMubfHRg9H9sELizCPrJMUN5tCLSPRkZ3UtIYQcqo6UkDIywQj-3KqMOQTeJOuxX7NuAzY0-aF8Tjp7ohzGShx4t1JZ7vFJVDc0qa2y8YUIuI_aw7NlL6VVR7WW",
+   "text": "The human body maintains an average normal internal temperature between 36.5 and 37.5 degrees Celsius.",
+   "unit": "deg C"
+  },
+  {
+   "label": "reported",
+   "number": 100.0,
+   "quote": "The dew point is the temperature that air, of a constant absolute humidity and pressure, must be cooled to in order for the relative humidity to rise to 100%.",
+   "source_date": "2026-12-17",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcERqRSg1UFOKs8963ok0LUyfhEQYKFpVgzS3_OQf_x-uT6wVZEYQHyPKDMFapfL-jIbdEqK6w3NASsb6vwjQrQXcieip_I1tK_0ZuwrnBCllbSKrgsIdvNfzvg30=",
+   "text": "The dew point is the thermodynamic temperature at which air reaches 100 percent relative humidity, triggering condensation.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 8.0,
+   "quote": "For example, a parcel of air near saturation may contain 8 g of water per cubic metre of air at 8 °C (46 °F), and 28 g of water per cubic metre of air at 30 °C (86 °F).",
+   "source_date": "2026-12-17",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPeIEnjdtmjhSqiSZ57vrBchvncBZMeYIYkJ53tvF0pzL-ofHzeCTCsVeQ5ziqFuHQY4bcvVAErA1yvhVugtae2A2qSnrMvLYstGCw2lxQlHP-9yxgxM1EK5hJkQ==",
+   "text": "Air at 8 degrees Celsius can hold only 8 grams of water vapor per cubic metre, compared to 28 grams at 30 degrees Celsius.",
+   "unit": "g/m3"
+  },
+  {
+   "label": "reported",
+   "number": 4.0,
+   "quote": "Exhaled air is 4% carbon dioxide, a waste product of cellular respiration during the production of energy, which is stored as ATP.",
+   "source_date": "2026-12-17",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9XA7fJ8piBMcH9QDw4F8tm5IATW5nSEx7TdVHELSjH_Hc-PIU9X1hAByuo-Sb5q1WC8V3YVidWP2_gUPImcBfPT_S2Ldpd_VRCYQPKeZCHmmoYCHwsKthL1JTCTuX",
+   "text": "Exhaled human breath contains roughly 4 percent carbon dioxide along with invisible water vapor.",
+   "unit": "pct"
+  },
+  {
+   "label": "official",
+   "number": 18.0,
+   "quote": "Electric instantaneous or storage water heaters and immersion heaters; electric space heating apparatus and soil heating apparatus; electro thermic hairdressing apparatus (for example, hair dryers, hair curlers, curling tong heaters) and hand dryers; electric smoothing irons; other electro-thermic appliances of a kind used for domestic purposes; electric heating resistors, other than those of heading 8545, 9%, 9%, 18%.",
+   "source_date": "2024-07-15",
+   "source_name": "Central Board of Indirect Taxes and Customs",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFr1ZX8IP453F4qgGAgYFxGE2xoAE2YvtTO6y5FkViEMNN_NayffJxHSUWnbY6gP1o-A13gidWmDIrKuB_iKtl6ytr5kUGKbED7-YbM2-pf7VglybzfNY_SXY-IqhB2odC0MyPE7w99Bsh_SosT1pA0Bw==",
+   "text": "Purchases of electric space heating apparatus and room heaters in India attract a Goods and Services Tax rate of 18 percent.",
+   "unit": "pct"
+  },
+  {
+   "label": "official",
+   "number": 20.0,
+   "quote": "Under the ToD Tariff system, Tariff during solar hours (duration of eight hours in a day as specified by the State Electricity Regulatory Commission) of the day shall be 10%-20% less than the normal tariff, while the tariff during peak hours will be 10 to 20 percent higher.",
+   "source_date": "2023-06-23",
+   "source_name": "Press Information Bureau",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVzugRhdwknBgpa6CWTp2jorrguQU6EX2D4V-76EFjF99Mq_MYckCZ6D9SFZeHESS40uYBXFoDnSlwABeJF8sPmh3QMea5LfjqUwsEJrBwINAJPU8WrZSDBuYuyziheArIER0_1_Vn94e8WE8mdkbJ0gE3bLo=",
+   "text": "Electricity tariffs during peak hours can be set up to 20 percent higher than standard rates under Time of Day pricing rules.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 37.0,
+   "quote": "The temperature in the body is close to 100 degrees Fahrenheit (37 degrees Celsius), which is warm enough for the water in the lungs to exist as a gas.",
+   "source_date": "2022-03-24",
+   "source_name": "Sciencing",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqY1U6D4-PzPX2b77oMmPyTLAEdddejgZmDp_lyFUBVwf5KZa5AMOpH1RcturfkrjfuSm6CJhJrLIWvzqSsIbGwvbjxhYBvC5uUAE3nYdJ_MzbrHrHbm2b29L68F9TjAcw24_PIqe2jG4X_ZrRzeP8qP6Siw==",
+   "text": "Internal human body temperature remains close to 37 degrees Celsius, providing enough thermal energy for respiratory moisture to exist as gas.",
+   "unit": "deg C"
+  },
+  {
+   "label": "reported",
+   "number": 44.0,
+   "quote": "During normal inspiration, the airway conditions inspired gases with heat and humidity to body temperature, 100% Relative Humidity with 44 mg/L of Absolute Humidity.",
+   "source_date": "2023-01-01",
+   "source_name": "Fisher & Paykel Healthcare",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLTRVX7TS-NxhnPexRE2s2KH_N1tY_FL2mDtX_pt2BQ0nSb_F8SIEl_nauN61vvSQM06kmuTqCT7P7Ewi779Edt-fZ40OahQ3BMjyenSqPyuPyX8LTbHjdD4al0qvnpiQMHid4y99TmDvvhk60MKETPxLz1hvTraNwpHxT8B6Hg94oXnR3eIV-AeF8vGgmLbK-dtCdUheOyA==",
+   "text": "The human airway conditions inspired air to 100% relative humidity, carrying 44 milligrams of moisture per liter.",
+   "unit": "mg/L"
+  },
+  {
+   "label": "official",
+   "number": 100.0,
+   "quote": "The dew point is the temperature the air needs to be cooled to (at constant pressure) in order to achieve a relative humidity (RH) of 100%.",
+   "source_date": "2024-01-01",
+   "source_name": "National Weather Service",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExVNo3ULCA0-zSjQ3Br6yvZWb32Y4qTFbRivDgEOR2mL7x9xNNHSwElbPtJLTKZtPTAIrbyaA1Y-gH3Xig_ljbKrhHuQTa4PIZ8ui3Z-G1OtXUioUmxKjPvptotlThWKYoL4VHZX_vu0EH",
+   "text": "Dew point is the thermodynamic temperature to which air must be cooled at constant pressure to reach 100% relative humidity.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 7.0,
+   "quote": "It is common below about 7°C, but that is only a rough observation, not a threshold: moist air can make it visible at higher temperatures, while dry or windy air can make the cloud brief or hard to see.",
+   "source_date": "2026-08-26",
+   "source_name": "TrailTrack",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnr5OarwQkZMYaIcUEP7E3Dan9d3sit0ygosQtFwl7e1urdOFsSDVqRwPeKj4mMnUYkNYD5aB0-hAgmrLIt196Xa0eKW0SHVc51cjZz7_2mciTQMaRySHNzGLazNkPxEM8TR7beS7R5K1MIEqXNZ9rGmdwvo_D2CEQTk0UY1N7EG_NjvND_8tH6T1NlP-G3ss0tKc2x5NNcMGJ1g32TFZMtPOdSw==",
+   "text": "Exhaled breath commonly forms a visible cloud of condensed droplets when ambient temperatures fall below roughly 7 degrees Celsius.",
+   "unit": "deg C"
+  }
+ ],
+ "id": "2026-12-19-sglearning-short",
+ "ids": {
+  "budget": {
+   "day": "2026-12-17",
+   "drafts": 1,
+   "research": 1
+  },
+  "cost": {
+   "inr": 0.0,
+   "usd": 0.11465,
+   "voice": 14
+  },
+  "drafts": 1
+ },
+ "kind": "short",
+ "publish_day": "2026-12-19",
+ "reasons": [
+  "waiting for the founder's moving clips until 18 Dec 18:30 UTC; then the scenes without a clip are painted once"
+ ],
+ "script": {
+  "captions": {
+   "instagram": {
+    "caption": "Munh se nikla 'dhuan' asal mein ek chhota sa baadal hai ☁️\nAapki saans mein bhaap hoti hai jo dikhti nahi.\nThandi hawa use sambhal nahi paati, aur woh nanhi boondein ban jaati hai.\nAapke shehar mein is saal pehli baar yeh baadal kab dikha?\nUs dost ko bhejo jo kehta hai thand mein munh se dhuan nikalta hai.",
+    "hashtags": [
+     "#LearningWithSG",
+     "#SeedhiBaat",
+     "#HinglishFinance",
+     "#PaiseKiKhabar",
+     "#MoneyTipsHindi"
+    ]
+   },
+   "threads": {
+    "text": "Sardi mein munh se nikalne wala dhuan, dhuan hai hi nahi. Yeh aapki saans ka paani hai jo thandi hawa mein chhota baadal ban jaata hai. Aapke shehar mein is saal pehli baar yeh kab dikha? #PaiseKiKhabar #MoneyTipsHindi"
+   },
+   "youtube": {
+    "chapters": [],
+    "description": "Sardi mein munh se nikalne wala dhuan, dhuan hai hi nahi, yeh ek chhota sa baadal hai. Aapki garam, geeli saans thandi hawa mein pal bhar mein thandi hoti hai aur uski bhaap nanhi boondein ban jaati hai. Isi liye yeh baadal thand mein dikhta hai aur kuch second mein gayab ho jaata hai. Us dost ko bhejo jo kehta hai thand mein munh se dhuan nikalta hai.",
+    "tags": [
+     "sardi",
+     "munh se dhuan",
+     "winter breath",
+     "dew point",
+     "science hindi",
+     "condensation",
+     "thand",
+     "saans",
+     "baadal",
+     "Learning with SG"
+    ],
+    "title": "Munh se dhuan kyun nikalta hai sardi mein?"
+   }
+  },
+  "cards": [],
+  "carousel": false,
+  "end_question": "Us dost ko bhejo, jo kehta hai thand mein munh se dhuan nikalta hai.",
+  "hook": "Sardi mein munh se nikalne wala dhuan, dhuan hai hi nahi. Yeh ek chhota sa baadal hai.",
+  "scenes": [
+   {
+    "facts_used": [
+     9
+    ],
+    "label": "TrailTrack",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic extreme close-up, side view, of a thick white puff of breath bursting from a young Indian man's mouth on a foggy winter morning street in North India, woollen muffler around his neck, backlit by low golden sunrise so the cloud glows bright against a dark blue background",
+     "type": "art"
+    },
+    "vo": "Sardi mein munh se nikalne wala dhuan, dhuan hai hi nahi. Yeh ek chhota sa baadal hai. Toh yeh baadal banta kaise hai?"
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide shot of three Indian school children in sweaters and monkey caps at a bus stop on a misty winter morning, one boy blowing a long white breath cloud while the others laugh, warm sunlight through the fog",
+     "type": "art"
+    },
+    "vo": "Bachpan mein aapne bhi thandi subah 'dhuan' udaya hoga, aur socha hoga ki andar se garam hawa ya dhuan nikal raha hai."
+   },
+   {
+    "facts_used": [
+     3
+    ],
+    "label": "Wikipedia",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of an Indian woman in a shawl exhaling on a warm sunny afternoon terrace, her breath completely invisible, bright clear air, marigold pots behind her",
+     "type": "art"
+    },
+    "vo": "Aapki saans mein lagbhag 4 percent carbon dioxide hoti hai, lekin woh gas dikhti hi nahi. Toh safed rang aaya kahan se?"
+   },
+   {
+    "facts_used": [
+     7
+    ],
+    "label": "Fisher & Paykel Healthcare",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic macro view of a steamed-up bathroom mirror in an Indian home with tiny water droplets beading on the glass, soft warm morning light, a towel on a hook beside it",
+     "type": "art"
+    },
+    "vo": "Jawaab hai paani. Aapki naak aur saans ki nali andar jaati hawa ko poori tarah geela kar deti hai, jismein bhaap bhar jaati hai."
+   },
+   {
+    "facts_used": [
+     6
+    ],
+    "label": "Sciencing",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of an Indian mother's hand resting on her sleeping child's forehead under a thick razai, warm lamp light, a cosy winter bedroom at night",
+     "type": "art"
+    },
+    "vo": "Andar aapka sharir lagbhag 37 degree garam rehta hai, aur itni garmi mein yeh paani bhaap bankar hawa mein ghula rehta hai."
+   },
+   {
+    "facts_used": [
+     2
+    ],
+    "label": "Wikipedia",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up on a wooden kitchen table: a large tall glass full of water and a small short glass beside it, an Indian hand starting to pour from the big glass into the small one, bright warm daylight",
+     "type": "art"
+    },
+    "vo": "Ab hawa ko ek glass samjhiye. Garam hawa bada glass hai, jo khoob bhaap sambhal leta hai. Thandi hawa ek chhota glass hai."
+   },
+   {
+    "facts_used": [
+     2
+    ],
+    "label": "Wikipedia",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide shot of a hot bright summer afternoon in an Indian town, a sugarcane juice cart under a big umbrella, people in cotton clothes, shimmering heat haze over the road",
+     "type": "art"
+    },
+    "vo": "Garmi ke 30 degree wale din ki baat lijiye. Tab ek cubic metre hawa lagbhag 28 gram paani sambhal leti hai."
+   },
+   {
+    "facts_used": [
+     2
+    ],
+    "label": "Wikipedia",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide shot of the same kind of Indian street on a grey foggy winter dawn, a tea stall with a steaming kettle, people wrapped in shawls around a small fire",
+     "type": "art"
+    },
+    "vo": "Lekin jab hawa 8 degree tak thandi ho jaaye? Tab wahi ek cubic metre sirf 8 gram paani pakad paata hai."
+   },
+   {
+    "facts_used": [
+     2,
+     7
+    ],
+    "label": "Wikipedia",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of the small glass on the wooden table overflowing, water spilling over its rim and splashing onto the table as the big glass keeps pouring, bright light catching the drops",
+     "type": "art"
+    },
+    "vo": "Toh jab aapki garam, geeli saans bahar ki thand se milti hai, woh pal bhar mein thandi hoti hai aur chhota glass chhalak jaata hai."
+   },
+   {
+    "facts_used": [
+     9
+    ],
+    "label": "TrailTrack",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic macro shot of a breath cloud in cold air lit from the side by a torch beam, thousands of tiny glittering water droplets visible floating in the dark",
+     "type": "art"
+    },
+    "vo": "Jo bhaap fit nahi hoti, woh hawa mein hi nanhi boondon mein badal jaati hai. Yahi boondein milkar woh safed baadal banati hain."
+   },
+   {
+    "facts_used": [
+     1,
+     8
+    ],
+    "label": "National Weather Service",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of dew drops forming on green grass blades and a parked scooter seat in an Indian colony at early winter dawn, soft pink light",
+     "type": "art"
+    },
+    "vo": "Jis tapmaan par hawa aur bhaap nahi sambhal paati, use dew point kehte hain, yaani os banne ka tapmaan."
+   },
+   {
+    "facts_used": [
+     9
+    ],
+    "label": "TrailTrack",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic medium shot of an elderly Indian milkman on a bicycle with steel cans on a foggy winter morning road, a clear white breath cloud streaming from his mouth, headlights glowing in the mist",
+     "type": "art"
+    },
+    "vo": "Isliye yeh baadal aksar tab dikhta hai, jab bahar lagbhag 7 degree se kam ho. Par yeh pakki seema nahi hai."
+   },
+   {
+    "facts_used": [
+     9
+    ],
+    "label": "TrailTrack",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up sequence feel of a white breath cloud thinning and dissolving into clear crisp air beside a railway platform on a cold sunny morning, wind moving a shawl",
+     "type": "art"
+    },
+    "vo": "Aur kuch second mein gayab kyun? Kyunki aas-paas ki sookhi hawa un boondon ko wapas bhaap bana leti hai."
+   },
+   {
+    "facts_used": [
+     9
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide shot of an Indian family of four walking on a misty winter morning lane, all four breathing small white clouds, warm sunrise light behind them, a tea stall glowing in the background",
+     "type": "art"
+    },
+    "vo": "Toh munh se dhuan nahi, aapki saans ka paani chhota baadal banke nikalta hai. Aapke shehar mein is saal pehli baar yeh baadal kab dikha?"
+   }
+  ],
+  "thumbnail": {
+   "name": "DHUAN",
+   "name_hi": "धुआं",
+   "scene": "A wide, freezing North Indian winter dawn street in thick fog, a huge glowing white cloud of breath bursting from a muffler-wrapped person seen from the side, backlit by a golden street lamp against a deep blue sky.",
+   "words": [
+    "7 DEGREE",
+    "FAKE?"
+   ],
+   "words_hi": [
+    "7 डिग्री",
+    "नकली?"
+   ]
+  },
+  "title": "Munh se nikla *dhuan* asal mein baadal hai ☁️"
+ },
+ "status": "voiced",
+ "timings": [],
+ "topic": {
+  "allowed_sources": [
+   "nih.gov",
+   "nature.com",
+   "science.org",
+   "britannica.com",
+   "en.wikipedia.org",
+   "smithsonianmag.com",
+   "a university or museum page",
+   "nasa.gov"
+  ],
+  "follows": "The founder's choice (11 Dec 2026: 'yes 15, 19, 22, and replace 17 with Supermarket mein doodh...'). Replaces: Godzilla jaisa jaanwar asli duniya mein khada kyun nahi ho sakta?.",
+  "hooks": [],
+  "id": "founder-2026-12-19-sglearning-short-why",
+  "locked": true,
+  "summary": "The 'smoke' from the mouth in winter is not smoke: warm, wet breath meets cold air and its water vapour condenses into tiny droplets, a small cloud; the dew point, why it shows below about 7-10 C, why it vanishes in seconds. First sentence: the belief is wrong. Our own research.",
+  "target_minutes": null,
+  "title": "Sardi mein munh se dhuan kyun nikalta hai?",
+  "viral": true,
+  "voice": "voice_7o0kddoq6q2z",
+  "weekly": true
+ },
+ "updated": "2026-12-17T09:40:56+00:00",
+ "writer": "claude"
+}
