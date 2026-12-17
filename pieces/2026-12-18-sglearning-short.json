@@ -165,8 +165,8 @@
    "research": 2
   },
   "cost": {
-   "inr": 3.0,
-   "usd": 0.214836,
+   "inr": 9.0,
+   "usd": 0.226052,
    "voice": 14
   },
   "drafts": 1,
@@ -231,12 +231,26 @@
   },
   "pictures": {
    "asks": [],
-   "lifted": 0,
+   "lifted": 1,
    "photos": 0,
    "repainted": [],
    "seconds": []
   },
   "redraw_asks": [],
+  "scene_clips": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
   "seconds": [],
   "sound": "track",
   "watch": {
@@ -245,7 +259,8 @@
    "opening": 6,
    "verdict": "fix"
   },
-  "watch_redo": []
+  "watch_redo": [],
+  "yt_id": "ixy0L60fLH0"
  },
  "kind": "short",
  "publish_day": "2026-12-18",
@@ -497,7 +512,7 @@
   },
   "title": "Pet *bhara* phir bhi meetha kyun? 🍮"
  },
- "status": "failed-art",
+ "status": "uploaded",
  "timings": [
   0.0,
   6.551,
@@ -532,6 +547,7 @@
   "hooks": [],
   "id": "founder-2026-12-18-sglearning-short-why",
   "locked": true,
+  "look": "claymation",
   "summary": "Why dessert fits when we are full: sensory-specific satiety, the brain's reward signal for sugar, and why our ancestors' bodies prized it. Our own research; check each claim against the study or record named, and say where the answer is not settled.",
   "target_minutes": null,
   "title": "Bhookh na ho tab bhi meetha kyun khaate hain?",
@@ -539,6 +555,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-16T18:50:29+00:00",
+ "updated": "2026-12-17T08:50:55+00:00",
  "writer": "claude"
 }
