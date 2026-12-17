@@ -253,4 +253,4 @@ def test_a_cached_voice_line_is_not_transcribed_again(tmp_path):
 def test_a_one_day_voice_cap_raise_applies_on_that_day_only():
     from engine import config
     assert config.voice_cap("2026-12-15") == 250
-    assert config.voice_cap("2026-12-17") == config.BUDGETS["voice_requests_per_day"] == 120
+    assert config.voice_cap("2026-12-18") == config.BUDGETS["voice_requests_per_day"] == 120

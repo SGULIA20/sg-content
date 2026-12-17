@@ -71,3 +71,19 @@ def test_long_before_is_only_the_day_after_a_long():
     assert buffer.long_before("sglearning", date(2026, 12, 2)) is None
     assert buffer.long_before("arthvan", date(2026, 12, 2)) == "2026-12-01-arthvan-long"            # Wednesday, after Tuesday's
     assert buffer.long_before("arthvan", date(2026, 12, 1)) is None
+
+
+def test_short_with_all_clips_in_is_built_early(tmp_path):
+    """founder, 17 Dec 2026: 'Yes change engine, build all with clips now'. A Short beyond the 3-day window joins the plan once its 6 clips are in."""
+    far = date(2026, 10, 25)
+    pid = f"{far}-sglearning-short"
+    assert (far, "sglearning", "short") not in buffer.needed(tmp_path, date(2026, 10, 21))
+    d = tmp_path / "inbox" / "scenes" / pid
+    d.mkdir(parents=True)
+    for n in range(1, 6):
+        (d / f"clip{n}.mp4").write_bytes(b"x" * 60_000)
+    assert (far, "sglearning", "short") not in buffer.needed(tmp_path, date(2026, 10, 21))      # 5 of 6: waits
+    (d / "clip6.mp4").write_bytes(b"x" * 60_000)
+    assert (far, "sglearning", "short") in buffer.needed(tmp_path, date(2026, 10, 21))
+    _ready(tmp_path, pid, "sglearning", "short", far)
+    assert (far, "sglearning", "short") not in buffer.needed(tmp_path, date(2026, 10, 21))      # uploaded: done

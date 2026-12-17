@@ -39,6 +39,30 @@ def next_long_for_short(channel: str, day: date) -> str:
     raise ValueError(f"no long in the 14 days after {day}")
 
 
+SHORT_CLIPS = 6               # clips asked for each Short (decisions: Shorts get 6 clips)
+CLIPS_AHEAD_DAYS = 7          # founder, 17 Dec 2026: 'Yes change engine, build all with clips now'
+
+
+def clips_in(root: Path, pid: str) -> int:
+    """How many of the founder's raw clips (inbox/scenes/<id>/clipN.mp4) are in for a piece."""
+    d = Path(root) / "inbox" / "scenes" / pid
+    return sum(1 for f in d.glob("clip*.mp4") if f.stat().st_size > 50_000) if d.is_dir() else 0
+
+
+def clip_ready_shorts(root: Path = ROOT, today_ist: date | None = None, days: int = CLIPS_AHEAD_DAYS) -> list:
+    """[(publish_day, channel, "short")] beyond the usual Short horizon whose clips are all in: built now, not on the day before
+    (founder, 17 Dec 2026: 'You already received clips then why can't we schedule'). Within the horizon they are in needed() anyway."""
+    today_ist = today_ist or date.today()
+    done = {p.id for p in pieces.list_all(root) if p.status in DONE}
+    out = []
+    for ch in CHANNELS:
+        for day in slots.publish_dates(ch, "short", today_ist, days):
+            pid = slots.piece_id(day, ch, "short")
+            if pid not in done and clips_in(root, pid) >= SHORT_CLIPS:
+                out.append((day, ch, "short"))
+    return sorted(out)
+
+
 def needed(root: Path = ROOT, today_ist: date | None = None, horizon_short: int = 7, horizon_long: int = 14) -> list:   # 7 Shorts and ~4 longs per channel ahead (founder, 22 Oct 2026)
     """[(publish_day, channel, kind)] not yet uploaded, longs first (by date), then Shorts (by date, then channel)."""
     today_ist = today_ist or date.today()
@@ -63,4 +87,5 @@ def needed(root: Path = ROOT, today_ist: date | None = None, horizon_short: int 
         if rest_longs and (x[0] - today_ist).days % 2 == 0:
             ordered.append(rest_longs.pop(0))
     ordered += rest_longs
+    ordered += [x for x in clip_ready_shorts(root, today_ist) if x not in ordered]
     return [x for x in ordered if x[2] in config.ENABLED_KINDS]

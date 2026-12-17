@@ -467,3 +467,4 @@ line here (who, date) in the same change. Newest first.
 - Raised caps kept one more day, the Pacific day 16 Dec (to 09:00 WAT 17 Dec): voice 250 requests, pictures ₹500 (founder, 16 Dec 2026: 'Topped up, keep caps raised for today', after topping up Google AI Studio credit). Then 120 / ₹200 again by themselves.
 - Japan money habits long (Learning, 18 Dec) script approved as written (founder, 16 Dec 2026: 'Japan yes'); topic.script_ok set so it is voiced and painted now.
 - Gita long (SG-MYTH, 19 Dec) script approved as written (founder, 16 Dec 2026: 'GITA yes'); topic.script_ok set so it is voiced and painted now.
+- 17 Dec 2026 (founder): 'Yes change engine, build all with clips now': a Short whose 6 clips are all in is built up to 7 days ahead, not only 3; voice cap 250 and picture cap ₹500 for the Pacific day 17 Dec (ends 09:00 WAT 18 Dec).
