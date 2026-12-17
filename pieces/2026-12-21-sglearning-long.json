@@ -777,7 +777,8 @@
  "reasons": [
   "try 1: advice: guarantee; disclaimer: this is not a money video, so take the investment disclaimer out of the spoken lines; disclaimer: this is not a money video, so take the investment disclaimer out of the Instagram caption",
   "script written; waiting for the founder's yes until 20 Dec 07:30 UTC, then it is voiced and painted as written",
-  "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: respect: Claymation character distinctly replicates the likeness of Rowan Atkinson / Mr. Bean. -> Replace with an original, generic stylized character.; picture-words: Vault visual shows Euro banknotes while voiceover discusses Indian Rupee currency in circulation. -> Use Indian Rupee notes or neutral currency imagery.; picture-words: US Dollar bill appears on the scale while discussing Indian Government and RBI inflation targets. -> Replace US currency visual with Indian Rupee notes or RBI reference.; quality: Exaggerated AI distortion and uncanny facial warping on the woman in the grocery scene. -> Regenerate character keyframes for natural expressions."
+  "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: respect: Claymation character distinctly replicates the likeness of Rowan Atkinson / Mr. Bean. -> Replace with an original, generic stylized character.; picture-words: Vault visual shows Euro banknotes while voiceover discusses Indian Rupee currency in circulation. -> Use Indian Rupee notes or neutral currency imagery.; picture-words: US Dollar bill appears on the scale while discussing Indian Government and RBI inflation targets. -> Replace US currency visual with Indian Rupee notes or RBI reference.; quality: Exaggerated AI distortion and uncanny facial warping on the woman in the grocery scene. -> Regenerate character keyframes for natural expressions.",
+  "audit 6/10: foreign notes, look-alike figure and warped faces re-prompted by Claude"
  ],
  "script": {
   "captions": {
@@ -1261,7 +1262,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic late-1960s American supermarket aisle, a shopper in period clothes reaching for a can, price tags turned away, linoleum floor below. Show the 1960s American supermarket aisle with blank aisle signs and plain colored can labels without letters.",
+     "prompt": "Photorealistic late-1960s American supermarket aisle with no people, shelves of plain unlabelled cans and boxes, small blank price cards, fluorescent light, linoleum floor below, no text",
      "type": "art"
     },
     "vo": "Mehngai yaani cheezon ke daam lagaataar badhna. America mein 1969 tak yeh 4.7 percent pahunch gayi, jo Korea ke yuddh ke baad sabse oonchi thi."
@@ -1286,7 +1287,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic close-up of a small brass-barred cashier window in an old bank being pulled shut, dim light, marble counter below.",
+     "prompt": "Photorealistic close-up of a small brass-barred cashier window in an old bank being pulled shut by a sliding grille, no people, dim light, marble counter below, no text",
      "type": "art"
     },
     "vo": "Elaan tha ki ab dollar ke badle seedha sona nahi milega. Ise gold window band karna kaha gaya. Saath mein videshi saamaan par 10 percent extra shulk laga."
@@ -1477,7 +1478,7 @@
     "label": "official",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic rows of sealed bundles of banknotes stacked in a bank currency chest, strong overhead light, concrete floor below.",
+     "prompt": "Photorealistic rows of sealed bundles of Indian rupee notes in a bank currency chest, notes in muted purple, green and orange tones seen edge-on so no design is visible, strong overhead light, concrete floor below, no foreign currency, no text",
      "type": "art"
     },
     "vo": "Desh mein chal rahe noton aur sikkon ki kul keemat 43,64,058 crore rupaye hai. Yeh aankda 31 October 2026 ka hai, UPI ke isi daur ka."
@@ -1501,7 +1502,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic old bronze balance scale, one pan holding a single folded banknote and the other empty, dramatic side light, dark counter below.",
+     "prompt": "Photorealistic old bronze balance scale on a dark counter, one pan holding a few Indian rupee coins and the other pan empty, dramatic side light, no banknotes, no text",
      "type": "art"
     },
     "vo": "Toh sawaal wahi hai. Jab peeche sona nahi, toh aapke note ki keemat ko sambhaalta kaun hai? Jawaab hai mehngai par lagaam, aur ek likha hua vaada."
@@ -1685,7 +1686,7 @@
   },
   "title": "Paisa kisne banaya? Sikke se UPI tak"
  },
- "status": "held",
+ "status": "voiced",
  "timings": [
   0.0,
   4.662,
@@ -1779,6 +1780,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-17T22:37:07+00:00",
+ "updated": "2026-12-17T22:49:09+00:00",
  "writer": "claude"
 }
