@@ -234,7 +234,8 @@
  "publish_day": "2026-12-20",
  "reasons": [
   "waiting for the founder's moving clips until 19 Dec 18:30 UTC; then the scenes without a clip are painted once",
-  "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: picture-words: Footage shows pedestrians walking rather than cars changing lanes as discussed. -> Replace with vehicle lane-changing footage.; picture-words: Visual shows illegal shoulder overtaking rather than the mentioned simulation. -> Use lane simulation or controlled highway footage.; quality: Garbled AI text artifacts visible on airport signage. -> Replace or clean up display graphic.; quality: Slight AI motion warping around cashier scanning items. -> Use cleaner footage."
+  "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: picture-words: Footage shows pedestrians walking rather than cars changing lanes as discussed. -> Replace with vehicle lane-changing footage.; picture-words: Visual shows illegal shoulder overtaking rather than the mentioned simulation. -> Use lane simulation or controlled highway footage.; quality: Garbled AI text artifacts visible on airport signage. -> Replace or clean up display graphic.; quality: Slight AI motion warping around cashier scanning items. -> Use cleaner footage.",
+  "audit 6/10: clips re-cut and pictures re-prompted by Claude"
  ],
  "script": {
   "captions": {
@@ -351,7 +352,7 @@
     "label": "Traffic simulation example (reported)",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic low angle shot from the roadside of a single red car briefly overtaking a slow bunched row of trucks on an Indian two-lane highway, late afternoon sun, dust kicked up, no text, no logos. Show the same red car overtaking the decorated trucks on the rural road, with the truck panels painted in colourful patterns and no letters or words.",
+     "prompt": "Photorealistic view from inside a car on a wide Indian expressway in afternoon light: the car moves steadily past a few cars in the next lane, both lanes orderly with even gaps, clear white lane markings, no text, no logos",
      "type": "art"
     },
     "vo": "Woh khud sirf lagbhag 35 second doosron se aage raha, jabki dono taraf utni hi gaadiyan nikli. Peeche chhootne ka waqt lamba lagta hai."
@@ -442,7 +443,7 @@
   },
   "title": "Doosri line *tez* kyun lagti hai? 🚗"
  },
- "status": "held",
+ "status": "voiced",
  "timings": [
   0.0,
   6.121,
@@ -483,6 +484,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-17T11:38:53+00:00",
+ "updated": "2026-12-17T11:55:35+00:00",
  "writer": "claude"
 }

@@ -235,7 +235,8 @@
  "publish_day": "2026-12-21",
  "reasons": [
   "waiting for the founder's moving clips until 20 Dec 18:30 UTC; then the scenes without a clip are painted once",
-  "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: quality: Reaching hand distorts and warps unnaturally due to AI generation artifacts. -> Replace clip with clean footage of a hand reaching.; quality: Woman's face noticeably glitches and warps while stretching. -> Trim before the artifact occurs or use clean b-roll.; picture-words: Voiceover mentions drinking a glass of water, but visual shows opening a window. -> Cut to b-roll of someone drinking water.; quality: Fisherman's arm and rod exhibit minor AI blending artifacts. -> Swap with realistic fishing footage."
+  "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: quality: Reaching hand distorts and warps unnaturally due to AI generation artifacts. -> Replace clip with clean footage of a hand reaching.; quality: Woman's face noticeably glitches and warps while stretching. -> Trim before the artifact occurs or use clean b-roll.; picture-words: Voiceover mentions drinking a glass of water, but visual shows opening a window. -> Cut to b-roll of someone drinking water.; quality: Fisherman's arm and rod exhibit minor AI blending artifacts. -> Swap with realistic fishing footage.",
+  "audit 6/10: clips re-cut and pictures re-prompted by Claude"
  ],
  "script": {
   "captions": {
@@ -352,7 +353,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic medium shot of an Indian fisherman on a Kerala riverbank pulling up an empty hook, water dripping, already swinging his arm to cast the line again, bright saturated greens and blues, mid-action.",
+     "prompt": "Photorealistic wide shot of an Indian fisherman standing in a small wooden boat on a calm Kerala backwater at sunrise, holding up an empty fishing net, water dripping, palm trees behind, no text, no logos",
      "type": "art"
     },
     "vo": "Lekin twist yahan hai, inaam har baar nahi milta. Machhuare ki tarah, kabhi machhli phansti hai, kabhi kaanta khaali, phir bhi dori baar baar daalta hai."
@@ -364,7 +365,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic shot inside a crowded Mumbai local train compartment, several Indian commuters' hands dipping into pockets and bags at the same moment, motion and morning light through the open door.",
+     "prompt": "Photorealistic wide shot inside a Mumbai local train compartment in morning light, several Indian commuters looking down at the phones already in their hands, calm faces, no text, no screens readable",
      "type": "art"
     },
     "vo": "Yahi kabhi haan, kabhi na wala inaam aadat ko pakka karta hai. Isiliye ek survey mein 75 percent log naya notification kuch hi minute mein khol lete hain."
@@ -402,7 +403,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic close-up of an Indian hand frozen halfway between a pillow and a wooden bedside stool, fingers paused in the air, soft dawn light, a moment of noticing.",
+     "prompt": "Photorealistic close-up of a phone lying face-down on a wooden bedside stool beside a steel glass of water, soft dawn light through a curtain, crumpled cotton sheets in the background, no hands, no text",
      "type": "art"
     },
     "vo": "Toh badlein kaise? Habit reversal training naam ka ek tested tareeka hai, jo pehle aapko apna cue pakadna sikhata hai, ki haath kab chala."
@@ -426,7 +427,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic shot of an Indian woman stretching on a small balcony full of potted tulsi and money plants at sunrise, city rooftops behind her, calm and focused.",
+     "prompt": "Photorealistic shot of an Indian woman watering potted tulsi and money plants on a small balcony at sunrise, city rooftops behind her, calm morning light, no text, no logos",
      "type": "art"
     },
     "vo": "Yeh tareeka baar baar ki aadaton par kaafi asardaar mila hai. Par subah ke phone par yeh abhi poori tarah sabit nahi hua."
@@ -459,7 +460,7 @@
   },
   "title": "Subah phone uthana *aadat* hai, faisla nahi 📱"
  },
- "status": "held",
+ "status": "voiced",
  "timings": [
   0.0,
   7.729,
@@ -501,6 +502,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-17T11:53:51+00:00",
+ "updated": "2026-12-17T11:55:35+00:00",
  "writer": "claude"
 }
