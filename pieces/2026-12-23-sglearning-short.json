@@ -94,23 +94,88 @@
  ],
  "id": "2026-12-23-sglearning-short",
  "ids": {
+  "audit": {
+   "faults": 3,
+   "score": 6,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-12-18",
    "drafts": 2,
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.133034,
+   "inr": 18.0,
+   "usd": 0.21625,
    "voice": 13
   },
-  "drafts": 2
+  "drafts": 2,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.03,
+    "luma": 92.9
+   },
+   "cuts_per_10s": 3.2,
+   "dark_share": 0.03,
+   "lifted": 1.175,
+   "luma": 104.7,
+   "seconds": 91,
+   "slow": []
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Easy Lemon"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 2,
+   "photos": 0,
+   "repainted": [
+    {
+     "id": "04a",
+     "problem": "The shop signboards show readable written text ('TEA STALL', 'LAUNDRY')."
+    },
+    {
+     "id": "06a",
+     "problem": "The wall shows written Hindi text ('मुक्केबाजी', 'अखाड़ा')."
+    }
+   ],
+   "seconds": []
+  },
+  "redraw_asks": [
+   {
+    "prompt": "Photorealistic extreme close-up of a single almond resting in the palm of an Indian hand, soft side light, shallow depth of field, the almond sharp against a blurred warm background. Show a brain with the almond-shaped amygdala highlighted, or the almond next to a brain graphic, so the comparison lands visually.",
+    "scene": 2
+   }
+  ],
+  "scene_clips": [
+   0,
+   1,
+   3,
+   5,
+   9,
+   10
+  ],
+  "seconds": [],
+  "sound": "track",
+  "watch": {
+   "best_change": "Open with big on-screen text that states the twist right away, such as 'Gussa nikaalna = aur gussa', so a scroller sees the surprising claim in the first second instead of the myth.",
+   "issues": 3,
+   "opening": 7,
+   "verdict": "fix"
+  },
+  "watch_redo": [
+   2
+  ]
  },
  "kind": "short",
  "publish_day": "2026-12-23",
  "reasons": [
   "try 1: length: 334 words, allowed 200-330",
-  "waiting for the founder's moving clips until 22 Dec 18:30 UTC; then the scenes without a clip are painted once"
+  "waiting for the founder's moving clips until 22 Dec 18:30 UTC; then the scenes without a clip are painted once",
+  "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: ending: End card tagline reads 'Paise ki khabar, seedhi baat', which mismatches the psychological topic. -> Use a generic or health-focused closing card.; quality: AI-generated dog and human sequence shows unnatural motion and distorted limb geometry. -> Replace with cleaner stock footage demonstrating fight-or-flight.; respect: Visible brand name on boxing gloves. -> Blur visible branding."
  ],
  "script": {
   "captions": {
@@ -203,7 +268,7 @@
     "label": "Wikipedia",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic wide shot of a narrow Indian lane, a stray dog mid-bark facing a startled young man who has stopped mid-step, one foot ready to run, dusty golden late-afternoon light",
+     "prompt": "Photorealistic wide shot of a narrow Indian lane, a stray dog mid-bark facing a startled young man who has stopped mid-step, one foot ready to run, dusty golden late-afternoon light. Paint the same street scene of the young man facing the barking dog, with plain signboards that have no letters or words.",
      "type": "art"
     },
     "vo": "Isko fight or flight kehte hain, yaani lado ya bhaago. Walter Cannon naam ke scientist ne ise 1914 mein pehli baar samjhaya tha."
@@ -227,7 +292,7 @@
     "label": "Wikipedia",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic close-up of a red punching bag swinging hard on its chain in a small Indian gym, a gloved fist just pulling back, dramatic side light, dust in the air",
+     "prompt": "Photorealistic close-up of a red punching bag swinging hard on its chain in a small Indian gym, a gloved fist just pulling back, dramatic side light, dust in the air. Paint the same man punching the red bag in the gym, with blank walls and no lettering anywhere.",
      "type": "art"
     },
     "vo": "Brad Bushman ne 2002 mein yahi test kiya. Mukka maarte hue usi baat ko sochne wale, baad mein aur zyada bhadke."
@@ -322,8 +387,22 @@
   },
   "title": "Gussa nikaalna *bekaar* hai? Science ka jawaab 😤"
  },
- "status": "voiced",
- "timings": [],
+ "status": "held",
+ "timings": [
+  0.0,
+  6.619,
+  12.283,
+  19.646,
+  26.93,
+  33.636,
+  41.097,
+  47.694,
+  54.495,
+  58.737,
+  65.887,
+  72.153,
+  79.17
+ ],
  "topic": {
   "allowed_sources": [
    "nih.gov",
@@ -350,6 +429,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-18T09:18:13+00:00",
+ "updated": "2026-12-18T12:29:47+00:00",
  "writer": "claude"
 }

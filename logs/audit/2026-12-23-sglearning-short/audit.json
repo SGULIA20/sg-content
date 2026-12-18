@@ -1,0 +1,27 @@
+{
+ "score": 6,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 88,
+   "kind": "ending",
+   "what": "End card tagline reads 'Paise ki khabar, seedhi baat', which mismatches the psychological topic.",
+   "fix": "Use a generic or health-focused closing card."
+  },
+  {
+   "at": 27,
+   "kind": "quality",
+   "what": "AI-generated dog and human sequence shows unnatural motion and distorted limb geometry.",
+   "fix": "Replace with cleaner stock footage demonstrating fight-or-flight."
+  },
+  {
+   "at": 42,
+   "kind": "respect",
+   "what": "Visible brand name on boxing gloves.",
+   "fix": "Blur visible branding."
+  }
+ ],
+ "strongest": "The pacing and scientific narrative flow align smoothly with clear visual metaphors like the amygdala almond.",
+ "weakest": "The off-topic financial branding on the closing slate disrupts an otherwise health-focused video.",
+ "lines_heard": 13
+}
