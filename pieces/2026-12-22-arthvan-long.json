@@ -625,7 +625,8 @@
  "reasons": [
   "script written; waiting for the founder's yes until 21 Dec 07:30 UTC, then it is voiced and painted as written",
   "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: picture-words: Visual depicts Indian temples and a crate marked 'ASI 1958' instead of African archaeological survey. -> Replace with historically accurate imagery of Great Zimbabwe excavations.; picture-words: Artwork shows an excavated slab inscribed with Devanagari text alongside Indian temple architecture. -> Replace with artwork showing Phoenician or African artifacts and masonry.; picture-words: Illustration shows an Indian temple gateway and a Ganesha idol rather than an African setting. -> Use artwork showing African terrain or historical ruins.; picture-words: Dig scene shows a Nandi statue and Hindu temple structures in the background. -> Replace with visuals representing the Great Enclosure excavations.; picture-words: Depiction of the hill complex features South Indian temple gopurams. -> Show stone wall ruins consistent with Great Zimbabwe architecture.; picture-words: Map il",
-  "audit 6/10: Indian temples and script in an African story; every picture re-prompted by Claude"
+  "audit 6/10: Indian temples and script in an African story; every picture re-prompted by Claude",
+  "image budget of ₹200 would be passed by 35 batch pictures on 2026-12-18"
  ],
  "script": {
   "captions": {
@@ -1587,7 +1588,7 @@
   },
   "title": "Great *Zimbabwe*, jise videshiyon ka bataya gaya 🤯"
  },
- "status": "voiced",
+ "status": "failed-art",
  "timings": [
   0.0,
   9.425,
@@ -1689,6 +1690,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-18T08:47:53+00:00",
+ "updated": "2026-12-18T09:00:20+00:00",
  "writer": "claude"
 }
