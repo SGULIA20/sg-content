@@ -471,3 +471,4 @@ line here (who, date) in the same change. Newest first.
 - 17 Dec 2026 (founder): 'Saved clips till 22 Dec, so schedule all long and shorts on YouTube and insta till 22 Dec': longs up to 22 Dec (money, Great Zimbabwe) go ahead without waiting for a script read.
 - 18 Dec 2026 (founder): 'Yes schedule all longs till 24th': the sleep (23 Dec) and Rashiyan (24 Dec) longs go ahead without waiting for his script read.
 - 18 Dec 2026 (founder): 'Yes raise picture cap to ₹500 for today' (Pacific day 18 Dec, ends 09:00 WAT 19 Dec), then ₹200 again.
+- 18 Dec 2026 (founder): yes to a general end-card line for Learning with SG: 'Har sawaal ki seedhi baat' (English: 'Every question, straight talk'), replacing 'Paise ki khabar, seedhi baat' now that topics go beyond money.

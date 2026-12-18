@@ -9,7 +9,7 @@ from .config import CONTENT_DIR
 
 DISCLAIMER_HI = "Yeh investment advice nahi hai"
 DISCLAIMER_EN = "This is not investment advice"
-TAGLINE_EN = {"sglearning": "Money news, straight talk"}
+TAGLINE_EN = {"sglearning": "Every question, straight talk"}
 CLOSINGS_EN = ["Stay with me, here is the twist!",
                "Wait, the real story starts now!",
                "Nobody tells you this part, listen!",

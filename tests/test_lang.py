@@ -42,8 +42,8 @@ def test_the_founders_line_and_the_end_card_are_english():
     p.script = {"hook": "A 50,00,000 home loan, and the bank gets back 95,93,875?", "scenes": [{"vo": "x"}]}
     plan = intro.plan(p, ask=lambda _p: "")
     assert plan["closing"] in lang.CLOSINGS_EN and "50 lakh" in plan["text"] and "about 95.9 lakh" in plan["text"] and "pachaas" not in plan["text"]
-    assert storyframe.brand("sglearning", p)["tagline"] == "Money news, straight talk" and "and share" in storyframe.brand("sglearning", p)["cta_html"]
-    assert storyframe.brand("sglearning")["tagline"] == "Paise ki khabar, seedhi baat"
+    assert storyframe.brand("sglearning", p)["tagline"] == "Every question, straight talk" and "and share" in storyframe.brand("sglearning", p)["cta_html"]
+    assert storyframe.brand("sglearning")["tagline"] == "Har sawaal ki seedhi baat"
     assert youtube._language(p) == "en" and youtube._language(_piece(date(2026, 11, 22))) == "hi"
 
 
