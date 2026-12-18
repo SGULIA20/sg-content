@@ -175,7 +175,8 @@
  "reasons": [
   "try 1: length: 334 words, allowed 200-330",
   "waiting for the founder's moving clips until 22 Dec 18:30 UTC; then the scenes without a clip are painted once",
-  "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: ending: End card tagline reads 'Paise ki khabar, seedhi baat', which mismatches the psychological topic. -> Use a generic or health-focused closing card.; quality: AI-generated dog and human sequence shows unnatural motion and distorted limb geometry. -> Replace with cleaner stock footage demonstrating fight-or-flight.; respect: Visible brand name on boxing gloves. -> Blur visible branding."
+  "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: ending: End card tagline reads 'Paise ki khabar, seedhi baat', which mismatches the psychological topic. -> Use a generic or health-focused closing card.; quality: AI-generated dog and human sequence shows unnatural motion and distorted limb geometry. -> Replace with cleaner stock footage demonstrating fight-or-flight.; respect: Visible brand name on boxing gloves. -> Blur visible branding.",
+  "audit 6/10: warped dog and branded gloves re-prompted by Claude"
  ],
  "script": {
   "captions": {
@@ -268,7 +269,7 @@
     "label": "Wikipedia",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic wide shot of a narrow Indian lane, a stray dog mid-bark facing a startled young man who has stopped mid-step, one foot ready to run, dusty golden late-afternoon light. Paint the same street scene of the young man facing the barking dog, with plain signboards that have no letters or words.",
+     "prompt": "Photorealistic wide shot of a narrow Indian lane, a startled young man frozen mid-step with wide eyes and tense shoulders, one foot ready to run, no animals, dusty golden light, no text",
      "type": "art"
     },
     "vo": "Isko fight or flight kehte hain, yaani lado ya bhaago. Walter Cannon naam ke scientist ne ise 1914 mein pehli baar samjhaya tha."
@@ -292,7 +293,7 @@
     "label": "Wikipedia",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic close-up of a red punching bag swinging hard on its chain in a small Indian gym, a gloved fist just pulling back, dramatic side light, dust in the air. Paint the same man punching the red bag in the gym, with blank walls and no lettering anywhere.",
+     "prompt": "Photorealistic close-up of a red punching bag swinging on its chain in a small Indian gym, a plain unbranded glove pulling back, no logos, no writing, dramatic side light",
      "type": "art"
     },
     "vo": "Brad Bushman ne 2002 mein yahi test kiya. Mukka maarte hue usi baat ko sochne wale, baad mein aur zyada bhadke."
@@ -387,7 +388,7 @@
   },
   "title": "Gussa nikaalna *bekaar* hai? Science ka jawaab 😤"
  },
- "status": "held",
+ "status": "voiced",
  "timings": [
   0.0,
   6.619,
@@ -429,6 +430,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-18T12:29:47+00:00",
+ "updated": "2026-12-18T12:32:17+00:00",
  "writer": "claude"
 }
