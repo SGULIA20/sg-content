@@ -1,0 +1,80 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,422,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.77,Default,,0,0,0,,Kaali billi raasta kaate toh apshakun,
+Dialogue: 0,0:00:01.77,0:00:03.24,Default,,0,0,0,,yeh baat purane Sanskrit granthon mein
+Dialogue: 0,0:00:03.24,0:00:04.42,Default,,0,0,0,,alag se likhi hi nahi.
+Dialogue: 0,0:00:04.42,0:00:05.46,Default,,0,0,0,,Toh yeh darr aaya kahan se?
+Dialogue: 0,0:00:05.91,0:00:06.69,Default,,0,0,0,,Andheri raat,
+Dialogue: 0,0:00:06.69,0:00:08.84,Default,,0,0,0,,ek gadiwan bailgaadi haank raha hai,
+Dialogue: 0,0:00:08.84,0:00:11.19,Default,,0,0,0,,tabhi jhaadiyon se chamakti aankhein saamne
+Dialogue: 0,0:00:11.19,0:00:11.78,Default,,0,0,0,,koodti hain.
+Dialogue: 0,0:00:12.23,0:00:13.12,Default,,0,0,0,,Bail bidakte hain,
+Dialogue: 0,0:00:13.12,0:00:14.74,Default,,0,0,0,,gaadi ek pahiye par jhoolti hai,
+Dialogue: 0,0:00:14.74,0:00:16.17,Default,,0,0,0,,gadiwan rassi kheenchta hai.
+Dialogue: 0,0:00:16.17,0:00:17.61,Default,,0,0,0,,Par yahin se ek niyam paida
+Dialogue: 0,0:00:17.61,0:00:18.15,Default,,0,0,0,,hota hai.
+Dialogue: 0,0:00:18.60,0:00:19.86,Default,,0,0,0,,Lok kahani kehti hai,
+Dialogue: 0,0:00:19.86,0:00:21.84,Default,,0,0,0,,billi raasta kaate toh gaadi roko,
+Dialogue: 0,0:00:21.84,0:00:23.10,Default,,0,0,0,,bailon ko shaant hone do.
+Dialogue: 0,0:00:23.55,0:00:24.76,Default,,0,0,0,,Lekin billi ek granth mein bhi
+Dialogue: 0,0:00:24.76,0:00:24.91,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:24.91,0:00:25.98,Default,,0,0,0,,Manusmriti kehti hai,
+Dialogue: 0,0:00:25.98,0:00:27.34,Default,,0,0,0,,guru shishya ke beech se billi
+Dialogue: 0,0:00:27.34,0:00:27.64,Default,,0,0,0,,guzre,
+Dialogue: 0,0:00:27.64,0:00:28.40,Default,,0,0,0,,toh padhai ruk jaaye.
+Dialogue: 0,0:00:28.85,0:00:30.67,Default,,0,0,0,,Poore din aur raat ke liye
+Dialogue: 0,0:00:30.67,0:00:31.45,Default,,0,0,0,,Ved paath band.
+Dialogue: 0,0:00:31.45,0:00:32.23,Default,,0,0,0,,Twist yeh hai,
+Dialogue: 0,0:00:32.23,0:00:33.53,Default,,0,0,0,,wahi niyam kutte,
+Dialogue: 0,0:00:33.53,0:00:33.78,Default,,0,0,0,,saanp,
+Dialogue: 0,0:00:33.78,0:00:35.86,Default,,0,0,0,,mendhak aur chuhe par bhi hai.
+Dialogue: 0,0:00:36.31,0:00:38.65,Default,,0,0,0,,Toh kaali billi ko shaitaan kisne
+Dialogue: 0,0:00:38.65,0:00:39.12,Default,,0,0,0,,banaya?
+Dialogue: 0,0:00:39.12,0:00:39.59,Default,,0,0,0,,Saal 1233,
+Dialogue: 0,0:00:39.59,0:00:42.40,Default,,0,0,0,,Pope Gregory ki ek chitthi Germany
+Dialogue: 0,0:00:42.40,0:00:44.27,Default,,0,0,0,,ki ek gupt toli par ilzaam
+Dialogue: 0,0:00:44.27,0:00:45.21,Default,,0,0,0,,lagati hai.
+Dialogue: 0,0:00:45.66,0:00:46.52,Default,,0,0,0,,Chitthi likhti hai,
+Dialogue: 0,0:00:46.52,0:00:48.07,Default,,0,0,0,,daawat ke baad ek kaali billi
+Dialogue: 0,0:00:48.07,0:00:49.45,Default,,0,0,0,,ki moorti zinda hoti hai,
+Dialogue: 0,0:00:49.45,0:00:51.35,Default,,0,0,0,,aur poonch uthaakar ulte kadam chalti
+Dialogue: 0,0:00:51.35,0:00:51.52,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:51.97,0:00:53.44,Default,,0,0,0,,Sadiyon baad angrezi raaj mein,
+Dialogue: 0,0:00:53.44,0:00:54.91,Default,,0,0,0,,ek British lekhak likhta hai:
+Dialogue: 0,0:00:54.91,0:00:56.19,Default,,0,0,0,,'Sabse bura shakun hai,
+Dialogue: 0,0:00:56.19,0:00:57.84,Default,,0,0,0,,billi ko raasta kaatne dena.'
+Dialogue: 0,0:00:58.29,0:00:59.54,Default,,0,0,0,,Itihaaskaar bante hain:
+Dialogue: 0,0:00:59.54,0:01:01.14,Default,,0,0,0,,ek gutt kehta hai yeh hamare
+Dialogue: 0,0:01:01.14,0:01:02.21,Default,,0,0,0,,shakun shastra se aaya,
+Dialogue: 0,0:01:02.21,0:01:03.81,Default,,0,0,0,,yaani sanket padhne ki vidya;
+Dialogue: 0,0:01:03.81,0:01:05.41,Default,,0,0,0,,doosra kehta hai angrezon se.
+Dialogue: 0,0:01:05.86,0:01:07.13,Default,,0,0,0,,Par mitti kuch aur kehti hai.
+Dialogue: 0,0:01:07.13,0:01:08.87,Default,,0,0,0,,Harappa ke zamane ki ek kachchi
+Dialogue: 0,0:01:08.87,0:01:09.34,Default,,0,0,0,,eent mili,
+Dialogue: 0,0:01:09.34,0:01:10.77,Default,,0,0,0,,us par daudti billi ke panje,
+Dialogue: 0,0:01:10.77,0:01:11.56,Default,,0,0,0,,peechhe kutte ke.
+Dialogue: 0,0:01:12.01,0:01:13.97,Default,,0,0,0,,Cyprus mein 9,500 saal purani kabr
+Dialogue: 0,0:01:13.97,0:01:14.41,Default,,0,0,0,,mili,
+Dialogue: 0,0:01:14.41,0:01:16.37,Default,,0,0,0,,jismein insaan ke saath ek billi
+Dialogue: 0,0:01:16.37,0:01:17.25,Default,,0,0,0,,dafnayi gayi thi.
+Dialogue: 0,0:01:17.69,0:01:18.61,Default,,0,0,0,,Seedha sach yeh hai:
+Dialogue: 0,0:01:18.61,0:01:20.44,Default,,0,0,0,,gaadi wala niyam lok kahani hai,
+Dialogue: 0,0:01:20.44,0:01:21.36,Default,,0,0,0,,granth mein billi hai,
+Dialogue: 0,0:01:21.36,0:01:23.01,Default,,0,0,0,,par kaali billi ka alag darr
+Dialogue: 0,0:01:23.01,0:01:23.38,Default,,0,0,0,,nahi.
+Dialogue: 0,0:01:23.83,0:01:26.00,Default,,0,0,0,,Hazaaron saal billi insaan ki saathi
+Dialogue: 0,0:01:26.00,0:01:26.40,Default,,0,0,0,,rahi.
+Dialogue: 0,0:01:26.40,0:01:28.18,Default,,0,0,0,,Toh us raat gadiwan ka rukna
+Dialogue: 0,0:01:28.18,0:01:29.17,Default,,0,0,0,,samajhdaari thi,
+Dialogue: 0,0:01:29.17,0:01:30.55,Default,,0,0,0,,ya ek naye darr ki shuruaat?
