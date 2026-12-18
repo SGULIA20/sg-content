@@ -174,10 +174,17 @@
    "drafts": 1,
    "research": 1
   },
+  "captions": {
+   "en": "AUieDaYPY70pgg0-1rl3AFB_ob-y1EcBd1jztIE11h_vlmwH6CntWRcT",
+   "gu": "AUieDaac9-JEBH8bBDn-v31l9wrGyplqkUuQyoEmcaTiVtvEwYiifSIZnKuFzO4k6kZyJG6A-v0",
+   "hi": "AUieDaa3ZL9yypTL4GFU_EuSxU0ocb57EinWZuxsi_S5NNGwZRSpDqFw0fOIYEiJw0zpdVY",
+   "mr": "AUieDaZiOMvt0thiwxlj9FG3VTp03mp8R3gqvPg9miMNdKziqAiZG2wFmtM2yT8Zczo",
+   "ta": "AUieDaaowVF1NYO0iP6_kHYUtg45PziRmBUkaJloHwwgmHkWjODGxDOzZ9r75QJ7LDc"
+  },
   "cost": {
-   "inr": 169.5,
-   "usd": 0.98237,
-   "voice": 70
+   "inr": 258.0,
+   "usd": 1.62856,
+   "voice": 74
   },
   "drafts": 1,
   "look": {
@@ -194,48 +201,44 @@
   },
   "pictures": {
    "asks": [],
-   "lifted": 22,
-   "photos": 1,
+   "lifted": 23,
+   "photos": 3,
    "repainted": [
     {
-     "id": "02a",
-     "problem": "Peter Garlake was a white British-born archaeologist, but the picture shows a Black man leaving."
+     "id": "18a",
+     "problem": "The Phoenician harbor shows Great Zimbabwe-style conical towers and dry-stone walls on the sea coast, which mixes an inland southern African site with a Mediterranean port."
     },
     {
-     "id": "08a",
-     "problem": "The circular wall rings the rocky hill itself, but the Great Enclosure is a separate elliptical wall with a conical tower in the valley below the hill."
+     "id": "24a",
+     "problem": "A white horizontal band splits the image, and the bottom part is a broken duplicate strip of the trench floor."
     },
     {
-     "id": "16a",
-     "problem": "The ruins are a Cambodian Angkor-style carved temple, not Great Zimbabwe."
+     "id": "32a",
+     "problem": "A large white blank band covers the bottom of the frame and cuts off the figures and floor."
     },
     {
-     "id": "20a",
-     "problem": "It shows a European Gothic castle ruin and an 18th-century costume, the wrong place and period."
-    },
-    {
-     "id": "22a",
-     "problem": "The ruins are Mediterranean Roman/Middle-Eastern stone ruins with a modern town, not Great Zimbabwe."
-    },
-    {
-     "id": "28a",
-     "problem": "The ruins and landscape look like Mediterranean limestone ruins, not Great Zimbabwe."
-    },
-    {
-     "id": "30a",
-     "problem": "The site looks like Mediterranean mortared ruins with European laborers, not 1905 Great Zimbabwe."
-    },
-    {
-     "id": "36a",
-     "problem": "A Greek temple with columns is in the background, and the vehicle has a readable license plate."
+     "id": "38a",
+     "problem": "A white horizontal line cuts across the image, splitting it into mismatched panels."
     },
     {
      "id": "44a",
-     "problem": "A modern smartphone lies on the desk in what should be a 1960s Rhodesian office."
+     "problem": "A white horizontal band splits the image, and below it is a duplicated fragment of the desk."
     },
     {
-     "id": "50a",
-     "problem": "The landscape is the Scottish Highlands with bare granite peaks, not the Zimbabwe plateau."
+     "id": "02b",
+     "problem": "Shows a modern Indian street with a Hindu temple, auto-rickshaw, motorbikes and a 'District Collector' sign with text, not 1970 Rhodesia."
+    },
+    {
+     "id": "04b",
+     "problem": "Shows Indian-looking people over a map of 'Sea of Sri Lanka' with dragons, full of written text, which has nothing to do with the Sheba or foreign-trader myth about Great Zimbabwe."
+    },
+    {
+     "id": "06b",
+     "problem": "The excavation has an Indian temple in the background instead of Great Zimbabwe."
+    },
+    {
+     "id": "10b",
+     "problem": "The Europeans stand among Hindu or Angkor-style temple ruins with a Ganesha carving, not the Great Zimbabwe stone walls."
     }
    ],
    "seconds": [
@@ -268,7 +271,9 @@
     54,
     56,
     58,
-    60
+    60,
+    64,
+    68
    ]
   },
   "redraw_asks": [
@@ -319,7 +324,9 @@
    54,
    56,
    58,
-   60
+   60,
+   64,
+   68
   ],
   "shotplan": {
    "scenes": {
@@ -618,7 +625,8 @@
    3,
    20,
    41
-  ]
+  ],
+  "yt_id": "SPOJNl78jzU"
  },
  "kind": "long",
  "publish_day": "2026-12-22",
@@ -809,6 +817,7 @@
     "vo": "Par woh doosri kahani aayi kahan se, aur ise sach maanne wale kaun the? Uska dhaaga ek bahut purane granth ki sirf ek line se judta hai."
    },
    {
+    "credit": "Image taken by Jan Derk in 1997 in Zimbabwe., Public domain, Wikimedia Commons",
     "facts_used": [
      1,
      6
@@ -911,6 +920,7 @@
     "vo": "Is sawaal ka faisla ab phawde ko karna tha. Aur jo pehla khojkar phawda lekar yahan pahuncha, uska jawab is kahani ko aur mazboot karne wala tha."
    },
    {
+    "credit": "Laffayette photo, London, Public domain, Wikimedia Commons",
     "facts_used": [
      13
     ],
@@ -941,7 +951,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, ancient Mediterranean: a Phoenician cargo ship with a striped sail leaving a busy stone harbour, merchants loading clay amphorae, bright blue sea; lower fifth water. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
+     "prompt": "Photorealistic, ancient Mediterranean: a Phoenician cargo ship with a striped sail leaving a busy stone harbour, merchants loading clay amphorae, bright blue sea; lower fifth water. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map. Show a Phoenician harbor on the eastern Mediterranean (Levant) coast with Levantine mud-brick and cut-stone buildings and no conical towers.",
      "type": "art"
     },
     "vo": "Phoenician yaani Bhoomadhya Saagar ke kinare ke purane vyapaari jahaazi log, jo Africa ke is hisse se bahut door rehte the, aur Arab bhi samundar paar ke."
@@ -1015,7 +1025,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: an archaeologist's hands with a small trowel and soft brush carefully scraping one thin soil layer, small sample bags beside without readable text; lower fifth soil. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
+     "prompt": "Photorealistic: an archaeologist's hands with a small trowel and soft brush carefully scraping one thin soil layer, small sample bags beside without readable text; lower fifth soil. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map. Render one clean full-frame image of the archaeologist carefully brushing soil layers in a trench, with no split band.",
      "type": "art"
     },
     "vo": "Archaeologist inhi paraton ko dheere dheere padhte hain, upar se neeche, kyunki ek baar koi parat hata di, toh uski kahani hamesha ke liye khatam."
@@ -1114,7 +1124,7 @@
     "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, 1900s: a man in a white suit seen from behind addresses a small audience in a colonial club room, pointing at a framed drawing of an ancient ship; lower fifth floor. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
+     "prompt": "Photorealistic, 1900s: a man in a white suit seen from behind addresses a small audience in a colonial club room, pointing at a framed drawing of an ancient ship; lower fifth floor. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map. Render one clean full-frame image of Hall in a white suit lecturing a seated early-1900s audience, with no blank band.",
      "type": "art"
     },
     "vo": "Hall ne yeh baat nahi maani. Woh zor dekar kehte rahe ki yeh khandhar itihaas se bhi pehle ke kisi bahut purane zamane ke hain, Phoenician ya Sabaean logon ke."
@@ -1187,7 +1197,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, 1950s laboratory: a technician in a white coat places a small charcoal sample into a glass vial beside brass and glass instruments, no screens or readable labels; lower fifth lab bench. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
+     "prompt": "Photorealistic, 1950s laboratory: a technician in a white coat places a small charcoal sample into a glass vial beside brass and glass instruments, no screens or readable labels; lower fifth lab bench. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map. Render one clean full-frame image of a scientist in a lab preparing charcoal samples for radiocarbon dating, with no dividing line.",
      "type": "art"
     },
     "vo": "Aur saath mein radiocarbon jaanch, yaani purani lakdi ya koyle mein bache ek khaas carbon ko naap kar pata lagana ki woh cheez kitne saal purani hai."
@@ -1261,7 +1271,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, late 1960s: a typed report on a desk with heavy dark pen strikes across its lines, a rubber stamp beside it, no readable words, harsh desk lamp; lower fifth desk. Remove the smartphone and show only period items such as a rotary phone, censored papers, a fountain pen and a rubber stamp. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
+     "prompt": "Photorealistic, late 1960s: a typed report on a desk with heavy dark pen strikes across its lines, a rubber stamp beside it, no readable words, harsh desk lamp; lower fifth desk. Remove the smartphone and show only period items such as a rotary phone, censored papers, a fountain pen and a rubber stamp. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map. Render one clean full-frame image of the 1960s office desk with typed papers and a rotary phone, with no split band.",
      "type": "art"
     },
     "vo": "Lekin Rhodesia ki sarkar is research ke khilaaf thi. Garlake par dabaav aaya ki sabut ko dabaya jaye, baat ko kaata jaye, aur woh sach chhapne na diya jaye."
@@ -1426,6 +1436,7 @@
     "vo": "Isliye aaj koi nahi jaanta ki yahan ke raajaaon ke naam kya the, kaun kiske baad gaddi par baitha, aur shahar ki rasmein kaise chalti thi."
    },
    {
+    "credit": "andryn2006, CC BY-SA 2.0, Wikimedia Commons",
     "facts_used": [],
     "label": "documented",
     "visual": {
@@ -1588,7 +1599,7 @@
   },
   "title": "Great *Zimbabwe*, jise videshiyon ka bataya gaya 🤯"
  },
- "status": "failed-art",
+ "status": "uploaded",
  "timings": [
   0.0,
   9.425,
@@ -1682,6 +1693,7 @@
   ],
   "id": "wk-2026-12-22-arthvan-long",
   "locked": true,
+  "look": "indian-comic",
   "script_ok": true,
   "summary": "Tells the colonial-era myth that outsiders built the stone city. Digs show Shona ancestors built it from the 11th to 15th century. Check Gertrude Caton-Thompson's 1929 dig and the Rhodesian government's pressure on the findings.",
   "target_minutes": 14,
@@ -1690,6 +1702,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-18T09:00:20+00:00",
+ "updated": "2026-12-18T12:14:15+00:00",
  "writer": "claude"
 }
