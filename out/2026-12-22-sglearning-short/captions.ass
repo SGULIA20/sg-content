@@ -1,0 +1,80 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,422,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.32,Default,,0,0,0,,Mall mein ghadi aur khidki na
+Dialogue: 0,0:00:01.32,0:00:02.31,Default,,0,0,0,,hona galti nahi,
+Dialogue: 0,0:00:02.31,0:00:02.65,Default,,0,0,0,,plan hai.
+Dialogue: 0,0:00:02.65,0:00:04.30,Default,,0,0,0,,Kabhi mall se nikalte hi bahar
+Dialogue: 0,0:00:04.30,0:00:05.62,Default,,0,0,0,,andhera dekh kar chaunke ho?
+Dialogue: 0,0:00:06.07,0:00:07.67,Default,,0,0,0,,Is plan ki kahani ek architect
+Dialogue: 0,0:00:07.67,0:00:08.63,Default,,0,0,0,,se shuru hoti hai,
+Dialogue: 0,0:00:08.63,0:00:09.11,Default,,0,0,0,,Victor Gruen,
+Dialogue: 0,0:00:09.11,0:00:10.87,Default,,0,0,0,,jo America pahunche toh jeb mein
+Dialogue: 0,0:00:10.87,0:00:11.67,Default,,0,0,0,,sirf 8 dollar the.
+Dialogue: 0,0:00:12.12,0:00:14.62,Default,,0,0,0,,Unhone 1956 mein America ka pehla
+Dialogue: 0,0:00:14.62,0:00:16.13,Default,,0,0,0,,poori tarah band aur AC wala
+Dialogue: 0,0:00:16.13,0:00:16.63,Default,,0,0,0,,mall banaya,
+Dialogue: 0,0:00:16.63,0:00:18.30,Default,,0,0,0,,Minnesota ka Southdale Center,
+Dialogue: 0,0:00:18.30,0:00:20.14,Default,,0,0,0,,jahan bahar ka mausam andar nahi
+Dialogue: 0,0:00:20.14,0:00:20.47,Default,,0,0,0,,aata.
+Dialogue: 0,0:00:20.92,0:00:22.21,Default,,0,0,0,,Gruen ka sapna tha ki log
+Dialogue: 0,0:00:22.21,0:00:22.94,Default,,0,0,0,,wahan milein,
+Dialogue: 0,0:00:22.94,0:00:23.31,Default,,0,0,0,,baithein,
+Dialogue: 0,0:00:23.31,0:00:23.68,Default,,0,0,0,,ghoomein,
+Dialogue: 0,0:00:23.68,0:00:25.34,Default,,0,0,0,,jaise kisi shehar ka chowk ho,
+Dialogue: 0,0:00:25.34,0:00:26.99,Default,,0,0,0,,sirf dukaanon ki line nahi.
+Dialogue: 0,0:00:27.44,0:00:28.95,Default,,0,0,0,,Lekin band imaarat ka ek asar
+Dialogue: 0,0:00:28.95,0:00:29.10,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:29.10,0:00:30.30,Default,,0,0,0,,Bahar suraj dhal jaata hai,
+Dialogue: 0,0:00:30.30,0:00:31.66,Default,,0,0,0,,andar roshni wahi rehti hai,
+Dialogue: 0,0:00:31.66,0:00:33.02,Default,,0,0,0,,toh dimaag ko waqt ka ishaara
+Dialogue: 0,0:00:33.02,0:00:33.62,Default,,0,0,0,,nahi milta.
+Dialogue: 0,0:00:34.07,0:00:35.87,Default,,0,0,0,,Isi ko Gruen transfer kehte hain:
+Dialogue: 0,0:00:35.87,0:00:37.26,Default,,0,0,0,,aap ek cheez lene aaye the,
+Dialogue: 0,0:00:37.26,0:00:39.06,Default,,0,0,0,,aur ghoomte ghoomte bina plan ke
+Dialogue: 0,0:00:39.06,0:00:40.46,Default,,0,0,0,,kuch aur utha lete ho.
+Dialogue: 0,0:00:40.91,0:00:43.14,Default,,0,0,0,,Phir 1973 mein marketing expert Philip
+Dialogue: 0,0:00:43.14,0:00:44.69,Default,,0,0,0,,Kotler ne aise design ko naam
+Dialogue: 0,0:00:44.69,0:00:45.55,Default,,0,0,0,,diya atmospherics,
+Dialogue: 0,0:00:45.55,0:00:47.61,Default,,0,0,0,,yaani jaan-boojh kar banaya gaya kharidari
+Dialogue: 0,0:00:47.61,0:00:48.30,Default,,0,0,0,,wala mahaul.
+Dialogue: 0,0:00:48.75,0:00:50.28,Default,,0,0,0,,Casino mein yeh soch aur khuli
+Dialogue: 0,0:00:50.28,0:00:50.46,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:50.46,0:00:52.51,Default,,0,0,0,,Casino salahkaar Bill Friedman ne kitaab
+Dialogue: 0,0:00:52.51,0:00:53.02,Default,,0,0,0,,mein likha:
+Dialogue: 0,0:00:53.02,0:00:53.53,Default,,0,0,0,,neechi chhat,
+Dialogue: 0,0:00:53.53,0:00:54.56,Default,,0,0,0,,bhool-bhulaiya jaisa floor,
+Dialogue: 0,0:00:54.56,0:00:55.07,Default,,0,0,0,,na khidki,
+Dialogue: 0,0:00:55.07,0:00:55.59,Default,,0,0,0,,na ghadi.
+Dialogue: 0,0:00:56.03,0:00:56.75,Default,,0,0,0,,Twist yahan hai.
+Dialogue: 0,0:00:56.75,0:00:58.35,Default,,0,0,0,,Gruen ke office ne 50 se
+Dialogue: 0,0:00:58.35,0:00:59.24,Default,,0,0,0,,zyada mall banaye.
+Dialogue: 0,0:00:59.24,0:01:01.21,Default,,0,0,0,,Phir 1978 mein unhone kaha,
+Dialogue: 0,0:01:01.21,0:01:02.81,Default,,0,0,0,,in malls ne mera idea bigaad
+Dialogue: 0,0:01:02.81,0:01:02.99,Default,,0,0,0,,diya.
+Dialogue: 0,0:01:03.44,0:01:04.72,Default,,0,0,0,,Imaandari se kahein toh,
+Dialogue: 0,0:01:04.72,0:01:06.31,Default,,0,0,0,,mahaul logon ko der tak ghumata
+Dialogue: 0,0:01:06.31,0:01:06.47,Default,,0,0,0,,hai,
+Dialogue: 0,0:01:06.47,0:01:08.23,Default,,0,0,0,,lekin sirf ghadi hataane se kharcha
+Dialogue: 0,0:01:08.23,0:01:08.71,Default,,0,0,0,,badhta hai,
+Dialogue: 0,0:01:08.71,0:01:10.14,Default,,0,0,0,,iska pakka saboot kamzor hai.
+Dialogue: 0,0:01:10.59,0:01:12.09,Default,,0,0,0,,Yeh aapki jeb ki baat hai.
+Dialogue: 0,0:01:12.09,0:01:14.24,Default,,0,0,0,,Shehar mein ek insaan ka mahine
+Dialogue: 0,0:01:14.24,0:01:16.17,Default,,0,0,0,,ka ausat kharcha 6,996 rupaye hai,
+Dialogue: 0,0:01:16.17,0:01:18.75,Default,,0,0,0,,zyaadatar khane ke alawa cheezon par.
+Dialogue: 0,0:01:19.19,0:01:21.07,Default,,0,0,0,,Toh ghadi galti se gayab nahi
+Dialogue: 0,0:01:21.07,0:01:21.27,Default,,0,0,0,,hui,
+Dialogue: 0,0:01:21.27,0:01:22.73,Default,,0,0,0,,use plan se hataaya gaya.
+Dialogue: 0,0:01:22.73,0:01:24.19,Default,,0,0,0,,Aap mall list le kar jaate
+Dialogue: 0,0:01:24.19,0:01:24.39,Default,,0,0,0,,ho,
+Dialogue: 0,0:01:24.39,0:01:25.22,Default,,0,0,0,,ya bas ghoomne?

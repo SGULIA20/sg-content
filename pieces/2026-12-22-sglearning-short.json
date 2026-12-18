@@ -164,17 +164,86 @@
  ],
  "id": "2026-12-22-sglearning-short",
  "ids": {
+  "audit": {
+   "faults": 2,
+   "score": 7,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-12-17",
    "drafts": 2,
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.292296,
+   "inr": 10.5,
+   "usd": 0.384904,
    "voice": 12
   },
-  "drafts": 2
+  "drafts": 2,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.12,
+    "luma": 88.4
+   },
+   "cuts_per_10s": 2.1,
+   "dark_share": 0.04,
+   "lifted": 1.233,
+   "luma": 104.1,
+   "seconds": 89,
+   "slow": []
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Clear Air"
+  },
+  "pictures": {
+   "asks": [
+    {
+     "prompt": "Photorealistic close-up of an old worn leather wallet being opened on a wooden ship deck, a few old paper bills inside, a rolled architect's drawing tube beside it, soft grey morning sea light. Show a 1930s man's hands holding a worn wallet with a few dollar bills on the deck of a 1930s ocean liner steamship, with no telescope.",
+     "scene": 1
+    },
+    {
+     "prompt": "Photorealistic wide view of a large enclosed vintage-style shopping hall with a high roof, potted trees and a fountain, families walking in coats indoors while snow falls outside a closed entrance, warm interior light. Show the 1950s modernist indoor Southdale Center court with a skylit atrium, plain concrete and glass, a garden court, and shoppers in 1950s American clothing, with no readable signs.",
+     "scene": 2
+    },
+    {
+     "prompt": "Photorealistic overhead close-up of an Indian family's dining table with a pile of mall shopping bags, crumpled paper receipts and a few rupee notes being counted by a woman's hands, warm evening home light. Show plain unbranded shopping bags and blank receipts beside the woman counting rupee notes at the table.",
+     "scene": 10
+    }
+   ],
+   "lifted": 5,
+   "photos": 0,
+   "repainted": [],
+   "seconds": []
+  },
+  "redraw_asks": [
+   {
+    "prompt": "Photorealistic wide view of a large enclosed vintage-style shopping hall with a high roof, potted trees and a fountain, families walking in coats indoors while snow falls outside a closed entrance, warm interior light. Use a 1950s-style enclosed American mall interior, or archival-looking Southdale imagery, with no outside view.",
+    "scene": 2
+   }
+  ],
+  "scene_clips": [
+   0,
+   3,
+   4,
+   5,
+   7,
+   11
+  ],
+  "seconds": [],
+  "sound": "track",
+  "watch": {
+   "best_change": "Replace the opening frame with a sealed, windowless mall interior that visibly has no clock, so the first second shows the mystery the title promises instead of a skylight full of daylight.",
+   "issues": 5,
+   "opening": 6,
+   "verdict": "fix"
+  },
+  "watch_redo": [
+   2
+  ],
+  "yt_id": "A04gOgiIZN0"
  },
  "kind": "short",
  "publish_day": "2026-12-22",
@@ -379,8 +448,21 @@
   },
   "title": "Mall mein *ghadi* kyun nahi hoti? 🕰️"
  },
- "status": "voiced",
- "timings": [],
+ "status": "uploaded",
+ "timings": [
+  0.0,
+  6.07,
+  12.117,
+  20.92,
+  27.441,
+  34.068,
+  40.908,
+  48.747,
+  56.035,
+  63.44,
+  70.593,
+  79.195
+ ],
  "topic": {
   "allowed_sources": [
    "nih.gov",
@@ -395,6 +477,7 @@
   "hooks": [],
   "id": "founder-2026-12-22-sglearning-short-why",
   "locked": true,
+  "look": "claymation",
   "summary": "Why malls and casinos have no clocks or windows: the design idea (Victor Gruen's first enclosed mall, 1956), the 'Gruen transfer', what research says about time spent and spending, and where the claim is overstated. First sentence: it is a plan, not an accident. Our own research; say where the evidence is thin.",
   "target_minutes": null,
   "title": "Mall mein ghadi aur khidki kyun nahi hoti?",
@@ -402,6 +485,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-18T07:48:21+00:00",
+ "updated": "2026-12-18T08:53:26+00:00",
  "writer": "claude"
 }

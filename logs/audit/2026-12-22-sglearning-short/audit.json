@@ -1,0 +1,21 @@
+{
+ "score": 7,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 49,
+   "kind": "picture-words",
+   "what": "The narration discusses casino design and Bill Friedman's rules, but the video shows a modern rec room / game lounge with table tennis and foosball instead of a casino floor.",
+   "fix": "Replace rec room footage with actual casino floor footage showing slot machines or gaming tables without windows and clocks."
+  },
+  {
+   "at": 12,
+   "kind": "picture-words",
+   "what": "Southdale Center (Minnesota, 1956) is named, but the video shows a traditional European glass-vaulted shopping arcade with historic 19th-century architecture in the snow.",
+   "fix": "Show historical or archival photos/clips of Southdale Center or an authentic mid-century American enclosed suburban mall."
+  }
+ ],
+ "strongest": "The opening hook and pacing cleanly explain consumer psychology concepts (Gruen transfer, atmospherics) with crisp voiceover and synced text.",
+ "weakest": "Using footage of a table tennis recreational hall to represent a windowless Las Vegas casino breaks contextual credibility.",
+ "lines_heard": 12
+}
