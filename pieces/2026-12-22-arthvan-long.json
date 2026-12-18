@@ -164,22 +164,467 @@
  ],
  "id": "2026-12-22-arthvan-long",
  "ids": {
+  "audit": {
+   "faults": 7,
+   "score": 6,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-12-17",
    "drafts": 1,
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
-   "usd": 0.520694,
-   "voice": 0
+   "inr": 169.5,
+   "usd": 0.98237,
+   "voice": 70
   },
-  "drafts": 1
+  "drafts": 1,
+  "look": {
+   "cuts_per_10s": 2.0,
+   "dark_share": 0.02,
+   "luma": 99.4,
+   "seconds": 577,
+   "slow": []
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Rynos Theme"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 22,
+   "photos": 1,
+   "repainted": [
+    {
+     "id": "02a",
+     "problem": "Peter Garlake was a white British-born archaeologist, but the picture shows a Black man leaving."
+    },
+    {
+     "id": "08a",
+     "problem": "The circular wall rings the rocky hill itself, but the Great Enclosure is a separate elliptical wall with a conical tower in the valley below the hill."
+    },
+    {
+     "id": "16a",
+     "problem": "The ruins are a Cambodian Angkor-style carved temple, not Great Zimbabwe."
+    },
+    {
+     "id": "20a",
+     "problem": "It shows a European Gothic castle ruin and an 18th-century costume, the wrong place and period."
+    },
+    {
+     "id": "22a",
+     "problem": "The ruins are Mediterranean Roman/Middle-Eastern stone ruins with a modern town, not Great Zimbabwe."
+    },
+    {
+     "id": "28a",
+     "problem": "The ruins and landscape look like Mediterranean limestone ruins, not Great Zimbabwe."
+    },
+    {
+     "id": "30a",
+     "problem": "The site looks like Mediterranean mortared ruins with European laborers, not 1905 Great Zimbabwe."
+    },
+    {
+     "id": "36a",
+     "problem": "A Greek temple with columns is in the background, and the vehicle has a readable license plate."
+    },
+    {
+     "id": "44a",
+     "problem": "A modern smartphone lies on the desk in what should be a 1960s Rhodesian office."
+    },
+    {
+     "id": "50a",
+     "problem": "The landscape is the Scottish Highlands with bare granite peaks, not the Zimbabwe plateau."
+    }
+   ],
+   "seconds": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28,
+    30,
+    32,
+    34,
+    36,
+    38,
+    40,
+    42,
+    44,
+    46,
+    48,
+    50,
+    54,
+    56,
+    58,
+    60
+   ]
+  },
+  "redraw_asks": [
+   {
+    "prompt": "Photorealistic: a 1960s archaeologist in a dusty field shirt kneels in a shallow trench beside granite ruins, brushing soil off a pottery shard, face in concentration, Zimbabwe highland bush behind; lower fifth bare earth. Introduce Garlake with a different image, such as a 1960s inspector at a desk with site plans or a period photo-style portrait.",
+    "scene": 1
+   },
+   {
+    "prompt": "Photorealistic: an empty 1960s government office desk with a typewriter, a stack of excavation report folders and a closed door, late afternoon light through blinds, no readable text; lower fifth wooden floor. Cut to the ruins or the competing 'foreign builders' story here, which is what the line is leading into.",
+    "scene": 3
+   },
+   {
+    "prompt": "Photorealistic: a lone figure in colonial clothes stands on a rubble heap inside the ruins at sunset, a long shadow falling across the stone walls, ominous mood; lower fifth rubble. Show the dry-stone walls of Great Zimbabwe at dusk with a lone early-1900s colonial figure. Regenerate the image with a single consistent shadow.",
+    "scene": 20
+   },
+   {
+    "prompt": "Photorealistic, 1960s: a dim corridor in a colonial government building, a closed door with light beneath it and a man's shadow outside, tense mood; lower fifth polished floor. Show archaeologists, a lab or radiocarbon dating, or stacked research books.",
+    "scene": 41
+   }
+  ],
+  "seconds": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24,
+   26,
+   28,
+   30,
+   32,
+   34,
+   36,
+   38,
+   40,
+   42,
+   44,
+   46,
+   48,
+   50,
+   54,
+   56,
+   58,
+   60
+  ],
+  "shotplan": {
+   "scenes": {
+    "0": {
+     "photo": "Great Zimbabwe Great Enclosure wall",
+     "second": "Close detail of the 1960s man's dusty hand spread flat on weathered mortarless granite blocks at Great Zimbabwe, his khaki sleeve rolled up, warm late light catching the lichen."
+    },
+    "1": {
+     "photo": "Great Zimbabwe ruins",
+     "second": "The same 1960s archaeologist in his dusty field shirt holds the cleaned pottery shard up to the light beside the granite ruins, studying its pattern closely."
+    },
+    "10": {
+     "photo": "",
+     "second": "The 1890s European travellers in pith helmets have dismounted and walk on foot into the overgrown stone ruins, leading their horses through the tall grass."
+    },
+    "11": {
+     "photo": "",
+     "second": "Close view of ancient workers in tunics straining to carry a heavy wooden chest down a plank from the moored sailing ship in the sunlit harbour."
+    },
+    "12": {
+     "photo": "",
+     "second": "Close detail of the bronze balance scale tipping under a gold ingot in the ancient storehouse, warm lamp light glinting on the metal."
+    },
+    "13": {
+     "photo": "",
+     "second": "Close view of a gentleman's finger tapping the sketch of stone ruins on the hand-drawn map, gas lamp light and cigar smoke drifting above."
+    },
+    "14": {
+     "photo": "",
+     "second": "Close detail of the small granite fragment resting beside the open Bible on the wooden lectern, soft window light in the quiet stone room."
+    },
+    "15": {
+     "photo": "",
+     "second": "A wider view of the iron shovel standing in the red earth beside the crumbling granite wall, with more tools leaning against the stones in the 1890s heat haze."
+    },
+    "16": {
+     "photo": "James Theodore Bent",
+     "second": "The bearded 1890s explorer in his pith helmet crouches to examine a stone pulled from the ruins while labourers pause behind him in the dusty air."
+    },
+    "17": {
+     "photo": "Ruined Cities of Mashonaland",
+     "second": "A Victorian printer's ink-stained hands bind a thick travel book on the workbench, engraved ruin pictures drying on lines above."
+    },
+    "18": {
+     "photo": "Phoenician ship carving",
+     "second": "Close view of Phoenician merchants passing clay amphorae hand to hand up the gangway of the striped-sail ship in the bright stone harbour."
+    },
+    "19": {
+     "photo": "",
+     "second": "Close view of a village woman grinding grain on a stone beside her round thatched hut, the granite ruins visible behind her in the 1890s."
+    },
+    "2": {
+     "photo": "",
+     "second": "Close view of the man's hand gripping the handle of the worn leather suitcase as he steps down from the colonial office doorway at dusk in 1970."
+    },
+    "20": {
+     "photo": "",
+     "second": "Close view of the lone colonial figure's boots standing on loose rubble inside the ruins, his long sunset shadow stretching across the stones."
+    },
+    "21": {
+     "photo": "Great Enclosure Great Zimbabwe",
+     "second": "A 1902 worker tips a wheelbarrow of dark earth over the curved granite wall of the Great Enclosure, a cloud of dust rising in the harsh sun."
+    },
+    "22": {
+     "photo": "Richard Nicklin Hall",
+     "second": "The 1902 man in the white colonial suit and hat walks along the top of the ruined wall, ledgers under his arm, workers visible in the enclosure below."
+    },
+    "23": {
+     "photo": "",
+     "second": "Close detail of one band in the excavation wall where a broken pottery sherd sits embedded between layers of grey ash and charcoal."
+    },
+    "24": {
+     "photo": "",
+     "second": "The archaeologist's hands carefully lift a tiny charcoal fragment from the scraped soil layer with tweezers, placing it into a small blank sample bag."
+    },
+    "25": {
+     "photo": "Great Enclosure Great Zimbabwe",
+     "second": "Close view of the early 1900s spoil heap beside the raw pit, pottery shards and charcoal tumbling down its loose slope."
+    },
+    "26": {
+     "photo": "",
+     "second": "A wider view of the colonial bungalow room at night, the kerosene lamp glowing over the writing desk and the field diary beside an open window."
+    },
+    "27": {
+     "photo": "",
+     "second": "Close detail of glass beads and a rusted iron tool half buried in the discarded dirt heap beside the tipped wheelbarrow outside the stone wall."
+    },
+    "28": {
+     "photo": "",
+     "second": "The visiting scholar in the tweed jacket crouches at the stripped enclosure's edge, picking up a broken pottery shard from the churned earth."
+    },
+    "29": {
+     "photo": "",
+     "second": "Close view of scattered shards lying on bare bedrock at the bottom of the empty pit, dusk light fading across them."
+    },
+    "3": {
+     "photo": "",
+     "second": "Close detail of the stack of plain excavation report folders beside the typewriter on the empty 1960s office desk, slatted afternoon light falling across them."
+    },
+    "30": {
+     "photo": "David Randall-MacIver",
+     "second": "The young 1905 archaeologist in shirtsleeves and braces writes careful notes in his notebook while kneeling beside a freshly cleaned soil face in the ruins."
+    },
+    "31": {
+     "photo": "",
+     "second": "Close view of medieval southern African builders' hands setting a dressed granite block precisely onto the course of the rising curved wall in golden light."
+    },
+    "32": {
+     "photo": "",
+     "second": "Members of the small colonial club audience listen in their chairs, seen over their shoulders, as the white-suited man gestures at the framed ship drawing."
+    },
+    "33": {
+     "photo": "",
+     "second": "The late 1920s woman archaeologist in her long skirt and sun hat brushes soil from a trench face among the granite ruins, notebook beside her."
+    },
+    "34": {
+     "photo": "",
+     "second": "Close detail of a copper bangle and a few glass beads lying on the wooden sieve table among local pottery fragments in outdoor light."
+    },
+    "35": {
+     "photo": "",
+     "second": "A wider view of the trench with the single charcoal fragment marked by a small wooden peg, the granite wall standing behind in morning light."
+    },
+    "36": {
+     "photo": "",
+     "second": "The 1958 museum team in shorts and bush hats carries survey poles and wooden crates along a dirt path toward the granite ruins."
+    },
+    "37": {
+     "photo": "",
+     "second": "A 1958 excavator kneels in the straight-sided trench, tightening a string line between wooden pegs beside the stone enclosure."
+    },
+    "38": {
+     "photo": "",
+     "second": "Close view of the 1950s technician's gloved hand sealing the glass vial holding the charcoal sample on the lab bench beside brass instruments."
+    },
+    "39": {
+     "photo": "Great Zimbabwe ruins",
+     "second": "Inside the thriving medieval stone city, women carry water pots past round thatched houses and curved granite walls as smoke rises."
+    },
+    "4": {
+     "photo": "",
+     "second": "Close view of the rolled old maps on the Victorian parlour table, one half unrolled and showing only coastlines and sea monsters, candlelight flickering over them."
+    },
+    "40": {
+     "photo": "",
+     "second": "Close view of the medieval African smith lifting a glowing iron bloom from the clay furnace with tongs, sparks flying."
+    },
+    "41": {
+     "photo": "",
+     "second": "Close view of the man's shadow stretched across the polished floor before the closed door in the dim 1960s colonial corridor."
+    },
+    "42": {
+     "photo": "Great Zimbabwe Great Enclosure",
+     "second": "The late 1960s man in a short-sleeved shirt sits on the granite rocks of the hill sketching in his notebook, the Great Enclosure below at dawn."
+    },
+    "43": {
+     "photo": "",
+     "second": "The grandmother pauses on the footpath and points up at the ancient granite walls while the two children look up beside her in soft morning light."
+    },
+    "44": {
+     "photo": "",
+     "second": "Close detail of a hand pressing the rubber stamp down onto the struck-through typed report under the harsh desk lamp."
+    },
+    "45": {
+     "photo": "",
+     "second": "The 1970 propeller plane taxis away down the dusky airfield runway, its cabin windows glowing faintly."
+    },
+    "46": {
+     "photo": "",
+     "second": "Close detail of the rusted shovel blade resting beside the closed Victorian book under the single lamp in the dark room."
+    },
+    "47": {
+     "photo": "",
+     "second": "Close view of raindrops glistening on the wet granite blocks of the ruins as morning sunlight breaks through the lifting mist."
+    },
+    "48": {
+     "photo": "Great Zimbabwe valley",
+     "second": "A ground-level view at dawn of a faint old house platform outline in the grass, with the Great Zimbabwe ruins in the distance."
+    },
+    "49": {
+     "photo": "",
+     "second": "Close view of medieval African traders bargaining over grain baskets and copper goods in the dusty market below the stone city."
+    },
+    "5": {
+     "photo": "Great Zimbabwe aerial view",
+     "second": "A ground-level view at golden hour of the curved outer wall of the Great Enclosure rising from the valley floor, with the stone hill complex visible behind."
+    },
+    "50": {
+     "photo": "",
+     "second": "Close detail of the modern archaeologist's hand pushing a small marker flag into the grassy ground, the granite hill blurred behind."
+    },
+    "51": {
+     "photo": "Mapungubwe Hill",
+     "second": "A closer view of the sandstone cliffs of the flat-topped hill at sunset, a large baobab tree in the foreground."
+    },
+    "52": {
+     "photo": "Mapungubwe Hill",
+     "second": "Close view of a medieval African family driving cattle and carrying loaded baskets across the dry savanna, the hilltop settlement behind them."
+    },
+    "53": {
+     "photo": "",
+     "second": "Close view of medieval traders on the path between the two hilltop settlements, exchanging goods under the evening sky."
+    },
+    "54": {
+     "photo": "",
+     "second": "A wider view of the granite boulder outcrop silhouetted above the ruins as more stars appear in the darkening sky."
+    },
+    "55": {
+     "photo": "",
+     "second": "Close detail of the broken pottery rim poking out of the grassy discarded soil heap under overcast light."
+    },
+    "56": {
+     "photo": "",
+     "second": "A wider view of the half-buried clay pot in red soil at the foot of the long granite wall in quiet afternoon light."
+    },
+    "57": {
+     "photo": "",
+     "second": "Close view of the weathered boulder seat on the empty stone platform, grass bending in the wind under the grey sky."
+    },
+    "58": {
+     "photo": "Great Zimbabwe conical tower",
+     "second": "Close detail of the neat granite courses of the conical tower's curved surface, lit warmly by the low sun."
+    },
+    "59": {
+     "photo": "",
+     "second": "Close view of withered sorghum stalks rising from cracked dry earth, the stone city's walls faint in the background."
+    },
+    "6": {
+     "photo": "",
+     "second": "A wider view of the same hacked trench at harsh noon, showing loose spoil and broken charcoal fragments piled where the upper soil layers were torn out."
+    },
+    "60": {
+     "photo": "",
+     "second": "Crumbled soil and dust drift down through the shaft of sunlight onto the ground below the archaeologist's open hand."
+    },
+    "61": {
+     "photo": "Great Zimbabwe Great Enclosure passage",
+     "second": "Present-day visitors look up at the towering granite walls from the narrow passage of the Great Enclosure under a clear sky."
+    },
+    "62": {
+     "photo": "",
+     "second": "Close view of the carved wooden ship model inside the softly lit old museum display case."
+    },
+    "63": {
+     "photo": "Great Enclosure wall Great Zimbabwe",
+     "second": "A visitor walks along the base of the curved mortarless granite wall as it sweeps away into the distance in late afternoon light."
+    },
+    "64": {
+     "photo": "Zimbabwe Bird soapstone",
+     "second": "Close detail of the carved soapstone bird's head and folded wings atop the column in the museum gallery's soft light."
+    },
+    "65": {
+     "photo": "Zimbabwe Bird soapstone",
+     "second": "Close view of one tall soapstone bird pillar in the medieval ritual enclosure on the granite hill, dawn light on its carved form."
+    },
+    "66": {
+     "photo": "",
+     "second": "Close detail of the worn field notebook and trowel on the granite ledge, golden light catching the trowel's edge."
+    },
+    "67": {
+     "photo": "",
+     "second": "Close detail where the old painting's frame touches the real granite blocks in the ruins, sunlight falling across both."
+    },
+    "68": {
+     "photo": "",
+     "second": "Medieval southern African families and children look up from the grass at the evening builders finishing the high curved granite wall."
+    },
+    "69": {
+     "photo": "Great Zimbabwe Great Enclosure",
+     "second": "A low view of the glowing golden walls of the Great Enclosure at sunset, with the lone figure tiny on the granite hill above."
+    },
+    "7": {
+     "photo": "",
+     "second": "Close detail of the candle flame and the open aged pages of the leather-bound book in the dim Victorian study, the antique globe softly blurred behind."
+    },
+    "8": {
+     "photo": "Great Zimbabwe Hill Complex",
+     "second": "A view from inside the valley looking up at the granite hill, its stone walls threaded between giant boulders, morning haze still hanging over the savanna."
+    },
+    "9": {
+     "photo": "Great Zimbabwe dry stone wall",
+     "second": "A slightly wider view of the same dry-stone granite wall, showing the chevron pattern running along the top course in raking side light."
+    }
+   },
+   "tag": "2a16b181e9f1"
+  },
+  "sound": "track",
+  "watch": {
+   "best_change": "Each image stays on screen for roughly 30 seconds, and several repeat back-to-back, so add a new visual every 5–8 seconds that matches the exact words being spoken to stop viewers drifting away.",
+   "issues": 7,
+   "opening": 7,
+   "verdict": "fix"
+  },
+  "watch_redo": [
+   1,
+   3,
+   20,
+   41
+  ]
  },
  "kind": "long",
  "publish_day": "2026-12-22",
  "reasons": [
-  "script written; waiting for the founder's yes until 21 Dec 07:30 UTC, then it is voiced and painted as written"
+  "script written; waiting for the founder's yes until 21 Dec 07:30 UTC, then it is voiced and painted as written",
+  "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: picture-words: Visual depicts Indian temples and a crate marked 'ASI 1958' instead of African archaeological survey. -> Replace with historically accurate imagery of Great Zimbabwe excavations.; picture-words: Artwork shows an excavated slab inscribed with Devanagari text alongside Indian temple architecture. -> Replace with artwork showing Phoenician or African artifacts and masonry.; picture-words: Illustration shows an Indian temple gateway and a Ganesha idol rather than an African setting. -> Use artwork showing African terrain or historical ruins.; picture-words: Dig scene shows a Nandi statue and Hindu temple structures in the background. -> Replace with visuals representing the Great Enclosure excavations.; picture-words: Depiction of the hill complex features South Indian temple gopurams. -> Show stone wall ruins consistent with Great Zimbabwe architecture.; picture-words: Map il"
  ],
  "script": {
   "captions": {
@@ -294,7 +739,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, 1970: a man carries a worn leather suitcase out of a plain colonial-era office building in southern Africa, papers tucked under his arm, seen from the side at dusk; lower fifth empty pavement.",
+     "prompt": "Photorealistic, 1970: a man carries a worn leather suitcase out of a plain colonial-era office building in southern Africa, papers tucked under his arm, seen from the side at dusk; lower fifth empty pavement. Show a white man in his thirties in a 1970-era suit carrying a suitcase out of a colonial-style building in Salisbury, Rhodesia.",
      "type": "art"
     },
     "vo": "Lekin Rhodesia ki sarkar ko yeh research manzoor nahi thi, dabaav badhta gaya, aur 1970 mein Garlake ko apna kaam aur woh desh, dono chhodne pade."
@@ -369,7 +814,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic wide view of a granite hill with boulders and stone walls woven between them, and below in the valley a great curved enclosure wall, Zimbabwe savanna, morning haze; lower fifth grass.",
+     "prompt": "Photorealistic wide view of a granite hill with boulders and stone walls woven between them, and below in the valley a great curved enclosure wall, Zimbabwe savanna, morning haze; lower fifth grass. Show the rocky hill complex in the background and, separate in the valley below it, the large elliptical dry-stone Great Enclosure with its conical tower.",
      "type": "art"
     },
     "vo": "Pehle yeh shahar. Africa ke dakshini hisse ki ek ghaati, ek chattaani pahadi, aur uske neeche ek bada gol ghera, jise aaj Great Enclosure kehte hain, shahar ka sabse bada ghera."
@@ -470,7 +915,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, 1890s: a bearded explorer in a pith helmet seen from behind directs labourers lifting stones inside overgrown granite ruins, dust in the air; lower fifth disturbed ground.",
+     "prompt": "Photorealistic, 1890s: a bearded explorer in a pith helmet seen from behind directs labourers lifting stones inside overgrown granite ruins, dust in the air; lower fifth disturbed ground. Show an 1891 Victorian explorer with African workers digging among the uncarved, mortarless granite dry-stone walls of Great Zimbabwe in African savanna.",
      "type": "art"
     },
     "vo": "1891 mein British khojkar James Theodore Bent Great Zimbabwe pahunche, khandharon mein khudai ki, aur jo dekha use ek kitaab ki shakal di."
@@ -518,7 +963,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: a lone figure in colonial clothes stands on a rubble heap inside the ruins at sunset, a long shadow falling across the stone walls, ominous mood; lower fifth rubble.",
+     "prompt": "Photorealistic: a lone figure in colonial clothes stands on a rubble heap inside the ruins at sunset, a long shadow falling across the stone walls, ominous mood; lower fifth rubble. Show the dry-stone walls of Great Zimbabwe at dusk with a lone early-1900s colonial figure.",
      "type": "art"
     },
     "vo": "Yeh pehla qadam tha, ek kitaab ne asli banane walon ka naam badal diya. Lekin agla qadam isse kahin bura tha, kyunki ab khud zameen badli jaane wali thi."
@@ -544,7 +989,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, 1902: a man in a white colonial suit and hat, seen from behind, stands on a ruined wall overlooking the enclosure with a walking stick and ledgers under his arm; lower fifth wall-top stones.",
+     "prompt": "Photorealistic, 1902: a man in a white colonial suit and hat, seen from behind, stands on a ruined wall overlooking the enclosure with a walking stick and ledgers under his arm; lower fifth wall-top stones. Show an Edwardian man in a white suit and hat overlooking the granite dry-stone walls of Great Zimbabwe in green Zimbabwean bush.",
      "type": "art"
     },
     "vo": "1902 mein Richard Nicklin Hall ko Great Zimbabwe ka curator banaya gaya, yaani woh aadmi jiske haath mein is jagah ki dekhbhaal bhi thi aur khudai bhi."
@@ -619,7 +1064,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, early 1900s: a visiting scholar in a tweed jacket stands at the edge of a stripped stone enclosure, hand on his forehead in dismay, seen three-quarter from behind; lower fifth churned earth.",
+     "prompt": "Photorealistic, early 1900s: a visiting scholar in a tweed jacket stands at the edge of a stripped stone enclosure, hand on his forehead in dismay, seen three-quarter from behind; lower fifth churned earth. Show a dismayed Edwardian archaeologist standing amid churned-up earth and damaged granite dry-stone walls at Great Zimbabwe.",
      "type": "art"
     },
     "vo": "Ek aur archaeologist yeh sab dekhne aaye, aur unhone kaha, 'reckless blundering, worse than anything I have ever seen', yaani andhadhundh tod-phod, itni buri maine kabhi nahi dekhi."
@@ -643,7 +1088,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, 1905: a young archaeologist in shirtsleeves and braces measures an untouched corner of granite ruins with a tape and notebook, field workers digging nearby; lower fifth soil.",
+     "prompt": "Photorealistic, 1905: a young archaeologist in shirtsleeves and braces measures an untouched corner of granite ruins with a tape and notebook, field workers digging nearby; lower fifth soil. Show a 1905 archaeologist carefully excavating beside the granite dry-stone walls of Great Zimbabwe, with African workers and savanna hills.",
      "type": "art"
     },
     "vo": "Lekin Hall sab kuch nahi mita paaye. 1905 mein ek trained archaeologist, David Randall-MacIver, Great Zimbabwe pahunche, aur unhone bachi hui zameen ko dhyaan se khoda."
@@ -716,7 +1161,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, 1958: a museum excavation team in shorts and bush hats unloads tools, survey poles and wooden crates from an old field vehicle beside granite ruins; lower fifth dirt track.",
+     "prompt": "Photorealistic, 1958: a museum excavation team in shorts and bush hats unloads tools, survey poles and wooden crates from an old field vehicle beside granite ruins; lower fifth dirt track. Show a 1958 excavation team with a Land Rover without a readable plate beside the dry-stone walls and conical tower of Great Zimbabwe.",
      "type": "art"
     },
     "vo": "1958 mein National Museums of Southern Rhodesia ki team, Roger Summers aur Keith Robinson ke saath, Great Zimbabwe mein naye sire se khudai karne utri."
@@ -783,6 +1228,7 @@
     "vo": "Ab khudai, vigyan aur kitaabein, teeno ek taraf thi. Lekin kahani ka sabse kadwa mod abhi baaki tha, kyunki sach saamne tha, phir bhi use dabane ki koshish hui."
    },
    {
+    "credit": "Janice Bell, CC BY-SA 4.0, Wikimedia Commons",
     "facts_used": [
      5
     ],
@@ -813,7 +1259,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, late 1960s: a typed report on a desk with heavy dark pen strikes across its lines, a rubber stamp beside it, no readable words, harsh desk lamp; lower fifth desk.",
+     "prompt": "Photorealistic, late 1960s: a typed report on a desk with heavy dark pen strikes across its lines, a rubber stamp beside it, no readable words, harsh desk lamp; lower fifth desk. Remove the smartphone and show only period items such as a rotary phone, censored papers, a fountain pen and a rubber stamp.",
      "type": "art"
     },
     "vo": "Lekin Rhodesia ki sarkar is research ke khilaaf thi. Garlake par dabaav aaya ki sabut ko dabaya jaye, baat ko kaata jaye, aur woh sach chhapne na diya jaye."
@@ -889,7 +1335,7 @@
     "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: a modern archaeologist in a sun hat walks a survey line across grassy ground, planting small marker flags in the earth, granite hill behind; lower fifth grass.",
+     "prompt": "Photorealistic: a modern archaeologist in a sun hat walks a survey line across grassy ground, planting small marker flags in the earth, granite hill behind; lower fifth grass. Show an archaeologist with survey flags walking dry savanna grassland with granite kopjes and msasa trees near Great Zimbabwe.",
      "type": "art"
     },
     "vo": "Lekin ek nayi study ne basti ka phailaav naap kar kaha ki aabaadi 10,000 se upar kabhi nahi gayi. Kaagaz par shahar aadha ho gaya, aur bahas abhi khuli hai."
@@ -1140,8 +1586,79 @@
   },
   "title": "Great *Zimbabwe*, jise videshiyon ka bataya gaya 🤯"
  },
- "status": "written",
- "timings": [],
+ "status": "held",
+ "timings": [
+  0.0,
+  9.425,
+  17.281,
+  25.887,
+  35.202,
+  43.249,
+  51.193,
+  60.009,
+  68.124,
+  78.433,
+  86.621,
+  94.404,
+  101.66,
+  110.058,
+  118.611,
+  126.695,
+  134.493,
+  142.129,
+  150.209,
+  158.051,
+  165.27,
+  173.582,
+  181.368,
+  188.92,
+  197.828,
+  205.672,
+  213.232,
+  222.303,
+  230.753,
+  239.116,
+  247.477,
+  257.492,
+  265.575,
+  274.058,
+  283.296,
+  292.047,
+  300.013,
+  308.235,
+  315.111,
+  322.707,
+  330.807,
+  339.092,
+  349.088,
+  358.474,
+  366.806,
+  375.232,
+  382.492,
+  390.666,
+  398.987,
+  407.872,
+  414.975,
+  422.952,
+  431.468,
+  438.16,
+  445.091,
+  453.642,
+  461.376,
+  468.922,
+  476.526,
+  486.26,
+  494.179,
+  502.452,
+  510.276,
+  517.117,
+  524.416,
+  532.67,
+  541.218,
+  548.255,
+  556.62,
+  565.736
+ ],
  "topic": {
   "allowed_sources": [
    "asi.nic.in",
@@ -1168,8 +1685,9 @@
   "target_minutes": 14,
   "title": "Great Zimbabwe: Africa ka woh shahar jise duniya bhool gayi",
   "viral": true,
+  "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-18T07:31:17+00:00",
+ "updated": "2026-12-18T08:43:26+00:00",
  "writer": "claude"
 }

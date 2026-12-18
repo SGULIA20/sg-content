@@ -1,0 +1,446 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,86,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.63,Default,,0,0,0,,Great Zimbabwe ki 11 metre tak
+Dialogue: 0,0:00:01.63,0:00:03.75,Default,,0,0,0,,oonchi patthar ki deewarein kisi videshi
+Dialogue: 0,0:00:03.75,0:00:04.24,Default,,0,0,0,,ne nahi,
+Dialogue: 0,0:00:04.24,0:00:06.04,Default,,0,0,0,,Africa ke apne logon ne banayi
+Dialogue: 0,0:00:06.04,0:00:06.20,Default,,0,0,0,,thi.
+Dialogue: 0,0:00:06.20,0:00:07.51,Default,,0,0,0,,Aur yeh sach kehne ki keemat
+Dialogue: 0,0:00:07.51,0:00:08.65,Default,,0,0,0,,ek aadmi ne desh chhod kar
+Dialogue: 0,0:00:08.65,0:00:08.97,Default,,0,0,0,,chukaayi.
+Dialogue: 0,0:00:09.43,0:00:10.81,Default,,0,0,0,,Unka naam tha Peter Garlake,
+Dialogue: 0,0:00:10.81,0:00:12.97,Default,,0,0,0,,Rhodesia mein purane smaarakon ke inspector,
+Dialogue: 0,0:00:12.97,0:00:14.36,Default,,0,0,0,,aur unki research saaf kehti thi
+Dialogue: 0,0:00:14.36,0:00:15.75,Default,,0,0,0,,ki yeh shahar Shona logon ke
+Dialogue: 0,0:00:15.75,0:00:16.83,Default,,0,0,0,,purvajon ne khada kiya.
+Dialogue: 0,0:00:17.28,0:00:19.14,Default,,0,0,0,,Lekin Rhodesia ki sarkar ko yeh
+Dialogue: 0,0:00:19.14,0:00:20.43,Default,,0,0,0,,research manzoor nahi thi,
+Dialogue: 0,0:00:20.43,0:00:21.36,Default,,0,0,0,,dabaav badhta gaya,
+Dialogue: 0,0:00:21.36,0:00:23.58,Default,,0,0,0,,aur 1970 mein Garlake ko apna
+Dialogue: 0,0:00:23.58,0:00:24.32,Default,,0,0,0,,kaam aur woh desh,
+Dialogue: 0,0:00:24.32,0:00:25.44,Default,,0,0,0,,dono chhodne pade.
+Dialogue: 0,0:00:25.89,0:00:27.55,Default,,0,0,0,,Ek inspector ka kaam hota hai
+Dialogue: 0,0:00:27.55,0:00:28.84,Default,,0,0,0,,smaarak ka sach batana,
+Dialogue: 0,0:00:28.84,0:00:30.87,Default,,0,0,0,,lekin yahan sach batana hi gunaah
+Dialogue: 0,0:00:30.87,0:00:31.24,Default,,0,0,0,,ban gaya,
+Dialogue: 0,0:00:31.24,0:00:32.91,Default,,0,0,0,,kyunki is shahar par ek doosri
+Dialogue: 0,0:00:32.91,0:00:34.75,Default,,0,0,0,,kahani pehle se chal rahi thi.
+Dialogue: 0,0:00:35.20,0:00:36.72,Default,,0,0,0,,Woh kahani kehti thi ki yeh
+Dialogue: 0,0:00:36.72,0:00:38.41,Default,,0,0,0,,patthar ka shahar Sheba ki Rani
+Dialogue: 0,0:00:38.41,0:00:39.25,Default,,0,0,0,,ki rajdhani tha,
+Dialogue: 0,0:00:39.25,0:00:40.77,Default,,0,0,0,,ya samundar paar se aaye kisi
+Dialogue: 0,0:00:40.77,0:00:42.80,Default,,0,0,0,,purane vyapaari logon ka banaya hua.
+Dialogue: 0,0:00:43.25,0:00:44.58,Default,,0,0,0,,Toh asli kahani yeh hai:
+Dialogue: 0,0:00:44.58,0:00:45.75,Default,,0,0,0,,Africa ka ek shahar,
+Dialogue: 0,0:00:45.75,0:00:47.41,Default,,0,0,0,,jiske banane walon ka naam hi
+Dialogue: 0,0:00:47.41,0:00:48.24,Default,,0,0,0,,unse cheen liya gaya,
+Dialogue: 0,0:00:48.24,0:00:49.74,Default,,0,0,0,,aur kaise khudai ki mitti ne
+Dialogue: 0,0:00:49.74,0:00:50.74,Default,,0,0,0,,woh naam wapas dilaya.
+Dialogue: 0,0:00:51.19,0:00:52.75,Default,,0,0,0,,Aur aakhir mein woh hissa bhi
+Dialogue: 0,0:00:52.75,0:00:54.70,Default,,0,0,0,,aayega jo sabse zyada chubhta hai:
+Dialogue: 0,0:00:54.70,0:00:56.06,Default,,0,0,0,,is shahar ke kuch raaz ab
+Dialogue: 0,0:00:56.06,0:00:57.42,Default,,0,0,0,,kabhi nahi khulenge,
+Dialogue: 0,0:00:57.42,0:00:58.78,Default,,0,0,0,,aur unhe kisne mitaya,
+Dialogue: 0,0:00:58.78,0:00:59.56,Default,,0,0,0,,uska naam bhi.
+Dialogue: 0,0:01:00.01,0:01:01.88,Default,,0,0,0,,Par woh doosri kahani aayi kahan
+Dialogue: 0,0:01:01.88,0:01:02.07,Default,,0,0,0,,se,
+Dialogue: 0,0:01:02.07,0:01:03.75,Default,,0,0,0,,aur ise sach maanne wale kaun
+Dialogue: 0,0:01:03.75,0:01:03.94,Default,,0,0,0,,the?
+Dialogue: 0,0:01:03.94,0:01:05.99,Default,,0,0,0,,Uska dhaaga ek bahut purane granth
+Dialogue: 0,0:01:05.99,0:01:07.49,Default,,0,0,0,,ki sirf ek line se judta
+Dialogue: 0,0:01:07.49,0:01:07.67,Default,,0,0,0,,hai.
+Dialogue: 0,0:01:08.12,0:01:09.00,Default,,0,0,0,,Pehle yeh shahar.
+Dialogue: 0,0:01:09.00,0:01:10.94,Default,,0,0,0,,Africa ke dakshini hisse ki ek
+Dialogue: 0,0:01:10.94,0:01:11.29,Default,,0,0,0,,ghaati,
+Dialogue: 0,0:01:11.29,0:01:12.53,Default,,0,0,0,,ek chattaani pahadi,
+Dialogue: 0,0:01:12.53,0:01:14.11,Default,,0,0,0,,aur uske neeche ek bada gol
+Dialogue: 0,0:01:14.11,0:01:14.46,Default,,0,0,0,,ghera,
+Dialogue: 0,0:01:14.46,0:01:16.40,Default,,0,0,0,,jise aaj Great Enclosure kehte hain,
+Dialogue: 0,0:01:16.40,0:01:17.98,Default,,0,0,0,,shahar ka sabse bada ghera.
+Dialogue: 0,0:01:18.43,0:01:19.98,Default,,0,0,0,,Aur yahan sabse hairat ki baat:
+Dialogue: 0,0:01:19.98,0:01:21.53,Default,,0,0,0,,in deewaron mein na gaara hai
+Dialogue: 0,0:01:21.53,0:01:22.04,Default,,0,0,0,,na cement,
+Dialogue: 0,0:01:22.04,0:01:23.94,Default,,0,0,0,,sirf tarashe hue granite ke patthar,
+Dialogue: 0,0:01:23.94,0:01:24.80,Default,,0,0,0,,ek ke upar ek,
+Dialogue: 0,0:01:24.80,0:01:26.17,Default,,0,0,0,,itni safai se jode hue.
+Dialogue: 0,0:01:26.62,0:01:27.97,Default,,0,0,0,,Jab Europe se aaye log pehli
+Dialogue: 0,0:01:27.97,0:01:29.31,Default,,0,0,0,,baar in khandharon tak pahunche,
+Dialogue: 0,0:01:29.31,0:01:31.11,Default,,0,0,0,,toh unhone inke banane walon ki
+Dialogue: 0,0:01:31.11,0:01:32.46,Default,,0,0,0,,talash aaspaas ke gaon mein nahi,
+Dialogue: 0,0:01:32.46,0:01:33.95,Default,,0,0,0,,purani kitaabon mein shuru ki.
+Dialogue: 0,0:01:34.40,0:01:36.32,Default,,0,0,0,,Hebrew Bible ki Raajaaon wali kitaab
+Dialogue: 0,0:01:36.32,0:01:37.20,Default,,0,0,0,,mein ek line hai:
+Dialogue: 0,0:01:37.20,0:01:37.89,Default,,0,0,0,,'Woh Ophir gaye,
+Dialogue: 0,0:01:37.89,0:01:39.81,Default,,0,0,0,,wahan se 420 talent sona laaye,
+Dialogue: 0,0:01:39.81,0:01:41.21,Default,,0,0,0,,aur Raja Solomon ko diya.'
+Dialogue: 0,0:01:41.66,0:01:43.60,Default,,0,0,0,,Talent yaani us zamane mein vazan
+Dialogue: 0,0:01:43.60,0:01:44.49,Default,,0,0,0,,ka ek bada naap,
+Dialogue: 0,0:01:44.49,0:01:45.90,Default,,0,0,0,,toh yeh dher saara sona tha.
+Dialogue: 0,0:01:45.90,0:01:46.43,Default,,0,0,0,,Aur Ophir?
+Dialogue: 0,0:01:46.43,0:01:48.02,Default,,0,0,0,,Granth ise door ka desh batata
+Dialogue: 0,0:01:48.02,0:01:48.19,Default,,0,0,0,,hai,
+Dialogue: 0,0:01:48.19,0:01:49.61,Default,,0,0,0,,iska pata nahi likhta.
+Dialogue: 0,0:01:50.06,0:01:51.46,Default,,0,0,0,,Bas yahin se kahani ne pankh
+Dialogue: 0,0:01:51.46,0:01:51.77,Default,,0,0,0,,pakde.
+Dialogue: 0,0:01:51.77,0:01:53.49,Default,,0,0,0,,Purani cheezon ke kuch Europe ke
+Dialogue: 0,0:01:53.49,0:01:54.73,Default,,0,0,0,,shaukeen khojkaaron ne kaha,
+Dialogue: 0,0:01:54.73,0:01:55.51,Default,,0,0,0,,yahi Ophir hai,
+Dialogue: 0,0:01:55.51,0:01:57.07,Default,,0,0,0,,aur in deewaron ke peeche Bible
+Dialogue: 0,0:01:57.07,0:01:58.16,Default,,0,0,0,,ke zamane ke log hain.
+Dialogue: 0,0:01:58.61,0:01:59.08,Default,,0,0,0,,Dhyaan rahe,
+Dialogue: 0,0:01:59.08,0:02:00.64,Default,,0,0,0,,Bible ki line apni jagah hai
+Dialogue: 0,0:02:00.64,0:02:01.73,Default,,0,0,0,,aur aastha apni jagah.
+Dialogue: 0,0:02:01.73,0:02:02.97,Default,,0,0,0,,Asli sawaal sirf yeh tha ki
+Dialogue: 0,0:02:02.97,0:02:04.38,Default,,0,0,0,,us line ka Zimbabwe ki in
+Dialogue: 0,0:02:04.38,0:02:05.78,Default,,0,0,0,,deewaron se koi rishta hai bhi
+Dialogue: 0,0:02:05.78,0:02:06.25,Default,,0,0,0,,ya nahi.
+Dialogue: 0,0:02:06.69,0:02:08.16,Default,,0,0,0,,Is sawaal ka faisla ab phawde
+Dialogue: 0,0:02:08.16,0:02:08.82,Default,,0,0,0,,ko karna tha.
+Dialogue: 0,0:02:08.82,0:02:10.45,Default,,0,0,0,,Aur jo pehla khojkar phawda lekar
+Dialogue: 0,0:02:10.45,0:02:11.27,Default,,0,0,0,,yahan pahuncha,
+Dialogue: 0,0:02:11.27,0:02:12.90,Default,,0,0,0,,uska jawab is kahani ko aur
+Dialogue: 0,0:02:12.90,0:02:14.04,Default,,0,0,0,,mazboot karne wala tha.
+Dialogue: 0,0:02:14.49,0:02:16.89,Default,,0,0,0,,1891 mein British khojkar James Theodore
+Dialogue: 0,0:02:16.89,0:02:18.26,Default,,0,0,0,,Bent Great Zimbabwe pahunche,
+Dialogue: 0,0:02:18.26,0:02:19.46,Default,,0,0,0,,khandharon mein khudai ki,
+Dialogue: 0,0:02:19.46,0:02:21.00,Default,,0,0,0,,aur jo dekha use ek kitaab
+Dialogue: 0,0:02:21.00,0:02:21.68,Default,,0,0,0,,ki shakal di.
+Dialogue: 0,0:02:22.13,0:02:23.29,Default,,0,0,0,,Agle saal kitaab chhapi,
+Dialogue: 0,0:02:23.29,0:02:24.95,Default,,0,0,0,,The Ruined Cities of Mashonaland,
+Dialogue: 0,0:02:24.95,0:02:26.28,Default,,0,0,0,,aur usme Bent ne likha ki
+Dialogue: 0,0:02:26.28,0:02:28.10,Default,,0,0,0,,yeh khandhar Phoenician ya Arab logon
+Dialogue: 0,0:02:28.10,0:02:29.76,Default,,0,0,0,,ko banane wala batate hain.
+Dialogue: 0,0:02:30.21,0:02:32.32,Default,,0,0,0,,Phoenician yaani Bhoomadhya Saagar ke kinare
+Dialogue: 0,0:02:32.32,0:02:33.98,Default,,0,0,0,,ke purane vyapaari jahaazi log,
+Dialogue: 0,0:02:33.98,0:02:35.34,Default,,0,0,0,,jo Africa ke is hisse se
+Dialogue: 0,0:02:35.34,0:02:36.24,Default,,0,0,0,,bahut door rehte the,
+Dialogue: 0,0:02:36.24,0:02:37.60,Default,,0,0,0,,aur Arab bhi samundar paar ke.
+Dialogue: 0,0:02:38.05,0:02:39.66,Default,,0,0,0,,Matlab jis zameen par yeh deewarein
+Dialogue: 0,0:02:39.66,0:02:40.15,Default,,0,0,0,,khadi thi,
+Dialogue: 0,0:02:40.15,0:02:41.44,Default,,0,0,0,,wahan ke logon ko Bent ne
+Dialogue: 0,0:02:41.44,0:02:42.89,Default,,0,0,0,,banane walon ki list se hi
+Dialogue: 0,0:02:42.89,0:02:43.53,Default,,0,0,0,,bahar kar diya,
+Dialogue: 0,0:02:43.53,0:02:44.50,Default,,0,0,0,,aur yeh baat door door tak
+Dialogue: 0,0:02:44.50,0:02:44.82,Default,,0,0,0,,phaili.
+Dialogue: 0,0:02:45.27,0:02:46.25,Default,,0,0,0,,Yeh pehla qadam tha,
+Dialogue: 0,0:02:46.25,0:02:48.06,Default,,0,0,0,,ek kitaab ne asli banane walon
+Dialogue: 0,0:02:48.06,0:02:48.87,Default,,0,0,0,,ka naam badal diya.
+Dialogue: 0,0:02:48.87,0:02:50.84,Default,,0,0,0,,Lekin agla qadam isse kahin bura
+Dialogue: 0,0:02:50.84,0:02:51.00,Default,,0,0,0,,tha,
+Dialogue: 0,0:02:51.00,0:02:52.64,Default,,0,0,0,,kyunki ab khud zameen badli jaane
+Dialogue: 0,0:02:52.64,0:02:53.13,Default,,0,0,0,,wali thi.
+Dialogue: 0,0:02:53.58,0:02:54.83,Default,,0,0,0,,Kya koi aadmi jaan boojh kar
+Dialogue: 0,0:02:54.83,0:02:56.62,Default,,0,0,0,,itihaas ka sabut zameen se khod
+Dialogue: 0,0:02:56.62,0:02:57.52,Default,,0,0,0,,kar phenk sakta hai?
+Dialogue: 0,0:02:57.52,0:02:59.31,Default,,0,0,0,,Africa ke patthar ke shahar Great
+Dialogue: 0,0:02:59.31,0:03:00.92,Default,,0,0,0,,Zimbabwe mein theek yahi hua tha.
+Dialogue: 0,0:03:01.37,0:03:03.19,Default,,0,0,0,,1902 mein Richard Nicklin Hall ko
+Dialogue: 0,0:03:03.19,0:03:05.00,Default,,0,0,0,,Great Zimbabwe ka curator banaya gaya,
+Dialogue: 0,0:03:05.00,0:03:06.49,Default,,0,0,0,,yaani woh aadmi jiske haath mein
+Dialogue: 0,0:03:06.49,0:03:07.81,Default,,0,0,0,,is jagah ki dekhbhaal bhi thi
+Dialogue: 0,0:03:07.81,0:03:08.47,Default,,0,0,0,,aur khudai bhi.
+Dialogue: 0,0:03:08.92,0:03:10.33,Default,,0,0,0,,Ek baat yahan zaroori hai:
+Dialogue: 0,0:03:10.33,0:03:12.27,Default,,0,0,0,,purani basti ki zameen parat dar
+Dialogue: 0,0:03:12.27,0:03:13.15,Default,,0,0,0,,parat banti hai,
+Dialogue: 0,0:03:13.15,0:03:14.38,Default,,0,0,0,,aur har parat ek daur ki
+Dialogue: 0,0:03:14.38,0:03:15.44,Default,,0,0,0,,kahani hoti hai,
+Dialogue: 0,0:03:15.44,0:03:15.62,Default,,0,0,0,,raakh,
+Dialogue: 0,0:03:15.62,0:03:17.38,Default,,0,0,0,,bartan aur rehne walon ke nishaan.
+Dialogue: 0,0:03:17.83,0:03:20.13,Default,,0,0,0,,Archaeologist inhi paraton ko dheere dheere
+Dialogue: 0,0:03:20.13,0:03:20.62,Default,,0,0,0,,padhte hain,
+Dialogue: 0,0:03:20.62,0:03:21.44,Default,,0,0,0,,upar se neeche,
+Dialogue: 0,0:03:21.44,0:03:22.92,Default,,0,0,0,,kyunki ek baar koi parat hata
+Dialogue: 0,0:03:22.92,0:03:23.09,Default,,0,0,0,,di,
+Dialogue: 0,0:03:23.09,0:03:24.89,Default,,0,0,0,,toh uski kahani hamesha ke liye
+Dialogue: 0,0:03:24.89,0:03:25.22,Default,,0,0,0,,khatam.
+Dialogue: 0,0:03:25.67,0:03:26.54,Default,,0,0,0,,Aur Hall ne kya kiya?
+Dialogue: 0,0:03:26.54,0:03:28.27,Default,,0,0,0,,Shahar ke sabse bade gol ghere,
+Dialogue: 0,0:03:28.27,0:03:29.14,Default,,0,0,0,,Great Enclosure,
+Dialogue: 0,0:03:29.14,0:03:30.87,Default,,0,0,0,,ke andar se unhone 1.8 metre
+Dialogue: 0,0:03:30.87,0:03:32.44,Default,,0,0,0,,tak ki paratein khod kar bahar
+Dialogue: 0,0:03:32.44,0:03:32.78,Default,,0,0,0,,phenk di.
+Dialogue: 0,0:03:33.23,0:03:34.58,Default,,0,0,0,,Hall ne kaha ki woh jagah
+Dialogue: 0,0:03:34.58,0:03:35.77,Default,,0,0,0,,ko 'filth and decadence',
+Dialogue: 0,0:03:35.77,0:03:37.12,Default,,0,0,0,,yaani gandagi aur patan,
+Dialogue: 0,0:03:37.12,0:03:38.30,Default,,0,0,0,,se azaad kar rahe hain,
+Dialogue: 0,0:03:38.30,0:03:39.82,Default,,0,0,0,,aur yeh shabd yahan rehne wale
+Dialogue: 0,0:03:39.82,0:03:41.68,Default,,0,0,0,,African logon ke nishaanon ke liye
+Dialogue: 0,0:03:41.68,0:03:41.85,Default,,0,0,0,,the.
+Dialogue: 0,0:03:42.30,0:03:44.43,Default,,0,0,0,,Unki talash thi kisi purani videshi
+Dialogue: 0,0:03:44.43,0:03:45.57,Default,,0,0,0,,sabhyata ke saaman ki,
+Dialogue: 0,0:03:45.57,0:03:46.55,Default,,0,0,0,,Phoenician sabut ki,
+Dialogue: 0,0:03:46.55,0:03:48.02,Default,,0,0,0,,isliye jo bhi cheez local logon
+Dialogue: 0,0:03:48.02,0:03:48.83,Default,,0,0,0,,se judi mili,
+Dialogue: 0,0:03:48.83,0:03:50.14,Default,,0,0,0,,woh mitti ke saath hata di
+Dialogue: 0,0:03:50.14,0:03:50.30,Default,,0,0,0,,gayi.
+Dialogue: 0,0:03:50.75,0:03:52.25,Default,,0,0,0,,Ek aur archaeologist yeh sab dekhne
+Dialogue: 0,0:03:52.25,0:03:52.40,Default,,0,0,0,,aaye,
+Dialogue: 0,0:03:52.40,0:03:53.29,Default,,0,0,0,,aur unhone kaha,
+Dialogue: 0,0:03:53.29,0:03:54.04,Default,,0,0,0,,'reckless blundering,
+Dialogue: 0,0:03:54.04,0:03:55.68,Default,,0,0,0,,worse than anything I have ever
+Dialogue: 0,0:03:55.68,0:03:55.83,Default,,0,0,0,,seen',
+Dialogue: 0,0:03:55.83,0:03:56.87,Default,,0,0,0,,yaani andhadhundh tod-phod,
+Dialogue: 0,0:03:56.87,0:03:58.66,Default,,0,0,0,,itni buri maine kabhi nahi dekhi.
+Dialogue: 0,0:03:59.12,0:04:00.94,Default,,0,0,0,,Kitaab mein chhapi galti agle edition
+Dialogue: 0,0:04:00.94,0:04:01.85,Default,,0,0,0,,mein sudhar sakti hai,
+Dialogue: 0,0:04:01.85,0:04:03.38,Default,,0,0,0,,lekin zameen se hatayi gayi parat
+Dialogue: 0,0:04:03.38,0:04:04.59,Default,,0,0,0,,kabhi wapas nahi aati,
+Dialogue: 0,0:04:04.59,0:04:05.96,Default,,0,0,0,,aur Great Zimbabwe ka ek hissa
+Dialogue: 0,0:04:05.96,0:04:07.03,Default,,0,0,0,,hamesha ke liye kho gaya.
+Dialogue: 0,0:04:07.48,0:04:09.20,Default,,0,0,0,,Lekin Hall sab kuch nahi mita
+Dialogue: 0,0:04:09.20,0:04:09.39,Default,,0,0,0,,paaye.
+Dialogue: 0,0:04:09.39,0:04:11.69,Default,,0,0,0,,1905 mein ek trained archaeologist,
+Dialogue: 0,0:04:11.69,0:04:13.02,Default,,0,0,0,,David Randall-MacIver,
+Dialogue: 0,0:04:13.02,0:04:14.36,Default,,0,0,0,,Great Zimbabwe pahunche,
+Dialogue: 0,0:04:14.36,0:04:16.28,Default,,0,0,0,,aur unhone bachi hui zameen ko
+Dialogue: 0,0:04:16.28,0:04:17.04,Default,,0,0,0,,dhyaan se khoda.
+Dialogue: 0,0:04:17.49,0:04:18.74,Default,,0,0,0,,Unka nateeja seedha tha:
+Dialogue: 0,0:04:18.74,0:04:20.45,Default,,0,0,0,,yeh khandhar kisi purani Arab ya
+Dialogue: 0,0:04:20.45,0:04:22.01,Default,,0,0,0,,Europe ki sabhyata ke nahi,
+Dialogue: 0,0:04:22.01,0:04:23.88,Default,,0,0,0,,poori tarah African logon ke banaye
+Dialogue: 0,0:04:23.88,0:04:24.19,Default,,0,0,0,,hue hain,
+Dialogue: 0,0:04:24.19,0:04:25.12,Default,,0,0,0,,lagbhag 14vi sadi ke.
+Dialogue: 0,0:04:25.57,0:04:26.89,Default,,0,0,0,,Hall ne yeh baat nahi maani.
+Dialogue: 0,0:04:26.89,0:04:28.36,Default,,0,0,0,,Woh zor dekar kehte rahe ki
+Dialogue: 0,0:04:28.36,0:04:30.00,Default,,0,0,0,,yeh khandhar itihaas se bhi pehle
+Dialogue: 0,0:04:30.00,0:04:31.97,Default,,0,0,0,,ke kisi bahut purane zamane ke
+Dialogue: 0,0:04:31.97,0:04:32.13,Default,,0,0,0,,hain,
+Dialogue: 0,0:04:32.13,0:04:33.61,Default,,0,0,0,,Phoenician ya Sabaean logon ke.
+Dialogue: 0,0:04:34.06,0:04:36.21,Default,,0,0,0,,Phir aayi archaeologist Gertrude Caton-Thompson,
+Dialogue: 0,0:04:36.21,0:04:37.71,Default,,0,0,0,,aur unki khudai ne bhi wahi
+Dialogue: 0,0:04:37.71,0:04:39.70,Default,,0,0,0,,dikhaya jo Randall-MacIver ne dikhaya tha:
+Dialogue: 0,0:04:39.70,0:04:42.02,Default,,0,0,0,,yahan mila saaman local African sanskriti
+Dialogue: 0,0:04:42.02,0:04:42.85,Default,,0,0,0,,se mel khaata hai.
+Dialogue: 0,0:04:43.30,0:04:44.83,Default,,0,0,0,,Yaani jo cheezein mitti se nikli,
+Dialogue: 0,0:04:44.83,0:04:46.06,Default,,0,0,0,,woh kisi door desh ki nahi,
+Dialogue: 0,0:04:46.06,0:04:47.75,Default,,0,0,0,,isi ilaake ke Bantu logon ki
+Dialogue: 0,0:04:47.75,0:04:47.91,Default,,0,0,0,,thi;
+Dialogue: 0,0:04:47.91,0:04:49.75,Default,,0,0,0,,Bantu yaani Africa ke bade hisse
+Dialogue: 0,0:04:49.75,0:04:51.13,Default,,0,0,0,,mein phaile logon ka ek bada
+Dialogue: 0,0:04:51.13,0:04:51.60,Default,,0,0,0,,parivaar.
+Dialogue: 0,0:04:52.05,0:04:54.05,Default,,0,0,0,,Lekin purani kahani mari nahi.
+Dialogue: 0,0:04:54.05,0:04:55.72,Default,,0,0,0,,Ab chahiye tha aisa sabut jise
+Dialogue: 0,0:04:55.72,0:04:56.89,Default,,0,0,0,,koi apni raay keh kar taal
+Dialogue: 0,0:04:56.89,0:04:57.39,Default,,0,0,0,,na sake,
+Dialogue: 0,0:04:57.39,0:04:59.06,Default,,0,0,0,,mitti ke andar chhupi ek ghadi
+Dialogue: 0,0:04:59.06,0:04:59.56,Default,,0,0,0,,jaisi cheez.
+Dialogue: 0,0:05:00.01,0:05:02.31,Default,,0,0,0,,1958 mein National Museums of Southern
+Dialogue: 0,0:05:02.31,0:05:03.19,Default,,0,0,0,,Rhodesia ki team,
+Dialogue: 0,0:05:03.19,0:05:04.96,Default,,0,0,0,,Roger Summers aur Keith Robinson ke
+Dialogue: 0,0:05:04.96,0:05:05.13,Default,,0,0,0,,saath,
+Dialogue: 0,0:05:05.13,0:05:06.73,Default,,0,0,0,,Great Zimbabwe mein naye sire se
+Dialogue: 0,0:05:06.73,0:05:07.78,Default,,0,0,0,,khudai karne utri.
+Dialogue: 0,0:05:08.24,0:05:08.73,Default,,0,0,0,,Is baar trench,
+Dialogue: 0,0:05:08.73,0:05:10.38,Default,,0,0,0,,yaani zameen mein khodi gayi lambi
+Dialogue: 0,0:05:10.38,0:05:10.87,Default,,0,0,0,,seedhi khai,
+Dialogue: 0,0:05:10.87,0:05:12.19,Default,,0,0,0,,poore hisaab se khodi gayi,
+Dialogue: 0,0:05:12.19,0:05:13.84,Default,,0,0,0,,taaki har parat apni jagah par
+Dialogue: 0,0:05:13.84,0:05:14.66,Default,,0,0,0,,padhi ja sake.
+Dialogue: 0,0:05:15.11,0:05:16.44,Default,,0,0,0,,Aur saath mein radiocarbon jaanch,
+Dialogue: 0,0:05:16.44,0:05:18.27,Default,,0,0,0,,yaani purani lakdi ya koyle mein
+Dialogue: 0,0:05:18.27,0:05:19.60,Default,,0,0,0,,bache ek khaas carbon ko naap
+Dialogue: 0,0:05:19.60,0:05:21.09,Default,,0,0,0,,kar pata lagana ki woh cheez
+Dialogue: 0,0:05:21.09,0:05:22.26,Default,,0,0,0,,kitne saal purani hai.
+Dialogue: 0,0:05:22.71,0:05:24.57,Default,,0,0,0,,Nateeja aaya ki Great Zimbabwe ka
+Dialogue: 0,0:05:24.57,0:05:26.25,Default,,0,0,0,,asli nirmaan 11vi se 15vi sadi
+Dialogue: 0,0:05:26.25,0:05:26.81,Default,,0,0,0,,ke beech hua,
+Dialogue: 0,0:05:26.81,0:05:28.68,Default,,0,0,0,,yaani wahi daur jab yahan Shona
+Dialogue: 0,0:05:28.68,0:05:30.36,Default,,0,0,0,,logon ke purvaj base hue the.
+Dialogue: 0,0:05:30.81,0:05:31.90,Default,,0,0,0,,UNESCO ke mutabiq,
+Dialogue: 0,0:05:31.90,0:05:33.63,Default,,0,0,0,,ise Iron Age ke Bantu logon
+Dialogue: 0,0:05:33.63,0:05:34.10,Default,,0,0,0,,ne basaya,
+Dialogue: 0,0:05:34.10,0:05:35.35,Default,,0,0,0,,jo aaj ke Shona logon ke
+Dialogue: 0,0:05:35.35,0:05:35.82,Default,,0,0,0,,purvaj the;
+Dialogue: 0,0:05:35.82,0:05:37.23,Default,,0,0,0,,Iron Age yaani woh daur jab
+Dialogue: 0,0:05:37.23,0:05:38.64,Default,,0,0,0,,log loha banana jaante the.
+Dialogue: 0,0:05:39.09,0:05:39.69,Default,,0,0,0,,Ab khudai,
+Dialogue: 0,0:05:39.69,0:05:40.88,Default,,0,0,0,,vigyan aur kitaabein,
+Dialogue: 0,0:05:40.88,0:05:42.07,Default,,0,0,0,,teeno ek taraf thi.
+Dialogue: 0,0:05:42.07,0:05:44.26,Default,,0,0,0,,Lekin kahani ka sabse kadwa mod
+Dialogue: 0,0:05:44.26,0:05:45.26,Default,,0,0,0,,abhi baaki tha,
+Dialogue: 0,0:05:45.26,0:05:46.45,Default,,0,0,0,,kyunki sach saamne tha,
+Dialogue: 0,0:05:46.45,0:05:48.44,Default,,0,0,0,,phir bhi use dabane ki koshish
+Dialogue: 0,0:05:48.44,0:05:48.64,Default,,0,0,0,,hui.
+Dialogue: 0,0:05:49.09,0:05:51.41,Default,,0,0,0,,Peter Garlake Rhodesia ke Inspector of
+Dialogue: 0,0:05:51.41,0:05:52.13,Default,,0,0,0,,Monuments the,
+Dialogue: 0,0:05:52.13,0:05:54.09,Default,,0,0,0,,yaani desh ke purane smaarakon ki
+Dialogue: 0,0:05:54.09,0:05:55.16,Default,,0,0,0,,dekhbhaal ke zimmedaar,
+Dialogue: 0,0:05:55.16,0:05:56.95,Default,,0,0,0,,aur Great Zimbabwe par unki research
+Dialogue: 0,0:05:56.95,0:05:58.02,Default,,0,0,0,,seedhi baat karti thi.
+Dialogue: 0,0:05:58.47,0:06:00.01,Default,,0,0,0,,Unki baat ek line ki thi:
+Dialogue: 0,0:06:00.01,0:06:01.55,Default,,0,0,0,,yeh shahar aaspaas ke aaj ke
+Dialogue: 0,0:06:01.55,0:06:02.90,Default,,0,0,0,,logon ke purvajon ne,
+Dialogue: 0,0:06:02.90,0:06:04.24,Default,,0,0,0,,Shona logon ne banaya,
+Dialogue: 0,0:06:04.24,0:06:06.36,Default,,0,0,0,,kisi bahar ki sabhyata ne nahi.
+Dialogue: 0,0:06:06.81,0:06:08.89,Default,,0,0,0,,Lekin Rhodesia ki sarkar is research
+Dialogue: 0,0:06:08.89,0:06:09.65,Default,,0,0,0,,ke khilaaf thi.
+Dialogue: 0,0:06:09.65,0:06:11.55,Default,,0,0,0,,Garlake par dabaav aaya ki sabut
+Dialogue: 0,0:06:11.55,0:06:12.31,Default,,0,0,0,,ko dabaya jaye,
+Dialogue: 0,0:06:12.31,0:06:13.26,Default,,0,0,0,,baat ko kaata jaye,
+Dialogue: 0,0:06:13.26,0:06:14.59,Default,,0,0,0,,aur woh sach chhapne na diya
+Dialogue: 0,0:06:14.59,0:06:14.78,Default,,0,0,0,,jaye.
+Dialogue: 0,0:06:15.23,0:06:16.47,Default,,0,0,0,,Garlake ne istifa diya,
+Dialogue: 0,0:06:16.47,0:06:18.02,Default,,0,0,0,,aur 1970 mein unhe woh desh
+Dialogue: 0,0:06:18.02,0:06:18.64,Default,,0,0,0,,chhodna pada,
+Dialogue: 0,0:06:18.64,0:06:20.19,Default,,0,0,0,,jiske sabse bade smaarak ka sach
+Dialogue: 0,0:06:20.19,0:06:22.04,Default,,0,0,0,,unhone apni research se nikala tha.
+Dialogue: 0,0:06:22.49,0:06:24.30,Default,,0,0,0,,Pehle ek kitaab ne banane walon
+Dialogue: 0,0:06:24.30,0:06:24.96,Default,,0,0,0,,ka naam badla,
+Dialogue: 0,0:06:24.96,0:06:26.44,Default,,0,0,0,,phir ek curator ne zameen khod
+Dialogue: 0,0:06:26.44,0:06:27.26,Default,,0,0,0,,kar sabut phenka,
+Dialogue: 0,0:06:27.26,0:06:28.57,Default,,0,0,0,,aur ab sach bolne wale ko
+Dialogue: 0,0:06:28.57,0:06:30.05,Default,,0,0,0,,hi bahar ka raasta dikha diya
+Dialogue: 0,0:06:30.05,0:06:30.22,Default,,0,0,0,,gaya.
+Dialogue: 0,0:06:30.67,0:06:32.01,Default,,0,0,0,,Par sach ko dabaya ja sakta
+Dialogue: 0,0:06:32.01,0:06:32.17,Default,,0,0,0,,tha,
+Dialogue: 0,0:06:32.17,0:06:32.84,Default,,0,0,0,,mitaya nahi,
+Dialogue: 0,0:06:32.84,0:06:34.18,Default,,0,0,0,,kyunki woh ab kai khudaiyon mein
+Dialogue: 0,0:06:34.18,0:06:35.19,Default,,0,0,0,,likha ja chuka tha.
+Dialogue: 0,0:06:35.19,0:06:36.36,Default,,0,0,0,,Aur jab yeh jhagda thama,
+Dialogue: 0,0:06:36.36,0:06:38.03,Default,,0,0,0,,tab vigyan ke andar asli bahas
+Dialogue: 0,0:06:38.03,0:06:38.54,Default,,0,0,0,,shuru hui.
+Dialogue: 0,0:06:38.99,0:06:40.71,Default,,0,0,0,,Ab sawaal yeh nahi ki shahar
+Dialogue: 0,0:06:40.71,0:06:41.48,Default,,0,0,0,,kisne banaya.
+Dialogue: 0,0:06:41.48,0:06:43.20,Default,,0,0,0,,Sawaal yeh hai ki apne sabse
+Dialogue: 0,0:06:43.20,0:06:44.93,Default,,0,0,0,,bade daur mein yahan kitne log
+Dialogue: 0,0:06:44.93,0:06:45.50,Default,,0,0,0,,rehte the,
+Dialogue: 0,0:06:45.50,0:06:46.85,Default,,0,0,0,,aur is par experts ek raay
+Dialogue: 0,0:06:46.85,0:06:47.42,Default,,0,0,0,,nahi hain.
+Dialogue: 0,0:06:47.87,0:06:49.61,Default,,0,0,0,,Purane andaaze kehte the ki apne
+Dialogue: 0,0:06:49.61,0:06:51.05,Default,,0,0,0,,sabse bade daur mein Great Zimbabwe
+Dialogue: 0,0:06:51.05,0:06:52.21,Default,,0,0,0,,mein lagbhag 20,000 log rehte the,
+Dialogue: 0,0:06:52.21,0:06:53.80,Default,,0,0,0,,aur yahi number saalon tak kitaabon
+Dialogue: 0,0:06:53.80,0:06:54.52,Default,,0,0,0,,mein chalta raha.
+Dialogue: 0,0:06:54.98,0:06:56.45,Default,,0,0,0,,Lekin ek nayi study ne basti
+Dialogue: 0,0:06:56.45,0:06:57.76,Default,,0,0,0,,ka phailaav naap kar kaha ki
+Dialogue: 0,0:06:57.76,0:06:59.56,Default,,0,0,0,,aabaadi 10,000 se upar kabhi nahi
+Dialogue: 0,0:06:59.56,0:06:59.72,Default,,0,0,0,,gayi.
+Dialogue: 0,0:06:59.72,0:07:01.19,Default,,0,0,0,,Kaagaz par shahar aadha ho gaya,
+Dialogue: 0,0:07:01.19,0:07:02.50,Default,,0,0,0,,aur bahas abhi khuli hai.
+Dialogue: 0,0:07:02.95,0:07:04.36,Default,,0,0,0,,Doosra jhagda aur dilchasp hai.
+Dialogue: 0,0:07:04.36,0:07:06.28,Default,,0,0,0,,Aaj ke South Africa mein Mapungubwe
+Dialogue: 0,0:07:06.28,0:07:07.69,Default,,0,0,0,,naam ka ek aur bada patthar
+Dialogue: 0,0:07:07.69,0:07:08.39,Default,,0,0,0,,ka kendra tha,
+Dialogue: 0,0:07:08.39,0:07:09.79,Default,,0,0,0,,Great Zimbabwe ka padosi,
+Dialogue: 0,0:07:09.79,0:07:11.02,Default,,0,0,0,,aur shayad usse purana.
+Dialogue: 0,0:07:11.47,0:07:13.36,Default,,0,0,0,,Purani khudaiyon ke hisaab se Mapungubwe
+Dialogue: 0,0:07:13.36,0:07:13.79,Default,,0,0,0,,pehle aaya,
+Dialogue: 0,0:07:13.79,0:07:15.39,Default,,0,0,0,,aur Great Zimbabwe 1300 ke baad
+Dialogue: 0,0:07:15.39,0:07:17.13,Default,,0,0,0,,uski jagah lene wala agla bada
+Dialogue: 0,0:07:17.13,0:07:17.71,Default,,0,0,0,,kendra bana.
+Dialogue: 0,0:07:18.16,0:07:20.15,Default,,0,0,0,,Lekin naye radiocarbon hisaab kehte hain
+Dialogue: 0,0:07:20.15,0:07:21.65,Default,,0,0,0,,ki dono kendra kuch samay tak
+Dialogue: 0,0:07:21.65,0:07:22.65,Default,,0,0,0,,saath saath badh rahe the,
+Dialogue: 0,0:07:22.65,0:07:23.64,Default,,0,0,0,,ek ke baad ek nahi,
+Dialogue: 0,0:07:23.64,0:07:24.64,Default,,0,0,0,,balki ek hi daur mein.
+Dialogue: 0,0:07:25.09,0:07:26.12,Default,,0,0,0,,Agar yeh sahi hai,
+Dialogue: 0,0:07:26.12,0:07:27.68,Default,,0,0,0,,toh is ilaake mein ek nahi,
+Dialogue: 0,0:07:27.68,0:07:29.06,Default,,0,0,0,,do patthar ke kendra ek saath
+Dialogue: 0,0:07:29.06,0:07:29.75,Default,,0,0,0,,jee rahe the.
+Dialogue: 0,0:07:29.75,0:07:31.30,Default,,0,0,0,,Aur yahin se woh sawaal khulta
+Dialogue: 0,0:07:31.30,0:07:32.85,Default,,0,0,0,,hai jiska jawab shayad kabhi na
+Dialogue: 0,0:07:32.85,0:07:33.19,Default,,0,0,0,,mile.
+Dialogue: 0,0:07:33.64,0:07:35.06,Default,,0,0,0,,Shuru mein ek baat kahi thi:
+Dialogue: 0,0:07:35.06,0:07:36.48,Default,,0,0,0,,Great Zimbabwe ke kuch raaz ab
+Dialogue: 0,0:07:36.48,0:07:37.73,Default,,0,0,0,,kabhi nahi khulenge.
+Dialogue: 0,0:07:37.73,0:07:39.50,Default,,0,0,0,,Iski ek badi wajah woh mitti
+Dialogue: 0,0:07:39.50,0:07:39.68,Default,,0,0,0,,hai,
+Dialogue: 0,0:07:39.68,0:07:40.75,Default,,0,0,0,,jo Hall ne khod kar phenk
+Dialogue: 0,0:07:40.75,0:07:40.93,Default,,0,0,0,,di.
+Dialogue: 0,0:07:41.38,0:07:42.58,Default,,0,0,0,,Us daur ka yahan ke logon
+Dialogue: 0,0:07:42.58,0:07:43.94,Default,,0,0,0,,ka koi likha hua record nahi
+Dialogue: 0,0:07:43.94,0:07:44.25,Default,,0,0,0,,bacha,
+Dialogue: 0,0:07:44.25,0:07:45.75,Default,,0,0,0,,toh unki kahani sirf zameen ki
+Dialogue: 0,0:07:45.75,0:07:46.51,Default,,0,0,0,,paraton mein thi,
+Dialogue: 0,0:07:46.51,0:07:47.87,Default,,0,0,0,,aur woh paratein kai jagah gayab
+Dialogue: 0,0:07:47.87,0:07:48.47,Default,,0,0,0,,ho chuki hain.
+Dialogue: 0,0:07:48.92,0:07:50.62,Default,,0,0,0,,Isliye aaj koi nahi jaanta ki
+Dialogue: 0,0:07:50.62,0:07:52.12,Default,,0,0,0,,yahan ke raajaaon ke naam kya
+Dialogue: 0,0:07:52.12,0:07:52.31,Default,,0,0,0,,the,
+Dialogue: 0,0:07:52.31,0:07:54.00,Default,,0,0,0,,kaun kiske baad gaddi par baitha,
+Dialogue: 0,0:07:54.00,0:07:55.89,Default,,0,0,0,,aur shahar ki rasmein kaise chalti
+Dialogue: 0,0:07:55.89,0:07:56.08,Default,,0,0,0,,thi.
+Dialogue: 0,0:07:56.53,0:07:58.35,Default,,0,0,0,,Great Enclosure ke andar ek gol
+Dialogue: 0,0:07:58.35,0:07:59.26,Default,,0,0,0,,meenar khadi hai,
+Dialogue: 0,0:07:59.26,0:08:00.89,Default,,0,0,0,,neeche chaudi aur upar patli,
+Dialogue: 0,0:08:00.89,0:08:02.71,Default,,0,0,0,,jise conical tower kehte hain.
+Dialogue: 0,0:08:02.71,0:08:03.63,Default,,0,0,0,,Woh kis liye bani,
+Dialogue: 0,0:08:03.63,0:08:05.45,Default,,0,0,0,,iska pakka jawab kisi ke paas
+Dialogue: 0,0:08:05.45,0:08:05.81,Default,,0,0,0,,nahi.
+Dialogue: 0,0:08:06.26,0:08:07.40,Default,,0,0,0,,Aur shahar khaali kyun hua?
+Dialogue: 0,0:08:07.40,0:08:09.18,Default,,0,0,0,,Kuch itihaaskaar kehte hain zameen thak
+Dialogue: 0,0:08:09.18,0:08:10.16,Default,,0,0,0,,gayi aur sookha pada,
+Dialogue: 0,0:08:10.16,0:08:11.94,Default,,0,0,0,,doosre kehte hain sone aur haathi-daant
+Dialogue: 0,0:08:11.94,0:08:13.57,Default,,0,0,0,,ka vyapaar uttar ki taraf khisak
+Dialogue: 0,0:08:13.57,0:08:13.73,Default,,0,0,0,,gaya.
+Dialogue: 0,0:08:14.18,0:08:15.90,Default,,0,0,0,,Jawab shayad un paraton mein tha.
+Dialogue: 0,0:08:15.90,0:08:17.04,Default,,0,0,0,,Ab sirf andaaze hain,
+Dialogue: 0,0:08:17.04,0:08:18.95,Default,,0,0,0,,aur yahi is kahani ka sabse
+Dialogue: 0,0:08:18.95,0:08:19.71,Default,,0,0,0,,dardnaak sach hai:
+Dialogue: 0,0:08:19.71,0:08:20.29,Default,,0,0,0,,sabut tha,
+Dialogue: 0,0:08:20.29,0:08:21.81,Default,,0,0,0,,aur use jaan boojh kar hataya
+Dialogue: 0,0:08:21.81,0:08:22.00,Default,,0,0,0,,gaya.
+Dialogue: 0,0:08:22.45,0:08:23.99,Default,,0,0,0,,Aaj Great Zimbabwe UNESCO ki World
+Dialogue: 0,0:08:23.99,0:08:25.06,Default,,0,0,0,,Heritage List mein hai.
+Dialogue: 0,0:08:25.06,0:08:27.06,Default,,0,0,0,,1986 mein UNESCO ne ise Shona
+Dialogue: 0,0:08:27.06,0:08:28.60,Default,,0,0,0,,logon ki Bantu sabhyata ki ek
+Dialogue: 0,0:08:28.60,0:08:29.82,Default,,0,0,0,,anokhi gawahi kaha.
+Dialogue: 0,0:08:30.28,0:08:32.06,Default,,0,0,0,,Aur UNESCO apne parichay mein Sheba
+Dialogue: 0,0:08:32.06,0:08:33.84,Default,,0,0,0,,ki Rani wali purani kahani bhi
+Dialogue: 0,0:08:33.84,0:08:34.29,Default,,0,0,0,,likhta hai,
+Dialogue: 0,0:08:34.29,0:08:35.63,Default,,0,0,0,,lekin ek kahani ke roop mein,
+Dialogue: 0,0:08:35.63,0:08:36.67,Default,,0,0,0,,sabut ke roop mein nahi.
+Dialogue: 0,0:08:37.12,0:08:38.52,Default,,0,0,0,,Wahan jaane wala aaj bhi us
+Dialogue: 0,0:08:38.52,0:08:39.92,Default,,0,0,0,,bade gol ghere ki deewar ke
+Dialogue: 0,0:08:39.92,0:08:40.70,Default,,0,0,0,,saath chal sakta hai,
+Dialogue: 0,0:08:40.70,0:08:42.41,Default,,0,0,0,,bina gaare ke granite ke patthar,
+Dialogue: 0,0:08:42.41,0:08:43.81,Default,,0,0,0,,jo sadiyon se waise hi khade
+Dialogue: 0,0:08:43.81,0:08:43.97,Default,,0,0,0,,hain.
+Dialogue: 0,0:08:44.42,0:08:46.17,Default,,0,0,0,,Pahadi wale hisse ki khudai mein
+Dialogue: 0,0:08:46.17,0:08:47.44,Default,,0,0,0,,6 patthar ke khambe mile,
+Dialogue: 0,0:08:47.44,0:08:49.19,Default,,0,0,0,,jinke sire par chidiyaan tarashi thi,
+Dialogue: 0,0:08:49.19,0:08:50.79,Default,,0,0,0,,soapstone yaani naram patthar ki,
+Dialogue: 0,0:08:50.79,0:08:52.22,Default,,0,0,0,,jinhe Zimbabwe Birds kehte hain.
+Dialogue: 0,0:08:52.67,0:08:54.13,Default,,0,0,0,,Yeh rasmon ki jagah par khadi
+Dialogue: 0,0:08:54.13,0:08:54.45,Default,,0,0,0,,milin,
+Dialogue: 0,0:08:54.45,0:08:56.23,Default,,0,0,0,,aur inhe purvajon ki shahi shakti
+Dialogue: 0,0:08:56.23,0:08:58.01,Default,,0,0,0,,ke pavitra nishaan maana jaata hai,
+Dialogue: 0,0:08:58.01,0:08:59.63,Default,,0,0,0,,banane walon ki apni pehchaan,
+Dialogue: 0,0:08:59.63,0:09:00.77,Default,,0,0,0,,unke apne haathon se.
+Dialogue: 0,0:09:01.22,0:09:02.72,Default,,0,0,0,,Peter Garlake ne jo kaha tha,
+Dialogue: 0,0:09:02.72,0:09:04.06,Default,,0,0,0,,aaj wahi baat UNESCO ki list
+Dialogue: 0,0:09:04.06,0:09:04.66,Default,,0,0,0,,mein likhi hai.
+Dialogue: 0,0:09:04.66,0:09:05.71,Default,,0,0,0,,Jis sach ke liye unhe desh
+Dialogue: 0,0:09:05.71,0:09:06.31,Default,,0,0,0,,chhodna pada,
+Dialogue: 0,0:09:06.31,0:09:07.65,Default,,0,0,0,,wahi ab is jagah ki pehchaan
+Dialogue: 0,0:09:07.65,0:09:07.80,Default,,0,0,0,,hai.
+Dialogue: 0,0:09:08.25,0:09:09.68,Default,,0,0,0,,Sheba ki Rani aur Ophir ka
+Dialogue: 0,0:09:09.68,0:09:11.10,Default,,0,0,0,,sona ek kahani ke roop mein
+Dialogue: 0,0:09:11.10,0:09:12.21,Default,,0,0,0,,sunaye jaate rahenge.
+Dialogue: 0,0:09:12.21,0:09:14.11,Default,,0,0,0,,Lekin in deewaron ko banane wale
+Dialogue: 0,0:09:14.11,0:09:15.38,Default,,0,0,0,,haath ab apne asli naam se
+Dialogue: 0,0:09:15.38,0:09:16.17,Default,,0,0,0,,jaane jaate hain.
+Dialogue: 0,0:09:16.62,0:09:18.46,Default,,0,0,0,,Woh haath Shona logon ke purvajon
+Dialogue: 0,0:09:18.46,0:09:18.83,Default,,0,0,0,,ke the,
+Dialogue: 0,0:09:18.83,0:09:20.86,Default,,0,0,0,,jinhone bina gaare ke patthar par
+Dialogue: 0,0:09:20.86,0:09:22.52,Default,,0,0,0,,patthar rakh kar ek shahar khada
+Dialogue: 0,0:09:22.52,0:09:22.71,Default,,0,0,0,,kiya,
+Dialogue: 0,0:09:22.71,0:09:24.36,Default,,0,0,0,,aur use kai peedhiyon tak apna
+Dialogue: 0,0:09:24.36,0:09:25.29,Default,,0,0,0,,ghar banaye rakha.
+Dialogue: 0,0:09:25.74,0:09:26.56,Default,,0,0,0,,Toh sawaal aapse:
+Dialogue: 0,0:09:26.56,0:09:28.37,Default,,0,0,0,,agar aapke shahar ka itihaas koi
+Dialogue: 0,0:09:28.37,0:09:29.36,Default,,0,0,0,,bahar wala likhe,
+Dialogue: 0,0:09:29.36,0:09:31.01,Default,,0,0,0,,toh aap kis par bharosa karoge,
+Dialogue: 0,0:09:31.01,0:09:32.00,Default,,0,0,0,,uski kahani par,
+Dialogue: 0,0:09:32.00,0:09:33.48,Default,,0,0,0,,ya apni zameen ki mitti par?
