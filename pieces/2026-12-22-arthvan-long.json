@@ -624,7 +624,8 @@
  "publish_day": "2026-12-22",
  "reasons": [
   "script written; waiting for the founder's yes until 21 Dec 07:30 UTC, then it is voiced and painted as written",
-  "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: picture-words: Visual depicts Indian temples and a crate marked 'ASI 1958' instead of African archaeological survey. -> Replace with historically accurate imagery of Great Zimbabwe excavations.; picture-words: Artwork shows an excavated slab inscribed with Devanagari text alongside Indian temple architecture. -> Replace with artwork showing Phoenician or African artifacts and masonry.; picture-words: Illustration shows an Indian temple gateway and a Ganesha idol rather than an African setting. -> Use artwork showing African terrain or historical ruins.; picture-words: Dig scene shows a Nandi statue and Hindu temple structures in the background. -> Replace with visuals representing the Great Enclosure excavations.; picture-words: Depiction of the hill complex features South Indian temple gopurams. -> Show stone wall ruins consistent with Great Zimbabwe architecture.; picture-words: Map il"
+  "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: picture-words: Visual depicts Indian temples and a crate marked 'ASI 1958' instead of African archaeological survey. -> Replace with historically accurate imagery of Great Zimbabwe excavations.; picture-words: Artwork shows an excavated slab inscribed with Devanagari text alongside Indian temple architecture. -> Replace with artwork showing Phoenician or African artifacts and masonry.; picture-words: Illustration shows an Indian temple gateway and a Ganesha idol rather than an African setting. -> Use artwork showing African terrain or historical ruins.; picture-words: Dig scene shows a Nandi statue and Hindu temple structures in the background. -> Replace with visuals representing the Great Enclosure excavations.; picture-words: Depiction of the hill complex features South Indian temple gopurams. -> Show stone wall ruins consistent with Great Zimbabwe architecture.; picture-words: Map il",
+  "audit 6/10: Indian temples and script in an African story; every picture re-prompted by Claude"
  ],
  "script": {
   "captions": {
@@ -715,7 +716,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, low angle: a man in 1960s khaki field clothes stands at the foot of a towering curved mortarless granite wall at Great Zimbabwe, palm pressed on the stones, looking up as storm clouds roll in, warm late light; lower fifth dry grass.",
+     "prompt": "Photorealistic, low angle: a man in 1960s khaki field clothes stands at the foot of a towering curved mortarless granite wall at Great Zimbabwe, palm pressed on the stones, looking up as storm clouds roll in, warm late light; lower fifth dry grass. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Great Zimbabwe ki 11 metre tak oonchi patthar ki deewarein kisi videshi ne nahi, Africa ke apne logon ne banayi thi. Aur yeh sach kehne ki keemat ek aadmi ne desh chhod kar chukaayi."
@@ -727,7 +728,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: a 1960s archaeologist in a dusty field shirt kneels in a shallow trench beside granite ruins, brushing soil off a pottery shard, face in concentration, Zimbabwe highland bush behind; lower fifth bare earth.",
+     "prompt": "Photorealistic: a 1960s archaeologist in a dusty field shirt kneels in a shallow trench beside granite ruins, brushing soil off a pottery shard, face in concentration, Zimbabwe highland bush behind; lower fifth bare earth. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Unka naam tha Peter Garlake, Rhodesia mein purane smaarakon ke inspector, aur unki research saaf kehti thi ki yeh shahar Shona logon ke purvajon ne khada kiya."
@@ -739,7 +740,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, 1970: a man carries a worn leather suitcase out of a plain colonial-era office building in southern Africa, papers tucked under his arm, seen from the side at dusk; lower fifth empty pavement. Show a white man in his thirties in a 1970-era suit carrying a suitcase out of a colonial-style building in Salisbury, Rhodesia.",
+     "prompt": "Photorealistic, 1970: a man carries a worn leather suitcase out of a plain colonial-era office building in southern Africa, papers tucked under his arm, seen from the side at dusk; lower fifth empty pavement. Show a white man in his thirties in a 1970-era suit carrying a suitcase out of a colonial-style building in Salisbury, Rhodesia. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Lekin Rhodesia ki sarkar ko yeh research manzoor nahi thi, dabaav badhta gaya, aur 1970 mein Garlake ko apna kaam aur woh desh, dono chhodne pade."
@@ -751,7 +752,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: an empty 1960s government office desk with a typewriter, a stack of excavation report folders and a closed door, late afternoon light through blinds, no readable text; lower fifth wooden floor.",
+     "prompt": "Photorealistic: an empty 1960s government office desk with a typewriter, a stack of excavation report folders and a closed door, late afternoon light through blinds, no readable text; lower fifth wooden floor. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Ek inspector ka kaam hota hai smaarak ka sach batana, lekin yahan sach batana hi gunaah ban gaya, kyunki is shahar par ek doosri kahani pehle se chal rahi thi."
@@ -764,7 +765,7 @@
     "label": "legend",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: a Victorian parlour with an oil painting of a legendary queen's caravan leaving a stone city hanging above a table of rolled old maps, candles burning, no readable writing; lower fifth patterned carpet.",
+     "prompt": "Photorealistic: a Victorian parlour with an oil painting of a legendary queen's caravan leaving a stone city hanging above a table of rolled old maps, candles burning, no readable writing; lower fifth patterned carpet. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Woh kahani kehti thi ki yeh patthar ka shahar Sheba ki Rani ki rajdhani tha, ya samundar paar se aaye kisi purane vyapaari logon ka banaya hua."
@@ -777,7 +778,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic aerial view of the Great Zimbabwe ruins at golden hour: the elliptical Great Enclosure in the valley and the stone hill complex above, long shadows; lower fifth green-brown valley floor.",
+     "prompt": "Photorealistic aerial view of the Great Zimbabwe ruins at golden hour: the elliptical Great Enclosure in the valley and the stone hill complex above, long shadows; lower fifth green-brown valley floor. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Toh asli kahani yeh hai: Africa ka ek shahar, jiske banane walon ka naam hi unse cheen liya gaya, aur kaise khudai ki mitti ne woh naam wapas dilaya."
@@ -789,7 +790,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic close view of a trench wall showing bands of soil, ash and charcoal, with a raw gap where the upper layers have been crudely hacked away, harsh noon light; lower fifth loose dirt.",
+     "prompt": "Photorealistic close view of a trench wall showing bands of soil, ash and charcoal, with a raw gap where the upper layers have been crudely hacked away, harsh noon light; lower fifth loose dirt. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Aur aakhir mein woh hissa bhi aayega jo sabse zyada chubhta hai: is shahar ke kuch raaz ab kabhi nahi khulenge, aur unhe kisne mitaya, uska naam bhi."
@@ -801,7 +802,7 @@
     "label": "legend",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: an old leather-bound book lying open on a wooden table in a dim Victorian study, a candle beside it, an antique globe behind, no readable text; lower fifth tabletop.",
+     "prompt": "Photorealistic: an old leather-bound book lying open on a wooden table in a dim Victorian study, a candle beside it, an antique globe behind, no readable text; lower fifth tabletop. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Par woh doosri kahani aayi kahan se, aur ise sach maanne wale kaun the? Uska dhaaga ek bahut purane granth ki sirf ek line se judta hai."
@@ -814,7 +815,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic wide view of a granite hill with boulders and stone walls woven between them, and below in the valley a great curved enclosure wall, Zimbabwe savanna, morning haze; lower fifth grass. Show the rocky hill complex in the background and, separate in the valley below it, the large elliptical dry-stone Great Enclosure with its conical tower.",
+     "prompt": "Photorealistic wide view of a granite hill with boulders and stone walls woven between them, and below in the valley a great curved enclosure wall, Zimbabwe savanna, morning haze; lower fifth grass. Show the rocky hill complex in the background and, separate in the valley below it, the large elliptical dry-stone Great Enclosure with its conical tower. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Pehle yeh shahar. Africa ke dakshini hisse ki ek ghaati, ek chattaani pahadi, aur uske neeche ek bada gol ghera, jise aaj Great Enclosure kehte hain, shahar ka sabse bada ghera."
@@ -827,7 +828,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic macro view of a dry-stone granite wall: neat courses of dressed rectangular granite blocks fitted with no mortar, lichen, a chevron pattern near the top, side light; lower fifth wall base and soil.",
+     "prompt": "Photorealistic macro view of a dry-stone granite wall: neat courses of dressed rectangular granite blocks fitted with no mortar, lichen, a chevron pattern near the top, side light; lower fifth wall base and soil. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Aur yahan sabse hairat ki baat: in deewaron mein na gaara hai na cement, sirf tarashe hue granite ke patthar, ek ke upar ek, itni safai se jode hue."
@@ -840,7 +841,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, 1890s: European travellers in pith helmets and wool coats on horseback halt at the edge of overgrown stone ruins in the southern African bush, one pointing; lower fifth tall grass.",
+     "prompt": "Photorealistic, 1890s: European travellers in pith helmets and wool coats on horseback halt at the edge of overgrown stone ruins in the southern African bush, one pointing; lower fifth tall grass. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Jab Europe se aaye log pehli baar in khandharon tak pahunche, toh unhone inke banane walon ki talash aaspaas ke gaon mein nahi, purani kitaabon mein shuru ki."
@@ -853,7 +854,7 @@
     "label": "scripture",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, ancient Near East: wooden sailing ships moored in a sunlit Red Sea harbour, workers in ancient tunics carrying heavy chests ashore, a distant royal procession seen from behind; lower fifth calm water.",
+     "prompt": "Photorealistic, ancient Near East: wooden sailing ships moored in a sunlit Red Sea harbour, workers in ancient tunics carrying heavy chests ashore, a distant royal procession seen from behind; lower fifth calm water. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Hebrew Bible ki Raajaaon wali kitaab mein ek line hai: 'Woh Ophir gaye, wahan se 420 talent sona laaye, aur Raja Solomon ko diya.'"
@@ -866,7 +867,7 @@
     "label": "scripture",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic close view of heaps of rough gold ingots and gold dust on woven mats in an ancient storehouse, bronze balance scales beside them, warm lamp light; lower fifth earthen floor.",
+     "prompt": "Photorealistic close view of heaps of rough gold ingots and gold dust on woven mats in an ancient storehouse, bronze balance scales beside them, warm lamp light; lower fifth earthen floor. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Talent yaani us zamane mein vazan ka ek bada naap, toh yeh dher saara sona tha. Aur Ophir? Granth ise door ka desh batata hai, iska pata nahi likhta."
@@ -879,7 +880,7 @@
     "label": "legend",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, 1890s: European gentlemen in a smoky lecture room lean over a large hand-drawn map and a sketch of stone ruins, one tapping it, gas lamps, no readable text; lower fifth floorboards.",
+     "prompt": "Photorealistic, 1890s: European gentlemen in a smoky lecture room lean over a large hand-drawn map and a sketch of stone ruins, one tapping it, gas lamps, no readable text; lower fifth floorboards. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Bas yahin se kahani ne pankh pakde. Purani cheezon ke kuch Europe ke shaukeen khojkaaron ne kaha, yahi Ophir hai, aur in deewaron ke peeche Bible ke zamane ke log hain."
@@ -891,7 +892,7 @@
     "label": "legend",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: an old Bible open on a wooden lectern in a quiet stone room lit by a window, a small granite fragment resting beside it, calm respectful mood, no readable letters; lower fifth stone floor.",
+     "prompt": "Photorealistic: an old Bible open on a wooden lectern in a quiet stone room lit by a window, a small granite fragment resting beside it, calm respectful mood, no readable letters; lower fifth stone floor. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Dhyaan rahe, Bible ki line apni jagah hai aur aastha apni jagah. Asli sawaal sirf yeh tha ki us line ka Zimbabwe ki in deewaron se koi rishta hai bhi ya nahi."
@@ -903,7 +904,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, 1890s: an iron shovel driven into red earth at the foot of a crumbling granite wall, a pith helmet hanging on the handle, afternoon heat haze; lower fifth soil.",
+     "prompt": "Photorealistic, 1890s: an iron shovel driven into red earth at the foot of a crumbling granite wall, a pith helmet hanging on the handle, afternoon heat haze; lower fifth soil. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Is sawaal ka faisla ab phawde ko karna tha. Aur jo pehla khojkar phawda lekar yahan pahuncha, uska jawab is kahani ko aur mazboot karne wala tha."
@@ -915,7 +916,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, 1890s: a bearded explorer in a pith helmet seen from behind directs labourers lifting stones inside overgrown granite ruins, dust in the air; lower fifth disturbed ground. Show an 1891 Victorian explorer with African workers digging among the uncarved, mortarless granite dry-stone walls of Great Zimbabwe in African savanna.",
+     "prompt": "Photorealistic, 1890s: a bearded explorer in a pith helmet seen from behind directs labourers lifting stones inside overgrown granite ruins, dust in the air; lower fifth disturbed ground. Show an 1891 Victorian explorer with African workers digging among the uncarved, mortarless granite dry-stone walls of Great Zimbabwe in African savanna. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "1891 mein British khojkar James Theodore Bent Great Zimbabwe pahunche, khandharon mein khudai ki, aur jo dekha use ek kitaab ki shakal di."
@@ -927,7 +928,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: a Victorian print shop, freshly bound copies of a thick travel book stacked on a bench, engraved pictures of ruins drying on lines, no readable text; lower fifth wooden floor.",
+     "prompt": "Photorealistic: a Victorian print shop, freshly bound copies of a thick travel book stacked on a bench, engraved pictures of ruins drying on lines, no readable text; lower fifth wooden floor. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Agle saal kitaab chhapi, The Ruined Cities of Mashonaland, aur usme Bent ne likha ki yeh khandhar Phoenician ya Arab logon ko banane wala batate hain."
@@ -939,7 +940,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, ancient Mediterranean: a Phoenician cargo ship with a striped sail leaving a busy stone harbour, merchants loading clay amphorae, bright blue sea; lower fifth water.",
+     "prompt": "Photorealistic, ancient Mediterranean: a Phoenician cargo ship with a striped sail leaving a busy stone harbour, merchants loading clay amphorae, bright blue sea; lower fifth water. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Phoenician yaani Bhoomadhya Saagar ke kinare ke purane vyapaari jahaazi log, jo Africa ke is hisse se bahut door rehte the, aur Arab bhi samundar paar ke."
@@ -951,7 +952,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, 1890s: a village of round thatched huts near granite ruins, women grinding grain and children watching European visitors pass at a distance; lower fifth beaten earth.",
+     "prompt": "Photorealistic, 1890s: a village of round thatched huts near granite ruins, women grinding grain and children watching European visitors pass at a distance; lower fifth beaten earth. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Matlab jis zameen par yeh deewarein khadi thi, wahan ke logon ko Bent ne banane walon ki list se hi bahar kar diya, aur yeh baat door door tak phaili."
@@ -963,7 +964,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: a lone figure in colonial clothes stands on a rubble heap inside the ruins at sunset, a long shadow falling across the stone walls, ominous mood; lower fifth rubble. Show the dry-stone walls of Great Zimbabwe at dusk with a lone early-1900s colonial figure.",
+     "prompt": "Photorealistic: a lone figure in colonial clothes stands on a rubble heap inside the ruins at sunset, a long shadow falling across the stone walls, ominous mood; lower fifth rubble. Show the dry-stone walls of Great Zimbabwe at dusk with a lone early-1900s colonial figure. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Yeh pehla qadam tha, ek kitaab ne asli banane walon ka naam badal diya. Lekin agla qadam isse kahin bura tha, kyunki ab khud zameen badli jaane wali thi."
@@ -976,7 +977,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, 1902: inside the curved granite walls of the Great Enclosure, workers shovel dark earth into wheelbarrows and dump it over the wall, dust clouds, harsh sun; lower fifth dirt.",
+     "prompt": "Photorealistic, 1902: inside the curved granite walls of the Great Enclosure, workers shovel dark earth into wheelbarrows and dump it over the wall, dust clouds, harsh sun; lower fifth dirt. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Kya koi aadmi jaan boojh kar itihaas ka sabut zameen se khod kar phenk sakta hai? Africa ke patthar ke shahar Great Zimbabwe mein theek yahi hua tha."
@@ -989,7 +990,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, 1902: a man in a white colonial suit and hat, seen from behind, stands on a ruined wall overlooking the enclosure with a walking stick and ledgers under his arm; lower fifth wall-top stones. Show an Edwardian man in a white suit and hat overlooking the granite dry-stone walls of Great Zimbabwe in green Zimbabwean bush.",
+     "prompt": "Photorealistic, 1902: a man in a white colonial suit and hat, seen from behind, stands on a ruined wall overlooking the enclosure with a walking stick and ledgers under his arm; lower fifth wall-top stones. Show an Edwardian man in a white suit and hat overlooking the granite dry-stone walls of Great Zimbabwe in green Zimbabwean bush. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "1902 mein Richard Nicklin Hall ko Great Zimbabwe ka curator banaya gaya, yaani woh aadmi jiske haath mein is jagah ki dekhbhaal bhi thi aur khudai bhi."
@@ -1001,7 +1002,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic cross-section of an excavation wall showing clear stacked layers of ash, broken pottery, charcoal and packed floors, each band a different colour, gentle side light; lower fifth trench floor.",
+     "prompt": "Photorealistic cross-section of an excavation wall showing clear stacked layers of ash, broken pottery, charcoal and packed floors, each band a different colour, gentle side light; lower fifth trench floor. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Ek baat yahan zaroori hai: purani basti ki zameen parat dar parat banti hai, aur har parat ek daur ki kahani hoti hai, raakh, bartan aur rehne walon ke nishaan."
@@ -1013,7 +1014,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: an archaeologist's hands with a small trowel and soft brush carefully scraping one thin soil layer, small sample bags beside without readable text; lower fifth soil.",
+     "prompt": "Photorealistic: an archaeologist's hands with a small trowel and soft brush carefully scraping one thin soil layer, small sample bags beside without readable text; lower fifth soil. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Archaeologist inhi paraton ko dheere dheere padhte hain, upar se neeche, kyunki ek baar koi parat hata di, toh uski kahani hamesha ke liye khatam."
@@ -1026,7 +1027,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, early 1900s: a deep raw pit inside a curved stone enclosure where earth has been hacked away down to bedrock, a spoil heap beside it with pottery shards and charcoal tumbling out; lower fifth spoil heap.",
+     "prompt": "Photorealistic, early 1900s: a deep raw pit inside a curved stone enclosure where earth has been hacked away down to bedrock, a spoil heap beside it with pottery shards and charcoal tumbling out; lower fifth spoil heap. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Aur Hall ne kya kiya? Shahar ke sabse bade gol ghere, Great Enclosure, ke andar se unhone 1.8 metre tak ki paratein khod kar bahar phenk di."
@@ -1039,7 +1040,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, early 1900s: a writing desk in a colonial bungalow, a fountain pen resting on a half-written page of a field diary, a kerosene lamp, no readable writing; lower fifth desk surface.",
+     "prompt": "Photorealistic, early 1900s: a writing desk in a colonial bungalow, a fountain pen resting on a half-written page of a field diary, a kerosene lamp, no readable writing; lower fifth desk surface. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Hall ne kaha ki woh jagah ko 'filth and decadence', yaani gandagi aur patan, se azaad kar rahe hain, aur yeh shabd yahan rehne wale African logon ke nishaanon ke liye the."
@@ -1052,7 +1053,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, early 1900s: broken pottery, iron tools and glass beads lying discarded on a dirt heap outside an ancient stone wall, a wheelbarrow tipped over; lower fifth dirt.",
+     "prompt": "Photorealistic, early 1900s: broken pottery, iron tools and glass beads lying discarded on a dirt heap outside an ancient stone wall, a wheelbarrow tipped over; lower fifth dirt. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Unki talash thi kisi purani videshi sabhyata ke saaman ki, Phoenician sabut ki, isliye jo bhi cheez local logon se judi mili, woh mitti ke saath hata di gayi."
@@ -1064,7 +1065,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, early 1900s: a visiting scholar in a tweed jacket stands at the edge of a stripped stone enclosure, hand on his forehead in dismay, seen three-quarter from behind; lower fifth churned earth. Show a dismayed Edwardian archaeologist standing amid churned-up earth and damaged granite dry-stone walls at Great Zimbabwe.",
+     "prompt": "Photorealistic, early 1900s: a visiting scholar in a tweed jacket stands at the edge of a stripped stone enclosure, hand on his forehead in dismay, seen three-quarter from behind; lower fifth churned earth. Show a dismayed Edwardian archaeologist standing amid churned-up earth and damaged granite dry-stone walls at Great Zimbabwe. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Ek aur archaeologist yeh sab dekhne aaye, aur unhone kaha, 'reckless blundering, worse than anything I have ever seen', yaani andhadhundh tod-phod, itni buri maine kabhi nahi dekhi."
@@ -1076,7 +1077,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: a wind-swept empty pit at dusk inside granite ruins, nothing left but bare bedrock and scattered shards, melancholy light; lower fifth bedrock.",
+     "prompt": "Photorealistic: a wind-swept empty pit at dusk inside granite ruins, nothing left but bare bedrock and scattered shards, melancholy light; lower fifth bedrock. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Kitaab mein chhapi galti agle edition mein sudhar sakti hai, lekin zameen se hatayi gayi parat kabhi wapas nahi aati, aur Great Zimbabwe ka ek hissa hamesha ke liye kho gaya."
@@ -1088,7 +1089,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, 1905: a young archaeologist in shirtsleeves and braces measures an untouched corner of granite ruins with a tape and notebook, field workers digging nearby; lower fifth soil. Show a 1905 archaeologist carefully excavating beside the granite dry-stone walls of Great Zimbabwe, with African workers and savanna hills.",
+     "prompt": "Photorealistic, 1905: a young archaeologist in shirtsleeves and braces measures an untouched corner of granite ruins with a tape and notebook, field workers digging nearby; lower fifth soil. Show a 1905 archaeologist carefully excavating beside the granite dry-stone walls of Great Zimbabwe, with African workers and savanna hills. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Lekin Hall sab kuch nahi mita paaye. 1905 mein ek trained archaeologist, David Randall-MacIver, Great Zimbabwe pahunche, aur unhone bachi hui zameen ko dhyaan se khoda."
@@ -1100,7 +1101,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: medieval southern African builders in leather and cloth wraps lift dressed granite blocks onto a rising curved wall, warm golden light, cattle in the distance; lower fifth ground.",
+     "prompt": "Photorealistic: medieval southern African builders in leather and cloth wraps lift dressed granite blocks onto a rising curved wall, warm golden light, cattle in the distance; lower fifth ground. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Unka nateeja seedha tha: yeh khandhar kisi purani Arab ya Europe ki sabhyata ke nahi, poori tarah African logon ke banaye hue hain, lagbhag 14vi sadi ke."
@@ -1112,7 +1113,7 @@
     "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, 1900s: a man in a white suit seen from behind addresses a small audience in a colonial club room, pointing at a framed drawing of an ancient ship; lower fifth floor.",
+     "prompt": "Photorealistic, 1900s: a man in a white suit seen from behind addresses a small audience in a colonial club room, pointing at a framed drawing of an ancient ship; lower fifth floor. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Hall ne yeh baat nahi maani. Woh zor dekar kehte rahe ki yeh khandhar itihaas se bhi pehle ke kisi bahut purane zamane ke hain, Phoenician ya Sabaean logon ke."
@@ -1124,7 +1125,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, late 1920s: a woman archaeologist in a long skirt, sun hat and boots kneels at a trench in granite ruins, holding a pottery shard up to the light; lower fifth soil.",
+     "prompt": "Photorealistic, late 1920s: a woman archaeologist in a long skirt, sun hat and boots kneels at a trench in granite ruins, holding a pottery shard up to the light; lower fifth soil. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Phir aayi archaeologist Gertrude Caton-Thompson, aur unki khudai ne bhi wahi dikhaya jo Randall-MacIver ne dikhaya tha: yahan mila saaman local African sanskriti se mel khaata hai."
@@ -1137,7 +1138,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic close view on a field sieve table: local pottery fragments, copper bangles, an iron hoe blade and glass beads laid out in rows, outdoor light; lower fifth wooden table.",
+     "prompt": "Photorealistic close view on a field sieve table: local pottery fragments, copper bangles, an iron hoe blade and glass beads laid out in rows, outdoor light; lower fifth wooden table. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Yaani jo cheezein mitti se nikli, woh kisi door desh ki nahi, isi ilaake ke Bantu logon ki thi; Bantu yaani Africa ke bade hisse mein phaile logon ka ek bada parivaar."
@@ -1149,7 +1150,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: a single fragment of charcoal resting on dark soil in a trench, shallow depth of field, a granite wall blurred behind, morning light; lower fifth soil.",
+     "prompt": "Photorealistic: a single fragment of charcoal resting on dark soil in a trench, shallow depth of field, a granite wall blurred behind, morning light; lower fifth soil. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Lekin purani kahani mari nahi. Ab chahiye tha aisa sabut jise koi apni raay keh kar taal na sake, mitti ke andar chhupi ek ghadi jaisi cheez."
@@ -1161,7 +1162,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, 1958: a museum excavation team in shorts and bush hats unloads tools, survey poles and wooden crates from an old field vehicle beside granite ruins; lower fifth dirt track. Show a 1958 excavation team with a Land Rover without a readable plate beside the dry-stone walls and conical tower of Great Zimbabwe.",
+     "prompt": "Photorealistic, 1958: a museum excavation team in shorts and bush hats unloads tools, survey poles and wooden crates from an old field vehicle beside granite ruins; lower fifth dirt track. Show a 1958 excavation team with a Land Rover without a readable plate beside the dry-stone walls and conical tower of Great Zimbabwe. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "1958 mein National Museums of Southern Rhodesia ki team, Roger Summers aur Keith Robinson ke saath, Great Zimbabwe mein naye sire se khudai karne utri."
@@ -1173,7 +1174,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, 1958: a long straight-sided trench with neat vertical walls cut beside a stone enclosure, string lines and wooden pegs marking squares; lower fifth trench floor.",
+     "prompt": "Photorealistic, 1958: a long straight-sided trench with neat vertical walls cut beside a stone enclosure, string lines and wooden pegs marking squares; lower fifth trench floor. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Is baar trench, yaani zameen mein khodi gayi lambi seedhi khai, poore hisaab se khodi gayi, taaki har parat apni jagah par padhi ja sake."
@@ -1185,7 +1186,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, 1950s laboratory: a technician in a white coat places a small charcoal sample into a glass vial beside brass and glass instruments, no screens or readable labels; lower fifth lab bench.",
+     "prompt": "Photorealistic, 1950s laboratory: a technician in a white coat places a small charcoal sample into a glass vial beside brass and glass instruments, no screens or readable labels; lower fifth lab bench. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Aur saath mein radiocarbon jaanch, yaani purani lakdi ya koyle mein bache ek khaas carbon ko naap kar pata lagana ki woh cheez kitne saal purani hai."
@@ -1198,7 +1199,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: a thriving medieval stone city in a southern African valley, curved granite walls, round thatched houses, smoke rising, people and cattle moving between them; lower fifth grassland.",
+     "prompt": "Photorealistic: a thriving medieval stone city in a southern African valley, curved granite walls, round thatched houses, smoke rising, people and cattle moving between them; lower fifth grassland. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Nateeja aaya ki Great Zimbabwe ka asli nirmaan 11vi se 15vi sadi ke beech hua, yaani wahi daur jab yahan Shona logon ke purvaj base hue the."
@@ -1210,7 +1211,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: a medieval African smith works bellows at a clay furnace, sparks rising, villagers watching, round thatched huts behind; lower fifth packed earth.",
+     "prompt": "Photorealistic: a medieval African smith works bellows at a clay furnace, sparks rising, villagers watching, round thatched huts behind; lower fifth packed earth. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "UNESCO ke mutabiq, ise Iron Age ke Bantu logon ne basaya, jo aaj ke Shona logon ke purvaj the; Iron Age yaani woh daur jab log loha banana jaante the."
@@ -1222,7 +1223,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, 1960s: a dim corridor in a colonial government building, a closed door with light beneath it and a man's shadow outside, tense mood; lower fifth polished floor.",
+     "prompt": "Photorealistic, 1960s: a dim corridor in a colonial government building, a closed door with light beneath it and a man's shadow outside, tense mood; lower fifth polished floor. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Ab khudai, vigyan aur kitaabein, teeno ek taraf thi. Lekin kahani ka sabse kadwa mod abhi baaki tha, kyunki sach saamne tha, phir bhi use dabane ki koshish hui."
@@ -1235,7 +1236,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, late 1960s: a man in a short-sleeved shirt seen from behind stands on the granite hill looking down at the Great Enclosure, notebook in hand, clear dawn; lower fifth rocks.",
+     "prompt": "Photorealistic, late 1960s: a man in a short-sleeved shirt seen from behind stands on the granite hill looking down at the Great Enclosure, notebook in hand, clear dawn; lower fifth rocks. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Peter Garlake Rhodesia ke Inspector of Monuments the, yaani desh ke purane smaarakon ki dekhbhaal ke zimmedaar, aur Great Zimbabwe par unki research seedhi baat karti thi."
@@ -1247,7 +1248,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, present day: villagers in everyday clothes walk a footpath below ancient granite walls, a grandmother leading two children, soft morning light; lower fifth path.",
+     "prompt": "Photorealistic, present day: villagers in everyday clothes walk a footpath below ancient granite walls, a grandmother leading two children, soft morning light; lower fifth path. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Unki baat ek line ki thi: yeh shahar aaspaas ke aaj ke logon ke purvajon ne, Shona logon ne banaya, kisi bahar ki sabhyata ne nahi."
@@ -1259,7 +1260,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, late 1960s: a typed report on a desk with heavy dark pen strikes across its lines, a rubber stamp beside it, no readable words, harsh desk lamp; lower fifth desk. Remove the smartphone and show only period items such as a rotary phone, censored papers, a fountain pen and a rubber stamp.",
+     "prompt": "Photorealistic, late 1960s: a typed report on a desk with heavy dark pen strikes across its lines, a rubber stamp beside it, no readable words, harsh desk lamp; lower fifth desk. Remove the smartphone and show only period items such as a rotary phone, censored papers, a fountain pen and a rubber stamp. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Lekin Rhodesia ki sarkar is research ke khilaaf thi. Garlake par dabaav aaya ki sabut ko dabaya jaye, baat ko kaata jaye, aur woh sach chhapne na diya jaye."
@@ -1271,7 +1272,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, 1970: a small southern African airfield at dusk, a man seen from behind climbing the steps of a propeller plane with one suitcase; lower fifth tarmac.",
+     "prompt": "Photorealistic, 1970: a small southern African airfield at dusk, a man seen from behind climbing the steps of a propeller plane with one suitcase; lower fifth tarmac. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Garlake ne istifa diya, aur 1970 mein unhe woh desh chhodna pada, jiske sabse bade smaarak ka sach unhone apni research se nikala tha."
@@ -1285,7 +1286,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic still life on a table under one lamp: a closed Victorian book, a rusted shovel and an empty office chair side by side, dark room; lower fifth tabletop.",
+     "prompt": "Photorealistic still life on a table under one lamp: a closed Victorian book, a rusted shovel and an empty office chair side by side, dark room; lower fifth tabletop. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Pehle ek kitaab ne banane walon ka naam badla, phir ek curator ne zameen khod kar sabut phenka, aur ab sach bolne wale ko hi bahar ka raasta dikha diya gaya."
@@ -1299,7 +1300,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: morning light breaking over granite ruins after a storm, wet walls glistening, mist lifting from the valley; lower fifth wet grass.",
+     "prompt": "Photorealistic: morning light breaking over granite ruins after a storm, wet walls glistening, mist lifting from the valley; lower fifth wet grass. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Par sach ko dabaya ja sakta tha, mitaya nahi, kyunki woh ab kai khudaiyon mein likha ja chuka tha. Aur jab yeh jhagda thama, tab vigyan ke andar asli bahas shuru hui."
@@ -1311,7 +1312,7 @@
     "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic aerial view at dawn of the wide valley around the Great Zimbabwe ruins, faint outlines of old house platforms scattered across the grass; lower fifth valley floor.",
+     "prompt": "Photorealistic aerial view at dawn of the wide valley around the Great Zimbabwe ruins, faint outlines of old house platforms scattered across the grass; lower fifth valley floor. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Ab sawaal yeh nahi ki shahar kisne banaya. Sawaal yeh hai ki apne sabse bade daur mein yahan kitne log rehte the, aur is par experts ek raay nahi hain."
@@ -1323,7 +1324,7 @@
     "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: a busy medieval market in the valley below a stone city, crowds of African traders with cattle, grain baskets and copper goods, dust and sun; lower fifth ground.",
+     "prompt": "Photorealistic: a busy medieval market in the valley below a stone city, crowds of African traders with cattle, grain baskets and copper goods, dust and sun; lower fifth ground. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Purane andaaze kehte the ki apne sabse bade daur mein Great Zimbabwe mein lagbhag 20,000 log rehte the, aur yahi number saalon tak kitaabon mein chalta raha."
@@ -1335,7 +1336,7 @@
     "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: a modern archaeologist in a sun hat walks a survey line across grassy ground, planting small marker flags in the earth, granite hill behind; lower fifth grass. Show an archaeologist with survey flags walking dry savanna grassland with granite kopjes and msasa trees near Great Zimbabwe.",
+     "prompt": "Photorealistic: a modern archaeologist in a sun hat walks a survey line across grassy ground, planting small marker flags in the earth, granite hill behind; lower fifth grass. Show an archaeologist with survey flags walking dry savanna grassland with granite kopjes and msasa trees near Great Zimbabwe. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Lekin ek nayi study ne basti ka phailaav naap kar kaha ki aabaadi 10,000 se upar kabhi nahi gayi. Kaagaz par shahar aadha ho gaya, aur bahas abhi khuli hai."
@@ -1347,7 +1348,7 @@
     "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: a flat-topped sandstone hill rising above a dry river valley at sunset in the far north of South Africa, baobab trees around it; lower fifth bush.",
+     "prompt": "Photorealistic: a flat-topped sandstone hill rising above a dry river valley at sunset in the far north of South Africa, baobab trees around it; lower fifth bush. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Doosra jhagda aur dilchasp hai. Aaj ke South Africa mein Mapungubwe naam ka ek aur bada patthar ka kendra tha, Great Zimbabwe ka padosi, aur shayad usse purana."
@@ -1359,7 +1360,7 @@
     "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: medieval African families leaving a hilltop settlement with loaded baskets and cattle, walking north across a savanna toward distant granite hills; lower fifth dry grass.",
+     "prompt": "Photorealistic: medieval African families leaving a hilltop settlement with loaded baskets and cattle, walking north across a savanna toward distant granite hills; lower fifth dry grass. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Purani khudaiyon ke hisaab se Mapungubwe pehle aaya, aur Great Zimbabwe 1300 ke baad uski jagah lene wala agla bada kendra bana."
@@ -1371,7 +1372,7 @@
     "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: two distant hilltop stone settlements under the same evening sky, smoke rising from both, traders on a path between them across a wide plain; lower fifth plain.",
+     "prompt": "Photorealistic: two distant hilltop stone settlements under the same evening sky, smoke rising from both, traders on a path between them across a wide plain; lower fifth plain. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Lekin naye radiocarbon hisaab kehte hain ki dono kendra kuch samay tak saath saath badh rahe the, ek ke baad ek nahi, balki ek hi daur mein."
@@ -1383,7 +1384,7 @@
     "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: a lone granite boulder outcrop above the ruins under a darkening sky, the first stars appearing, mysterious mood; lower fifth rocks.",
+     "prompt": "Photorealistic: a lone granite boulder outcrop above the ruins under a darkening sky, the first stars appearing, mysterious mood; lower fifth rocks. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Agar yeh sahi hai, toh is ilaake mein ek nahi, do patthar ke kendra ek saath jee rahe the. Aur yahin se woh sawaal khulta hai jiska jawab shayad kabhi na mile."
@@ -1395,7 +1396,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: an old heap of discarded soil outside a ruined granite wall, overgrown with grass, a broken pottery rim poking out, overcast light; lower fifth grass.",
+     "prompt": "Photorealistic: an old heap of discarded soil outside a ruined granite wall, overgrown with grass, a broken pottery rim poking out, overcast light; lower fifth grass. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Shuru mein ek baat kahi thi: Great Zimbabwe ke kuch raaz ab kabhi nahi khulenge. Iski ek badi wajah woh mitti hai, jo Hall ne khod kar phenk di."
@@ -1408,7 +1409,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: a single unbroken clay pot half buried in red soil beside a granite wall, quiet afternoon light, no writing anywhere; lower fifth soil.",
+     "prompt": "Photorealistic: a single unbroken clay pot half buried in red soil beside a granite wall, quiet afternoon light, no writing anywhere; lower fifth soil. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Us daur ka yahan ke logon ka koi likha hua record nahi bacha, toh unki kahani sirf zameen ki paraton mein thi, aur woh paratein kai jagah gayab ho chuki hain."
@@ -1418,7 +1419,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: an empty raised stone platform on a granite hilltop with a boulder seat, wind moving the grass, no people, grey sky; lower fifth stone.",
+     "prompt": "Photorealistic: an empty raised stone platform on a granite hilltop with a boulder seat, wind moving the grass, no people, grey sky; lower fifth stone. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Isliye aaj koi nahi jaanta ki yahan ke raajaaon ke naam kya the, kaun kiske baad gaddi par baitha, aur shahar ki rasmein kaise chalti thi."
@@ -1428,7 +1429,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: the solid conical stone tower inside the Great Enclosure, high granite walls on both sides of a narrow passage, low sun lighting its courses; lower fifth passage floor.",
+     "prompt": "Photorealistic: the solid conical stone tower inside the Great Enclosure, high granite walls on both sides of a narrow passage, low sun lighting its courses; lower fifth passage floor. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Great Enclosure ke andar ek gol meenar khadi hai, neeche chaudi aur upar patli, jise conical tower kehte hain. Woh kis liye bani, iska pakka jawab kisi ke paas nahi."
@@ -1438,7 +1439,7 @@
     "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: cracked dry fields and withered sorghum near a medieval stone city as a caravan carrying ivory tusks and gold heads away north; lower fifth cracked earth.",
+     "prompt": "Photorealistic: cracked dry fields and withered sorghum near a medieval stone city as a caravan carrying ivory tusks and gold heads away north; lower fifth cracked earth. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Aur shahar khaali kyun hua? Kuch itihaaskaar kehte hain zameen thak gayi aur sookha pada, doosre kehte hain sone aur haathi-daant ka vyapaar uttar ki taraf khisak gaya."
@@ -1451,7 +1452,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: an archaeologist's hand holds a clump of layered soil that crumbles apart, dust falling through a shaft of sunlight; lower fifth ground.",
+     "prompt": "Photorealistic: an archaeologist's hand holds a clump of layered soil that crumbles apart, dust falling through a shaft of sunlight; lower fifth ground. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Jawab shayad un paraton mein tha. Ab sirf andaaze hain, aur yahi is kahani ka sabse dardnaak sach hai: sabut tha, aur use jaan boojh kar hataya gaya."
@@ -1463,7 +1464,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, present day: visitors walk along the narrow passage between the high granite walls of the Great Enclosure under a bright clear sky; lower fifth path.",
+     "prompt": "Photorealistic, present day: visitors walk along the narrow passage between the high granite walls of the Great Enclosure under a bright clear sky; lower fifth path. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Aaj Great Zimbabwe UNESCO ki World Heritage List mein hai. 1986 mein UNESCO ne ise Shona logon ki Bantu sabhyata ki ek anokhi gawahi kaha."
@@ -1475,7 +1476,7 @@
     "label": "legend",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: a softly lit old museum display case holding a carved wooden ship model and a painted panel of a legendary queen's caravan, no labels; lower fifth floor.",
+     "prompt": "Photorealistic: a softly lit old museum display case holding a carved wooden ship model and a painted panel of a legendary queen's caravan, no labels; lower fifth floor. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Aur UNESCO apne parichay mein Sheba ki Rani wali purani kahani bhi likhta hai, lekin ek kahani ke roop mein, sabut ke roop mein nahi."
@@ -1488,7 +1489,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: a visitor's hand touching a curved mortarless granite wall that sweeps away into the distance, late afternoon light; lower fifth ground.",
+     "prompt": "Photorealistic: a visitor's hand touching a curved mortarless granite wall that sweeps away into the distance, late afternoon light; lower fifth ground. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Wahan jaane wala aaj bhi us bade gol ghere ki deewar ke saath chal sakta hai, bina gaare ke granite ke patthar, jo sadiyon se waise hi khade hain."
@@ -1500,7 +1501,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: a carved greenish-grey soapstone bird perched on top of a tall stone column, displayed in a museum gallery with soft light; lower fifth plinth.",
+     "prompt": "Photorealistic: a carved greenish-grey soapstone bird perched on top of a tall stone column, displayed in a museum gallery with soft light; lower fifth plinth. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Pahadi wale hisse ki khudai mein 6 patthar ke khambe mile, jinke sire par chidiyaan tarashi thi, soapstone yaani naram patthar ki, jinhe Zimbabwe Birds kehte hain."
@@ -1512,7 +1513,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, medieval southern Africa: a ritual enclosure on a granite hill, tall soapstone bird pillars standing in a row, a robed elder seen from behind raising his hands at dawn; lower fifth stone floor.",
+     "prompt": "Photorealistic, medieval southern Africa: a ritual enclosure on a granite hill, tall soapstone bird pillars standing in a row, a robed elder seen from behind raising his hands at dawn; lower fifth stone floor. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Yeh rasmon ki jagah par khadi milin, aur inhe purvajon ki shahi shakti ke pavitra nishaan maana jaata hai, banane walon ki apni pehchaan, unke apne haathon se."
@@ -1525,7 +1526,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: a worn field notebook and a trowel lying on a granite ledge overlooking the Great Enclosure at golden hour; lower fifth ledge.",
+     "prompt": "Photorealistic: a worn field notebook and a trowel lying on a granite ledge overlooking the Great Enclosure at golden hour; lower fifth ledge. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Peter Garlake ne jo kaha tha, aaj wahi baat UNESCO ki list mein likhi hai. Jis sach ke liye unhe desh chhodna pada, wahi ab is jagah ki pehchaan hai."
@@ -1538,7 +1539,7 @@
     "label": "legend",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: an old painting of a legendary queen's procession leaning against a real granite wall in the ruins, sunlight falling on both the painting and the stones; lower fifth ground.",
+     "prompt": "Photorealistic: an old painting of a legendary queen's procession leaning against a real granite wall in the ruins, sunlight falling on both the painting and the stones; lower fifth ground. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Sheba ki Rani aur Ophir ka sona ek kahani ke roop mein sunaye jaate rahenge. Lekin in deewaron ko banane wale haath ab apne asli naam se jaane jaate hain."
@@ -1551,7 +1552,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic, medieval southern Africa: builders at evening placing the final granite block on a high curved wall while families and children watch from below; lower fifth grass.",
+     "prompt": "Photorealistic, medieval southern Africa: builders at evening placing the final granite block on a high curved wall while families and children watch from below; lower fifth grass. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Woh haath Shona logon ke purvajon ke the, jinhone bina gaare ke patthar par patthar rakh kar ek shahar khada kiya, aur use kai peedhiyon tak apna ghar banaye rakha."
@@ -1561,7 +1562,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic: the whole Great Enclosure seen from the granite hill at sunset, golden walls glowing, a single figure standing on the hill seen from behind; lower fifth hilltop rock.",
+     "prompt": "Photorealistic: the whole Great Enclosure seen from the granite hill at sunset, golden walls glowing, a single figure standing on the hill seen from behind; lower fifth hilltop rock. Setting: Great Zimbabwe and southern Africa (or the named non-Indian place). No Indian temples, no gopurams, no Hindu idols, no Nandi or Ganesha, no Devanagari or any writing, no Indian Ocean map.",
      "type": "art"
     },
     "vo": "Toh sawaal aapse: agar aapke shahar ka itihaas koi bahar wala likhe, toh aap kis par bharosa karoge, uski kahani par, ya apni zameen ki mitti par?"
@@ -1586,7 +1587,7 @@
   },
   "title": "Great *Zimbabwe*, jise videshiyon ka bataya gaya 🤯"
  },
- "status": "held",
+ "status": "voiced",
  "timings": [
   0.0,
   9.425,
@@ -1688,6 +1689,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-18T08:43:26+00:00",
+ "updated": "2026-12-18T08:47:53+00:00",
  "writer": "claude"
 }
