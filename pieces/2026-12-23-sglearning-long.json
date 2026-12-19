@@ -345,7 +345,7 @@
    "research": 1
   },
   "cost": {
-   "inr": 49.5,
+   "inr": 57.0,
    "usd": 0.50679,
    "voice": 65
   },
@@ -370,7 +370,8 @@
    "seconds": []
   },
   "seconds": [],
-  "sound": "track"
+  "sound": "track",
+  "yt_id": "5HBXpNG1jTE"
  },
  "kind": "long",
  "publish_day": "2026-12-23",
@@ -1303,7 +1304,7 @@
   },
   "title": "Neend kyun aati hai, aur 8 ghante ka niyam kahan se aaya?"
  },
- "status": "voiced",
+ "status": "uploaded",
  "timings": [
   0.0,
   3.817,
@@ -1389,6 +1390,7 @@
   "hooks": [],
   "id": "founder-2026-12-23-sglearning-long-why",
   "locked": true,
+  "look": "claymation",
   "script_ok": true,
   "summary": "Why we sleep: adenosine and the body clock, what the brain does at night, what happens without sleep, how people slept before electric light (the 'two sleeps' records), and where the eight-hour figure comes from. General knowledge, not medical advice. Our own research; check each claim against the study or record named, and say where the answer is not settled.",
   "target_minutes": 12,
@@ -1397,6 +1399,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-19T11:14:52+00:00",
+ "updated": "2026-12-19T11:50:16+00:00",
  "writer": "claude"
 }
