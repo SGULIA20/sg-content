@@ -375,7 +375,8 @@
  "kind": "long",
  "publish_day": "2026-12-23",
  "reasons": [
-  "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: quality: Background faces in the 1817 protest crowd exhibit visible AI warping and distortion. -> Regenerate image or blur background crowd to soften distorted facial structures.; quality: AI-generated factory machinery and workers' hands show structural anomalies. -> Replace with historical archival footage or regenerate with cleaner hand anatomy.; quality: Press photographers surrounding Randy Gardner display melted facial features and unnatural camera shapes. -> Regenerate visual or apply depth-of-field blur to background figures.; quality: Crowd gathered outside the radio broadcast shows distorted, smudged faces. -> Use genuine archival imagery of Peter Tripp's stunt or regenerate sharper crowd assets."
+  "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: quality: Background faces in the 1817 protest crowd exhibit visible AI warping and distortion. -> Regenerate image or blur background crowd to soften distorted facial structures.; quality: AI-generated factory machinery and workers' hands show structural anomalies. -> Replace with historical archival footage or regenerate with cleaner hand anatomy.; quality: Press photographers surrounding Randy Gardner display melted facial features and unnatural camera shapes. -> Regenerate visual or apply depth-of-field blur to background figures.; quality: Crowd gathered outside the radio broadcast shows distorted, smudged faces. -> Use genuine archival imagery of Peter Tripp's stunt or regenerate sharper crowd assets.",
+  "audit 6/10: crowd, hands and press-photographer pictures re-prompted by Claude without people"
  ],
  "script": {
   "captions": {
@@ -528,7 +529,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic early 1800s town square in Britain, a reformer in a dark frock coat addressing a crowd of mill workers, the crowd seen from behind, overcast daylight, calm cobblestones in the lower fifth",
+     "prompt": "Photorealistic early 1800s British town square at dawn, an empty wooden speaker's platform beside a stone market cross, a few printed handbills scattered on wet cobblestones, no people, overcast daylight, calm cobblestones in the lower fifth",
      "type": "art"
     },
     "vo": "Saal tha 1817. Robert Owen naam ke ek samaaj-sudhaarak mazdooron ke haq ki ladai lad rahe the, aur unhone din ko barabar hisson mein baantne wala ek seedha naara diya."
@@ -553,7 +554,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic interior of an early 1800s textile mill, rows of looms running, workers at the machines seen from the side, dusty shafts of window light, calm floorboards in the lower fifth",
+     "prompt": "Photorealistic interior of an empty early 1800s textile mill, long rows of wooden looms standing still, cotton thread on the spindles, dusty shafts of window light, no people, calm floorboards in the lower fifth",
      "type": "art"
     },
     "vo": "Yaani yeh ek maang thi, mazdoor ke din ka hisaab, doctor ki koi salah nahi. Aur dilchasp baat yeh hai ki 8 ghante kaam ka khayal isse bhi kahin purana nikla."
@@ -577,7 +578,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic 1914 American car factory assembly line, workers in caps fitting wheels onto early black motor cars, sparks and steam, high windows, calm concrete floor in the lower fifth",
+     "prompt": "Photorealistic 1914 American car factory, a row of finished early black motor cars standing on a long assembly floor, high windows with morning light, no people, calm concrete floor in the lower fifth",
      "type": "art"
     },
     "vo": "Lekin asli dhakka factory ke zamaane mein laga. Saal 1914 mein car banane wali Ford Motor Company ne ek aisa kadam uthaya jo baaki companies ko bilkul pasand nahi aaya."
@@ -845,7 +846,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic 1964 press gathering in a small room, photographers with flashbulbs bursting around a teenage boy seen from behind, dramatic white flashes, calm floor in the lower fifth",
+     "prompt": "Photorealistic 1964 still life on a wooden desk: an old press camera with a round flashbulb reflector, a spent flashbulb, a notepad and a wall clock behind, warm lamp light, no people, calm desk surface in the lower fifth",
      "type": "art"
     },
     "vo": "Aakhir 11 din aur 25 minute baad usne record tod diya. Kul milakar 264.4 ghante, bina soye. January 1964 aa chuka tha."
@@ -895,7 +896,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic crowd of 1950s onlookers pressed against a studio window at night in falling snow, seen from behind, warm light spilling from inside, calm snowy pavement in the lower fifth",
+     "prompt": "Photorealistic 1950s radio studio window at night in falling snow, seen from the empty snowy street, warm light spilling from inside onto a large vintage microphone, no people, no readable text, calm snowy pavement in the lower fifth",
      "type": "art"
     },
     "vo": "Woh charity ke liye 201 ghante jaaga, radio par lagaataar bolta raha. Lekin kuch dinon mein hi use woh cheezein dikhne lagi jo wahan thi hi nahi."
@@ -1302,7 +1303,7 @@
   },
   "title": "Neend kyun aati hai, aur 8 ghante ka niyam kahan se aaya?"
  },
- "status": "held",
+ "status": "voiced",
  "timings": [
   0.0,
   3.817,
@@ -1396,6 +1397,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-19T11:11:43+00:00",
+ "updated": "2026-12-19T11:14:52+00:00",
  "writer": "claude"
 }
