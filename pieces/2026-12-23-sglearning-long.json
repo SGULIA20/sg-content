@@ -1,0 +1,46 @@
+{
+ "channel": "sglearning",
+ "facts": [],
+ "id": "2026-12-23-sglearning-long",
+ "ids": {
+  "budget": {
+   "day": "2026-12-18",
+   "research": 1
+  }
+ },
+ "kind": "long",
+ "publish_day": "2026-12-23",
+ "reasons": [
+  "try 1, stopped: gemini-3.8-flash failed (402): Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you t"
+ ],
+ "script": null,
+ "status": "failed-research",
+ "timings": [],
+ "topic": {
+  "allowed_sources": [
+   "nih.gov",
+   "who.int",
+   "nature.com",
+   "science.org",
+   "nasa.gov",
+   "britannica.com",
+   "en.wikipedia.org",
+   "smithsonianmag.com",
+   "ourworldindata.org",
+   "rbi.org.in",
+   "a university or museum page"
+  ],
+  "follows": "The founder's choice (6 Dec 2026: 'All approved. Go with all topics', on Claude's thirty everyday why-questions). Replaces: Chernobyl mein 1986 mein asal mein kya hua tha?.",
+  "hooks": [],
+  "id": "founder-2026-12-23-sglearning-long-why",
+  "locked": true,
+  "script_ok": true,
+  "summary": "Why we sleep: adenosine and the body clock, what the brain does at night, what happens without sleep, how people slept before electric light (the 'two sleeps' records), and where the eight-hour figure comes from. General knowledge, not medical advice. Our own research; check each claim against the study or record named, and say where the answer is not settled.",
+  "target_minutes": 12,
+  "title": "Neend kyun aati hai, aur 8 ghante ka niyam kahan se aaya?",
+  "viral": true,
+  "weekly": true
+ },
+ "updated": "2026-12-19T07:21:43+00:00",
+ "writer": ""
+}
