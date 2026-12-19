@@ -1,0 +1,33 @@
+{
+ "score": 6,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 44,
+   "kind": "quality",
+   "what": "Background faces in the 1817 protest crowd exhibit visible AI warping and distortion.",
+   "fix": "Regenerate image or blur background crowd to soften distorted facial structures."
+  },
+  {
+   "at": 74,
+   "kind": "quality",
+   "what": "AI-generated factory machinery and workers' hands show structural anomalies.",
+   "fix": "Replace with historical archival footage or regenerate with cleaner hand anatomy."
+  },
+  {
+   "at": 261,
+   "kind": "quality",
+   "what": "Press photographers surrounding Randy Gardner display melted facial features and unnatural camera shapes.",
+   "fix": "Regenerate visual or apply depth-of-field blur to background figures."
+  },
+  {
+   "at": 295,
+   "kind": "quality",
+   "what": "Crowd gathered outside the radio broadcast shows distorted, smudged faces.",
+   "fix": "Use genuine archival imagery of Peter Tripp's stunt or regenerate sharper crowd assets."
+  }
+ ],
+ "strongest": "Clear, engaging pacing and narrative progression that effectively links labor movement history to circadian biology.",
+ "weakest": "Recurring anatomical and facial distortions common to AI-generated crowd compositions.",
+ "lines_heard": 65
+}

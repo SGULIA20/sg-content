@@ -1,0 +1,419 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,86,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.31,Default,,0,0,0,,8 ghante ki neend ka niyam
+Dialogue: 0,0:00:01.31,0:00:02.43,Default,,0,0,0,,doctors ka nahi hai.
+Dialogue: 0,0:00:02.43,0:00:03.37,Default,,0,0,0,,Yeh ek naara tha.
+Dialogue: 0,0:00:03.82,0:00:05.01,Default,,0,0,0,,Robert Owen ka naara.
+Dialogue: 0,0:00:05.01,0:00:06.04,Default,,0,0,0,,Kaam ke ghanton ke liye.
+Dialogue: 0,0:00:06.04,0:00:07.57,Default,,0,0,0,,Lekin hum ise sehat ka niyam
+Dialogue: 0,0:00:07.57,0:00:08.09,Default,,0,0,0,,maante hain.
+Dialogue: 0,0:00:08.54,0:00:10.18,Default,,0,0,0,,Aap raat ko ghadi dekhte hain.
+Dialogue: 0,0:00:10.18,0:00:11.20,Default,,0,0,0,,Ghante ginte hain.
+Dialogue: 0,0:00:11.20,0:00:12.84,Default,,0,0,0,,Kam padein toh ghabraate hain.
+Dialogue: 0,0:00:13.29,0:00:14.34,Default,,0,0,0,,Neend aati kyun hai?
+Dialogue: 0,0:00:14.34,0:00:14.97,Default,,0,0,0,,Aakhir mein:
+Dialogue: 0,0:00:14.97,0:00:16.66,Default,,0,0,0,,500 purane kagaz,
+Dialogue: 0,0:00:16.66,0:00:18.55,Default,,0,0,0,,jinmein log aadhi raat jaagkar phir
+Dialogue: 0,0:00:18.55,0:00:19.18,Default,,0,0,0,,sote hain.
+Dialogue: 0,0:00:19.63,0:00:20.99,Default,,0,0,0,,Asli kahani yeh hai:
+Dialogue: 0,0:00:20.99,0:00:22.75,Default,,0,0,0,,aapka sharir neend ko ek andar
+Dialogue: 0,0:00:22.75,0:00:24.30,Default,,0,0,0,,ki ghadi aur din bhar badhte
+Dialogue: 0,0:00:24.30,0:00:25.67,Default,,0,0,0,,ek bojh se chalata hai,
+Dialogue: 0,0:00:25.67,0:00:27.61,Default,,0,0,0,,lekin ghanton ki ginti kisi aur
+Dialogue: 0,0:00:27.61,0:00:28.39,Default,,0,0,0,,duniya se aayi.
+Dialogue: 0,0:00:28.84,0:00:29.63,Default,,0,0,0,,Toh sawaal yeh hain:
+Dialogue: 0,0:00:29.63,0:00:30.42,Default,,0,0,0,,neend aati kyun hai,
+Dialogue: 0,0:00:30.42,0:00:31.53,Default,,0,0,0,,na soyein toh kya hota hai,
+Dialogue: 0,0:00:31.53,0:00:32.95,Default,,0,0,0,,aur bijli se pehle log sote
+Dialogue: 0,0:00:32.95,0:00:33.42,Default,,0,0,0,,kaise the?
+Dialogue: 0,0:00:33.42,0:00:34.21,Default,,0,0,0,,Pehle woh naara,
+Dialogue: 0,0:00:34.21,0:00:35.79,Default,,0,0,0,,kyunki gadbad wahin se shuru hui.
+Dialogue: 0,0:00:36.24,0:00:36.87,Default,,0,0,0,,Saal tha 1817.
+Dialogue: 0,0:00:36.87,0:00:39.36,Default,,0,0,0,,Robert Owen naam ke ek samaaj-sudhaarak
+Dialogue: 0,0:00:39.36,0:00:41.24,Default,,0,0,0,,mazdooron ke haq ki ladai lad
+Dialogue: 0,0:00:41.24,0:00:41.86,Default,,0,0,0,,rahe the,
+Dialogue: 0,0:00:41.86,0:00:44.15,Default,,0,0,0,,aur unhone din ko barabar hisson
+Dialogue: 0,0:00:44.15,0:00:46.23,Default,,0,0,0,,mein baantne wala ek seedha naara
+Dialogue: 0,0:00:46.23,0:00:46.44,Default,,0,0,0,,diya.
+Dialogue: 0,0:00:46.89,0:00:47.52,Default,,0,0,0,,Naara tha:
+Dialogue: 0,0:00:47.52,0:00:48.38,Default,,0,0,0,,8 ghante kaam,
+Dialogue: 0,0:00:48.38,0:00:49.86,Default,,0,0,0,,8 ghante manoranjan,
+Dialogue: 0,0:00:49.86,0:00:50.92,Default,,0,0,0,,8 ghante aaram.
+Dialogue: 0,0:00:50.92,0:00:51.56,Default,,0,0,0,,Dhyaan dijiye,
+Dialogue: 0,0:00:51.56,0:00:52.62,Default,,0,0,0,,likha tha aaram,
+Dialogue: 0,0:00:52.62,0:00:53.26,Default,,0,0,0,,neend nahi,
+Dialogue: 0,0:00:53.26,0:00:55.18,Default,,0,0,0,,aur iska maqsad kaam ke ghante
+Dialogue: 0,0:00:55.18,0:00:56.03,Default,,0,0,0,,ghatana tha.
+Dialogue: 0,0:00:56.48,0:00:57.60,Default,,0,0,0,,Yaani yeh ek maang thi,
+Dialogue: 0,0:00:57.60,0:00:58.91,Default,,0,0,0,,mazdoor ke din ka hisaab,
+Dialogue: 0,0:00:58.91,0:01:00.40,Default,,0,0,0,,doctor ki koi salah nahi.
+Dialogue: 0,0:01:00.40,0:01:01.71,Default,,0,0,0,,Aur dilchasp baat yeh hai ki
+Dialogue: 0,0:01:01.71,0:01:03.20,Default,,0,0,0,,8 ghante kaam ka khayal isse
+Dialogue: 0,0:01:03.20,0:01:04.70,Default,,0,0,0,,bhi kahin purana nikla.
+Dialogue: 0,0:01:05.15,0:01:06.41,Default,,0,0,0,,Spain ke raja Philip II ne
+Dialogue: 0,0:01:06.41,0:01:08.13,Default,,0,0,0,,saal 1593 mein ek shahi farmaan
+Dialogue: 0,0:01:08.13,0:01:08.61,Default,,0,0,0,,nikala.
+Dialogue: 0,0:01:08.61,0:01:10.81,Default,,0,0,0,,America mein unki colonies mein imaarat
+Dialogue: 0,0:01:10.81,0:01:12.53,Default,,0,0,0,,banane wale mazdooron ka din 8
+Dialogue: 0,0:01:12.53,0:01:13.32,Default,,0,0,0,,ghante ka tay hua.
+Dialogue: 0,0:01:13.77,0:01:15.64,Default,,0,0,0,,Lekin asli dhakka factory ke zamaane
+Dialogue: 0,0:01:15.64,0:01:16.07,Default,,0,0,0,,mein laga.
+Dialogue: 0,0:01:16.07,0:01:17.80,Default,,0,0,0,,Saal 1914 mein car banane wali
+Dialogue: 0,0:01:17.80,0:01:19.24,Default,,0,0,0,,Ford Motor Company ne ek aisa
+Dialogue: 0,0:01:19.24,0:01:20.82,Default,,0,0,0,,kadam uthaya jo baaki companies ko
+Dialogue: 0,0:01:20.82,0:01:21.83,Default,,0,0,0,,bilkul pasand nahi aaya.
+Dialogue: 0,0:01:22.28,0:01:23.69,Default,,0,0,0,,Ford ne shift chhoti karke 8
+Dialogue: 0,0:01:23.69,0:01:24.57,Default,,0,0,0,,ghante ki kar di.
+Dialogue: 0,0:01:24.57,0:01:26.16,Default,,0,0,0,,Aur saath mein mazdooron ki tankhwah
+Dialogue: 0,0:01:26.16,0:01:27.75,Default,,0,0,0,,double karke 5 dollar roz kar
+Dialogue: 0,0:01:27.75,0:01:27.92,Default,,0,0,0,,di,
+Dialogue: 0,0:01:27.92,0:01:29.69,Default,,0,0,0,,yaani kam ghante aur zyada paisa,
+Dialogue: 0,0:01:29.69,0:01:30.40,Default,,0,0,0,,dono ek saath.
+Dialogue: 0,0:01:30.85,0:01:32.58,Default,,0,0,0,,Wahi hisaab aaj aapki naukri tak
+Dialogue: 0,0:01:32.58,0:01:33.27,Default,,0,0,0,,pahunchta hai.
+Dialogue: 0,0:01:33.27,0:01:34.82,Default,,0,0,0,,India ke naye labour code mein
+Dialogue: 0,0:01:34.82,0:01:36.03,Default,,0,0,0,,bhi normal kaam ka din 8
+Dialogue: 0,0:01:36.03,0:01:36.73,Default,,0,0,0,,ghante ka hai.
+Dialogue: 0,0:01:36.73,0:01:38.46,Default,,0,0,0,,Hafte mein zyada se zyada 48
+Dialogue: 0,0:01:38.46,0:01:38.80,Default,,0,0,0,,ghante.
+Dialogue: 0,0:01:39.25,0:01:40.77,Default,,0,0,0,,Isse zyada kaam karwaya toh kanoon
+Dialogue: 0,0:01:40.77,0:01:42.60,Default,,0,0,0,,kehta hai overtime ka paisa double
+Dialogue: 0,0:01:42.60,0:01:43.05,Default,,0,0,0,,milega.
+Dialogue: 0,0:01:43.05,0:01:44.27,Default,,0,0,0,,Toh 8 ghante ka yeh hisaab
+Dialogue: 0,0:01:44.27,0:01:44.72,Default,,0,0,0,,kaam ka hai,
+Dialogue: 0,0:01:44.72,0:01:45.33,Default,,0,0,0,,kanoon ka hai,
+Dialogue: 0,0:01:45.33,0:01:46.40,Default,,0,0,0,,aapke bistar ka nahi.
+Dialogue: 0,0:01:46.85,0:01:47.90,Default,,0,0,0,,Toh phir aapka sharir,
+Dialogue: 0,0:01:47.90,0:01:49.47,Default,,0,0,0,,jo kisi naare ya kanoon ko
+Dialogue: 0,0:01:49.47,0:01:50.17,Default,,0,0,0,,nahi padhta,
+Dialogue: 0,0:01:50.17,0:01:51.92,Default,,0,0,0,,aapko raat ko sulata kaise hai?
+Dialogue: 0,0:01:51.92,0:01:53.15,Default,,0,0,0,,Kaun hai jo shaam hote hi
+Dialogue: 0,0:01:53.15,0:01:54.90,Default,,0,0,0,,aapki palkein bhaari kar deta hai?
+Dialogue: 0,0:01:55.35,0:01:56.90,Default,,0,0,0,,Subah aap ekdum taaza uthte hain.
+Dialogue: 0,0:01:56.90,0:01:58.62,Default,,0,0,0,,Lekin shaam hote hote aankhein bhaari,
+Dialogue: 0,0:01:58.62,0:01:59.71,Default,,0,0,0,,ubaasi par ubaasi,
+Dialogue: 0,0:01:59.71,0:02:01.11,Default,,0,0,0,,kyunki din bhar aapke dimaag mein
+Dialogue: 0,0:02:01.11,0:02:02.67,Default,,0,0,0,,chupchaap ek cheez jama hoti rahi
+Dialogue: 0,0:02:02.67,0:02:02.83,Default,,0,0,0,,hai.
+Dialogue: 0,0:02:03.28,0:02:04.78,Default,,0,0,0,,Uska naam hai adenosine.
+Dialogue: 0,0:02:04.78,0:02:06.28,Default,,0,0,0,,Yeh ek chemical hai jo jaagte
+Dialogue: 0,0:02:06.28,0:02:07.78,Default,,0,0,0,,rehne par dimaag ke ek hisse
+Dialogue: 0,0:02:07.78,0:02:09.62,Default,,0,0,0,,mein dheere dheere jama hota jaata
+Dialogue: 0,0:02:09.62,0:02:09.78,Default,,0,0,0,,hai.
+Dialogue: 0,0:02:09.78,0:02:10.78,Default,,0,0,0,,Jitna lamba jaagna,
+Dialogue: 0,0:02:10.78,0:02:12.28,Default,,0,0,0,,utna zyada adenosine.
+Dialogue: 0,0:02:12.74,0:02:14.64,Default,,0,0,0,,Saal 1997 ki ek badi study
+Dialogue: 0,0:02:14.64,0:02:15.51,Default,,0,0,0,,ne yahi dikhaya.
+Dialogue: 0,0:02:15.51,0:02:17.76,Default,,0,0,0,,Lamba jaagne par adenosine badhta hai,
+Dialogue: 0,0:02:17.76,0:02:19.50,Default,,0,0,0,,aur yahi neend ka dabaav banata
+Dialogue: 0,0:02:19.50,0:02:19.67,Default,,0,0,0,,hai,
+Dialogue: 0,0:02:19.67,0:02:21.23,Default,,0,0,0,,yaani woh bojh jo aapko bistar
+Dialogue: 0,0:02:21.23,0:02:22.27,Default,,0,0,0,,ki taraf kheenchta hai.
+Dialogue: 0,0:02:22.72,0:02:24.48,Default,,0,0,0,,Ise ek ret-ghadi ki tarah dekhiye.
+Dialogue: 0,0:02:24.48,0:02:25.75,Default,,0,0,0,,Aankh khulte hi upar se ret
+Dialogue: 0,0:02:25.75,0:02:26.39,Default,,0,0,0,,girna shuru,
+Dialogue: 0,0:02:26.39,0:02:27.82,Default,,0,0,0,,din bhar neeche ka hissa bharta
+Dialogue: 0,0:02:27.82,0:02:28.30,Default,,0,0,0,,jaata hai,
+Dialogue: 0,0:02:28.30,0:02:29.26,Default,,0,0,0,,aur neend ke baad yeh bojh
+Dialogue: 0,0:02:29.26,0:02:30.22,Default,,0,0,0,,halka ho jaata hai.
+Dialogue: 0,0:02:30.67,0:02:32.30,Default,,0,0,0,,Lekin sirf ret-ghadi kaafi nahi.
+Dialogue: 0,0:02:32.30,0:02:33.94,Default,,0,0,0,,Aapke andar ek asli ghadi bhi
+Dialogue: 0,0:02:33.94,0:02:34.43,Default,,0,0,0,,chalti hai,
+Dialogue: 0,0:02:34.43,0:02:36.06,Default,,0,0,0,,jo lagbhag 24 ghante ka chakkar
+Dialogue: 0,0:02:36.06,0:02:36.72,Default,,0,0,0,,lagati hai,
+Dialogue: 0,0:02:36.72,0:02:38.19,Default,,0,0,0,,chahe bahar roshni ho ya na
+Dialogue: 0,0:02:38.19,0:02:38.35,Default,,0,0,0,,ho.
+Dialogue: 0,0:02:38.80,0:02:40.94,Default,,0,0,0,,Yeh ghadi dimaag ke hypothalamus naam
+Dialogue: 0,0:02:40.94,0:02:42.19,Default,,0,0,0,,ke hisse mein baithi hai:
+Dialogue: 0,0:02:42.19,0:02:43.79,Default,,0,0,0,,lagbhag 20,000 neurons ka ek chhota
+Dialogue: 0,0:02:43.79,0:02:44.33,Default,,0,0,0,,sa guchha.
+Dialogue: 0,0:02:44.33,0:02:46.11,Default,,0,0,0,,Neurons yaani dimaag ki koshikayein.
+Dialogue: 0,0:02:46.56,0:02:48.45,Default,,0,0,0,,Scientists ne 1972 mein is guchhe
+Dialogue: 0,0:02:48.45,0:02:49.83,Default,,0,0,0,,ko pehchaana aur naam diya SCN.
+Dialogue: 0,0:02:49.83,0:02:51.38,Default,,0,0,0,,Yahi sharir ki main ghadi hai,
+Dialogue: 0,0:02:51.38,0:02:53.10,Default,,0,0,0,,jo andar ke 24 ghante wale
+Dialogue: 0,0:02:53.10,0:02:54.13,Default,,0,0,0,,taal ko chalati hai.
+Dialogue: 0,0:02:54.58,0:02:56.78,Default,,0,0,0,,Phir 1982 mein Alexander Borbély naam
+Dialogue: 0,0:02:56.78,0:02:58.14,Default,,0,0,0,,ke scientist ne dono ko jod
+Dialogue: 0,0:02:58.14,0:02:58.31,Default,,0,0,0,,diya.
+Dialogue: 0,0:02:58.31,0:02:59.66,Default,,0,0,0,,Unka kehna tha ki neend 2
+Dialogue: 0,0:02:59.66,0:03:01.19,Default,,0,0,0,,cheezon ke milne se tay hoti
+Dialogue: 0,0:03:01.19,0:03:01.36,Default,,0,0,0,,hai:
+Dialogue: 0,0:03:01.36,0:03:02.88,Default,,0,0,0,,badhta bojh aur andar ki ghadi.
+Dialogue: 0,0:03:03.33,0:03:04.78,Default,,0,0,0,,Toh jab ret-ghadi bhari ho aur
+Dialogue: 0,0:03:04.78,0:03:06.23,Default,,0,0,0,,andar ki ghadi bhi raat bata
+Dialogue: 0,0:03:06.23,0:03:06.71,Default,,0,0,0,,rahi ho,
+Dialogue: 0,0:03:06.71,0:03:08.32,Default,,0,0,0,,tab neend sabse aasaani se aati
+Dialogue: 0,0:03:08.32,0:03:08.48,Default,,0,0,0,,hai.
+Dialogue: 0,0:03:08.48,0:03:09.93,Default,,0,0,0,,Dono ka saath hi asli chaabi
+Dialogue: 0,0:03:09.93,0:03:10.09,Default,,0,0,0,,hai.
+Dialogue: 0,0:03:10.54,0:03:11.27,Default,,0,0,0,,Ab aap so gaye.
+Dialogue: 0,0:03:11.27,0:03:12.91,Default,,0,0,0,,Par andar sab band nahi hota.
+Dialogue: 0,0:03:12.91,0:03:14.92,Default,,0,0,0,,Saal 1953 mein pata chala ki
+Dialogue: 0,0:03:14.92,0:03:16.20,Default,,0,0,0,,neend mein ek daur aata hai
+Dialogue: 0,0:03:16.20,0:03:17.84,Default,,0,0,0,,jab band palkon ke neeche aankhein
+Dialogue: 0,0:03:17.84,0:03:18.93,Default,,0,0,0,,tezi se hilti hain.
+Dialogue: 0,0:03:19.38,0:03:20.68,Default,,0,0,0,,Ise REM neend kehte hain,
+Dialogue: 0,0:03:20.68,0:03:21.79,Default,,0,0,0,,rapid eye movement.
+Dialogue: 0,0:03:21.79,0:03:23.09,Default,,0,0,0,,Raat bhar REM aur baaki neend
+Dialogue: 0,0:03:23.09,0:03:24.39,Default,,0,0,0,,baari baari aati hain,
+Dialogue: 0,0:03:24.39,0:03:26.24,Default,,0,0,0,,aur aisa ek poora chakkar lagbhag
+Dialogue: 0,0:03:26.24,0:03:27.91,Default,,0,0,0,,90 minute ka hota hai.
+Dialogue: 0,0:03:28.36,0:03:29.96,Default,,0,0,0,,Yaani aap ek lambi neend nahi
+Dialogue: 0,0:03:29.96,0:03:30.31,Default,,0,0,0,,sote,
+Dialogue: 0,0:03:30.31,0:03:32.26,Default,,0,0,0,,balki chhote chakkaron ki ek line
+Dialogue: 0,0:03:32.26,0:03:32.80,Default,,0,0,0,,sote hain,
+Dialogue: 0,0:03:32.80,0:03:33.51,Default,,0,0,0,,ek ke baad ek,
+Dialogue: 0,0:03:33.51,0:03:34.40,Default,,0,0,0,,lehron ki tarah.
+Dialogue: 0,0:03:34.40,0:03:36.35,Default,,0,0,0,,Lekin in chakkaron mein dimaag asal
+Dialogue: 0,0:03:36.35,0:03:37.24,Default,,0,0,0,,mein karta kya hai?
+Dialogue: 0,0:03:37.69,0:03:38.83,Default,,0,0,0,,Imaandaari se kahun,
+Dialogue: 0,0:03:38.83,0:03:40.30,Default,,0,0,0,,toh is sawaal ka poora jawaab
+Dialogue: 0,0:03:40.30,0:03:41.28,Default,,0,0,0,,abhi tay nahi hai.
+Dialogue: 0,0:03:41.28,0:03:42.75,Default,,0,0,0,,Scientists ki raay alag alag hai.
+Dialogue: 0,0:03:42.75,0:03:44.05,Default,,0,0,0,,Pakka sirf itna hai ki raat
+Dialogue: 0,0:03:44.05,0:03:45.52,Default,,0,0,0,,ko dimaag khaali nahi baithta.
+Dialogue: 0,0:03:45.97,0:03:47.77,Default,,0,0,0,,Toh agar yeh bojh kabhi utaara
+Dialogue: 0,0:03:47.77,0:03:48.31,Default,,0,0,0,,hi na jaaye,
+Dialogue: 0,0:03:48.31,0:03:49.03,Default,,0,0,0,,toh kya hoga?
+Dialogue: 0,0:03:49.03,0:03:50.83,Default,,0,0,0,,Ek ladke ne theek yahi aazmaane
+Dialogue: 0,0:03:50.83,0:03:51.37,Default,,0,0,0,,ki thaan li.
+Dialogue: 0,0:03:51.37,0:03:52.99,Default,,0,0,0,,Uski umar thi sirf 17 saal.
+Dialogue: 0,0:03:53.44,0:03:54.81,Default,,0,0,0,,Uska naam tha Randy Gardner,
+Dialogue: 0,0:03:54.81,0:03:56.52,Default,,0,0,0,,America ka ek high school student.
+Dialogue: 0,0:03:56.52,0:03:58.92,Default,,0,0,0,,December 1963 mein usne jaagna shuru
+Dialogue: 0,0:03:58.92,0:03:59.09,Default,,0,0,0,,kiya,
+Dialogue: 0,0:03:59.09,0:04:00.63,Default,,0,0,0,,aur woh bhi bina kisi jaagne
+Dialogue: 0,0:04:00.63,0:04:01.49,Default,,0,0,0,,wali dawai ke.
+Dialogue: 0,0:04:01.94,0:04:03.52,Default,,0,0,0,,Usse pehle bhi kisi ka jaagne
+Dialogue: 0,0:04:03.52,0:04:04.15,Default,,0,0,0,,ka record tha,
+Dialogue: 0,0:04:04.15,0:04:05.58,Default,,0,0,0,,aur Randy ko use todna tha.
+Dialogue: 0,0:04:05.58,0:04:06.84,Default,,0,0,0,,Yeh koi mazaak nahi raha,
+Dialogue: 0,0:04:06.84,0:04:08.27,Default,,0,0,0,,poora prayog scientific taur par darj
+Dialogue: 0,0:04:08.27,0:04:08.59,Default,,0,0,0,,kiya gaya.
+Dialogue: 0,0:04:09.04,0:04:09.94,Default,,0,0,0,,Ghante beet-te gaye,
+Dialogue: 0,0:04:09.94,0:04:10.85,Default,,0,0,0,,raatein beet-ti gayin.
+Dialogue: 0,0:04:10.85,0:04:12.85,Default,,0,0,0,,Woh adenosine ka bojh jo aapko
+Dialogue: 0,0:04:12.85,0:04:14.30,Default,,0,0,0,,ek raat mein jhuka deta hai,
+Dialogue: 0,0:04:14.30,0:04:16.30,Default,,0,0,0,,Randy par din-ba-din aur bhaari hota
+Dialogue: 0,0:04:16.30,0:04:16.48,Default,,0,0,0,,gaya,
+Dialogue: 0,0:04:16.48,0:04:17.75,Default,,0,0,0,,phir bhi woh jaagta raha.
+Dialogue: 0,0:04:18.20,0:04:20.86,Default,,0,0,0,,Aakhir 11 din aur 25 minute
+Dialogue: 0,0:04:20.86,0:04:22.54,Default,,0,0,0,,baad usne record tod diya.
+Dialogue: 0,0:04:22.54,0:04:24.23,Default,,0,0,0,,Kul milakar 264.4 ghante,
+Dialogue: 0,0:04:24.23,0:04:24.95,Default,,0,0,0,,bina soye.
+Dialogue: 0,0:04:24.95,0:04:27.61,Default,,0,0,0,,January 1964 aa chuka tha.
+Dialogue: 0,0:04:28.06,0:04:28.63,Default,,0,0,0,,Phir woh soya.
+Dialogue: 0,0:04:28.63,0:04:30.53,Default,,0,0,0,,Pehli baar mein 14 ghante 46
+Dialogue: 0,0:04:30.53,0:04:31.10,Default,,0,0,0,,minute.
+Dialogue: 0,0:04:31.10,0:04:32.81,Default,,0,0,0,,Phir lagbhag ek poora din jaaga,
+Dialogue: 0,0:04:32.81,0:04:34.33,Default,,0,0,0,,aur uske baad 10.5 ghante aur
+Dialogue: 0,0:04:34.33,0:04:34.52,Default,,0,0,0,,soya.
+Dialogue: 0,0:04:34.97,0:04:36.30,Default,,0,0,0,,Yaani 11 din ka jaagna,
+Dialogue: 0,0:04:36.30,0:04:37.80,Default,,0,0,0,,aur badle mein sharir ne 11
+Dialogue: 0,0:04:37.80,0:04:38.96,Default,,0,0,0,,din ki neend nahi maangi.
+Dialogue: 0,0:04:38.96,0:04:40.45,Default,,0,0,0,,2 lambi neendon ke baad usne
+Dialogue: 0,0:04:40.45,0:04:42.28,Default,,0,0,0,,apna hisaab apne tareeke se kar
+Dialogue: 0,0:04:42.28,0:04:42.45,Default,,0,0,0,,liya.
+Dialogue: 0,0:04:42.90,0:04:45.11,Default,,0,0,0,,Lekin har kahani itni seedhi nahi.
+Dialogue: 0,0:04:45.11,0:04:46.03,Default,,0,0,0,,Randy se pehle,
+Dialogue: 0,0:04:46.03,0:04:46.95,Default,,0,0,0,,1959 mein,
+Dialogue: 0,0:04:46.95,0:04:48.42,Default,,0,0,0,,New York ke Times Square mein
+Dialogue: 0,0:04:48.42,0:04:50.07,Default,,0,0,0,,radio DJ Peter Tripp ne live
+Dialogue: 0,0:04:50.07,0:04:51.18,Default,,0,0,0,,jaagne ka stunt kiya tha.
+Dialogue: 0,0:04:51.63,0:04:52.99,Default,,0,0,0,,Woh charity ke liye 201 ghante
+Dialogue: 0,0:04:52.99,0:04:53.24,Default,,0,0,0,,jaaga,
+Dialogue: 0,0:04:53.24,0:04:54.47,Default,,0,0,0,,radio par lagaataar bolta raha.
+Dialogue: 0,0:04:54.47,0:04:55.59,Default,,0,0,0,,Lekin kuch dinon mein hi use
+Dialogue: 0,0:04:55.59,0:04:56.82,Default,,0,0,0,,woh cheezein dikhne lagi jo wahan
+Dialogue: 0,0:04:56.82,0:04:57.32,Default,,0,0,0,,thi hi nahi.
+Dialogue: 0,0:04:57.77,0:04:59.68,Default,,0,0,0,,Haalat aisi bigdi ki aakhri 66
+Dialogue: 0,0:04:59.68,0:05:00.02,Default,,0,0,0,,ghante,
+Dialogue: 0,0:05:00.02,0:05:01.75,Default,,0,0,0,,wahan maujood doctors aur scientists ko
+Dialogue: 0,0:05:01.75,0:05:03.31,Default,,0,0,0,,use jaagta rakhne ke liye khud
+Dialogue: 0,0:05:03.31,0:05:04.35,Default,,0,0,0,,dawaiyan deni padin.
+Dialogue: 0,0:05:04.35,0:05:05.91,Default,,0,0,0,,Jaagne ke liye bhi dawai chahiye
+Dialogue: 0,0:05:05.91,0:05:06.09,Default,,0,0,0,,thi.
+Dialogue: 0,0:05:06.54,0:05:08.15,Default,,0,0,0,,Yaani insaan zid karke jaag toh
+Dialogue: 0,0:05:08.15,0:05:08.69,Default,,0,0,0,,sakta hai,
+Dialogue: 0,0:05:08.69,0:05:10.66,Default,,0,0,0,,par uski keemat dimaag chukaata hai.
+Dialogue: 0,0:05:10.66,0:05:12.10,Default,,0,0,0,,Aur isi khatre ko dekh kar,
+Dialogue: 0,0:05:12.10,0:05:13.71,Default,,0,0,0,,ek mashhoor record book ne apna
+Dialogue: 0,0:05:13.71,0:05:14.79,Default,,0,0,0,,darwaza band kar diya.
+Dialogue: 0,0:05:15.24,0:05:17.04,Default,,0,0,0,,1997 mein Guinness World Records ne
+Dialogue: 0,0:05:17.04,0:05:18.52,Default,,0,0,0,,jaagne ke naye record lena hi
+Dialogue: 0,0:05:18.52,0:05:19.01,Default,,0,0,0,,band kar diya,
+Dialogue: 0,0:05:19.01,0:05:20.49,Default,,0,0,0,,sehat ke khatre ki wajah se.
+Dialogue: 0,0:05:20.49,0:05:21.96,Default,,0,0,0,,Aaj koi aisa record bana kar
+Dialogue: 0,0:05:21.96,0:05:23.60,Default,,0,0,0,,certificate nahi le sakta.
+Dialogue: 0,0:05:24.05,0:05:25.24,Default,,0,0,0,,Ab ise naukri par laaiye.
+Dialogue: 0,0:05:25.24,0:05:26.60,Default,,0,0,0,,Lambi shifts wale kaam par ek
+Dialogue: 0,0:05:26.60,0:05:28.12,Default,,0,0,0,,consulting firm ka andaaza hai:
+Dialogue: 0,0:05:28.12,0:05:29.65,Default,,0,0,0,,har employee par company ko saal
+Dialogue: 0,0:05:29.65,0:05:31.01,Default,,0,0,0,,mein 10,000 dollar se zyada ka
+Dialogue: 0,0:05:31.01,0:05:31.35,Default,,0,0,0,,kharcha.
+Dialogue: 0,0:05:31.80,0:05:32.74,Default,,0,0,0,,Yeh paisa ilaaj,
+Dialogue: 0,0:05:32.74,0:05:33.11,Default,,0,0,0,,chhuttiyon,
+Dialogue: 0,0:05:33.11,0:05:34.80,Default,,0,0,0,,naukri chhod kar jaane walon aur
+Dialogue: 0,0:05:34.80,0:05:36.48,Default,,0,0,0,,galtiyon se hue haadson mein jaata
+Dialogue: 0,0:05:36.48,0:05:36.67,Default,,0,0,0,,hai.
+Dialogue: 0,0:05:36.67,0:05:38.35,Default,,0,0,0,,Yaani thaki aankhon ka bill koi
+Dialogue: 0,0:05:38.35,0:05:39.66,Default,,0,0,0,,na koi zaroor bharta hai.
+Dialogue: 0,0:05:40.11,0:05:41.50,Default,,0,0,0,,Par ek sawaal ab bhi khada
+Dialogue: 0,0:05:41.50,0:05:41.68,Default,,0,0,0,,hai.
+Dialogue: 0,0:05:41.68,0:05:43.59,Default,,0,0,0,,Agar ghanton ka yeh hisaab factory
+Dialogue: 0,0:05:43.59,0:05:43.93,Default,,0,0,0,,ka hai,
+Dialogue: 0,0:05:43.93,0:05:45.67,Default,,0,0,0,,toh factory se pehle insaan raat
+Dialogue: 0,0:05:45.67,0:05:46.71,Default,,0,0,0,,ko sota kaise tha?
+Dialogue: 0,0:05:46.71,0:05:48.10,Default,,0,0,0,,Jawaab chaunkane wala hai.
+Dialogue: 0,0:05:48.55,0:05:49.88,Default,,0,0,0,,Kya aap jaante hain ki bijli
+Dialogue: 0,0:05:49.88,0:05:51.21,Default,,0,0,0,,aane se pehle log raat mein
+Dialogue: 0,0:05:51.21,0:05:52.04,Default,,0,0,0,,2 baar sote the?
+Dialogue: 0,0:05:52.04,0:05:53.70,Default,,0,0,0,,Yeh baat historian Roger Ekirch ne
+Dialogue: 0,0:05:53.70,0:05:55.36,Default,,0,0,0,,purane kaagazon ki khaak chhaan kar
+Dialogue: 0,0:05:55.36,0:05:55.86,Default,,0,0,0,,nikaali.
+Dialogue: 0,0:05:56.31,0:05:58.30,Default,,0,0,0,,Roger Ekirch ne 2001 mein apni
+Dialogue: 0,0:05:58.30,0:05:58.96,Default,,0,0,0,,research chhaapi.
+Dialogue: 0,0:05:58.96,0:06:00.11,Default,,0,0,0,,Usne bahut purane,
+Dialogue: 0,0:06:00.11,0:06:01.44,Default,,0,0,0,,beech ke aur naye zamaane ke
+Dialogue: 0,0:06:01.44,0:06:03.25,Default,,0,0,0,,documents mein is aadat ke 500
+Dialogue: 0,0:06:03.25,0:06:04.25,Default,,0,0,0,,se zyada zikr dhoondhe.
+Dialogue: 0,0:06:04.70,0:06:06.75,Default,,0,0,0,,Tasveer har jagah lagbhag ek jaisi
+Dialogue: 0,0:06:06.75,0:06:06.95,Default,,0,0,0,,thi.
+Dialogue: 0,0:06:06.95,0:06:09.00,Default,,0,0,0,,Andhera hote hi log jaldi so
+Dialogue: 0,0:06:09.00,0:06:09.41,Default,,0,0,0,,jaate.
+Dialogue: 0,0:06:09.41,0:06:10.85,Default,,0,0,0,,Ise kehte the 'first sleep',
+Dialogue: 0,0:06:10.85,0:06:11.87,Default,,0,0,0,,yaani pehli neend,
+Dialogue: 0,0:06:11.87,0:06:13.11,Default,,0,0,0,,raat ka pehla hissa.
+Dialogue: 0,0:06:13.55,0:06:14.93,Default,,0,0,0,,Phir lagbhag aadhi raat ko aankh
+Dialogue: 0,0:06:14.93,0:06:15.27,Default,,0,0,0,,khulti,
+Dialogue: 0,0:06:15.27,0:06:16.64,Default,,0,0,0,,aur log koi 1 ghanta jaagte.
+Dialogue: 0,0:06:16.64,0:06:18.53,Default,,0,0,0,,Kaagazon mein yeh kisi beemari ki
+Dialogue: 0,0:06:18.53,0:06:19.21,Default,,0,0,0,,tarah nahi,
+Dialogue: 0,0:06:19.21,0:06:20.41,Default,,0,0,0,,roz ki aam baat ki tarah
+Dialogue: 0,0:06:20.41,0:06:20.93,Default,,0,0,0,,likha hai.
+Dialogue: 0,0:06:21.38,0:06:22.98,Default,,0,0,0,,Uske baad log phir bistar par
+Dialogue: 0,0:06:22.98,0:06:23.38,Default,,0,0,0,,lautte,
+Dialogue: 0,0:06:23.38,0:06:24.18,Default,,0,0,0,,aur 'second sleep',
+Dialogue: 0,0:06:24.18,0:06:25.18,Default,,0,0,0,,yaani doosri neend,
+Dialogue: 0,0:06:25.18,0:06:26.18,Default,,0,0,0,,subah tak chalti.
+Dialogue: 0,0:06:26.18,0:06:27.98,Default,,0,0,0,,Yaani raat ek lambi neend nahi,
+Dialogue: 0,0:06:27.98,0:06:29.58,Default,,0,0,0,,2 tukdon mein bati hui thi.
+Dialogue: 0,0:06:30.02,0:06:32.02,Default,,0,0,0,,Lekin kya yeh sirf purani kitaabon
+Dialogue: 0,0:06:32.02,0:06:32.57,Default,,0,0,0,,ki baat hai?
+Dialogue: 0,0:06:32.57,0:06:34.74,Default,,0,0,0,,1993 mein psychiatrist Thomas Wehr ne
+Dialogue: 0,0:06:34.74,0:06:36.56,Default,,0,0,0,,ise aaj ke insaanon par aazmaaya,
+Dialogue: 0,0:06:36.56,0:06:37.83,Default,,0,0,0,,ek research lab ke andar.
+Dialogue: 0,0:06:38.28,0:06:39.72,Default,,0,0,0,,Wehr ne volunteers ko roz 14
+Dialogue: 0,0:06:39.72,0:06:41.01,Default,,0,0,0,,ghante andhere mein rakha,
+Dialogue: 0,0:06:41.01,0:06:41.97,Default,,0,0,0,,poore mahine bhar.
+Dialogue: 0,0:06:41.97,0:06:43.25,Default,,0,0,0,,Raat mein koi bijli ki roshni
+Dialogue: 0,0:06:43.25,0:06:43.57,Default,,0,0,0,,nahi,
+Dialogue: 0,0:06:43.57,0:06:45.66,Default,,0,0,0,,bilkul jaisa purane zamaane mein hota
+Dialogue: 0,0:06:45.66,0:06:45.82,Default,,0,0,0,,tha.
+Dialogue: 0,0:06:46.27,0:06:48.21,Default,,0,0,0,,Pehli raat volunteers ne average 11
+Dialogue: 0,0:06:48.21,0:06:48.81,Default,,0,0,0,,ghante neend li.
+Dialogue: 0,0:06:48.81,0:06:50.00,Default,,0,0,0,,Scientists ka maanna tha ki yeh
+Dialogue: 0,0:06:50.00,0:06:51.49,Default,,0,0,0,,purani jama hui neend ki kami
+Dialogue: 0,0:06:51.49,0:06:52.38,Default,,0,0,0,,chukaayi ja rahi thi.
+Dialogue: 0,0:06:52.83,0:06:54.29,Default,,0,0,0,,Phir kuch hafton mein ajeeb baat
+Dialogue: 0,0:06:54.29,0:06:54.47,Default,,0,0,0,,hui.
+Dialogue: 0,0:06:54.47,0:06:56.10,Default,,0,0,0,,Unki neend apne aap 2 hisson
+Dialogue: 0,0:06:56.10,0:06:56.65,Default,,0,0,0,,mein toot gayi,
+Dialogue: 0,0:06:56.65,0:06:57.37,Default,,0,0,0,,beech mein jaagna,
+Dialogue: 0,0:06:57.37,0:06:59.55,Default,,0,0,0,,bilkul waisa jaisa Ekirch ke purane
+Dialogue: 0,0:06:59.55,0:07:00.64,Default,,0,0,0,,kaagazon mein darj tha.
+Dialogue: 0,0:07:01.09,0:07:02.34,Default,,0,0,0,,Toh yeh aadat gayi kahan?
+Dialogue: 0,0:07:02.34,0:07:03.94,Default,,0,0,0,,Ekirch ke hisaab se 17vi sadi
+Dialogue: 0,0:07:03.94,0:07:05.71,Default,,0,0,0,,ke aakhir mein Europe ke shehron
+Dialogue: 0,0:07:05.71,0:07:07.49,Default,,0,0,0,,ke ameer gharon se badlaav shuru
+Dialogue: 0,0:07:07.49,0:07:07.67,Default,,0,0,0,,hua,
+Dialogue: 0,0:07:07.67,0:07:09.27,Default,,0,0,0,,jab ghar aur galiyan roshan hone
+Dialogue: 0,0:07:09.27,0:07:09.62,Default,,0,0,0,,lagi.
+Dialogue: 0,0:07:10.07,0:07:11.83,Default,,0,0,0,,Agle 200 saal mein yeh badlaav
+Dialogue: 0,0:07:11.83,0:07:12.53,Default,,0,0,0,,sab tak phail gaya.
+Dialogue: 0,0:07:12.53,0:07:14.10,Default,,0,0,0,,Aur 1920 ke dashak tak,
+Dialogue: 0,0:07:14.10,0:07:15.50,Default,,0,0,0,,pehli aur doosri neend ka khayal
+Dialogue: 0,0:07:15.50,0:07:17.25,Default,,0,0,0,,logon ki yaadon se poori tarah
+Dialogue: 0,0:07:17.25,0:07:17.95,Default,,0,0,0,,mit chuka tha.
+Dialogue: 0,0:07:18.40,0:07:20.17,Default,,0,0,0,,Yeh ek historian ki padhai aur
+Dialogue: 0,0:07:20.17,0:07:21.14,Default,,0,0,0,,ek lab ka prayog hai,
+Dialogue: 0,0:07:21.14,0:07:22.32,Default,,0,0,0,,aakhri faisla nahi.
+Dialogue: 0,0:07:22.32,0:07:23.49,Default,,0,0,0,,Par ishara saaf hai:
+Dialogue: 0,0:07:23.49,0:07:25.26,Default,,0,0,0,,raat bhar bina toote sona shayad
+Dialogue: 0,0:07:25.26,0:07:27.61,Default,,0,0,0,,insaan ki sabse purani aadat nahi.
+Dialogue: 0,0:07:28.05,0:07:28.75,Default,,0,0,0,,Ab aapki baat.
+Dialogue: 0,0:07:28.75,0:07:30.51,Default,,0,0,0,,America ki neend ke doctors ki
+Dialogue: 0,0:07:30.51,0:07:32.26,Default,,0,0,0,,sanstha aur wahan ki sarkari health
+Dialogue: 0,0:07:32.26,0:07:33.84,Default,,0,0,0,,agency badon ko kam se kam
+Dialogue: 0,0:07:33.84,0:07:35.42,Default,,0,0,0,,7 ghante roz sone ki salah
+Dialogue: 0,0:07:35.42,0:07:35.94,Default,,0,0,0,,deti hain.
+Dialogue: 0,0:07:36.40,0:07:36.99,Default,,0,0,0,,Dhyaan dijiye,
+Dialogue: 0,0:07:36.99,0:07:37.59,Default,,0,0,0,,'kam se kam'.
+Dialogue: 0,0:07:37.59,0:07:39.19,Default,,0,0,0,,Yeh sehat ki ek neechi had
+Dialogue: 0,0:07:39.19,0:07:39.39,Default,,0,0,0,,hai,
+Dialogue: 0,0:07:39.39,0:07:40.78,Default,,0,0,0,,koi jaadui ginti nahi.
+Dialogue: 0,0:07:40.78,0:07:41.78,Default,,0,0,0,,Aur 8 ka aankda?
+Dialogue: 0,0:07:41.78,0:07:43.37,Default,,0,0,0,,Woh kaam wale naare se aaya,
+Dialogue: 0,0:07:43.37,0:07:45.17,Default,,0,0,0,,kisi neend ki research se nahi.
+Dialogue: 0,0:07:45.62,0:07:46.86,Default,,0,0,0,,Ab ek aadat jo hum sab
+Dialogue: 0,0:07:46.86,0:07:47.22,Default,,0,0,0,,ki hai.
+Dialogue: 0,0:07:47.22,0:07:48.10,Default,,0,0,0,,Raat ki neend kam hui,
+Dialogue: 0,0:07:48.10,0:07:49.17,Default,,0,0,0,,toh subah chai par chai,
+Dialogue: 0,0:07:49.17,0:07:50.06,Default,,0,0,0,,coffee par coffee,
+Dialogue: 0,0:07:50.06,0:07:51.83,Default,,0,0,0,,aur sochte hain ki hisaab barabar
+Dialogue: 0,0:07:51.83,0:07:52.19,Default,,0,0,0,,ho gaya.
+Dialogue: 0,0:07:52.64,0:07:54.04,Default,,0,0,0,,Ek study ne dekha ki kam
+Dialogue: 0,0:07:54.04,0:07:55.63,Default,,0,0,0,,neend ke baad caffeine par tike
+Dialogue: 0,0:07:55.63,0:07:57.21,Default,,0,0,0,,rehne se REM neend 40 percent
+Dialogue: 0,0:07:57.21,0:07:58.27,Default,,0,0,0,,tak kam ho sakti hai.
+Dialogue: 0,0:07:58.27,0:08:00.02,Default,,0,0,0,,Yaani kami ke upar aur kami.
+Dialogue: 0,0:08:00.48,0:08:01.90,Default,,0,0,0,,Yeh medical salah nahi hai,
+Dialogue: 0,0:08:01.90,0:08:02.69,Default,,0,0,0,,aam jaankari hai.
+Dialogue: 0,0:08:02.69,0:08:04.42,Default,,0,0,0,,Agar neend ki koi pareshani lambe
+Dialogue: 0,0:08:04.42,0:08:05.06,Default,,0,0,0,,samay se hai,
+Dialogue: 0,0:08:05.06,0:08:06.00,Default,,0,0,0,,toh internet nahi,
+Dialogue: 0,0:08:06.00,0:08:06.95,Default,,0,0,0,,doctor se baat kijiye.
+Dialogue: 0,0:08:07.40,0:08:08.77,Default,,0,0,0,,Ab us purane ghar ko yaad
+Dialogue: 0,0:08:08.77,0:08:09.12,Default,,0,0,0,,kijiye,
+Dialogue: 0,0:08:09.12,0:08:10.66,Default,,0,0,0,,jahan aadhi raat ko jaag jaana
+Dialogue: 0,0:08:10.66,0:08:11.52,Default,,0,0,0,,bilkul normal tha.
+Dialogue: 0,0:08:11.52,0:08:13.58,Default,,0,0,0,,Kisi ne use bimari nahi samjha,
+Dialogue: 0,0:08:13.58,0:08:14.78,Default,,0,0,0,,woh raat ka ek hissa tha.
+Dialogue: 0,0:08:15.23,0:08:15.74,Default,,0,0,0,,Aur aaj hum?
+Dialogue: 0,0:08:15.74,0:08:17.10,Default,,0,0,0,,Aadhi raat aankh khule toh dil
+Dialogue: 0,0:08:17.10,0:08:18.12,Default,,0,0,0,,dhadakne lagta hai,
+Dialogue: 0,0:08:18.12,0:08:19.31,Default,,0,0,0,,lagta hai kuch gadbad hai,
+Dialogue: 0,0:08:19.31,0:08:20.67,Default,,0,0,0,,aur kal ka poora din bigad
+Dialogue: 0,0:08:20.67,0:08:21.01,Default,,0,0,0,,jaayega.
+Dialogue: 0,0:08:21.46,0:08:23.23,Default,,0,0,0,,Jabki aapke sharir ki apni ghadi
+Dialogue: 0,0:08:23.23,0:08:23.39,Default,,0,0,0,,hai,
+Dialogue: 0,0:08:23.39,0:08:24.03,Default,,0,0,0,,apna bojh hai,
+Dialogue: 0,0:08:24.03,0:08:25.63,Default,,0,0,0,,aur woh kisi factory ki seeti
+Dialogue: 0,0:08:25.63,0:08:26.44,Default,,0,0,0,,par nahi chalta.
+Dialogue: 0,0:08:26.44,0:08:27.72,Default,,0,0,0,,Woh apni chaal khud jaanta hai.
+Dialogue: 0,0:08:28.17,0:08:29.62,Default,,0,0,0,,Toh 8 ghante ka niyam aapke
+Dialogue: 0,0:08:29.62,0:08:30.53,Default,,0,0,0,,sharir ne nahi,
+Dialogue: 0,0:08:30.53,0:08:32.71,Default,,0,0,0,,mazdooron ke ghante ghataane ki ladai
+Dialogue: 0,0:08:32.71,0:08:33.43,Default,,0,0,0,,ne banaya tha,
+Dialogue: 0,0:08:33.43,0:08:35.25,Default,,0,0,0,,aur hum use sehat ki kasauti
+Dialogue: 0,0:08:35.25,0:08:35.97,Default,,0,0,0,,samajh baithe.
+Dialogue: 0,0:08:36.42,0:08:37.13,Default,,0,0,0,,Ab aap bataiye:
+Dialogue: 0,0:08:37.13,0:08:38.56,Default,,0,0,0,,aapke ghar mein kya koi aadhi
+Dialogue: 0,0:08:38.56,0:08:40.15,Default,,0,0,0,,raat ko uthkar thodi der jaagta
+Dialogue: 0,0:08:40.15,0:08:40.33,Default,,0,0,0,,hai,
+Dialogue: 0,0:08:40.33,0:08:41.58,Default,,0,0,0,,aur phir chain se so jaata
+Dialogue: 0,0:08:41.58,0:08:41.75,Default,,0,0,0,,hai?
+Dialogue: 0,0:08:41.75,0:08:43.71,Default,,0,0,0,,Aur kya aapne kabhi use bimari
+Dialogue: 0,0:08:43.71,0:08:44.06,Default,,0,0,0,,samjha?
