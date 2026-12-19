@@ -1,14 +1,103 @@
 {
- "week_of": "2026-12-18",
- "generated": "2026-12-18T05:33:33+00:00",
+ "week_of": "2026-12-19",
+ "generated": "2026-12-19T05:37:23+00:00",
  "entries": {
   "2026-12-24-sglearning-short": {
    "id": "wk-2026-12-24-sglearning-short",
-   "title": "Ek film trailer ko 9 crore se zyada views kaise mil jaate hain?",
-   "summary": "KING trailer ka YouTube view count, trailer kaise cut hota hai (hook, star shot, release date), aur views ki ginti kaise hoti hai. Check: live view count, release date 24 Dec 2026, trailer length.",
+   "title": "FD par loan lene se kitna byaaj lagta hai?",
+   "summary": "Explains how a loan against an FD works, the usual interest rate above the FD rate, and when it is worth it. Verify the typical bank spread, the loan limit and the effect on the FD.",
    "hooks": [
-    "9.8 crore views sirf 225 second ke trailer par, kaise?",
-    "Trailer ke pehle 5 second mein aisa kya hota hai ki aap rukte hain?"
+    "Apni hi FD par loan lene ka matlab kya hai?",
+    "FD tode bina paisa kaise milta hai?"
+   ],
+   "weekly": true,
+   "topic_score": 5,
+   "topic_score_why": [
+    "+3 touches the viewer's own money",
+    "+1 a choice the viewer faces",
+    "+1 asks a question"
+   ],
+   "follows": "Dhandha Tales's FD-loan Short has 2.2M views.",
+   "spare": true,
+   "trend": true
+  },
+  "2026-12-29-sglearning-short": {
+   "id": "wk-2026-12-29-sglearning-short",
+   "title": "Nifty 50 index fund asal mein kaam kaise karta hai?",
+   "summary": "Explains in plain words how an index fund copies the Nifty 50 by holding the same stocks in the same weights. Covers expense ratio and tracking error. Check the number of constituents, how the index is rebalanced and typical fund costs.",
+   "hooks": [
+    "Is fund mein koi manager stock chunta hi nahi.",
+    "50 company, ek fund: yeh kaise chalta hai?"
+   ],
+   "weekly": true,
+   "topic_score": 2,
+   "topic_score_why": [
+    "+1 a concrete number",
+    "+1 asks a question"
+   ],
+   "follows": "The Nifty 50 index fund Short has 2.7M views. Our own Studio notes favour a direct consumer-saving hook.",
+   "trend": true
+  },
+  "2026-12-30-sglearning-short": {
+   "id": "wk-2026-12-30-sglearning-short",
+   "title": "Chess ke rules mein badlaav: ab kya alag hoga?",
+   "summary": "Explains the latest chess rule or format update that is trending, what changed, why governing bodies made it, and what players misread about it. Verify the exact rule, date and source (FIDE or the event organiser) before scripting.",
+   "hooks": [
+    "Chess mein ek rule badla hai, aur kaafi log use galat samajh rahe hain.",
+    "Sadiyon purane khel mein ye badlaav kyun?"
+   ],
+   "weekly": true,
+   "topic_score": 2,
+   "topic_score_why": [
+    "+1 a choice the viewer faces",
+    "+1 asks a question"
+   ],
+   "follows": "GothamChess's chess-update video has 1.7M views on the US chart. Chess is a world topic.",
+   "trend": true
+  },
+  "2026-12-31-sglearning-short": {
+   "id": "wk-2026-12-31-sglearning-short",
+   "title": "Saal 12 mahine ka kyun hota hai?",
+   "summary": "Explains the Roman and Gregorian calendar history, why January starts the year, and the leap-year rule. Verify the dates of Julius Caesar's and Pope Gregory XIII's reforms.",
+   "hooks": [
+    "1582 mein 10 din kalendar se gayab ho gaye.",
+    "Saal 1 January se hi kyun shuru hota hai?"
+   ],
+   "weekly": true,
+   "topic_score": 2,
+   "topic_score_why": [
+    "+1 a concrete number",
+    "+1 asks a question"
+   ],
+   "follows": "Fits the New Year week with a surprising-fact hook.",
+   "spare": true,
+   "trend": true
+  },
+  "2027-01-01-sglearning-short": {
+   "id": "wk-2027-01-01-sglearning-short",
+   "title": "Minecraft ka ek server 1 lakh khiladi kaise sambhalta hai?",
+   "summary": "Explains how big game servers handle huge player counts through sharding and server architecture. Verify details of the 100,000 player Minecraft event and the technology claimed.",
+   "hooks": [
+    "1 lakh log ek hi game mein, computer phatta kyun nahi?",
+    "Itna bada Minecraft yuddh technically kaise hua?"
+   ],
+   "weekly": true,
+   "topic_score": 2,
+   "topic_score_why": [
+    "+1 a concrete number",
+    "+1 asks a question"
+   ],
+   "follows": "Parrot's 100,000 player Minecraft war has 2M views on the US chart.",
+   "spare": true,
+   "trend": true
+  },
+  "2027-01-04-sglearning-long": {
+   "id": "wk-2027-01-04-sglearning-long",
+   "title": "India-EU trade deal: aapki jeb aur dukaan par kya asar padega?",
+   "summary": "A deeper telling of the India-EU trade deal: what was signed, which goods get cheaper or costlier, and which sectors gain or lose. Covers myths about it. Verify the signed text, tariff cuts, timelines and official figures.",
+   "hooks": [
+    "Ek deal 27 deshon ka bazaar kholti hai, par kis keemat par?",
+    "Trade deal ka matlab kya sach mein sasta saaman hota hai?"
    ],
    "weekly": true,
    "topic_score": 3,
@@ -17,8 +106,302 @@
     "+1 a concrete number",
     "+1 asks a question"
    ],
-   "follows": "KING trailer is the top video on the India chart (98 million views) and the film opens on 24 Dec.",
+   "follows": "News18's India-EU trade deal Short has 4M views. It is world economics with an angle on prices.",
    "trend": true
+  },
+  "2027-01-06-sglearning-long": {
+   "id": "wk-2027-01-06-sglearning-long",
+   "title": "AI cyber attack se bank kitne surakshit hain?",
+   "summary": "Explains how AI is used in phishing, deepfakes and bank fraud. Covers what banks do to defend, and what a customer's money is protected by. Verify any claimed incident, RBI or global bank rules and deposit insurance limits.",
+   "hooks": [
+    "Ek AI awaaz aapke bank ko bewakoof bana sakti hai.",
+    "Kya sach mein sab bank khatre mein hain, ya yeh dar zyada hai?"
+   ],
+   "weekly": true,
+   "topic_score": 6,
+   "topic_score_why": [
+    "+3 touches the viewer's own money",
+    "+1 a scare or a crash (in the summary)",
+    "+1 a choice the viewer faces",
+    "+1 asks a question"
+   ],
+   "follows": "Sagar Sinha's AI bank-attack video has 2M views. It is a scare tied to money, and fraud is a world story.",
+   "trend": true
+  },
+  "2027-01-08-sglearning-long": {
+   "id": "wk-2027-01-08-sglearning-long",
+   "title": "Trailer ke 10 crore views ka box office se kya lena-dena?",
+   "summary": "Explains how film trailers get views, how studios use them, and whether views predict ticket sales. Uses KING and Golmaal 5 as current examples. Verify view counts, release dates, and past trailer-versus-collection cases.",
+   "hooks": [
+    "KING trailer ko 10 crore se zyada views mile. Kya film hit hogi?",
+    "Trailer hit hota hai, film flop. Aisa kyun?"
+   ],
+   "weekly": true,
+   "topic_score": 4,
+   "topic_score_why": [
+    "+1 touches the viewer's own money (in the summary)",
+    "+1 a choice the viewer faces",
+    "+1 a concrete number",
+    "+1 asks a question"
+   ],
+   "follows": "KING has 107M views and Golmaal 5 has 10.4M, and Golmaal 5 releases on 8 Jan. It is the top film signal in the chart.",
+   "trend": true
+  },
+  "2026-12-23-arthvan-short": {
+   "id": "wk-2026-12-23-arthvan-short",
+   "title": "Kya saand lal rang dekhkar bhadakta hai?",
+   "summary": "Bullfighting images suggest bulls hate red. Check cattle colour vision (dichromatic, no red cone), that the cape's movement provokes the charge, and the tradition in Spain. Mark sources.",
+   "hooks": [
+    "Saand ko lal rang dikhta hi nahi hai, toh kya cheez use bhadkati hai?",
+    "Matador ka cape lal kyun hota hai, saand ke liye ya bheed ke liye?"
+   ],
+   "weekly": true,
+   "topic_score": 2,
+   "topic_score_why": [
+    "-2 no famous name",
+    "+3 a shock question or a mystery",
+    "+1 asks a question"
+   ],
+   "follows": "An animal myth from Spain, a quick clear bust of the type that held viewers.",
+   "spare": true,
+   "viral": true,
+   "allowed_sources": [
+    "asi.nic.in",
+    "en.wikipedia.org",
+    "nio.res.in",
+    "britannica.com",
+    "the scripture or text named in the story",
+    "nasa.gov",
+    "who.int",
+    "nih.gov",
+    "nationalgeographic.com",
+    "smithsonianmag.com",
+    "a university or museum page"
+   ]
+  },
+  "2026-12-25-arthvan-short": {
+   "id": "wk-2026-12-25-arthvan-short",
+   "title": "Kya Jesus ka janm sach mein 25 December ko hua tha?",
+   "summary": "Christmas is celebrated on 25 December, but the Gospels give no date. Check the earliest record of the date (Rome, 336 CE), the shepherds-in-winter question, and the scholarly theories, told with respect.",
+   "hooks": [
+    "Bible mein Jesus ki janm tithi likhi hi nahi hai. Phir 25 December kaise tay hui?",
+    "Chowthi sadi ke Rome ke ek calendar mein pehli baar ye date dikhti hai."
+   ],
+   "weekly": true,
+   "topic_score": 8,
+   "topic_score_why": [
+    "+3 a widely held belief and its reason",
+    "+3 a shock question or a mystery",
+    "+1 a concrete number",
+    "+1 asks a question"
+   ],
+   "follows": "Christmas falls on 25 Dec, and the topic is a world myth that fits the date.",
+   "viral": true,
+   "allowed_sources": [
+    "asi.nic.in",
+    "en.wikipedia.org",
+    "nio.res.in",
+    "britannica.com",
+    "the scripture or text named in the story",
+    "nasa.gov",
+    "who.int",
+    "nih.gov",
+    "nationalgeographic.com",
+    "smithsonianmag.com",
+    "a university or museum page"
+   ]
+  },
+  "2026-12-27-arthvan-short": {
+   "id": "wk-2026-12-27-arthvan-short",
+   "title": "Ganga jal saalon tak kharab kyun nahi hota?",
+   "summary": "Many believe Ganga water never spoils. Lay out the faith view, then lab findings on bacteriophages, dissolved minerals and sediment, and what pollution studies show. Check the sources and mark which claims are disputed.",
+   "hooks": [
+    "Ganga jal bottle mein saalon rakha rehta hai. Kya science ise maanta hai?",
+    "1890 ke ek doctor ne Ganga mein haiza ke keede marte dekhe."
+   ],
+   "weekly": true,
+   "topic_score": 7,
+   "topic_score_why": [
+    "+2 a famous name",
+    "+3 a shock question or a mystery",
+    "+1 a concrete number",
+    "+1 asks a question"
+   ],
+   "follows": "A belief about a river that Indian viewers search, with evidence laid beside it. Differs from the monument and religion slots on either side.",
+   "viral": true,
+   "allowed_sources": [
+    "asi.nic.in",
+    "en.wikipedia.org",
+    "nio.res.in",
+    "britannica.com",
+    "the scripture or text named in the story",
+    "nasa.gov",
+    "who.int",
+    "nih.gov",
+    "nationalgeographic.com",
+    "smithsonianmag.com",
+    "a university or museum page"
+   ]
+  },
+  "2026-12-30-arthvan-short": {
+   "id": "wk-2026-12-30-arthvan-short",
+   "title": "Kya hum apne dimaag ka sirf 10 percent use karte hain?",
+   "summary": "The 10 percent brain claim is widely repeated. Check brain imaging (fMRI, PET), what damage to small brain regions does, the energy cost of the brain, and where the myth may have started.",
+   "hooks": [
+    "Agar 90 percent dimaag bekar hota, toh chhoti chot se bhi kuch na bigadta. Par bigadta hai.",
+    "Ye 10 percent wali baat kisne shuru ki?"
+   ],
+   "weekly": true,
+   "topic_score": 8,
+   "topic_score_why": [
+    "+3 a widely held belief and its reason",
+    "+3 a shock question or a mystery",
+    "+1 a concrete number",
+    "+1 asks a question"
+   ],
+   "follows": "A body myth that is global and widely believed. Opens with a plain bust.",
+   "viral": true,
+   "allowed_sources": [
+    "asi.nic.in",
+    "en.wikipedia.org",
+    "nio.res.in",
+    "britannica.com",
+    "the scripture or text named in the story",
+    "nasa.gov",
+    "who.int",
+    "nih.gov",
+    "nationalgeographic.com",
+    "smithsonianmag.com",
+    "a university or museum page"
+   ]
+  },
+  "2027-01-01-arthvan-short": {
+   "id": "wk-2027-01-01-arthvan-short",
+   "title": "Naya saal 1 January ko hi kyun shuru hota hai?",
+   "summary": "Trace how the year start moved: Roman March new year, Julius Caesar's 45 BCE calendar, the Gregorian reform of 1582, and countries that adopted it late. Check the dates and the Indian new-year dates beside it.",
+   "hooks": [
+    "Kabhi saal March mein shuru hota tha. 1 January kab aur kyun bani?",
+    "September ka matlab saatwan mahina hai, par wo nauwan hai. Kyun?"
+   ],
+   "weekly": true,
+   "topic_score": 3,
+   "topic_score_why": [
+    "-2 no famous name",
+    "+3 a shock question or a mystery",
+    "+1 a concrete number",
+    "+1 asks a question"
+   ],
+   "follows": "New Year's Day, 1 Jan 2027, fits directly. A number and calendar theme.",
+   "viral": true,
+   "allowed_sources": [
+    "asi.nic.in",
+    "en.wikipedia.org",
+    "nio.res.in",
+    "britannica.com",
+    "the scripture or text named in the story",
+    "nasa.gov",
+    "who.int",
+    "nih.gov",
+    "nationalgeographic.com",
+    "smithsonianmag.com",
+    "a university or museum page"
+   ]
+  },
+  "2027-01-02-arthvan-long": {
+   "id": "wk-2027-01-02-arthvan-long",
+   "title": "Stonehenge kisne banaya aur kyun?",
+   "summary": "Tell the old Druid and Merlin legends, then evidence: bluestones from Wales, the Altar Stone from Scotland, Durrington Walls, burials, and solstice alignment. Check dates and recent studies.",
+   "hooks": [
+    "Stonehenge ka ek pathar 700 km door Scotland se laya gaya tha.",
+    "Druids ne ise nahi banaya. Phir ye kisne banaya?"
+   ],
+   "weekly": true,
+   "topic_score": 8,
+   "topic_score_why": [
+    "+3 a widely held belief and its reason",
+    "+3 a shock question or a mystery",
+    "+1 a concrete number",
+    "+1 asks a question"
+   ],
+   "follows": "A world monument theme with a fresh contradiction in the Altar Stone finding.",
+   "spare": true,
+   "viral": true,
+   "allowed_sources": [
+    "asi.nic.in",
+    "en.wikipedia.org",
+    "nio.res.in",
+    "britannica.com",
+    "the scripture or text named in the story",
+    "nasa.gov",
+    "who.int",
+    "nih.gov",
+    "nationalgeographic.com",
+    "smithsonianmag.com",
+    "a university or museum page"
+   ]
+  },
+  "2027-01-05-arthvan-long": {
+   "id": "wk-2027-01-05-arthvan-long",
+   "title": "Ram Setu ke pathar paani par kaise tairte hain?",
+   "summary": "Tell the Ramayan account of the bridge built by the vanar sena with Nala, then what the evidence shows: the Adam's Bridge limestone shoals, geology, pumice stone that floats, and the Valmiki text. Check satellite images and cite surveys carefully, with respect.",
+   "hooks": [
+    "Rameswaram mein ek pathar paani par tairta dikhta hai. Wo asli kya hai?",
+    "Satellite se dikhne wali ye patti kudrat ne banayi ya insaan ne?"
+   ],
+   "weekly": true,
+   "topic_score": 8,
+   "topic_score_why": [
+    "+4 one of the most-watched names",
+    "+3 a shock question or a mystery",
+    "+1 asks a question"
+   ],
+   "follows": "Indian epic and monument, kept welcome. It follows a Pyramid day with no theme clash. Ramayan is the top signal on the lists.",
+   "viral": true,
+   "allowed_sources": [
+    "asi.nic.in",
+    "en.wikipedia.org",
+    "nio.res.in",
+    "britannica.com",
+    "the scripture or text named in the story",
+    "nasa.gov",
+    "who.int",
+    "nih.gov",
+    "nationalgeographic.com",
+    "smithsonianmag.com",
+    "a university or museum page"
+   ]
+  },
+  "2027-01-07-arthvan-long": {
+   "id": "wk-2027-01-07-arthvan-long",
+   "title": "Kya Troy ka yudh sach mein hua tha?",
+   "summary": "Tell the Iliad tale of Helen and the wooden horse, then check the Hisarlik excavations of Schliemann and later Korfmann, the Hittite records of Wilusa, and what is not proven. Check layer numbers and dates.",
+   "hooks": [
+    "Ek shauqiya ne Homer ki kitab haath mein lekar zameen khodi aur shahar nikal aaya.",
+    "Lakdi ka ghoda kisi khudai mein nahi mila. Phir kahani kahan se aayi?"
+   ],
+   "weekly": true,
+   "topic_score": 7,
+   "topic_score_why": [
+    "+3 a widely held belief and its reason",
+    "+3 a shock question or a mystery",
+    "+1 asks a question"
+   ],
+   "follows": "An epic from outside India, set beside the usual epics.",
+   "spare": true,
+   "viral": true,
+   "allowed_sources": [
+    "asi.nic.in",
+    "en.wikipedia.org",
+    "nio.res.in",
+    "britannica.com",
+    "the scripture or text named in the story",
+    "nasa.gov",
+    "who.int",
+    "nih.gov",
+    "nationalgeographic.com",
+    "smithsonianmag.com",
+    "a university or museum page"
+   ]
   },
   "2026-12-25-sglearning-short": {
    "locked": true,
@@ -94,366 +477,6 @@
    "follows": "Five GTA 5 live streams sit in the India chart, with 3 to 7.5 million views each.",
    "trend": true
   },
-  "2026-12-29-sglearning-short": {
-   "id": "wk-2026-12-29-sglearning-short",
-   "title": "Party ke baad hangover kyun hota hai, sirf pyaas se nahi?",
-   "summary": "Alcohol dehydration, acetaldehyde, kharab neend aur congeners ka role. Kaunsa ilaaj sach mein kaam karta hai aur kaunsa myth hai. Check: NHS/Mayo Clinic jaise health sources.",
-   "hooks": [
-    "Hangover mein sar kyun dukhta hai, paani peene se bhi kyun nahi jaata?",
-    "Hangover ka asli gunahgaar paani ki kami nahi hai, kya?"
-   ],
-   "weekly": true,
-   "topic_score": 1,
-   "topic_score_why": [
-    "+1 asks a question"
-   ],
-   "follows": "New Year's week is near, and a plain 'why does my body do this' hook held viewers best in our own data.",
-   "trend": true
-  },
-  "2026-12-30-sglearning-short": {
-   "id": "wk-2026-12-30-sglearning-short",
-   "title": "K-pop star banne se pehle trainee ko kitne saal lagte hain?",
-   "summary": "Idol trainee system: audition, saalon ki training, contract aur debut ka kharch. Check: JYP jaisi companies ke public interviews aur reports.",
-   "hooks": [
-    "Debut se pehle 5 saal training, kyun?",
-    "Stray Kids jaise group ek din mein nahi bante, to kaise?"
-   ],
-   "weekly": true,
-   "topic_score": 2,
-   "topic_score_why": [
-    "+1 a concrete number",
-    "+1 asks a question"
-   ],
-   "follows": "Stray Kids M/V has 9.9 million views on the US chart.",
-   "spare": true,
-   "trend": true
-  },
-  "2026-12-31-sglearning-short": {
-   "id": "wk-2026-12-31-sglearning-short",
-   "title": "Naya saal 1 January ko hi kyun shuru hota hai?",
-   "summary": "Roman calendar mein March se saal shuru hota tha. Julius Caesar ne 45 BC mein 1 January tay kiya, aur Gregorian calendar 1582 mein aaya. Check: Julian aur Gregorian dates ke sources.",
-   "hooks": [
-    "Saal 1 January ko shuru hota hai, ye kisne tay kiya?",
-    "Kabhi saal March se shuru hota tha, sach?"
-   ],
-   "weekly": true,
-   "topic_score": 3,
-   "topic_score_why": [
-    "+1 a choice the viewer faces",
-    "+1 a concrete number",
-    "+1 asks a question"
-   ],
-   "follows": "It is New Year's Eve, so the date truly fits the topic.",
-   "trend": true
-  },
-  "2027-01-04-sglearning-long": {
-   "id": "wk-2027-01-04-sglearning-long",
-   "title": "India-EU trade deal se aapki jeb aur naukri par kya asar padega?",
-   "summary": "Free trade agreement kya hota hai, tariff kaise girte hain, kaunse saaman sasta ya mehnga ho sakte hain aur kin sectors ko fayda hai. Check: official EU aur India commerce ministry text, signing status aur dates.",
-   "hooks": [
-    "Ek trade deal se car, kapda aur sharab sasti ho sakti hai?",
-    "India aur 27 deshon ka bazaar jud raha hai, aapko kya milega?"
-   ],
-   "weekly": true,
-   "topic_score": 3,
-   "topic_score_why": [
-    "+1 a choice the viewer faces",
-    "+1 a concrete number",
-    "+1 asks a question"
-   ],
-   "follows": "A news Short on the India-EU trade deal got 4 million views, and the world-trade angle suits a ten-minute story.",
-   "trend": true
-  },
-  "2027-01-06-sglearning-long": {
-   "id": "wk-2027-01-06-sglearning-long",
-   "title": "Bhangarh Fort ko 'sabse haunted' kyun kaha jaata hai, aur ASI ka sach kya hai?",
-   "summary": "Fort ka itihaas, ASI ka board, raat ko entry ki rok aur bhoot ki kahaniyon ke peeche ke documented facts. Check: ASI records, fort ki banawat aur date, local admin notices. Dharmik bahas nahi.",
-   "hooks": [
-    "Sarkari board kehta hai raat ko andar mat jao, par wajah kya hai?",
-    "Bhangarh ka sabse bada darr ek kahani hai ya record?"
-   ],
-   "weekly": true,
-   "topic_score": 2,
-   "topic_score_why": [
-    "+1 a choice the viewer faces",
-    "+1 asks a question"
-   ],
-   "follows": "Bhangarh exploring video has 4.5 million views, and it is a strange true story that can hold ten minutes.",
-   "trend": true
-  },
-  "2026-12-20-arthvan-short": {
-   "id": "wk-2026-12-20-arthvan-short",
-   "title": "Dhritarashtra ka 101va beta Yuyutsu Pandavon ki taraf kyun gaya?",
-   "summary": "Gita Jayanti week: the Mahabharata tells of Yuyutsu, Dhritarashtra's son, crossing over before the war. Check the Bhishma Parva passage where Yudhishthira calls out to the Kauravas, and who Yuyutsu's mother was.",
-   "hooks": [
-    "Kaurav ka beta hokar Pandavon ki taraf kaun gaya?",
-    "Gita se theek pehle Yudhishthira ne dushman ko kya awaaz di?"
-   ],
-   "weekly": true,
-   "topic_score": 10,
-   "topic_score_why": [
-    "+2 a famous name",
-    "+3 a shock question or a mystery",
-    "+3 timely: Gita Jayanti",
-    "+1 a concrete number",
-    "+1 asks a question"
-   ],
-   "follows": "Yuyutsu Shorts pulled 296k and 62k views. Gita Jayanti on 20 Dec fits because the episode sits right beside the Gita in the epic. The Gita itself was covered re",
-   "viral": true,
-   "allowed_sources": [
-    "asi.nic.in",
-    "en.wikipedia.org",
-    "nio.res.in",
-    "britannica.com",
-    "the scripture or text named in the story",
-    "nasa.gov",
-    "who.int",
-    "nih.gov",
-    "nationalgeographic.com",
-    "smithsonianmag.com",
-    "a university or museum page"
-   ]
-  },
-  "2026-12-23-arthvan-short": {
-   "id": "wk-2026-12-23-arthvan-short",
-   "title": "Ajinomoto ya MSG sach mein nuksan karta hai?",
-   "summary": "Check the glutamate found in tomato and cheese, the 1968 'Chinese restaurant syndrome' letter, and what FSSAI, WHO and double-blind studies say about safe amounts.",
-   "hooks": [
-    "MSG ka dar kahan se aaya?",
-    "Tamatar mein bhi glutamate hota hai, sach?"
-   ],
-   "weekly": true,
-   "topic_score": 7,
-   "topic_score_why": [
-    "+3 a widely held belief and its reason",
-    "+3 a shock question or a mystery",
-    "+1 asks a question"
-   ],
-   "follows": "The MSG factory Short got 2.3M views. A food myth with a clear twist.",
-   "spare": true,
-   "viral": true,
-   "allowed_sources": [
-    "asi.nic.in",
-    "en.wikipedia.org",
-    "nio.res.in",
-    "britannica.com",
-    "the scripture or text named in the story",
-    "nasa.gov",
-    "who.int",
-    "nih.gov",
-    "nationalgeographic.com",
-    "smithsonianmag.com",
-    "a university or museum page"
-   ]
-  },
-  "2026-12-25-arthvan-short": {
-   "id": "wk-2026-12-25-arthvan-short",
-   "title": "Kya Jesus ka janm sach mein 25 December ko hua tha?",
-   "summary": "Told respectfully for Christmas. The Gospels give no birth date. Check the Chronograph of 354, Dionysius Exiguus and the Roman midwinter festivals.",
-   "hooks": [
-    "Bible mein Christmas ki tareekh kahin likhi hai?",
-    "25 December hi kyun chuna gaya?"
-   ],
-   "weekly": true,
-   "topic_score": 8,
-   "topic_score_why": [
-    "+3 a widely held belief and its reason",
-    "+3 a shock question or a mystery",
-    "+1 a concrete number",
-    "+1 asks a question"
-   ],
-   "follows": "Christmas falls on 25 Dec and the question is a real fit. A worldwide custom with an evidence-based reason.",
-   "viral": true,
-   "allowed_sources": [
-    "asi.nic.in",
-    "en.wikipedia.org",
-    "nio.res.in",
-    "britannica.com",
-    "the scripture or text named in the story",
-    "nasa.gov",
-    "who.int",
-    "nih.gov",
-    "nationalgeographic.com",
-    "smithsonianmag.com",
-    "a university or museum page"
-   ]
-  },
-  "2026-12-27-arthvan-short": {
-   "id": "wk-2026-12-27-arthvan-short",
-   "title": "Kya hum apne dimaag ka sirf 10 percent use karte hain?",
-   "summary": "The popular claim says we use only a tenth of the brain. Check brain imaging, the energy the brain uses, and how the claim spread through early 20th-century self-help.",
-   "hooks": [
-    "Dimaag ka sirf 10 percent? Sach ya jhooth?",
-    "Brain scan mein kitna dimaag kaam karta dikhta hai?"
-   ],
-   "weekly": true,
-   "topic_score": 8,
-   "topic_score_why": [
-    "+3 a widely held belief and its reason",
-    "+3 a shock question or a mystery",
-    "+1 a concrete number",
-    "+1 asks a question"
-   ],
-   "follows": "A human-body myth that gives a clear twist in the first line. It is worldwide and a change from epics, in line with the Short signals.",
-   "viral": true,
-   "allowed_sources": [
-    "asi.nic.in",
-    "en.wikipedia.org",
-    "nio.res.in",
-    "britannica.com",
-    "the scripture or text named in the story",
-    "nasa.gov",
-    "who.int",
-    "nih.gov",
-    "nationalgeographic.com",
-    "smithsonianmag.com",
-    "a university or museum page"
-   ]
-  },
-  "2026-12-30-arthvan-short": {
-   "id": "wk-2026-12-30-arthvan-short",
-   "title": "Kya saand sach mein laal rang se bhadakta hai?",
-   "summary": "Bulls are largely red-green colour-blind. Check studies on bovine vision and the real trigger, which is the cape's movement in bullfighting.",
-   "hooks": [
-    "Saand laal rang se nahi bhadakta, to kis cheez se?",
-    "Matador ka kapda laal kyun hota hai?"
-   ],
-   "weekly": true,
-   "topic_score": 7,
-   "topic_score_why": [
-    "+3 a widely held belief and its reason",
-    "+3 a shock question or a mystery",
-    "+1 asks a question"
-   ],
-   "follows": "An animal myth with a plain twist opening, as with the Mars hook.",
-   "spare": true,
-   "viral": true,
-   "allowed_sources": [
-    "asi.nic.in",
-    "en.wikipedia.org",
-    "nio.res.in",
-    "britannica.com",
-    "the scripture or text named in the story",
-    "nasa.gov",
-    "who.int",
-    "nih.gov",
-    "nationalgeographic.com",
-    "smithsonianmag.com",
-    "a university or museum page"
-   ]
-  },
-  "2027-01-02-arthvan-long": {
-   "id": "wk-2027-01-02-arthvan-long",
-   "title": "Ahiravan Ravan ka beta tha ya lok-katha ka paatra?",
-   "summary": "Ahiravan is not in Valmiki's Ramayana. Check which regional Ramayanas tell of him, how the tale spread, and the Hanuman patal story.",
-   "hooks": [
-    "Valmiki Ramayan mein Ahiravan hai ya nahi?",
-    "Hanuman patal kyun gaye?"
-   ],
-   "weekly": true,
-   "topic_score": 8,
-   "topic_score_why": [
-    "+4 one of the most-watched names",
-    "+3 a shock question or a mystery",
-    "+1 asks a question"
-   ],
-   "follows": "The Ahiravan Short pulled 13.2M views, the top of the list.",
-   "spare": true,
-   "viral": true,
-   "allowed_sources": [
-    "asi.nic.in",
-    "en.wikipedia.org",
-    "nio.res.in",
-    "britannica.com",
-    "the scripture or text named in the story",
-    "nasa.gov",
-    "who.int",
-    "nih.gov",
-    "nationalgeographic.com",
-    "smithsonianmag.com",
-    "a university or museum page"
-   ]
-  },
-  "2027-01-05-arthvan-long": {
-   "id": "wk-2027-01-05-arthvan-long",
-   "title": "Mohenjo-daro mein sab ek saath mar gaye the, ya yeh bas kahani hai?",
-   "summary": "The belief is of a sudden massacre or nuclear-like end. Check the skeleton finds, Wheeler's invasion theory and its rejection, climate shifts, river changes and the city's drains.",
-   "hooks": [
-    "Mohenjo-daro ke skeleton kya kisi hamle ka saboot hain?",
-    "Duniya ka sabse unnat shehar kaise khatam hua?"
-   ],
-   "weekly": true,
-   "topic_score": 7,
-   "topic_score_why": [
-    "+3 a widely held belief and its reason",
-    "+3 a shock question or a mystery",
-    "+1 asks a question"
-   ],
-   "follows": "The Harappa and Mohenjo-daro documentary got 617k views. A fresh contradiction (no war evidence) suits the Notes advice on saturated mysteries.",
-   "viral": true,
-   "allowed_sources": [
-    "asi.nic.in",
-    "en.wikipedia.org",
-    "nio.res.in",
-    "britannica.com",
-    "the scripture or text named in the story",
-    "nasa.gov",
-    "who.int",
-    "nih.gov",
-    "nationalgeographic.com",
-    "smithsonianmag.com",
-    "a university or museum page"
-   ]
-  },
-  "2027-01-07-arthvan-long": {
-   "id": "wk-2027-01-07-arthvan-long",
-   "title": "Dracula asal mein kaun tha: Vlad ya sirf ek kahani?",
-   "summary": "Separate Vlad III of Wallachia from Bram Stoker's 1897 novel. Check Romanian and Ottoman chronicles, the impaling accounts, Bran castle's real link, and what vampire folklore in the Balkans said.",
-   "hooks": [
-    "Dracula ka vampire se kya rishta tha?",
-    "Bran castle mein Dracula kabhi rehta tha?"
-   ],
-   "weekly": true,
-   "topic_score": 3,
-   "topic_score_why": [
-    "+2 a famous name",
-    "+1 asks a question"
-   ],
-   "follows": "A famous name with a shock question, from outside India. It keeps the week varied after an Indian city day.",
-   "viral": true,
-   "allowed_sources": [
-    "asi.nic.in",
-    "en.wikipedia.org",
-    "nio.res.in",
-    "britannica.com",
-    "the scripture or text named in the story",
-    "nasa.gov",
-    "who.int",
-    "nih.gov",
-    "nationalgeographic.com",
-    "smithsonianmag.com",
-    "a university or museum page"
-   ]
-  },
-  "2026-12-22-sglearning-short": {
-   "id": "founder-2026-12-22-sglearning-short-why",
-   "title": "Mall mein ghadi aur khidki kyun nahi hoti?",
-   "summary": "Why malls and casinos have no clocks or windows: the design idea (Victor Gruen's first enclosed mall, 1956), the 'Gruen transfer', what research says about time spent and spending, and where the claim is overstated. First sentence: it is a plan, not an accident. Our own research; say where the evidence is thin.",
-   "hooks": [],
-   "weekly": true,
-   "viral": true,
-   "locked": true,
-   "follows": "The founder's choice (11 Dec 2026: 'yes 15, 19, 22, and replace 17 with Supermarket mein doodh...'). Replaces: Randy Gardner 11 din tak jaaga, uske baad dimaag ko kya hua?.",
-   "allowed_sources": [
-    "nih.gov",
-    "nature.com",
-    "science.org",
-    "britannica.com",
-    "en.wikipedia.org",
-    "smithsonianmag.com",
-    "a university or museum page"
-   ]
-  },
   "2026-12-23-sglearning-long": {
    "script_ok": true,
    "id": "founder-2026-12-23-sglearning-long-why",
@@ -498,32 +521,6 @@
     "smithsonianmag.com",
     "ourworldindata.org",
     "rbi.org.in",
-    "a university or museum page"
-   ]
-  },
-  "2026-12-22-arthvan-long": {
-   "id": "wk-2026-12-22-arthvan-long",
-   "title": "Great Zimbabwe: Africa ka woh shahar jise duniya bhool gayi",
-   "summary": "Tells the colonial-era myth that outsiders built the stone city. Digs show Shona ancestors built it from the 11th to 15th century. Check Gertrude Caton-Thompson's 1929 dig and the Rhodesian government's pressure on the findings.",
-   "hooks": [
-    "Great Zimbabwe videshiyon ne nahi banaya.",
-    "Shaasan ne Zimbabwe ke itihaas par jhooth kyun likhwaya?"
-   ],
-   "weekly": true,
-   "viral": true,
-   "follows": "The founder's own December chart (2 Dec 2026).",
-   "locked": true,
-   "allowed_sources": [
-    "asi.nic.in",
-    "en.wikipedia.org",
-    "nio.res.in",
-    "britannica.com",
-    "the scripture or text named in the story",
-    "nasa.gov",
-    "who.int",
-    "nih.gov",
-    "nationalgeographic.com",
-    "smithsonianmag.com",
     "a university or museum page"
    ]
   },
@@ -611,27 +608,6 @@
     "nih.gov",
     "nationalgeographic.com",
     "smithsonianmag.com",
-    "a university or museum page"
-   ]
-  },
-  "2026-12-24-arthvan-short": {
-   "id": "founder-2026-12-24-arthvan-short-why",
-   "title": "Billi raasta kaat de toh apshakun kyun?",
-   "summary": "The black-cat omen: where it comes from in India and in medieval Europe, the opposite belief in Japan and Britain where a cat is lucky, and the practical guesses about its origin. The belief or custom is told with respect as the tradition tells it, then what texts, history or science show; nothing is mocked and no faith is called false.",
-   "hooks": [],
-   "weekly": true,
-   "viral": true,
-   "locked": true,
-   "follows": "The founder's choice (6 Dec 2026: 'All approved. Go with all topics', on Claude's thirty everyday why-questions). Replaces: Lal Qila banane mein kitna samay aur paisa laga?.",
-   "allowed_sources": [
-    "en.wikipedia.org",
-    "britannica.com",
-    "the scripture or text named in the story",
-    "asi.nic.in",
-    "nih.gov",
-    "nature.com",
-    "smithsonianmag.com",
-    "nationalgeographic.com",
     "a university or museum page"
    ]
   },
@@ -799,51 +775,30 @@
     "rbi.org.in",
     "a university or museum page"
    ]
-  },
-  "2026-12-23-sglearning-short": {
-   "id": "founder-2026-12-23-sglearning-short-why",
-   "title": "Gussa kyun aata hai, aur shareer mein kya badalta hai?",
-   "summary": "Anger: what the amygdala and adrenaline do in the first seconds, why 'venting' does not calm people in the studies, and what does (time, breathing). General knowledge, not medical advice. Our own research; check each claim against the study or record named, and say where the answer is not settled.",
-   "hooks": [],
-   "weekly": true,
-   "viral": true,
-   "locked": true,
-   "follows": "The founder's choice (6 Dec 2026: 'All approved. Go with all topics', on Claude's thirty everyday why-questions).",
-   "allowed_sources": [
-    "nih.gov",
-    "who.int",
-    "nature.com",
-    "science.org",
-    "nasa.gov",
-    "britannica.com",
-    "en.wikipedia.org",
-    "smithsonianmag.com",
-    "ourworldindata.org",
-    "rbi.org.in",
-    "a university or museum page"
-   ]
   }
  },
  "notes": [
-  "2026-12-30-sglearning-short: proposal 'Online fraud mein paisa gaya, toh bank se wapas ka' dropped (repeat)",
-  "2026-12-23-arthvan-short: proposal 'Kya Great Wall of China chand se dikhti hai?' dropped (repeat)",
-  "2026-12-30-arthvan-short: proposal 'Puri Jagannath mandir ke upar panchhi kyun nahi ud' dropped (repeat)",
-  "2027-01-02-arthvan-long: proposal 'Kya Egypt ke pyramids gulamon ne banaye the?' dropped (repeat)"
+  "2026-12-24-sglearning-short: proposal 'Christmas ke gaane har December wapas chart par ky' dropped (repeat)",
+  "2026-12-31-sglearning-short: proposal 'Skibidi Toilet bani kaise, aur bachche isse kyun d' dropped (repeat)",
+  "2027-01-01-sglearning-short: proposal 'New Year resolution February tak kyun toot jaate h' dropped (repeat)",
+  "2026-12-23-arthvan-short: proposal 'Kya Great Wall of China antariksh se dikhti hai?' dropped (repeat)",
+  "2027-01-02-arthvan-long: proposal 'Kya Giza ke pyramid gulamon ne banaye the?' dropped (repeat)",
+  "2027-01-07-arthvan-long: proposal 'Duniya bhar mein dragon ki kahaniyan ek jaisi kyun' dropped (repeat)"
  ],
  "signals": {
   "sglearning": [
-   "98,206,992 KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In ",
-   "11,735,119 Straight Up (Music Video) Karan Aujla | Mxrci | Aujla Szn 1",
-   "9,932,377 Stray Kids \"Irreplaceable\" M/V",
-   "7,523,510 GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-   "6,130,733 GTA 5 SHORTS LIVE #gaming"
+   "107,600,200 KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In ",
+   "14,586,304 Straight Up (Music Video) Karan Aujla | Mxrci | Aujla Szn 1",
+   "10,400,510 Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
+   "6,270,620 EXPLORING BHANGARH FORT AT NIGHT",
+   "4,750,038 I Secretly Made a Viral Game"
   ],
   "arthvan": [
-   "13,189,344 The Secret Son Ravana Abandoned | Ahiravan ki kahani | #hindumythology",
-   "4,567,911 एक मूर्ख नाई चला ससुराल, मजेदार हास्यात्मक कहानी!",
-   "2,352,948 AJINOMOTO (MSG) Factory mein Kaise Banta Hai? 🍜🧪 Safe ya Nuksan? #shor",
-   "1,686,529 Soybean Real vs Fake Khatre",
-   "1,609,671 इस दुनिया में बारिश छूते ही इंसान छोटा हो जाता था! 😱 लेकिन एक लड़के ने"
+   "13,338,458 The Secret Son Ravana Abandoned | Ahiravan ki kahani | #hindumythology",
+   "4,596,055 एक मूर्ख नाई चला ससुराल, मजेदार हास्यात्मक कहानी!",
+   "2,628,770 AJINOMOTO (MSG) Factory mein Kaise Banta Hai? 🍜🧪 Safe ya Nuksan? #shor",
+   "1,873,289 सप्तश्रृंगी गढ़ की अद्भुत महिमा 🪷❤️ #VaniGad #MataRani #ShortsVideo",
+   "1,774,621 Soybean Real vs Fake Khatre"
   ]
  },
  "viral": {
@@ -851,84 +806,84 @@
    {
     "id": "ICA0FzFn1eE",
     "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
-    "views": 98206992
+    "views": 107600200
    },
    {
     "id": "78iVnV4HU9Y",
     "title": "Straight Up (Music Video) Karan Aujla | Mxrci | Aujla Szn 1",
-    "views": 11735119
+    "views": 14586304
    },
    {
-    "id": "yiCVIT5q3Uw",
-    "title": "Stray Kids \"Irreplaceable\" M/V",
-    "views": 9932377
-   },
-   {
-    "id": "Cec9hhh_SZc",
-    "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-    "views": 7523510
-   },
-   {
-    "id": "6YJ-BddViLs",
-    "title": "GTA 5 SHORTS LIVE #gaming",
-    "views": 6130733
+    "id": "Olfqn9XLvdI",
+    "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
+    "views": 10400510
    },
    {
     "id": "vRWLtPkVn2U",
     "title": "EXPLORING BHANGARH FORT AT NIGHT",
-    "views": 4564935
+    "views": 6270620
    },
    {
-    "id": "AwdMYFJmj9I",
+    "id": "-sGBeJfB8MU",
+    "title": "I Secretly Made a Viral Game",
+    "views": 4750038
+   },
+   {
+    "id": "fs4n9j0MeDA",
     "title": "GTA 5 LIVE  #gta5 #shortslive #gaming",
-    "views": 3636910
+    "views": 4450040
    },
    {
-    "id": "JJ7IdShm_p8",
-    "title": "FD Ki Seedhi 🪜",
-    "views": 3606972
+    "id": "UYgml7DjE1g",
+    "title": "Testing Secret Minecraft Abandoned Myths That Are Actually Real...",
+    "views": 3917597
+   },
+   {
+    "id": "VPlMOXbyJ5c",
+    "title": "skibidi toilet 83 (full episode)",
+    "views": 3778758
    }
   ],
   "arthvan": [
    {
     "id": "w_MQg6_Olek",
     "title": "The Secret Son Ravana Abandoned | Ahiravan ki kahani | #hindumythology #sanatandharma #ramayan",
-    "views": 13189344
+    "views": 13338458
    },
    {
     "id": "X-qhaw2NbFU",
     "title": "एक मूर्ख नाई चला ससुराल, मजेदार हास्यात्मक कहानी!",
-    "views": 4567911
+    "views": 4596055
    },
    {
     "id": "DIsNJBN0HGU",
     "title": "AJINOMOTO (MSG) Factory mein Kaise Banta Hai? 🍜🧪 Safe ya Nuksan? #shorts #factory",
-    "views": 2352948
-   },
-   {
-    "id": "_pH4AkU_JcY",
-    "title": "Soybean Real vs Fake Khatre",
-    "views": 1686529
-   },
-   {
-    "id": "WtiLghWPQuY",
-    "title": "इस दुनिया में बारिश छूते ही इंसान छोटा हो जाता था! 😱 लेकिन एक लड़के ने खोज लिया दोबारा बड़ा होने🌧️☀️",
-    "views": 1609671
-   },
-   {
-    "id": "rqXbWsruiHE",
-    "title": "रावण बुरा क्यों बना? 😱 | रावण की पूरी कहानी | Ramayan Story in Hindi 🚩",
-    "views": 1468932
+    "views": 2628770
    },
    {
     "id": "8uSaAJcN4Is",
     "title": "सप्तश्रृंगी गढ़ की अद्भुत महिमा 🪷❤️ #VaniGad #MataRani #ShortsVideo",
-    "views": 1162817
+    "views": 1873289
    },
    {
-    "id": "CUzzGClVvwI",
-    "title": "उज्जैन में श्मशान के बीचों-बीच विराजमान हैं मां मेलड़ी! आखिर क्या है इस रहस्यमयी मंदिर का रहस्य?",
-    "views": 1115636
+    "id": "_pH4AkU_JcY",
+    "title": "Soybean Real vs Fake Khatre",
+    "views": 1774621
+   },
+   {
+    "id": "WtiLghWPQuY",
+    "title": "इस दुनिया में बारिश छूते ही इंसान छोटा हो जाता था! 😱 लेकिन एक लड़के ने खोज लिया दोबारा बड़ा होने🌧️☀️",
+    "views": 1627181
+   },
+   {
+    "id": "p9h7l_6W1pI",
+    "title": "धरती पर आज भी मौजूद है, रामायण के ये 5 सबूत! #facts #ramayan #amazingfacts #shorts",
+    "views": 983614
+   },
+   {
+    "id": "ijf-KeZgq1k",
+    "title": "आखिर लंका के आखिरी कमरे में क्या छिपा था_ 😱 रावण के 10वें सिर#shriram#bhakti#viralvideo#trending#ai🙏",
+    "views": 878655
    }
   ]
  }
