@@ -194,16 +194,49 @@
  ],
  "id": "2026-12-20-arthvan-short",
  "ids": {
+  "audit": {
+   "faults": 2,
+   "score": 9,
+   "verdict": "publish"
+  },
   "budget": {
    "day": "2026-12-17",
    "drafts": 1
   },
   "cost": {
-   "inr": 0.0,
+   "inr": 42.0,
    "usd": 0.129232,
    "voice": 13
   },
-  "drafts": 1
+  "drafts": 1,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.03,
+    "luma": 88.4
+   },
+   "cuts_per_10s": 1.3,
+   "dark_share": 0.03,
+   "lifted": 1.233,
+   "luma": 103.8,
+   "seconds": 89,
+   "slow": []
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Crusade"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 9,
+   "photos": 0,
+   "repainted": [],
+   "seconds": []
+  },
+  "seconds": [],
+  "sound": "track",
+  "yt_id": "7NITZ9dRDNg"
  },
  "kind": "short",
  "publish_day": "2026-12-20",
@@ -446,8 +479,22 @@
   },
   "title": "Bhagavad Gita mein *700* shlok ya 745? 🤯"
  },
- "status": "voiced",
- "timings": [],
+ "status": "uploaded",
+ "timings": [
+  0.0,
+  7.354,
+  13.1,
+  19.208,
+  24.197,
+  30.041,
+  36.004,
+  43.493,
+  50.697,
+  58.496,
+  65.334,
+  72.488,
+  80.125
+ ],
  "topic": {
   "from_long": "2026-12-19-arthvan-long",
   "hook": "Bhagavad Gita ke 700 shlok kisi ashram mein nahi, yudh ke maidan par bole gaye.",
@@ -694,10 +741,11 @@
     "vo": "Sansthan ke mutabiq, sabse purane bache roop mein Bhagavad Gita ke 700 shlok hain. Yaani door-door ke ilaaqon mein bhi log Krishna ke yeh shabd lagbhag waise hi sambhale rahe."
    }
   ],
+  "look": "indian-comic",
   "target_minutes": null,
   "title": "Kurukshetra mein *Gita* kyun? Kahani aur sabut 🤯",
   "voice": "voice_g8azc8xcwhlu"
  },
- "updated": "2026-12-18T07:36:51+00:00",
+ "updated": "2026-12-19T18:49:01+00:00",
  "writer": "claude"
 }
