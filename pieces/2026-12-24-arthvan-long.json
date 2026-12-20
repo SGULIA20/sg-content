@@ -270,7 +270,7 @@
    "research": 1
   },
   "cost": {
-   "inr": 39.0,
+   "inr": 43.5,
    "usd": 0.0,
    "voice": 66
   },
@@ -282,6 +282,7 @@
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiCagjvg2GohhbmKYzN6u, path: /v1/messages, type: invali",
   "try 1: politics: chunav; opening: the first sentence has no name, no number and no 'this belief is wrong'. Open on the famous name and its biggest number (e.g. 'Voyager 1 dharti se 25.9 arab km door hai'), or say flatly that the famous belief is wrong",
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiCapWVkvoCxynJpnE3Am, path: /v1/messages, type: invali",
+  "no picture in the reply: {\"candidates\": [{\"content\": {}, \"finishReason\": \"RECITATION\", \"index\": 0, \"finishMessage\": \"The generated content was filtered because it may contain material that resembles existing copyrighted works",
   "no picture in the reply: {\"candidates\": [{\"content\": {}, \"finishReason\": \"RECITATION\", \"index\": 0, \"finishMessage\": \"The generated content was filtered because it may contain material that resembles existing copyrighted works"
  ],
  "script": {
@@ -1198,6 +1199,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-20T07:37:02+00:00",
+ "updated": "2026-12-20T08:59:02+00:00",
  "writer": "gemini"
 }
