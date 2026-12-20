@@ -264,17 +264,43 @@
  ],
  "id": "2026-12-24-arthvan-long",
  "ids": {
+  "audit": {
+   "faults": 3,
+   "score": 6,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-12-19",
    "drafts": 2,
    "research": 1
   },
   "cost": {
-   "inr": 43.5,
+   "inr": 45.0,
    "usd": 0.0,
    "voice": 66
   },
-  "drafts": 2
+  "drafts": 2,
+  "look": {
+   "cuts_per_10s": 1.3,
+   "dark_share": 0.03,
+   "luma": 98.6,
+   "seconds": 617,
+   "slow": []
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Nerves"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 15,
+   "photos": 0,
+   "repainted": [],
+   "seconds": []
+  },
+  "seconds": [],
+  "sound": "track"
  },
  "kind": "long",
  "publish_day": "2026-12-24",
@@ -283,7 +309,8 @@
   "try 1: politics: chunav; opening: the first sentence has no name, no number and no 'this belief is wrong'. Open on the famous name and its biggest number (e.g. 'Voyager 1 dharti se 25.9 arab km door hai'), or say flatly that the famous belief is wrong",
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiCapWVkvoCxynJpnE3Am, path: /v1/messages, type: invali",
   "no picture in the reply: {\"candidates\": [{\"content\": {}, \"finishReason\": \"RECITATION\", \"index\": 0, \"finishMessage\": \"The generated content was filtered because it may contain material that resembles existing copyrighted works",
-  "no picture in the reply: {\"candidates\": [{\"content\": {}, \"finishReason\": \"RECITATION\", \"index\": 0, \"finishMessage\": \"The generated content was filtered because it may contain material that resembles existing copyrighted works"
+  "no picture in the reply: {\"candidates\": [{\"content\": {}, \"finishReason\": \"RECITATION\", \"index\": 0, \"finishMessage\": \"The generated content was filtered because it may contain material that resembles existing copyrighted works",
+  "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: picture-words: Generic coastal cliff visual is reused repeatedly across unrelated historical segments. -> Replace recycled landscape b-roll with relevant historical and astronomical imagery.; picture-words: Split-screen graphic remains static across multiple explanatory lines on precession. -> Add varied motion graphics or diagrams illustrating axial precession.; picture-words: Static museum gallery image is held too long before showing the artifact. -> Cut directly to close-ups of the Dendera Zodiac relief."
  ],
  "script": {
   "captions": {
@@ -1173,8 +1200,75 @@
   },
   "title": "12 Rashiyan: Vigyan aur Itihas ka Sach"
  },
- "status": "failed-art",
- "timings": [],
+ "status": "held",
+ "timings": [
+  0.0,
+  9.573,
+  19.846,
+  28.22,
+  37.672,
+  47.866,
+  57.821,
+  66.93,
+  75.129,
+  84.354,
+  95.223,
+  104.636,
+  115.154,
+  123.509,
+  133.235,
+  142.308,
+  153.817,
+  165.168,
+  175.623,
+  184.518,
+  194.259,
+  203.946,
+  213.292,
+  222.168,
+  233.057,
+  242.886,
+  252.513,
+  261.676,
+  270.911,
+  279.76,
+  289.891,
+  299.899,
+  308.946,
+  318.495,
+  326.83,
+  335.914,
+  344.409,
+  352.012,
+  360.764,
+  368.417,
+  376.607,
+  384.577,
+  394.587,
+  402.802,
+  411.62,
+  419.829,
+  429.157,
+  436.672,
+  446.178,
+  456.304,
+  465.366,
+  473.279,
+  483.661,
+  493.714,
+  503.661,
+  512.648,
+  522.069,
+  530.733,
+  540.128,
+  549.859,
+  558.675,
+  568.474,
+  577.899,
+  587.699,
+  596.551,
+  607.427
+ ],
  "topic": {
   "allowed_sources": [
    "en.wikipedia.org",
@@ -1199,6 +1293,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-20T08:59:02+00:00",
+ "updated": "2026-12-20T10:25:44+00:00",
  "writer": "gemini"
 }

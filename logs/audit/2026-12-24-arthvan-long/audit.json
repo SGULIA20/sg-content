@@ -1,0 +1,27 @@
+{
+ "score": 6,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 75,
+   "kind": "picture-words",
+   "what": "Generic coastal cliff visual is reused repeatedly across unrelated historical segments.",
+   "fix": "Replace recycled landscape b-roll with relevant historical and astronomical imagery."
+  },
+  {
+   "at": 344,
+   "kind": "picture-words",
+   "what": "Split-screen graphic remains static across multiple explanatory lines on precession.",
+   "fix": "Add varied motion graphics or diagrams illustrating axial precession."
+  },
+  {
+   "at": 540,
+   "kind": "picture-words",
+   "what": "Static museum gallery image is held too long before showing the artifact.",
+   "fix": "Cut directly to close-ups of the Dendera Zodiac relief."
+  }
+ ],
+ "strongest": "Clear, engaging audio narration supported by accurate subtitle synchronisation.",
+ "weakest": "Frequent reuse of generic coastal stock footage across distinct historical topics.",
+ "lines_heard": 66
+}
