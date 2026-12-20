@@ -310,7 +310,8 @@
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiCapWVkvoCxynJpnE3Am, path: /v1/messages, type: invali",
   "no picture in the reply: {\"candidates\": [{\"content\": {}, \"finishReason\": \"RECITATION\", \"index\": 0, \"finishMessage\": \"The generated content was filtered because it may contain material that resembles existing copyrighted works",
   "no picture in the reply: {\"candidates\": [{\"content\": {}, \"finishReason\": \"RECITATION\", \"index\": 0, \"finishMessage\": \"The generated content was filtered because it may contain material that resembles existing copyrighted works",
-  "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: picture-words: Generic coastal cliff visual is reused repeatedly across unrelated historical segments. -> Replace recycled landscape b-roll with relevant historical and astronomical imagery.; picture-words: Split-screen graphic remains static across multiple explanatory lines on precession. -> Add varied motion graphics or diagrams illustrating axial precession.; picture-words: Static museum gallery image is held too long before showing the artifact. -> Cut directly to close-ups of the Dendera Zodiac relief."
+  "audit 6/10, fix first: held, not uploaded (it is your approved script or uses your clips). Faults: picture-words: Generic coastal cliff visual is reused repeatedly across unrelated historical segments. -> Replace recycled landscape b-roll with relevant historical and astronomical imagery.; picture-words: Split-screen graphic remains static across multiple explanatory lines on precession. -> Add varied motion graphics or diagrams illustrating axial precession.; picture-words: Static museum gallery image is held too long before showing the artifact. -> Cut directly to close-ups of the Dendera Zodiac relief.",
+  "audit 6/10: static split-screen and museum-gallery pictures re-prompted by Claude; the repeated cliff is the presenter backdrop"
  ],
  "script": {
   "captions": {
@@ -830,7 +831,7 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Split illustration contrasting a commercial zodiac wheel graphic with an actual deep-space photograph of shifted star patterns",
+     "prompt": "A real night sky photographed from a dark desert, the faint band of the Milky Way with a few bright stars low on the horizon, a small telescope silhouetted in the foreground, no text, no graphics",
      "type": "art"
     },
     "vo": "Aam log sochte hain ki unki rashi fix hai, par aakash toh lagatar aage sarak raha hai. Vigyan ne sabit kiya ki aasman ka sach aur akhbar ki rashi do alag cheezein hain."
@@ -1047,7 +1048,7 @@
     "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "Comparative illustration of the same individual having two completely different zodiac signs under Western versus Vedic systems",
+     "prompt": "Two old brass astrolabes side by side on a dark wooden table, their pointer arms set at slightly different angles, warm lamp light, plain engraved lines, no symbols or text",
      "type": "art"
     },
     "vo": "Is 24 degree ke antar ki wajah se pashchimi jyotish aur Bhartiya jyotish mein rashi badal jati hai. Ek hi insaan ek jagah Mesh hota hai aur doosri jagah Meen ban jata hai."
@@ -1084,7 +1085,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "An illuminated grand museum gallery where historical stone celestial monuments are mounted for public viewing",
+     "prompt": "A close-up of a round carved sandstone ceiling relief from an ancient Egyptian temple, rings of worn carved animal and human shapes, warm museum spotlight from the side, no readable text",
      "type": "art"
     },
     "vo": "Agar aap pracheen aakash ke is safar ko apni ankhon se dekhna chahte hain, toh saboot mitti mein mehfooz hain. Duniya ke bade sangrahalayon mein yeh patthar aaj bhi waise ke waise khade hain."
@@ -1200,7 +1201,7 @@
   },
   "title": "12 Rashiyan: Vigyan aur Itihas ka Sach"
  },
- "status": "held",
+ "status": "voiced",
  "timings": [
   0.0,
   9.573,
@@ -1293,6 +1294,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-20T10:25:44+00:00",
+ "updated": "2026-12-20T10:29:00+00:00",
  "writer": "gemini"
 }
