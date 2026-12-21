@@ -409,7 +409,8 @@
    "drafts": 3,
    "research": 1
   },
-  "drafts": 3
+  "drafts": 3,
+  "session_script": "e476c59d7d6c"
  },
  "kind": "long",
  "publish_day": "2026-12-25",
@@ -419,107 +420,160 @@
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiEUqRxju2GGws4eLi49x, path: /v1/messages, type: invali",
   "try 2: hashtags: 2 Instagram tags, need 5-8",
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiEV2poizjEVKbxwoRvpQ, path: /v1/messages, type: invali",
-  "try 3: disclaimer: this is not a money video, so take the investment disclaimer out of the spoken lines; opening: the first sentence sets a scene ('Socho...', a family member, a day or a year). Open on the famous name and its biggest number, or say flatly that the famous belief is wrong; disclaimer: this is not a money video, so take the investment disclaimer out of the Instagram caption; numbers without a source: 45, 200, 200, 45"
+  "try 3: disclaimer: this is not a money video, so take the investment disclaimer out of the spoken lines; opening: the first sentence sets a scene ('Socho...', a family member, a day or a year). Open on the famous name and its biggest number, or say flatly that the famous belief is wrong; disclaimer: this is not a money video, so take the investment disclaimer out of the Instagram caption; numbers without a source: 45, 200, 200, 45",
+  "script written by Claude in a session (founder's plan)",
+  "script written; waiting for the founder's yes until 24 Dec 07:30 UTC, then it is voiced and painted as written"
  ],
  "script": {
   "captions": {
    "instagram": {
-    "caption": "Subah 6 baje ki daud aur factory jaisa school system kahan se shuru hua? 1763 mein Prussia ke raja se lekar 1835 mein Lord Macaulay ke faislon ne tay kiya ki hamare bachhe kaise padhenge. Aaj medical science aur budget surveys kya kehte hain, dekhiye poori kahani.\n\nYeh investment advice nahi hai.\n\nYeh video us mummy ya papa ko bhejo jo roz subah bachhe ko school bus ke liye daudate hain.",
+    "caption": "School ka system India ka nahi hai, iska naksha 1763 mein Prussia mein bana.\nUmar wali class aur final exam wahan se aaye, aur 1835 mein Macaulay ke note ne padhai ki bhasha badal di.\nDoctors kehte hain teenage bachchon ka school saadhe 8 baje se pehle shuru na ho.\nAapke ghar mein bachcha subah kitne baje uthta hai?\nUs dost ko bhejo jo kehta hai school hamesha se aisa hi tha.",
     "hashtags": [
      "#LearningWithSG",
      "#SeedhiBaat",
      "#PaiseKiKhabar",
-     "#MoneyTipsHindi",
-     "#PersonalFinanceIndia",
-     "#HinglishFinance"
+     "#HinglishFinance",
+     "#PersonalFinanceIndia"
     ]
    },
    "threads": {
-    "text": "School factory jaisa kyun lagta hai? 1763 ka Prussian model aur 1835 ka Macaulay minute: kaise badla hamari padhai ka pura dharra? Kya school ka time 8:30 AM ke baad hona chahiye? #PaiseKiKhabar #MoneyTipsHindi"
+    "text": "School ka system India ka nahi hai, iska naksha 1763 mein Prussia mein bana. Class, ghanti aur exam sab wahin se aaye. Aapke ghar mein bachcha subah kitne baje school ke liye uthta hai? #PaiseKiKhabar #MoneyTipsHindi"
    },
    "youtube": {
     "chapters": [
-     "00:00 Factory Ki Ghanti Aur School Ka Janm",
-     "03:00 Macaulay Ka 1835 Minute Aur Bharat Ka Badlav",
-     "06:00 Modern Science, 8:30 AM Aur Homework Ka Bojh",
-     "09:00 Parivaar Ka Budget Aur Aage Ka Raasta"
+     "00:00 School ka naksha kahan bana?",
+     "00:00 Prussia: class, umar aur exam",
+     "00:00 India ke gaon wale school",
+     "00:00 1835: ek shelf ka faisla",
+     "00:00 Azaad India aur subah ki ghanti"
     ],
-    "description": "Subah 6 baje ka alarm, 45 minute ki ghanti aur umar ke hisaab se bani classes. Hamara school system kisi factory ki tarah kyun chalta hai? 1763 ke Prussian model se lekar 1835 ke Macaulay reforms tak, dekhiye schooling ki poori sachai aur modern science ke saboot.\n\nYeh video har us parent ko bhejo jo roz subah bachhon ko neend se uthane ke liye pareshan hota hai.",
+    "description": "School ka system India ka nahi hai, iska naksha 1763 mein Prussia mein bana. Umar wali class, final exam aur sarkari syllabus wahan se America aur phir 1835 ke Macaulay ke note ke baad India pahunche. Aur doctors aaj kehte hain ki teenage bachchon ka school saadhe 8 baje se pehle shuru nahi hona chahiye. Us dost ko bhejo jo kehta hai school hamesha se aisa hi tha.",
     "tags": [
-     "school system",
-     "macaulay 1835",
-     "prussian education",
-     "school timing",
-     "education history",
-     "indian education system",
-     "cbse rules",
-     "school fees",
-     "rte act"
+     "school history hindi",
+     "school system kahan se aaya",
+     "Prussian education system",
+     "Macaulay minute 1835",
+     "Wood's Despatch",
+     "gurukul",
+     "RTE Act",
+     "NEP 2020",
+     "school start time",
+     "homework rule CBSE",
+     "education in India history",
+     "Learning with SG"
     ],
-    "title": "स्कूल का समय: 10 से 4 की घंटी और क्लास सिस्टम कहां से आया? | Modern School System Hindi"
+    "title": "स्कूल का सिस्टम कहाँ से आया? क्लास, घंटी और एग्ज़ाम की असली कहानी | History of School Hindi"
    }
   },
-  "cards": [],
+  "cards": [
+   {
+    "big_number": "1763",
+    "line": "Prussia ka school farmaan",
+    "source": "Wikipedia"
+   },
+   {
+    "big_number": "11,758",
+    "line": "Madras ke gaon wale school",
+    "source": "Wikipedia"
+   },
+   {
+    "big_number": "1 shelf",
+    "line": "Macaulay ka taraazu",
+    "source": "Wikipedia"
+   },
+   {
+    "big_number": "25%",
+    "line": "gareeb bachchon ki seats",
+    "source": "Wikipedia"
+   },
+   {
+    "big_number": "8.5 ghante",
+    "line": "teenager ki neend",
+    "source": "Wikipedia"
+   }
+  ],
   "carousel": false,
-  "end_question": "Kya aapke hisaab se school ka samay subah 8:30 AM ke baad shuru hona chahiye, ya purana 7 baje ka waqt hi theek hai?",
-  "hook": "Subah 6 baje ki alarm bell, peeli bus ki daud, aur 8 ghante ki fixed shift. Kya aapne kabhi socha, hamare bachhon ka school bilkul ek factory jaisa kyun chalta hai?",
+  "end_question": "Us dost ko bhejo jo kehta hai school hamesha se aisa hi tha.",
+  "hook": "School ka system India ka nahi hai. Iska naksha 1763 mein Prussia mein bana.",
   "scenes": [
    {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "explaining_front",
-     "type": "avatar"
-    },
-    "vo": "Subah 6 baje ki alarm bell, peeli bus ki daud, aur 8 ghante ki fixed shift. Kya aapne kabhi socha, hamare bachhon ka school bilkul ek factory jaisa kyun chalta hai?"
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Rows of young school children wearing identical uniforms marching in an orderly single line down a long, echoing hallway with a large brass bell overhead.",
-     "type": "art"
-    },
-    "vo": "Har 45 minute mein ghanti bajti hai, bachhe batch aur umar ke hisaab se baante jaate hain, aur uniform sab par thopi jaati hai. Yeh sab achanak nahi bana."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Three old parchment document scrolls floating over a vintage wooden table with an antique globe, inkwell, and brass pocket watch.",
-     "type": "art"
-    },
-    "vo": "Aaj teen bade sawaal. Pehla, factory jaisa school system kahan se shuru hua? Doosra, Macaulay ne Bharat mein kya badla? Aur teesra, modern medical science hamari timing par kya kehti hai?"
-   },
-   {
     "facts_used": [
-     0,
-     8,
-     30
+     0
     ],
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "An 18th-century Prussian royal palace room with King Frederick the Great signing an ornate official royal decree on a mahogany desk.",
+     "prompt": "Photorealistic close-up of an old brass school hand bell swinging mid-ring in a sunlit Indian school corridor, bright morning light, high contrast, calm tiled floor in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Kahani shuru hoti hai Europe ke ek chhote se desh Prussia se. 1763 mein wahan ke raja Frederick the Great ne ek naya niyam laagu kiya, jise Generallandschulreglement kaha gaya."
+    "vo": "School ka system India ka nahi hai. Iska naksha 1763 mein Prussia mein bana."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic empty modern Indian classroom at sunrise, rows of identical wooden desks and benches, a blank green chalkboard, warm saturated light, calm floor in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Lekin hum ise apni parampara maante hain. Class, ghanti, exam, sab kuch."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of small black school shoes and a blue school bag waiting by a front door in an Indian home at dawn, warm light, calm doormat in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Aapke bachche roz isi naqshe par chalte hain. Aap bhi chale the."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a single dark wooden bookshelf of leather-bound books in a dim old colonial room, one shaft of sunlight across it, dust in the air, calm wooden floor in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Toh yeh naksha India tak kaise pahuncha? Aur aakhir mein, woh ek shelf jisne sab badal diya."
    },
    {
     "facts_used": [
-     8,
-     30
+     0
     ],
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Young Prussian children sitting stiffly in straight rows inside a dimly lit stone classroom, watched closely by a strict instructor in military dress.",
+     "prompt": "Photorealistic 18th-century European palace study, a quill pen and a wax-sealed folded paper decree on an oak desk beside a tall window, soft daylight, no readable writing, calm parquet floor in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Us daur mein fauj ko aise sainik chahiye the jo bina sawaal pooche order maanein. Is niyam ke tahat 5 saal se 14 saal ke bachhon ke liye school zaroori kar diya gaya."
+    "vo": "Kahani shuru hoti hai Europe ke ek desh Prussia se, jo aaj ke Germany ka hissa tha. Wahan ke raja Frederick the Great ne ek farmaan nikala."
+   },
+   {
+    "facts_used": [
+     30,
+     8
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic 18th-century German village street in early morning, small children in wool coats and caps walking toward a timber schoolhouse, seen from behind, misty light, calm dirt road in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Saal tha 1763. Farmaan kehta tha ki har ladka aur har ladki school jayega, aur woh bhi 5 saal ki chhoti umar se, chahe gaon ho ya sheher."
+   },
+   {
+    "facts_used": [
+     8
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of hands placing identical leather-bound schoolbooks in a neat stack on a rough wooden table in an 18th-century schoolroom, window light, calm table edge in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Pehli baar kisi sarkar ne kaha ki padhai uski zimmedari hai. Kitaab bhi sarkar degi, aur kya padhaya jayega, woh bhi sarkar hi tay karegi."
    },
    {
     "facts_used": [
@@ -528,36 +582,44 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A rustic 18th-century village schoolroom in Germany with simple wooden benches, a blackboard, and children holding identical small slates.",
+     "prompt": "Photorealistic exterior of an 18th-century German timber-and-plaster village schoolhouse with a small bell on the roof, green meadow, bright daylight, calm grass in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Prussia ne aath saal ka ek basic syllabus tay kiya, jise Volksschule kehte the. Yahan padhai se zyada discipline, waqt ki pabandi aur hukum maanne par zor diya jata tha."
+    "vo": "Is school ka naam pada Volksschule, yaani aam logon ka school. Har bachche ke liye ek hi raasta tha, ek hi kitaabein, aur poore 8 saal ka course."
    },
    {
     "facts_used": [
-     1,
      31
     ],
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Friedrich Eberhard von Rochow standing at the front of a historical one-room schoolhouse in Reckahn, dividing children into two distinct age groups.",
+     "prompt": "Photorealistic a small brick village school in 18th-century Prussia beside a church, autumn trees, morning sun, no people, calm cobbled path in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Phir 1773 mein Reckahn naam ke gaon mein ek bada badlav hua. Friedrich Eberhard von Rochow ne pehli baar bachhon ko umar ke do alag cohorts mein baant diya."
+    "vo": "Phir 1773 mein Friedrich Eberhard von Rochow naam ke ek aadmi ne Reckahn gaon mein ek school khola, aur wahan ek aisa kaam hua jo aaj bhi har school mein hota hai."
    },
    {
     "facts_used": [
-     1,
-     31
+     1
     ],
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A split view showing mixed-age children learning together under a village tree on the left, and separated rigid classroom benches on the right.",
+     "prompt": "Photorealistic empty one-room 18th-century schoolroom divided by a central aisle, low small benches on one side and taller benches on the other, slates on the desks, daylight, calm wooden floorboards in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Isse pehle gaon ke sabhi bachhe ek saath baith kar seekhte the. Par 1773 ke baad class system shuru hua, jahan umar tay karti thi ki aap kya padhenge."
+    "vo": "Bachche umar ke hisaab se baante gaye. Ek hi kamre mein do class, chhote ek taraf, bade doosri taraf. Pehli baar umar tay karne lagi ki aap kya padhenge."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic wide view of a broad stone staircase inside an old school building, identical leather satchels placed in neat rows on each step, rising upward, morning light, calm stone landing in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Ise ek seedhi ki tarah samjhiye. Har saal ek paayedaan. Ek umar ke saare bachche ek saath chadhte hain, chahe koi tez ho ya thoda dheema."
    },
    {
     "facts_used": [
@@ -566,10 +628,20 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Older teenage students sitting at separate individual examination desks in a grand German hall, writing silently on standardized paper tests.",
+     "prompt": "Photorealistic rows of old wooden exam desks each with a blank paper sheet, an inkwell and a quill, a large wall clock in a high-ceilinged hall, cold daylight, calm floor in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "1812 aate aate Prussia ne high school ke aakhiri imtihaan, yaani Abitur ko poore desh mein standard aur laazmi bana diya, taaki sabhi ka ek jaisa parikshan ho."
+    "vo": "Phir aaya bada imtihaan. Prussia ne school ke ant mein ek final exam rakha jise Abitur kehte hain, aur 1812 tak yeh har Prussian secondary school mein laagu ho gaya."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a modern Indian school corridor with a row of classroom doors painted blue, sunlight falling across, a single school bag left by one door, calm tiled floor in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Yaani class umar se, course sarkar se, aur aage jaane ka darwaaza ek exam se. Yeh teeno cheezein aaj bhi aapke bachche ke school ki report card mein dikhti hain."
    },
    {
     "facts_used": [
@@ -578,86 +650,33 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "An American 19th-century gentleman in a formal overcoat taking notes with a quill pen while observing a disciplined Prussian schoolroom.",
+     "prompt": "Photorealistic a 1840s wooden sailing steamship crossing a grey Atlantic at dawn, smoke from its funnel, spray on the bow, calm sea in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Is system ka asar baaki duniya par bhi pada. 1843 mein America ke shiksha sudharak Horace Mann Prussia gaye aur unhone is poore factory model ka gehra adhyayan kiya."
+    "vo": "Yeh naksha Europe se bahar bhi gaya. 1843 mein America ke shiksha sudhaarak Horace Mann apne kharche par Prussia ke school dekhne pahunche."
    },
    {
     "facts_used": [
-     36
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "A steam-powered industrial revolution factory exterior transitioning visually into a large brick schoolhouse with children walking inside like factory workers.",
-     "type": "art"
-    },
-    "vo": "Horace Mann ne dekha ki ghanti par chalne wali classes aur umar ke batches se lakho bachhon ko ek saath disciplined mazdoor aur clerk banaya ja sakta hai."
-   },
-   {
-    "facts_used": [
+     36,
      37
     ],
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A 19th-century American town street with an official law notice nailed to a wooden town hall post, as parents escort children to school.",
+     "prompt": "Photorealistic a red-brick 1850s New England schoolhouse with a white bell tower among autumn maple trees, clear morning, calm gravel yard in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Unke wapas aane ke baad, Massachusetts ne 1852 mein America ka pehla compulsory attendance law banaya, jahan har bachhe ko school jana kanoonan laazmi ho gaya."
+    "vo": "Wapas aakar unhone umar wali class aur tay samay wala school din America mein failaya. Phir 1852 mein Massachusetts ne school jaana kanoon se zaroori kar diya."
    },
    {
     "facts_used": [],
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "A symbolic conveyor belt moving through a classroom, carrying student desks in a continuous line past a giant mechanical clock.",
+     "prompt": "Photorealistic a huge banyan tree in an Indian village at sunrise, a wooden writing board and a reed pen lying on a woven mat beneath it, no people, calm earth in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Bells bajne lagi, attendance register ban gaye, aur har batch ek conveyor belt par aage badhne laga, bilkul waise jaise car banane wali factory mein parts assemble hote hain."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Factory owners in vintage suits looking down from a high glass office over hundreds of desk workers typing and writing in uniform rhythm.",
-     "type": "art"
-    },
-    "vo": "Udyogpatiyon ko aise log chahiye the jo ghadi dekh kar kaam karein, daant sunein aur lalach bina duty poori karein. Prussia ka model unke liye ekdam fit baith gaya."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "chapter_turn",
-     "type": "avatar"
-    },
-    "vo": "Lekin ab aata hai doosra bada sawaal. Jab Europe mein factory model ban raha tha, tab Bharat ke hazaron purane gurukul aur madrasa kahan gayab ho gaye?"
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "An open-air traditional Indian gurukul courtyard under a large banyan tree with a guru teaching students of different ages sitting on woven mats.",
-     "type": "art"
-    },
-    "vo": "Bharat mein sadiyon se gaon ke pathshala, gurukul aur madrasa chalte the. Yahan koi fixed ghanti nahi thi, aur na hi umar ke hisaab se koi rigid batch banta tha."
-   },
-   {
-    "facts_used": [
-     32
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "The British Parliament in London in 1813 with politicians debating beside stacks of colonial ledger books and East India Company seals.",
-     "type": "art"
-    },
-    "vo": "1813 ke Charter Act renewal ke dauran, British Parliament ne East India Company ko Bharat mein shiksha ke liye har saal 100,000 rupees kharch karne ka aadesh diya."
+    "vo": "Par asli sawaal ab shuru hota hai. Jab Europe aur America yeh system bana rahe the, tab India ke bachche kahan aur kaise padh rahe the?"
    },
    {
     "facts_used": [
@@ -666,10 +685,35 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A historical 1820s village square in South India with children reading manuscripts on palm leaves in a bustling community school pavilion.",
+     "prompt": "Photorealistic an early 19th-century Indian village pathshala under a thatched roof, children in white cotton seated on mats seen from behind, writing on wooden boards, morning light, calm swept mud floor in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Angrezon ne dekha ki Bharat ki apni shiksha vyavastha behad mazboot thi. 1826 ke survey ke mutabiq akele Madras Presidency mein lagbhag 11,758 community schools chal rahe the."
+    "vo": "India mein padhai pehle se thi. Gurukul the, pathshala thi, madrase the. Aur zyada tar gaon ke log apne paise se apna school khud chalate the."
+   },
+   {
+    "facts_used": [
+     33
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a stack of old handmade paper registers tied with red cloth tape on a teak desk in a colonial office, a brass oil lamp burning, no readable writing, calm desk in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Madras Presidency ke governor Thomas Munro ne gaon gaon ginti karwayi. Report mein nikle 11,758 school, aur lagbhag sab gaon walon ke bharose chalte the."
+   },
+   {
+    "facts_used": [
+     33,
+     34
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic an Indian village lane at dusk with a small school hut and a teacher's home side by side, oil lamps glowing, a cow resting, calm dusty lane in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Ek hi ilaake mein itne school, aur koi sarkari farmaan nahi. Har gaon apna teacher rakhta tha, aur bachchon ki chhoti si fees se uska ghar chalta tha."
    },
    {
     "facts_used": [
@@ -678,25 +722,70 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "An Indian village elder offering a copper coin plate and grains to an elderly traditional schoolteacher under a thatched roof verandah.",
+     "prompt": "Photorealistic close-up of a few old copper coins and a small cloth pouch on a palm-leaf mat beside a wooden writing board, warm side light, calm mat in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Ye saare school gaon ke log milkar chalate the. Tab teachers ki aamdani har mahine 7 rupees se zyada nahi hoti thi, jo parivaar apni marzi se dete the."
+    "vo": "Lekin teacher ki kamaai bahut kam thi, mahine ke zyada se zyada 7 rupaye. Munro ne khud likha ki isi wajah se padhai ki quality kamzor thi."
    },
    {
     "facts_used": [
-     2,
-     9,
-     22,
-     35
+     34
     ],
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Thomas Babington Macaulay standing in a colonial council chamber in Calcutta in 1835, presenting a thick bound English document to British officials.",
+     "prompt": "Photorealistic an Indian village well beside a small mud-walled school hut at golden hour, a brass pot on the well edge, no people, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Phir 1835 mein entry hoti hai Thomas Babington Macaulay ki. Macaulay ne Council of India ke saamne apna mashhoor Minute on Indian Education pesh kiya."
+    "vo": "Yeh baat hum aksar bhool jaate hain. Purane gaon ke school na toh koi swarg the, na bekaar. Woh saste the, apne the, aur kai jagah kamzor bhi the."
+   },
+   {
+    "facts_used": [
+     32
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic an iron-bound wooden chest of silver coins in a colonial treasury room lit by lamplight, a ledger closed beside it, calm stone floor in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Udhar angrezon ki East India Company ko British parliament se hukum mila. Har saal 1,00,000 rupaye padhai aur Indian vidwaanon par kharch karne honge."
+   },
+   {
+    "facts_used": [
+     32
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a long colonial-era table with bundles of palm-leaf manuscripts at one end and a stack of leather European books at the other, empty chairs, afternoon light, calm floor in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Ab jhagda shuru hua ki yeh paisa kis padhai par lage. Sanskrit aur Arabic ki purani padhai par, ya English aur Europe ke vigyaan par?"
+   },
+   {
+    "facts_used": [
+     9
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a high-backed empty chair at a mahogany desk in an 1830s Calcutta office, a punkah fan hanging above, bright window light, calm floor in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Is jhagde ka faisla ek aadmi ke note ne kar diya. Naam tha Thomas Babington Macaulay. Aur yahin aata hai woh shelf, jiska vaada humne shuru mein kiya tha."
+   },
+   {
+    "facts_used": [
+     9
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a quill pen resting on a handwritten page on a mahogany desk, ink still wet, the writing blurred and unreadable, warm lamp light, calm desk in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "February 1835 mein Macaulay ne apna note likha, jise Minute on Indian Education kehte hain. Ismein ek line thi jo aaj tak logon ko chubhti hai."
    },
    {
     "facts_used": [
@@ -705,48 +794,46 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A single European bookshelf with leather-bound volumes placed dramatically in front of towering stacks of ancient Sanskrit and Arabic manuscripts.",
+     "prompt": "Photorealistic a single shelf of leather-bound European books in sharp focus glowing under a spotlight, the rest of the large library dark around it, calm floor in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Macaulay ne ek aisi baat kahi jisne sabko jhanjhor diya. Usne dawah kiya ki ek achhi European library ki 1 shelf poore Bharat aur Arab ke sahitya se behtar hai."
+    "vo": "Unhone likha ki Europe ki ek achhi library ka sirf 1 shelf, India aur Arabia ke poore sahitya ke barabar hai."
    },
    {
     "facts_used": [
-     2,
-     9,
-     22,
-     35
+     10
     ],
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Lord William Bentinck signing the English Education Act of 1835 as colonial banners hang in an ornate governor general hall.",
+     "prompt": "Photorealistic an old brass balance scale on a wooden table, one pan holding three leather books, the other pan piled high with palm-leaf manuscripts, warm side light, calm table in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Isi vichar ke saath 1835 mein English Education Act pass hua, jisne purani Bharatiya bhashaon aur vidyaon ka sarkari budget kaat kar Western English medium shiksha ko de diya."
+    "vo": "Ek taraf ek shelf, doosri taraf hazaaron saal ke granth aur kahaniyan. Yahi tha us faisle ka taraazu, aur isi par aapki padhai ki bhasha tay hui."
    },
    {
     "facts_used": [
-     2,
-     9
+     2
     ],
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A young Indian student dressed in Victorian colonial attire looking into a full-length mirror while holding an English grammar textbook.",
+     "prompt": "Photorealistic a white-columned colonial government building in 1830s Calcutta, a horse carriage waiting outside, morning haze, no people in close view, calm road in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Angrezon ka maqsad gyan baantna nahi tha, balki aise log tayyar karna tha jo khoon aur rang se Indian hon, lekin pasand aur vicharon se poori tarah British ban jaayein."
+    "vo": "Usi saal, 1835 mein, English Education Act aaya. Sarkari paisa ab English mein padhayi jaane wali Western padhai par lagne laga."
    },
    {
-    "facts_used": [],
-    "label": null,
+    "facts_used": [
+     2
+    ],
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Dozens of Indian clerks in British administrative office attire sitting behind long wooden desks writing tirelessly in massive ledger books.",
+     "prompt": "Photorealistic a modern Indian living room where a child's English alphabet book lies open on a sofa next to a Hindi storybook, soft afternoon light, pages blurred, calm rug in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Inhe saste babu aur clerk chahiye the jo British East India Company ke daftaron mein baith kar hisaab-kitab sambhal sakein aur unke orders par chupchap sign karein."
+    "vo": "Matlab school ki bhasha badal gayi. Aage badhne ka raasta ab English se hokar jaata tha, aur yahi soch aaj bhi kayi gharon mein zinda hai."
    },
    {
     "facts_used": [
@@ -755,10 +842,10 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A massive 1850s hierarchical diagram drawn on an easel, showing primary schools connecting upwards to high schools, departments, and universities.",
+     "prompt": "Photorealistic a long arched verandah of a 19th-century colonial school building in India with a row of identical green classroom doors, afternoon light, calm stone floor in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "1854 mein Wood's Despatch aaya, jisne poore desh mein ek formal graded structure banaya, jismein primary school se lekar college tak departmental hierarchy tay kar di gayi."
+    "vo": "Phir 1854 mein Company ne ek aur hukum bheja, Wood's Despatch. Isne primary se college tak ek poori seedhi bana di, ek sarkari department ke neeche."
    },
    {
     "facts_used": [
@@ -767,10 +854,10 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "The historic Gothic Victorian architecture of the University of Bombay building under a blue sky in 1857.",
+     "prompt": "Photorealistic a 19th-century stone university hall in Bombay with tall arched windows and palm trees, bright morning sky, calm lawn in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Isi ke baad 1857 mein University of Bombay banayi gayi, taaki sabhi schools ke liye centralized syllabus, board exams aur degree ka ek jaisa sancha tay kiya ja sake."
+    "vo": "Teen saal baad, 1857 mein, Bombay University bani. Uska kaam tha syllabus tay karna aur exam lena. Prussia wala exam ka darwaaza ab India mein bhi khul gaya."
    },
    {
     "facts_used": [
@@ -779,10 +866,10 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A balance scale showing 15 silver rupee coins on one side lifting up a single humble rupee coin on the other beside an open ledger book.",
+     "prompt": "Photorealistic close-up of a neat stack of silver rupee coins on an official's desk next to a brass inkstand, lamplight, calm desk in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Gottlieb Leitner ne iski kadi aalochana ki. Unhone bataya ki British sarkari school mein har bachhe par 15 rupees kharch hote the, jabki desi school mein sirf 1 rupee lagta tha."
+    "vo": "Ek aur hairaan karne wali baat. Gottlieb Leitner naam ke ek vidwaan ne baad mein shikayat ki ki sarkari school mein ek bachche par saal ke 15 rupaye lagte the."
    },
    {
     "facts_used": [
@@ -791,292 +878,20 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "An abandoned traditional clay school pavilion with dry fallen leaves, next to a newly built red-brick colonial school with high locked iron gates.",
+     "prompt": "Photorealistic a single silver rupee coin resting on an old slate in a village school hut, morning light through a doorway, calm mud floor in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Nateeja yeh hua ki aam logon ke desi school funding ki kami se band ho gaye, aur unki jagah angrezi rules, bench-desk aur ghantiyon wale sarkari schoolon ne le li."
+    "vo": "Jabki gaon ke desi school ek bachche ko sirf 1 rupaye mein padha dete the. Yaani naya system kaafi mehenga tha, aur sarkari paisa usi par lag raha tha."
    },
    {
     "facts_used": [],
-    "label": null,
+    "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "Rows of wooden desks stretching into perspective, with identical young students holding their pens at exactly the same angle.",
+     "prompt": "Photorealistic an abandoned village school hut with a sagging thatched roof overgrown with creepers, soft evening light, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Bachhon ko ek hi tarah se sochna, ek hi samay par baithna aur line mein khade hona sikhaya gaya. Yeh hamari purani gyan parampara par industrial model ki jeet thi."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "thinking",
-     "type": "avatar"
-    },
-    "vo": "Lekin kya 200 saal purana yeh system aaj ke bachhon ke dimag ke liye sahi hai? Chaliye teesre sawaal par chalte hain, jahan modern science kuch hairan karne wale saboot deti hai."
-   },
-   {
-    "facts_used": [
-     3,
-     16,
-     25
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "A tired young boy in school uniform rubbing his eyes under dim morning room light while an analog alarm clock shows 6:15 AM.",
-     "type": "art"
-    },
-    "vo": "Har subah bachhon ko 6 ya 7 baje neend se jagana hamari roz ki majboori ban chuka hai. Par kya aap jaante hain ki unka dimag iske liye tayyar nahi hota?"
-   },
-   {
-    "facts_used": [
-     3,
-     16,
-     25
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "A modern medical clinic office with pediatric guidelines documents on a desk beside a stethoscope and a digital clock displaying 8:30 AM.",
-     "type": "art"
-    },
-    "vo": "2014 mein American Academy of Pediatrics ne ek policy banayi. Unhone saaf kaha ki middle aur high school subah 8:30 AM se pehle shuru bilkul nahi hone chahiye."
-   },
-   {
-    "facts_used": [
-     16
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "A scientific diagram showing an adolescent brain with glowing biological clock circadian rhythm waves and deep sleep cycles.",
-     "type": "art"
-    },
-    "vo": "Medical research kehti hai ki badhte bachhon ke body clock mein melatonin hormone der se nikalta hai, isliye unhe rozana kam se kam 8.5 hours ki neend chahiye hoti hai."
-   },
-   {
-    "facts_used": [
-     26
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "A modern school classroom where sleepy students rest their heads on desks while sunlight barely enters through morning window blinds.",
-     "type": "art"
-    },
-    "vo": "Subah jaldi uthane se bachhon ka dhyan bhatakta hai, chidchidapan badhta hai aur unki yaadashat kamzor hoti hai. Phir bhi duniya ke 20 percent se kam school is niyam ko maante hain."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "A yellow school bus idling in early dawn fog on a residential city street, headlights glowing in cold morning darkness.",
-     "type": "art"
-    },
-    "vo": "School buses subah traffic se bachne ke liye 6:30 baje ghar ke bahar khadi ho jaati hain. Yani bacha padhne ke liye nahi, balki logistics ki wajah se jaldi uth raha hai."
-   },
-   {
-    "facts_used": [
-     4
-    ],
-    "label": "official",
-    "visual": {
-     "card": null,
-     "prompt": "An exhausted schoolgirl carrying an oversized heavy backpack walking through the front door of her home in the late afternoon.",
-     "type": "art"
-    },
-    "vo": "Ab aate hain doosre bade dard par, yaani school bag ka vajan aur homework. Bachha 8 ghante school mein bitata hai, phir ghar aakar bagte hue homework karta hai."
-   },
-   {
-    "facts_used": [
-     4
-    ],
-    "label": "official",
-    "visual": {
-     "card": null,
-     "prompt": "An official CBSE circular document stamped and resting on an elementary school teacher's desk with empty homework notebooks.",
-     "type": "art"
-    },
-    "vo": "Is masle par Central Board of Secondary Education yaani CBSE ne spasht nirdesh diye hain ki Class 2 tak ke bachhon ko koi homework bilkul nahi diya jaana chahiye."
-   },
-   {
-    "facts_used": [
-     4
-    ],
-    "label": "official",
-    "visual": {
-     "card": null,
-     "prompt": "A 7-year-old child sitting buried under open workbooks and worksheets at night while a toy soccer ball lies ignored on the floor.",
-     "type": "art"
-    },
-    "vo": "National curriculum kehta hai ki chote bachhon ko khelne aur seekhne ka waqt milna chahiye, par kitne private school is niyam ka sach mein paalan kar rahe hain?"
-   },
-   {
-    "facts_used": [
-     13,
-     24
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "The Indian Parliament building illuminated with golden light, with an embossed emblem of the Constitution of India in the foreground.",
-     "type": "art"
-    },
-    "vo": "Bharat mein 2009 mein Parliament ne Right to Education Act pass kiya, jismein 6 saal se 14 saal ke sabhi bachhon ko muft aur laazmi padhai ka adhikaar diya gaya."
-   },
-   {
-    "facts_used": [
-     14
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "A stylized world map highlighting 135 countries in bright green, with India glowing at the center of the frame.",
-     "type": "art"
-    },
-    "vo": "RTE Act 2010 mein poori tarah laagu hua, jiske baad Bharat duniya ke un 135 nations mein shamil ho gaya jinhone basic padhai ko fundamental right ka darja diya."
-   },
-   {
-    "facts_used": [
-     38
-    ],
-    "label": "official",
-    "visual": {
-     "card": null,
-     "prompt": "A neat classroom wall calendar showing 800 hours scheduled across primary school term months with attendance checkmarks.",
-     "type": "art"
-    },
-    "vo": "Is kanoon ke schedule mein padhai ke ghante bhi tay kiye gaye hain. Primary classes 1 se 5 ke liye har saal kam se kam 800 hours ki padhai laazmi hai."
-   },
-   {
-    "facts_used": [
-     39
-    ],
-    "label": "official",
-    "visual": {
-     "card": null,
-     "prompt": "Middle school students in a science laboratory measuring liquid in beakers during scheduled class instruction time.",
-     "type": "art"
-    },
-    "vo": "Wahi upper primary classes 6 se 8 ke bachhon ke liye saalana 1,000 hours ka academic routine tay kiya gaya hai, taaki syllabus theek se cover ho sake."
-   },
-   {
-    "facts_used": [
-     5,
-     15
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "The Supreme Court of India facade with a judge gavel resting on legal documents detailing the 25 percent reservation order.",
-     "type": "art"
-    },
-    "vo": "Supreme Court ne 2012 mein faisla dekar saaf kiya ki sabhi unaided private schools ko apni 25 percent seats economically kamzor parivaaron ke bachhon ke liye reserve karni hongi."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "A modern Indian school bell ringing loudly over a busy corridor where students rush between classes carrying identical blue bags.",
-     "type": "art"
-    },
-    "vo": "Kanoon ban gaye, ghante tay ho gaye, lekin routine wahi raha. Bachhe wahi ghantiyan sunte hain, wahi syllabus ratte hain aur wahi imtihaan ke darr mein jeete hain."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "chapter_turn",
-     "type": "avatar"
-    },
-    "vo": "Par kya aapne socha hai ki is 200 saal purane framework ko bachaye rakhne ke liye ek aam parivaar apni jeb se kitni badi keemat chuka raha hai?"
-   },
-   {
-    "facts_used": [
-     6
-    ],
-    "label": "official",
-    "visual": {
-     "card": null,
-     "prompt": "An Indian family sitting at a kitchen dining table reviewing monthly grocery bills, school receipts, and household expense lists.",
-     "type": "art"
-    },
-    "vo": "Sarkari survey ke mutabiq FY24 mein shahri parivaaron ka monthly consumption kharcha lagbhag 6,996 INR per person tak pahunch chuka hai, jahan kharche tezi se badhe hain."
-   },
-   {
-    "facts_used": [
-     7
-    ],
-    "label": "official",
-    "visual": {
-     "card": null,
-     "prompt": "A colorful household pie chart visual breaking down expenses, with non-food expenses showing as the dominant 60.32 percent slice.",
-     "type": "art"
-    },
-    "vo": "Is kul kharche mein se khane-peene ke alawa, yaani non-food items par lagbhag 60.32 percent paisa lag raha hai, jismein school fees, tuition aur transport sabse aage hain."
-   },
-   {
-    "facts_used": [
-     27
-    ],
-    "label": "official",
-    "visual": {
-     "card": null,
-     "prompt": "A parent standing at a school fee payment counter in an urban school, receiving a printed fee booklet and payment slip.",
-     "type": "art"
-    },
-    "vo": "Agar seedhe shiksha ke kharche ko dekhein, toh shahri ilaqon mein aam academic course ke liye har student par saalana lagbhag 16,308 INR ka direct kharcha ho raha hai."
-   },
-   {
-    "facts_used": [
-     28
-    ],
-    "label": "official",
-    "visual": {
-     "card": null,
-     "prompt": "A simple rural Indian government school verandah with students sitting neatly, contrasted side-by-side with a gated urban school.",
-     "type": "art"
-    },
-    "vo": "Iske mukable rural ilaqon mein yeh saalana kharcha sirf 5,240 INR per student rehta hai, jo dikhata hai ki shahron mein padhai par kitna bada bojh hai."
-   },
-   {
-    "facts_used": [
-     29
-    ],
-    "label": "official",
-    "visual": {
-     "card": null,
-     "prompt": "A comparison bar graphic showing rural and urban spending levels narrowing closer together over recent years.",
-     "type": "art"
-    },
-    "vo": "Halaanki ab gaon aur shahar ke kharche ka antar kam hokar lagbhag 70 percent par aa gaya hai, par middle class ke liye quality schooling abhi bhi behad mehngi hai."
-   },
-   {
-    "facts_used": [
-     19
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "Parents in an urban Indian school uniform shop examining expensive stacks of school branded blazers, neckties, and textbooks.",
-     "type": "art"
-    },
-    "vo": "Bharat mein lagbhag 29 percent elementary bachhe private schoolon mein jaate hain, jahan har mahine heavy tuition, uniforms, books aur bus fees bharni padti hai."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Anxious parents standing outside an examination testing center waiting for their children while clutching school admit cards.",
-     "type": "art"
-    },
-    "vo": "Har saal fees 10 se 15 percent badhti hai, aur parents is dar se chupchap dete hain ki kahin unka bacha race mein peeche na chhoot jaaye."
+    "vo": "Gaon ke purane school kitni tezi se ghate, aur kyun, is par itihaaskaar aaj bhi bahas karte hain. Is sawaal ka koi ek pakka jawab tay nahi hai."
    },
    {
     "facts_used": [
@@ -1086,10 +901,130 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A visual composite of an 18th-century soldier, a 19th-century colonial clerk, and a modern student wearing a backpack walking in line.",
+     "prompt": "Photorealistic aerial view of a large modern Indian school campus at morning assembly time, buildings arranged in neat blocks, playground empty, calm playground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Lekin race kis cheez ki hai? Us factory model ki jo 1763 mein Prussia ke sipahiyon aur 1835 mein British Company ke clerks ke liye banaya gaya tha."
+    "vo": "Par ek baat saaf hai. Aaj ka school, umar wali class, board ka exam aur padhai ki seedhi, Prussia ke model aur Macaulay ke note ka mel hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a folded old map of India on a wooden desk beside a new school textbook, morning light, map lines blurred with no readable text, calm desk in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Lekin ek sawaal bacha hai. Azaad India ne is purane naqshe ke saath kya kiya? Kya humne ise badla, ya bas aage chalate rahe?"
+   },
+   {
+    "facts_used": [
+     13
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a government school gate in a small Indian town at morning, children in blue uniforms walking in, seen from behind, calm road in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Azaadi ke baad sabse bada badlaav ek kanoon se aaya, Right to Education Act. Isne kaha ki padhai 6 saal ki umar se har bachche ka haq hogi."
+   },
+   {
+    "facts_used": [
+     24,
+     14
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of a child's hand opening a brand-new school notebook with a pencil on a bright classroom desk, calm desk in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Aur yeh padhai 14 saal ki umar tak bilkul muft aur zaroori hogi. Is kanoon ke saath India un 135 deshon mein shaamil hua jo padhai ko buniyaadi haq maante hain."
+   },
+   {
+    "facts_used": [
+     5
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic the gate and neat green lawn of a private school in an Indian city, bright morning, no people, calm driveway in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Isi kanoon ne private school ko bhi ek kaam diya. Unki entry class ki 25 percent seats gareeb gharon ke bachchon ke liye rakhni hongi."
+   },
+   {
+    "facts_used": [
+     15,
+     5
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a wooden judge's gavel on its sound block in a quiet Indian courtroom with dark wood panelling, soft daylight, calm table in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Private schoolon ne is par court mein challenge kiya. Supreme Court ne yeh niyam sahi maana, lekin zameen par ise laagu karne mein aaj bhi kami reh jaati hai."
+   },
+   {
+    "facts_used": [
+     38
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic an hourglass with falling sand on a teacher's desk in a sunlit Indian classroom, chalk and a duster beside it, calm desk in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Kanoon ne padhai ke ghante bhi gine. Pehli se paanchvi class tak, saal mein kam se kam 800 ghante ki padhai honi chahiye."
+   },
+   {
+    "facts_used": [
+     39
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a row of school bells and a wall timetable board, the board blank, in an Indian school staff room, afternoon light, calm floor in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Aur chhathi se aathvi class tak, 1,000 ghante. Isi liye school ka din lamba hota hai, kyunki saal ke ghante pehle se ginkar tay kiye gaye hain."
+   },
+   {
+    "facts_used": [
+     19
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a kitchen table in an Indian home with a school fee envelope, a calculator and a cup of chai, morning light, no readable text, calm table in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Ab kharche ki baat. India mein elementary umar ke lagbhag 29 percent bachche private school mein padhte hain, aur unki fees ghar ka budget chalati hai."
+   },
+   {
+    "facts_used": [
+     27
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a city school bag packed with new books, a lunch box and a water bottle on a bed in an apartment, bright morning, calm bedsheet in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Sarkari survey ke hisaab se sheher mein ek parivaar ek student ki aam padhai par saal ke lagbhag 16,308 rupaye kharch karta tha."
+   },
+   {
+    "facts_used": [
+     28
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a cloth school bag and a slate on a charpai outside a village home, morning sun, hens nearby, calm courtyard in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Gaon mein yahi kharcha tha lagbhag 5,240 rupaye. Ek hi tarah ki class, ek hi tarah ka syllabus, par jeb par bojh bilkul alag."
    },
    {
     "facts_used": [
@@ -1098,10 +1033,10 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Young kindergarten and primary school children playing with educational wooden building blocks in a modern interactive classroom.",
+     "prompt": "Photorealistic a bright Indian preschool room with low tables, wooden blocks and crayons, sunlight through windows, no people, calm play mat in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Bharat ne 2020 mein National Education Policy ke zariye purane 10+2 structure ko badalkar pehle 5 saal ka foundational stage shuru karne ka kadam uthaya hai."
+    "vo": "Phir nayi National Education Policy aayi. Isne school ke dhaanche ko naye hisson mein baanta, aur pehla hissa 5 saal ka rakha, bilkul shuruaati padhai ke liye."
    },
    {
     "facts_used": [
@@ -1110,81 +1045,216 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A modernized Indian public school classroom with bright whiteboards, tablet computers, and solar-powered ceiling fans.",
+     "prompt": "Photorealistic a half-filled clay piggy bank on a school library table, books behind it, warm light, calm table in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Sarkar ne yeh lakshya bhi rakha hai ki public education par kharcha badha kar Bharat ke GDP ka lagbhag 6 percent kiya jaaye, taaki sarkari schools ka standard sudhar sake."
+    "vo": "Usi policy ne lakshya rakha ki sarkar padhai par desh ki kamaai ka 6 percent kharch kare. Yeh lakshya hai, abhi tak poora nahi hua."
    },
    {
     "facts_used": [],
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "A creative child sketching a futuristic flying machine in his notebook while other students around him memorize standard textbook pages.",
+     "prompt": "Photorealistic close-up of a ringing old twin-bell alarm clock on a child's bedside table in the dark before dawn, a school uniform folded beside it, calm table in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Lekin jab tak school ki timings, ratne ka dharra aur bell system nahi badlega, tab tak bachhe creativity aur critical thinking kaise seekh payenge?"
+    "vo": "School subah itni jaldi kyun shuru hota hai, aur kya yeh bachchon ke liye sahi hai? Bachchon ke doctors ki research ka jawab aapko chaunka sakta hai."
    },
    {
-    "facts_used": [],
-    "label": null,
+    "facts_used": [
+     25
+    ],
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A modern teenage student using a laptop displaying code and creative engineering models in a collaborative workshop.",
+     "prompt": "Photorealistic a quiet American middle school hallway with lockers at early morning, lights still dim, no people, calm floor in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Artificial Intelligence ke is naye zamane mein facts yaad rakhna ab hunar nahi raha. Ab zaroorat problem solving aur naye ideas create karne ki hai."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "A father and mother sitting affectionately with their daughter, talking through her ideas and drawings rather than just test score marks.",
-     "type": "art"
-    },
-    "vo": "Parents ke taur par humein school ke brand ke peeche bhagne se pehle yeh dekhna hoga ki kya hamara bacha seekh raha hai ya sirf ghanti par daud raha hai."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "An open family finance ledger book beside a child's school diary and a small savings piggy bank on a clean wooden study desk.",
-     "type": "art"
-    },
-    "vo": "Yeh investment advice nahi hai. Hamara maqsad sirf un aitihasik faislon ko samjhana hai jinhone aaj hamare parivaar ke routine aur budget ko baandh rakha hai."
+    "vo": "America mein bachchon ke doctors ki sabse badi sanstha, American Academy of Pediatrics, ne 2014 mein schools ke liye ek seedhi salah di."
    },
    {
     "facts_used": [
      3,
+     26
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a teenage boy asleep under a blanket seen from behind, morning light leaking through curtains, a school bag on the floor, calm floor in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Middle aur high school subah saadhe 8 baje se pehle shuru na hon. Kyunki teenage bachchon ke sharir ki ghadi der se sone aur der se jaagne wali hoti hai."
+   },
+   {
+    "facts_used": [
      16
     ],
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "end_smile",
-     "type": "avatar"
+     "prompt": "Photorealistic a calm bedroom at night with a teenager's bed, a desk lamp switched off, moonlight through the window, calm floor in the lower fifth, no text",
+     "type": "art"
     },
-    "vo": "Kya aapke hisaab se school ka samay subah 8:30 AM ke baad shuru hona chahiye, ya purana 7 baje ka waqt hi theek hai?"
+    "vo": "Unke hisaab se is umar mein raat ki neend kam se kam 8.5 ghante honi chahiye. Tabhi sehat, padhai aur mood teeno theek rehte hain."
+   },
+   {
+    "facts_used": [
+     26
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a yellow school bus with headlights on driving down a dark suburban road before sunrise, calm road in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Phir bhi America mein 20 percent se bhi kam middle aur high school is salah ko maante hain. Ghanti ab bhi purane samay par hi bajti hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of hands packing a steel tiffin box on a kitchen counter before dawn under a yellow bulb, steam from a chai cup, calm counter in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Ab apne ghar ki subah yaad kijiye. Andhere mein uthna, jaldi mein tiffin bharna, aur bahar bus ka horn. Kya yeh samay bachche ke sharir ke liye chuna gaya tha?"
+   },
+   {
+    "facts_used": [
+     4
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a small child's desk at home with crayons and a drawing book, no homework notebooks, evening lamp light, calm floor in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Homework par bhi ek niyam hai jo bahut kam parents jaante hain. CBSE ne schools ko kaha hai ki Class 2 tak ke bachchon ko koi homework na diya jaaye."
+   },
+   {
+    "facts_used": [
+     4
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a small child climbing school stairs seen from behind, carrying a very large heavy school bag, morning light, calm stairs in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Saath hi school bag ka bojh bhi kam karna tha. Par kitne school yeh sach mein maante hain, iska koi pakka hisaab abhi tak saamne nahi hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a time-worn wooden school desk with carved initials beside a new steel-and-laminate desk in the same sunlit room, calm floor in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Toh school ka yeh dhaancha koi kudrat ka niyam nahi hai. Yeh insaanon ka banaya hua hai, alag alag samay par, alag alag zaroorat ke liye."
+   },
+   {
+    "facts_used": [
+     5
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a row of children's school bags of different sizes hanging on hooks outside an Indian classroom, bright morning, calm wall base in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Isme bahut kuch achha bhi hai. Har bachche ka school jaana, sabke liye ek jaisi kitaab, aur ek kanoon jo gareeb bachche ki seat bachata hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic an empty school playground at dawn with a single swing moving slightly, mist, soft pink sky, calm sand in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Lekin kuch hissa sirf purani aadat hai. Subah ki jaldi, ek umar ki line, aur ek exam se tay hota bhavishya, in par sawaal uthaana galat nahi hai."
+   },
+   {
+    "facts_used": [
+     33
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a village pathshala hut under a neem tree at golden evening light, wooden boards stacked by the door, no people, calm earth in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Aur jab koi kahe ki school hamesha se aisa hi tha, toh yaad rakhiye, kabhi Madras ke 11,758 gaon wale school bhi the, apne dhang se chalte hue."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic an Indian child's school shoes and bag by the door at sunrise, the door half open to a bright street, calm doormat in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Aapke bachche ka school ek purane naqshe par chalta hai, aur naqsha badla ja sakta hai. Aapke ghar mein bachcha subah kitne baje school ke liye uthta hai?"
    }
+  ],
+  "short_section": [
+   48,
+   56
   ],
   "thumbnail": {
    "name": "SCHOOL",
    "name_hi": "स्कूल",
-   "scene": "An industrial factory assembly line from the 18th century blending directly into rows of identical wooden school desks with uniform bells ringing above.",
+   "pack": {
+    "chips": [
+     "क्लास उम्र से क्यों बँटी?",
+     "1 शेल्फ़ ने भाषा बदली",
+     "सुबह की घंटी पर रिसर्च"
+    ],
+    "doc": {
+     "rows": [
+      [
+       "गाँव के स्कूल",
+       "11,758"
+      ],
+      [
+       "टीचर की कमाई",
+       "₹7/माह तक"
+      ]
+     ],
+     "title": "MADRAS PRESIDENCY SURVEY",
+     "total": [
+      "कौन चलाता था",
+      "गाँव खुद"
+     ]
+    },
+    "inset": [
+     {
+      "label": "देसी स्कूल\nप्रति बच्चा",
+      "value": 1
+     },
+     {
+      "label": "सरकारी स्कूल\nप्रति बच्चा",
+      "value": 15
+     }
+    ],
+    "l1": "**1763** का एक फ़रमान...",
+    "l2": "आपकी क्लास की **घंटी** विदेशी?",
+    "l3": "स्कूल का सिस्टम **कहाँ से आया?**"
+   },
+   "scene": "LEFT: an 18th-century Prussian one-room schoolroom with rows of children on wooden benches seen from behind; RIGHT: a modern Indian classroom with rows of children in uniform seen from behind at the same kind of benches.",
    "words": [
-    "1763 KA",
+    "1763",
     "SECRET"
    ],
    "words_hi": [
-    "1763 का",
+    "1763",
     "सीक्रेट"
    ]
   },
-  "title": "School 10 se 4 hi kyun? Padhai ka *system* kahan se aaya 🔔"
+  "title": "School 10 se 4 hi kyun? Padhai ka system kahan se aaya"
  },
- "status": "rejected",
+ "status": "written",
  "timings": [],
  "topic": {
   "allowed_sources": [
@@ -1210,6 +1280,6 @@
   "viral": true,
   "weekly": true
  },
- "updated": "2026-12-21T07:36:09+00:00",
- "writer": "gemini"
+ "updated": "2026-12-21T13:51:10+00:00",
+ "writer": "claude-session"
 }
