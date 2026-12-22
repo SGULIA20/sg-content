@@ -1,0 +1,39 @@
+{
+ "score": 7,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 2,
+   "kind": "picture-words",
+   "what": "The visual depicts European/Celtic roundhouse stone ruins in a lush green misty mountain landscape instead of the stone ruins of Great Zimbabwe in the African savanna.",
+   "fix": "Replace with authentic aerial footage or accurate imagery of Great Zimbabwe's Great Enclosure and Hill Complex."
+  },
+  {
+   "at": 53,
+   "kind": "picture-words",
+   "what": "Narration specifically introduces 1905 male archaeologist David Randall-MacIver, but the video shows a modern female archaeologist.",
+   "fix": "Use historical photographs of David Randall-MacIver or archival imagery from early 20th-century archaeological digs."
+  },
+  {
+   "at": 10,
+   "kind": "captions",
+   "what": "The source tag pill on the left is cut off as 'BAHAS • HISTORIOGRAP...'.",
+   "fix": "Shorten the label or adjust the tag box width so the text does not truncate with an ellipsis."
+  },
+  {
+   "at": 23,
+   "kind": "captions",
+   "what": "The citation tag 'KHOJ • CURRENT WORL...' is cut off with an ellipsis.",
+   "fix": "Format the tag text to fit comfortably inside the graphic pill."
+  },
+  {
+   "at": 101,
+   "kind": "captions",
+   "what": "The source tag 'KHOJ • UNESCO WORLD...' is truncated.",
+   "fix": "Resize text or expand the tag pill to display 'UNESCO WORLD HERITAGE' completely."
+  }
+ ],
+ "strongest": "The narration is exceptionally crisp, well-paced, and effectively communicates the historical debunking of colonial archaeology.",
+ "weakest": "Using what appears to be British/Irish stone hut ruins at 0:02 to illustrate Africa's Great Zimbabwe ruins undermines the educational credibility of the video.",
+ "lines_heard": 11
+}

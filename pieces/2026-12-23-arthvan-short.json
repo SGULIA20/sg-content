@@ -164,16 +164,49 @@
  ],
  "id": "2026-12-23-arthvan-short",
  "ids": {
+  "audit": {
+   "faults": 5,
+   "score": 7,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-12-20",
    "drafts": 2
   },
   "cost": {
-   "inr": 0.0,
+   "inr": 36.0,
    "usd": 0.0,
    "voice": 11
   },
-  "drafts": 2
+  "drafts": 2,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.04,
+    "luma": 89.5
+   },
+   "cuts_per_10s": 1.6,
+   "dark_share": 0.04,
+   "lifted": 1.219,
+   "luma": 104.5,
+   "seconds": 69,
+   "slow": []
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Nerves"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 5,
+   "photos": 0,
+   "repainted": [],
+   "seconds": []
+  },
+  "seconds": [],
+  "sound": "track",
+  "yt_id": "tKh6517lK7M"
  },
  "kind": "short",
  "publish_day": "2026-12-23",
@@ -389,8 +422,20 @@
   },
   "title": "Great *Zimbabwe*, jise videshiyon ka bataya gaya 🤯"
  },
- "status": "voiced",
- "timings": [],
+ "status": "uploaded",
+ "timings": [
+  0.0,
+  2.301,
+  10.138,
+  15.889,
+  22.357,
+  29.045,
+  35.861,
+  41.421,
+  46.973,
+  53.111,
+  60.598
+ ],
  "topic": {
   "from_long": "2026-12-22-arthvan-long",
   "hook": "Great Zimbabwe videshiyon ne nahi banaya.",
@@ -603,10 +648,11 @@
     "vo": "Unka nateeja seedha tha: yeh khandhar kisi purani Arab ya Europe ki sabhyata ke nahi, poori tarah African logon ke banaye hue hain, lagbhag 14vi sadi ke."
    }
   ],
+  "look": "indian-comic",
   "target_minutes": null,
   "title": "Great *Zimbabwe*, jise videshiyon ka bataya gaya 🤯",
   "voice": "voice_g8azc8xcwhlu"
  },
- "updated": "2026-12-21T07:41:03+00:00",
+ "updated": "2026-12-22T18:49:51+00:00",
  "writer": "gemini"
 }
