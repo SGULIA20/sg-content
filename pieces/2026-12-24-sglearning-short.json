@@ -338,7 +338,13 @@
    "day": "2026-12-21",
    "drafts": 3
   },
-  "drafts": 3
+  "cost": {
+   "inr": 0.0,
+   "usd": 0.0,
+   "voice": 13
+  },
+  "drafts": 3,
+  "session_script": "9eaea28c70b2"
  },
  "kind": "short",
  "publish_day": "2026-12-24",
@@ -348,101 +354,59 @@
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiGMwg8t89RnM7kJvf7M3, path: /v1/messages, type: invali",
   "try 2: send: the send line is longer than 14 words",
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiGN3otdSX8wvU5FsW2iv, path: /v1/messages, type: invali",
-  "try 3: length: 104 words, allowed 200-330; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken"
+  "try 3: length: 104 words, allowed 200-330; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken",
+  "script written by Claude in a session (founder's plan)",
+  "waiting for the founder's moving clips until 23 Dec 18:30 UTC; then the scenes without a clip are painted once"
  ],
  "script": {
   "captions": {
    "instagram": {
-    "caption": "8 ghante ki neend ka niyam doctors ne nahi banaya tha. Bijli aane se pehle log raat mein lagataar nahi sote the, balki beech mein aaram se jaagte the. Modern roshni ne hamari aadat badal di. Share karo us dost ko jo raat ko neend tootne par ghabra jata hai.",
+    "caption": "Bijli aane se pehle log raat mein 2 baar sote the.\nHistorian Roger Ekirch ko purane kaagazon mein iske 500 se zyada zikr mile.\nLab mein lambi andheri raat mili, toh neend apne aap 2 hisson mein toot gayi.\nAapke ghar mein kisi ki aadhi raat aankh khulti hai?\nYeh medical salah nahi, aam jaankari hai.\nUs dost ko bhejo jo aadhi raat aankh khulte hi ghabra jaata hai.",
     "hashtags": [
-     "#SeedhiBaat",
      "#LearningWithSG",
+     "#SeedhiBaat",
+     "#HinglishFinance",
      "#PersonalFinanceIndia",
-     "#MoneyTipsHindi",
-     "#PaiseKiKhabar"
+     "#MoneyTipsHindi"
     ]
    },
    "threads": {
-    "text": "8 ghante ki neend ka niyam doctors ne nahi banaya tha. Bijli aane se pehle log raat ko tukdon mein sote the. Kya aapki neend bhi aadhi raat ko tootti hai? #SeedhiBaat #LearningWithSG"
+    "text": "Bijli aane se pehle log raat mein 2 baar sote the, purane kaagazon mein iske 500 se zyada zikr hain. Aapke ghar mein kisi ki aadhi raat aankh khulti hai? #PaiseKiKhabar #MoneyTipsHindi"
    },
    "youtube": {
     "chapters": [],
-    "description": "8 ghante ki neend ka niyam doctors ne nahi banaya tha. Purane zamane mein log raat mein do daur mein soya karte the, aur aadhi raat ko jaagna aam baat thi. Yeh video us dost ko bhejo jo neend tootne par tension leta hai.",
+    "description": "Bijli aane se pehle log raat mein 2 baar sote the, aur historian Roger Ekirch ko iske 500 se zyada zikr mile. Thomas Wehr ke lab prayog mein bhi lambi andheri raat mein neend apne aap 2 hisson mein toot gayi. Yeh medical salah nahi, aam jaankari hai. Us dost ko bhejo jo aadhi raat aankh khulte hi ghabra jaata hai.",
     "tags": [
      "neend",
-     "sleep facts",
-     "history",
-     "8 hours sleep",
-     "health facts",
-     "learning with sg"
+     "two sleeps",
+     "segmented sleep",
+     "first sleep second sleep",
+     "Roger Ekirch",
+     "Thomas Wehr",
+     "aadhi raat neend khulna",
+     "sleep history hindi",
+     "hinglish science",
+     "Learning with SG"
     ],
-    "title": "8 Ghante Neend Ka Sach Kya Hai?"
+    "title": "Bijli se pehle log raat mein 2 baar sote the?"
    }
   },
   "cards": [],
   "carousel": false,
-  "end_question": "Yeh us dost ko bhejo, jo neend tootne par fauran ghabra jaata hai.",
-  "hook": "8 ghante ki neend ka niyam doctors ne nahi banaya tha.",
+  "end_question": "Us dost ko bhejo jo aadhi raat aankh khulte hi ghabra jaata hai.",
+  "hook": "Bijli aane se pehle log raat mein ek baar nahi, 2 baar sote the.",
   "scenes": [
    {
     "facts_used": [
-     5
+     13
     ],
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "An antique pocket watch lying next to an unmade vintage bed, illuminated by warm dim candle light in a dark bedroom.",
+     "prompt": "Photorealistic close-up of a candle flame flickering beside an old brass bedside candlestick in a dark village bedroom at midnight, warm glow, bright high contrast",
      "type": "art"
     },
-    "vo": "8 ghante ki neend ka niyam doctors ne nahi banaya tha."
-   },
-   {
-    "facts_used": [
-     0
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "Historical ink sketch of a 19th-century industrial factory with tall chimneys and workers walking outside.",
-     "type": "art"
-    },
-    "vo": "1817 mein ek factory sudharak ne bas yeh nara diya tha."
-   },
-   {
-    "facts_used": [
-     1
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "A quiet medieval village cottage at night, surrounded by thick darkness and trees under a crescent moon.",
-     "type": "art"
-    },
-    "vo": "Bijli aane se pehle insaan raat bhar lagataar nahi sote the."
-   },
-   {
-    "facts_used": [
-     1
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "Interior of an old wooden bedroom where an oil lamp sits glowing softly on a small table near a wooden window.",
-     "type": "art"
-    },
-    "vo": "Andhera hote hi log so jaate aur aadhi raat ko jaagte the."
-   },
-   {
-    "facts_used": [
-     1
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "Silhouette of two family members sitting by a gentle fireplace talking calmly during quiet midnight hours.",
-     "type": "art"
-    },
-    "vo": "Us samay log aapas mein baatein karte aur sukoon se rehte."
+    "vo": "Bijli aane se pehle log raat mein ek baar nahi, 2 baar sote the. Yeh purane kaagazon mein likha hai."
    },
    {
     "facts_used": [
@@ -451,22 +415,59 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A sleeping figure resting comfortably under woven quilts as soft dawn light begins creeping across the room.",
+     "prompt": "Photorealistic an Indian man sitting up in bed in a dark city flat, seen from behind, a faint streetlight through the curtain, calm and still",
      "type": "art"
     },
-    "vo": "Uske baad subah tak ki neend ka doosra daur shuru hota."
+    "vo": "Aap jo raat ko 3 baje aankh khulne par pareshan hote hain, shayad aap bimaar nahi hain. Shayad aapka sharir ek bahut purani aadat yaad kar raha hai."
    },
    {
     "facts_used": [
-     18
+     17
     ],
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Bright street lamps glowing along a busy 19th-century European city street with crowds of workers.",
+     "prompt": "Photorealistic close-up of an old handwritten diary and a pile of yellowed letters on a library table under a reading lamp, writing blurred and unreadable",
      "type": "art"
     },
-    "vo": "Bijli ki roshni aur factory shifts ne hamari yeh aadat badal di."
+    "vo": "Yeh baat nikaali historian Roger Ekirch ne. Unhone purane, beech ke aur naye zamaane ke documents mein is aadat ke 500 se zyada zikr dhoondhe."
+   },
+   {
+    "facts_used": [
+     13
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a quiet pre-industrial village at dusk, the last light fading over thatched roofs, one lamp going out in a window",
+     "type": "art"
+    },
+    "vo": "Tasveer har jagah lagbhag ek jaisi thi. Andhera hote hi log jaldi so jaate. Ise kehte the first sleep, yaani raat ki pehli neend."
+   },
+   {
+    "facts_used": [
+     13,
+     1
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic an old cottage at midnight with a couple sitting by a low fire seen from behind, embers glowing, a clay cup of water beside them",
+     "type": "art"
+    },
+    "vo": "Phir lagbhag aadhi raat ko aankh khulti, aur log koi 1 ghanta jaagte. Kaagazon mein yeh bilkul aam baat thi."
+   },
+   {
+    "facts_used": [
+     13
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic an empty wooden bed with rumpled blankets in a cottage at dawn, soft blue morning light through a small window",
+     "type": "art"
+    },
+    "vo": "Uske baad log phir bistar par laut jaate, aur second sleep, yaani doosri neend, subah tak chalti. Yaani raat ek lambi neend nahi, 2 tukdon mein bati hui thi."
    },
    {
     "facts_used": [
@@ -475,38 +476,102 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A modern nightstand with a glass of water and a soft ambient lamp in a tranquil bedroom at night.",
+     "prompt": "Photorealistic a quiet modern sleep research room with a single bed, monitoring wires coiled on a side table, dim light, no screens visible",
      "type": "art"
     },
-    "vo": "Raat ko aankh khule toh beemar mat samjhiye, yeh bilkul qudrati hai."
+    "vo": "Lekin kya yeh sirf purani kitaabon ki baat hai? Psychiatrist Thomas Wehr ne ise aaj ke insaanon par aazmaaya, ek research lab ke andar."
    },
    {
-    "facts_used": [],
-    "label": null,
+    "facts_used": [
+     29
+    ],
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A peaceful dark bedroom interior looking out toward stars visible through an open window.",
+     "prompt": "Photorealistic a closed door of a dark laboratory bedroom at night with a thin line of light under it, an empty corridor",
      "type": "art"
     },
-    "vo": "Yeh us dost ko bhejo, jo neend tootne par fauran ghabra jaata hai."
+    "vo": "Wehr ne volunteers ko roz 14 ghante andhere mein rakha, mahine bhar. Bilkul purane zamaane jaisi lambi raat."
+   },
+   {
+    "facts_used": [
+     30
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a person deeply asleep under a grey blanket in a darkened room, seen from behind, a sense of heavy rest",
+     "type": "art"
+    },
+    "vo": "Pehli raat volunteers ne average 11 ghante neend li. Scientists ke hisaab se yeh unki purani jama hui neend ki kami chukaayi ja rahi thi."
+   },
+   {
+    "facts_used": [
+     11
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a person sitting quietly on the edge of a bed in a dark room at midnight, seen from behind, a glass of water on the floor",
+     "type": "art"
+    },
+    "vo": "Phir kuch hafton mein ajeeb baat hui. Unki neend apne aap 2 hisson mein toot gayi, beech mein jaagna, bilkul waisa jaisa purane kaagazon mein likha tha."
+   },
+   {
+    "facts_used": [
+     18,
+     31
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a 19th-century European street at night with a row of gas lamps lighting up one by one, wet cobblestones shining",
+     "type": "art"
+    },
+    "vo": "Toh yeh aadat gayi kahan? Ghar aur galiyan roshan hone lagi, aur agle 200 saal mein raat chhoti hoti gayi. Dheere dheere doosri neend ka khayal hi mit gaya."
+   },
+   {
+    "facts_used": [
+     13,
+     11
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a calm modern Indian bedroom at night, a person lying back down on the pillow, a small night lamp glowing softly",
+     "type": "art"
+    },
+    "vo": "Yeh ek historian ki khoj aur ek lab ka prayog hai, aakhri faisla nahi. Agar raat mein neend toote aur aap thodi der mein phir so jaayein, toh ghabraiye mat."
+   },
+   {
+    "facts_used": [
+     13
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic an Indian city skyline at night with countless lit windows and street lights, a single dark window with a sleeping household",
+     "type": "art"
+    },
+    "vo": "Raat bhar bina toote sona insaan ki sabse purani aadat nahi, bijli ki aadat hai. Aapke ghar mein kisi ki aadhi raat aankh khulti hai?"
    }
   ],
   "thumbnail": {
-   "name": "SLEEP",
+   "name": "NEEND",
    "name_hi": "नींद",
-   "scene": "An antique grandfather clock striking midnight in a dimly candlelit Victorian bedroom beside a window open to the night sky.",
+   "scene": "LEFT: a candlelit old cottage at midnight with a couple sitting up awake between two sleeps; RIGHT: a modern Indian city bedroom with a person asleep under the glow of streetlights.",
    "words": [
-    "8 GHANTE",
+    "2 BAAR",
     "SACH?"
    ],
    "words_hi": [
-    "8 घंटे",
+    "2 बार",
     "सच?"
    ]
   },
-  "title": "8 ghante ki neend ka *asli* sach 😴"
+  "title": "Bijli se pehle log *2 baar* sote the? 🌙"
  },
- "status": "rejected",
+ "status": "voiced",
  "timings": [],
  "topic": {
   "from_long": "2026-12-23-sglearning-long",
@@ -895,8 +960,9 @@
    }
   ],
   "target_minutes": null,
-  "title": "Neend kyun aati hai, aur 8 ghante ka niyam kahan se aaya?"
+  "title": "Neend kyun aati hai, aur 8 ghante ka niyam kahan se aaya?",
+  "voice": "voice_7o0kddoq6q2z"
  },
- "updated": "2026-12-22T07:24:29+00:00",
- "writer": "gemini"
+ "updated": "2026-12-22T13:53:50+00:00",
+ "writer": "claude-session"
 }
