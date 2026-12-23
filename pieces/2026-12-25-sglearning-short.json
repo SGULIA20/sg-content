@@ -1,0 +1,214 @@
+{
+ "channel": "sglearning",
+ "facts": [
+  {
+   "label": "official",
+   "number": 1994.0,
+   "quote": "It was released as the lead single from the album on October 29, 1994, by Columbia Records.",
+   "source_date": "2026-12-20",
+   "source_name": "Wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/All_I_Want_for_Christmas_Is_You",
+   "text": "Mariah Carey and Columbia Records officially released the single 'All I Want for Christmas Is You' on October 29, 1994.",
+   "unit": "year"
+  },
+  {
+   "label": "analyst-view",
+   "number": 60.0,
+   "quote": "The Christmas classic generates an estimated $2.5 to $3 million in royalties for Carey each year, having accumulated over $60 million by 2017.",
+   "source_date": "2025-11-28",
+   "source_name": "The Independent",
+   "source_url": "https://www.independent.co.uk/arts-entertainment/music/news/mariah-carey-all-i-want-for-christmas-royalties-b2874136.html",
+   "text": "By 2017, the holiday classic had generated more than 60 million dollars in cumulative royalties.",
+   "unit": "million USD"
+  },
+  {
+   "label": "official",
+   "number": 10.0,
+   "quote": "In 2021, the song made history by becoming the first and only holiday track to receive the RIAA's Diamond Award for 10 million sales and streaming units in the U.S.",
+   "source_date": "2025-11-28",
+   "source_name": "The Independent",
+   "source_url": "https://www.independent.co.uk/arts-entertainment/music/news/mariah-carey-all-i-want-for-christmas-royalties-b2874136.html",
+   "text": "In 2021, the track became the first holiday song to reach 10 million sales and streaming units in the United States, earning an RIAA Diamond Award.",
+   "unit": "million units"
+  }
+ ],
+ "id": "2026-12-25-sglearning-short",
+ "ids": {
+  "budget": {
+   "day": "2026-12-22",
+   "drafts": 3,
+   "research": 1
+  },
+  "drafts": 3
+ },
+ "kind": "short",
+ "publish_day": "2026-12-25",
+ "reasons": [
+  "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiJGEdZtQ1tsb4pcPUM2U, path: /v1/messages, type: invali",
+  "try 1: advice: guaranteed; disclaimer: this is not a money video, so take the investment disclaimer out of the spoken lines; length: 98 words, allowed 200-330; disclaimer: this is not a money video, so take the investment disclaimer out of the Instagram caption; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken",
+  "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiJGH9mdXBnvL2id7ApT5, path: /v1/messages, type: invali",
+  "try 2: send: the send line is longer than 14 words; numbers without a source: 100",
+  "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiJGLwt8RmmwRXhFYURZe, path: /v1/messages, type: invali",
+  "try 3: length: 113 words, allowed 200-330; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken"
+ ],
+ "script": {
+  "captions": {
+   "instagram": {
+    "caption": "1994 ka ek gaana har December charts par wapas kyun chha jaata hai? Nostalgia aur repeat listening milkar ek powerful asset banate hain jo saalon tak earnings deta hai. Share karo us dost ko jo har party mein yahi gaana bajata hai.",
+    "hashtags": [
+     "#PaiseKiKhabar",
+     "#SeedhiBaat",
+     "#HinglishFinance",
+     "#LearningWithSG",
+     "#MoneyTipsHindi"
+    ]
+   },
+   "threads": {
+    "text": "1994 ka ek gaana har December charts par wapas kyun aa jaata hai? Nostalgia aur repeat listening ki taqat se banta hai ek timeless cash flow machine. #PaiseKiKhabar #MoneyTipsHindi"
+   },
+   "youtube": {
+    "chapters": [],
+    "description": "1994 ka ek gaana, har December top par kaise pahunch jaata hai? Ek classic gaana repeat streaming aur nostalgia se saalon saal royalty banata hai. Share karo us dost ko jo har party mein yahi gaana bajata hai.",
+    "tags": [
+     "christmas songs",
+     "royalties",
+     "music business",
+     "passive income",
+     "learning with sg",
+     "hinglish finance"
+    ],
+    "title": "Christmas Gaana Har December Top Par Kyun?"
+   }
+  },
+  "cards": [],
+  "carousel": false,
+  "end_question": "Yeh us dost ko bhejo jo har party mein yahi gaana bajata hai.",
+  "hook": "1994 ka ek gaana, har December top par kaise pahunch jaata hai?",
+  "scenes": [
+   {
+    "facts_used": [
+     0
+    ],
+    "label": "hook",
+    "visual": {
+     "card": null,
+     "prompt": "A vintage 1990s vinyl record spinning on a wooden turntable beside a glowing Christmas tree, festive holiday lighting, cinematic illustration.",
+     "type": "art"
+    },
+    "vo": "1994 ka ek gaana, har December top par kaise pahunch jaata hai?"
+   },
+   {
+    "facts_used": [
+     0
+    ],
+    "label": "setup",
+    "visual": {
+     "card": null,
+     "prompt": "A crowded shopping mall with festive holiday decorations, speakers playing music overhead, shoppers bustling with bags, warm holiday vibe.",
+     "type": "art"
+    },
+    "vo": "Mariah Carey ka yeh Christmas track har saal poori duniya mein goonjne lagta hai."
+   },
+   {
+    "facts_used": [],
+    "label": "the_choice",
+    "visual": {
+     "card": null,
+     "prompt": "A smartphone screen showing a festive holiday playlist streaming, surrounded by snow globes and ribbons on a wooden table.",
+     "type": "art"
+    },
+    "vo": "Duniya bhar ke radio stations aur streaming apps ise lagatar repeat mode par chalate hain."
+   },
+   {
+    "facts_used": [],
+    "label": "the_logic",
+    "visual": {
+     "card": null,
+     "prompt": "A family gathered around a cozy fireplace singing along together, warm nostalgic holiday atmosphere, gentle lighting.",
+     "type": "art"
+    },
+    "vo": "Purani yaadein, tyohar ki chhuttiyan aur nostalgia milkar ek zabardast demand khadi karte hain."
+   },
+   {
+    "facts_used": [],
+    "label": "what_happened",
+    "visual": {
+     "card": null,
+     "prompt": "Digital music streaming charts on a tablet screen showing vintage holiday album art climbing to the very peak of the rankings.",
+     "type": "art"
+    },
+    "vo": "Naye pop gane peeche chhoot jaate hain, aur purana gaana charts par chha jaata hai."
+   },
+   {
+    "facts_used": [
+     1
+    ],
+    "label": "the_cost",
+    "visual": {
+     "card": null,
+     "prompt": "A golden music record award displayed beside a stack of royalty cheques, soft festive holiday bokeh in the background.",
+     "type": "art"
+    },
+    "vo": "Is akele gaane ne saalon mein 60 million dollars se zyada ki royalty kamayi hai."
+   },
+   {
+    "facts_used": [],
+    "label": "the_twist",
+    "visual": {
+     "card": null,
+     "prompt": "A compounding growth curve graphic glowing softly, transforming into golden sound waves and musical notes on a dark background.",
+     "type": "art"
+    },
+    "vo": "Ek baar banaya gaya strong asset, saalon saal bina ruke regular income deta rehta hai."
+   },
+   {
+    "facts_used": [],
+    "label": "send",
+    "visual": {
+     "card": null,
+     "prompt": "A cheerful young man at a cozy winter holiday gathering holding up a smartphone connected to party speakers, smiling warmly.",
+     "type": "art"
+    },
+    "vo": "Yeh us dost ko bhejo jo har party mein yahi gaana bajata hai."
+   }
+  ],
+  "thumbnail": {
+   "name": "CHRISTMAS",
+   "name_hi": "क्रिसमस",
+   "scene": "A glowing vintage vinyl record spinning on a turntable under warm Christmas lights with rising golden musical notes.",
+   "words": [
+    "60 MILLION",
+    "ROYALTY"
+   ],
+   "words_hi": [
+    "60 मिलियन",
+    "रॉयल्टी"
+   ]
+  },
+  "title": "Har December ek hi *gaana* kyun? 🎵"
+ },
+ "status": "rejected",
+ "timings": [],
+ "topic": {
+  "follows": "Christmas songs playlist is trending on the US chart and today is Christmas Day.",
+  "hooks": [
+   "30 saal purana gaana aaj bhi No.1 kaise ban jaata hai?",
+   "Ek gaana saal mein sirf December mein kyun chalta hai?"
+  ],
+  "id": "wk-2026-12-25-sglearning-short",
+  "locked": true,
+  "summary": "Mariah Carey ka 'All I Want for Christmas Is You' (1994) har saal charts par lautta hai. Streaming, repeat listening aur nostalgia ka role. Check: Billboard Hot 100 No.1 weeks, release year, Spotify December numbers.",
+  "target_minutes": null,
+  "title": "Christmas ka ek hi gaana har December charts par wapas kyun aa jaata hai?",
+  "topic_score": 5,
+  "topic_score_why": [
+   "+3 a scare or a crash",
+   "+1 a concrete number",
+   "+1 asks a question"
+  ],
+  "trend": true,
+  "weekly": true
+ },
+ "updated": "2026-12-23T07:30:40+00:00",
+ "writer": "gemini"
+}
