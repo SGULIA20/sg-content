@@ -39,7 +39,13 @@
    "drafts": 3,
    "research": 1
   },
-  "drafts": 3
+  "cost": {
+   "inr": 0.0,
+   "usd": 0.0,
+   "voice": 12
+  },
+  "drafts": 3,
+  "session_script": "8f15c9de488b"
  },
  "kind": "short",
  "publish_day": "2026-12-25",
@@ -49,145 +55,193 @@
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiJGH9mdXBnvL2id7ApT5, path: /v1/messages, type: invali",
   "try 2: send: the send line is longer than 14 words; numbers without a source: 100",
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiJGLwt8RmmwRXhFYURZe, path: /v1/messages, type: invali",
-  "try 3: length: 113 words, allowed 200-330; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken"
+  "try 3: length: 113 words, allowed 200-330; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken",
+  "script written by Claude in a session (founder's plan)",
+  "waiting for the founder's moving clips until 24 Dec 18:30 UTC; then the scenes without a clip are painted once"
  ],
  "script": {
   "captions": {
    "instagram": {
-    "caption": "1994 ka ek gaana har December charts par wapas kyun chha jaata hai? Nostalgia aur repeat listening milkar ek powerful asset banate hain jo saalon tak earnings deta hai. Share karo us dost ko jo har party mein yahi gaana bajata hai.",
+    "caption": "Mariah Carey ka yeh gaana 1994 mein aaya, phir bhi har December charts par laut aata hai.\nHar replay ginti mein judta hai, radio playlist badalta hai, aur yaadein baaki kaam karti hain.\nAapke ghar mein kaunsa gaana har tyohaar par zaroor bajta hai?\nUs dost ko bhejo jo har December yahi gaana lagata hai.",
     "hashtags": [
-     "#PaiseKiKhabar",
-     "#SeedhiBaat",
-     "#HinglishFinance",
      "#LearningWithSG",
+     "#SeedhiBaat",
+     "#PaiseKiKhabar",
+     "#HinglishFinance",
      "#MoneyTipsHindi"
     ]
    },
    "threads": {
-    "text": "1994 ka ek gaana har December charts par wapas kyun aa jaata hai? Nostalgia aur repeat listening ki taqat se banta hai ek timeless cash flow machine. #PaiseKiKhabar #MoneyTipsHindi"
+    "text": "Mariah Carey ka Christmas gaana 1994 mein aaya, phir bhi har December charts par laut aata hai. Kyun? Har replay ginti mein judta hai. Aapke ghar mein kaunsa gaana har tyohaar par bajta hai? #PaiseKiKhabar #MoneyTipsHindi"
    },
    "youtube": {
     "chapters": [],
-    "description": "1994 ka ek gaana, har December top par kaise pahunch jaata hai? Ek classic gaana repeat streaming aur nostalgia se saalon saal royalty banata hai. Share karo us dost ko jo har party mein yahi gaana bajata hai.",
+    "description": "Mariah Carey ka All I Want for Christmas Is You 1994 mein aaya, phir bhi har December charts par laut aata hai. Phone par baar baar play, radio ki December playlist aur yaadein milkar use har saal wapas laati hain. Us dost ko bhejo jo har December yahi gaana lagata hai.",
     "tags": [
-     "christmas songs",
-     "royalties",
-     "music business",
-     "passive income",
-     "learning with sg",
-     "hinglish finance"
+     "Mariah Carey",
+     "All I Want for Christmas Is You",
+     "Christmas song",
+     "Christmas gaana",
+     "streaming",
+     "royalty",
+     "music charts",
+     "December",
+     "hinglish",
+     "Learning with SG"
     ],
-    "title": "Christmas Gaana Har December Top Par Kyun?"
+    "title": "Christmas ka 1 gaana har December wapas kyun aata hai?"
    }
   },
   "cards": [],
   "carousel": false,
-  "end_question": "Yeh us dost ko bhejo jo har party mein yahi gaana bajata hai.",
-  "hook": "1994 ka ek gaana, har December top par kaise pahunch jaata hai?",
+  "end_question": "Us dost ko bhejo jo har December yahi gaana lagata hai.",
+  "hook": "Mariah Carey ka All I Want for Christmas Is You 1994 mein aaya tha. Phir bhi har December yeh charts par laut aata hai.",
   "scenes": [
    {
     "facts_used": [
      0
     ],
-    "label": "hook",
+    "label": "official",
     "visual": {
      "card": null,
-     "prompt": "A vintage 1990s vinyl record spinning on a wooden turntable beside a glowing Christmas tree, festive holiday lighting, cinematic illustration.",
+     "prompt": "Photorealistic close-up of a tall decorated Christmas tree in a bright Indian shopping mall, fairy lights twinkling, shoppers with bags blurred behind, high contrast",
      "type": "art"
     },
-    "vo": "1994 ka ek gaana, har December top par kaise pahunch jaata hai?"
-   },
-   {
-    "facts_used": [
-     0
-    ],
-    "label": "setup",
-    "visual": {
-     "card": null,
-     "prompt": "A crowded shopping mall with festive holiday decorations, speakers playing music overhead, shoppers bustling with bags, warm holiday vibe.",
-     "type": "art"
-    },
-    "vo": "Mariah Carey ka yeh Christmas track har saal poori duniya mein goonjne lagta hai."
+    "vo": "Mariah Carey ka All I Want for Christmas Is You 1994 mein aaya tha. Phir bhi har December yeh charts par laut aata hai."
    },
    {
     "facts_used": [],
-    "label": "the_choice",
+    "label": null,
     "visual": {
      "card": null,
-     "prompt": "A smartphone screen showing a festive holiday playlist streaming, surrounded by snow globes and ribbons on a wooden table.",
+     "prompt": "Photorealistic a black speaker mounted on a mall pillar above a festive corridor, a woman walking past with shopping bags, warm festive light",
      "type": "art"
     },
-    "vo": "Duniya bhar ke radio stations aur streaming apps ise lagatar repeat mode par chalate hain."
+    "vo": "Aap December mein kisi mall mein jaate ho, toh speaker par wahi gaana chal raha hota hai. Kisi ne aapse poocha nahi, phir bhi aap gungunane lagte ho."
    },
    {
     "facts_used": [],
-    "label": "the_logic",
+    "label": null,
     "visual": {
      "card": null,
-     "prompt": "A family gathered around a cozy fireplace singing along together, warm nostalgic holiday atmosphere, gentle lighting.",
+     "prompt": "Photorealistic close-up of a thumb pressing play on a phone lying on a café table beside two steaming coffee cups, warm light",
      "type": "art"
     },
-    "vo": "Purani yaadein, tyohar ki chhuttiyan aur nostalgia milkar ek zabardast demand khadi karte hain."
+    "vo": "Asli khel yahin hai. Aaj gaana radio par kam, phone par zyada suna jaata hai. Aur har baar jab koi play dabaata hai, woh ginti mein judta hai."
    },
    {
     "facts_used": [],
-    "label": "what_happened",
+    "label": null,
     "visual": {
      "card": null,
-     "prompt": "Digital music streaming charts on a tablet screen showing vintage holiday album art climbing to the very peak of the rankings.",
+     "prompt": "Photorealistic a teenager with earphones sitting by a bus window at night, city festive lights reflected in the glass, seen from the side",
      "type": "art"
     },
-    "vo": "Naye pop gane peeche chhoot jaate hain, aur purana gaana charts par chha jaata hai."
+    "vo": "Ek bachcha bus mein earphones lagata hai, playlist scroll karta hai, aur wahi gaana phir se chala deta hai. Ek insaan, ek din, kai baar."
    },
    {
     "facts_used": [
      1
     ],
-    "label": "the_cost",
+    "label": "analyst-view",
     "visual": {
      "card": null,
-     "prompt": "A golden music record award displayed beside a stack of royalty cheques, soft festive holiday bokeh in the background.",
+     "prompt": "Photorealistic close-up of an old vinyl record spinning on a turntable with the needle just dropping onto it, warm lamp light",
      "type": "art"
     },
-    "vo": "Is akele gaane ne saalon mein 60 million dollars se zyada ki royalty kamayi hai."
+    "vo": "Isi repeat ka paisa banta hai. Ek andaaze ke mutabik 2017 tak is ek gaane ne 60 million dollar se zyada royalty kama li thi."
    },
    {
     "facts_used": [],
-    "label": "the_twist",
+    "label": null,
     "visual": {
      "card": null,
-     "prompt": "A compounding growth curve graphic glowing softly, transforming into golden sound waves and musical notes on a dark background.",
+     "prompt": "Photorealistic a radio studio with a DJ at a microphone seen from behind, a red on-air lamp glowing, headphones on the desk",
      "type": "art"
     },
-    "vo": "Ek baar banaya gaya strong asset, saalon saal bina ruke regular income deta rehta hai."
+    "vo": "December aate hi radio stations bhi apni playlist badal dete hain. Christmas ke gaane aage aa jaate hain, aur yeh gaana unmein sabse aage hota hai."
+   },
+   {
+    "facts_used": [
+     0
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a family sitting by a warm fireplace at night seen from behind, a child singing, grandparents smiling in soft focus, fairy lights on the mantel",
+     "type": "art"
+    },
+    "vo": "Phir aata hai yaadon ka hissa. Jo bachcha 1994 mein yeh gaana sunke bada hua, woh aaj apne bachchon ke saath fireplace ke paas wahi gaana chalata hai."
    },
    {
     "facts_used": [],
-    "label": "send",
+    "label": null,
     "visual": {
      "card": null,
-     "prompt": "A cheerful young man at a cozy winter holiday gathering holding up a smartphone connected to party speakers, smiling warmly.",
+     "prompt": "Photorealistic a street singer with a guitar on a festive city street at dusk, coins in an open hat at his feet, people in woollen caps passing",
      "type": "art"
     },
-    "vo": "Yeh us dost ko bhejo jo har party mein yahi gaana bajata hai."
+    "vo": "Gaana sirf ek dhun nahi rehta. Woh tyohaar ki aawaaz ban jaata hai, jaise humare yahan Diwali ke gaane har saal laut aate hain."
+   },
+   {
+    "facts_used": [
+     2
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a glittering shop window with a Santa display and falling fake snow at night, warm golden light inside",
+     "type": "art"
+    },
+    "vo": "Nateeja yeh hai ki 2021 mein yeh America ka pehla Christmas gaana bana jisne 10 million sales aur streaming units paar kiye."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a snowball rolling down a gentle snowy slope, growing as it rolls, bright winter sunlight, sparkling snow",
+     "type": "art"
+    },
+    "vo": "Ise ek baraf ke gole ki tarah samjhiye. Har December woh pahaad se phir lud-hakta hai, aur har saal naye sunne wale us par chipak jaate hain."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic an empty mall corridor in plain daylight with the Christmas decorations packed into cardboard boxes, calm and quiet",
+     "type": "art"
+    },
+    "vo": "Aur twist yeh hai ki gaana baaki saal bhar lagbhag gaayab rehta hai. Uski taakat har saal ek hi mahine mein laut kar aati hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a phone on a wooden table playing music beside a plate of festive sweets and a small lit diya and fairy lights, warm home light",
+     "type": "art"
+    },
+    "vo": "Toh yeh gaana khud nahi lautta, hum sab milkar use har December wapas bulaate hain. Aapke ghar mein kaunsa gaana har tyohaar par zaroor bajta hai?"
    }
   ],
   "thumbnail": {
    "name": "CHRISTMAS",
    "name_hi": "क्रिसमस",
-   "scene": "A glowing vintage vinyl record spinning on a turntable under warm Christmas lights with rising golden musical notes.",
+   "scene": "A glowing old vinyl record spinning in front of a huge lit Christmas tree in a mall, golden fairy lights everywhere.",
    "words": [
-    "60 MILLION",
-    "ROYALTY"
+    "1994",
+    "WAPAS?"
    ],
    "words_hi": [
-    "60 मिलियन",
-    "रॉयल्टी"
+    "1994",
+    "वापस?"
    ]
   },
-  "title": "Har December ek hi *gaana* kyun? 🎵"
+  "title": "30 saal purana gaana phir *No.1* kaise? 🎄"
  },
- "status": "rejected",
+ "status": "voiced",
  "timings": [],
  "topic": {
   "follows": "Christmas songs playlist is trending on the US chart and today is Christmas Day.",
@@ -207,8 +261,9 @@
    "+1 asks a question"
   ],
   "trend": true,
+  "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-23T07:30:40+00:00",
- "writer": "gemini"
+ "updated": "2026-12-23T13:54:43+00:00",
+ "writer": "claude-session"
 }
