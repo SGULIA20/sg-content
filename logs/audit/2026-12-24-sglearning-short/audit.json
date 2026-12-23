@@ -1,0 +1,21 @@
+{
+ "score": 8,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 48,
+   "kind": "picture-words",
+   "what": "The narration mentions keeping volunteers in darkness for 14 hours daily, but the visuals show a brightly illuminated apartment hallway.",
+   "fix": "Replace with visuals depicting darkness or a darkened sleep laboratory room."
+  },
+  {
+   "at": 84,
+   "kind": "quality",
+   "what": "An unblended miniature rectangular image of a person sleeping is awkwardly pasted onto the facade of a city apartment tower.",
+   "fix": "Remove the overlaid cutout or blend it smoothly as a lit window/billboard so it does not look like an accidental floating graphic."
+  }
+ ],
+ "strongest": "The storytelling is well-paced and clearly narrated, smoothly transitioning from historical sleep practices to modern scientific experiments.",
+ "weakest": "Showing a lit hallway at 00:48 directly contradicts the narration describing subjects kept in complete darkness.",
+ "lines_heard": 13
+}

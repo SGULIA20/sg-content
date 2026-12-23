@@ -334,17 +334,50 @@
  ],
  "id": "2026-12-24-sglearning-short",
  "ids": {
+  "audit": {
+   "faults": 2,
+   "score": 8,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-12-21",
    "drafts": 3
   },
   "cost": {
-   "inr": 0.0,
+   "inr": 57.0,
    "usd": 0.0,
    "voice": 13
   },
   "drafts": 3,
-  "session_script": "9eaea28c70b2"
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.18,
+    "luma": 82.7
+   },
+   "cuts_per_10s": 1.3,
+   "dark_share": 0.03,
+   "lifted": 1.311,
+   "luma": 103.1,
+   "seconds": 94,
+   "slow": []
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Easy Lemon"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 11,
+   "photos": 0,
+   "repainted": [],
+   "seconds": []
+  },
+  "seconds": [],
+  "session_script": "9eaea28c70b2",
+  "sound": "track",
+  "yt_id": "C66RuaSkZbU"
  },
  "kind": "short",
  "publish_day": "2026-12-24",
@@ -571,8 +604,22 @@
   },
   "title": "Bijli se pehle log *2 baar* sote the? 🌙"
  },
- "status": "voiced",
- "timings": [],
+ "status": "uploaded",
+ "timings": [
+  0.0,
+  5.266,
+  11.923,
+  20.031,
+  27.445,
+  33.274,
+  41.043,
+  47.852,
+  53.72,
+  61.047,
+  68.679,
+  77.012,
+  84.008
+ ],
  "topic": {
   "from_long": "2026-12-23-sglearning-long",
   "hook": "8 ghante ki neend ka niyam doctors ka nahi hai. Yeh ek naara tha.",
@@ -959,10 +1006,11 @@
     "vo": "Yeh ek historian ki padhai aur ek lab ka prayog hai, aakhri faisla nahi. Par ishara saaf hai: raat bhar bina toote sona shayad insaan ki sabse purani aadat nahi."
    }
   ],
+  "look": "claymation",
   "target_minutes": null,
   "title": "Neend kyun aati hai, aur 8 ghante ka niyam kahan se aaya?",
   "voice": "voice_7o0kddoq6q2z"
  },
- "updated": "2026-12-22T13:53:50+00:00",
+ "updated": "2026-12-23T18:50:06+00:00",
  "writer": "claude-session"
 }

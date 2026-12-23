@@ -1,0 +1,85 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,422,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.45,Default,,0,0,0,,Bijli aane se pehle log raat
+Dialogue: 0,0:00:01.45,0:00:02.25,Default,,0,0,0,,mein ek baar nahi,
+Dialogue: 0,0:00:02.25,0:00:03.05,Default,,0,0,0,,2 baar sote the.
+Dialogue: 0,0:00:03.05,0:00:04.82,Default,,0,0,0,,Yeh purane kaagazon mein likha hai.
+Dialogue: 0,0:00:05.27,0:00:06.30,Default,,0,0,0,,Aap jo raat ko 3 baje
+Dialogue: 0,0:00:06.30,0:00:07.78,Default,,0,0,0,,aankh khulne par pareshan hote hain,
+Dialogue: 0,0:00:07.78,0:00:08.81,Default,,0,0,0,,shayad aap bimaar nahi hain.
+Dialogue: 0,0:00:08.81,0:00:10.44,Default,,0,0,0,,Shayad aapka sharir ek bahut purani
+Dialogue: 0,0:00:10.44,0:00:11.47,Default,,0,0,0,,aadat yaad kar raha hai.
+Dialogue: 0,0:00:11.92,0:00:14.01,Default,,0,0,0,,Yeh baat nikaali historian Roger Ekirch
+Dialogue: 0,0:00:14.01,0:00:14.19,Default,,0,0,0,,ne.
+Dialogue: 0,0:00:14.19,0:00:15.23,Default,,0,0,0,,Unhone purane,
+Dialogue: 0,0:00:15.23,0:00:16.62,Default,,0,0,0,,beech ke aur naye zamaane ke
+Dialogue: 0,0:00:16.62,0:00:18.54,Default,,0,0,0,,documents mein is aadat ke 500
+Dialogue: 0,0:00:18.54,0:00:19.58,Default,,0,0,0,,se zyada zikr dhoondhe.
+Dialogue: 0,0:00:20.03,0:00:21.91,Default,,0,0,0,,Tasveer har jagah lagbhag ek jaisi
+Dialogue: 0,0:00:21.91,0:00:22.10,Default,,0,0,0,,thi.
+Dialogue: 0,0:00:22.10,0:00:23.98,Default,,0,0,0,,Andhera hote hi log jaldi so
+Dialogue: 0,0:00:23.98,0:00:24.36,Default,,0,0,0,,jaate.
+Dialogue: 0,0:00:24.36,0:00:25.68,Default,,0,0,0,,Ise kehte the first sleep,
+Dialogue: 0,0:00:25.68,0:00:27.00,Default,,0,0,0,,yaani raat ki pehli neend.
+Dialogue: 0,0:00:27.45,0:00:28.98,Default,,0,0,0,,Phir lagbhag aadhi raat ko aankh
+Dialogue: 0,0:00:28.98,0:00:29.37,Default,,0,0,0,,khulti,
+Dialogue: 0,0:00:29.37,0:00:30.90,Default,,0,0,0,,aur log koi 1 ghanta jaagte.
+Dialogue: 0,0:00:30.90,0:00:32.63,Default,,0,0,0,,Kaagazon mein yeh bilkul aam baat
+Dialogue: 0,0:00:32.63,0:00:32.82,Default,,0,0,0,,thi.
+Dialogue: 0,0:00:33.27,0:00:34.67,Default,,0,0,0,,Uske baad log phir bistar par
+Dialogue: 0,0:00:34.67,0:00:35.19,Default,,0,0,0,,laut jaate,
+Dialogue: 0,0:00:35.19,0:00:35.89,Default,,0,0,0,,aur second sleep,
+Dialogue: 0,0:00:35.89,0:00:36.76,Default,,0,0,0,,yaani doosri neend,
+Dialogue: 0,0:00:36.76,0:00:37.63,Default,,0,0,0,,subah tak chalti.
+Dialogue: 0,0:00:37.63,0:00:39.20,Default,,0,0,0,,Yaani raat ek lambi neend nahi,
+Dialogue: 0,0:00:39.20,0:00:40.59,Default,,0,0,0,,2 tukdon mein bati hui thi.
+Dialogue: 0,0:00:41.04,0:00:42.88,Default,,0,0,0,,Lekin kya yeh sirf purani kitaabon
+Dialogue: 0,0:00:42.88,0:00:43.39,Default,,0,0,0,,ki baat hai?
+Dialogue: 0,0:00:43.39,0:00:45.06,Default,,0,0,0,,Psychiatrist Thomas Wehr ne ise aaj
+Dialogue: 0,0:00:45.06,0:00:46.23,Default,,0,0,0,,ke insaanon par aazmaaya,
+Dialogue: 0,0:00:46.23,0:00:47.40,Default,,0,0,0,,ek research lab ke andar.
+Dialogue: 0,0:00:47.85,0:00:49.29,Default,,0,0,0,,Wehr ne volunteers ko roz 14
+Dialogue: 0,0:00:49.29,0:00:50.56,Default,,0,0,0,,ghante andhere mein rakha,
+Dialogue: 0,0:00:50.56,0:00:51.20,Default,,0,0,0,,mahine bhar.
+Dialogue: 0,0:00:51.20,0:00:53.27,Default,,0,0,0,,Bilkul purane zamaane jaisi lambi raat.
+Dialogue: 0,0:00:53.72,0:00:55.85,Default,,0,0,0,,Pehli raat volunteers ne average 11
+Dialogue: 0,0:00:55.85,0:00:56.50,Default,,0,0,0,,ghante neend li.
+Dialogue: 0,0:00:56.50,0:00:57.98,Default,,0,0,0,,Scientists ke hisaab se yeh unki
+Dialogue: 0,0:00:57.98,0:00:59.61,Default,,0,0,0,,purani jama hui neend ki kami
+Dialogue: 0,0:00:59.61,0:01:00.60,Default,,0,0,0,,chukaayi ja rahi thi.
+Dialogue: 0,0:01:01.05,0:01:02.45,Default,,0,0,0,,Phir kuch hafton mein ajeeb baat
+Dialogue: 0,0:01:02.45,0:01:02.62,Default,,0,0,0,,hui.
+Dialogue: 0,0:01:02.62,0:01:04.20,Default,,0,0,0,,Unki neend apne aap 2 hisson
+Dialogue: 0,0:01:04.20,0:01:04.73,Default,,0,0,0,,mein toot gayi,
+Dialogue: 0,0:01:04.73,0:01:05.43,Default,,0,0,0,,beech mein jaagna,
+Dialogue: 0,0:01:05.43,0:01:07.70,Default,,0,0,0,,bilkul waisa jaisa purane kaagazon mein
+Dialogue: 0,0:01:07.70,0:01:08.23,Default,,0,0,0,,likha tha.
+Dialogue: 0,0:01:08.68,0:01:09.96,Default,,0,0,0,,Toh yeh aadat gayi kahan?
+Dialogue: 0,0:01:09.96,0:01:11.80,Default,,0,0,0,,Ghar aur galiyan roshan hone lagi,
+Dialogue: 0,0:01:11.80,0:01:13.45,Default,,0,0,0,,aur agle 200 saal mein raat
+Dialogue: 0,0:01:13.45,0:01:14.36,Default,,0,0,0,,chhoti hoti gayi.
+Dialogue: 0,0:01:14.36,0:01:16.01,Default,,0,0,0,,Dheere dheere doosri neend ka khayal
+Dialogue: 0,0:01:16.01,0:01:16.56,Default,,0,0,0,,hi mit gaya.
+Dialogue: 0,0:01:17.01,0:01:18.36,Default,,0,0,0,,Yeh ek historian ki khoj aur
+Dialogue: 0,0:01:18.36,0:01:19.19,Default,,0,0,0,,ek lab ka prayog hai,
+Dialogue: 0,0:01:19.19,0:01:20.20,Default,,0,0,0,,aakhri faisla nahi.
+Dialogue: 0,0:01:20.20,0:01:21.54,Default,,0,0,0,,Agar raat mein neend toote aur
+Dialogue: 0,0:01:21.54,0:01:22.72,Default,,0,0,0,,aap thodi der mein phir so
+Dialogue: 0,0:01:22.72,0:01:22.89,Default,,0,0,0,,jaayein,
+Dialogue: 0,0:01:22.89,0:01:23.56,Default,,0,0,0,,toh ghabraiye mat.
+Dialogue: 0,0:01:24.01,0:01:25.68,Default,,0,0,0,,Raat bhar bina toote sona insaan
+Dialogue: 0,0:01:25.68,0:01:27.36,Default,,0,0,0,,ki sabse purani aadat nahi,
+Dialogue: 0,0:01:27.36,0:01:28.36,Default,,0,0,0,,bijli ki aadat hai.
+Dialogue: 0,0:01:28.36,0:01:29.87,Default,,0,0,0,,Aapke ghar mein kisi ki aadhi
+Dialogue: 0,0:01:29.87,0:01:30.70,Default,,0,0,0,,raat aankh khulti hai?
