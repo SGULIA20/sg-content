@@ -476,3 +476,4 @@ line here (who, date) in the same change. Newest first.
 - 23 Dec 2026 (founder): 'make it in easy humanise english language, relatable story ... yes automise for direct posting': LinkedIn posts go straight to his profile (no hand-over), told as a simple story in short plain sentences linked to everyday office life; replaces the 24 Nov 'founder posts himself' line.
 - 23 Dec 2026 (founder, 'no let it be in trials only'): channel Reels stay Trial Reels; do not offer switching to normal Reels again (keeps the 23 Oct line).
 - 23 Dec 2026 (founder, 'Yes move to half-price model'): the video review and the picture check (engine/watch.py MODEL, used by picturefix) run on Sonnet, not Opus. Scripts stay on Opus.
+- 23 Dec 2026 (founder, 'i am not doing top up as of now'): no Anthropic API top-up for now; do not ask again until he raises it. Scripts are written in sessions; builds go on without the Claude picture check and video review.
