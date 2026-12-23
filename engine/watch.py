@@ -20,7 +20,7 @@ from pathlib import Path
 from . import pieces, secrets
 from .config import CHANNELS, ROOT
 
-MODEL = "claude-opus-5-5"
+MODEL = "claude-sonnet-5-5"   # founder, 23 Dec 2026: "Yes move to half-price model": the video review and the picture check (picturefix uses _ask)
 FRAMES_SHORT, FRAMES_LONG = 12, 20       # a Short has 8-13 scenes; a long is sampled, with its first half-minute in full
 OPENING = 4                              # the first scenes are always looked at: that is where viewers leave
 WIDTH = 480                              # frames are shrunk: enough to read a caption, cheap to send
