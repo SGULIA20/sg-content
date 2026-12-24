@@ -6,6 +6,8 @@ on:
     - cron: '43 7 * * *'  # GitHub fired the 07:05 slot seven hours late on 21 Oct 2026: several chances, the engine never remakes a finished piece
     - cron: '13 8 * * *'
     - cron: '13 9 * * *'   # safety net
+    - cron: '41 18 * * *' # 19:41 Lagos: the Shorts whose clip wait ended at 18:30 UTC are built with pictures for the lines without a clip
+    - cron: '11 19 * * *' # (founder, 24 Dec 2026: 'Post shorts and long on channels with pictures in case you will not receive clips from me')
     - cron: '43 13 * * *' # afternoon catch-up: finishes what failed earlier and keeps filling the 4-5 day buffer
   workflow_dispatch:
     inputs:

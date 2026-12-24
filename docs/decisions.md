@@ -477,3 +477,4 @@ line here (who, date) in the same change. Newest first.
 - 23 Dec 2026 (founder, 'no let it be in trials only'): channel Reels stay Trial Reels; do not offer switching to normal Reels again (keeps the 23 Oct line).
 - 23 Dec 2026 (founder, 'Yes move to half-price model'): the video review and the picture check (engine/watch.py MODEL, used by picturefix) run on Sonnet, not Opus. Scripts stay on Opus.
 - 23 Dec 2026 (founder, 'i am not doing top up as of now'): no Anthropic API top-up for now; do not ask again until he raises it. Scripts are written in sessions; builds go on without the Claude picture check and video review.
+- 24 Dec 2026 (founder, 'Post shorts and long on channels with pictures in case you will not receive clips from me'): no video waits past its clip deadline; lines without his clip get pictures. produce.yml now also runs at 18:41 and 19:11 UTC so Shorts whose wait ends at 18:30 UTC are built the same evening without a hand start.
