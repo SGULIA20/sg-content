@@ -34,18 +34,51 @@
  ],
  "id": "2026-12-25-sglearning-short",
  "ids": {
+  "audit": {
+   "faults": 4,
+   "score": 8,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-12-22",
    "drafts": 3,
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
+   "inr": 42.0,
    "usd": 0.0,
    "voice": 12
   },
   "drafts": 3,
-  "session_script": "8f15c9de488b"
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.04,
+    "luma": 87.7
+   },
+   "cuts_per_10s": 1.6,
+   "dark_share": 0.03,
+   "lifted": 1.242,
+   "luma": 103.9,
+   "seconds": 90,
+   "slow": []
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Deliberate Thought"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 7,
+   "photos": 0,
+   "repainted": [],
+   "seconds": []
+  },
+  "seconds": [],
+  "session_script": "8f15c9de488b",
+  "sound": "track",
+  "yt_id": "9_nv_y8_c7A"
  },
  "kind": "short",
  "publish_day": "2026-12-25",
@@ -241,8 +274,21 @@
   },
   "title": "30 saal purana gaana phir *No.1* kaise? 🎄"
  },
- "status": "voiced",
- "timings": [],
+ "status": "uploaded",
+ "timings": [
+  0.0,
+  6.228,
+  12.765,
+  20.821,
+  28.014,
+  35.752,
+  42.191,
+  51.212,
+  57.81,
+  65.122,
+  71.546,
+  78.737
+ ],
  "topic": {
   "follows": "Christmas songs playlist is trending on the US chart and today is Christmas Day.",
   "hooks": [
@@ -251,6 +297,7 @@
   ],
   "id": "wk-2026-12-25-sglearning-short",
   "locked": true,
+  "look": "claymation",
   "summary": "Mariah Carey ka 'All I Want for Christmas Is You' (1994) har saal charts par lautta hai. Streaming, repeat listening aur nostalgia ka role. Check: Billboard Hot 100 No.1 weeks, release year, Spotify December numbers.",
   "target_minutes": null,
   "title": "Christmas ka ek hi gaana har December charts par wapas kyun aa jaata hai?",
@@ -264,6 +311,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-23T13:54:43+00:00",
+ "updated": "2026-12-24T19:57:59+00:00",
  "writer": "claude-session"
 }

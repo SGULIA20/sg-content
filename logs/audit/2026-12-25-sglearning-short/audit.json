@@ -1,0 +1,33 @@
+{
+ "score": 8,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 54,
+   "kind": "picture-words",
+   "what": "When narration mentions Diwali songs returning every year ('jaise humare yahan Diwali ke gaane...'), the video continues showing a busker in a Western winter street instead of Indian festive visuals.",
+   "fix": "Cut to festive Indian celebration or Diwali imagery when Diwali songs are mentioned."
+  },
+  {
+   "at": 44,
+   "kind": "picture-words",
+   "what": "Narration describes someone who was a child in 1994 now sitting with their children, but the scene shows elderly grandparents with white hair.",
+   "fix": "Show a millennial parent in their 30s or early 40s sitting with their kids."
+  },
+  {
+   "at": 65,
+   "kind": "quality",
+   "what": "The snowball metaphor switches to a 3D animated cartoon style, creating a sharp stylistic clash with the realistic live-action footage used throughout the rest of the clip.",
+   "fix": "Replace the cartoon shot with realistic cinematic stock footage of a snowball or avalanche rolling downhill."
+  },
+  {
+   "at": 7,
+   "kind": "respect",
+   "what": "Prominent real brand names are visible on screen, including Zara and H&M shopping bags and Mall of America signage.",
+   "fix": "Blur or crop out visible retail trademark logos."
+  }
+ ],
+ "strongest": "The opening hook and pacing smoothly build an engaging economic explanation around an otherwise ordinary holiday song phenomenon.",
+ "weakest": "Mentioning Diwali celebrations while showing a European street busker breaks viewer immersion.",
+ "lines_heard": 12
+}
