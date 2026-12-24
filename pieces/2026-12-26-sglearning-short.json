@@ -1,0 +1,330 @@
+{
+ "channel": "sglearning",
+ "facts": [
+  {
+   "label": "official",
+   "number": null,
+   "quote": "If you look directly at a flat side of an ice crystal or snowflake, it appears transparent.",
+   "source_date": "2026-12-24",
+   "source_name": "Geophysical Institute",
+   "source_url": "https://www.gi.alaska.edu/alaska-science-forum/why-snow-white",
+   "text": "A single ice crystal or snowflake appears completely transparent when viewed directly along a flat surface.",
+   "unit": null
+  },
+  {
+   "label": "reported",
+   "number": null,
+   "quote": "When light strikes a smooth flat surface like glass or ice, its visible rays generally pass straight through without their paths being disturbed.",
+   "source_date": "2021-01-16",
+   "source_name": "Live Science",
+   "source_url": "https://www.livescience.com/why-is-snow-white.html",
+   "text": "When visible light hits a smooth, flat surface like water or solid ice, light rays pass straight through undisturbed.",
+   "unit": null
+  },
+  {
+   "label": "reported",
+   "number": null,
+   "quote": "\"If you take a piece of glass, like a windowpane, which is obviously clear, but then you get a hammer out and you smash the pane into little bits of glass … now it's white.\"",
+   "source_date": "2021-01-16",
+   "source_name": "Live Science",
+   "source_url": "https://www.livescience.com/why-is-snow-white.html",
+   "text": "Caltech physics professor Kenneth Libbrecht compared snow to smashing a transparent windowpane with a hammer into tiny fragments that immediately look white.",
+   "unit": null
+  },
+  {
+   "label": "reported",
+   "number": null,
+   "quote": "Because the light that strikes the glass shards or snowflakes is reflected back equally, these rays include all of the composite wavelength colors of visible light (red, orange, yellow, green, blue, indigo and violet), which together, look white.",
+   "source_date": "2021-01-16",
+   "source_name": "Live Science",
+   "source_url": "https://www.livescience.com/why-is-snow-white.html",
+   "text": "Because snowflake facets reflect all wavelengths of visible light back equally, the human eye perceives the reflected light as white.",
+   "unit": null
+  },
+  {
+   "label": "official",
+   "number": null,
+   "quote": "That chaos of colorful scattering appears white to our eyes.",
+   "source_date": "2026-12-24",
+   "source_name": "Geophysical Institute",
+   "source_url": "https://www.gi.alaska.edu/alaska-science-forum/why-snow-white",
+   "text": "The chaotic scattering of light across millions of crystal facets reverses the prism phenomenon and combines visible spectrum colors into white.",
+   "unit": null
+  },
+  {
+   "label": "official",
+   "number": null,
+   "quote": "An iceberg looks white because compressed snow on its surface contains large numbers of tiny air bubbles and crystal edges that equally reflect all wavelengths of visible light.",
+   "source_date": "2026-09-23",
+   "source_name": "NOAA National Ocean Service",
+   "source_url": "https://oceanservice.noaa.gov/facts/iceberg-color.html",
+   "text": "Surfaces coated in compressed snow look white because the mixture of trapped air bubbles and crystal facets equally reflects all wavelengths of incoming visible sunlight.",
+   "unit": null
+  },
+  {
+   "label": "official",
+   "number": null,
+   "quote": "The ice absorbs longer wavelengths of colors, such as red and yellow.",
+   "source_date": "2026-09-23",
+   "source_name": "NOAA National Ocean Service",
+   "source_url": "https://oceanservice.noaa.gov/facts/iceberg-color.html",
+   "text": "When air pockets are eliminated under dense pressure in solid ice, light penetrates deeper and longer red and yellow wavelengths get absorbed, leaving shorter blue rays to bounce back.",
+   "unit": null
+  },
+  {
+   "label": "reported",
+   "number": 104.5,
+   "quote": "Water molecules are bent: two hydrogen atoms bonded to one oxygen at an angle of 104.5°.",
+   "source_date": "2026-06-13",
+   "source_name": "World of Physics",
+   "source_url": "https://world-of-physics.com/blog/physics-of-snowflakes-ice-crystal-symmetry/",
+   "text": "Water molecules have a bent molecular bond angle of 104.5 degrees between their two hydrogen atoms and oxygen atom, forcing freezing water to lock into a hexagonal lattice.",
+   "unit": "degrees"
+  },
+  {
+   "label": "official",
+   "number": 2.0,
+   "quote": "Graupel consists of snowflakes that become rounded, opaque pellets ranging from 2 to 5 millimeters (0.1 to 0.2 inches) in diameter.",
+   "source_date": "2026-01-01",
+   "source_name": "National Snow and Ice Data Center",
+   "source_url": "https://nsidc.org/learn/parts-cryosphere/snow/science-snow",
+   "text": "Graupel forms rounded, opaque snow pellets measuring between 2 and 5 millimetres in diameter when supercooled water droplets freeze directly onto falling snow crystals.",
+   "unit": "mm"
+  }
+ ],
+ "id": "2026-12-26-sglearning-short",
+ "ids": {
+  "budget": {
+   "day": "2026-12-23",
+   "drafts": 2,
+   "research": 1
+  },
+  "cost": {
+   "inr": 0.0,
+   "usd": 0.0,
+   "voice": 11
+  },
+  "drafts": 2
+ },
+ "kind": "short",
+ "publish_day": "2026-12-26",
+ "reasons": [
+  "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiLAKh4gGzSr9nf63JSPN, path: /v1/messages, type: invali",
+  "try 1: facts: only 0 different numbers or years spoken, need at least 2; put the strongest figures and dates of the fact sheet in the hook and the middle lines, in digits; length: 98 words, allowed 200-330; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken",
+  "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiLAMWSWqSZHb2SA9MyvJ, path: /v1/messages, type: invali",
+  "waiting for the founder's moving clips until 25 Dec 18:30 UTC; then the scenes without a clip are painted once"
+ ],
+ "script": {
+  "captions": {
+   "instagram": {
+    "caption": "Paani transparent hai, toh barf safed kyun dikhti hai? ❄️\n\n104.5 degree par jamne wale lakhoon ice crystals roshni ko har taraf scatter karte hain. Jab sabhi rang barabar milte hain, toh hamari aankh use safed dekhti hai.\n\nYeh us dost ko bhejo jo sardi mein pahad ghoomne ja raha hai.",
+    "hashtags": [
+     "#LearningWithSG",
+     "#SeedhiBaat",
+     "#PaiseKiKhabar",
+     "#MoneyTipsHindi",
+     "#HinglishFinance"
+    ]
+   },
+   "threads": {
+    "text": "Paani bilkul transparent hai, toh 104.5 degree par jamne wali snow safed kyun dikhti hai? Yeh koi safed rang nahi, balki lakhoon crystals ki light scattering hai. #LearningWithSG #SeedhiBaat"
+   },
+   "youtube": {
+    "chapters": [],
+    "description": "Paani bilkul transparent hai, toh 104.5 degree par jamne wali snow safed kyun dikhti hai? Taaza snow mein lakhoon transparent crystals hote hain jo roshni ko har disha mein scatter karte hain. Isi chaotic scattering ki wajah se dhoop ke saare rang wapas milte hain aur snow safed nazar aati hai. Share karo us dost ko jo pahaadon par barf dekhne ja raha hai.",
+    "tags": [
+     "snow",
+     "science",
+     "physics",
+     "light",
+     "winter",
+     "nature",
+     "ice",
+     "crystals"
+    ],
+    "title": "Snow safed kyun hai? 104.5 degree ka sach"
+   }
+  },
+  "cards": [],
+  "carousel": false,
+  "end_question": "Yeh us dost ko bhejo jo sardi mein pahad ghoomne ja raha hai.",
+  "hook": "Paani bilkul transparent hai, toh 104.5 degree par jamne wali snow safed kyun dikhti hai?",
+  "scenes": [
+   {
+    "facts_used": [
+     0,
+     7
+    ],
+    "label": "hook",
+    "visual": {
+     "card": null,
+     "prompt": "Macro shot of fresh powder snow falling on a dark wool mitten, glistening crystalline ice structures visible.",
+     "type": "art"
+    },
+    "vo": "Paani bilkul transparent hai, toh 104.5 degree par jamne wali snow safed kyun dikhti hai?"
+   },
+   {
+    "facts_used": [
+     0
+    ],
+    "label": "setup",
+    "visual": {
+     "card": null,
+     "prompt": "A single transparent snowflake resting on an open palm, completely clear like pure glass under natural daylight.",
+     "type": "art"
+    },
+    "vo": "Aap taaza giri snow ka ek akela flake uthaiye. Yeh kaanch ki tarah bilkul saaf hota hai."
+   },
+   {
+    "facts_used": [
+     7
+    ],
+    "label": "lattice",
+    "visual": {
+     "card": null,
+     "prompt": "An artistic molecular diagram of bent water molecules locking into an intricate hexagonal ice crystal lattice.",
+     "type": "art"
+    },
+    "vo": "Paani ke do hydrogen aur ek oxygen atom 104.5 degree ke angle par judte hain. Jamte waqt yeh hexagonal lattice banate hain."
+   },
+   {
+    "facts_used": [
+     1
+    ],
+    "label": "transmission",
+    "visual": {
+     "card": null,
+     "prompt": "A sharp beam of golden sunlight passing straight through a clear smooth block of frozen lake ice without disturbance.",
+     "type": "art"
+    },
+    "vo": "Saaf barf ya flat kaanch par jab roshni padti hai, toh kiran seedhi nikal jaati hai. Wahan roshni bilkul nahi rukti."
+   },
+   {
+    "facts_used": [
+     2
+    ],
+    "label": "shattered_glass",
+    "visual": {
+     "card": null,
+     "prompt": "A clear transparent glass pane shattered by a hammer into thousands of tiny crushed fragments that look completely white.",
+     "type": "art"
+    },
+    "vo": "Lekin agar aap usi saaf kaanch par hathoda maarein, toh nazara badal jaata hai. Woh baareek tukde turant safed dikhte hain."
+   },
+   {
+    "facts_used": [
+     3,
+     5
+    ],
+    "label": "scattering",
+    "visual": {
+     "card": null,
+     "prompt": "A microscopic view of stacked snow crystals with tiny trapped air bubbles scattering sunlight rays in all directions.",
+     "type": "art"
+    },
+    "vo": "Snow ke saath bhi theek yahi hota hai. Lakhoon crystal surfaces aur hawa ke bubbles dhoop ko har taraf phenk dete hain."
+   },
+   {
+    "facts_used": [
+     3,
+     4
+    ],
+    "label": "equal_reflection",
+    "visual": {
+     "card": null,
+     "prompt": "Graphic illustration of full visible light spectrum waves striking ice facets and reflecting back together in equal proportion.",
+     "type": "art"
+    },
+    "vo": "Khaas baat yeh hai, ki yeh crystals roshni ke har rang ko barabar lautate hain. Koi bhi rang alag nahi hota."
+   },
+   {
+    "facts_used": [
+     3,
+     4
+    ],
+    "label": "perception",
+    "visual": {
+     "card": null,
+     "prompt": "A human eye looking out over an open snowy valley, bright reflected daylight entering the retina.",
+     "type": "art"
+    },
+    "vo": "Saare rang ek saath wapas mil kar hamari aankh tak aate hain. Hamara dimaag unhe jod kar safed dekhta hai."
+   },
+   {
+    "facts_used": [
+     8
+    ],
+    "label": "graupel",
+    "visual": {
+     "card": null,
+     "prompt": "Close-up of small round graupel snow pellets measuring 2 to 5 millimetres resting on dark mountain rock.",
+     "type": "art"
+    },
+    "vo": "Supercooled boondon se bane 2 se 5 millimetre ke graupel pellets dekhiye. Yeh pellets bhi isi scattering ki wajah se safed bante hain."
+   },
+   {
+    "facts_used": [
+     6
+    ],
+    "label": "blue_ice",
+    "visual": {
+     "card": null,
+     "prompt": "A deep glacial ice crevasse where dense compressed ice absorbs red light and glows an intense vibrant deep blue.",
+     "type": "art"
+    },
+    "vo": "Agar barf se hawa nikaal dein, toh red aur yellow rang absorb hote hain. Phir sirf neeli roshni wapas aati hai."
+   },
+   {
+    "facts_used": [
+     3,
+     4
+    ],
+    "label": "twist",
+    "visual": {
+     "card": null,
+     "prompt": "A vast scenic mountain landscape covered in brilliant white snow under bright winter sunlight.",
+     "type": "art"
+    },
+    "vo": "Toh sach yeh hai, snow ka apna koi safed rang nahi hota. Yeh toh bas lakhoon crystals mein bikhri hui dhoop hai."
+   }
+  ],
+  "thumbnail": {
+   "name": "SNOW",
+   "name_hi": "बर्फ",
+   "scene": "A striking macro split view: on the left, a single crystal-clear transparent snowflake; on the right, dazzling powdery white snow under winter sunlight.",
+   "words": [
+    "104.5 DEGREE",
+    "SACH?"
+   ],
+   "words_hi": [
+    "104.5 डिग्री",
+    "सच?"
+   ]
+  },
+  "title": "Snow ka rang safed *kyun* hota hai? ❄️"
+ },
+ "status": "voiced",
+ "timings": [],
+ "topic": {
+  "follows": "A snow shoveling game is trending on the US chart and the winter season is on.",
+  "hooks": [
+   "Paani saaf hai, barf bhi paani hai, phir snow safed kyun?",
+   "Snow ka rang asal mein kuch hai hi nahi, sach?"
+  ],
+  "id": "wk-2026-12-26-sglearning-short",
+  "locked": true,
+  "summary": "Snow ke crystals roshni ko har taraf failate hain (scattering), isliye safed dikhti hai. Saaf barf aur taaza snow ka fark samjhaya jayega. Check: light scattering ki physics aur snow crystal ki structure ke source.",
+  "target_minutes": null,
+  "title": "Snow ka rang safed kyun hai, jabki barf-paani saaf hota hai?",
+  "topic_score": 2,
+  "topic_score_why": [
+   "+1 a choice the viewer faces (in the summary)",
+   "+1 asks a question"
+  ],
+  "trend": true,
+  "voice": "voice_g8azc8xcwhlu",
+  "weekly": true
+ },
+ "updated": "2026-12-24T07:36:28+00:00",
+ "writer": "gemini"
+}
