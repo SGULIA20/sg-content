@@ -264,16 +264,49 @@
  ],
  "id": "2026-12-25-arthvan-short",
  "ids": {
+  "audit": {
+   "faults": 3,
+   "score": 8,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-12-22",
    "drafts": 2
   },
   "cost": {
-   "inr": 0.0,
+   "inr": 39.0,
    "usd": 0.0,
    "voice": 12
   },
-  "drafts": 2
+  "drafts": 2,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.21,
+    "luma": 79.7
+   },
+   "cuts_per_10s": 1.6,
+   "dark_share": 0.06,
+   "lifted": 1.35,
+   "luma": 102.8,
+   "seconds": 70,
+   "slow": []
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Firesong"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 10,
+   "photos": 0,
+   "repainted": [],
+   "seconds": []
+  },
+  "seconds": [],
+  "sound": "track",
+  "yt_id": "CChz58Ua_CI"
  },
  "kind": "short",
  "publish_day": "2026-12-25",
@@ -509,8 +542,21 @@
   },
   "title": "12 *Rashiyan*, kismat ya bada jhooth? 🤯"
  },
- "status": "voiced",
- "timings": [],
+ "status": "uploaded",
+ "timings": [
+  0.0,
+  5.745,
+  11.142,
+  16.615,
+  22.267,
+  28.088,
+  34.478,
+  40.717,
+  46.315,
+  51.428,
+  56.761,
+  63.093
+ ],
  "topic": {
   "from_long": "2026-12-24-arthvan-long",
   "hook": "Rashiyan aapka bhavishya tay karti hain, yeh prachalit vishwas bilkul galat hai.",
@@ -1043,10 +1089,11 @@
     "vo": "Kya aap abhi bhi subah ka akhbar padhkar apna din tay karte hain, ya apni mehnat par bharosa rakhte hain? Comment mein zaroor batayein."
    }
   ],
+  "look": "indian-comic",
   "target_minutes": null,
   "title": "12 Rashiyan: Vigyan aur Itihas ka Sach",
   "voice": "voice_g8azc8xcwhlu"
  },
- "updated": "2026-12-23T07:27:10+00:00",
+ "updated": "2026-12-24T19:51:37+00:00",
  "writer": "gemini"
 }

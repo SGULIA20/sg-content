@@ -1,0 +1,27 @@
+{
+ "score": 8,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 46,
+   "kind": "picture-words",
+   "what": "Visual depicts medieval Christian monks in European habits/library while discussing Indian rishis and scholars debating Vedic astronomy",
+   "fix": "Replace visual with Indian scholars or historical scholars relevant to Vedic/Indian astronomical traditions"
+  },
+  {
+   "at": 32,
+   "kind": "captions",
+   "what": "English word 'calendar' is misspelled as 'calender' in the on-screen captions",
+   "fix": "Correct spelling to 'calendar'"
+  },
+  {
+   "at": 37,
+   "kind": "captions",
+   "what": "'Calender' is misspelled again in the subtitle text",
+   "fix": "Correct spelling to 'Calendar'"
+  }
+ ],
+ "strongest": "The pacing, historical references (Babylonian tablets, Dendera zodiac), and smooth voiceover make an engaging, educational debunking video.",
+ "weakest": "Using medieval Christian monks to illustrate a historical debate about Vedic rishis breaks immersion and visual coherence.",
+ "lines_heard": 12
+}
