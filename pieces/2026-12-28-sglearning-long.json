@@ -419,7 +419,8 @@
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiLBNZKnvsJbJSdSD1dn2, path: /v1/messages, type: invali",
   "try 2: length: 1244 words, allowed 1344-2016; hashtags: 2 Instagram tags, need 5-8; numbers without a source: 19",
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiLBUSPzLFdqiRRpx4o1z, path: /v1/messages, type: invali",
-  "try 3: disclaimer: this is not a money video, so take the investment disclaimer out of the spoken lines; disclaimer: this is not a money video, so take the investment disclaimer out of the Instagram caption"
+  "try 3: disclaimer: this is not a money video, so take the investment disclaimer out of the spoken lines; disclaimer: this is not a money video, so take the investment disclaimer out of the Instagram caption",
+  "no usable topic (for a mythology Short: its long is not made yet)"
  ],
  "script": {
   "captions": {
@@ -1230,7 +1231,7 @@
   },
   "title": "Hafte mein 5 din kaam aur Sunday ki chhutti kisne tay ki?"
  },
- "status": "rejected",
+ "status": "failed-topic",
  "timings": [],
  "topic": {
   "allowed_sources": [
@@ -1256,6 +1257,6 @@
   "viral": true,
   "weekly": true
  },
- "updated": "2026-12-24T07:48:31+00:00",
+ "updated": "2026-12-24T09:16:26+00:00",
  "writer": "gemini"
 }
