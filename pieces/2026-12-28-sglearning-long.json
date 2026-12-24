@@ -409,7 +409,8 @@
    "drafts": 3,
    "research": 1
   },
-  "drafts": 3
+  "drafts": 3,
+  "session_script": "53cb71845696"
  },
  "kind": "long",
  "publish_day": "2026-12-28",
@@ -420,818 +421,836 @@
   "try 2: length: 1244 words, allowed 1344-2016; hashtags: 2 Instagram tags, need 5-8; numbers without a source: 19",
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiLBUSPzLFdqiRRpx4o1z, path: /v1/messages, type: invali",
   "try 3: disclaimer: this is not a money video, so take the investment disclaimer out of the spoken lines; disclaimer: this is not a money video, so take the investment disclaimer out of the Instagram caption",
-  "no usable topic (for a mythology Short: its long is not made yet)"
+  "no usable topic (for a mythology Short: its long is not made yet)",
+  "script written by Claude in a session (founder's plan)",
+  "script written; waiting for the founder's yes until 27 Dec 07:30 UTC, then it is voiced and painted as written"
  ],
  "script": {
   "captions": {
    "instagram": {
-    "caption": "Sunday ki chhutti kisne shuru karwayi? 1890 mein Narayan Meghaji Lokhande ki ladai se lekar Henry Ford ke 5-day workweek tak, weekend ka pura sach.\n\nBharat mein hafte ke 48 ghante aur 2 guna overtime par kanoon kya kehta hai, zaroor jaaniye.\n\nYeh investment advice nahi hai.\n\nShare karo us dost ko jo abhi bhi hafte ke saaton din kaam karta hai.",
+    "caption": "Sunday ki chhutti kisi raja ne nahi di, Bombay ke mill mazdooron ne 1890 mein ladkar li.\nSaturday ki chhutti 1926 mein Henry Ford ki factory se aayi.\nAapke daftar mein hafte mein kitne din kaam hota hai?\nUs dost ko bhejo jo har Sunday office ka call uthata hai.",
     "hashtags": [
-     "#SeedhiBaat",
      "#LearningWithSG",
-     "#PersonalFinanceIndia",
+     "#SeedhiBaat",
+     "#PaiseKiKhabar",
      "#HinglishFinance",
-     "#MoneyTipsHindi",
-     "#PaiseKiKhabar"
+     "#PersonalFinanceIndia"
     ]
    },
    "threads": {
-    "text": "Sunday ki chhutti aur 5 din ka kaam kisne tay kiya? 1890 mein Bombay ke Narayan Meghaji Lokhande aur 1926 mein Henry Ford ke faisle ne kaise poori duniya ko weekend diya? Jaaniye poori kahani. #SeedhiBaat #LearningWithSG"
+    "text": "Sunday ki chhutti kisi raja ne nahi di, Bombay ke mill mazdooron ne 1890 mein ladkar li. Aur Saturday Ford ki factory se aaya. Aapke daftar mein hafte mein kitne din kaam hota hai? #PaiseKiKhabar #MoneyTipsHindi"
    },
    "youtube": {
     "chapters": [
-     "00:00 Sunday Ki Chhutti Aur Itihaas",
-     "02:15 Narayan Lokhande Aur Bombay Mill Hands",
-     "05:00 Henry Ford Aur 5 Din Ka Kaam",
-     "08:15 Bharat Ke Naye Labour Code Aur Overtime",
-     "10:30 Kya 4 Din Ka Kaam Aane Wala Hai?"
+     "00:00 Sunday ki chhutti kisne di?",
+     "00:00 Rome ka farmaan",
+     "00:00 Bombay ki mill sabha",
+     "00:00 Ford ka Saturday",
+     "00:00 India ke kanoon",
+     "00:00 4 din ka trial"
     ],
-    "description": "Sunday ki chhutti aur 5 din ke kaam ka niyam kisne banaya? Jaaniye Emperor Constantine se lekar Narayan Meghaji Lokhande aur Henry Ford tak ki poori kahani.\n\nBharat ke naye labour codes mein kaam ke ghante aur 2 guna overtime ke kanoon aapke liye kya kehte hain.\n\nShare karo us dost ko jo har weekend par bhi office ka kaam karta rehta hai.",
+    "description": "Sunday ki chhutti kisi raja ne nahi di, Bombay ke mill mazdooron ne 1890 mein ladkar li. Saturday ki chhutti 1926 mein Henry Ford ki factory se aayi, aur ab Britain ke trial mein companies hafte ko aur chhota kar rahi hain. Us dost ko bhejo jo har Sunday office ka call uthata hai.",
     "tags": [
-     "Sunday chhutti history",
-     "5 day workweek",
+     "weekend history hindi",
+     "Sunday holiday kisne di",
      "Narayan Meghaji Lokhande",
-     "Henry Ford workweek",
-     "labour laws India",
-     "4 day workweek",
-     "overtime rules India",
+     "Henry Ford five day week",
+     "8 hour work day",
+     "4 day work week",
+     "labour codes India",
+     "Factories Act 1948",
+     "working hours India",
      "Learning with SG"
     ],
-    "title": "संडे की छुट्टी और 5 दिन का काम किसने तय किया? | Sunday Holiday History Hindi"
+    "title": "Sunday की छुट्टी किसने दी? हफ़्ते में 5 दिन काम की असली कहानी | History of Weekend Hindi"
    }
   },
-  "cards": [],
+  "cards": [
+   {
+    "big_number": "321",
+    "line": "Rome ka aaram ka din",
+    "source": "Wikipedia"
+   },
+   {
+    "big_number": "4,000",
+    "line": "Bombay ki mazdoor sabha",
+    "source": "Bombaywiki"
+   },
+   {
+    "big_number": "1926",
+    "line": "Ford ka 5 din ka hafta",
+    "source": "Wikipedia"
+   },
+   {
+    "big_number": "48 ghante",
+    "line": "India ki hafte ki seema",
+    "source": "PIB"
+   },
+   {
+    "big_number": "61",
+    "line": "Britain ka trial",
+    "source": "Wikipedia"
+   }
+  ],
   "carousel": false,
-  "end_question": "Aapke hisaab se kya Bharat mein hafte mein 4 din kaam aur 3 din chhutti honi chahiye?",
-  "hook": "Aap har hafte Sunday ki chhutti manate hain, par kya aapko pata hai yeh chhutti kisne shuru karwayi?",
+  "end_question": "Us dost ko bhejo jo har Sunday office ka call uthata hai.",
+  "hook": "Sunday ki chhutti kisi raja ne nahi di. Bombay ke mill mazdooron ne ise ladkar liya.",
   "scenes": [
    {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "explaining_front",
-     "type": "avatar"
-    },
-    "vo": "Aap har hafte Sunday ki chhutti manate hain, par kya aapko pata hai yeh chhutti kisne shuru karwayi? Yeh azaadi aasaani se nahi mili thi."
-   },
-   {
     "facts_used": [
-     14
+     2
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A modern Indian office worker looking at an empty calendar desk on a quiet weekend morning.",
+     "prompt": "Photorealistic close-up of an old textile mill gate in 1880s Bombay, heavy iron bars, morning light, worn cobblestones, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Hafte ke 5 din kaam aur 2 din aaram ka niyam hum sabki zindagi chalata hai, chahe private naukri ho ya sarkari daftar."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Historical factory workers toiling under harsh industrial lighting in an old dusty textile workshop.",
-     "type": "art"
-    },
-    "vo": "Lekin insaani itihaas mein hamesha aisa weekend nahi hota tha. Pehle log bina ruke lagataar saare din factory aur kheton mein kaam karte the."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "chapter_turn",
-     "type": "avatar"
-    },
-    "vo": "Aaj hum samjhenge ki chhutti ka yeh niyam kaise bana, kisne aawaz uthayi, aur Bharat ke kanoon aapke kaam ke ghanton par kya kehte hain."
-   },
-   {
-    "facts_used": [
-     0,
-     8,
-     19,
-     29
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Emperor Constantine in ancient imperial robes unrolling a royal parchment decree in ancient Rome.",
-     "type": "art"
-    },
-    "vo": "Kahani shuru hoti hai saal 321 mein, jab Roman Emperor Constantine ne pehli baar shahar ke bazaron aur adalaton ko Sunday ke din band rakhne ka aadesh diya."
+    "vo": "Sunday ki chhutti kisi raja ne nahi di. Bombay ke mill mazdooron ne ise ladkar liya."
    },
    {
     "facts_used": [
      0
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Ancient Roman marketplace with marble arches where market stalls stand closed and quiet.",
+     "prompt": "Photorealistic ancient Roman city street with shuttered workshops on a quiet morning, stone columns, soft sunlight, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Rome ke us shahi farmaan se pehle, aam mazdooron ke liye kisi nishchit din poora aaram karna ek sapna hi tha."
+    "vo": "Lekin Rome mein Sunday ko kaam band hota tha. Woh bhi saal 321 mein."
    },
    {
     "facts_used": [],
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "Smoke billowing from Victorian era chimneys over rows of crowded brick industrial factories.",
+     "prompt": "Photorealistic a calm Indian apartment balcony on a Sunday morning, a cup of chai on a ledge, sunlight, empty chair, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Lekin Europe mein industrial revolution ke dauran yeh niyam phir toot gaya, aur malkin mazdooron se din raat lagataar kaam lene lage."
-   },
-   {
-    "facts_used": [
-     3,
-     9,
-     30
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Robert Owen addressing a circle of early nineteenth century working reformers in a modest study room.",
-     "type": "art"
-    },
-    "vo": "Tab saal 1817 mein samaj sudharak Robert Owen ne ek naya vichaar rakha, jisme din ko barabar hisson mein baantne ki maang ki gayi."
-   },
-   {
-    "facts_used": [
-     3,
-     9,
-     30
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "A vintage pocket watch resting on wooden plans illustrating three equal divisions of the day.",
-     "type": "art"
-    },
-    "vo": "Unhone nishchit kiya ki 8 ghante kaam, 8 ghante manoranjan, aur 8 ghante aaram milna chahiye, taaki insaan swasth reh sake."
-   },
-   {
-    "facts_used": [
-     9
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Hand-painted banners in black and white historical style advocating balanced daily shifts.",
-     "type": "art"
-    },
-    "vo": "Yeh vichaar aage chalkar poori duniya ke mazdoor aandolan ka sabse bada naara ban gaya, jisne shoshit varg ko ek nayi ummeed di."
+    "vo": "Aapka har weekend kisi ki ladai ka nateeja hai."
    },
    {
     "facts_used": [],
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "thinking",
-     "type": "avatar"
+     "prompt": "Photorealistic a wall calendar page with Saturday and Sunday circled, beside a window, soft light, seen at an angle, calm ground in the lower fifth, no text",
+     "type": "art"
     },
-    "vo": "Par sawaal yeh hai ki Bharat mein Sunday ki chhutti kaise laagu hui? Iska shreya angrezon ko nahi, balki ek Bharatiya krantikari ko jaata hai."
+    "vo": "Toh Saturday ki chhutti kisne di? Aur aakhir mein, woh trial jo hafte ko chhota karta hai."
    },
    {
     "facts_used": [
-     1,
-     10
+     8
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Portrait style painting of Narayan Meghaji Lokhande standing resolutely with dignity in traditional Indian attire.",
+     "prompt": "Photorealistic a Roman emperor's marble hall with a scroll on a stone table, oil lamps, warm light, no faces, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Unka naam tha Narayan Meghaji Lokhande, jinhone Mumbai ki kapda millon ke mazdooron ke dukh aur thakan ko kareeb se mehsoos kiya tha."
+    "vo": "Kahani shuru hoti hai Rome se. Saal 321 mein Emperor Constantine ne ek farmaan nikala, ki Sunday poore samrajya mein aaram ka din hoga."
    },
    {
     "facts_used": [
-     1,
-     31
+     8
     ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic an empty Roman courtroom of stone benches in morning light, dust in the air, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Farmaan saaf tha. Shehar ki adaalatein band rahengi, magistrate us din kaam nahi karenge, aur shehar ki workshops mein auzaar neeche rakh diye jaayenge."
+   },
+   {
+    "facts_used": [],
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "A massive gathering of four thousand Indian textile mill workers sitting together under banyan trees in Bombay.",
+     "prompt": "Photorealistic a Roman blacksmith's workshop with tools laid on a wooden bench, glowing forge, nobody present, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Saal 1884 mein Lokhande ji ne Parel ke Suparibaug mein ek vishal sabha bulayi, jisme lagbhag 4000 mazdoor apni maang lekar ikattha hue."
+    "vo": "Par dhyaan dijiye, yeh hafte ki ek chhutti thi, weekend nahi. Baaki saare din kaam chalta tha, aur roz kitne ghante, iski koi seema nahi thi."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a farmer's plough resting in a field at dawn, mist over the furrows, golden light, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Sadiyon tak yahi chalta raha. Khet mein kisaan suraj ke saath uthta tha, aur shehar ka kaarigar tab tak kaam karta jab tak roshni rehti."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a 19th-century British cotton mill floor with rows of spinning machines, shafts and belts, hazy light through tall windows, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Phir aayi factory. Machine ko na neend chahiye, na aaram. Aur machine ke saath khade insaan se bhi yahi ummeed ki jaane lagi."
+   },
+   {
+    "facts_used": [
+     3
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a Scottish mill village by a river in the early 1800s, stone buildings, morning mist, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Britain mein ek aadmi ne is par sabse pehle zor se sawaal uthaya. Uska naam tha Robert Owen, aur saal tha 1817."
+   },
+   {
+    "facts_used": [
+     9,
+     30
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a large antique clock face in a factory hall, its hands at eight, warm light, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Owen ka formula seedha tha. Din ke barabar hisse karo. Kaam ke liye 8 ghante, aur baaki waqt aaram aur apni zindagi ke liye."
+   },
+   {
+    "facts_used": [
+     30
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a village green in 19th-century Britain with children's wooden toys on the grass, evening light, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Owen ka kehna tha ki insaan sirf kaam ke liye nahi bana. Use seekhne, khelne aur parivaar ke saath rehne ka bhi waqt chahiye."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a dim factory corridor at night lit by gas lamps, empty wooden stools by the machines, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Us zamaane mein yeh sapne jaisa tha, kyunki factory mein mazdoor aksar subah se raat tak khade rehte the, bina kisi tay chhutti ke."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a stack of handwritten petitions on a wooden desk with an inkpot, candlelight, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Lekin ek baat yaad rakhiye. Owen ka nara factory ke andar tab tak nahi utra, jab tak mazdooron ne khud iske liye awaaz nahi uthayi."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic tall brick chimneys of 1880s Bombay textile mills against a hazy sky, aerial view, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Ab chaliye Bombay, kapde ki mills ke sheher mein. Wahan mazdoor bina kisi hafte ki chhutti ke, har din machine ke shor mein khade rehte the."
    },
    {
     "facts_used": [
      1
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "An exhausted Indian mill hand resting his forehead against an idle mechanical loom inside a mill.",
+     "prompt": "Photorealistic an open ground in 1880s Bombay prepared for a meeting, a simple wooden platform, morning light, seen from afar, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Us sabha mein unhone prastaav rakha ki hafte ke saaton din kaam karne se shareer toot jaata hai, isliye hafte mein ek din chhutti chahiye."
+    "vo": "Phir saamne aaya ek aadmi, Narayan Meghaji Lokhande. Saal 1884 mein usne Bombay ke mill mazdooron ki pehli badi khuli sabha bulayi."
+   },
+   {
+    "facts_used": [
+     1
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a large crowd of Indian mill workers in white dhotis and turbans seen from behind, facing a platform, dusty ground, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Us sabha mein lagbhag 4,000 mazdoor aaye. Unki maang koi badi tankhwah nahi thi. Unhe bas hafte mein ek din aaram chahiye tha."
    },
    {
     "facts_used": [
      20
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Nineteenth century Bombay mill hands sharing tiffin boxes sitting on the stone floor during a brief midday pause.",
+     "prompt": "Photorealistic a brass tiffin box and a clay water pot resting on a mill windowsill at noon, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Lokhande ji ne aawaz uthayi ki mazdooron ko dopahar ke samay kam se kam 0.5 ghante ka bhojan aaram zaroor milna chahiye."
+    "vo": "Maangon ki list mein ek aur cheez thi, jo aaj chhoti lagti hai. Dopahar mein 0.5 ghante ka break, taaki lagaatar kaam ki thakaan thodi utre."
    },
    {
     "facts_used": [
-     11,
      21,
      32
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A British clerk at a high wooden ledger desk stamping wage disbursement sheets for Indian workers.",
+     "prompt": "Photorealistic old Indian coins and a cloth pay pouch on a wooden counter of a mill office, warm light, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Itna hi nahi, companiyan tankhwah mahinon tak rok leti thi, isliye unhone maang ki har mahine ki 15 tareekh tak poori salary milni chahiye."
+    "vo": "Aur ek maang paise ki bhi thi. Mill maalik tankhwah rok kar rakhte the, toh maang hui ki mahine ki tankhwah 15 tareekh tak mil jaaye."
    },
    {
-    "facts_used": [
-     10,
-     31
-    ],
+    "facts_used": [],
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "Historic wooden signboard inscribed with Bombay Mill-Hands Association outside a busy cooperative hall.",
+     "prompt": "Photorealistic many worn sandals left in a row outside a meeting hall in old Bombay, afternoon light, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Saal 1890 mein Lokhande ji ne Bombay Mill-Hands Association banayi, jise Bharat ka pehla aupcharik mazdoor sangathan maana jaata hai."
+    "vo": "Socho, yeh mazdoor koi union card lekar nahi khade the. Na kanoon unke saath tha, na sarkaar. Unke paas bas aapas ka saath tha."
    },
    {
     "facts_used": [
      2,
      33
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Bombay mill owners signing an agreement paper in an ornate office room surrounded by worker representatives.",
+     "prompt": "Photorealistic a quiet Bombay mill with its gates shut on a Sunday morning, empty street, soft sunlight, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Lagataar sangharsh ke baad, 10 June 1890 ko Mumbai ke mill malikon ne aakhirkar Sunday ki saaptahik chhutti ki maang ko aupcharik roop se maan liya."
+    "vo": "Saalon ki ladai ke baad nateeja aaya 1890 mein. Us saal 10 June ko Bombay ke mill maalikon ne mazdooron ke liye Sunday ki chhutti maan li."
    },
    {
     "facts_used": [
      2
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "An official government inquiry committee meeting with British officers and Indian delegates seated around a green table.",
+     "prompt": "Photorealistic morning light falling on a neatly made bed by an open window in an Indian home, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Is safalta ke baad British sarkar ne Factory Labour Commission banaya, jisme Lokhande ji ko sadasya ke roop mein shaamil kiya gaya."
+    "vo": "Toh jab aap Sunday ko der tak sote ho, toh yeh yaad rakhiye. Yeh chhutti kisi daftar ke farmaan se nahi, ek mill ki sabha se shuru hui thi."
+   },
+   {
+    "facts_used": [
+     31,
+     10
+    ],
+    "label": "official",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic two old ledgers lying open side by side on a library table, magnifying glass between them, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Ek baat par record alag hain. Kuch record Bombay Mill Hands Association ko 1884 ka batate hain. Kuch iski shuruaat 1890 mein maante hain, pakka saal tay nahi."
    },
    {
     "facts_used": [
      34
     ],
-    "label": null,
+    "label": "official",
     "visual": {
      "card": null,
-     "prompt": "An ancient printed legal gazette document titled Factory Act resting on a library desk.",
+     "prompt": "Photorealistic a colonial government office desk with a bound law book and a wax seal, warm lamp light, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Inhi prayason ke natije ke roop mein saal 1891 ka Factory Act paas hua, jisne mahilaon aur mazdooron ke kaam ke niyam tay kiye."
+    "vo": "Par asar pakka tha. Is aandolan ke baad ek Factory Labour Commission bana, aur uski salah par 1891 ka Factory Act aaya, aur kaam ke niyam kanoon ban gaye."
    },
    {
-    "facts_used": [
-     2,
-     10
-    ],
+    "facts_used": [],
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "explaining_front",
-     "type": "avatar"
+     "prompt": "Photorealistic a world map on an old office wall with pins in several cities, soft light, calm ground in the lower fifth, no text",
+     "type": "art"
     },
-    "vo": "Toh Bharat mein Sunday ki chhutti kisi sarkar ka ehsaan nahi, balki hamare mazdoor bhaaiyon aur Lokhande ji ke lambe sangharsh ki jeet thi."
-   },
-   {
-    "facts_used": [
-     14
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "chapter_turn",
-     "type": "avatar"
-    },
-    "vo": "Lekin phir hafte mein 5 din kaam aur do din chhutti ka concept kahan se aaya? Iski shuruat America ki ek car factory mein hui."
+    "vo": "Ab hafte mein ek chhutti mil gayi thi. Lekin roz kitne ghante? Yeh sawaal ab poori duniya ke mazdoor uthane lage the."
    },
    {
     "facts_used": [
      12
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A vintage American steam locomotive puffing white smoke along steel tracks at sunset.",
+     "prompt": "Photorealistic a steam locomotive standing at an American railway yard in the 1910s, morning steam, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Saal 1916 mein America mein Adamson Act laagu hua, jisne interstate railway karmachariyon ke liye 8 ghante ka niyam kanooni banaya."
+    "vo": "America mein railway ke mazdoor aage nikle. September 1916 mein Adamson Act paas hua. Isse unke liye 8 ghante ka din federal kanoon ban gaya, saath mein overtime ka paisa bhi."
    },
    {
     "facts_used": [
      13
     ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a grand conference hall in 1919 with long tables and empty chairs, papers laid out, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Phir pehla vishwa yudh khatam hua, aur duniya ne mazdoor ke liye ek nayi sanstha banayi. November 1919 mein ILO ne apna sabse pehla convention apnaya."
+   },
+   {
+    "facts_used": [
+     13
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a factory time clock with punch cards in a rack, close-up, cold morning light, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Us convention ne factory ke hafte par ek seema laga di: 48 ghante se zyada nahi. Yeh duniya bhar ke liye ek naya paimaana ban gaya."
+   },
+   {
+    "facts_used": [],
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "Delegates from multiple nations voting with raised hands in an assembly hall during the 1919 labour conference.",
+     "prompt": "Photorealistic a row of 1920s black cars on a factory yard, early light, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Uske baad 1919 mein antarrashtriya star par International Labour Organization ne hafte mein 48 ghante kaam ki seema tay ki thi."
+    "vo": "Lekin itne ghante ka hafta matlab ab bhi Saturday ko kaam. Weekend ka khayal kisi ke dimaag mein nahi tha, sivaay ek car factory ke maalik ke."
+   },
+   {
+    "facts_used": [
+     35
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a 1920s American car assembly line hall standing empty and silent on a weekend, long perspective, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Saturday ki chhutti kisne di? Jawab hai ek car company. Saal 1926 mein Henry Ford ne apne plant Saturday aur Sunday, dono din band kar diye."
    },
    {
     "facts_used": [
      4
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Tired assembly line workers standing along a conveyor belt assembling car chassis in early twentieth century Detroit.",
+     "prompt": "Photorealistic a pay envelope and a factory badge on a worker's wooden locker shelf, 1920s, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Magar aam factories mein log tab bhi hafte ke 6 din kaam karte the, jisse unke paas aaram aur kharidari ka samay nahi bachta tha."
+    "vo": "Yeh May ki baat hai. Factory ke liye ab hafta tha sirf 40 ghante ka. Aur sabse badi baat, hafte ki tankhwah ek paisa bhi nahi kaati gayi."
    },
    {
     "facts_used": [
-     4,
-     14,
-     35
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Henry Ford standing next to a black vintage Model T automobile inside a gleaming factory plant.",
-     "type": "art"
-    },
-    "vo": "Phir saal 1926 mein mashhoor udyogpati Henry Ford ne apni Ford Motor Company mein ek aitihasik faisla liya."
-   },
-   {
-    "facts_used": [
-     4,
-     14,
-     22
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Factory clocks and punch cards lined up neatly showing a five-day weekly schedule.",
-     "type": "art"
-    },
-    "vo": "Henry Ford ne apne karmachariyon ke liye hafte mein sirf 5 din aur kul 40 ghante kaam ka niyam laagu kar diya."
-   },
-   {
-    "facts_used": [
-     4,
+     23,
      14
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Large iron factory gates chained shut on a quiet Saturday with empty parking lots.",
+     "prompt": "Photorealistic a factory wall clock above a quiet assembly floor at the end of a shift, evening light, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Ford ne Saturday aur Sunday dono din factory band rakhne ka aadesh diya, par kisi bhi mazdoor ki tankhwah mein katauti nahi ki."
+    "vo": "Hisaab seedha tha. Roz ki shift ab 8 ghante ki thi. Kaam ke din bache sirf 5. Aur pay check pehle jitna hi raha."
    },
    {
     "facts_used": [
-     14,
      22
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A happy American family in 1920s attire driving a vintage car on a scenic countryside leisure trip.",
+     "prompt": "Photorealistic a shiny 1920s car parked outside a modest worker's house on a sunny weekend, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Ford ka tarka seedha tha: agar mazdooron ke paas khali waqt nahi hoga, toh woh car aur bazaar ka samaan kab khareedenge aur kab ghumenge?"
+    "vo": "Ab sawaal yeh hai ki ek businessman aisa kyun karega? Ford ka tark tha ki jo mazdoor din raat kaam karega, woh car kharidega kab?"
    },
    {
     "facts_used": [
-     23
+     22
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Clean, well-organized factory line operating at high efficiency with active workers.",
+     "prompt": "Photorealistic a busy 1920s American main street with shop windows full of goods, people seen from behind, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Unka manna tha ki 8 ghante ke 5 din kaam karne se thakan kam hoti hai aur production pehle se zyada tezi se badhta hai."
+    "vo": "Mazdoor ko khaali waqt chahiye, taaki woh ghoome, shopping kare aur naye saaman kharide. Ford ke liye weekend daan nahi, business ki chaal thi."
    },
    {
     "facts_used": [
      14
     ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a mechanic's tools neatly arranged on a clean workbench, bright morning light, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Ford ko yeh bhi lagta tha ki thaka hua mazdoor galti karta hai. Aaram kiya hua mazdoor kam ghanton mein bhi poori raftaar se kaam karta hai."
+   },
+   {
+    "facts_used": [],
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "Skyscrapers of Chicago and New York with corporate offices turning off interior lights for the weekend.",
+     "prompt": "Photorealistic a family picnic basket on a car's running board by a lake, 1920s, seen from behind, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Yeh prayog itna safal raha ki doosri companiyon ko bhi apne yahan hafte mein 2 din chhutti ka niyam apnana pada."
+    "vo": "Toh aapka Saturday asal mein ek car company ka business plan bhi hai. Use mazdoor ki bhalai ke saath, bikri badhane ke liye bhi socha gaya tha."
    },
    {
     "facts_used": [
-     15,
+     15
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic the dome of a government building in Washington under a clear sky, 1930s, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Baaki America ne baad mein yahi raasta pakda. Saal 1938 mein Fair Labor Standards Act aaya. Isne 40 ghante ke hafte ko poore desh ka niyam bana diya."
+   },
+   {
+    "facts_used": [
      24
     ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a stack of punched time cards and coins on a payroll desk, close-up, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Aur jo maalik isse zyada kaam karwaye, use bhaari padega. Seema ke upar har ghante ke liye 1.5 guna mazdoori deni padti thi, taaki overtime sasta na pade."
+   },
+   {
+    "facts_used": [],
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "The United States Capitol building illuminated in warm light representing the passage of labor legislation.",
+     "prompt": "Photorealistic a quiet city street on a weekend morning with shops closed, long shadows, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Aakhirkar saal 1938 mein America ne Fair Labor Standards Act banakar 40 ghante ka standard workweek poore desh mein kanooni kar diya."
+    "vo": "Toh chain dekhiye. Rome ne aaram ka ek din diya, Bombay ne Sunday ladkar liya, aur Ford ne Saturday joda. Aise bana aapka poora weekend."
    },
    {
     "facts_used": [
-     15,
-     24
+     16
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A vintage pay envelope with extra wage cash alongside a legal labor document.",
+     "prompt": "Photorealistic an Indian factory floor of the 1950s with lathes and fans, bright daylight, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Is kanoon mein yeh bhi tay kiya gaya ki agar koi 40 ghante se zyada kaam karega, toh use 1.5 guna overtime diya jayega."
+    "vo": "Ab wapas India. Azaadi ke baad Factories Act 1948 aaya. Isne kaha ki kisi vayask mazdoor se hafte mein 48 ghante se zyada kaam nahi karwaya ja sakta."
    },
    {
-    "facts_used": [
-     16,
-     37
-    ],
+    "facts_used": [],
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "Constitution Hall of India with legal books on industrial law resting on a polished desk.",
+     "prompt": "Photorealistic an Indian market lane on a Saturday with shop shutters open, morning light, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Ab aate hain Bharat par. Hamare yahan Factories Act 1948 ke tahat kanoon bana ki kisi se hafte mein 48 ghante se zyada kaam nahi liya ja sakta."
+    "vo": "Isliye India mein kai factories aur dukaanein aaj bhi Saturday ko khuli rehti hain. Kanoon ki seema hafte ke ghanton par thi, dinon par nahi."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic an Indian corporate office building lobby on a weekend, empty and calm, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Yaani India mein Sunday ki chhutti pehle aayi, aur do din ke weekend ki soch baad mein, woh bhi zyadatar daftaron mein."
    },
    {
     "facts_used": [
      18
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Four thick modern legal volumes symbolizing the new labour codes arranged neatly in an Indian court room.",
+     "prompt": "Photorealistic thick old law books stacked beside a single new slim bound code on a desk, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Bharat sarkar ne 21 November 2025 ko 4 naye labour codes laagu kiye, jinhone puraane 29 kanoonon ki jagah li hai."
+    "vo": "Phir November 2025 mein bada badlaav aaya. India ne 4 naye labour codes laagu kiye. Inhone 29 purane kanoonon ki jagah le li."
    },
    {
     "facts_used": [
-     6,
-     37,
-     39
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "A digital timer clock on an office wall showing forty-eight hours against a clean corporate interior.",
-     "type": "art"
-    },
-    "vo": "In naye kanoonon ke tahat bhi ek aam karmachari ke regular kaam ke ghante hafte mein adhiktam 48 ghante par hi fix hain."
-   },
-   {
-    "facts_used": [
-     6,
+     39,
      37
     ],
-    "label": null,
+    "label": "official",
     "visual": {
      "card": null,
-     "prompt": "explaining_front",
-     "type": "avatar"
+     "prompt": "Photorealistic a modern Indian factory floor with workers' helmets on hooks, bright light, calm ground in the lower fifth, no text",
+     "type": "art"
     },
-    "vo": "Matlab agar company aapse hafte mein 6 din kaam leti hai, toh har din aamtaur par 8 ghante se zyada nahi hona chahiye."
+    "vo": "Naye code mein bhi seema wahi rakhi gayi. Normal kaam ke ghante hafte mein 48 se zyada nahi ho sakte, chahe factory ho ya daftar."
    },
    {
     "facts_used": [
      7,
      38
     ],
-    "label": null,
+    "label": "official",
     "visual": {
      "card": null,
-     "prompt": "A modern bank payroll statement on a tablet highlighting the extra overtime payment line.",
+     "prompt": "Photorealistic an office desk lamp glowing late at night beside a laptop, city lights outside, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Aur agar company aapse tay samay se zyada kaam karwati hai, toh Section 14 ke mutabiq aapko kam se kam 2 guna overtime milna chahiye."
-   },
-   {
-    "facts_used": [
-     7,
-     38
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "A manager looking at balance sheets considering project payroll costs.",
-     "type": "art"
-    },
-    "vo": "Yeh overtime ka do guna byaaj jaisa niyam companiyon ko mazdooron se z जबरदस्ती extra kaam lene se rokne ke liye banaya gaya hai."
+    "vo": "Aur agar maalik aapse zyada kaam karwaye? Toh overtime ka paisa aapki normal mazdoori ka kam se kam 2 guna hona chahiye."
    },
    {
     "facts_used": [
      27
     ],
-    "label": null,
+    "label": "official",
     "visual": {
      "card": null,
-     "prompt": "A formal clearance form and a stamped final settlement cheque resting on an office reception desk.",
+     "prompt": "Photorealistic a cardboard box with a plant and a mug on an empty office desk, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Itna hi nahi, Code on Wages ke Section 17 ke tahat agar koi naukri chhodta hai ya nikaala jaata hai, toh 2 working days mein poora hisaab hona chahiye."
+    "vo": "Ek aur niyam kaam ka hai. Naukri chhodi ya nikaale gaye, toh maalik ko bacha hua paisa 2 working days mein chukaana hoga."
    },
    {
     "facts_used": [
-     28
+     32
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Large factory complex with several hundred workers walking past the entrance gate during shift change.",
+     "prompt": "Photorealistic an old mill pay register beside a modern smartphone payment screen face down, on one table, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Wahin Industrial Relations Code ke tahat jin companiyon mein 300 se zyada workers hain, unhe layoff ke liye pehle sarkar se manzoori leni hoti hai."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "thinking",
-     "type": "avatar"
-    },
-    "vo": "Lekin aaj duniya mein ek naya sawal uth raha hai: kya 5 din ka kaam bhi ab purana pad chuka hai? Kya 4 din ka weekend aane wala hai?"
-   },
-   {
-    "facts_used": [
-     5,
-     17,
-     36
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Modern London office buildings along the river Thames reflecting the clear morning sky.",
-     "type": "art"
-    },
-    "vo": "Saal 2022 mein United Kingdom mein ek bada trial shuru hua, jisme kul 61 companiyon ne hissa liya tha."
-   },
-   {
-    "facts_used": [
-     17,
-     36
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "An employee collaborating cheerfully with colleagues in an open, brightly lit modern workstation.",
-     "type": "art"
-    },
-    "vo": "Is trial mein companiyon ne hafte mein 4 din kaam aur 32 ghante ka model laagu kiya, jisme 80 percent ghanton ke liye poori 100 percent salary di gayi."
-   },
-   {
-    "facts_used": [
-     25
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Pie chart on a presenter screen showing ninety percent positive retention among participating enterprises.",
-     "type": "art"
-    },
-    "vo": "Iska natija hairan karne wala tha. Trial ke baad 90 percent se zyada companiyon ne is 4 din ke schedule ko hamesha ke liye jaari rakhne ka faisla kiya."
-   },
-   {
-    "facts_used": [
-     25
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Corporate metrics bar graph showing steady rising productivity lines next to wellness survey data.",
-     "type": "art"
-    },
-    "vo": "Unka kehna tha ki karmachariyon ki thakan aur stress mein bhari kami aayi, jabki business ka output aur munaafa bilkul nahi gira."
-   },
-   {
-    "facts_used": [
-     26
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "A world map graphic highlighting six participant nations with modern research icons.",
-     "type": "art"
-    },
-    "vo": "Ek aur bade international study mein 6 deshon ki 141 sansthaon ne hissa liya, jisme 2896 karmachariyon ka vishleshan kiya gaya tha."
-   },
-   {
-    "facts_used": [
-     26
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "A smiling young professional jogging in a green park on a sunny Friday morning.",
-     "type": "art"
-    },
-    "vo": "Is chhah mahine ke trial mein paaya gaya ki bina salary kaate 4 din kaam karne se logon ki mansik aur shareerik sehat pehle se behtar hui."
-   },
-   {
-    "facts_used": [
-     26
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Tired employees in an unchanged conventional office cubicle staring at computer monitors under cold neon light.",
-     "type": "art"
-    },
-    "vo": "Halanki 12 control companiyon mein jahan puraana dharra chalta raha, wahan burnout aur thakan ke star mein koi sudhar nahi dekha gaya."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "surprised",
-     "type": "avatar"
-    },
-    "vo": "Toh kya Bharat jaisi vikasit hoti economy mein bhi 4 din ka kaam laagu ho sakta hai? Yeh mudda abhi tak poori tarah suljha nahi hai."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Busy Indian port terminal with cranes loading shipping containers onto huge cargo vessels.",
-     "type": "art"
-    },
-    "vo": "Kayi expert maante hain ki Bharat mein manufacturing aur service sector abhi tezi se badh rahe hain, jahan zyada ghante kaam ki zaroorat padti hai."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "A doctor reviewing health checkup files with an Indian corporate employee in a medical clinic.",
-     "type": "art"
-    },
-    "vo": "Doosri taraf doctors aur health specialist kehte hain ki bina aaram ke lagataar kaam karne se productivity lambe samay mein gir jaati hai."
-   },
-   {
-    "facts_used": [
-     6,
-     18
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "HR manager explaining shift options on a whiteboard to team members in an office discussion room.",
-     "type": "art"
-    },
-    "vo": "Yeh naye labour code companiyon ko yeh vikalp zaroor dete hain ki woh hafte ke 48 ghante 4 ya 5 din mein baant sakein."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "An empty road outside a metro station late in the evening under yellow street lights.",
-     "type": "art"
-    },
-    "vo": "Lekin agar 4 din mein 48 ghante pure karne honge, toh har din 12 ghante office mein bitane padenge, jo har kisi ke liye aasan nahi hoga."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "An Indian family enjoying an evening picnic together on a grass lawn during the weekend.",
-     "type": "art"
-    },
-    "vo": "Aapki tankhwah, aapki sehat aur aapke aaram ka santulan hi decide karta hai ki aapka parivar kitna khushaal aur aarthik roop se majboot rehta hai."
+    "vo": "Yaad hai Lokhande ki maang, tankhwah 15 tareekh tak? Wahi soch aaj bhi kanoon mein zinda hai. Mazdoor ka paisa rok kar rakhna galat hai."
    },
    {
     "facts_used": [
      14
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A busy weekend retail shopping mall filled with cheerful shoppers carrying bags.",
+     "prompt": "Photorealistic a desk calendar with Friday torn off, morning light on a tidy desk, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Chhutti sirf suvidha nahi hai, balki yeh aarthik vikas ka ek hissa hai, jise Henry Ford ne lagbhag 100 saal pehle samajh liya tha."
-   },
-   {
-    "facts_used": [],
-    "label": "statutory",
-    "visual": {
-     "card": null,
-     "prompt": "explaining_front",
-     "type": "avatar"
-    },
-    "vo": "Yeh investment advice nahi hai. Apne adhikaar jaaniye, company ke rules aur statutory labour laws ko dhyaan se padhiye."
+    "vo": "Toh kya kahani yahin khatam? Nahi. Ab sawaal ulta hai. Agar Ford ke 5 din chal gaye, toh kya hafte ko aur chhota kiya ja sakta hai?"
    },
    {
     "facts_used": [
-     7
+     17
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A confident young Indian employee reviewing a legally compliant employment contract with a pen.",
+     "prompt": "Photorealistic a London office street at morning with glass buildings, people seen from behind, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Kyunki jab aapko apne kanooni ghanton aur overtime ke adhikaaron ka pata hota hai, tab koi bhi aapka anuchit fayda nahi utha sakta."
+    "vo": "June 2022 mein Britain mein ek bada trial shuru hua. Usme 61 companies shamil hui, aur unhone apne staff ko ek naya hafta diya."
    },
    {
     "facts_used": [
-     0,
-     1
+     17
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Collage of historic milestones showing Constantine's scroll, Lokhande's assembly, and modern city skylines.",
+     "prompt": "Photorealistic a modern office with empty desks on a Friday afternoon, sunlight across the floor, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Itihaas gawah hai ki har chhutti aur har ek ghante ka adhikaar ek lambi ladai ke baad mila hai, chahe Rome ho ya Bombay."
-   },
-   {
-    "facts_used": [
-     10
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "A steaming hot glass of cutting chai on a morning balcony table with an unread newspaper in background.",
-     "type": "art"
-    },
-    "vo": "Agli baar jab aap Sunday ko chai ki chuski lein, toh Narayan Meghaji Lokhande aur un hazaron mazdooron ko zaroor yaad kijiye."
+    "vo": "Kaam ka waqt ghat kar 80 percent ho gaya. Lekin tankhwah poori ki poori, 100 percent. Hafta ab sirf 32 ghante ka tha."
    },
    {
     "facts_used": [],
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "end_smile",
-     "type": "avatar"
+     "prompt": "Photorealistic a person's feet on a park bench beside a backpack on a weekday morning, green park, calm ground in the lower fifth, no text",
+     "type": "art"
     },
-    "vo": "Aapke hisaab se kya Bharat mein hafte mein 4 din kaam aur 3 din chhutti honi chahiye? Apni rai comments mein zaroor batayein."
+    "vo": "Socho, aapke office mein hafte mein ek din extra chhutti ho, aur salary slip mein ek paisa kam na ho. Trial mein kai logon ke saath yahi hua."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic an old factory clock and a modern laptop side by side on a wooden table, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Yeh bilkul Ford wala daanv tha, bas naye zamaane mein. Sawaal wahi tha: kam ghanton mein kya kaam utna hi niklega?"
+   },
+   {
+    "facts_used": [
+     25
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a bright office meeting room with a whiteboard turned away, coffee cups on the table, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Nateeja chaukane wala tha. Trial ke baad 90 percent se zyada companies ne naya hafta jaari rakhna chuna. Thakaan ghati, aur kaam lagbhag utna hi raha."
+   },
+   {
+    "facts_used": [
+     26
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a globe on a desk by a window with sunlight, offices of different cities reflected in glass, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Aur yeh sirf Britain ki baat nahi. Kai deshon mein 141 sansthaon par trial hua, aur logon mein burnout kam hua, sehat behtar hui."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a hospital corridor at night with a nurse's trolley, soft lights, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Lekin yahan ek sach bhi suniye. Yeh trials zyadatar office wali companies mein hue. Aspatal, factory aur dukaan mein kaam chhota karna itna aasaan nahi."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a signpost with arrows pointing different ways on a misty road, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Aur trial mein companies khud chunkar aayi thi, jinhe pehle se bharosa tha. Isliye har jagah yahi nateeja milega, yeh abhi tay nahi hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic an alarm clock on a bedside table at dawn, curtains glowing, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Ab apne hafte ko dekhiye. Monday ka alarm, Friday ki shaam ki khushi, aur Sunday ki der tak neend. Yeh sab kudrat ne nahi banaya."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a handshake between two people seen only as hands over a wooden table, warm light, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Is har cheez ko kisi ne maanga tha, kisi ne mana kiya tha, aur kisi ne ise kanoon mein likhwaya tha. Weekend ek samjhauta hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a grandfather's old pocket watch beside a child's toy on a windowsill, soft light, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Aur samjhaute badalte rehte hain. Jo hafta aapke dada ke liye sapna tha, woh aapke liye aam baat hai. Aapke bachchon ka hafta shayad aur chhota ho."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a phone buzzing on a picnic blanket in a sunny park, face down, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Toh agli baar jab Saturday ko office ka call aaye, ya Sunday ko meeting rakhi jaaye, toh yaad rakhiye ki yeh chhutti kitni mehnat se aayi thi."
+   },
+   {
+    "facts_used": [
+     2
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic an Indian family's Sunday breakfast table seen from above, parathas and chai, morning light, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Toh Sunday ki chhutti kisi raja ne nahi, Bombay ke mill mazdooron ne li, aur Saturday Ford ki factory se aaya. Aapke daftar mein hafte mein kitne din kaam hota hai?"
    }
   ],
   "short_section": [
-   0,
-   1,
-   2,
-   3,
-   4,
-   12,
-   17,
-   26,
-   60
+   29,
+   38
   ],
   "thumbnail": {
    "name": "WEEKEND",
    "name_hi": "वीकेंड",
-   "scene": "LEFT: exhausted mill workers in a 19th-century dusty factory; RIGHT: a calm modern empty office desk on Sunday morning.",
+   "pack": {
+    "chips": [
+     "Sunday की छुट्टी कहाँ से आई?",
+     "Saturday किस कंपनी ने दिया?",
+     "4 दिन के हफ़्ते का ट्रायल"
+    ],
+    "doc": {
+     "rows": [
+      [
+       "सभा में मज़दूर",
+       "4,000"
+      ],
+      [
+       "माँग",
+       "हफ़्ते में 1 छुट्टी"
+      ],
+      [
+       "तनख़्वाह",
+       "15 तारीख़ तक"
+      ]
+     ],
+     "title": "BOMBAY MILL WORKERS",
+     "total": [
+      "मंज़ूरी",
+      "10 जून 1890"
+     ]
+    },
+    "inset": [
+     {
+      "label": "ILO 1919\nघंटे/हफ़्ता",
+      "value": 48
+     },
+     {
+      "label": "Ford 1926\nघंटे/हफ़्ता",
+      "value": 40
+     }
+    ],
+    "l1": "**1890** का एक फ़ैसला...",
+    "l2": "**Sunday** किसने दिया?",
+    "l3": "हफ़्ते में **5 दिन** किसने तय किए?"
+   },
+   "scene": "LEFT: a crowd of 1880s Bombay textile mill workers at a mill gate seen from behind; RIGHT: a modern Indian office worker relaxing on a sunny balcony with chai on a Sunday, seen from behind.",
    "words": [
-    "5 DIN",
-    "KAAM"
+    "1890",
+    "SUNDAY?"
    ],
    "words_hi": [
-    "5 दिन",
-    "काम"
+    "1890",
+    "संडे?"
    ]
   },
-  "title": "Hafte mein 5 din kaam aur Sunday ki chhutti kisne tay ki?"
+  "title": "Sunday ki chhutti kisne di? Hafte mein 5 din kaam ki kahani"
  },
- "status": "failed-topic",
+ "status": "written",
  "timings": [],
  "topic": {
   "allowed_sources": [
@@ -1257,6 +1276,6 @@
   "viral": true,
   "weekly": true
  },
- "updated": "2026-12-24T09:16:26+00:00",
- "writer": "gemini"
+ "updated": "2026-12-24T13:53:17+00:00",
+ "writer": "claude-session"
 }
