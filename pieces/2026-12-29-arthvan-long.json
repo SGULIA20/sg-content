@@ -246,7 +246,8 @@
  "reasons": [
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiN4i3c7ffK6yCEReYT8s, path: /v1/messages, type: invali",
   "try 1: numbers without a source: 12",
-  "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiN4qHNnoBBTpE3BovsCt, path: /v1/messages, type: invali; gemini failed: WriterError: script reply is not valid JSON (Expect"
+  "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiN4qHNnoBBTpE3BovsCt, path: /v1/messages, type: invali; gemini failed: WriterError: script reply is not valid JSON (Expect",
+  "no usable topic (for a mythology Short: its long is not made yet)"
  ],
  "script": {
   "captions": {
@@ -1045,7 +1046,7 @@
   },
   "title": "Bina Bijli Ke Raat: *500* Sabut Aur Sach"
  },
- "status": "failed-write",
+ "status": "failed-topic",
  "timings": [],
  "topic": {
   "allowed_sources": [
@@ -1071,6 +1072,6 @@
   "viral": true,
   "weekly": true
  },
- "updated": "2026-12-25T07:44:52+00:00",
+ "updated": "2026-12-25T09:16:22+00:00",
  "writer": "gemini"
 }
