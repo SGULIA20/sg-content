@@ -94,17 +94,45 @@
  ],
  "id": "2026-12-26-sglearning-short",
  "ids": {
+  "audit": {
+   "faults": 2,
+   "score": 7,
+   "verdict": "publish"
+  },
   "budget": {
    "day": "2026-12-23",
    "drafts": 2,
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
+   "inr": 39.0,
    "usd": 0.0,
    "voice": 11
   },
-  "drafts": 2
+  "drafts": 2,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "cuts_per_10s": 1.4,
+   "dark_share": 0.06,
+   "luma": 106.7,
+   "seconds": 69,
+   "slow": []
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Clear Air"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 3,
+   "photos": 0,
+   "repainted": [],
+   "seconds": []
+  },
+  "seconds": [],
+  "sound": "track",
+  "yt_id": "0oRwWNJXMJQ"
  },
  "kind": "short",
  "publish_day": "2026-12-26",
@@ -303,8 +331,20 @@
   },
   "title": "Snow ka rang safed *kyun* hota hai? ❄️"
  },
- "status": "voiced",
- "timings": [],
+ "status": "uploaded",
+ "timings": [
+  0.0,
+  5.451,
+  10.357,
+  17.708,
+  23.53,
+  29.826,
+  35.666,
+  41.691,
+  47.083,
+  53.695,
+  59.348
+ ],
  "topic": {
   "follows": "A snow shoveling game is trending on the US chart and the winter season is on.",
   "hooks": [
@@ -313,6 +353,7 @@
   ],
   "id": "wk-2026-12-26-sglearning-short",
   "locked": true,
+  "look": "claymation",
   "summary": "Snow ke crystals roshni ko har taraf failate hain (scattering), isliye safed dikhti hai. Saaf barf aur taaza snow ka fark samjhaya jayega. Check: light scattering ki physics aur snow crystal ki structure ke source.",
   "target_minutes": null,
   "title": "Snow ka rang safed kyun hai, jabki barf-paani saaf hota hai?",
@@ -325,6 +366,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-24T07:36:28+00:00",
+ "updated": "2026-12-25T19:45:01+00:00",
  "writer": "gemini"
 }

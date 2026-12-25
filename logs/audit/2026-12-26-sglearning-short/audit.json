@@ -1,0 +1,21 @@
+{
+ "score": 7,
+ "verdict": "publish",
+ "faults": [
+  {
+   "at": 2,
+   "kind": "narration",
+   "what": "Phrasing '104.5 degree par jamne wali' misleadingly implies temperature instead of molecular bond angle.",
+   "fix": "Clarify that 104.5 degrees refers to the bond angle."
+  },
+  {
+   "at": 24,
+   "kind": "quality",
+   "what": "Slightly abrupt transition cut directly into fractured glass.",
+   "fix": "Smooth the cut with a brief impact motion or sound bridge."
+  }
+ ],
+ "strongest": "Clear visual demonstration of light dispersion and hexagonal lattice structures supporting the narration.",
+ "weakest": "Initial hook introduces a slightly confusing scientific phrasing regarding degree angle versus freezing point.",
+ "lines_heard": 11
+}
