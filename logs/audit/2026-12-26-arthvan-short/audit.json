@@ -1,0 +1,21 @@
+{
+ "score": 8,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 18,
+   "kind": "captions",
+   "what": "The source tag pill on screen truncates source citations with an ellipsis (e.g., 'PARAMPARA • MANUSMRITI 4...', 'KHOJ • NATIONAL INS...', 'BAHAS • CULTURAL ANT...'), cutting off the actual references.",
+   "fix": "Widen the source badge container or reduce font size so citations are fully readable without being cut off."
+  },
+  {
+   "at": 7,
+   "kind": "narration",
+   "what": "The narration abruptly switches back and forth between male and female AI voices across scenes without any narrative role differentiation.",
+   "fix": "Stick to a single consistent narrator voice throughout the entire video."
+  }
+ ],
+ "strongest": "The visual pairing is exceptionally well-researched, moving seamlessly from astrological folklore and scriptural texts to microscopic hair biology and cultural context.",
+ "weakest": "The repeated truncation of the source citation pills across multiple scenes undermines the credibility of the evidence being presented.",
+ "lines_heard": 12
+}
