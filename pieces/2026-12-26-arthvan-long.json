@@ -199,12 +199,43 @@
  ],
  "id": "2026-12-26-arthvan-long",
  "ids": {
+  "audit": {
+   "faults": 6,
+   "score": 6,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-12-21",
    "drafts": 2,
    "research": 1
   },
-  "drafts": 2
+  "cost": {
+   "inr": 87.0,
+   "usd": 0.0,
+   "voice": 68
+  },
+  "drafts": 2,
+  "look": {
+   "cuts_per_10s": 2.3,
+   "dark_share": 0.11,
+   "luma": 93.3,
+   "seconds": 587,
+   "slow": []
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Nerves"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 20,
+   "photos": 0,
+   "repainted": [],
+   "seconds": []
+  },
+  "seconds": [],
+  "sound": "track"
  },
  "kind": "long",
  "publish_day": "2026-12-26",
@@ -212,7 +243,8 @@
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiGNdTKKRw619qZCmMUgp, path: /v1/messages, type: invali",
   "try 1: title: 102 chars, max 100; numbers without a source: 19",
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiGNkLEd3u7BwRCD2KRQ6, path: /v1/messages, type: invali",
-  "script written; waiting for the founder's yes until 25 Dec 07:30 UTC, then it is voiced and painted as written"
+  "script written; waiting for the founder's yes until 25 Dec 07:30 UTC, then it is voiced and painted as written",
+  "audit 6/10, fix first: held, not uploaded (it is a long). Faults: picture-words: Opening visual shows a modern European city tour guide unrelated to winter heating traditions. -> Replace opening visual with footage of traditional winter heating or historical snow settings.; picture-words: Ocean coastline is shown while discussing Ayurvedic texts on winter health. -> Use visuals of ancient manuscripts, sages, or winter indoor shelters.; picture-words: European industrial cotton mill shown instead of traditional Indian cotton carding. -> Display an Indian dhuniya/pinjara using a traditional bow carder.; picture-words: Coastal cliff image shown while discussing Himachal mud houses and NIT Hamirpur. -> Replace with architectural diagrams or photographs of traditional Himalayan mud houses.; picture-words: Coastal cliff image repeats during discussion of Kashmiri Kaangri history. -> Use historical maps, Mughal court art, or archival records of the Kaangri de"
  ],
  "script": {
   "captions": {
@@ -1074,8 +1106,77 @@
   },
   "title": "Bina Bijli Sardi Ka Rahasya: Kaangri Aur Desi Ghar"
  },
- "status": "written",
- "timings": [],
+ "status": "held",
+ "timings": [
+  0.0,
+  8.897,
+  17.733,
+  25.585,
+  34.636,
+  42.928,
+  50.747,
+  58.488,
+  66.76,
+  75.146,
+  81.924,
+  91.091,
+  100.661,
+  108.962,
+  115.881,
+  124.163,
+  133.189,
+  140.649,
+  149.681,
+  158.285,
+  166.903,
+  174.682,
+  183.991,
+  192.366,
+  200.832,
+  210.268,
+  219.01,
+  227.029,
+  236.513,
+  244.08,
+  251.845,
+  260.37,
+  270.442,
+  281.419,
+  290.12,
+  298.727,
+  307.153,
+  315.034,
+  324.732,
+  332.917,
+  340.298,
+  348.566,
+  357.951,
+  365.951,
+  374.33,
+  384.291,
+  392.342,
+  401.734,
+  410.825,
+  420.211,
+  427.9,
+  436.007,
+  444.516,
+  453.499,
+  463.93,
+  471.911,
+  480.63,
+  490.298,
+  498.597,
+  506.958,
+  515.293,
+  523.621,
+  532.127,
+  540.444,
+  549.37,
+  557.363,
+  566.271,
+  575.114
+ ],
  "topic": {
   "allowed_sources": [
    "en.wikipedia.org",
@@ -1096,8 +1197,9 @@
   "target_minutes": 14,
   "title": "100 saal pehle log sardi kaise kaat-te the? Na heater, na geyser",
   "viral": true,
+  "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-22T07:35:47+00:00",
+ "updated": "2026-12-25T09:15:49+00:00",
  "writer": "gemini"
 }

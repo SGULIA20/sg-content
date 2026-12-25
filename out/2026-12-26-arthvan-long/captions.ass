@@ -1,0 +1,423 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,86,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.50,Default,,0,0,0,,Bina bijli aur heater ke,
+Dialogue: 0,0:00:01.50,0:00:03.00,Default,,0,0,0,,log sardi kaise kaat-te the?
+Dialogue: 0,0:00:03.00,0:00:04.69,Default,,0,0,0,,Aaj hum room heater chalate hain,
+Dialogue: 0,0:00:04.69,0:00:05.63,Default,,0,0,0,,geyser kholte hain,
+Dialogue: 0,0:00:05.63,0:00:07.88,Default,,0,0,0,,lekin sadiyon pehle yeh suvidhayein bilkul
+Dialogue: 0,0:00:07.88,0:00:08.45,Default,,0,0,0,,nahi thi.
+Dialogue: 0,0:00:08.90,0:00:10.99,Default,,0,0,0,,Himalaya ki barfili wadiyon mein taapman
+Dialogue: 0,0:00:10.99,0:00:12.74,Default,,0,0,0,,shunya se behad neeche gir jata
+Dialogue: 0,0:00:12.74,0:00:12.91,Default,,0,0,0,,tha.
+Dialogue: 0,0:00:12.91,0:00:14.66,Default,,0,0,0,,Aise mein sadharan kapde aur aam
+Dialogue: 0,0:00:14.66,0:00:16.23,Default,,0,0,0,,aag insaan ko zinda rakhne ke
+Dialogue: 0,0:00:16.23,0:00:17.28,Default,,0,0,0,,liye kafi nahi the.
+Dialogue: 0,0:00:17.73,0:00:19.32,Default,,0,0,0,,Kashmir ke log sardi se bachne
+Dialogue: 0,0:00:19.32,0:00:20.73,Default,,0,0,0,,ke liye kapdon ke andar aag
+Dialogue: 0,0:00:20.73,0:00:21.61,Default,,0,0,0,,lekar ghoomte the.
+Dialogue: 0,0:00:21.61,0:00:23.20,Default,,0,0,0,,Mitti ke ek bartan ko shahtoot
+Dialogue: 0,0:00:23.20,0:00:24.43,Default,,0,0,0,,ki tehniyon se bun kar tayar
+Dialogue: 0,0:00:24.43,0:00:25.14,Default,,0,0,0,,kiya jata tha.
+Dialogue: 0,0:00:25.59,0:00:27.02,Default,,0,0,0,,Is bartan ko kaangri kehte hain,
+Dialogue: 0,0:00:27.02,0:00:28.77,Default,,0,0,0,,jisme dehkte koyle bhare hote the.
+Dialogue: 0,0:00:28.77,0:00:30.52,Default,,0,0,0,,Western Australian Museum ke mutabiq,
+Dialogue: 0,0:00:30.52,0:00:32.12,Default,,0,0,0,,yeh chhota bartan kapdon ke bheetar
+Dialogue: 0,0:00:32.12,0:00:34.03,Default,,0,0,0,,lagbhag 150 degree tak garmi deta
+Dialogue: 0,0:00:34.03,0:00:34.19,Default,,0,0,0,,tha.
+Dialogue: 0,0:00:34.64,0:00:36.38,Default,,0,0,0,,Pheran naam ke dheele woolen kurte
+Dialogue: 0,0:00:36.38,0:00:37.95,Default,,0,0,0,,ke neeche yeh aag ghanton chalti
+Dialogue: 0,0:00:37.95,0:00:38.47,Default,,0,0,0,,rehti thi.
+Dialogue: 0,0:00:38.47,0:00:39.69,Default,,0,0,0,,Log barf par chalte hue bhi
+Dialogue: 0,0:00:39.69,0:00:41.43,Default,,0,0,0,,apne badan ko garam rakhne mein
+Dialogue: 0,0:00:41.43,0:00:42.48,Default,,0,0,0,,kamyab ho jate the.
+Dialogue: 0,0:00:42.93,0:00:44.16,Default,,0,0,0,,Lekin yeh garmi sirf aag par
+Dialogue: 0,0:00:44.16,0:00:44.92,Default,,0,0,0,,nirbhar nahi thi,
+Dialogue: 0,0:00:44.92,0:00:46.61,Default,,0,0,0,,balki purane makaan bhi kamaal ke
+Dialogue: 0,0:00:46.61,0:00:46.77,Default,,0,0,0,,the.
+Dialogue: 0,0:00:46.77,0:00:48.61,Default,,0,0,0,,Pahadi ilaqon mein ghar aise bante
+Dialogue: 0,0:00:48.61,0:00:49.99,Default,,0,0,0,,the jo kudrati dhang se garam
+Dialogue: 0,0:00:49.99,0:00:50.30,Default,,0,0,0,,rahein.
+Dialogue: 0,0:00:50.75,0:00:52.45,Default,,0,0,0,,Kullu aur Shimla ki kath-kuni shaili
+Dialogue: 0,0:00:52.45,0:00:54.16,Default,,0,0,0,,mein bane gharon ki banawat behad
+Dialogue: 0,0:00:54.16,0:00:54.78,Default,,0,0,0,,anokhi thi.
+Dialogue: 0,0:00:54.78,0:00:56.33,Default,,0,0,0,,Wahan patthar aur lakdi ko jodkar
+Dialogue: 0,0:00:56.33,0:00:58.04,Default,,0,0,0,,moti deewarein khadi ki jati thi.
+Dialogue: 0,0:00:58.49,0:01:00.15,Default,,0,0,0,,In gharon ke sabse nichle hisse
+Dialogue: 0,0:01:00.15,0:01:01.48,Default,,0,0,0,,mein gaay aur bhedon ko baandha
+Dialogue: 0,0:01:01.48,0:01:01.98,Default,,0,0,0,,jata tha.
+Dialogue: 0,0:01:01.98,0:01:03.98,Default,,0,0,0,,Janwaron ke sharir ki kudrati garmi
+Dialogue: 0,0:01:03.98,0:01:05.64,Default,,0,0,0,,dheere dheere upar ke kamron tak
+Dialogue: 0,0:01:05.64,0:01:06.31,Default,,0,0,0,,pahunchti thi.
+Dialogue: 0,0:01:06.76,0:01:07.97,Default,,0,0,0,,Bina kisi heater ke,
+Dialogue: 0,0:01:07.97,0:01:09.52,Default,,0,0,0,,pashuon ki saans aur garmi pure
+Dialogue: 0,0:01:09.52,0:01:11.42,Default,,0,0,0,,makaan ko sheetal lehar se bachati
+Dialogue: 0,0:01:11.42,0:01:11.59,Default,,0,0,0,,thi.
+Dialogue: 0,0:01:11.59,0:01:13.32,Default,,0,0,0,,Yeh dhang hazaron saal ke anubhav
+Dialogue: 0,0:01:13.32,0:01:14.70,Default,,0,0,0,,aur samajh se viksit hua tha.
+Dialogue: 0,0:01:15.15,0:01:16.65,Default,,0,0,0,,Lekin sawal yeh hai ki hamare
+Dialogue: 0,0:01:16.65,0:01:18.01,Default,,0,0,0,,granthon mein sardi se ladne ke
+Dialogue: 0,0:01:18.01,0:01:18.91,Default,,0,0,0,,kya niyam likhe gaye the?
+Dialogue: 0,0:01:18.91,0:01:20.42,Default,,0,0,0,,Ayurveda ke rishiyon ne is mausam
+Dialogue: 0,0:01:20.42,0:01:21.47,Default,,0,0,0,,ke liye kya sujhav diye the?
+Dialogue: 0,0:01:21.92,0:01:24.23,Default,,0,0,0,,Charaka Samhita ke Sutrasthana ke adhyay
+Dialogue: 0,0:01:24.23,0:01:26.04,Default,,0,0,0,,6 mein hemanta ritu yaani sardi
+Dialogue: 0,0:01:26.04,0:01:27.02,Default,,0,0,0,,ke niyam bataye gaye hain.
+Dialogue: 0,0:01:27.02,0:01:28.67,Default,,0,0,0,,Wahan likha hai ki thandi hawa
+Dialogue: 0,0:01:28.67,0:01:30.15,Default,,0,0,0,,sharir ki aag ko bheetar samet
+Dialogue: 0,0:01:30.15,0:01:30.64,Default,,0,0,0,,leti hai.
+Dialogue: 0,0:01:31.09,0:01:32.75,Default,,0,0,0,,Rishi Charaka ne sujhaya tha ki
+Dialogue: 0,0:01:32.75,0:01:34.41,Default,,0,0,0,,sardi ke mausam mein aisi jagah
+Dialogue: 0,0:01:34.41,0:01:36.23,Default,,0,0,0,,rahein jahan thandi hawayein na aati
+Dialogue: 0,0:01:36.23,0:01:36.40,Default,,0,0,0,,hon.
+Dialogue: 0,0:01:36.40,0:01:38.22,Default,,0,0,0,,Bhoo-garbh yaani zameen ke bheetar bane
+Dialogue: 0,0:01:38.22,0:01:40.21,Default,,0,0,0,,kamre sabse surakshit maane jate the.
+Dialogue: 0,0:01:40.66,0:01:42.82,Default,,0,0,0,,Sushruta Samhita ke Sutrasthana ke adhyay
+Dialogue: 0,0:01:42.82,0:01:44.05,Default,,0,0,0,,6 mein bhi sheetal hawa se
+Dialogue: 0,0:01:44.05,0:01:45.43,Default,,0,0,0,,bachne ki seedhi salah di gayi
+Dialogue: 0,0:01:45.43,0:01:45.59,Default,,0,0,0,,hai.
+Dialogue: 0,0:01:45.59,0:01:47.13,Default,,0,0,0,,Garam paani se snan aur surakshit
+Dialogue: 0,0:01:47.13,0:01:48.51,Default,,0,0,0,,kaksh ko zaroori bataya gaya hai.
+Dialogue: 0,0:01:48.96,0:01:50.58,Default,,0,0,0,,Purane samay mein log bhojan ke
+Dialogue: 0,0:01:50.58,0:01:52.20,Default,,0,0,0,,zariye sharir ko bheetar se garam
+Dialogue: 0,0:01:52.20,0:01:52.68,Default,,0,0,0,,rakhte the.
+Dialogue: 0,0:01:52.68,0:01:53.81,Default,,0,0,0,,Til aur gud ka prayog sardi
+Dialogue: 0,0:01:53.81,0:01:54.95,Default,,0,0,0,,aate hi har ghar mein badh
+Dialogue: 0,0:01:54.95,0:01:55.43,Default,,0,0,0,,jata tha.
+Dialogue: 0,0:01:55.88,0:01:57.11,Default,,0,0,0,,Vigyan kehta hai ki til mein
+Dialogue: 0,0:01:57.11,0:01:58.80,Default,,0,0,0,,maujood poshak tatva aur iron sharir
+Dialogue: 0,0:01:58.80,0:02:00.03,Default,,0,0,0,,mein garmi paida karte hain.
+Dialogue: 0,0:02:00.03,0:02:01.56,Default,,0,0,0,,Yeh sasta aur desi nuskha pichhli
+Dialogue: 0,0:02:01.56,0:02:02.94,Default,,0,0,0,,kai sadiyon se har parivar ka
+Dialogue: 0,0:02:02.94,0:02:03.71,Default,,0,0,0,,sahara raha.
+Dialogue: 0,0:02:04.16,0:02:05.88,Default,,0,0,0,,Subah subah baajre ki roti,
+Dialogue: 0,0:02:05.88,0:02:07.40,Default,,0,0,0,,desi ghee aur gud khana koi
+Dialogue: 0,0:02:07.40,0:02:08.16,Default,,0,0,0,,riwaj nahi,
+Dialogue: 0,0:02:08.16,0:02:09.69,Default,,0,0,0,,balki jine ka sadhan tha.
+Dialogue: 0,0:02:09.69,0:02:11.21,Default,,0,0,0,,Is khorak se din bhar kheton
+Dialogue: 0,0:02:11.21,0:02:12.74,Default,,0,0,0,,mein thand se lada jata tha.
+Dialogue: 0,0:02:13.19,0:02:14.52,Default,,0,0,0,,Raat ko sardi se bachne ke
+Dialogue: 0,0:02:14.52,0:02:15.86,Default,,0,0,0,,liye rui ki moti razai har
+Dialogue: 0,0:02:15.86,0:02:16.86,Default,,0,0,0,,ghar ki shaan hoti thi.
+Dialogue: 0,0:02:16.86,0:02:18.03,Default,,0,0,0,,Par rui ki razai ko har
+Dialogue: 0,0:02:18.03,0:02:20.03,Default,,0,0,0,,saal dhoondhkar dobara theek karwana padta
+Dialogue: 0,0:02:20.03,0:02:20.20,Default,,0,0,0,,tha.
+Dialogue: 0,0:02:20.65,0:02:22.84,Default,,0,0,0,,Galiyon mein dhuniya yaani pinjara ghoomta
+Dialogue: 0,0:02:22.84,0:02:24.30,Default,,0,0,0,,tha jo ek kaman jaisa taar
+Dialogue: 0,0:02:24.30,0:02:25.21,Default,,0,0,0,,lekar chalta tha.
+Dialogue: 0,0:02:25.21,0:02:26.67,Default,,0,0,0,,Is taar ki jhankriti se rui
+Dialogue: 0,0:02:26.67,0:02:28.68,Default,,0,0,0,,ke reshe khilkar halki hawa samet
+Dialogue: 0,0:02:28.68,0:02:29.23,Default,,0,0,0,,lete the.
+Dialogue: 0,0:02:29.68,0:02:31.42,Default,,0,0,0,,Rui ke bheetar phansi wahi hawa
+Dialogue: 0,0:02:31.42,0:02:32.80,Default,,0,0,0,,thand ko bahar rokti thi aur
+Dialogue: 0,0:02:32.80,0:02:34.19,Default,,0,0,0,,garmi ko andar bandhti thi.
+Dialogue: 0,0:02:34.19,0:02:35.93,Default,,0,0,0,,Yeh desi vigyan har aam parivar
+Dialogue: 0,0:02:35.93,0:02:37.66,Default,,0,0,0,,ko bina bijli ke sukoon deta
+Dialogue: 0,0:02:37.66,0:02:37.84,Default,,0,0,0,,tha.
+Dialogue: 0,0:02:38.28,0:02:39.71,Default,,0,0,0,,Lekin kya sirf razai aur til
+Dialogue: 0,0:02:39.71,0:02:40.95,Default,,0,0,0,,se sardi kat jati thi?
+Dialogue: 0,0:02:40.95,0:02:43.26,Default,,0,0,0,,Asli chamatkar un purani deewaron aur
+Dialogue: 0,0:02:43.26,0:02:44.85,Default,,0,0,0,,farsh ke bheetar chhupe vigyan mein
+Dialogue: 0,0:02:44.85,0:02:45.03,Default,,0,0,0,,tha,
+Dialogue: 0,0:02:45.03,0:02:46.45,Default,,0,0,0,,jise aaj hum bhool chuke hain.
+Dialogue: 0,0:02:46.90,0:02:48.37,Default,,0,0,0,,Purane gaon mein mitti ke ghar
+Dialogue: 0,0:02:48.37,0:02:49.83,Default,,0,0,0,,sardi ke mausam mein aam cement
+Dialogue: 0,0:02:49.83,0:02:51.63,Default,,0,0,0,,ke makaano se zyada garam rehte
+Dialogue: 0,0:02:51.63,0:02:51.79,Default,,0,0,0,,the.
+Dialogue: 0,0:02:51.79,0:02:53.42,Default,,0,0,0,,Mitti ki moti deewarein din bhar
+Dialogue: 0,0:02:53.42,0:02:54.23,Default,,0,0,0,,dhoop ko sokhti thi.
+Dialogue: 0,0:02:54.68,0:02:57.21,Default,,0,0,0,,National Institute of Technology Hamirpur ne
+Dialogue: 0,0:02:57.21,0:02:59.43,Default,,0,0,0,,pahadon ke 130 paramparik gharon ki
+Dialogue: 0,0:02:59.43,0:02:59.75,Default,,0,0,0,,jaanch ki.
+Dialogue: 0,0:02:59.75,0:03:01.33,Default,,0,0,0,,Vigyanikon ne paya ki mitti ki
+Dialogue: 0,0:03:01.33,0:03:03.07,Default,,0,0,0,,moti deewarein taapman ko sthir banaye
+Dialogue: 0,0:03:03.07,0:03:03.54,Default,,0,0,0,,rakhti hain.
+Dialogue: 0,0:03:03.99,0:03:05.34,Default,,0,0,0,,Din ki dhoop mitti mein dakhil
+Dialogue: 0,0:03:05.34,0:03:06.69,Default,,0,0,0,,hoti thi aur raat ke samay
+Dialogue: 0,0:03:06.69,0:03:08.54,Default,,0,0,0,,wahi garmi kamre ke bheetar aati
+Dialogue: 0,0:03:08.54,0:03:08.71,Default,,0,0,0,,thi.
+Dialogue: 0,0:03:08.71,0:03:10.23,Default,,0,0,0,,Is asar se bahar barf padne
+Dialogue: 0,0:03:10.23,0:03:11.75,Default,,0,0,0,,par bhi andar kamra theek rehta
+Dialogue: 0,0:03:11.75,0:03:11.92,Default,,0,0,0,,tha.
+Dialogue: 0,0:03:12.37,0:03:14.00,Default,,0,0,0,,Kashmir mein isse bhi aage badhkar
+Dialogue: 0,0:03:14.00,0:03:15.47,Default,,0,0,0,,farsh ke neeche aag jalane ki
+Dialogue: 0,0:03:15.47,0:03:16.95,Default,,0,0,0,,anokhi vidhi khoji gayi thi.
+Dialogue: 0,0:03:16.95,0:03:18.58,Default,,0,0,0,,Is shaili ko hamam kaha jata
+Dialogue: 0,0:03:18.58,0:03:18.75,Default,,0,0,0,,hai,
+Dialogue: 0,0:03:18.75,0:03:20.22,Default,,0,0,0,,jo shahi dhang se banaya jata
+Dialogue: 0,0:03:20.22,0:03:20.38,Default,,0,0,0,,tha.
+Dialogue: 0,0:03:20.83,0:03:22.81,Default,,0,0,0,,Saal 2021 mein prasiddh sanstha MIT
+Dialogue: 0,0:03:22.81,0:03:24.79,Default,,0,0,0,,ke shodh-kartao ne Kashmiri hamam par
+Dialogue: 0,0:03:24.79,0:03:25.68,Default,,0,0,0,,gehri research ki.
+Dialogue: 0,0:03:25.68,0:03:27.66,Default,,0,0,0,,Unhone dekha ki choone ke patthar
+Dialogue: 0,0:03:27.66,0:03:29.28,Default,,0,0,0,,ke farsh ke neeche lakdi jalayi
+Dialogue: 0,0:03:29.28,0:03:29.82,Default,,0,0,0,,jati thi.
+Dialogue: 0,0:03:30.27,0:03:31.76,Default,,0,0,0,,Farsh ke bheetar khokhli jagah se
+Dialogue: 0,0:03:31.76,0:03:33.75,Default,,0,0,0,,nikalne wali garmi pure kamre ke
+Dialogue: 0,0:03:33.75,0:03:35.24,Default,,0,0,0,,patthar ko garam kar deti thi.
+Dialogue: 0,0:03:35.24,0:03:36.74,Default,,0,0,0,,Log usi garam farsh par baithkar
+Dialogue: 0,0:03:36.74,0:03:38.39,Default,,0,0,0,,baraf ke mausam mein aaram karte
+Dialogue: 0,0:03:38.39,0:03:38.56,Default,,0,0,0,,the.
+Dialogue: 0,0:03:39.01,0:03:40.37,Default,,0,0,0,,Nahane ke liye subah kuein ka
+Dialogue: 0,0:03:40.37,0:03:41.89,Default,,0,0,0,,paani nikalna bhi ek gajab ka
+Dialogue: 0,0:03:41.89,0:03:42.79,Default,,0,0,0,,anubhav hota tha.
+Dialogue: 0,0:03:42.79,0:03:44.01,Default,,0,0,0,,Koyle ke bina bhi kuein se
+Dialogue: 0,0:03:44.01,0:03:45.82,Default,,0,0,0,,nikla taaza paani sardi mein gunguna
+Dialogue: 0,0:03:45.82,0:03:46.58,Default,,0,0,0,,mehsoos hota tha.
+Dialogue: 0,0:03:47.03,0:03:49.41,Default,,0,0,0,,USGS ke hydrogeological data ke anusaar,
+Dialogue: 0,0:03:49.41,0:03:50.95,Default,,0,0,0,,zameen ke bheetar ka paani saal
+Dialogue: 0,0:03:50.95,0:03:52.31,Default,,0,0,0,,bhar lagbhag ek hi taapman par
+Dialogue: 0,0:03:52.31,0:03:52.82,Default,,0,0,0,,rehta hai.
+Dialogue: 0,0:03:52.82,0:03:54.53,Default,,0,0,0,,Bahar ki hawa thandi hone se
+Dialogue: 0,0:03:54.53,0:03:56.06,Default,,0,0,0,,wahi paani garam lagta hai.
+Dialogue: 0,0:03:56.51,0:03:57.70,Default,,0,0,0,,Kuein aur baoli ke paani se
+Dialogue: 0,0:03:57.70,0:03:59.18,Default,,0,0,0,,log subah subah asani se snan
+Dialogue: 0,0:03:59.18,0:03:59.78,Default,,0,0,0,,kar lete the.
+Dialogue: 0,0:03:59.78,0:04:01.11,Default,,0,0,0,,Kudrat ne har mausam se ladne
+Dialogue: 0,0:04:01.11,0:04:02.74,Default,,0,0,0,,ka intezam zameen ke andar pehle
+Dialogue: 0,0:04:02.74,0:04:03.63,Default,,0,0,0,,se hi kar rakha tha.
+Dialogue: 0,0:04:04.08,0:04:06.00,Default,,0,0,0,,Lekin kya yeh saari takneek hamari
+Dialogue: 0,0:04:06.00,0:04:06.52,Default,,0,0,0,,apni thi,
+Dialogue: 0,0:04:06.52,0:04:07.56,Default,,0,0,0,,ya bahar se aayi thi?
+Dialogue: 0,0:04:07.56,0:04:09.65,Default,,0,0,0,,Kaangri ki shuruat ko lekar itihaskar
+Dialogue: 0,0:04:09.65,0:04:11.40,Default,,0,0,0,,aapas mein kyon ulajhte rahe hain?
+Dialogue: 0,0:04:11.84,0:04:13.46,Default,,0,0,0,,Kaangri ko lekar ek bada vivad
+Dialogue: 0,0:04:13.46,0:04:14.91,Default,,0,0,0,,chhid gaya jab angrez lekhakon ne
+Dialogue: 0,0:04:14.91,0:04:16.04,Default,,0,0,0,,is par kitaabein likhi.
+Dialogue: 0,0:04:16.04,0:04:17.66,Default,,0,0,0,,Angrez afsaron ka kehna tha ki
+Dialogue: 0,0:04:17.66,0:04:19.11,Default,,0,0,0,,yeh aag ka bartan Italy se
+Dialogue: 0,0:04:19.11,0:04:19.92,Default,,0,0,0,,Kashmir laya gaya tha.
+Dialogue: 0,0:04:20.37,0:04:22.12,Default,,0,0,0,,Unka daawa tha ki Mughal badshah
+Dialogue: 0,0:04:22.12,0:04:24.39,Default,,0,0,0,,Akbar ke samay Italian karigar Kashmir
+Dialogue: 0,0:04:24.39,0:04:26.32,Default,,0,0,0,,aaye the aur unhone scaldino sikhaya.
+Dialogue: 0,0:04:26.32,0:04:28.59,Default,,0,0,0,,Lekin Bharatiya itihaskar aur vidwan is
+Dialogue: 0,0:04:28.59,0:04:29.99,Default,,0,0,0,,baat ko bilkul nahi maante.
+Dialogue: 0,0:04:30.44,0:04:32.93,Default,,0,0,0,,Aurel Stein jaise bhasha-vigyaniyon ne bataya
+Dialogue: 0,0:04:32.93,0:04:35.61,Default,,0,0,0,,ki Kalhana ki Rajatarangini mein iska
+Dialogue: 0,0:04:35.61,0:04:36.95,Default,,0,0,0,,zikr pehle se maujood hai.
+Dialogue: 0,0:04:36.95,0:04:39.06,Default,,0,0,0,,Saal 1148 mein likhi is pustak
+Dialogue: 0,0:04:39.06,0:04:40.78,Default,,0,0,0,,mein hasantika shabd ka prayog hua
+Dialogue: 0,0:04:40.78,0:04:40.97,Default,,0,0,0,,tha.
+Dialogue: 0,0:04:41.42,0:04:43.16,Default,,0,0,0,,Kavi Mankha ne lagbhag saal 1150
+Dialogue: 0,0:04:43.16,0:04:45.18,Default,,0,0,0,,ke Srikanthacharita mein hasantika ko har
+Dialogue: 0,0:04:45.18,0:04:46.20,Default,,0,0,0,,roz ka saathi bataya tha.
+Dialogue: 0,0:04:46.20,0:04:47.21,Default,,0,0,0,,Iska arth tha ki haath mein
+Dialogue: 0,0:04:47.21,0:04:48.66,Default,,0,0,0,,le jaane wala aag ka katora
+Dialogue: 0,0:04:48.66,0:04:49.67,Default,,0,0,0,,wahan hamesha se tha.
+Dialogue: 0,0:04:50.12,0:04:52.24,Default,,0,0,0,,Abu'l-Fazl ne Ain-i-Akbari mein likha tha
+Dialogue: 0,0:04:52.24,0:04:53.87,Default,,0,0,0,,ki Kashmir ki sardi Hindustan mein
+Dialogue: 0,0:04:53.87,0:04:55.01,Default,,0,0,0,,sabse kathin hoti hai.
+Dialogue: 0,0:04:55.01,0:04:56.32,Default,,0,0,0,,Wahan ke log vishesh aag aur
+Dialogue: 0,0:04:56.32,0:04:57.79,Default,,0,0,0,,garam kapdon se hi zinda reh
+Dialogue: 0,0:04:57.79,0:04:58.28,Default,,0,0,0,,paate the.
+Dialogue: 0,0:04:58.73,0:05:00.60,Default,,0,0,0,,Sadiyon purane praman batate hain ki
+Dialogue: 0,0:05:00.60,0:05:02.17,Default,,0,0,0,,yeh aag ka pyala kisi videshi
+Dialogue: 0,0:05:02.17,0:05:03.26,Default,,0,0,0,,nakal ki den nahi tha.
+Dialogue: 0,0:05:03.26,0:05:04.67,Default,,0,0,0,,Yeh Himalaya ke aam logon ki
+Dialogue: 0,0:05:04.67,0:05:06.39,Default,,0,0,0,,zaroorat se nikli ek shandar desi
+Dialogue: 0,0:05:06.39,0:05:06.70,Default,,0,0,0,,khoj thi.
+Dialogue: 0,0:05:07.15,0:05:08.37,Default,,0,0,0,,Shahtoot aur bed ki tehniyon ko
+Dialogue: 0,0:05:08.37,0:05:10.03,Default,,0,0,0,,paani mein ubaal kar lachila banaya
+Dialogue: 0,0:05:10.03,0:05:10.49,Default,,0,0,0,,jata tha.
+Dialogue: 0,0:05:10.49,0:05:11.85,Default,,0,0,0,,Fir mitti ke kundal ke chaaron
+Dialogue: 0,0:05:11.85,0:05:13.37,Default,,0,0,0,,taraf behad sundar dhang se bunti
+Dialogue: 0,0:05:13.37,0:05:14.58,Default,,0,0,0,,hui jaali banayi jati thi.
+Dialogue: 0,0:05:15.03,0:05:16.06,Default,,0,0,0,,Gareeb ho ya ameer,
+Dialogue: 0,0:05:16.06,0:05:17.77,Default,,0,0,0,,har kashmiri ke paas apni niji
+Dialogue: 0,0:05:17.77,0:05:18.97,Default,,0,0,0,,kaangri zaroor hoti thi.
+Dialogue: 0,0:05:18.97,0:05:20.51,Default,,0,0,0,,Dulhan ki vidaai ke samay bhi
+Dialogue: 0,0:05:20.51,0:05:22.57,Default,,0,0,0,,sundar naqqashi wali kaangri dena ek
+Dialogue: 0,0:05:22.57,0:05:24.28,Default,,0,0,0,,pavitra shagun mana jata tha.
+Dialogue: 0,0:05:24.73,0:05:26.47,Default,,0,0,0,,Bahar chahe kitni bhi baraf giri
+Dialogue: 0,0:05:26.47,0:05:26.63,Default,,0,0,0,,ho,
+Dialogue: 0,0:05:26.63,0:05:28.05,Default,,0,0,0,,kaangri ke dum par bazaaron mein
+Dialogue: 0,0:05:28.05,0:05:29.15,Default,,0,0,0,,chahal-pahal rehti thi.
+Dialogue: 0,0:05:29.15,0:05:30.73,Default,,0,0,0,,Log pheran ke bheetar ise sambhal
+Dialogue: 0,0:05:30.73,0:05:32.31,Default,,0,0,0,,kar ghanton aapas mein gupshup karte
+Dialogue: 0,0:05:32.31,0:05:32.47,Default,,0,0,0,,the.
+Dialogue: 0,0:05:32.92,0:05:34.57,Default,,0,0,0,,Lekin band kamron mein aag jalane
+Dialogue: 0,0:05:34.57,0:05:36.22,Default,,0,0,0,,ka ek behad bhayanak aur andhera
+Dialogue: 0,0:05:36.22,0:05:36.88,Default,,0,0,0,,pehlu bhi tha.
+Dialogue: 0,0:05:36.88,0:05:38.36,Default,,0,0,0,,Kya hamare purvaj is aag se
+Dialogue: 0,0:05:38.36,0:05:39.85,Default,,0,0,0,,hamesha surakshit rehte the?
+Dialogue: 0,0:05:40.30,0:05:41.93,Default,,0,0,0,,Uttar Bharat ke maidaano mein thand
+Dialogue: 0,0:05:41.93,0:05:43.72,Default,,0,0,0,,aate hi koyle ki angeethi kamron
+Dialogue: 0,0:05:43.72,0:05:44.70,Default,,0,0,0,,mein rakhi jati thi.
+Dialogue: 0,0:05:44.70,0:05:46.32,Default,,0,0,0,,Par band kamre mein koyla jalana
+Dialogue: 0,0:05:46.32,0:05:47.95,Default,,0,0,0,,ek khamosh maut ko bulawa dena
+Dialogue: 0,0:05:47.95,0:05:48.12,Default,,0,0,0,,tha.
+Dialogue: 0,0:05:48.57,0:05:49.60,Default,,0,0,0,,AIIMS ke ek naye shodh ne
+Dialogue: 0,0:05:49.60,0:05:51.66,Default,,0,0,0,,bataya ki carbon monoxide se hone
+Dialogue: 0,0:05:51.66,0:05:53.55,Default,,0,0,0,,wali 95 percent mautein sardi mein
+Dialogue: 0,0:05:53.55,0:05:54.06,Default,,0,0,0,,hoti hain.
+Dialogue: 0,0:05:54.06,0:05:55.61,Default,,0,0,0,,Band kamron mein angeethi ka dhuan
+Dialogue: 0,0:05:55.61,0:05:57.50,Default,,0,0,0,,aam parivaron par bhari padta tha.
+Dialogue: 0,0:05:57.95,0:05:59.34,Default,,0,0,0,,Raat ko darwaze band karke soye
+Dialogue: 0,0:05:59.34,0:06:01.03,Default,,0,0,0,,parivar subah kabhi jaag hi nahi
+Dialogue: 0,0:06:01.03,0:06:01.50,Default,,0,0,0,,paate the.
+Dialogue: 0,0:06:01.50,0:06:03.50,Default,,0,0,0,,Purane samay mein bina ventilation ke
+Dialogue: 0,0:06:03.50,0:06:04.73,Default,,0,0,0,,aag jalane se saal dar saal
+Dialogue: 0,0:06:04.73,0:06:05.50,Default,,0,0,0,,haadse hote the.
+Dialogue: 0,0:06:05.95,0:06:07.63,Default,,0,0,0,,Kaangri ke lagatar istemaal ka bhi
+Dialogue: 0,0:06:07.63,0:06:09.15,Default,,0,0,0,,sharir par behad gehra aur dardnak
+Dialogue: 0,0:06:09.15,0:06:09.92,Default,,0,0,0,,asar padta tha.
+Dialogue: 0,0:06:09.92,0:06:11.29,Default,,0,0,0,,Garam mitti ke bartan ko pet
+Dialogue: 0,0:06:11.29,0:06:12.81,Default,,0,0,0,,aur jaanghon se satakar rakhne se
+Dialogue: 0,0:06:12.81,0:06:13.88,Default,,0,0,0,,chamdi jalne lagti thi.
+Dialogue: 0,0:06:14.33,0:06:16.19,Default,,0,0,0,,Doctor William Jackson Elmslie ne saal
+Dialogue: 0,0:06:16.19,0:06:18.43,Default,,0,0,0,,1866 mein pehli baar kaangri cancer
+Dialogue: 0,0:06:18.43,0:06:19.18,Default,,0,0,0,,ki pehchan ki.
+Dialogue: 0,0:06:19.18,0:06:21.04,Default,,0,0,0,,Lagatar aag ki garmi se twacha
+Dialogue: 0,0:06:21.04,0:06:23.28,Default,,0,0,0,,ki koshikayein dheere dheere kharab hone
+Dialogue: 0,0:06:23.28,0:06:23.84,Default,,0,0,0,,lagti thi.
+Dialogue: 0,0:06:24.29,0:06:25.87,Default,,0,0,0,,Doctor Theodore Maxwell ne baad mein
+Dialogue: 0,0:06:25.87,0:06:27.62,Default,,0,0,0,,is bimaari ki pushti apni report
+Dialogue: 0,0:06:27.62,0:06:27.93,Default,,0,0,0,,mein ki.
+Dialogue: 0,0:06:27.93,0:06:29.36,Default,,0,0,0,,Sardi se bachne ki wahi aag
+Dialogue: 0,0:06:29.36,0:06:30.94,Default,,0,0,0,,logon ke sharir mein ghamasan rog
+Dialogue: 0,0:06:30.94,0:06:31.89,Default,,0,0,0,,paida kar rahi thi.
+Dialogue: 0,0:06:32.34,0:06:34.35,Default,,0,0,0,,Gharon ke bheetar jama hone wala
+Dialogue: 0,0:06:34.35,0:06:36.18,Default,,0,0,0,,dhuan bujurgon aur bachhon ke phephdon
+Dialogue: 0,0:06:36.18,0:06:37.27,Default,,0,0,0,,ko kamzor karta tha.
+Dialogue: 0,0:06:37.27,0:06:38.55,Default,,0,0,0,,Raat bhar dhuen mein saans lene
+Dialogue: 0,0:06:38.55,0:06:40.01,Default,,0,0,0,,se aam logon ki umar par
+Dialogue: 0,0:06:40.01,0:06:41.29,Default,,0,0,0,,bura asar padta tha.
+Dialogue: 0,0:06:41.73,0:06:43.69,Default,,0,0,0,,Itihas ki purani kitabon mein in
+Dialogue: 0,0:06:43.69,0:06:45.32,Default,,0,0,0,,bimaariyon aur mauton ka koi pakka
+Dialogue: 0,0:06:45.32,0:06:46.30,Default,,0,0,0,,hisaab darj nahi hai.
+Dialogue: 0,0:06:46.30,0:06:48.09,Default,,0,0,0,,Humein sirf unke desi upaay dikhte
+Dialogue: 0,0:06:48.09,0:06:48.25,Default,,0,0,0,,hain,
+Dialogue: 0,0:06:48.25,0:06:50.05,Default,,0,0,0,,par unki kathinaiyan pardo ke peeche
+Dialogue: 0,0:06:50.05,0:06:50.37,Default,,0,0,0,,chhip gayi.
+Dialogue: 0,0:06:50.82,0:06:52.79,Default,,0,0,0,,Sardi ka muqabla aasan nahi tha,
+Dialogue: 0,0:06:52.79,0:06:54.22,Default,,0,0,0,,yeh har roz zinda rehne ki
+Dialogue: 0,0:06:54.22,0:06:55.29,Default,,0,0,0,,ek kadi ladai thi.
+Dialogue: 0,0:06:55.29,0:06:56.54,Default,,0,0,0,,Log aag aur kapdon ke beech
+Dialogue: 0,0:06:56.54,0:06:59.58,Default,,0,0,0,,santulan banakar jaise-taise barfili raatein kaat-te
+Dialogue: 0,0:06:59.58,0:06:59.76,Default,,0,0,0,,the.
+Dialogue: 0,0:07:00.21,0:07:01.80,Default,,0,0,0,,Lekin itni mushkilon ke bawajood,
+Dialogue: 0,0:07:01.80,0:07:03.40,Default,,0,0,0,,kya yeh purani paramparayein aaj bhi
+Dialogue: 0,0:07:03.40,0:07:04.84,Default,,0,0,0,,hamare kisi kaam aa sakti hain?
+Dialogue: 0,0:07:04.84,0:07:06.29,Default,,0,0,0,,Vigyan aaj in desi tareeqon ke
+Dialogue: 0,0:07:06.29,0:07:07.45,Default,,0,0,0,,baare mein kya keh raha hai?
+Dialogue: 0,0:07:07.90,0:07:09.31,Default,,0,0,0,,Aaj bijli ke heater aur geyser
+Dialogue: 0,0:07:09.31,0:07:11.02,Default,,0,0,0,,ne hamari zindagi ko aasan aur
+Dialogue: 0,0:07:11.02,0:07:12.12,Default,,0,0,0,,aaramdeh bana diya hai.
+Dialogue: 0,0:07:12.12,0:07:13.84,Default,,0,0,0,,Lekin is aaraam ke badle hamare
+Dialogue: 0,0:07:13.84,0:07:15.40,Default,,0,0,0,,bijli ke bil aasmaan chhoone lage
+Dialogue: 0,0:07:15.40,0:07:15.56,Default,,0,0,0,,hain.
+Dialogue: 0,0:07:16.01,0:07:17.56,Default,,0,0,0,,Gharon ko sardi mein garam rakhne
+Dialogue: 0,0:07:17.56,0:07:19.11,Default,,0,0,0,,ke liye architect wapas mitti aur
+Dialogue: 0,0:07:19.11,0:07:20.35,Default,,0,0,0,,dhoop ki taraf dekh rahe hain.
+Dialogue: 0,0:07:20.35,0:07:22.36,Default,,0,0,0,,Passive solar design wahi purana niyam
+Dialogue: 0,0:07:22.36,0:07:24.07,Default,,0,0,0,,hai jo hamare bujurg apnate the.
+Dialogue: 0,0:07:24.52,0:07:26.61,Default,,0,0,0,,Saal 1912 ke dastawez batate hain
+Dialogue: 0,0:07:26.61,0:07:27.90,Default,,0,0,0,,ki rui ki dhunai se razai
+Dialogue: 0,0:07:27.90,0:07:29.35,Default,,0,0,0,,ki garmi kayi guna badh jati
+Dialogue: 0,0:07:29.35,0:07:29.51,Default,,0,0,0,,thi.
+Dialogue: 0,0:07:29.51,0:07:30.63,Default,,0,0,0,,Aaj bhi gaon aur shehron mein
+Dialogue: 0,0:07:30.63,0:07:32.57,Default,,0,0,0,,sardiyan aate hi dhuniye aawaz lagane
+Dialogue: 0,0:07:32.57,0:07:33.05,Default,,0,0,0,,lagte hain.
+Dialogue: 0,0:07:33.50,0:07:35.22,Default,,0,0,0,,Kashmir ke shahar Srinagar mein aaj
+Dialogue: 0,0:07:35.22,0:07:37.29,Default,,0,0,0,,bhi hazaaron karigar sardi aane se
+Dialogue: 0,0:07:37.29,0:07:38.49,Default,,0,0,0,,pehle kaangri bunte hain.
+Dialogue: 0,0:07:38.49,0:07:40.38,Default,,0,0,0,,Charak ke mutabiq 66 degree tak
+Dialogue: 0,0:07:40.38,0:07:42.10,Default,,0,0,0,,garmi dene wali kaangri aaj bhi
+Dialogue: 0,0:07:42.10,0:07:43.48,Default,,0,0,0,,wahan har ghar mein milti hai.
+Dialogue: 0,0:07:43.93,0:07:45.44,Default,,0,0,0,,Pahadi ilaqon mein log aaj bhi
+Dialogue: 0,0:07:45.44,0:07:46.64,Default,,0,0,0,,dhoop aate hi aangan mein khaat
+Dialogue: 0,0:07:46.64,0:07:47.55,Default,,0,0,0,,bichhakar baithte hain.
+Dialogue: 0,0:07:47.55,0:07:48.90,Default,,0,0,0,,Yeh dhoop sirf garmi nahi deti,
+Dialogue: 0,0:07:48.90,0:07:50.56,Default,,0,0,0,,balki sharir ko vitamin aur taazgi
+Dialogue: 0,0:07:50.56,0:07:51.46,Default,,0,0,0,,bhi pradan karti hai.
+Dialogue: 0,0:07:51.91,0:07:53.41,Default,,0,0,0,,Kuein aur handpump ka taaza nikalta
+Dialogue: 0,0:07:53.41,0:07:54.77,Default,,0,0,0,,paani aaj bhi sardi mein geyser
+Dialogue: 0,0:07:54.77,0:07:55.97,Default,,0,0,0,,se behtar mehsoos hota hai.
+Dialogue: 0,0:07:55.97,0:07:58.23,Default,,0,0,0,,Zameen ki kudrati garmi hamare paryavaran
+Dialogue: 0,0:07:58.23,0:08:00.03,Default,,0,0,0,,ko nuksan pahunchaye bina rahat deti
+Dialogue: 0,0:08:00.03,0:08:00.18,Default,,0,0,0,,hai.
+Dialogue: 0,0:08:00.63,0:08:00.81,Default,,0,0,0,,Gud,
+Dialogue: 0,0:08:00.81,0:08:00.99,Default,,0,0,0,,til,
+Dialogue: 0,0:08:00.99,0:08:02.58,Default,,0,0,0,,moongfali aur gond ke laddu aaj
+Dialogue: 0,0:08:02.58,0:08:04.53,Default,,0,0,0,,bhi hamare rasoi gharon ka shringaar
+Dialogue: 0,0:08:04.53,0:08:05.06,Default,,0,0,0,,bante hain.
+Dialogue: 0,0:08:05.06,0:08:07.19,Default,,0,0,0,,Inme chhupe lipids aur urja hamare
+Dialogue: 0,0:08:07.19,0:08:08.96,Default,,0,0,0,,sharir ko kudrati dhang se mazboot
+Dialogue: 0,0:08:08.96,0:08:09.85,Default,,0,0,0,,banaye rakhte hain.
+Dialogue: 0,0:08:10.30,0:08:12.30,Default,,0,0,0,,Kullu aur Kinnaur ki kath-kuni imaratein
+Dialogue: 0,0:08:12.30,0:08:13.53,Default,,0,0,0,,sadiyon baad bhi thand aur bhookamp
+Dialogue: 0,0:08:13.53,0:08:14.30,Default,,0,0,0,,jhel kar khadi hain.
+Dialogue: 0,0:08:14.30,0:08:15.99,Default,,0,0,0,,Unki lakdi aur patthar ki banawat
+Dialogue: 0,0:08:15.99,0:08:17.84,Default,,0,0,0,,aadhunik cement se kahin behtar sabit
+Dialogue: 0,0:08:17.84,0:08:18.15,Default,,0,0,0,,hui hai.
+Dialogue: 0,0:08:18.60,0:08:20.70,Default,,0,0,0,,Purane zamaane ke logon ne prakriti
+Dialogue: 0,0:08:20.70,0:08:21.50,Default,,0,0,0,,se ladna nahi,
+Dialogue: 0,0:08:21.50,0:08:23.12,Default,,0,0,0,,balki uske sath jeena seekha tha.
+Dialogue: 0,0:08:23.12,0:08:24.89,Default,,0,0,0,,Unhone har chunauti ka hal aas-paas
+Dialogue: 0,0:08:24.89,0:08:26.35,Default,,0,0,0,,maujood cheezon se hi nikal liya
+Dialogue: 0,0:08:26.35,0:08:26.51,Default,,0,0,0,,tha.
+Dialogue: 0,0:08:26.96,0:08:28.69,Default,,0,0,0,,Yeh paramparayein sirf bache rehne ka
+Dialogue: 0,0:08:28.69,0:08:29.32,Default,,0,0,0,,dhang nahi thi,
+Dialogue: 0,0:08:29.32,0:08:31.37,Default,,0,0,0,,balki hamari sanskriti aur parivar ka
+Dialogue: 0,0:08:31.37,0:08:31.69,Default,,0,0,0,,jod thi.
+Dialogue: 0,0:08:31.69,0:08:33.11,Default,,0,0,0,,Ek hi kamre mein sabka milkar
+Dialogue: 0,0:08:33.11,0:08:34.69,Default,,0,0,0,,baithna dilon ko bhi garam rakhta
+Dialogue: 0,0:08:34.69,0:08:34.84,Default,,0,0,0,,tha.
+Dialogue: 0,0:08:35.29,0:08:37.46,Default,,0,0,0,,Kalhana ne Rajatarangini ke tarang 5
+Dialogue: 0,0:08:37.46,0:08:38.85,Default,,0,0,0,,mein darbar ke vidwanon ki dhuen
+Dialogue: 0,0:08:38.85,0:08:40.08,Default,,0,0,0,,se jali dadhi ka zikr kiya
+Dialogue: 0,0:08:40.08,0:08:40.24,Default,,0,0,0,,hai.
+Dialogue: 0,0:08:40.24,0:08:41.78,Default,,0,0,0,,Pustak batati hai ki darbar mein
+Dialogue: 0,0:08:41.78,0:08:43.17,Default,,0,0,0,,bhi kaangri lekar log baithte the.
+Dialogue: 0,0:08:43.62,0:08:45.41,Default,,0,0,0,,Rajmahal ho ya mitti ki jhonpdi,
+Dialogue: 0,0:08:45.41,0:08:46.84,Default,,0,0,0,,sardi ki maar ne sabhi ko
+Dialogue: 0,0:08:46.84,0:08:48.28,Default,,0,0,0,,aag ke aage jhuka diya tha.
+Dialogue: 0,0:08:48.28,0:08:49.53,Default,,0,0,0,,Har varg ke insaan ne thand
+Dialogue: 0,0:08:49.53,0:08:51.50,Default,,0,0,0,,se bachne ka apna tareeqa dhoondha
+Dialogue: 0,0:08:51.50,0:08:51.68,Default,,0,0,0,,tha.
+Dialogue: 0,0:08:52.13,0:08:54.21,Default,,0,0,0,,Aadhunik vigyan ab wapas unhi paramparik
+Dialogue: 0,0:08:54.21,0:08:55.69,Default,,0,0,0,,gharon aur nuskho par gehri research
+Dialogue: 0,0:08:55.69,0:08:56.28,Default,,0,0,0,,kar raha hai.
+Dialogue: 0,0:08:56.28,0:08:58.06,Default,,0,0,0,,Taaki bina pradushan aur bijli phoonke
+Dialogue: 0,0:08:58.06,0:08:59.40,Default,,0,0,0,,hum aane wale kal ko behtar
+Dialogue: 0,0:08:59.40,0:08:59.99,Default,,0,0,0,,bana sakein.
+Dialogue: 0,0:09:00.44,0:09:02.68,Default,,0,0,0,,Hamare bujurgon ki samajh koi andhavishwas
+Dialogue: 0,0:09:02.68,0:09:03.00,Default,,0,0,0,,nahi,
+Dialogue: 0,0:09:03.00,0:09:04.76,Default,,0,0,0,,balki barson ke anubhav se nikla
+Dialogue: 0,0:09:04.76,0:09:05.56,Default,,0,0,0,,sachha vigyan tha.
+Dialogue: 0,0:09:05.56,0:09:07.48,Default,,0,0,0,,Unka har tareeqa sharir aur prakriti
+Dialogue: 0,0:09:07.48,0:09:08.92,Default,,0,0,0,,ke santulan par aadharit tha.
+Dialogue: 0,0:09:09.37,0:09:10.53,Default,,0,0,0,,Agli baar jab aap heater on
+Dialogue: 0,0:09:10.53,0:09:10.82,Default,,0,0,0,,karein,
+Dialogue: 0,0:09:10.82,0:09:12.42,Default,,0,0,0,,toh un purani mitti ki deewaron
+Dialogue: 0,0:09:12.42,0:09:13.72,Default,,0,0,0,,aur dhuen ko zaroor yaad kariyega.
+Dialogue: 0,0:09:13.72,0:09:15.61,Default,,0,0,0,,Jinhone hamare poorvajon ko sadiyon tak
+Dialogue: 0,0:09:15.61,0:09:16.91,Default,,0,0,0,,zinda aur surakshit rakha tha.
+Dialogue: 0,0:09:17.36,0:09:19.28,Default,,0,0,0,,Itihas ke panne aise hi anokhe
+Dialogue: 0,0:09:19.28,0:09:21.35,Default,,0,0,0,,desi rahasyon aur anubhavon se bhare
+Dialogue: 0,0:09:21.35,0:09:21.83,Default,,0,0,0,,pade hain.
+Dialogue: 0,0:09:21.83,0:09:23.27,Default,,0,0,0,,Har nuskhe ke peeche vigyan aur
+Dialogue: 0,0:09:23.27,0:09:25.18,Default,,0,0,0,,dharohar ka ek anokha sangam chhipa
+Dialogue: 0,0:09:25.18,0:09:25.82,Default,,0,0,0,,hua milta hai.
+Dialogue: 0,0:09:26.27,0:09:27.86,Default,,0,0,0,,Hum aage bhi aisi hi dharohar
+Dialogue: 0,0:09:27.86,0:09:29.75,Default,,0,0,0,,aur sabooton se bhari kahaniyan aapke
+Dialogue: 0,0:09:29.75,0:09:30.86,Default,,0,0,0,,samne late rahenge.
+Dialogue: 0,0:09:30.86,0:09:32.29,Default,,0,0,0,,Agle video mein hum Bharat ke
+Dialogue: 0,0:09:32.29,0:09:34.03,Default,,0,0,0,,ek aur anokhe pracheen rahasya ki
+Dialogue: 0,0:09:34.03,0:09:34.66,Default,,0,0,0,,teh tak jayenge.
+Dialogue: 0,0:09:35.11,0:09:36.54,Default,,0,0,0,,Kya aapke ghar mein bhi bujurg
+Dialogue: 0,0:09:36.54,0:09:37.25,Default,,0,0,0,,sardi mein til,
+Dialogue: 0,0:09:37.25,0:09:39.04,Default,,0,0,0,,gud ya purani razai ke desi
+Dialogue: 0,0:09:39.04,0:09:40.11,Default,,0,0,0,,nuskhe apnate hain?
+Dialogue: 0,0:09:40.11,0:09:41.89,Default,,0,0,0,,Apne dadi aur nani se poochhkar
+Dialogue: 0,0:09:41.89,0:09:43.50,Default,,0,0,0,,humein comments mein zaroor batayein.

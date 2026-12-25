@@ -1,0 +1,45 @@
+{
+ "score": 6,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 0,
+   "kind": "picture-words",
+   "what": "Opening visual shows a modern European city tour guide unrelated to winter heating traditions.",
+   "fix": "Replace opening visual with footage of traditional winter heating or historical snow settings."
+  },
+  {
+   "at": 82,
+   "kind": "picture-words",
+   "what": "Ocean coastline is shown while discussing Ayurvedic texts on winter health.",
+   "fix": "Use visuals of ancient manuscripts, sages, or winter indoor shelters."
+  },
+  {
+   "at": 133,
+   "kind": "picture-words",
+   "what": "European industrial cotton mill shown instead of traditional Indian cotton carding.",
+   "fix": "Display an Indian dhuniya/pinjara using a traditional bow carder."
+  },
+  {
+   "at": 167,
+   "kind": "picture-words",
+   "what": "Coastal cliff image shown while discussing Himachal mud houses and NIT Hamirpur.",
+   "fix": "Replace with architectural diagrams or photographs of traditional Himalayan mud houses."
+  },
+  {
+   "at": 252,
+   "kind": "picture-words",
+   "what": "Coastal cliff image repeats during discussion of Kashmiri Kaangri history.",
+   "fix": "Use historical maps, Mughal court art, or archival records of the Kaangri debate."
+  },
+  {
+   "at": 515,
+   "kind": "picture-words",
+   "what": "Same ocean cliff landscape repeats a third time during reference to the royal court in Rajatarangini.",
+   "fix": "Show ancient Kashmiri royal court art or manuscript depictions of Kalhana."
+  }
+ ],
+ "strongest": "The animated cross-section explaining heat distribution in the Kashmiri hamam system aligns well with the narration.",
+ "weakest": "Frequent reuse of irrelevant coastal cliff stock imagery breaks thematic immersion.",
+ "lines_heard": 68
+}
