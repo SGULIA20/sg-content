@@ -244,7 +244,8 @@
   "try 1: title: 102 chars, max 100; numbers without a source: 19",
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiGNkLEd3u7BwRCD2KRQ6, path: /v1/messages, type: invali",
   "script written; waiting for the founder's yes until 25 Dec 07:30 UTC, then it is voiced and painted as written",
-  "audit 6/10, fix first: held, not uploaded (it is a long). Faults: picture-words: Opening visual shows a modern European city tour guide unrelated to winter heating traditions. -> Replace opening visual with footage of traditional winter heating or historical snow settings.; picture-words: Ocean coastline is shown while discussing Ayurvedic texts on winter health. -> Use visuals of ancient manuscripts, sages, or winter indoor shelters.; picture-words: European industrial cotton mill shown instead of traditional Indian cotton carding. -> Display an Indian dhuniya/pinjara using a traditional bow carder.; picture-words: Coastal cliff image shown while discussing Himachal mud houses and NIT Hamirpur. -> Replace with architectural diagrams or photographs of traditional Himalayan mud houses.; picture-words: Coastal cliff image repeats during discussion of Kashmiri Kaangri history. -> Use historical maps, Mughal court art, or archival records of the Kaangri de"
+  "audit 6/10, fix first: held, not uploaded (it is a long). Faults: picture-words: Opening visual shows a modern European city tour guide unrelated to winter heating traditions. -> Replace opening visual with footage of traditional winter heating or historical snow settings.; picture-words: Ocean coastline is shown while discussing Ayurvedic texts on winter health. -> Use visuals of ancient manuscripts, sages, or winter indoor shelters.; picture-words: European industrial cotton mill shown instead of traditional Indian cotton carding. -> Display an Indian dhuniya/pinjara using a traditional bow carder.; picture-words: Coastal cliff image shown while discussing Himachal mud houses and NIT Hamirpur. -> Replace with architectural diagrams or photographs of traditional Himalayan mud houses.; picture-words: Coastal cliff image repeats during discussion of Kashmiri Kaangri history. -> Use historical maps, Mughal court art, or archival records of the Kaangri de",
+  "audit fix: six pictures replaced (presenter cliff backdrop and a European mill did not match the lines)"
  ],
  "script": {
   "captions": {
@@ -309,8 +310,8 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "explaining_front",
-     "type": "avatar"
+     "prompt": "Photorealistic close-up of a glowing clay angithi with burning coal in a dark Indian village room in winter, hands warming over it, mist on the window, calm ground in the lower fifth, no text",
+     "type": "art"
     },
     "vo": "Bina bijli aur heater ke, log sardi kaise kaat-te the? Aaj hum room heater chalate hain, geyser kholte hain, lekin sadiyon pehle yeh suvidhayein bilkul nahi thi."
    },
@@ -423,8 +424,8 @@
     "label": "scripture",
     "visual": {
      "card": null,
-     "prompt": "chapter_turn",
-     "type": "avatar"
+     "prompt": "Photorealistic old palm-leaf Ayurveda manuscript open on a wooden stand beside a small oil lamp, winter morning light, calm ground in the lower fifth, no text",
+     "type": "art"
     },
     "vo": "Charaka Samhita ke Sutrasthana ke adhyay 6 mein hemanta ritu yaani sardi ke niyam bataye gaye hain. Wahan likha hai ki thandi hawa sharir ki aag ko bheetar samet leti hai."
    },
@@ -493,7 +494,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Heaps of raw natural white cotton inside a vintage workshop, waiting to be processed before winter sets in.",
+     "prompt": "Photorealistic heaps of raw white cotton in a small Indian village courtyard, a folded quilt cover beside them, soft winter light, calm ground in the lower fifth, no text",
      "type": "art"
     },
     "vo": "Raat ko sardi se bachne ke liye rui ki moti razai har ghar ki shaan hoti thi. Par rui ki razai ko har saal dhoondhkar dobara theek karwana padta tha."
@@ -539,8 +540,8 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "chapter_turn",
-     "type": "avatar"
+     "prompt": "Photorealistic traditional Himachal mud and stone house with a slate roof in a snowy Himalayan village, smoke rising from the chimney, calm ground in the lower fifth, no text",
+     "type": "art"
     },
     "vo": "Purane gaon mein mitti ke ghar sardi ke mausam mein aam cement ke makaano se zyada garam rehte the. Mitti ki moti deewarein din bhar dhoop ko sokhti thi."
    },
@@ -657,8 +658,8 @@
     "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "chapter_turn",
-     "type": "avatar"
+     "prompt": "Photorealistic woven wicker kangri basket holding an earthen pot of glowing embers, resting on a woollen pheran in a wooden Kashmiri house, calm ground in the lower fifth, no text",
+     "type": "art"
     },
     "vo": "Kaangri ko lekar ek bada vivad chhid gaya jab angrez lekhakon ne is par kitaabein likhi. Angrez afsaron ka kehna tha ki yeh aag ka bartan Italy se Kashmir laya gaya tha."
    },
@@ -1001,8 +1002,8 @@
     "label": "scripture",
     "visual": {
      "card": null,
-     "prompt": "chapter_turn",
-     "type": "avatar"
+     "prompt": "Photorealistic old Sharada-script manuscript page beside a brass brazier in a carved wooden Kashmiri palace hall, winter light, calm ground in the lower fifth, no text",
+     "type": "art"
     },
     "vo": "Kalhana ne Rajatarangini ke tarang 5 mein darbar ke vidwanon ki dhuen se jali dadhi ka zikr kiya hai. Pustak batati hai ki darbar mein bhi kaangri lekar log baithte the."
    },
@@ -1106,7 +1107,7 @@
   },
   "title": "Bina Bijli Sardi Ka Rahasya: Kaangri Aur Desi Ghar"
  },
- "status": "held",
+ "status": "voiced",
  "timings": [
   0.0,
   8.897,
@@ -1200,6 +1201,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-25T09:15:49+00:00",
+ "updated": "2026-12-25T09:17:59+00:00",
  "writer": "gemini"
 }
