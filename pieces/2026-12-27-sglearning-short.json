@@ -1,0 +1,258 @@
+{
+ "channel": "sglearning",
+ "facts": [
+  {
+   "label": "reported",
+   "number": 0.17,
+   "quote": "Over five years, 11 Nifty 50 index funds trailed the index by 0.17 to 0.94 per cent a year.",
+   "source_date": "2026-12-09",
+   "source_name": "Value Research",
+   "source_url": "https://www.valueresearchonline.com/stories/230433/nifty-50-index-funds-how-much-of-the-gap-is-the-expense-ratio/",
+   "text": "Over the five-year period ending November 2026, eleven of India's oldest Nifty 50 index funds trailed the underlying index's annualized performance by 0.17 percent to 0.94 percent.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 62.0,
+   "quote": "The fee was 62 to 86 per cent of each fund's five-year gap, and the two moved together.",
+   "source_date": "2026-12-09",
+   "source_name": "Value Research",
+   "source_url": "https://www.valueresearchonline.com/stories/230433/nifty-50-index-funds-how-much-of-the-gap-is-the-expense-ratio/",
+   "text": "Annual fund expense ratios accounted for 62 percent to 86 percent of each index fund's five-year performance shortfall relative to the benchmark index.",
+   "unit": "pct"
+  },
+  {
+   "label": "analyst-view",
+   "number": 93.6,
+   "quote": "If the index earned 12 per cent a year for 20 years and each fund kept trailing it by its five-year gap, Rs 10 lakh would grow to about Rs 93.6 lakh in the closest case and Rs 91.3 lakh in the widest.",
+   "source_date": "2026-12-09",
+   "source_name": "Value Research",
+   "source_url": "https://www.valueresearchonline.com/stories/230433/nifty-50-index-funds-how-much-of-the-gap-is-the-expense-ratio/",
+   "text": "Assuming an underlying index return of 12 percent annually over 20 years, an investment of 10 lakh INR would grow to 93.6 lakh INR in the fund with the lowest shortfall compared to 91.3 lakh INR in the fund with the widest gap.",
+   "unit": "lakh INR"
+  },
+  {
+   "label": "analyst-view",
+   "number": null,
+   "quote": "Vishal Dhawan, Founder & CEO, Plan Ahead Wealth Advisors shared with ETMutualFunds that tracking error captures hidden costs such as cash drag and transaction inefficiencies.",
+   "source_date": "2026-07-03",
+   "source_name": "The Economic Times",
+   "source_url": "https://economictimes.indiatimes.com/mf/mf-news/which-is-the-best-nifty-based-index-fund-to-buy-basis-expense-ratio-and-tracking-error/articleshow/111452295.cms",
+   "text": "Portfolio tracking error captures hidden expenses in passive management, including cash drag from uninvested balances and transaction execution inefficiencies.",
+   "unit": null
+  },
+  {
+   "label": "official",
+   "number": 0.25,
+   "quote": "Month-end Total Expense Ratio (%)*. Regular : 0.37. Direct : 0.25",
+   "source_date": "2026-07-31",
+   "source_name": "UTI Mutual Fund",
+   "source_url": "https://www.utimf.com/mutual-funds/uti-nifty-50-index-fund",
+   "text": "The UTI Nifty 50 Index Fund scheme factsheet showed a month-end total expense ratio of 0.25 percent for its direct plan compared to 0.37 percent for its regular plan.",
+   "unit": "pct"
+  },
+  {
+   "label": "official",
+   "number": 32931.31,
+   "quote": "Month End AUM: ₹ 32931.31 cr.",
+   "source_date": "2026-11-30",
+   "source_name": "UTI Mutual Fund",
+   "source_url": "https://www.utimf.com/mutual-funds/uti-nifty-50-index-fund",
+   "text": "The UTI Nifty 50 Index Fund manages 32,931.31 crore rupees in assets under management as of late 2026.",
+   "unit": "crore INR"
+  }
+ ],
+ "id": "2026-12-27-sglearning-short",
+ "ids": {
+  "budget": {
+   "day": "2026-12-24",
+   "drafts": 2,
+   "research": 1
+  },
+  "cost": {
+   "inr": 0.0,
+   "usd": 0.0,
+   "voice": 8
+  },
+  "drafts": 2
+ },
+ "kind": "short",
+ "publish_day": "2026-12-27",
+ "reasons": [
+  "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiN3pvESHFmuaaKkddAmD, path: /v1/messages, type: invali",
+  "try 1: facts: only 1 different numbers or years spoken, need at least 2; put the strongest figures and dates of the fact sheet in the hook and the middle lines, in digits; disclaimer: say it once in the middle, at the end of the scene that names the risk, never in the last two scenes; length: 104 words, allowed 200-330; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken",
+  "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiN3uVVYsbVCQuuqvHKDe, path: /v1/messages, type: invali",
+  "waiting for the founder's moving clips until 26 Dec 18:30 UTC; then the scenes without a clip are painted once"
+ ],
+ "script": {
+  "captions": {
+   "instagram": {
+    "caption": "Nifty 50 index fund ka return index se kam kyun aata hai? 5 saal mein 11 index funds 0.17% se 0.94% peeche rahe. Asli wajah hai expense ratio aur tracking error. Yeh investment advice nahi hai.\n\nShare karo us dost ko jo bina expense ratio dekhe SIP karta hai.",
+    "hashtags": [
+     "#Nifty",
+     "#MutualFunds",
+     "#SIP",
+     "#InvestingIndia",
+     "#PersonalFinanceIndia",
+     "#LearningWithSG"
+    ]
+   },
+   "threads": {
+    "text": "Nifty index fund asli Nifty se 0.94% peeche kyun reh gaya? Kya aapne kabhi apne index fund ka expense ratio aur tracking error check kiya hai? #PaiseKiKhabar #MoneyTipsHindi"
+   },
+   "youtube": {
+    "chapters": [],
+    "description": "Nifty index fund asli Nifty se 0.94% peeche kyun reh gaya? Expense ratio aur cash drag milkar aapke compounding return par kitna bada asar daalte hain, samjhiye seedhi baat mein.\n\nShare karo us dost ko jo bina expense ratio dekhe SIP karta hai.",
+    "tags": [
+     "nifty",
+     "index fund",
+     "mutual funds",
+     "sip",
+     "expense ratio",
+     "investing",
+     "finance"
+    ],
+    "title": "Nifty Index Fund Return Kam Kyun? 0.94% Gap"
+   }
+  },
+  "cards": [],
+  "carousel": false,
+  "end_question": "Yeh reel us dost ko bhejo jo bina expense ratio dekhe SIP karta hai.",
+  "hook": "Nifty index fund asli Nifty se 0.94% peeche kyun reh gaya?",
+  "scenes": [
+   {
+    "facts_used": [
+     0
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A glowing financial screen displaying the Nifty 50 benchmark line with a mutual fund line tracing slightly below it, dramatic lighting, modern financial background.",
+     "type": "art"
+    },
+    "vo": "Nifty index fund asli Nifty se 0.94% peeche kyun reh gaya? Aap sochte hain index fund toh index ki bilkul copy hai. Lekin data dekh kar log hairan ho jaate hain."
+   },
+   {
+    "facts_used": [
+     0
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "An analytical desk view with a bar chart comparing 11 index funds falling short of a bold green index line, crisp daylight.",
+     "type": "art"
+    },
+    "vo": "November 2026 tak ke 5 saal mein, 11 purane funds dekhe gaye. Har fund asli index se 0.17% se 0.94% peeche chal raha tha."
+   },
+   {
+    "facts_used": [
+     1
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A transparent glass jar filled with coins, with small coins slowly leaking out through a side opening labeled fees, warm studio light.",
+     "type": "art"
+    },
+    "vo": "Is antar ka sabse bada kaaran fund ka expense ratio hai. Lagbhag 62% se 86% gap isi fees ki wajah se banta hai. Fund house computer aur management chalane ka kharcha roz kaat leta hai."
+   },
+   {
+    "facts_used": [
+     3
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A neat vault table showing stacks of Indian rupee notes kept aside in reserve while market charts rise behind them.",
+     "type": "art"
+    },
+    "vo": "Doosri badi vajah hai cash drag aur share khareedne bechne ka kharcha. Roz log paisa nikaalte hain, isliye fund thoda cash alag rakhta hai. Yeh bina laga paisa market ki tezi mein peeche reh jaata hai. Yeh investment advice nahi hai."
+   },
+   {
+    "facts_used": [
+     2
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Two long winding paths side by side over a 20-year timeline, one ending at a huge pile of wealth and the other noticeably smaller.",
+     "type": "art"
+    },
+    "vo": "Chhota sa gap sunne mein mamooli lagta hai, par lamba asar dekhiye. Agar index 12% saalana badhe, toh 20 saal mein 10 lakh rupaye badhenge. Sabse acche fund mein 93.6 lakh bante hain, aur kamzor fund mein 91.3 lakh. Ek chhota sa fark lakhon rupaye ka antar bana deta hai."
+   },
+   {
+    "facts_used": [
+     4
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A modern tablet on an office table clearly displaying two fund expense percentage figures side by side.",
+     "type": "art"
+    },
+    "vo": "Isliye index fund chunte waqt expense ratio check karna zaroori hai. Jaise UTI Nifty 50 Index Fund direct plan ka kharcha 0.25% hai. Wahi regular plan mein yahi expense ratio 0.37% ho jaata hai."
+   },
+   {
+    "facts_used": [
+     3,
+     4
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A magnifying glass focusing on an investment factsheet document highlighting tracking error metrics.",
+     "type": "art"
+    },
+    "vo": "Agli baar index fund lete waqt do cheezein AMC factsheet mein dekhein. Pehla, fund ka expense ratio kitna kam hai. Doosra, index aur fund ke beech ka tracking error kitna chhota hai. Yahan transactions ki chhuphi cost aur cash drag saaf pakad mein aati hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A thoughtful investor sitting at a desk reviewing fund analytics on a screen, ambient evening lamp light.",
+     "type": "art"
+    },
+    "vo": "Index fund passive hai, par bina soche chuna toh return kat jayega. Sahi fund chuniye, taaki aapka munafa faltu kharche mein na doobe. Kya aapne apne fund ka tracking error kabhi check kiya hai?"
+   }
+  ],
+  "thumbnail": {
+   "name": "NIFTY",
+   "name_hi": "निफ्टी",
+   "scene": "A split graph showing Nifty 50 climbing high on the left while an index mutual fund line lags noticeably below on the right, bold dramatic contrast.",
+   "words": [
+    "0.94%",
+    "TRAP"
+   ],
+   "words_hi": [
+    "0.94%",
+    "ट्रैप"
+   ]
+  },
+  "title": "Index Fund ka Return *Kam* Kyun? 📉"
+ },
+ "status": "voiced",
+ "timings": [],
+ "topic": {
+  "follows": "Index fund explainers get 1.8 million views in the lists, and the founder's tool suggested this topic.",
+  "hooks": [
+   "Index fund index jaisa hi chalta hai, phir return kam kyun?",
+   "Nifty 12% badha, aapka fund 11.6%: 0.4% kahan gaya?"
+  ],
+  "id": "wk-2026-12-27-sglearning-short",
+  "locked": true,
+  "summary": "Index fund aur index mein fark: expense ratio, cash drag aur tracking error. Ek example se samjhana. Check: kisi Nifty 50 fund ka expense ratio aur tracking error AMC factsheet se.",
+  "target_minutes": null,
+  "title": "Nifty index fund ka return Nifty 50 se kam kyun aata hai?",
+  "topic_score": 2,
+  "topic_score_why": [
+   "+1 a concrete number",
+   "+1 asks a question"
+  ],
+  "trend": true,
+  "voice": "voice_7o0kddoq6q2z",
+  "weekly": true
+ },
+ "updated": "2026-12-25T07:32:56+00:00",
+ "writer": "gemini"
+}
