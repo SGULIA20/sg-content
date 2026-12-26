@@ -239,7 +239,8 @@
    "drafts": 2,
    "research": 1
   },
-  "drafts": 1
+  "drafts": 1,
+  "session_script": "4cacd24cf943"
  },
  "kind": "long",
  "publish_day": "2026-12-29",
@@ -257,257 +258,158 @@
   "no usable topic (for a mythology Short: its long is not made yet)",
   "no usable topic (for a mythology Short: its long is not made yet)",
   "no usable topic (for a mythology Short: its long is not made yet)",
-  "no usable topic (for a mythology Short: its long is not made yet)"
+  "no usable topic (for a mythology Short: its long is not made yet)",
+  "script written by Claude in a session (founder's plan)",
+  "script written; waiting for the founder's yes until 28 Dec 07:30 UTC, then it is voiced and painted as written"
  ],
  "script": {
   "captions": {
    "instagram": {
-    "caption": "Bina bijli ke purane log raat kaise bitate the? Kya aadi-manav aadhi raat ko jaagte the ya bina ruke sote the? Dekhiye prachin granthon aur vigyanik sabuton ka yeh hairan karne wala sach. Us dost ko bhejo jo aadhi raat tak phone chalata hai.",
+    "caption": "Bijli se pehle log raat mein 2 baar sote the? Historian Roger Ekirch ko 500 se zyada zikr mile, aur 1992 ke ek prayog ne bhi yahi dikhaya.\nLekin bina bijli ke rehne wale samaajon ki research ek alag kahani kehti hai.\nKya aap bhi kabhi aadhi raat ko jaagkar phir so jaate ho?\nUs dost ko bhejo jo aadhi raat ko jaag jaata hai.",
     "hashtags": [
      "#SabutKeSaath",
-     "#IndianHistory",
-     "#Archaeology",
-     "#AncientIndia",
      "#Itihaas",
      "#Rahasya",
-     "#SGMythWorld"
+     "#IndianHistory",
+     "#Archaeology"
     ]
    },
    "threads": {
-    "text": "Bina bijli ke log raat kaise bitate the? Kya purane log aadhi raat ko jaag kar doosri neend sote the? Itihaas aur vigyan ke 500 sabut dekhiye. #SabutKeSaath #IndianHistory"
+    "text": "Bijli se pehle log raat mein 2 baar sote the? Purane records haan kehte hain, kuch scientist na. Kya aap bhi aadhi raat ko jaagkar phir so jaate ho? #SabutKeSaath #Rahasya"
    },
    "youtube": {
     "chapters": [
-     "00:00 Raat Ka Asli Andhera",
-     "00:00 Granth Aur Chaar Prahar",
-     "00:00 Andhere Mein Khoj Aur Shikaar",
-     "00:00 Curfew Aur Pehredaar",
-     "00:00 Do Neendein Ya Ek?",
-     "00:00 Ansuljhe Rahasya",
-     "00:00 Purani Raaton Ka Sach",
-     "00:00 Aakhri Sawaal"
+     "00:00 Pehli neend ka rahasya",
+     "00:00 Aag aur pehla diya",
+     "00:00 Raat ke niyam aur pehredaar",
+     "00:00 2 neend ka saboot",
+     "00:00 Bada twist",
+     "00:00 Bulb ke baad ki raat"
     ],
-    "description": "Bina bijli ke log raat ko aakhir kaise bitate the? Purane dastavezon aur vigyanik shodh se samjhein andhere ka asli itihaas aur do neendon ka sach. Us dost ko bhejo jo aadhi raat tak phone chalata hai.",
+    "description": "Bijli se pehle log raat kaise bitate the? Diye ki chhoti lau, curfew ke niyam aur raat ke pehredaar, aur woh rahasya jise historian Roger Ekirch pehli aur aakhri neend kehte hain. 1992 ke andhere wale prayog ne isse sahi dikhaya, lekin bina bijli ke samaajon ki research kuch aur kehti hai. Us dost ko bhejo jo aadhi raat ko jaag jaata hai.",
     "tags": [
-     "bina bijli ke raat",
-     "ancient sleep habits",
+     "bijli se pehle raat",
      "segmented sleep",
-     "itihas",
-     "charaka samhita",
-     "arthashastra",
-     "roger ekirch",
-     "sleep science",
-     "sabut ke saath",
-     "history of night"
+     "first sleep second sleep",
+     "Roger Ekirch",
+     "Thomas Wehr",
+     "curfew history",
+     "Lascaux lamp",
+     "Arthashastra prahar",
+     "history of night",
+     "SG Myth World"
     ],
-    "title": "प्राचीन काल में लोग रात कैसे बिताते थे? 500 सबूत | Ancient Night Sleep Hindi"
+    "title": "बिजली से पहले रात कैसे बीतती थी? 2 बार सोने का सच, दीया और पहरेदार | History of Night Hindi"
    }
   },
-  "cards": [],
+  "cards": [
+   {
+    "big_number": "14 ghante",
+    "line": "andhere ka prayog",
+    "source": "NIMH"
+   },
+   {
+    "big_number": "500+",
+    "line": "purani neend ke zikr",
+    "source": "Virginia Tech"
+   },
+   {
+    "big_number": "6.4 ghante",
+    "line": "bina bijli wale samaaj ki neend",
+    "source": "UCLA"
+   }
+  ],
   "carousel": false,
-  "end_question": "Purane zamane ke log bina bijli ke behtar sote the ya aaj ka insaan?",
-  "hook": "Bina bijli ke log raat ko aakhir kaise bitate the?",
+  "end_question": "Kya aap bhi kabhi aadhi raat ko jaagkar phir so jaate ho?",
+  "hook": "1615 mein Don Quixote ka hero aadhi raat ko jaag gaya, apni pehli neend ke baad.",
   "scenes": [
    {
-    "facts_used": [],
-    "label": "legend",
+    "facts_used": [
+     5
+    ],
+    "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "explaining_front",
-     "type": "avatar"
-    },
-    "vo": "Bina bijli ke log raat ko aakhir kaise bitate the? Aaj hum bulb ka switch dabate hain, lekin lakhoon saal pehle andhera bilkul alag tha, behad khaufnak aur lamba."
-   },
-   {
-    "facts_used": [],
-    "label": "legend",
-    "visual": {
-     "card": null,
-     "prompt": "A silhouette of ancient human figures sitting around glowing embers at twilight, dark landscape",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, an old Spanish bedroom at midnight, a lean man sitting up in bed seen from behind, a candle stub glowing, moonlight through shutters",
      "type": "art"
     },
-    "vo": "Hum sochte hain ki suraj dhalte hi purane log so jaate the. Lekin yeh bilkul sach nahi hai, kyunki insaan ne andhere se ladne ka intezaam bahut pehle dhoondh liya tha."
+    "vo": "1615 mein Don Quixote ka hero aadhi raat ko jaag gaya, apni pehli neend ke baad."
    },
    {
     "facts_used": [
-     13
+     5
     ],
-    "label": "archaeology",
+    "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Archaeologists analyzing deep sediment layers inside Wonderwerk Cave with microscopic analysis tools",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, an open antique book lying on a wooden table under candlelight, its pages blank, a quill beside it",
      "type": "art"
     },
-    "vo": "South Africa ki Wonderwerk Cave mein aisi aag ke nishan mile hain. Boston University ke vigyaniko ko wahan jali hui haddiyan aur raakh ki aisi partein saaf dikhi hain."
-   },
-   {
-    "facts_used": [
-     13
-    ],
-    "label": "archaeology",
-    "visual": {
-     "card": null,
-     "prompt": "Ancient hominins resting safely deep inside a dark cavern around a glowing stone hearth",
-     "type": "art"
-    },
-    "vo": "Yeh aag lagbhag 1000000 saal purani hai, jo sabit karti hai ki aadi-manav ne andhere par kaabu pana seekh liya tha. Wo gufa ke bheetar surakshit hokar baithte the."
-   },
-   {
-    "facts_used": [],
-    "label": "legend",
-    "visual": {
-     "card": null,
-     "prompt": "Early hunter-gatherers gesturing and planning around a warm fire inside a rocky shelter",
-     "type": "art"
-    },
-    "vo": "Gufa ke andar baithkar log sirf sote nahi the, balki aag ke aas-paas baithkar baatein karte the. Shikaar ki yojana banti thi aur aane wale kal ki taiyari hoti thi."
-   },
-   {
-    "facts_used": [],
-    "label": "legend",
-    "visual": {
-     "card": null,
-     "prompt": "Shadowy predators pacing in darkness beyond the luminous circle of an ancient campsite fire",
-     "type": "art"
-    },
-    "vo": "Aag ke bina raat ka andhera jaanleva ho sakta tha. Jungle ke jungli jaanwar andhere mein shikaar karte the, isliye raakh ka ghera insaan ke liye ek mazboot deewar ban gaya tha."
-   },
-   {
-    "facts_used": [
-     0,
-     11
-    ],
-    "label": "archaeology",
-    "visual": {
-     "card": null,
-     "prompt": "An ancient artist painting bison figures on a cave wall using light from a stone oil lamp",
-     "type": "art"
-    },
-    "vo": "France ki Lascaux gufa mein kareeb 17000 saal purani roshni ke sabut mile hain. Wahan patthar ke laal deepak mile, jinse gufa ki deewaron par shaandar chitra banaye gaye the."
-   },
-   {
-    "facts_used": [],
-    "label": "disputed",
-    "visual": {
-     "card": null,
-     "prompt": "thinking",
-     "type": "avatar"
-    },
-    "vo": "Insaan ne andhere ko sirf saha nahi, balki uspar vijay pane ki poori koshish ki. Lekin hamare prachin granth raat ke baare mein aakhir kya niyam sikhate the?"
-   },
-   {
-    "facts_used": [
-     3
-    ],
-    "label": "scripture",
-    "visual": {
-     "card": null,
-     "prompt": "An ancient Ayurvedic sage writing medical treatises on palm leaf manuscripts beside an earthen lamp",
-     "type": "art"
-    },
-    "vo": "Bharat ke prachin chikitsa granth Charaka Samhita mein raat ki neend ko sharir ka mukhya stambh bataya gaya hai. Granth ke anusaar sahi neend swasthya aur lambi umar deti hai."
-   },
-   {
-    "facts_used": [
-     3
-    ],
-    "label": "scripture",
-    "visual": {
-     "card": null,
-     "prompt": "An ancient physician examining a fatigued patient under the soft warm glow of a diya",
-     "type": "art"
-    },
-    "vo": "Charaka Samhita mein spasht chetavani di gayi hai ki raat ko bina wajah jaagne se sharir sookhne lagta hai. Isse sharir kamzor hota hai aur bimariyan gher leti hain."
-   },
-   {
-    "facts_used": [],
-    "label": "legend",
-    "visual": {
-     "card": null,
-     "prompt": "An ancient Indian family dining together at dusk outside a traditional rural mud dwelling",
-     "type": "art"
-    },
-    "vo": "Isliye hamare yahan raat ko andhere ke saath dhalne ki parampara thi. Sham dhalte hi bhojan kar liya jata tha, taaki pet aur dimag dono ko aaraam mil sake."
-   },
-   {
-    "facts_used": [
-     4
-    ],
-    "label": "scripture",
-    "visual": {
-     "card": null,
-     "prompt": "An ancient Maurya dynasty city wall illuminated with stone braziers under a starlit night sky",
-     "type": "art"
-    },
-    "vo": "Lekin nagaron aur rajmahalon mein raat ko chalane ke liye kade kanoon the. Arthashastra mein Acharya Chanakya ne raat ko 4 barabar hisson yaani praharon mein baanta tha."
-   },
-   {
-    "facts_used": [
-     4
-    ],
-    "label": "scripture",
-    "visual": {
-     "card": null,
-     "prompt": "Ancient guards closing massive carved wooden city gates as night falls across a fortress",
-     "type": "art"
-    },
-    "vo": "Har prahar lagbhag teen ghante ka hota tha. Pehredaar badle jaate the, nagar ke darwaze band ho jaate the, aur bina aagya kisi ko bahar ghoomne ki ijazat nahi hoti thi."
-   },
-   {
-    "facts_used": [
-     4
-    ],
-    "label": "scripture",
-    "visual": {
-     "card": null,
-     "prompt": "An ancient Indian monarch rising from bed in a palace bedchamber as sentries blow brass trumpets",
-     "type": "art"
-    },
-    "vo": "Raja ko bhi aakhri prahar mein shankh ki aawaz sunkar jaagna padta tha. Granth batate hain ki shasan chalane ke liye raja ko poori raat sone ki chhoot nahi milti thi."
+    "vo": "Pehli neend? Matlab raat mein ek aur neend bhi hoti thi?"
    },
    {
     "facts_used": [],
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "A solitary clay diya flickering on a rustic wooden table inside a simple village home",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a single modern bulb glowing over a dark old village street, the old houses lit only by tiny lamps",
      "type": "art"
     },
-    "vo": "Aam janta ke liye mitti ke diye aur til ka tel hi roshni the. Tel mehenga hota tha, isliye garib parivar suraj dhalte hi apne choolhe thande kar dete the."
+    "vo": "Bijli ne sirf raat ko roshan nahi kiya. Usne shayad hamare sone ka tareeka hi badal diya."
    },
    {
     "facts_used": [],
-    "label": "disputed",
+    "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "explaining_front",
-     "type": "avatar"
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a laboratory door half open at night, a strip of light falling across a dark corridor",
+     "type": "art"
     },
-    "vo": "Toh fir sawal yeh uthta hai ki raat ko log kitni der tak jaagte the? Kya poori duniya suraj ke doobte hi ek saath gehri neend mein chali jaati thi?"
+    "vo": "Toh bina bijli ke log raat kaise bitate the? Aur aakhir mein, woh prayog jisne yeh sawaal phir se khol diya."
+   },
+   {
+    "facts_used": [],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a winter village at sunset with long blue shadows creeping over mud houses, the first lamps being lit",
+     "type": "art"
+    },
+    "vo": "Socho, sardiyon mein suraj dhalte hi andhera ho jaata tha, aur subah tak ka waqt bahut lamba lagta tha. Us lambi raat ko log bhar kaise te the?"
+   },
+   {
+    "facts_used": [],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a night watchman with a lantern and staff walking an empty medieval town gate, seen from behind",
+     "type": "art"
+    },
+    "vo": "Aaj ki kahani isi lambi raat ki hai: diye ki roshni, pehredaar ki seeti, aur woh rahasya jise historians pehli aur aakhri neend kehte hain."
    },
    {
     "facts_used": [
-     12
+     13
     ],
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Nineteenth-century archaeologist examining an ancient carved sandstone lamp inside a French cave",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a vast African cave mouth at night with a small fire burning deep inside, ash and bones around it, early humans seen as distant silhouettes",
      "type": "art"
     },
-    "vo": "Archaeologist Émile Rivière ne saal 1899 mein France ki La Mouthe gufa mein balua patthar ka ek purana deepak dhoondh nikala tha. Yeh khoj itihaas mein behad anokhi maani gayi."
+    "vo": "Shuruaat aag se hoti hai. Dakshin Africa ki Wonderwerk gufa mein lagbhag 1,000,000 saal purani aag ke saboot mile hain, jali haddi aur paudhon ki raakh ke saath."
    },
    {
     "facts_used": [
-     12
+     13
     ],
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Close-up of a carved prehistoric stone lamp bowl showing darkened soot residue and a primitive wick",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a hand lifting a burning stick from a fire inside a cave, sparks drifting",
      "type": "art"
     },
-    "vo": "Is deepak ke andar janwaron ki charbi ke jale hue nishan mile the. Iska matlab tha ki aadi-manav ne andhere ko cheerne ke liye charbi jalane ki vidhi seekh li thi."
+    "vo": "Aag ne andhere ko thoda peeche dhakela. Lekin aag ek jagah jalti thi. Insaan ko chahiye tha roshni jise woh haath mein uthakar le ja sake."
    },
    {
     "facts_used": [
@@ -516,60 +418,168 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Collection of carved Paleolithic stone fat lamps displayed in a historical museum showcase",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, rows of small stone lamps arranged on a museum cloth, sooty marks inside them, soft light",
      "type": "art"
     },
-    "vo": "Iske baad Lascaux mein 100 se zyada patthar ke deepak mile. In deepakon mein jhaadiyon ki batti banakar charbi jalayi jaati thi, jisse ghanton tak roshni milti rehti thi."
+    "vo": "Phir aaya diya. France ki Lascaux gufa mein 100 se zyada purane chirbi wale diye mile, jinhe archaeologist Andre Glory ki team ne khoja."
+   },
+   {
+    "facts_used": [
+     11
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a polished red sandstone lamp with a carved handle resting on dark stone, a faint soot stain inside the bowl",
+     "type": "art"
+    },
+    "vo": "Unmein se ek laal sandstone ka khubsurat diya hai, jo lagbhag 17,000 saal purana maana jaata hai, aur uske andar aaj bhi kaalikh ke nishaan hain."
+   },
+   {
+    "facts_used": [
+     11
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a small flame in a stone lamp lighting painted horses on a cave wall, the rest of the cave in darkness",
+     "type": "art"
+    },
+    "vo": "Is diye mein jaanwar ki charbi jalti thi, aur baati juniper ki lakdi ki hoti thi. Itni si lau mein gufa ki deewaron par jaanwaron ke chitra banaye gaye."
+   },
+   {
+    "facts_used": [
+     12
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, an archaeologist's lantern lighting a narrow cave passage, a small stone lamp half buried in the floor",
+     "type": "art"
+    },
+    "vo": "Aise diye ki pehchaan bhi ek kahani hai. 1899 mein Emile Riviere ne France ki La Mouthe gufa mein pehla maana gaya Paleolithic diya khoja tha."
+   },
+   {
+    "facts_used": [
+     11
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a tiny lamp flame on a floor, its small circle of light, the walls of the room fading into black",
+     "type": "art"
+    },
+    "vo": "Lekin ek baat samajhiye. Yeh diye kamra jagmagaate nahi the. Inki roshni haath bhar ki hoti thi, aur baaki kamra andhere mein hi rehta tha."
    },
    {
     "facts_used": [],
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Prehistoric hunters carrying hunting gear through a dense twilight forest towards their encampment",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a woman trying to thread a needle by a tiny oil lamp in a dark room, seen from the side",
      "type": "art"
     },
-    "vo": "Roshni ka yeh sadhan asaan nahi tha, kyunki charbi ikatthi karne ke liye bade janwaron ka shikaar karna padta tha. Charbi bahut keemti thi, isliye bekar jalana bilkul mana tha."
-   },
-   {
-    "facts_used": [],
-    "label": "legend",
-    "visual": {
-     "card": null,
-     "prompt": "An elderly elder gesturing warmly as wide-eyed children listen intently around an oil lamp",
-     "type": "art"
-    },
-    "vo": "Gharon mein chhota diya jalakar log aapas mein kahaniyan sunte the. Buzurg bacchon ko purane kisse batate the, aur yahi se lok-kathayein ek peedhi se doosri peedhi tak pahunchi."
+    "vo": "Ek kamre ki kalpana kijiye jismein sirf ek chhota diya jal raha ho. Sui mein dhaaga daalna mushkil, padhna aur bhi mushkil. Raat ka kaam isi se tay hota tha."
    },
    {
     "facts_used": [],
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Women weaving thread on a traditional wooden spinning wheel beside a warm glowing hearth",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a clay oil lamp and a small brass oil pot on a village shelf, a woman's hand pouring a few drops",
      "type": "art"
     },
-    "vo": "Aurtein charkha chalati thin ya daal saaf karti thin. Roshni kam hone ke bawjood haath aisi aadat mein the ki bina dekhe bhi unka rozmara ka kaam chalta rehta tha."
+    "vo": "Hazaron saal baad bhi zyadatar gharon ka haal yahi raha. Mitti ka diya, thoda tel, aur us tel ki keemat ka hisaab har ghar rakhta tha."
    },
    {
     "facts_used": [],
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Comparison view of an opulent candlelit mansion room versus a dark humble peasant cottage",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a family seated around a single lamp in a mud house, an old woman telling a story, children listening, seen from behind",
      "type": "art"
     },
-    "vo": "Shehron mein ameer log mombatti jalate the, jabki aam kisan ke paas sarson ya til ka tel hi ekmatra sahara tha. Tel khatam hote hi raat ka sannata chha jata tha."
+    "vo": "Toh shaam dhalte hi kaam simat jaata tha. Jo kaam roshni maangta tha, woh din mein hota, aur raat ke liye bachte the baatein, kahaniyan aur neend."
    },
    {
     "facts_used": [],
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "pointing_right",
-     "type": "avatar"
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a walled town at dusk with gates closing, guards silhouetted on the wall",
+     "type": "art"
     },
-    "vo": "Lekin raat ke is sannate mein aag lagne ka khatra sabse bada tha. Yahi wajah thi ki duniya bhar ke shehron mein aag bujhane ke kade niyam banaye gaye."
+    "vo": "Par andhera sirf ghar ke andar nahi tha. Bahar sheher aur gaon bhi raat ke liye apne niyam banate the. Par asli sawaal yahin se shuru hota hai."
+   },
+   {
+    "facts_used": [],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, wolf eyes glinting at the edge of a forest beside a dark village fence at night",
+     "type": "art"
+    },
+    "vo": "Andhere ka asli dar kya tha? Chor, jangli jaanwar, aur aag. Isliye har sabhyata ne raat ko kaabu mein rakhne ke apne apne niyam banaye."
+   },
+   {
+    "facts_used": [
+     4
+    ],
+    "label": "scripture",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, an ancient Indian palace terrace at night with a water clock and torches, a guard watching the stars, seen from behind",
+     "type": "art"
+    },
+    "vo": "India mein Arthashastra raat ko 4 barabar pahron mein baantta hai, jinhe prahar kehte the, aur har prahar ke liye alag kaam tay tha."
+   },
+   {
+    "facts_used": [
+     4
+    ],
+    "label": "scripture",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, sentries with spears changing guard at an ancient Indian city gate lit by torches",
+     "type": "art"
+    },
+    "vo": "Usme sheher ke santriyon ki baari, raat ka curfew, aur raja ke raat ke kaam tak likhe hain. Raat bhi ek tay kiye hue system se chalti thi."
+   },
+   {
+    "facts_used": [
+     4
+    ],
+    "label": "scripture",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, torches burning along an ancient Indian city wall at night, guards spaced along it",
+     "type": "art"
+    },
+    "vo": "Matlab jab praja soti thi, tab pehredaar jaagte the. Raat ka har hissa kisi na kisi ki zimmedaari tha, aur prahar badalte hi naye log pehre par aate."
+   },
+   {
+    "facts_used": [
+     3
+    ],
+    "label": "scripture",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, an old palm-leaf manuscript open beside a small oil lamp on a wooden stand, night",
+     "type": "art"
+    },
+    "vo": "Ayurveda bhi raat ko halke mein nahi leta. Charaka Samhita neend ko sehat ke teen sahaayak stambhon mein ginti hai."
+   },
+   {
+    "facts_used": [
+     3
+    ],
+    "label": "scripture",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a tired man sitting awake by a dying lamp at dawn, his face hidden, cold grey light at the window",
+     "type": "art"
+    },
+    "vo": "Aur woh chetaavni deti hai ki raat bhar jaagne se sharir mein rukhapan aata hai aur sharir sukhne lagta hai. Raat sone ke liye thi."
    },
    {
     "facts_used": [
@@ -578,10 +588,10 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "A medieval royal herald reading an official proclamation parchment in a cobblestone town square",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a medieval English town street at dusk with a church tower, a bell about to ring",
      "type": "art"
     },
-    "vo": "Saal 1068 mein England ke raja William the Conqueror ne ek bada aadesh jaari kiya tha. Is aadesh ke tehat raat ko choolhe bujhana har nagrik ke liye kanoonan zaroori tha."
+    "vo": "Ab chaliye England. Saal 1068 mein William the Conqueror ne shaam ka ek niyam lagaya, jise couvre-feu kaha gaya, yaani aag dhakne ka niyam."
    },
    {
     "facts_used": [
@@ -590,10 +600,10 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "A medieval homeowner covering glowing fireplace coals with a large dome-shaped metal curfew cover",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a hand placing a dome-shaped metal cover over glowing hearth embers in a medieval cottage",
      "type": "art"
     },
-    "vo": "Raat ko jaise hi ghanta bajta tha, har ghar mein aag par lohe ka dhakkan lagana padta tha. Purani French bhasha mein is kanoon ko couvre-feu kaha jata tha."
+    "vo": "Shaam ki 8 baje ki ghanti par logon ko chulhe ke angaare dhaatu ke dhakkan se dhakne padte the, taaki raat mein aag na lag jaaye."
    },
    {
     "facts_used": [
@@ -602,20 +612,10 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "A dark wooden medieval town under a starry night sky with smoke drifting peacefully from chimneys",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a row of dark medieval cottages at night, thin smoke rising, no light in the windows",
      "type": "art"
     },
-    "vo": "Yahi couvre-feu shabd aage chalkar curfew ban gaya, jiska matlab aaj hum sabhi jaante hain. Asal mein curfew ka maksad andhere mein shahar ko aag se bachana tha."
-   },
-   {
-    "facts_used": [],
-    "label": "documented",
-    "visual": {
-     "card": null,
-     "prompt": "Close-up of smoldering timber embers dying out beneath ash in a stone hearth",
-     "type": "art"
-    },
-    "vo": "Lakdi ke bane makanon mein zara si chingari poore mohalle ko raakh kar sakti thi. Isliye raat ko aag jalte chhodna ek bada jurm maana jata tha."
+    "vo": "Isi couvre-feu se aaj ka shabd curfew bana hai. Yaani curfew ka pehla matlab tha, raat mein aag se bachaav."
    },
    {
     "facts_used": [
@@ -624,10 +624,10 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Armed medieval night watchmen patrolling a narrow stone alleyway carrying lanterns and pikes",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, an old royal charter with a wax seal lying on a table beside a lantern",
      "type": "art"
     },
-    "vo": "Saal 1285 ke kanoon ke anusaar har shahar mein pehredaar raat bhar ghoomte the. Suraj dhalne se lekar subah tak unka kaam raste par nazar rakhna hota tha."
+    "vo": "Phir 1285 mein Statute of Winchester aaya. Is kanoon ne English shehron mein raat ka pehra lagbhag zaroori bana diya."
    },
    {
     "facts_used": [
@@ -636,66 +636,54 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Night guards confronting a cloaked stranger on an unpaved historic city street at night",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, night watchmen with lanterns and staffs at a stone town gate, a lone traveller stopped before them",
      "type": "art"
     },
-    "vo": "Bina wajah raat ko ghoomne wale musafiron ko seedha pakad kar band kar diya jata tha. Andhere ko jurm aur choron ka saathi maana jata tha, isliye sakhti behad zaroori thi."
+    "vo": "Ek sheher ke darwaze par 16 tak pehredaar suraj dhalne se ugne tak ghoomte the, aur raat ko bina wajah ghoomne waalon ko pakad lete the."
    },
    {
     "facts_used": [],
-    "label": "legend",
+    "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "A traditional village night watchman striking a wooden staff against the earth near mud huts",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, an empty cobbled lane at night with a single lantern hanging, deep shadows in doorways",
      "type": "art"
     },
-    "vo": "Gaanv mein chowkidar lakdi ki laathi patak kar awaz lagate the. Jaagte raho ki yeh sada darasal logon ko tasalli deti thi ki unka pados surakshit hai."
+    "vo": "Socho, raat ko bahar nikalna khud ek shak ki baat thi. Andhera sirf dar nahi tha, woh kanoon ki nazar mein bhi khatarnaak samay tha."
    },
    {
     "facts_used": [],
-    "label": "legend",
+    "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Cattle resting quietly inside a fenced rural barnyard under moonlight in a peaceful village",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a cottage window glowing faintly from inside on a dark snowy night",
      "type": "art"
     },
-    "vo": "Ghar ke maveshiyon ko baandh diya jata tha aur darwaze par kundi chadha di jaati thi. Poora mohalla andhere mein doob jata tha, aur sirf hawa ki sarsarahat sunayi deti thi."
-   },
-   {
-    "facts_used": [],
-    "label": "disputed",
-    "visual": {
-     "card": null,
-     "prompt": "surprised",
-     "type": "avatar"
-    },
-    "vo": "Lekin jab log bistar par jaate the, toh kya wo poori raat lagatar sote the? Yahin par itihaas ka sabse bada aur hairan kar dene wala mod aata hai."
+    "vo": "Toh raat lambi thi, roshni kam thi, aur bahar jaana mana tha. Ab sawaal yeh hai ki log ghar ke andar is lambi raat mein kya karte the?"
    },
    {
     "facts_used": [
-     14,
+     14
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a historian's desk piled with old diaries and court ledgers under a reading lamp, seen from behind",
+     "type": "art"
+    },
+    "vo": "Is sawaal ka sabse ajeeb jawab ek American historian ne diya. Virginia Tech ke Roger Ekirch saalon tak purane court record, diary aur kitaabein padhte rahe."
+   },
+   {
+    "facts_used": [
      22
     ],
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "A scholar sitting amidst stacks of aged leather-bound archives and historical manuscripts in a library",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, many old handwritten pages spread across a table, a magnifying glass over one line",
      "type": "art"
     },
-    "vo": "Virginia Tech ke prasiddh itihaaskar Roger Ekirch ne purane dastavezon ki gehri chhanbeen ki. Unhone adalat ke faislon, diaryon aur kavitayon ke 500 se zyada sabut dhoondh nikale."
-   },
-   {
-    "facts_used": [
-     14,
-     22
-    ],
-    "label": "documented",
-    "visual": {
-     "card": null,
-     "prompt": "An open antique parchment diary showing handwritten lines illuminated by a soft oil lamp",
-     "type": "art"
-    },
-    "vo": "In sabhi 500 dastavezon mein ek anokhi baat saamne aayi. Purane log raat ko lagatar ek baar mein nahi sote the, balki unki neend do tukdon mein banti hoti thi."
+    "vo": "Unhe Europe ke records mein 500 se zyada aise zikr mile, jinmein log pehli neend aur uske baad ki neend ki baat aise karte hain jaise yeh roz ka kaam ho."
    },
    {
     "facts_used": [
@@ -704,10 +692,10 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "A historic bedroom where a person sits calmly upright in bed under soft moonlight",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a sleeping family in a medieval cottage bed, a dim ember glow, night outside",
      "type": "art"
     },
-    "vo": "Ise pehli neend aur doosri neend kaha jata tha. Sham ke baad log so jaate the, lekin aadhi raat ko unki aankh khul jaati thi aur wo bilkul taaza mehsoos karte the."
+    "vo": "Ekirch ke hisaab se log suraj dhalne ke kuch der baad so jaate the. Phir aadhi raat ke aas paas kuch der ke liye jaag jaate the."
    },
    {
     "facts_used": [
@@ -716,159 +704,188 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Two figures conversing peacefully beside a warm fireplace in a dimly lit rustic room",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a woman sitting quietly awake by a small lamp at midnight while others sleep, seen from behind",
      "type": "art"
     },
-    "vo": "Aadhi raat ke is khali waqt mein log bistar par baithkar prarthana karte the, padosi se baat karte the ya aag mein lakdi daalte the. Koi ise bimari nahi maanta tha."
+    "vo": "Us jaagne ko woh bimari nahi maante the. Kuch der jaagkar, phir log apni aakhri neend ke liye so jaate the, subah tak."
    },
    {
     "facts_used": [
-     14
+     5
     ],
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "A person lying peacefully asleep in a cozy bed as predawn twilight appears through the window",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, two figures in an old Spanish inn room at night, one awake by the window, the other sleeping soundly, seen from behind",
      "type": "art"
     },
-    "vo": "Kareeb ek ghanta jaagne ke baad log dobara bistar par jaate the. Ise doosri neend kaha jata tha, jo subah suraj nikalne tak aaram se chalti rehti thi."
+    "vo": "Aur Don Quixote wali baat yaad hai? Cervantes ne 1615 mein apne hero ko pehli neend ke baad jagaya, jabki uska saathi Sancho Panza raat bhar bina ruke sota raha."
    },
    {
     "facts_used": [
-     1,
+     5
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, an antique book open showing two small drawn figures, one awake and one asleep, candlelight",
+     "type": "art"
+    },
+    "vo": "Yaani usi kitaab mein dono tarah ki neend dikhti hai. Kuch log beech mein jaagte the, kuch nahi. Yeh baat aage bahut kaam aayegi."
+   },
+   {
+    "facts_used": [
+     1
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a 1990s sleep laboratory corridor at night with closed doors and soft lights",
+     "type": "art"
+    },
+    "vo": "Lekin purani kitaabon ke zikr ek baat hain, aur saboot doosri baat. Toh kya aaj ka insaan bhi aise so sakta hai? Ek scientist ne yahi jaanchna chaha."
+   },
+   {
+    "facts_used": [
+     1
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a dark bedroom in a laboratory with a bed and recording wires, a tiny red indicator light",
+     "type": "art"
+    },
+    "vo": "Sawaal yeh tha: agar bijli hata do aur raat lambi kar do, toh kya insaan apne aap raat mein 2 baar sone lagega? Jawab chaunkane wala tha."
+   },
+   {
+    "facts_used": [
+     1
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a scientist's clipboard and a wall clock in a dim lab office, seen at an angle",
+     "type": "art"
+    },
+    "vo": "1992 mein America ke National Institute of Mental Health mein psychiatrist Thomas Wehr ne ek prayog kiya."
+   },
+   {
+    "facts_used": [
      8
     ],
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "A modern sleep laboratory room shrouded in calm darkness with scientific observation monitors",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a row of dark lab bedrooms with doors ajar, deep darkness inside, a faint corridor light",
      "type": "art"
     },
-    "vo": "Vigyanik Thomas Wehr ne saal 1992 mein ek anokha prayog kiya. Unhone logon ko lagatar 14 ghante tak bina roshni ke andhere kamre mein rakha."
-   },
-   {
-    "facts_used": [
-     1,
-     8
-    ],
-    "label": "archaeology",
-    "visual": {
-     "card": null,
-     "prompt": "Sleep research data graphs displaying two distinct peaks of deep nocturnal rest cycles",
-     "type": "art"
-    },
-    "vo": "Natija dekhkar sabhi doctor dang reh gaye. Kuch hi hafton mein logon ka sharir kudrati taur par do alag-alag neendon mein batne laga tha, theek purane zamane ki tarah."
+    "vo": "Volunteers ko roz 14 ghante andhere mein rakha gaya. Na bulb, na screen, bas lambi sardiyon jaisi raat, hafton tak."
    },
    {
     "facts_used": [],
-    "label": "disputed",
+    "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "chapter_turn",
-     "type": "avatar"
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a lab bedroom fully dark except a thin line of light under the door",
+     "type": "art"
     },
-    "vo": "Lekin kya yeh aadat poori duniya ke har insaan mein thi? Yahan par modern vigyanik aur purane itihaaskar aapas mein aamne-saamne aa gaye hain."
+    "vo": "Socho, hafton tak har shaam jaldi andhera, na kaam, na roshni. Ek tarah se unhe purane zamaane ki sardiyon wali raat mein wapas bhej diya gaya."
    },
    {
     "facts_used": [
-     6,
+     18
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a person lying awake calmly in a dark room, eyes open, hands folded, faint moonlight",
+     "type": "art"
+    },
+    "vo": "Kuch hafton mein unki neend apne aap 2 hisson mein bant gayi. Beech mein woh 1 se 3 ghante tak shaant jaage rehte the."
+   },
+   {
+    "facts_used": [
+     19
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a calm night scene of a person sitting by a window at night looking at stars, seen from behind",
+     "type": "art"
+    },
+    "vo": "Aur us jaagne ke dauraan unke sharir mein melatonin, yaani neend ka hormone, lamba chalta raha. Woh jaagna bechaini nahi, ek shaant sa waqt tha."
+   },
+   {
+    "facts_used": [
+     18
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a lab report folder lying closed on a desk beside a lamp, a faint dawn light",
+     "type": "art"
+    },
+    "vo": "Toh lagta hai Ekirch sahi the. Lambi andheri raat do, aur insaan purani neend mein laut aata hai. Par yahan ek bada twist hai."
+   },
+   {
+    "facts_used": [
      9
     ],
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Researchers observing traditional tribal communities gathered peacefully under night trees in Africa",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a hunter-gatherer camp at dusk in dry savanna, grass shelters and a small fire, people seen from far away",
      "type": "art"
     },
-    "vo": "University of California ke vigyanikon ne un aadiwasi kshetron par shodh kiya jahan aaj bhi bijli nahi hai. Wahan ke niyam ne sabhi ko fir sochne par majboor kar diya."
+    "vo": "2015 mein Los Angeles ki University of California ki team ne aise 3 samaajon ki neend naapi jo aaj bhi bina bijli ke rehte hain."
    },
    {
     "facts_used": [
-     6,
-     7
-    ],
-    "label": "disputed",
-    "visual": {
-     "card": null,
-     "prompt": "Hunter-gatherers resting peacefully inside traditional thatch shelters under a starry night canopy",
-     "type": "art"
-    },
-    "vo": "Saal 2015 ki is badi study mein paya gaya ki bina bijli wale log lagatar ek baar mein sote hain. Unki neend do hisson mein bilkul nahi banti thi."
-   },
-   {
-    "facts_used": [
-     2,
-     10
-    ],
-    "label": "disputed",
-    "visual": {
-     "card": null,
-     "prompt": "A modern neuroscientist examining sleep monitor printouts at an academic research desk",
-     "type": "art"
-    },
-    "vo": "Vigyanik Jerome Siegel ka kehna hai ki purane log lagatar sote the. Ekirch ka do neend wala niyam shayad sirf Europe ke thande sardi wale ilaqon tak hi seemit tha."
-   },
-   {
-    "facts_used": [
-     2,
-     10
-    ],
-    "label": "disputed",
-    "visual": {
-     "card": null,
-     "prompt": "thinking",
-     "type": "avatar"
-    },
-    "vo": "Dono pakshon ke apne thos tark hain. Ek taraf purani kitabon ke likhit sabut hain, toh doosri taraf zinda aadiwasi samaj ka seedha scientific record maujood hai."
-   },
-   {
-    "facts_used": [
-     9,
      20
     ],
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "A digital-style data visualization showing an average duration of rest across hunter-gatherer groups",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a grass shelter at night with sleeping figures inside, embers glowing outside, starry sky",
      "type": "art"
     },
-    "vo": "Is 2015 ki study mein ek aur hairan karne wali baat saamne aayi. Bina bijli wale samaj mein aam log rozana ausatan 6.4 ghante hi sote hain."
+    "vo": "Unhe kya mila? Yeh log raat mein auslan 6.4 ghante sote the, aur woh bhi ek hi hisse mein, beech mein uthkar alag jaagne ki aadat nahi thi."
    },
    {
     "facts_used": [
-     9,
      20
     ],
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "A hunter-gatherer waking up early at dawn as the sun crests over the distant savannah horizon",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, an open notebook of sleep charts beside a lantern in a field tent at night",
      "type": "art"
     },
-    "vo": "Hum sochte the ki purane log 10 ya 12 ghante sote honge. Lekin 6.4 ghante ka yeh hisaab batata hai ki wo humse zyada der tak nahi sote the."
+    "vo": "Jo log sach mein bina bijli rehte hain, unmein alag alag neend dikhni chahiye thi. Par dikhi nahi. Toh kya purane records galat the?"
    },
    {
     "facts_used": [
-     9,
      21
     ],
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Tribal members sitting by a dying fire under night skies as cool mist descends across the grass",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, people sitting around a small fire after sunset, talking, their faces turned away, the sky deep blue",
      "type": "art"
     },
-    "vo": "Vigyanikon ne dekha ki suraj dhalne ke kareeb 3.3 ghante baad tak log aag ke paas jaagte rehte the. Wo tabhi sote the jab raat ka tapman sach mein girne lagta tha."
+    "vo": "Aur suraj dhalte hi woh sote bhi nahi the. Auslan 3.3 ghante tak jaage rehte the, aur neend tab aati thi jab raat ki thand badhti thi."
    },
    {
-    "facts_used": [],
-    "label": "legend",
+    "facts_used": [
+     10
+    ],
+    "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "Silhouettes of village folk talking quietly around a solitary courtyard lantern under the stars",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a desk with sleep charts and a wrist activity monitor under lamp light",
      "type": "art"
     },
-    "vo": "Iska matlab yeh hai ki raat ko jaagna aur andhere mein aapas mein judna hamare DNA mein hai. Insaan ne kabhi bhi andhere ke aage seedhe ghutne nahi teke the."
+    "vo": "Is research ke saath neuroscientist Jerome Siegel ka naam juda hai. Unka kehna hai ki do hisson wali neend insaan ki asli fitrat nahi hai."
    },
    {
     "facts_used": [
@@ -877,10 +894,10 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "A hunter resting peacefully in the shade of a wide baobab tree during a warm afternoon",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a Hadza grass hut camp under acacia trees at night, a thin crescent moon",
      "type": "art"
     },
-    "vo": "Hadza shikaariyon par hui khoj mein dekha gaya ki wo raat ko kai baar jaagte the. Raat ki neend ke alawa wo din mein 54 pratishat dino par jhapki lete the."
+    "vo": "Phir Duke University ki ek team ne Tanzania ke Hadza logon ki neend 393 din tak naapi. Wahan kahani aur bhi ulji hui nikli."
    },
    {
     "facts_used": [
@@ -889,30 +906,22 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Scientific charts depicting daily sleep and nap frequency logs over an extended field study",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a man resting in the shade of a tree at midday, a bow lying beside him, seen from behind",
      "type": "art"
     },
-    "vo": "Shodh mein kul 393 dino tak unki neend ko trace kiya gaya tha. Isse saaf pata chalta hai ki neend ka hisaab mausam aur zaroorat ke hisaab se badalta rehta tha."
+    "vo": "Hadza log raat mein baar baar jaagte the, aur kami ko din ki jhapki se poora karte the. Na saaf 2 neend, na ek lambi neend."
    },
    {
-    "facts_used": [],
-    "label": "disputed",
+    "facts_used": [
+     17
+    ],
+    "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "surprised",
-     "type": "avatar"
-    },
-    "vo": "Toh fir aadhi raat ko jaagne ka sach kya hai? Kya yeh sirf sardi ke lambe andhere ka asar tha, ya fir insaan ki aadi aadat?"
-   },
-   {
-    "facts_used": [],
-    "label": "disputed",
-    "visual": {
-     "card": null,
-     "prompt": "A split composition showing an icy European winter cottage at night versus an African savanna campsite",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, three different night landscapes side by side, a savanna, a snowy forest and a desert, each with a small camp fire",
      "type": "art"
     },
-    "vo": "Vigyanik aaj bhi is baat par poori tarah sehmat nahi hain. Kuch maante hain ki yeh sharir ka purana niyam tha, jabki doosre ise mausam ki thandak se jodte hain."
+    "vo": "Yaani bina bijli ke bhi neend ek jaisi nahi thi. Har samaaj apne mausam, apne kaam aur apne khatron ke hisaab se sota tha."
    },
    {
     "facts_used": [
@@ -921,10 +930,59 @@
     "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "A modern historian reviewing literary texts and historical poetry in a quiet scholarly archive",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, an old book open beside a modern laptop on a library desk, soft light",
      "type": "art"
     },
-    "vo": "Saal 2023 mein itihaaskar Niall Boyce ne ek naya tark diya. Unka kehna tha ki purani kitabon mein pehli neend sirf gehri neend ko darshane ka ek sahityik tareeka tha."
+    "vo": "Aur 2023 mein medical historian Niall Boyce ne ek aur sawaal uthaya. Kya pehli neend sach mein ek alag neend thi, ya sirf bolne ka tareeka?"
+   },
+   {
+    "facts_used": [
+     7
+    ],
+    "label": "disputed",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a single underlined line in an old handwritten letter under a magnifying glass",
+     "type": "art"
+    },
+    "vo": "Boyce ke mutabiq purane lekhakon ke liye pehli neend shayad gehri neend ka naam tha, koi alag hissa nahi. Yaani shabd ko saboot maan lena galti ho sakti hai."
+   },
+   {
+    "facts_used": [
+     22,
+     7
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a tall stack of old record books with a question-shaped shadow cast over them by a lamp",
+     "type": "art"
+    },
+    "vo": "Yeh baat chhoti nahi hai. Agar woh zikr sirf bolne ka andaaz the, toh 500 se zyada records bhi kuch saabit nahi karte. Bahas yahin atak jaati hai."
+   },
+   {
+    "facts_used": [
+     2
+    ],
+    "label": "disputed",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, two candles burning at opposite ends of a long table in a dark room",
+     "type": "art"
+    },
+    "vo": "Toh ab do khemen hain. Ekirch aur Wehr kehte hain do hisson wali neend hamari purani fitrat hai. Siegel aur kai anthropologist kehte hain, aisa nahi hai."
+   },
+   {
+    "facts_used": [
+     2
+    ],
+    "label": "disputed",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a world map in an old study with small lamps placed on different regions",
+     "type": "art"
+    },
+    "vo": "Yahan ek beech ka raasta bhi dikhta hai. Shayad neend jagah, mausam aur raat ki lambai ke hisaab se badalti thi, har jagah ek jaisi nahi."
    },
    {
     "facts_used": [
@@ -933,130 +991,138 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "An illustration inspired by seventeenth-century literature showing a sleepless knight reading beside a snoring squire",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, two old pillows side by side on a bed, one flattened, one untouched, moonlight",
      "type": "art"
     },
-    "vo": "Har insaan aadhi raat ko nahi jaagta tha, balki log alag-alag tarike se sote the. Jaise saal 1615 ke prasiddh upanyas Don Quixote mein dono tarah ke kirdaar dikhte hain."
+    "vo": "Yaad kijiye, Cervantes ki kitaab mein bhi ek jaagta tha aur doosra sota rehta tha. Shayad sach yahi hai ki dono tarah ke log hamesha the."
    },
    {
     "facts_used": [
-     5
+     8
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a dark rural landscape under a full sky of stars, a few tiny window lights far away",
+     "type": "art"
+    },
+    "vo": "Par ek baat par sab sehmat hain. Bijli se pehle raat lambi aur andheri thi, aur insaan ki neend us andhere ke hisaab se chalti thi."
+   },
+   {
+    "facts_used": [],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, an early electric street lamp glowing over a busy evening street, people walking under it",
+     "type": "art"
+    },
+    "vo": "Phir aaya bulb. Raat chhoti ho gayi, ghar ke andar din jaisi roshni aa gayi, aur sone ka samay ghadi ke hisaab se tay hone laga."
+   },
+   {
+    "facts_used": [],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a phone screen glowing in a dark modern bedroom, a hand switching off a lamp",
+     "type": "art"
+    },
+    "vo": "Aaj hum aadhi raat tak phone dekhte hain aur subah alarm se uthte hain. Jo andhera hamare purvajon ki raat thi, woh hamare liye bas kamra band karne ka button hai."
+   },
+   {
+    "facts_used": [
+     14
     ],
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Sancho Panza sleeping deeply wrapped in a blanket near a countryside tree while Don Quixote stays awake",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a person awake at night sitting calmly on a balcony with a cup of tea, city lights far away",
      "type": "art"
     },
-    "vo": "Don Quixote pehli neend ke baad jaag jata tha, jabki uska saathi Sancho Panza bina ruke subah tak ghode bechkar sota rehta tha. Yani har insaan ka sharir hamesha alag tha."
+    "vo": "Aur yahan ek dilchasp baat hai. Kuch historians kehte hain ki raat ko aankh khulna hamesha bechaini nahi hota. Shayad yeh ek purani aadat ki goonj hai."
    },
    {
-    "facts_used": [],
-    "label": "legend",
-    "visual": {
-     "card": null,
-     "prompt": "A breathtaking night view of the Milky Way glowing vividly above a remote, dark mountain village",
-     "type": "art"
-    },
-    "vo": "Aaj agar aap kisi aisi jagah jayein jahan bijli nahi hai, toh aapko wahi purani duniya mehsoos hogi. Asman mein hazaaron taare saaf chamakte dikhte hain."
-   },
-   {
-    "facts_used": [],
-    "label": "legend",
-    "visual": {
-     "card": null,
-     "prompt": "An Indian courtyard where family members sit peacefully in close conversation around a small earthen lamp",
-     "type": "art"
-    },
-    "vo": "Halka diya jalte hi darr door ho jata tha aur parivar ka aapsi rishta gehra hota tha. Log mobile screen mein khoye bina aamne-saamne baithkar waqt bitate the."
-   },
-   {
-    "facts_used": [],
-    "label": "legend",
-    "visual": {
-     "card": null,
-     "prompt": "A glowing warm electric bulb contrasting with a vast quiet dark landscape outside a window",
-     "type": "art"
-    },
-    "vo": "Bijli ke bulb ne hamari zindagi zaroor aasan ki hai, lekin usne humse wo shaant andhera cheen liya jismein insaan hazaron saal tak sakoon se jeeta tha."
-   },
-   {
-    "facts_used": [],
-    "label": "legend",
-    "visual": {
-     "card": null,
-     "prompt": "thinking",
-     "type": "avatar"
-    },
-    "vo": "Pehle andhera aane par duniya ruk jaati thi aur sharir aaraam paata tha. Aaj hum aadhi raat tak roshni mein jaagte hain aur din bhar thakaan mehsoos karte hain."
-   },
-   {
-    "facts_used": [],
-    "label": "legend",
-    "visual": {
-     "card": null,
-     "prompt": "An ancient tribal community holding glowing torches and lamps as they walk together along a path",
-     "type": "art"
-    },
-    "vo": "Hamare poorvaj andhere se darte zaroor the, par unhone andhere ke sath talmel baithana seekh liya tha. Diya, aag aur kathaon ne unki lambi raaton ko roshan kiya tha."
-   },
-   {
-    "facts_used": [],
+    "facts_used": [
+     10
+    ],
     "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "explaining_front",
-     "type": "avatar"
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a doctor's desk with a stethoscope and a small lamp, evening light",
+     "type": "art"
     },
-    "vo": "Ab sawal yeh hai ki kya hum modern roshni ke chakkar mein apni neend khote ja rahe hain? Agle video mein hum dekhenge ki samay dekhne ki ghadi kisne banayi."
+    "vo": "Lekin saboot abhi bante hue hain. Isliye agar aapki neend sach mein kharab hai, toh historian se pehle doctor se baat kijiye."
    },
    {
     "facts_used": [],
-    "label": "disputed",
+    "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "end_smile",
-     "type": "avatar"
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a medieval town at night with lanterns, a watchman far away, a single lit window",
+     "type": "art"
     },
-    "vo": "Purane zamane ke log bina bijli ke behtar sote the ya aaj ka insaan screen ke sath?"
+    "vo": "Diye ki lau, pehredaar ki laltain, aur aadhi raat ka shaant jaagna. Bina bijli ki raat sirf andhera nahi thi, woh ek alag duniya thi."
    },
    {
     "facts_used": [],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, an old couple talking quietly in a dark room lit by one lamp, seen from behind",
+     "type": "art"
+    },
+    "vo": "Us duniya mein log kam dekhte the, par zyada sunte the. Kahaniyan, aawazein, aur ek doosre ki saans, raat ko bharne ke yahi saadhan the."
+   },
+   {
+    "facts_used": [
+     2
+    ],
     "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "end_smile",
-     "type": "avatar"
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a dawn sky over a quiet village, thin smoke from chimneys, a lamp being put out in a window",
+     "type": "art"
     },
-    "vo": "Aapki kya raye hai? Purane zamane ke log bina bijli ke behtar sote the ya aaj ka insaan?"
+    "vo": "Toh kya hum sach mein 2 baar sote the? Kuch log zaroor, aur kuch jagah zaroor. Par shayad har insaan nahi. Yahi is kahani ka imaandaar jawab hai."
    },
    {
     "facts_used": [],
-    "label": "disputed",
+    "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "end_smile",
-     "type": "avatar"
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, an open window at 3 am with stars, a quiet street below, a glass of water on the sill",
+     "type": "art"
     },
-    "vo": "Apni raye comments mein batayein, aur us dost ko bhejo jo aadhi raat tak phone chalata hai."
+    "vo": "Aapne kabhi raat ko achanak jaagkar dekha hai ki baahar kitni shaanti hoti hai? Kya aap bhi kabhi aadhi raat ko jaagkar phir so jaate ho?"
    }
   ],
+  "short_section": [
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46
+  ],
   "thumbnail": {
-   "name": "RAAT KI NEEND",
-   "name_hi": "रात की नींद",
-   "scene": "LEFT: an ancient stone cave illuminated by a flickering fat lamp; RIGHT: a dark medieval village with a watchman holding a lantern.",
+   "name": "RAAT",
+   "name_hi": "रात",
+   "scene": "A medieval cottage bedroom at midnight lit by one small oil lamp, a figure sitting up awake while others sleep, a night watchman's lantern visible through the window.",
    "words": [
-    "500",
-    "SECRET"
+    "2 NEEND",
+    "SACH?"
    ],
    "words_hi": [
-    "500",
-    "सबूत"
+    "2 नींद",
+    "सच?"
    ]
   },
-  "title": "Bina Bijli Ke Raat: *500* Sabut Aur Sach"
+  "title": "Bina bijli ke log raat kaise bitate the?"
  },
- "status": "failed-topic",
+ "status": "written",
  "timings": [],
  "topic": {
   "allowed_sources": [
@@ -1082,6 +1148,6 @@
   "viral": true,
   "weekly": true
  },
- "updated": "2026-12-26T07:26:51+00:00",
- "writer": "gemini"
+ "updated": "2026-12-26T14:54:25+00:00",
+ "writer": "claude-session"
 }
