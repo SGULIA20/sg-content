@@ -139,7 +139,13 @@
    "drafts": 3,
    "research": 1
   },
-  "drafts": 3
+  "cost": {
+   "inr": 0.0,
+   "usd": 0.0,
+   "voice": 14
+  },
+  "drafts": 3,
+  "session_script": "56fc1cf0ac69"
  },
  "kind": "short",
  "publish_day": "2026-12-28",
@@ -149,44 +155,45 @@
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiPwNRKxuejig2X7zFTaK, path: /v1/messages, type: invali",
   "try 2: opening: the first sentence sets a scene ('Socho...', a family member, a day or a year). Open on the famous name and its biggest number, or say flatly that the famous belief is wrong",
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiPwTchxwuPyu3PMpyVev, path: /v1/messages, type: invali",
-  "try 3: length: 164 words, allowed 170-300; opening: the first sentence sets a scene ('Socho...', a family member, a day or a year). Open on the famous name and its biggest number, or say flatly that the famous belief is wrong; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken"
+  "try 3: length: 164 words, allowed 170-300; opening: the first sentence sets a scene ('Socho...', a family member, a day or a year). Open on the famous name and its biggest number, or say flatly that the famous belief is wrong; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken",
+  "script written by Claude in a session (founder's plan)",
+  "waiting for the founder's moving clips until 27 Dec 18:30 UTC; then the scenes without a clip are painted once"
  ],
  "script": {
   "captions": {
    "instagram": {
-    "caption": "Raat ko jhaadu lagane se Lakshmi sach mein naraz ho jaati hai?\n\nPehle ke zamane mein na bijli thi, na roshni. Andhere mein jhaadu lagane se keemti cheezein bahar phink sakti thin, aur vigyan kehta hai ki dhool 2.5 guna badh jaati hai.\n\nMummy ko bhejo, jo sham ko jhaadu lagane par turant tok deti hain.",
+    "caption": "Raat ko jhaadu lagane se Lakshmi chali jaati hai? Granth ka dar asal mein gande ghar se tha.\nAur bijli se pehle andhere mein jhaadu ka matlab tha gira hua jhumka ya chhupa saanp.\nAaj tubelight ke zamaane mein yeh niyam kitna zaroori hai?\nUs dost ko bhejo jiski dadi raat ko jhaadu nahi lagane deti.",
     "hashtags": [
      "#SabutKeSaath",
-     "#IndianHistory",
-     "#Mythology",
-     "#Archaeology",
-     "#AncientIndia",
      "#HinduMythology",
-     "#Rahasya"
+     "#Itihaas",
+     "#Rahasya",
+     "#AncientIndia"
     ]
    },
    "threads": {
-    "text": "Raat ko jhaadu lagane se Lakshmi sach mein chali jaati hai ya yeh andhere se bachne ka purana niyam tha? #SabutKeSaath #IndianHistory"
+    "text": "Raat ko jhaadu lagane se Lakshmi chali jaati hai? Granth ka dar gande ghar se tha, aur andhere mein jhaadu matlab gira gehna ya chhupa saanp. Aapke ghar mein kya niyam hai? #SabutKeSaath #Rahasya"
    },
    "youtube": {
     "chapters": [],
-    "description": "Raat ko jhaadu lagane se Lakshmi sach mein naraz ho jaati hai? Purane zamane ke andhere aur vigyan ke piche ka asli sabut dekhiye.\n\nMummy ko bhejo, jo sham ko jhaadu lagane par turant tok deti hain.",
+    "description": "Raat ko jhaadu lagane se Lakshmi ghar chhod deti hai, yeh maanyata har ghar mein hai. Linga Purana ka dar gande ghar se tha, aur bijli se pehle andhere mein jhaadu ka matlab tha gira hua gehna ya chhupa saanp. Us dost ko bhejo jiski dadi raat ko jhaadu nahi lagane deti.",
     "tags": [
      "raat ko jhaadu",
-     "lakshmi",
-     "indian traditions",
-     "ancient india",
-     "folklore",
-     "sabut ke saath",
-     "history facts"
+     "jhaadu lagane ke niyam",
+     "Lakshmi",
+     "Alakshmi",
+     "Linga Purana",
+     "Manusmriti",
+     "Indian traditions",
+     "SG-MYTH-WORLD"
     ],
-    "title": "Raat ko jhaadu lagana mana kyun hai? 2.5X sach"
+    "title": "Raat ko jhaadu kyun nahi lagate? Asli wajah"
    }
   },
   "cards": [],
   "carousel": false,
-  "end_question": "Mummy ko bhejo, jo sham ko jhaadu lagane par turant tok deti hain.",
-  "hook": "Raat ko jhaadu lagane se Lakshmi sach mein naraz ho jaati hai?",
+  "end_question": "Us dost ko bhejo jiski dadi raat ko jhaadu nahi lagane deti.",
+  "hook": "Lakshmi jhaadu se naraz nahi hotin. Purane granth ka asli dar kuch aur tha.",
   "scenes": [
    {
     "facts_used": [
@@ -195,34 +202,10 @@
     "label": "legend",
     "visual": {
      "card": null,
-     "prompt": "A traditional Indian mud veranda at twilight, a simple broom resting beside an open wooden doorway with warm dusk shadows, painted atmospheric folklore style.",
+     "prompt": "Drawn illustrated panel, warm gold colours, an Indian village woman at dusk caught mid-sweep with a grass broom in a mud courtyard, the broom raised, an older woman's hand reaching to stop her",
      "type": "art"
     },
-    "vo": "Raat ko jhaadu lagane se Lakshmi sach mein naraz ho jaati hai?"
-   },
-   {
-    "facts_used": [
-     0
-    ],
-    "label": "legend",
-    "visual": {
-     "card": null,
-     "prompt": "An elderly Indian woman in a simple cotton saree gesturing with concern towards the threshold at sunset, expressive warm lighting.",
-     "type": "art"
-    },
-    "vo": "Ghar ke buzurg sham dhalte hi jhaadu lagane se turant mana karte hain."
-   },
-   {
-    "facts_used": [
-     2
-    ],
-    "label": "scripture",
-    "visual": {
-     "card": null,
-     "prompt": "A silhouette of a mystical shadowed figure at dusk standing beyond a dusty threshold, symbolic folk art depiction.",
-     "type": "art"
-    },
-    "vo": "Linga Purana kehta hai, sham ke kachre mein daridrata ki devi Alakshmi aati hai."
+    "vo": "Lakshmi jhaadu se naraz nahi hotin. Purane granth ka asli dar kuch aur tha, aur raat wali rok ki wajah bilkul vyavhaarik hai."
    },
    {
     "facts_used": [
@@ -231,10 +214,44 @@
     "label": "legend",
     "visual": {
      "card": null,
-     "prompt": "A small heap of swept dust placed carefully in an interior earthen corner beside a clay wall, soft evening glow.",
+     "prompt": "Drawn illustrated panel, warm gold colours, a small heap of dust swept into the corner of a village room at night, a broom leaning beside it, a diya glowing at the door",
      "type": "art"
     },
-    "vo": "Isliye majboori mein lagayi jhaadu ka kachra subah tak kone mein rakhte the."
+    "vo": "Phir bhi kaha jaata hai ki shaam ki jhaadu ka kachra bahar mat phenko, kone mein rakho, subah phenkna."
+   },
+   {
+    "facts_used": [
+     2
+    ],
+    "label": "scripture",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, warm gold colours, an old palm-leaf manuscript open beside a small brass Lakshmi statue in a home shrine, flowers and a lit diya",
+     "type": "art"
+    },
+    "vo": "Linga Purana mein Lakshmi ki ek badi behen ka zikr hai, Alakshmi, jo ghar mein dukh aur tangi laati hai."
+   },
+   {
+    "facts_used": [
+     2
+    ],
+    "label": "scripture",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, warm gold colours, a dim, cluttered village room at dusk with scattered vessels and dust on the floor, long shadows",
+     "type": "art"
+    },
+    "vo": "Granth kehta hai ki Alakshmi wahan basti hai jahan gandagi jamti hai, aur shaam ke waqt ghar bikhra pada rehta hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, warm gold colours, a clean bright doorway with fresh rangoli beside a dusty dark doorway, two village homes side by side at dusk",
+     "type": "art"
+    },
+    "vo": "Yaani granth ka dar jhaadu se nahi, gande ghar se tha. Toh phir raat ki jhaadu par hi rok kyun lagi?"
    },
    {
     "facts_used": [
@@ -243,58 +260,10 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Ancient excavated small terracotta open-wick lamps resting on an earthen floor, casting faint flickering amber light in a dark room.",
+     "prompt": "Drawn illustrated panel, warm gold colours, a tiny terracotta oil lamp burning on a mud floor, its small circle of light, the corners of the room black",
      "type": "art"
     },
-    "vo": "ASI ke mutabiq, pehle ke gharon mein sirf mitti ke diye jalte the."
-   },
-   {
-    "facts_used": [
-     9
-    ],
-    "label": "documented",
-    "visual": {
-     "card": null,
-     "prompt": "A tiny gold earring hidden in swept dirt near an open door, almost invisible in the dim twilight shadows.",
-     "type": "art"
-    },
-    "vo": "Kam roshni mein farsh par giri koi keemti cheez bahar phenkne ka darr tha."
-   },
-   {
-    "facts_used": [
-     6
-    ],
-    "label": "archaeology",
-    "visual": {
-     "card": null,
-     "prompt": "A dense cloud of fine illuminated dust particles swirling in the dim air of an ancient closed room during sweeping.",
-     "type": "art"
-    },
-    "vo": "NIH research batati hai, sukhi jhaadu se hawa mein dhool 2.5 guna badh jaati hai."
-   },
-   {
-    "facts_used": [
-     7
-    ],
-    "label": "archaeology",
-    "visual": {
-     "card": null,
-     "prompt": "A family resting on floor mats in a dim pre-industrial home surrounded by suspended microscopic dust in oil lamp light.",
-     "type": "art"
-    },
-    "vo": "Raat ko sone se pehle yeh dhool sidhe saans mein chali jaati thi."
-   },
-   {
-    "facts_used": [
-     8
-    ],
-    "label": "archaeology",
-    "visual": {
-     "card": null,
-     "prompt": "A nocturnal snake slithering quietly near the dark corner of an earthen household floor at night.",
-     "type": "art"
-    },
-    "vo": "Iske alawa, andhere farsh par zehrele keede aur saanp ka bhi bada khatra tha."
+    "vo": "Bijli se pehle raat ko bas mitti ka chhota diya jalta tha, aur kamre ke kone poori tarah andhere mein doobe rehte the."
    },
    {
     "facts_used": [
@@ -303,10 +272,59 @@
     "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "A split composition showing an ancient scholar studying manuscripts on one side and an old earthen lamp glowing at a sacred threshold on the other.",
+     "prompt": "Drawn illustrated panel, warm gold colours, a small gold earring lying in dust at the edge of a broom's stroke on a dark mud floor, lamp light glinting on it",
      "type": "art"
     },
-    "vo": "Itihaaskar ise purani hifazat maante hain, jabki dharmik parampara ise shuddhata ka niyam batati hai."
+    "vo": "Andhere mein jhaadu chalao, toh gira hua sone ka jhumka bhi kachre ke saath bahar chala jaata. Kai jaankar yahi wajah maante hain."
+   },
+   {
+    "facts_used": [
+     8
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, warm gold colours, a village hut at night under a crescent moon, a lantern by the door, tall grass around it",
+     "type": "art"
+    },
+    "vo": "Aur gaon mein khatra ek aur tha. India mein har saal lagbhag 58,000 log saanp ke kaatne se apni jaan kho dete hain."
+   },
+   {
+    "facts_used": [
+     8
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, warm gold colours, a snake coiled in the shadow behind a clay pot in the corner of a dark room, a broom stopping short of it",
+     "type": "art"
+    },
+    "vo": "Andhere mein kone ka kachra chhedna, matlab chhupe saanp ko jagana. Subah ki roshni mein yahi kaam surakshit tha."
+   },
+   {
+    "facts_used": [
+     4
+    ],
+    "label": "scripture",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, warm gold colours, tiny ants and insects crossing a mud floor in front of the bristles of a grass broom, close view",
+     "type": "art"
+    },
+    "vo": "Ek purane granth ne toh jhaadu ko un 5 gharelu cheezon mein gina hai, jinse anjaane mein chhote jeev mar jaate hain."
+   },
+   {
+    "facts_used": [
+     12,
+     3
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, warm gold colours, an old commentary book lying open on a wooden stand beside a swept courtyard at dawn, the sky turning orange",
+     "type": "art"
+    },
+    "vo": "Aur Manusmriti ki ek purani teeka kehti hai ki ghar ki jhaadu subah, suraj nikalne se pehle, pooja se pehle lagni chahiye."
    },
    {
     "facts_used": [
@@ -315,40 +333,50 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "A modern well-lit apartment hallway where an everyday broom stands neatly beside the entrance door under electric light.",
+     "prompt": "Drawn illustrated panel, warm gold colours, three straw brooms leaning against three different village walls, a West African mud wall, a Japanese wooden wall and a Caribbean painted wall, at night",
      "type": "art"
     },
-    "vo": "Gharon mein bijli aane ke baad bhi, yeh purani parampara aaj bhi zinda hai."
+    "vo": "Mazedaar baat, West Africa, Japan aur Caribbean mein bhi raat ko jhaadu na lagane ki lagbhag yahi kahawat milti hai."
    },
    {
     "facts_used": [
-     0
+     9
     ],
-    "label": "legend",
+    "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "A warm expressive illustration of a mother playfully shaking her finger at a broom at dusk, cozy domestic atmosphere.",
+     "prompt": "Drawn illustrated panel, warm gold colours, a grandmother telling a story to children on a charpai under a lantern, a broom standing upright in the corner",
      "type": "art"
     },
-    "vo": "Mummy ko bhejo, jo sham ko jhaadu lagane par turant tok deti hain."
+    "vo": "Toh sach kya hai? Yeh niyam dharm ka tha ya andhere mein suraksha ka, jaankar aaj bhi is par bante hue hain."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, warm gold colours, a modern Indian flat at night with bright lights, a robot vacuum moving across a clean floor, the city glowing outside",
+     "type": "art"
+    },
+    "vo": "Aaj ghar mein tubelight jalti hai. Toh kya raat ki jhaadu wala niyam ab bhi utna hi zaroori hai?"
    }
   ],
   "thumbnail": {
    "name": "JHAADU",
    "name_hi": "झाड़ू",
-   "scene": "A dim ancient earthen house at twilight with a single clay lamp glowing next to an abandoned broom and swirling dust particles near the dark door.",
+   "scene": "A grass broom leaning on a mud wall at night beside a single glowing diya, a gold earring glinting in the dust, warm gold and deep shadow.",
    "words": [
-    "2.5X",
-    "SACH?"
+    "RAAT",
+    "LAKSHMI?"
    ],
    "words_hi": [
-    "2.5X",
-    "सच?"
+    "रात",
+    "लक्ष्मी?"
    ]
   },
-  "title": "Raat ko *jhaadu* kyun nahi lagate? 😱"
+  "title": "Raat ko *jhaadu* kyun nahi? Asli wajah 🧹"
  },
- "status": "rejected",
+ "status": "voiced",
  "timings": [],
  "topic": {
   "allowed_sources": [
@@ -370,8 +398,9 @@
   "target_minutes": null,
   "title": "Raat ko jhaadu kyun nahi lagate?",
   "viral": true,
+  "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-26T07:26:46+00:00",
- "writer": "gemini"
+ "updated": "2026-12-26T15:00:22+00:00",
+ "writer": "claude-session"
 }
