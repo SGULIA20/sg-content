@@ -1,0 +1,15 @@
+{
+ "score": 9,
+ "verdict": "publish",
+ "faults": [
+  {
+   "at": 57,
+   "kind": "picture-words",
+   "what": "Narration quotes UTI Nifty 50 Index Fund expenses of 0.25% and 0.37%, but the tablet graphic shows Fund A at 0.48% and Fund B at 0.12%.",
+   "fix": "Update tablet mock-up to display 0.25% and 0.37% with UTI Nifty 50 labels to match spoken numbers."
+  }
+ ],
+ "strongest": "The opening hook raises an immediate, specific counter-intuitive data point that grabs an investor's attention within the first three seconds.",
+ "weakest": "The on-screen graphic at 0:57 shows mismatched expense ratio numbers compared to the specific UTI fund stats quoted in the voiceover.",
+ "lines_heard": 8
+}
