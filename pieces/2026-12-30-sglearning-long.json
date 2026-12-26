@@ -419,7 +419,8 @@
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiQYmufG5YE6Wyea3M6cE, path: /v1/messages, type: invali",
   "try 2: hashtags: 2 Instagram tags, need 5-8; numbers without a source: 100",
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiQYtkiwW7FAiUivg42wm, path: /v1/messages, type: invali",
-  "try 3: advice: guarantee; disclaimer: this is not a money video, so take the investment disclaimer out of the spoken lines; disclaimer: this is not a money video, so take the investment disclaimer out of the Instagram caption"
+  "try 3: advice: guarantee; disclaimer: this is not a money video, so take the investment disclaimer out of the spoken lines; disclaimer: this is not a money video, so take the investment disclaimer out of the Instagram caption",
+  "no usable topic (for a mythology Short: its long is not made yet)"
  ],
  "script": {
   "captions": {
@@ -1184,7 +1185,7 @@
   },
   "title": "Hum *sapne* kyun dekhte hain? 🧠"
  },
- "status": "rejected",
+ "status": "failed-topic",
  "timings": [],
  "topic": {
   "allowed_sources": [
@@ -1210,6 +1211,6 @@
   "viral": true,
   "weekly": true
  },
- "updated": "2026-12-26T15:12:39+00:00",
+ "updated": "2026-12-26T15:44:01+00:00",
  "writer": "gemini"
 }
