@@ -199,16 +199,48 @@
  ],
  "id": "2026-12-27-arthvan-short",
  "ids": {
+  "audit": {
+   "faults": 3,
+   "score": 8,
+   "verdict": "publish"
+  },
   "budget": {
    "day": "2026-12-24",
    "drafts": 3
   },
   "cost": {
-   "inr": 0.0,
+   "inr": 42.0,
    "usd": 0.0,
    "voice": 13
   },
-  "drafts": 3
+  "drafts": 3,
+  "look": {
+   "before": {
+    "dark_share": 0.05,
+    "luma": 86.7
+   },
+   "cuts_per_10s": 2.1,
+   "dark_share": 0.05,
+   "lifted": 1.256,
+   "luma": 103.9,
+   "seconds": 57,
+   "slow": []
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Darkness is Coming"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 9,
+   "photos": 0,
+   "repainted": [],
+   "seconds": []
+  },
+  "seconds": [],
+  "sound": "track",
+  "yt_id": "SoB7G6DMvjw"
  },
  "kind": "short",
  "publish_day": "2026-12-27",
@@ -448,8 +480,22 @@
   },
   "title": "Bina bijli sardi ka desi *rahasya* 😱"
  },
- "status": "voiced",
- "timings": [],
+ "status": "uploaded",
+ "timings": [
+  0.0,
+  3.386,
+  7.339,
+  11.108,
+  15.31,
+  19.75,
+  23.642,
+  28.055,
+  31.819,
+  35.712,
+  41.714,
+  45.777,
+  50.182
+ ],
  "topic": {
   "from_long": "2026-12-26-arthvan-long",
   "hook": "Bina bijli aur heater ke, log sardi kaise kaat-te the?",
@@ -925,10 +971,11 @@
     "vo": "Kya aapke ghar mein bhi bujurg sardi mein til, gud ya purani razai ke desi nuskhe apnate hain? Apne dadi aur nani se poochhkar humein comments mein zaroor batayein."
    }
   ],
+  "look": "indian-comic",
   "target_minutes": null,
   "title": "Bina Bijli Sardi Ka Rahasya: Kaangri Aur Desi Ghar",
   "voice": "voice_g8azc8xcwhlu"
  },
- "updated": "2026-12-25T07:26:27+00:00",
+ "updated": "2026-12-26T22:32:34+00:00",
  "writer": "gemini"
 }

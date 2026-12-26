@@ -1,0 +1,27 @@
+{
+ "score": 8,
+ "verdict": "publish",
+ "faults": [
+  {
+   "at": 20,
+   "kind": "picture-words",
+   "what": "Narration mentions keeping livestock (pashu) on the ground floor to warm rooms with their breath, but the Kath-kuni cross-section visual shows empty living/storage quarters without any animals.",
+   "fix": "Include livestock in the lower level of the cross-section illustration to illustrate the concept accurately."
+  },
+  {
+   "at": 46,
+   "kind": "quality",
+   "what": "AI artifacting is visible on the hands of the family members gathered around the fire pots, with warped and merged fingers.",
+   "fix": "Touch up or regenerate the family hand anatomy to look natural."
+  },
+  {
+   "at": 44,
+   "kind": "captions",
+   "what": "Inconsistent spelling of 'sharir' (earlier spelled 'sharir' at 00:26, here spelled 'shareer').",
+   "fix": "Standardize Roman Hindi transliteration to 'sharir' throughout."
+  }
+ ],
+ "strongest": "The transition from the colonial Italian origin claim to Kalhana's 1148 CE Rajatarangini reference effectively grounds indigenous Kashmiri innovation with historical textual evidence.",
+ "weakest": "The cross-section visual of the Kath-kuni house fails to visually depict the livestock whose body heat the narration specifically credits for warming the home.",
+ "lines_heard": 13
+}
