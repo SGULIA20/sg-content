@@ -415,7 +415,7 @@
    "research": 1
   },
   "cost": {
-   "inr": 93.0,
+   "inr": 99.0,
    "usd": 0.0,
    "voice": 61
   },
@@ -434,14 +434,15 @@
   },
   "pictures": {
    "asks": [],
-   "lifted": 20,
+   "lifted": 21,
    "photos": 0,
    "repainted": [],
    "seconds": []
   },
   "seconds": [],
   "session_script": "53cb71845696",
-  "sound": "track"
+  "sound": "track",
+  "yt_id": "t52GzkJ5eYY"
  },
  "kind": "long",
  "publish_day": "2026-12-28",
@@ -1283,7 +1284,7 @@
   },
   "title": "Sunday ki chhutti kisne di? Hafte mein 5 din kaam ki kahani"
  },
- "status": "voiced",
+ "status": "uploaded",
  "timings": [
   0.0,
   4.691,
@@ -1365,6 +1366,7 @@
   "hooks": [],
   "id": "founder-2026-12-28-sglearning-long-why",
   "locked": true,
+  "look": "claymation",
   "summary": "How the working week was made: Sunday in Rome and in British India (Narayan Meghaji Lokhande and the 1890 mill workers' Sunday), Henry Ford's five-day week in 1926, the 8-hour day, and the four-day-week trials of recent years. Our own research; check each claim against the study or record named, and say where the answer is not settled.",
   "target_minutes": 12,
   "title": "Hafte mein 5 din kaam aur Sunday ki chhutti kisne tay ki?",
@@ -1372,6 +1374,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-27T09:19:17+00:00",
+ "updated": "2026-12-27T10:33:52+00:00",
  "writer": "claude-session"
 }
