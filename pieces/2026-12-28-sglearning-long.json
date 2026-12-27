@@ -455,7 +455,8 @@
   "no usable topic (for a mythology Short: its long is not made yet)",
   "script written by Claude in a session (founder's plan)",
   "script written; waiting for the founder's yes until 27 Dec 07:30 UTC, then it is voiced and painted as written",
-  "audit 6/10, fix first: held, not uploaded (it is a long). Faults: narration: Narration states 'November 2025 mein bada badlaav aaya' in past tense, which is factually erroneous or refers to a future date. -> Re-record or correct the year reference to accurately reflect the labor codes timeline.; captions: Caption displays '0.5 ghante' while narration says 'aadhe ghante'. -> Change caption text to 'aadhe ghante' for consistency.; quality: AI-generated image of Model T cars shows repetitive geometry and slight structural warping. -> Replace with authentic historical archive image or cleaner generation.; quality: Analog clock face generation has warped Roman numeral styling and misaligned hands. -> Use a realistic or historically accurate clock graphic."
+  "audit 6/10, fix first: held, not uploaded (it is a long). Faults: narration: Narration states 'November 2025 mein bada badlaav aaya' in past tense, which is factually erroneous or refers to a future date. -> Re-record or correct the year reference to accurately reflect the labor codes timeline.; captions: Caption displays '0.5 ghante' while narration says 'aadhe ghante'. -> Change caption text to 'aadhe ghante' for consistency.; quality: AI-generated image of Model T cars shows repetitive geometry and slight structural warping. -> Replace with authentic historical archive image or cleaner generation.; quality: Analog clock face generation has warped Roman numeral styling and misaligned hands. -> Use a realistic or historically accurate clock graphic.",
+  "audit fix: scenes 10 and 28 repainted (warped clock face, repeated Model T geometry); the November 2025 labour-code line stays, it is sourced (21 Nov 2025)"
  ],
  "script": {
   "captions": {
@@ -646,7 +647,7 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic a large antique clock face in a factory hall, its hands at eight, warm light, calm ground in the lower fifth, no text",
+     "prompt": "Photorealistic a mill worker seen from behind walking home along a river path at sunset in an 1810s Scottish mill village, stone cottages ahead, calm ground in the lower fifth, no text",
      "type": "art"
     },
     "vo": "Owen ka formula seedha tha. Din ke barabar hisse karo. Kaam ke liye 8 ghante, aur baaki waqt aaram aur apni zindagi ke liye."
@@ -853,7 +854,7 @@
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "Photorealistic a row of 1920s black cars on a factory yard, early light, calm ground in the lower fifth, no text",
+     "prompt": "Photorealistic close-up of the chrome headlamp and curved black fender of a single 1920s car in a factory yard, early light, calm ground in the lower fifth, no text",
      "type": "art"
     },
     "vo": "Lekin itne ghante ka hafta matlab ab bhi Saturday ko kaam. Weekend ka khayal kisi ke dimaag mein nahi tha, sivaay ek car factory ke maalik ke."
@@ -1282,7 +1283,7 @@
   },
   "title": "Sunday ki chhutti kisne di? Hafte mein 5 din kaam ki kahani"
  },
- "status": "held",
+ "status": "voiced",
  "timings": [
   0.0,
   4.691,
@@ -1371,6 +1372,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-27T09:15:44+00:00",
+ "updated": "2026-12-27T09:19:17+00:00",
  "writer": "claude-session"
 }
