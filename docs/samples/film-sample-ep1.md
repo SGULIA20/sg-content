@@ -58,7 +58,7 @@ Paste this block at the start of EVERY clip prompt, and attach the pictures name
 > Wide shot of an old jeep stopping at the edge of the village at sunset, dust settling; the camera slowly moves to a medium
 > close-up as SG steps out, kneels, lets a handful of sand run through his fingers and looks at the ruins with one raised
 > eyebrow. Natural movement, no exaggerated expression. He says in Hindi: "Shraap? Main yahan kahani nahi, saboot dhoondhne
-> aayi hoon."
+> aaya hoon."
 
 **Clip 3: Kaka appears** (SG [locked]; attach: Kaka, location)
 > From the shadow of a broken sandstone doorway, Bhairav Kaka walks out into the dusk light, the brass lantern clearly
