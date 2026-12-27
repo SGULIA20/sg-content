@@ -60,7 +60,7 @@ def test_cast_sheet_lists_sg_and_family():
     assert members["sg"]["refs"] and all((cast.ASSETS_DIR / "reference" / r).exists() for r in members["sg"]["refs"])
 
 
-def test_story_build_overlays_label_chip_for_mythology(tmp_path):
+def test_story_build_puts_no_label_chip_on_a_mythology_short(tmp_path):
     p = pieces.Piece(id="2026-10-21-arthvan-short", channel="arthvan", kind="short", publish_day=date(2026, 10, 21))
     p.script = {"title": "Samundar ke neeche *Dwarka*? 😱", "hook": "h",
                 "scenes": [{"vo": "NIO ke goton ne deewarein dekhi.", "visual": {"type": "art", "prompt": "x", "card": None}, "facts_used": [], "label": "archaeology"}],
@@ -68,7 +68,7 @@ def test_story_build_overlays_label_chip_for_mythology(tmp_path):
     lines = [(_tone(tmp_path / "v0.wav", 1.5), 1.5)]
     panels = [_png(tmp_path / "p0.png", 1080, 1350, "orange")]
     out = storyframe.build(p, lines, panels, (1080, 1920), tmp_path / "out")
-    assert out.exists() and (tmp_path / "out" / "label-archaeology.png").exists()
+    assert out.exists() and not (tmp_path / "out" / "label-archaeology.png").exists()      # founder, 27 Dec 2026
 
 
 def test_story_build_landscape_long(tmp_path):

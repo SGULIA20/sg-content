@@ -374,7 +374,8 @@ def build(piece, lines: list, panels: list, size: tuple, out_dir: Path) -> Path:
         overlays += opening.frame_overlays(piece, i, dur, size, pills, geo["top"], geo["side"], LOGO_PX,
                                             pill_y=geo["cap_y"] - opening.PILL_SIZE_H - 16) if full else []
         chip = None
-        if piece.channel == "arthvan" and scene_d.get("label") in lint.MYTH_LABELS and i not in pills:
+        # no evidence chip on a Short (founder, 27 Dec 2026: "Remove these from shorts", it sat on faces and spoiled the view); longs keep it
+        if not short and piece.channel == "arthvan" and scene_d.get("label") in lint.MYTH_LABELS and i not in pills:
             chip = out_dir / f"label-{scene_d['label']}.png"
             if not chip.exists():
                 cards.render("label", {"label": scene_d["label"]}, chip, (400, 90))

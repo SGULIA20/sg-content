@@ -53,7 +53,7 @@ def _overlays(piece: Piece, scene: dict, size: tuple, out_dir: Path, i: int, str
         j = scene["facts_used"][0]
         if j in strips:
             out.append((strips[j], 0, 40))
-    if piece.channel == "arthvan" and scene.get("label") in chips:
+    if piece.kind != "short" and piece.channel == "arthvan" and scene.get("label") in chips:
         out.append((chips[scene["label"]], w - 440, 40))
     return out
 

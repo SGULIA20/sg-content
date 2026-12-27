@@ -143,7 +143,7 @@ def _overlays_for(piece: Piece, i: int, size: tuple, source_strips, label_chips:
             out.append((strip, 0, strip_y))
     if credits and i in credits:
         out.append((credits[i], 0, strip_y))
-    if piece.channel == "arthvan" and scene.get("label") in label_chips:
+    if piece.kind != "short" and piece.channel == "arthvan" and scene.get("label") in label_chips:
         out.append((label_chips[scene["label"]], w - 400 - 40, 40))
     return out
 
