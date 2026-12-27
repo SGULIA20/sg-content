@@ -409,7 +409,8 @@
    "drafts": 3,
    "research": 1
   },
-  "drafts": 3
+  "drafts": 3,
+  "session_script": "b07f613ff4b5"
  },
  "kind": "long",
  "publish_day": "2026-12-30",
@@ -424,772 +425,872 @@
   "no usable topic (for a mythology Short: its long is not made yet)",
   "no usable topic (for a mythology Short: its long is not made yet)",
   "no usable topic (for a mythology Short: its long is not made yet)",
-  "no usable topic (for a mythology Short: its long is not made yet)"
+  "no usable topic (for a mythology Short: its long is not made yet)",
+  "script written by Claude in a session (founder's plan)",
+  "script written; waiting for the founder's yes until 29 Dec 07:30 UTC, then it is voiced and painted as written"
  ],
  "script": {
   "captions": {
    "instagram": {
-    "caption": "Zindagi ke lagbhag 6 saal hum sapne dekhne mein bita dete hain. Aakhir dimag aadhi raat ko nayi kahaniyan kyun banata hai aur subah hote hi hum unhe kyun bhool jaate hain? Yeh investment advice nahi hai. Share karo us dost ko jo raat ko der tak jaagta rehta hai.",
+    "caption": "Hum har raat 2 ghante se zyada sapne dekhte hain, phir bhi subah bhool jaate hain.\nFreud ne kaha sapne chhupi ichhayein hain, par aaj ka science kuch aur kehta hai.\nAapko kaunsa sapna baar baar aata hai?\nUs dost ko bhejo jo roz apne ajeeb sapne sunata hai.",
     "hashtags": [
-     "#SeedhiBaat",
      "#LearningWithSG",
+     "#SeedhiBaat",
      "#PaiseKiKhabar",
-     "#PersonalFinanceIndia",
      "#HinglishFinance",
-     "#MoneyTipsHindi"
+     "#PersonalFinanceIndia"
     ]
    },
    "threads": {
-    "text": "Zindagi ke lagbhag 6 saal hum sapne dekhne mein bita dete hain. Aakhir dimag sote waqt yeh kahaniyan kyun banata hai? Aapko apne sapne kitne yaad rehte hain? #PaiseKiKhabar #MoneyTipsHindi"
+    "text": "Hum har raat 2 ghante se zyada sapne dekhte hain. Freud, REM neend aur 1975 ka woh prayog jisme sapne ke andar se signal aaya. Aapko kaunsa sapna baar baar aata hai? #SeedhiBaat #LearningWithSG"
    },
    "youtube": {
     "chapters": [
-     "00:00 Sapno Ka Asli Raaz",
-     "00:00 1953 Ki REM Sleep Khoj",
-     "00:00 Freud Ki Theory Aur Dimag",
-     "00:00 Lucid Dreaming Aur Threat Rehearsal",
-     "00:00 Neend Aur Faisle Lene Ki Taqat"
+     "00:00 Hum sapne kyun dekhte hain?",
+     "00:00 REM neend ki khoj",
+     "00:00 Freud ki theory",
+     "00:00 Dimaag ki chingaariyan",
+     "00:00 Bhoolne ke liye sapne",
+     "00:00 Khatre ki practice",
+     "00:00 Lucid dreaming ka prayog",
+     "00:00 Neend aur kamai"
     ],
-    "description": "Zindagi ke lagbhag 6 saal hum sapne dekhne mein bita dete hain. Lekin kya sapne bas bematlab ki tasveerein hain ya dimag ka koi zaroori kaam? Is video mein dekhiye 1953 ki REM sleep khoj, Freud ki theory ka sach aur achhi neend ka aapke career par asar. Share karo us dost ko jo raat ko der tak jaagta rehta hai.",
+    "description": "Hum sapne kyun dekhte hain? 1953 mein REM neend ki khoj se lekar Freud ki theory, Hobson ki activation-synthesis, Crick ki reverse learning aur Revonsuo ki threat simulation tak. Aur 1975 ka woh prayog jisme sapne ke andar se signal bheja gaya. Science abhi kya jaanta hai aur kya nahi. Us dost ko bhejo jo roz apne ajeeb sapne sunata hai.",
     "tags": [
-     "sapne",
-     "dreams",
-     "neend",
-     "sleep",
-     "REM sleep",
-     "brain science",
-     "hindi",
-     "freud",
-     "lucid dream"
+     "sapne kyun aate hain",
+     "why do we dream hindi",
+     "REM sleep hindi",
+     "lucid dreaming hindi",
+     "Freud dream theory",
+     "sapno ka matlab",
+     "neend ka science",
+     "activation synthesis",
+     "threat simulation theory",
+     "Learning with SG"
     ],
-    "title": "सपने क्यों आते हैं: 1953 की खोज और दिमाग का सच क्या है? | Why We Dream Hindi"
+    "title": "हम सपने क्यों देखते हैं? REM नींद, Freud और Lucid Dreaming का सच | Science of Dreams Hindi"
    }
   },
-  "cards": [],
+  "cards": [
+   {
+    "big_number": "1953",
+    "line": "REM neend ki khoj",
+    "source": "Wikipedia"
+   },
+   {
+    "big_number": "90 minute",
+    "line": "neend ka ek chakkar",
+    "source": "Wikipedia"
+   },
+   {
+    "big_number": "600",
+    "line": "Freud ki pehli copies",
+    "source": "Wikipedia"
+   },
+   {
+    "big_number": "66%",
+    "line": "baar baar ke sapnon mein khatra",
+    "source": "Wikipedia"
+   },
+   {
+    "big_number": "1975",
+    "line": "sapne se pehla signal",
+    "source": "Wikipedia"
+   }
+  ],
   "carousel": false,
-  "end_question": "Aapko apne sapne subah kitne yaad rehte hain?",
-  "hook": "Zindagi ke lagbhag 6 saal hum sapne dekhne mein bita dete hain.",
+  "end_question": "Aapko sabse zyada kaunsa sapna baar baar aata hai?",
+  "hook": "Freud ne kaha sapne chhupi ichhayein hain. Aaj ka science is baat ko lagbhag chhod chuka hai.",
   "scenes": [
+   {
+    "facts_used": [
+     26
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic an old leather armchair beside a Victorian consulting couch in a dim study, a pocket watch on the side table, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Freud ne kaha sapne chhupi ichhayein hain. Aaj ka science is baat ko lagbhag chhod chuka hai."
+   },
+   {
+    "facts_used": [
+     3
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a person asleep in a dark bedroom seen from behind, moonlight on the blanket, a phone face down on the bedside, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Aur aap har raat 2 ghante se zyada sapne dekhte ho. Phir bhi subah sab bhool jaate ho."
+   },
    {
     "facts_used": [
      18
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "explaining_front",
-     "type": "avatar"
-    },
-    "vo": "Zindagi ke lagbhag 6 saal hum sapne dekhne mein bita dete hain. Lekin jab subah aankh khulti hai, toh woh saari duniya achanak gayab ho jaati hai."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "A silhouette of a person sleeping in bed with a brightly illuminated brain glowing with vivid neural activity.",
+     "prompt": "Photorealistic an hourglass on a wooden bedside table at night, sand falling, soft blue moonlight, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Hum sochte hain dimag so raha hai, par sach yeh hai ki raat ko dimag din se bhi zyada tezi se kaam karta rehta hai."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Abstract illustrated floating panels representing memories and thoughts swirling in a midnight blue atmosphere.",
-     "type": "art"
-    },
-    "vo": "Kayi log sochte hain sapne bas bematlab ki tasveerein hain. Lekin science kehti hai ki sapne hamari yaadon aur darr ko suljhane ka zariya hain."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "A warm study room at night with vintage scientific sketches of brain waves and sleep cycles on the wall.",
-     "type": "art"
-    },
-    "vo": "Aaj hum samjhenge sapno ke peeche ka poora vigyan. Aakhir dimag aadhi raat ko nayi kahaniyan kyun banata hai, aur unka hamari zindagi se kya rishta hai."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Ancient people sitting around a desert campfire under a starry night sky looking up at mythical clouds.",
-     "type": "art"
-    },
-    "vo": "Pehle zamane mein log sochte the ki sapne aane wale kal ka sandesh hain. Kuch log mante the ki aatma sharir se nikal kar ghoomne lagti hai."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Historical medical manuscripts and antique magnifying glasses laid out on a dark wooden library desk.",
-     "type": "art"
-    },
-    "vo": "Hazaaron saal tak insaan yahi maanta raha, kyunki neend ke dauran dimag ke andar kya chal raha hai, yeh dekhne ka koi rasta nahi tha."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "PAPA in a simple kurta sitting on a balcony sipping morning chai from a cup with a thoughtful expression.",
-     "type": "art"
-    },
-    "vo": "Ghar par Papa aksar kehte hain ki bina soche samjhe sote waqt jo dimag mein aaye, wahi sapna ban jata hai. Lekin vigyan kuch aur kehta hai."
+    "vo": "Poori zindagi mein yeh lagbhag 6 saal banta hai. Sirf sapnon mein."
    },
    {
     "facts_used": [
-     3,
-     37
+     15
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "An artistic split image showing a sleeping man in an Indian bedroom and colorful floating dreamscapes above him.",
+     "prompt": "Photorealistic a sleep laboratory bedroom at night with wires on a pillow and a glowing monitor in the next room, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Har insaan har raat sapne dekhta hai, chahe use subah kuch yaad rahe ya na rahe. Har raat lagbhag 2 ghante hum sapno ki duniya mein rehte hain."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "A modern digital alarm clock on a bedside table ringing in the soft golden light of early morning.",
-     "type": "art"
-    },
-    "vo": "Magar ajeeb baat yeh hai ki jaise hi alarm bajta hai, wahi lambi kahani dhuen ki tarah hawa mein gayab ho jaati hai."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "A close up of a sleeping face with mysterious swirling mist rising upward representing fading memories.",
-     "type": "art"
-    },
-    "vo": "Aakhir dimag un sapno ko bhula kyun deta hai? Aur raat ko aisi kaun si ghadi hoti hai jab sabse zordar sapne aate hain?"
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "A mid-twentieth century sleep laboratory with analog recording dials and paper rolls tracing brain patterns.",
-     "type": "art"
-    },
-    "vo": "Is sawaal ka pata lagane ke liye scientists ne saalon tak laboratory mein logon ke sone ke pattern ko monitor kiya tha."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "A scientist leaning forward intently in a dim 1950s laboratory looking closely at a monitor.",
-     "type": "art"
-    },
-    "vo": "Par asli kranti tab aayi jab research lab mein sote hue insaan ki aankhon ki harkat par dhyan diya gaya. Yahin se kahani badli."
+    "vo": "Toh hum sapne kyun dekhte hain? Aakhir mein, woh prayog jisme sapne ke andar se signal bheja gaya."
    },
    {
     "facts_used": [
-     11,
      24
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "chapter_turn",
-     "type": "avatar"
+     "prompt": "Photorealistic a 1950s university sleep lab with a metal bed, reel-to-reel recorder and paper chart machine, warm lamp light, calm ground in the lower fifth, no text",
+     "type": "art"
     },
-    "vo": "Saal 1952 mein scientist Nathaniel Kleitman aur Eugene Aserinsky ne dekha ki neend mein insaan ka dimag alag alag daur se guzarta hai."
+    "vo": "Kahani shuru hoti hai Chicago ki ek lab se. 1952 mein Nathaniel Kleitman aur unke student Eugene Aserinsky sote hue logon ki aankhein dekh rahe the."
    },
    {
     "facts_used": [
-     0,
-     20,
+     24
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic extreme close-up of closed eyelids of a sleeping person in dim light, a faint bulge of the moving eye, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Unhone dekha ki neend mein ek waqt aisa aata hai jab band palkon ke neeche aankhein tezi se idhar udhar ghoomti hain, jaise koi kuch dekh raha ho."
+   },
+   {
+    "facts_used": [
+     0
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a 1950s scientific journal lying open on a lab desk beside a paper sleep chart full of jagged lines, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "1953 mein unhone is daur ko naam diya, Rapid Eye Movement, yaani REM neend. Aur yahi woh pal tha jab sapnon ka science shuru hua."
+   },
+   {
+    "facts_used": [
      34
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A vintage 1953 scientific journal page with handwritten medical notes and diagrams of human eyes.",
+     "prompt": "Photorealistic a researcher's hand gently touching the shoulder of a sleeping volunteer in a 1950s lab bed, night, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Phir 1953 mein unhone aisi khoj ki jisne poori duniya ko hairan kar diya. Unhone isko Rapid Eye Movement yaani REM sleep ka naam diya."
+    "vo": "Kyunki jab logon ko REM ke beech jagaya gaya, toh zyadatar ne kaha ki woh abhi abhi koi sapna dekh rahe the."
    },
    {
     "facts_used": [
-     0,
-     20
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Detailed anatomical drawing of a human eye moving behind closed eyelids in rapid motion.",
-     "type": "art"
-    },
-    "vo": "Unhone dekha ki jab insaan gehri neend mein hota hai, toh uski band palkon ke peeche aankhein tezi se ghoomti rehti hain."
-   },
-   {
-    "facts_used": [
-     12,
      23
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A test subject waking up in a clinic room speaking animatedly to a doctor holding a clipboard.",
+     "prompt": "Photorealistic a scatter chart drawn in ink on graph paper pinned to a lab corkboard, a desk lamp shining on it, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Jab unhone is daur mein sote hue logon ko jagaya, toh unhone turant bataya ki woh koi bohot vividh sapna dekh rahe the."
+    "vo": "Baad ke prayogon mein Kleitman aur William Dement ne REM aur sapne yaad rehne ke beech 0.80 ka gehra rishta naapa. Yaani REM aur sapne saath chalte hain."
    },
    {
     "facts_used": [
-     12,
-     23
+     34
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A clean statistical chalkboard chart showing high correlation between eye movements and dream reports.",
+     "prompt": "Photorealistic a dreamy view of a sleeping figure with soft coloured light spilling across the room from a window, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Research mein pata chala ki REM sleep aur sapno ke yaad aane ke beech lagbhag 0.8 ka seedha correlation yaani gehra talluk maujood hai."
+    "vo": "Yahan ek baat saaf kar doon. Sapne sirf REM mein nahi aate, baaki neend mein bhi aate hain, par REM wale sapne sabse lambe aur rangeen hote hain."
+   },
+   {
+    "facts_used": [
+     1
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic ocean waves rolling under a night sky with a full moon, long exposure, calm blue tones, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Toh neend ek seedhi line nahi hai. Woh lehron ki tarah chalti hai, aur har lehar mein ek baar REM ka mauka aata hai."
+   },
+   {
+    "facts_used": [
+     35
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a sleeping person in a dark bedroom, the glow of a bedside clock, curtains moving slightly, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Har lagbhag 90 minute mein neend ka ek chakkar poora hota hai. Pehle gehri neend, phir halki, aur phir REM, jahan sapne sabse tez hote hain."
+   },
+   {
+    "facts_used": [
+     2,
+     4
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a bedside alarm clock at night beside a glass of water, soft moonlight across the table, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Saat ghante ki neend mein REM lagbhag 4 baar aata hai. Aur har sapna aam taur par 5 se 20 minute tak chalta hai."
    },
    {
     "facts_used": [
      13
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A circular pie chart illustration depicting stages of human sleep with distinct color segments.",
+     "prompt": "Photorealistic a calm bedroom at night with a sleeping person under a blanket, city lights through the window, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Normal neend mein yeh REM daur lagbhag 20 percent hissa hota hai. Baaki samay sharir gehri shant neend mein aaram karta hai."
-   },
-   {
-    "facts_used": [
-     1,
-     21,
-     35
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "A smooth undulating wave diagram showing cyclical sleep stages repeating across a calm night horizon.",
-     "type": "art"
-    },
-    "vo": "Insaan ki neend ek seedhi lakeer nahi hai. Hum har 90 minutes mein non-REM se REM sleep ke beech chakkar lagate hain."
-   },
-   {
-    "facts_used": [
-     2,
-     9,
-     22,
-     36
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Four distinct glowing pulses along an artistic timeline chart set against a dark starry sky.",
-     "type": "art"
-    },
-    "vo": "Lagbhag 7 ghante ki poori neend mein yeh REM sleep ka daur aamtaur par 4 baar nikal kar samne aata hai."
-   },
-   {
-    "facts_used": [
-     4,
-     19
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "An artistic hourglass with luminous sand flowing as colorful surreal dream imagery emerges from the base.",
-     "type": "art"
-    },
-    "vo": "Har baar jab REM daur shuru hota hai, tab aane wala sapna lagbhag 20 minutes tak chal sakta hai aur behad rochak hota hai."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "A human figure resting calmly in complete muscular stillness while vibrant blue electric currents pulse in the brain.",
-     "type": "art"
-    },
-    "vo": "Sabse hairan karne wali baat yeh hai ki is daur mein dimag poore sharir ki muscles ko lagbhag freeze yaani jaam kar deta hai."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "A warm domestic bedroom scene with a person sleeping peacefully under a cozy quilt without moving.",
-     "type": "art"
-    },
-    "vo": "Aisa isliye hota hai taaki aap sapne mein bhaagte waqt sachmuch bistar se kood kar apna haath pair na tod baithein."
+    "vo": "Aur kul milakar REM hamari neend ka lagbhag 20 pratishat hissa hota hai. Yaani raat ka ek bada hissa hum ek alag hi duniya mein bitate hain."
    },
    {
     "facts_used": [
      14
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A scientific laboratory monitor displaying compensatory brainwave surges following sleep recovery.",
+     "prompt": "Photorealistic a tired volunteer sitting on the edge of a lab bed at night, rubbing the eyes, a researcher's clipboard nearby, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Agar kisi insaan ko kayi din tak is REM neend se roka jaye, toh agle din uska dimag 26.6 percent tak REM neend mangta hai."
+    "vo": "Ab sabse dilchasp prayog. Logon ko 5 raat tak REM se roka gaya. Jaise hi REM shuru hota, unhe jaga diya jaata."
+   },
+   {
+    "facts_used": [
+     14
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a deeply sleeping person in a lab bed with sensor wires, a paper chart in the foreground showing many dense lines, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Phir jab unhe chain se sone diya gaya, toh sharir ne kami poori ki. Neend mein REM ka hissa badhkar auslan 26.6 pratishat ho gaya."
+   },
+   {
+    "facts_used": [
+     14
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a lab notebook open on a desk at dawn with a question mark drawn in the margin, coffee cup beside it, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Matlab sharir REM ko zaroori maanta hai. Lekin isse ek bada sawaal khada hota hai. Agar REM itna zaroori hai, toh sapne aakhir karte kya hain?"
    },
    {
     "facts_used": [
      26
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "chapter_turn",
-     "type": "avatar"
+     "prompt": "Photorealistic a 19th-century Vienna street at dusk with gas lamps and a tall old apartment building, calm ground in the lower fifth, no text",
+     "type": "art"
     },
-    "vo": "Ab sawaal yeh uthta hai ki in sapno ka matlab kya hai? Saal 1899 mein Sigmund Freud ne apni mashhoor kitaab chapwayi thi."
+    "vo": "Is sawaal ka sabse mashhoor jawab REM ki khoj se bahut pehle aaya tha. Vienna ke ek doctor se, jinka naam tha Sigmund Freud."
    },
    {
     "facts_used": [
-     5,
-     10,
-     27,
+     10
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a stack of old cloth-bound books with gold lettering on a wooden printing table, warm light, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "November 1899 mein Freud ki kitaab chhapi, The Interpretation of Dreams. Pehli baar uski sirf 600 copies chhaapi gayi thi."
+   },
+   {
+    "facts_used": [
      32
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A small stack of antique hardcover books on an old European library desk from the late nineteenth century.",
+     "prompt": "Photorealistic a dusty bookshop shelf in old Vienna with a few unsold copies of the same book, afternoon light, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Shuruat mein is kitaab ki sirf 600 copies chapi thi, jinhe baazar mein poori tarah bikne mein bhi kayi lambe saal lag gaye the."
+    "vo": "Aur woh 600 copies bhi bikne mein 8 saal lag gaye. Shuruaat mein duniya ne is kitaab ko lagbhag nazarandaaz kar diya."
    },
    {
     "facts_used": [
-     5,
+     5
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a Venetian carnival mask lying on a dark velvet cloth beside a candle, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Freud ka kehna tha ki sapne hamari chhupi ichhaon ko poora karte hain. Jo baat hum din mein maan nahi paate, woh raat mein bhes badal kar aati hai."
+   },
+   {
+    "facts_used": [
      26
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "An artistic silhouette of a human mind holding hidden glowing symbols beneath a calm surface.",
+     "prompt": "Photorealistic a psychoanalyst's notebook with handwritten notes beside an empty couch in a dim study, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Freud ka daawa tha ki sapne hamari dabi hui ichhaon ka roop hain. Jo baatein hum din mein chhipate hain, woh raat ko dikhti hain."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "A modern neuroscience research lab equipped with MRI scanners and digital brain mapping screens.",
-     "type": "art"
-    },
-    "vo": "Lekin modern science ne Freud ke is daawe ko kafi hadd tak piche chhod diya, kyunki iska koi thos scientific saboot nahi mila."
+    "vo": "Unke hisaab se sapne mein dikhne wali har cheez ek sanket hai, aur use padhkar insaan ke mann ki gaanth khol sakte hain."
    },
    {
     "facts_used": [
-     16,
-     25,
-     38
+     26
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Two university professors in a 1970s lecture hall discussing neurobiology in front of a chalkboard.",
+     "prompt": "Photorealistic an old dream dictionary book open on a cafe table with a cup of chai beside it, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Saal 1977 mein Harvard ke do researchers John Hobson aur Robert McCarley ne ek nayi theory duniya ke samne pesh ki."
+    "vo": "Yeh vichaar poori sadi par chhaaya raha. Aaj bhi jab koi sapne ka matlab poochta hai, toh uske peeche kahin na kahin Freud ki soch hoti hai."
    },
    {
     "facts_used": [
-     16,
-     25,
-     38
+     16
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "An illustrated human brain showing random electrical sparks from the brainstem turning into structured images in the cortex.",
+     "prompt": "Photorealistic a modern laboratory bench with measuring equipment and an old book about dreams lying beside it, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Unhone kaha ki sapne dimag ke lower hisse se nikalne wale random signals hain, jinhe upar ka dimag ek kahani ka roop deta hai."
+    "vo": "Lekin science ki ek shart hai. Koi vichaar sahi hai ya nahi, yeh prayog se jaancha ja sake. Aur Freud ki theory yahin phans gayi."
+   },
+   {
+    "facts_used": [
+     38
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a closed old book placed on a high library shelf, out of reach, dust in the light, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Kyunki har sapne ka matlab nikala ja sakta tha, par galat saabit kabhi nahi kiya ja sakta tha. Isliye zyadatar scientist dheere dheere is theory se door ho gaye."
+   },
+   {
+    "facts_used": [
+     25
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a brick Harvard-style university building at dusk with lit windows, autumn leaves on the path, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Freud ko sabse seedhi chunauti mili 1977 mein. Harvard ke psychiatrist John Allan Hobson aur Robert McCarley ek bilkul alag vichaar lekar aaye."
+   },
+   {
+    "facts_used": [
+     16
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a glowing illustration-like photo of nerve fibres firing with tiny sparks of light, dark background, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Unka kehna tha ki REM neend mein dimaag ka neeche wala hissa, brainstem, bina kisi matlab ke signal bhejta hai, jaise bijli ki chingaariyan."
+   },
+   {
+    "facts_used": [
+     16
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic scattered photographs on a wooden table being arranged by a hand into a row, soft lamp light, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Aur dimaag ka upar wala hissa in bikhre signals ko jodkar ek kahani bana deta hai. Wahi kahani humein sapna lagti hai."
+   },
+   {
+    "facts_used": [
+     38
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic an empty old school classroom where the far wall opens onto a misty railway platform, dreamlike, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Isse samajh aata hai ki sapne itne ajeeb kyun hote hain. Kabhi school ka classroom achanak railway station ban jaata hai, aur hum hairaan bhi nahi hote."
+   },
+   {
+    "facts_used": [
+     16
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a long dark corridor with a single door at the end slightly open, cold light behind it, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Lekin is vichaar ki bhi apni kami hai. Agar sapne sirf bikhre signal hain, toh hamare sapnon mein baar baar ek jaise dar kyun lautte hain?"
    },
    {
     "facts_used": [
      17
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A printed academic paper from Nature magazine resting next to an early 1980s personal computer screen.",
+     "prompt": "Photorealistic a 1980s scientist's office with a DNA double helix model on the desk and scientific journals stacked high, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Phir 1983 mein scientist Francis Crick aur Graeme Mitchison ne ek research paper mein bataya ki sapne bekar yaadein hatane ka tareeka hain."
+    "vo": "1983 mein ek aur bada naam is bahas mein utra. Francis Crick, jinhone DNA ki banawat samjhane mein madad ki thi."
    },
    {
     "facts_used": [
      17
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A conceptual visual metaphor of glowing digital memory files being organized and sorted cleanly in an archive.",
+     "prompt": "Photorealistic a scientific journal open on a desk beside a pencil eraser and eraser shavings, warm lamp light, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Jaise computer apne faltu data ko saaf karta hai, waise hi sote waqt dimag din bhar ke bekar vicharon ko mita deta hai."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "A shadowy, surreal landscape with shifting pathways and mysterious floating doorways.",
-     "type": "art"
-    },
-    "vo": "Lekin fir bhi science mein yeh poori tarah saaf nahi ho paya ki hum ajeeb aur daraone sapne baar baar kyun dekhte hain."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Gentle golden light sweeping over an abstract turbulent mind, smoothing out sharp jagged emotional lines.",
-     "type": "art"
-    },
-    "vo": "Kuch scientists ka manna hai ki sapne emotional healing ka kaam karte hain, yaani din bhar ke dukh aur stress ko halka karte hain."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "A serene visual representation of brain neurons connecting smoothly under a quiet starlit backdrop.",
-     "type": "art"
-    },
-    "vo": "Jab hum sote hain, toh darr aur gusse ke chemical thande pad jaate hain, aur dimag un buri yaadon ko safe tareeqe se process karta hai."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "A neat modern bedroom in soft morning daylight with a glass of water on a wooden side table.",
-     "type": "art"
-    },
-    "vo": "Iska seedha matlab yeh hai ki neend sirf thakan mitane ke liye nahi, balki dimag ko theek karne ka zaroori hissa hai."
+    "vo": "Crick aur Graeme Mitchison ne Nature patrika mein likha ki REM ke sapne dimaag ki safai jaise hain. Bekaar aur uljhe vichaar mitaane ka tareeka."
    },
    {
     "facts_used": [
-     6,
-     28,
-     39
+     17
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "chapter_turn",
-     "type": "avatar"
+     "prompt": "Photorealistic a blackboard with half-erased chalk diagrams in an empty lecture hall, soft window light, calm ground in the lower fifth, no text",
+     "type": "art"
     },
-    "vo": "Ek aur mashhoor theory hai jise Threat Simulation Theory kehte hain. Research batati hai ki lagbhag 66 percent baar baar aane wale sapno mein koi khatra hota hai."
+    "vo": "Is vichaar ko unhone reverse learning kaha. Yaani sapna kuch yaad rakhne ke liye nahi, balki kuch bhoolne ke liye hai."
    },
    {
     "facts_used": [
-     6,
-     28,
-     39
+     17
     ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a person sitting up in bed at dawn with a blank notebook on the lap, pen in hand, window light, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Aur yahin se ek purane sawaal ka ek mumkin jawab milta hai. Hum apne zyadatar sapne subah tak bhool kyun jaate hain?"
+   },
+   {
+    "facts_used": [
+     2
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic morning light breaking through curtains onto an unmade bed, a dream catcher hanging by the window, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Ek wajah yeh maani jaati hai ki REM neend mein dimaag yaadein pakki karne wala system dheema rakhta hai. Isliye sapna aankh khulte hi phisal jaata hai."
+   },
+   {
+    "facts_used": [],
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "A dramatic surreal dream perspective looking over the edge of a tall cliff into soft white clouds below.",
+     "prompt": "Photorealistic a small notebook and pen on a bedside table at dawn, a phone lying face down beside them, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Jaise koi peeche bhaag raha hai, ya aap unchai se gir rahe hain. Dimag hume aane wali musibat se nipatne ki training deta hai."
+    "vo": "Isliye jo log sapne yaad rakhna chahte hain, woh bistar ke paas diary rakhte hain aur aankh khulte hi pehle sapna likhte hain, phone baad mein."
+   },
+   {
+    "facts_used": [
+     39
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a snowy Finnish forest at dusk with a lone wooden cabin, warm light in its window, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Ab ek aur theory, jo shayad aapke apne sapnon se mel khaayegi. Finland ke scientist Antti Revonsuo ka kehna hai ki sapne ek tarah ki practice hain."
+   },
+   {
+    "facts_used": [
+     39
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a dark ancient forest at night with eyes glinting between trees, a small campfire in the distance, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Practice kis cheez ki? Khatre ki. Hamare purvajon ke liye jangal mein khatra roz ki baat thi, toh dimaag ne raat mein uski taiyari shuru kar di."
+   },
+   {
+    "facts_used": [
+     28
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a researcher's desk covered with handwritten dream reports and a highlighter, night lamp, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Is theory ko jaanchne ke liye scientists ne baar baar aane wale sapne padhe. Unme 66 pratishat sapnon mein kam se kam ek khatra tha."
+   },
+   {
+    "facts_used": [
+     6
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic an empty exam hall with rows of desks and a large wall clock, one empty chair pulled out, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Peecha karta koi anjaan, oonchi jagah se girna, exam mein der se pahunchna. Yahi woh sapne hain jo bahut se logon ko baar baar aate hain."
    },
    {
     "facts_used": [
      29
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A humorous dream illustration of a giant clock floating over a quiet empty city street.",
+     "prompt": "Photorealistic a surreal staircase that climbs into clouds inside an ordinary house, soft dreamlike light, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Lekin hairani ki baat yeh hai ki inme se 15 percent se bhi kam khatre aise hote hain jo asali zindagi mein sachmuch ho sakein."
+    "vo": "Lekin yahan ek twist hai. Inmein se 15 pratishat se bhi kam sapne aise the jo asli zindagi mein sach mein ho sakte the."
    },
    {
     "facts_used": [
-     7,
+     29
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a vintage film projector throwing a blurred, distorted image on a wall in a dark room, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Matlab dimaag asli khatre ki hubahu practice nahi karta. Woh dar ka ek ajeeb, badla hua roop dikhata hai, jaise koi bigdi hui film."
+   },
+   {
+    "facts_used": [
+     39
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic two empty chairs facing each other across a table in a dim seminar room, papers between them, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Toh kya sapne sach mein khatre ki practice hain? Kuch saboot haan kehte hain. Lekin is par bhi scientist abhi ek raay nahi bana paaye."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic several keys of different shapes lying on a wooden table beside one old lock, soft light, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Aur dhyaan dijiye, ek theory sahi hone ka matlab yeh nahi ki baaki sab galat hain. Ho sakta hai sapne ek saath kai kaam karte hon."
+   },
+   {
+    "facts_used": [
+     7
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a person standing in a dreamy misty field at night looking at their own hands, seen from behind, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Ab woh sawaal jo har kisi ke mann mein aata hai. Kya koi sapne ke andar jaan sakta hai ki woh sapna dekh raha hai?"
+   },
+   {
+    "facts_used": [
      33
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A person looking at their own hands inside a floating, glowing dream environment with wide awake awareness.",
+     "prompt": "Photorealistic an old Dutch study with tall windows, a fountain pen and a handwritten manuscript on the desk, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Fir aata hai sabse romanchak vishay, jise lucid dreaming kehte hain. Iska matlab hai sapne ke andar yeh jaan lena ki aap sapna dekh rahe hain."
+    "vo": "Iska naam hai lucid dreaming. Yeh shabd 1913 mein Dutch psychiatrist Frederik van Eeden ne apne paper A Study of Dreams mein diya."
    },
    {
     "facts_used": [
-     7,
-     33
+     7
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "An early twentieth century medical journal page with the handwritten title A Study of Dreams.",
+     "prompt": "Photorealistic an old leather-bound diary lying open on a pillow in the morning light, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Saal 1913 mein Dutch doctor Frederik van Eeden ne sabse pehle is vishay par likhte hue lucid dream shabd ka istemaal kiya tha."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "A classic mid-century hospital library with dark oak shelves and stacks of scientific research journals.",
-     "type": "art"
-    },
-    "vo": "Kai saalon tak log ise bas ek kalpana mante rahe, kyunki kisi ne ise lab ke andar scientifically record nahi kiya tha."
+    "vo": "Par lambe samay tak scientist ise sirf kisse maante rahe. Kaun saabit kare ki koi sote hue bhi hosh mein tha?"
    },
    {
     "facts_used": [
      15
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "An experimental polygraph machine in 1975 recording rhythmic needle signals on a continuous paper sheet.",
+     "prompt": "Photorealistic a 1970s British sleep lab at night with a metal bed, wires and a large chart recorder, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Lekin saal 1975 mein scientist Keith Hearne aur Alan Worsley ne lab ke andar sote hue subject se aankhon ke signals record kiye."
+    "vo": "Jawab aaya 12 April 1975 ko, England ki ek lab mein. Psychologist Keith Hearne ne ek aadmi, Alan Worsley, ki neend record ki."
    },
    {
     "facts_used": [
      15
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Close-up of ocular electrodes monitoring precise left and right eye movements on an oscilloscope screen.",
+     "prompt": "Photorealistic close-up of a chart recorder pen drawing a neat zigzag pattern on paper in a dark lab, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Sote hue insaan ne pehle se taye kiye gaye ishare ke mutabiq band palkon ke andar aankhein hila kar pakka saboot de diya."
+    "vo": "Pehle se tay tha ki agar Worsley ko sapne mein pata chal jaaye ki woh sapna dekh raha hai, toh woh aankhein ek khaas tareeke se baayein daayein ghumayega."
    },
    {
     "facts_used": [
      15
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "An illustrated figure gliding peacefully through a starlit violet sky above glowing dream mountains.",
+     "prompt": "Photorealistic a scientist leaning over a paper chart in a dark lab at night, lamp light, back to camera, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Lucid dream mein kuch log apne sapne ko control bhi kar lete hain, jaise hawa mein udna ya deewaron ke paar nikal jana."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "A modern researcher examining complex sleep brain scans displayed across multiple computer screens.",
-     "type": "art"
-    },
-    "vo": "Lekin kya har insaan lucid dreaming kar sakta hai? Science kehti hai ki iska abhi tak koi pakka guarantee wala formula nahi hai."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "A diagram of the human prefrontal cortex shown in resting cool tones while the visual areas pulse brightly.",
-     "type": "art"
-    },
-    "vo": "Sach toh yeh hai ki dimag ka aage wala hissa sapno ke dauran logical soch ko lagbhag band kar deta hai."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "A whimsical surreal painting of a house cat casting the shadow of a roaring lion in soft dream lighting.",
-     "type": "art"
-    },
-    "vo": "Yahi wajah hai ki sapne mein jab billi achanak sher ban jaati hai, tab bhi hume us waqt koi ajeeb nahi lagta."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "chapter_turn",
-     "type": "avatar"
-    },
-    "vo": "Ab aate hain hamari rozmarra ki zindagi aur career par. Agar hum theek se nahi soyenge, toh hamari jeb aur dimag par kya asar padega?"
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "BHAI in a hoodie sitting in front of a laptop late at night illuminated by screen glow with empty coffee mugs.",
-     "type": "art"
-    },
-    "vo": "Bhai jaise yuva aksar sochte hain ki raat ko der tak jaagne se kaam zyada hota hai aur neend bas waqt ki barbadi hai."
+    "vo": "Aur us raat chart par woh pattern ubhar aaya. Sapne ke andar se ek insaan ne bahar ki duniya ko signal bheja tha."
    },
    {
     "facts_used": [
-     8,
-     30
+     15
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A vast corporate office building in a financial district under an overcast sky symbolizing economic drag.",
+     "prompt": "Photorealistic a sunrise over a quiet English town seen from a laboratory window, a cup of tea on the sill, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Lekin research batati hai ki neend ki kami ki wajah se America ko har saal 400 billion dollar ka bhari nuksan jhelna padta hai."
-   },
-   {
-    "facts_used": [
-     31
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "A busy Tokyo subway station filled with tired office workers during the morning rush hour commute.",
-     "type": "art"
-    },
-    "vo": "Wahin Japan jaise desh mein kam neend ke chalte saal ka 138 billion dollar ka utpadan nuksan darj kiya gaya tha."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "An exhausted office worker rubbing his eyes at an office desk beside stacks of work documents.",
-     "type": "art"
-    },
-    "vo": "Jab neend poori nahi hoti, toh agle din dimag sahi faisle lene ki taqat kho deta hai aur ghalat kadam utha baithta hai."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "A stressed executive staring at red downward financial market charts on a computer terminal.",
-     "type": "art"
-    },
-    "vo": "Office mein ghalat decision, trading mein bina soche samjhe loss, aur din bhar ki chidchidahat seedha aapke career ko nuksan pahunchati hai."
+    "vo": "Yeh woh prayog tha jiska vaada maine shuru mein kiya tha. Isne saabit kiya ki sapne ke andar bhi insaan sochne aur faisla karne ki halat mein ho sakta hai."
    },
    {
     "facts_used": [
      9
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A quiet, dark bedroom with comfortable pillows and a clean analog clock showing seven hours.",
+     "prompt": "Photorealistic a young Indian professional asleep at a desk at night beside a glowing laptop, seen from behind, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Isliye health guidelines saaf kehti hain ki har adult ko har raat kam se kam 7 ghante ki shant neend zaroor leni chahiye."
+    "vo": "Ab baat aapki raat ki. Sapne tabhi aate hain jab neend poori ho. Kam soyenge, toh REM ke daur bhi kat jaate hain."
    },
    {
     "facts_used": [
-     2,
-     9,
-     22,
-     36
+     9
     ],
-    "label": null,
+    "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A warm visual representation of neural networks glowing with energy and restoring mental clarity.",
+     "prompt": "Photorealistic a neatly made bed in a quiet Indian bedroom at night with a dim lamp and a book on the pillow, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Yeh 7 ghante aapke dimag ko 4 baar REM sleep mein jane dete hain, jahan yaadein pakki hoti hain aur dimaag recharge hota hai."
+    "vo": "Health guidelines kehti hain ki ek adult ko raat mein kam se kam 7 ghante sona chahiye, taaki dimaag aur kaam dono theek chal sakein."
+   },
+   {
+    "facts_used": [
+     30
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a busy American office floor late at night with tired workers at desks under fluorescent lights, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Aur yeh sirf sehat ki baat nahi, paise ki bhi hai. 2019 ke ek andaaze ke mutabiq kam neend America ko har saal 400 billion dollar ka nuksaan deti hai."
+   },
+   {
+    "facts_used": [
+     31
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a Tokyo train at night with office workers asleep in their seats, city lights outside, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Japan mein yeh nuksaan har saal lagbhag 138 billion dollar aanka gaya. Thaka hua dimaag kaam mein galtiyan karta hai, aur kamai par asar padta hai."
+   },
+   {
+    "facts_used": [
+     13
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a calm moonlit bedroom with a sleeping person, a gentle glow from the window, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Toh agli baar jab koi kahe ki sona waqt ki barbaadi hai, toh yaad rakhiye. Neend ke andar dimaag apna sabse zaroori kaam karta hai."
    },
    {
     "facts_used": [],
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "A happy Indian family walking together in a green park on a sunny fresh morning.",
+     "prompt": "Photorealistic a vast starry sky over a dark landscape with a single person sitting on a hill, seen from behind, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Neend ki achhi aadat aapke swasthya ko bachati hai, hospital ke kharche kam karti hai aur lambe waqt mein paisa bachati hai."
+    "vo": "Toh hum sapne kyun dekhte hain? Seedha jawab hai, abhi pakka koi nahi jaanta. Science ne bahut kuch samjha hai, par poora sach abhi baaki hai."
+   },
+   {
+    "facts_used": [
+     0,
+     14
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic a bedside table at night with a small lamp, a clock and a notebook, gentle light, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Itna pakka hai ki sapne REM se jude hain, raat mein kai baar aate hain, aur sharir unhe kisi na kisi wajah se zaroori maanta hai."
+   },
+   {
+    "facts_used": [
+     26,
+     16,
+     17,
+     39
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic four old books standing side by side on a wooden shelf in warm library light, calm ground in the lower fifth, no text",
+     "type": "art"
+    },
+    "vo": "Freud ka sanket wala vichaar, Hobson ki chingaariyan, Crick ki safai, aur Revonsuo ki practice. Har theory sapne ka ek alag hissa samjhati hai."
    },
    {
     "facts_used": [],
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "A balanced ledger book resting next to running shoes and an apple on a sunny wooden table.",
+     "prompt": "Photorealistic an open bedroom door at dawn leading onto a misty garden, soft golden light, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Yeh investment advice nahi hai, lekin aapki sehat aur dimagi taqat hi aapke jeevan ke sabse bade financial assets hote hain."
+    "vo": "Aur shayad isi liye sapne aaj bhi itne rahasyamay lagte hain. Hum roz raat unme jaate hain, aur roz subah unhe peeche chhod aate hain."
    },
    {
     "facts_used": [],
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "A tranquil night cityscape with warm bedroom windows glowing softly under the moon.",
+     "prompt": "Photorealistic a cup of morning chai on a windowsill with a notebook beside it, sunrise outside, calm ground in the lower fifth, no text",
      "type": "art"
     },
-    "vo": "Agli baar jab aap sone jayein, toh yaad rakhiye ki aapka dimag so nahi raha, balki aapke kal ko behtar banane mein laga hai."
-   },
-   {
-    "facts_used": [],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "end_smile",
-     "type": "avatar"
-    },
-    "vo": "Aapko apne sapne subah kitne yaad rehte hain? Yeh video us dost ko bhejo jo raat ko der tak jaagta rehta hai."
+    "vo": "Aapko sabse zyada kaunsa sapna baar baar aata hai? Girne wala, peecha wala, ya exam wala? Comments mein bataiye."
    }
   ],
   "short_section": [
-   1,
-   13,
-   14,
-   19,
-   20,
-   37,
-   55,
-   60
+   36,
+   43
   ],
   "thumbnail": {
-   "name": "DREAMS",
+   "name": "SAPNE",
    "name_hi": "सपने",
-   "scene": "A glowing human brain connected to vivid floating dream images beside a sleeping person.",
+   "pack": {
+    "chips": [
+     "REM नींद क्या है?",
+     "हम सपने क्यों भूलते हैं?",
+     "सपने के अंदर से signal"
+    ],
+    "doc": {
+     "rows": [
+      [
+       "REM की खोज",
+       "1953"
+      ],
+      [
+       "Freud की किताब",
+       "1899"
+      ],
+      [
+       "Lucid dreaming साबित",
+       "1975"
+      ]
+     ],
+     "title": "SCIENCE OF DREAMS",
+     "total": [
+      "रोज़ सपने",
+      "2+ घंटे"
+     ]
+    },
+    "inset": [
+     {
+      "label": "नींद का चक्कर\nमिनट",
+      "value": 90
+     },
+     {
+      "label": "REM\nप्रतिशत",
+      "value": 20
+     }
+    ],
+    "l1": "हर रात **2 घंटे** सपने...",
+    "l2": "हम सपने **क्यों** देखते हैं?",
+    "l3": "**Freud** गलत था?"
+   },
+   "scene": "LEFT: a person asleep in a dark bedroom with soft blue moonlight, seen from behind; RIGHT: a dreamlike misty staircase rising into clouds above the bed.",
    "words": [
-    "6 SAAL",
-    "SACH?"
+    "REM",
+    "KYUN?"
    ],
    "words_hi": [
-    "6 साल",
-    "सच?"
+    "REM",
+    "क्यों?"
    ]
   },
-  "title": "Hum *sapne* kyun dekhte hain? 🧠"
+  "title": "Hum sapne kyun dekhte hain? Science kya kehta hai"
  },
- "status": "failed-topic",
+ "status": "written",
  "timings": [],
  "topic": {
   "allowed_sources": [
@@ -1215,6 +1316,6 @@
   "viral": true,
   "weekly": true
  },
- "updated": "2026-12-27T09:16:14+00:00",
- "writer": "gemini"
+ "updated": "2026-12-27T10:35:19+00:00",
+ "writer": "claude-session"
 }
