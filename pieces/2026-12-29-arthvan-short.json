@@ -119,7 +119,13 @@
    "drafts": 3,
    "research": 1
   },
-  "drafts": 3
+  "cost": {
+   "inr": 0.0,
+   "usd": 0.0,
+   "voice": 12
+  },
+  "drafts": 3,
+  "session_script": "cfb50db7a83f"
  },
  "kind": "short",
  "publish_day": "2026-12-29",
@@ -129,218 +135,205 @@
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiRpwuFboWVLkBX6192D9, path: /v1/messages, type: invali",
   "try 2: myth_forbidden: andhvishwas",
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiRq3yFd3JaDvLhWK533Z, path: /v1/messages, type: invali",
-  "try 3: send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken"
+  "try 3: send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken",
+  "script written by Claude in a session (founder's plan)",
+  "waiting for the founder's moving clips until 28 Dec 18:30 UTC; then the scenes without a clip are painted once"
  ],
  "script": {
   "captions": {
    "instagram": {
-    "caption": "Hotel ki lift mein 13 number button kyun gayab hota hai? Otis Elevator ke hisaab se 85 percent unchi imaaratein is sankhya ko darj nahi karti. Kya yeh pracheen kathaon ka asar hai ya sirf ek purani aadat? Us dost ko bhejo jo hotel ke kamre mein aisi baaton se darta hai.",
+    "caption": "13 number manhoos kyun maana jaata hai? Hammurabi ke kanoon mein 13 kabhi gayab tha hi nahi, woh ek translator ki galti thi.\nPhir bhi aaj kai imaraton mein 13 ka button hi nahi hota.\nKya aap 13 number ke kamre mein rukoge?\nUs dost ko bhejo jo 13 number se darta hai.",
     "hashtags": [
      "#SabutKeSaath",
-     "#Mythology",
-     "#Archaeology",
-     "#Rahasya",
      "#Itihaas",
+     "#Rahasya",
+     "#IndianHistory",
      "#SGMythWorld"
     ]
    },
    "threads": {
-    "text": "Hotel ki lift mein 13 number button kyun gayab hota hai? Otis elevator ke mutabik 85 percent unchi imaaratein is sankhya ko chhod deti hain. Kya yeh Last Supper ki katha hai ya ek purani aadat? #SabutKeSaath #IndianHistory"
+    "text": "13 number manhoos kyun? Hammurabi ka gayab 13va kanoon ek translator ki galti thi. Kya aap 13 number ke kamre mein rukoge? #SabutKeSaath #Rahasya"
    },
    "youtube": {
     "chapters": [],
-    "description": "Hotel ki lift mein 13 number button kyun gayab hota hai? Duniya bhar ke hotel aur unchi imaaratein is ek sankhya se bachne ke liye manzil ka naam badal dete hain. Is aadat ke peeche dharmik katha aur anuvad ki galti ka anokha sach samjhiye. Us dost ko bhejo jo hotel ke kamre mein aisi baaton se darta hai.",
+    "description": "13 number ko manhoos kyun maana jaata hai? Hammurabi ke kanoon mein 13 gayab hone ki kahani ek anuvaad ki galti thi, aur Last Supper se lekar hotel ki 13vi manzil tak yeh dar kaise phaila. Us dost ko bhejo jo 13 number se darta hai.",
     "tags": [
-     "13",
-     "mystery",
-     "history",
-     "hotel",
-     "lift",
-     "facts",
-     "sabut",
-     "archaeology"
+     "13 number",
+     "13 manhoos kyun",
+     "triskaidekaphobia",
+     "Hammurabi",
+     "Last Supper",
+     "Thirteen Club",
+     "13th floor",
+     "SG-MYTH-WORLD"
     ],
-    "title": "13 number mystery: lift se gayab kyun?"
+    "title": "13 number manhoos kyun? Asli wajah"
    }
   },
   "cards": [],
   "carousel": false,
-  "end_question": "Us dost ko bhejo jo hotel ke kamre mein aisi baaton se darta hai.",
-  "hook": "Hotel ki lift mein 13 number button kyun gayab hota hai?",
+  "end_question": "Us dost ko bhejo jo 13 number se darta hai.",
+  "hook": "13 number ka dar Babylon se nahi aaya. Woh ek translator ki chhoti si chook se phaila.",
   "scenes": [
    {
     "facts_used": [
-     2
+     10
     ],
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Dramatic drawn art of a towering modern hotel elevator interior in dim moody lighting, brass elevator control panel with glowing buttons where one button slot is eerily missing and blank, high contrast atmospheric lighting.",
+     "prompt": "Drawn illustrated panel, warm gold colours, a tall black basalt stone stele carved with dense cuneiform writing in a museum hall, a single spotlight on it",
      "type": "art"
     },
-    "vo": "Hotel ki lift mein 13 number button kyun gayab hota hai?"
-   },
-   {
-    "facts_used": [
-     0
-    ],
-    "label": "scripture",
-    "visual": {
-     "card": null,
-     "prompt": "Atmospheric drawn illustration of an ancient long wooden banquet table lit by flickering oil lamps in an archaic stone chamber, dramatic shadows cast against stone walls.",
-     "type": "art"
-    },
-    "vo": "Is darr ki sabse badi katha, pashchimi dharmanusar Last Supper ki mej se aati hai."
-   },
-   {
-    "facts_used": [
-     0
-    ],
-    "label": "scripture",
-    "visual": {
-     "card": null,
-     "prompt": "Artistic rendering from behind an empty seat at an ancient banquet hall, figures seen from a distance silhouetted around an ancient rustic dinner table under warm candle glow.",
-     "type": "art"
-    },
-    "vo": "Wahan aakhri daawat ki mej par, kul 13 log ek saath bhojan kar rahe the."
-   },
-   {
-    "facts_used": [
-     0
-    ],
-    "label": "scripture",
-    "visual": {
-     "card": null,
-     "prompt": "Stylized graphic illustration of ancient silver coins clutched in a cloaked hand in darkness, subtle dramatic rim lighting, mysterious mood.",
-     "type": "art"
-    },
-    "vo": "Us pavitra daawat mein ek sadasya ne dhokha diya, jisse yeh darr shuru hua."
-   },
-   {
-    "facts_used": [
-     2
-    ],
-    "label": "archaeology",
-    "visual": {
-     "card": null,
-     "prompt": "Vintage architectural drawing studio in late nineteenth century, blueprint sketches of early skyscraper elevator shafts on drawing board.",
-     "type": "art"
-    },
-    "vo": "Iske baad Otis Elevator Company ke naye record mein ek ajeeb baat saamne aayi."
-   },
-   {
-    "facts_used": [
-     2
-    ],
-    "label": "archaeology",
-    "visual": {
-     "card": null,
-     "prompt": "Close-up drawn panel of a modern skyscraper elevator vertical button row skipping straight across the sequence, polished metallic finish with reflective glow.",
-     "type": "art"
-    },
-    "vo": "Unki lagbhag 85 percent unchi building lift se yeh manzil hata chuki hain."
+    "vo": "13 number ka dar Babylon se nahi aaya. Woh ek translator ki chhoti si chook se phaila."
    },
    {
     "facts_used": [
      1
     ],
-    "label": "legend",
+    "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "Drawn ancient Babylonian black basalt stele carved with dense cuneiform script in a majestic ancient stone hall, illuminated by side torches.",
+     "prompt": "Drawn illustrated panel, warm gold colours, an ancient Babylonian king seen from behind, standing before a stone tablet in a sunlit palace courtyard",
      "type": "art"
     },
-    "vo": "Kuch log maante the ki raja Hammurabi ne bhi iska niyam kanoon se hataya tha."
+    "vo": "Kehte hain Raja Hammurabi ne apne kanoon mein 13va kanoon jaan boojhkar chhod diya tha, kyunki 13 manhoos tha."
    },
    {
     "facts_used": [
-     1,
      8
     ],
-    "label": "disputed",
+    "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Detailed archaeological drawing of ancient unbroken cuneiform inscriptions on dark basalt, magnified view showing continuous unnumbered lines of script.",
+     "prompt": "Drawn illustrated panel, warm gold colours, a close view of cuneiform wedges carved into dark stone, no numbers anywhere, soft museum light",
      "type": "art"
     },
-    "vo": "Lekin itihaskaar batate hain ki mool patthar par niyam ki koi sankhya thi hi nahi."
+    "vo": "Par asli stele par kanoon number wale hi nahi the. Usme lagbhag 282 kanoon bina kisi number ke likhe hain."
    },
    {
     "facts_used": [
-     1,
      10
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, warm gold colours, an old scholar's desk with an open printed translation, a missing line marked by an empty gap, a lamp beside it",
+     "type": "art"
+    },
+    "vo": "Toh 13 gayab kaise hua? Assyriologist Leonard William King ke English anuvaad mein kanoon 13 galti se chhoot gaya."
+   },
+   {
+    "facts_used": [
+     10
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, warm gold colours, stacks of old printed books with the same page copied again and again, ink spreading across them",
+     "type": "art"
+    },
+    "vo": "Bas, wahi chook kitaabon se aage badhti gayi, aur log maanne lage ki Babylon bhi 13 se darta tha."
+   },
+   {
+    "facts_used": [
+     0
+    ],
+    "label": "scripture",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, warm gold colours, a long candle-lit supper table in an old stone room, thirteen figures seen from behind and in shadow",
+     "type": "art"
+    },
+    "vo": "Ek aur kahani hai. Last Supper mein Jesus ke saath kul 13 log baithe the, aur dhokha dene wala Judas bhi wahin tha."
+   },
+   {
+    "facts_used": [
+     7
     ],
     "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "Early twentieth-century scholar study room filled with antique books, open manuscript translation on a wooden desk beside an ink pen under amber lamp light.",
+     "prompt": "Drawn illustrated panel, warm gold colours, a grand nineteenth-century European dining room with thirteen empty chairs around a laid table",
      "type": "art"
     },
-    "vo": "Kewal ek anuvadak ki choti si galti se yeh galatfehmi poori duniya mein phail gayi."
+    "vo": "Lekin 13 mehmaanon ka dar purani dharmik rok thi ya 19vi sadi ki ek fashion, folklorist aaj bhi is par bante hue hain."
+   },
+   {
+    "facts_used": [
+     6
+    ],
+    "label": "documented",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, warm gold colours, a lively New York gentlemen's club dinner in the 1880s, thirteen men raising glasses, a big 13 on the wall",
+     "type": "art"
+    },
+    "vo": "1881 se New York mein Captain William Fowler ne Thirteen Club banaya, jahan har mahine ki 13 tareekh ko 13 log 13 course khaate the."
+   },
+   {
+    "facts_used": [
+     2
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, warm gold colours, a brass elevator button panel showing 11, 12, 14, 15, with no 13, warm lobby light",
+     "type": "art"
+    },
+    "vo": "Phir bhi dar ruka nahi. Otis Elevator ke andaaze se uski lifts wali lagbhag 85 pratishat oonchi imaraton mein 13 ka button hi nahi tha."
+   },
+   {
+    "facts_used": [
+     3
+    ],
+    "label": "archaeology",
+    "visual": {
+     "card": null,
+     "prompt": "Drawn illustrated panel, warm gold colours, a hotel corridor with a room key card and a floor sign reading 14 above a door, a guest hesitating",
+     "type": "art"
+    },
+    "vo": "Aur ek survey mein 13 pratishat Americans ne kaha ki hotel ki 13vi manzil par unhe bechaini hogi."
    },
    {
     "facts_used": [
      4
     ],
-    "label": "documented",
+    "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "Modern university research archive room with organized data charts and ledgers, calm cool lighting, scholarly atmosphere.",
+     "prompt": "Drawn illustrated panel, warm gold colours, a calendar page with the 13th circled, a wedding ring and a salary slip lying calmly beside it",
      "type": "art"
     },
-    "vo": "Aadhunik shodh mein is sankhya se kisi bhi nuksaan ka koi thos sabut nahi mila."
-   },
-   {
-    "facts_used": [
-     2
-    ],
-    "label": "documented",
-    "visual": {
-     "card": null,
-     "prompt": "Exterior drawn night view of a glowing glass skyscraper hotel facade rising into the night sky, warm light shining from hundreds of guest windows.",
-     "type": "art"
-    },
-    "vo": "Yeh darr sadiyon purani aadat hai, jise hotel karobaar ne apna riwaaz bana liya."
-   },
-   {
-    "facts_used": [
-     2
-    ],
-    "label": "documented",
-    "visual": {
-     "card": null,
-     "prompt": "Modern grand hotel corridor with luxury carpeting and polished wooden suite doors under elegant sconce lighting, no people present.",
-     "type": "art"
-    },
-    "vo": "Aap aaj bhi bade shahron mein bina is manzil wali imaaratein dekh sakte hain."
+    "vo": "Lekin UK ke records ki ek study mein 13 tareekh ko paida hue logon ki naukri, kamai ya shaadi mein koi nuksaan nahi mila."
    },
    {
     "facts_used": [],
     "label": null,
     "visual": {
      "card": null,
-     "prompt": "Drawn closing panel of a solitary room keycard resting on a sleek reception desk against a glowing metropolitan hotel lobby background.",
+     "prompt": "Drawn illustrated panel, warm gold colours, a hotel room door with the number 13 in brass, the door half open, warm light inside",
      "type": "art"
     },
-    "vo": "Us dost ko bhejo jo hotel ke kamre mein aisi baaton se darta hai."
+    "vo": "Toh 13 ka dar kitaab ki ek galti aur kahaniyon se bana. Kya aap abhi bhi 13 number ke kamre mein rukne se jhijhakoge?"
    }
   ],
   "thumbnail": {
-   "name": "13 NUMBER",
-   "name_hi": "13 नंबर",
-   "scene": "A dark moody split panel illustration, showing an ancient stone feast table with shadows on one side, and a modern skyscraper elevator panel with a missing button glowing mysteriously on the other.",
+   "name": "13",
+   "name_hi": "13",
+   "scene": "A brass hotel door number 13 glowing under a single lamp in a dark corridor, a Babylonian stone tablet faintly behind it.",
    "words": [
-    "85%",
-    "SECRET"
+    "MANHOOS?",
+    "SACH"
    ],
    "words_hi": [
-    "85%",
-    "रहस्य"
+    "मनहूस?",
+    "सच"
    ]
   },
-  "title": "Hotel lift se *13* gayab kyun? 😱"
+  "title": "13 number *manhoos* kyun? Asli wajah 🔢"
  },
- "status": "rejected",
+ "status": "voiced",
  "timings": [],
  "topic": {
   "allowed_sources": [
@@ -374,8 +367,9 @@
    "+1 asks a question"
   ],
   "viral": true,
+  "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-27T07:24:13+00:00",
- "writer": "gemini"
+ "updated": "2026-12-27T13:51:32+00:00",
+ "writer": "claude-session"
 }
