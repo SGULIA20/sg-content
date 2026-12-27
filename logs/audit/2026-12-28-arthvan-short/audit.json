@@ -1,0 +1,27 @@
+{
+ "score": 7,
+ "verdict": "publish",
+ "faults": [
+  {
+   "at": 36,
+   "kind": "picture-words",
+   "what": "Narration mentions a fallen gold earring (jhumka), but the visual displays a ring.",
+   "fix": "Replace visual asset with an earring or adjust script line to match jewelry shown."
+  },
+  {
+   "at": 1,
+   "kind": "quality",
+   "what": "AI artifacting on the hand holding the broom on the right.",
+   "fix": "Regenerate frame with cleaner anatomical hand details."
+  },
+  {
+   "at": 119,
+   "kind": "picture-words",
+   "what": "Narration refers to tubelights, but scene depicts warm modern architectural spot lighting and a robot vacuum.",
+   "fix": "Show a standard room lit by a fluorescent tube or rephrase narration."
+  }
+ ],
+ "strongest": "The pacing and well-researched cultural parallels across global folklore keep engagement high.",
+ "weakest": "Mismatched imagery during the jewelry mention breaks visual continuity with the narration.",
+ "lines_heard": 14
+}
