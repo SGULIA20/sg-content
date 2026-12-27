@@ -1066,12 +1066,13 @@ def real_deps(root: Path = ROOT, env=None) -> Deps:
         paths = subtitles.write_all(piece, out_dir, duration=qa.probe(video).get("duration"))
         subtitles.upload_all(youtube.access_token(piece.channel, env or os.environ), piece, paths)
 
-    from . import writebatch
+    from . import writebatch, repeats
     return Deps(topic=topic_fn, research=lambda topic, ch: research.verify_urls(research.deep_sheet(topic, ch)),
                 write=lambda piece, sheet, lib, tags: writer.write(piece, sheet, lib, tags, batch_fn=None if due_soon(piece) else writebatch.write_piece), say=lambda *a, **k: voice.say(*a, plain=True, **k), paint=art.paint, avatar=art.avatar,
                 render_card=cards.render, build=assemble.build, qa=qa.report, upload=upload_fn,
                 lint=lambda piece, prior: (lint.check_script(piece, banned, prior) + lint.check_captions(piece, hashtags)
-                                           + lint.check_opener(piece, recent_openers(root, piece)) + lint.check_send(piece)),
+                                           + lint.check_opener(piece, recent_openers(root, piece)) + lint.check_send(piece)
+                                           + repeats.check(piece, root)),        # founder, 27 Dec 2026: no repeated subjects
                 claims_check=lambda piece: claims.match(lint.all_text(piece), piece.facts, library,
                                                         context=(piece.topic.get("title"), piece.topic.get("title_hi"))),
                 commons=art.commons_photo, library=library, hashtags=hashtags, voice_id=default_voice,
