@@ -481,3 +481,4 @@ line here (who, date) in the same change. Newest first.
 - 24 Dec 2026 (founder, 'Yes swap Ayodhya with Gita in the ad'): the SG-MYTH ad now carries Sanchi, Kedarnath, Bhagavad Gita and Noah (Ayodhya out: $3.27 a subscriber against $0.69-0.80 for the others); budget unchanged.
 - 27 Dec 2026 (founder, 'Remove these from shorts / It's sometimes coming on face of characters or spoiling view'): no evidence chip (KHOJ / PURAATATVA etc.) on any Short; long videos keep it.
 - 27 Dec 2026 (founder, 'lets cover all 5, alternatively'): the AI film series rotates five genres (family drama, mythology, comedy, forgotten Indian heroes, folk-horror mystery); channel, schedule and clip numbers still to be settled.
+- 27 Dec 2026 (founder, 'no new channel ... should be on sgmythworld'): the AI film series goes on SG-MYTH-WORLD, Shorts and long videos; no new channel.
