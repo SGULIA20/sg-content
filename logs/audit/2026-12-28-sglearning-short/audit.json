@@ -1,0 +1,21 @@
+{
+ "score": 8,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 0,
+   "kind": "picture-words",
+   "what": "Opening visual displays a poster of a Tomb Raider style character rather than Grand Theft Auto V",
+   "fix": "Replace opening graphic with GTA V artwork or Los Santos imagery to match the hook"
+  },
+  {
+   "at": 9,
+   "kind": "picture-words",
+   "what": "Celebration screen displays '1,008,764,321 UNITS SOLD' instead of revenue while narration states it made 1 billion dollars",
+   "fix": "Correct text on screen to show $1 Billion revenue rather than 1 billion units sold"
+  }
+ ],
+ "strongest": "The shot showing three console generations neatly lined up on a TV stand aligns seamlessly with the script's core point.",
+ "weakest": "The opening visual displays completely unrelated video game art, confusing viewers about the game being discussed.",
+ "lines_heard": 11
+}

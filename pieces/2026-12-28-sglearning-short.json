@@ -114,17 +114,50 @@
  ],
  "id": "2026-12-28-sglearning-short",
  "ids": {
+  "audit": {
+   "faults": 2,
+   "score": 8,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-12-25",
    "drafts": 2,
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
+   "inr": 36.0,
    "usd": 0.0,
    "voice": 11
   },
-  "drafts": 2
+  "drafts": 2,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.06,
+    "luma": 84.3
+   },
+   "cuts_per_10s": 1.5,
+   "dark_share": 0.04,
+   "lifted": 1.288,
+   "luma": 103.0,
+   "seconds": 71,
+   "slow": []
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Clear Air"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 7,
+   "photos": 0,
+   "repainted": [],
+   "seconds": []
+  },
+  "seconds": [],
+  "sound": "track",
+  "yt_id": "MR6wvjSQT4w"
  },
  "kind": "short",
  "publish_day": "2026-12-28",
@@ -316,8 +349,20 @@
   },
   "title": "GTA V aaj bhi *unbeatable* kyun hai? 🎮"
  },
- "status": "voiced",
- "timings": [],
+ "status": "uploaded",
+ "timings": [
+  0.0,
+  3.701,
+  8.835,
+  15.762,
+  22.924,
+  29.326,
+  35.058,
+  41.66,
+  48.589,
+  55.319,
+  61.279
+ ],
  "topic": {
   "follows": "Five GTA 5 live streams sit in the India chart, with 3 to 7.5 million views each.",
   "hooks": [
@@ -326,6 +371,7 @@
   ],
   "id": "wk-2026-12-28-sglearning-short",
   "locked": true,
+  "look": "claymation",
   "summary": "GTA V 2013 mein aaya aur 200 million se zyada copies bik chuki hain. Online mode, live streaming aur updates ne ise zinda rakha. Check: Take-Two ke sales figures aur release date.",
   "target_minutes": null,
   "title": "2013 ka GTA V aaj bhi top gaming charts par kyun hai?",
@@ -339,6 +385,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-26T07:33:06+00:00",
+ "updated": "2026-12-27T18:54:13+00:00",
  "writer": "gemini"
 }
