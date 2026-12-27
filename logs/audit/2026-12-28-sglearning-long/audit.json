@@ -1,0 +1,33 @@
+{
+ "score": 6,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 298,
+   "kind": "narration",
+   "what": "Narration states 'November 2025 mein bada badlaav aaya' in past tense, which is factually erroneous or refers to a future date.",
+   "fix": "Re-record or correct the year reference to accurately reflect the labor codes timeline."
+  },
+  {
+   "at": 112,
+   "kind": "captions",
+   "what": "Caption displays '0.5 ghante' while narration says 'aadhe ghante'.",
+   "fix": "Change caption text to 'aadhe ghante' for consistency."
+  },
+  {
+   "at": 313,
+   "kind": "quality",
+   "what": "AI-generated image of Model T cars shows repetitive geometry and slight structural warping.",
+   "fix": "Replace with authentic historical archive image or cleaner generation."
+  },
+  {
+   "at": 102,
+   "kind": "quality",
+   "what": "Analog clock face generation has warped Roman numeral styling and misaligned hands.",
+   "fix": "Use a realistic or historically accurate clock graphic."
+  }
+ ],
+ "strongest": "The historical pacing and clear, well-modulated vocal delivery keep a long narration engaging throughout.",
+ "weakest": "The factual anachronism referring to November 2025 undermines editorial credibility.",
+ "lines_heard": 61
+}

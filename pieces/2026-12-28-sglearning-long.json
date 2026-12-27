@@ -404,13 +404,44 @@
  ],
  "id": "2026-12-28-sglearning-long",
  "ids": {
+  "audit": {
+   "faults": 4,
+   "score": 6,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-12-23",
    "drafts": 3,
    "research": 1
   },
+  "cost": {
+   "inr": 93.0,
+   "usd": 0.0,
+   "voice": 61
+  },
   "drafts": 3,
-  "session_script": "53cb71845696"
+  "look": {
+   "cuts_per_10s": 2.8,
+   "dark_share": 0.04,
+   "luma": 97.0,
+   "seconds": 440,
+   "slow": []
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Dreamer"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 20,
+   "photos": 0,
+   "repainted": [],
+   "seconds": []
+  },
+  "seconds": [],
+  "session_script": "53cb71845696",
+  "sound": "track"
  },
  "kind": "long",
  "publish_day": "2026-12-28",
@@ -423,7 +454,8 @@
   "try 3: disclaimer: this is not a money video, so take the investment disclaimer out of the spoken lines; disclaimer: this is not a money video, so take the investment disclaimer out of the Instagram caption",
   "no usable topic (for a mythology Short: its long is not made yet)",
   "script written by Claude in a session (founder's plan)",
-  "script written; waiting for the founder's yes until 27 Dec 07:30 UTC, then it is voiced and painted as written"
+  "script written; waiting for the founder's yes until 27 Dec 07:30 UTC, then it is voiced and painted as written",
+  "audit 6/10, fix first: held, not uploaded (it is a long). Faults: narration: Narration states 'November 2025 mein bada badlaav aaya' in past tense, which is factually erroneous or refers to a future date. -> Re-record or correct the year reference to accurately reflect the labor codes timeline.; captions: Caption displays '0.5 ghante' while narration says 'aadhe ghante'. -> Change caption text to 'aadhe ghante' for consistency.; quality: AI-generated image of Model T cars shows repetitive geometry and slight structural warping. -> Replace with authentic historical archive image or cleaner generation.; quality: Analog clock face generation has warped Roman numeral styling and misaligned hands. -> Use a realistic or historically accurate clock graphic."
  ],
  "script": {
   "captions": {
@@ -1250,8 +1282,70 @@
   },
   "title": "Sunday ki chhutti kisne di? Hafte mein 5 din kaam ki kahani"
  },
- "status": "written",
- "timings": [],
+ "status": "held",
+ "timings": [
+  0.0,
+  4.691,
+  9.357,
+  12.133,
+  16.881,
+  25.322,
+  33.338,
+  41.658,
+  48.951,
+  55.31,
+  61.989,
+  68.677,
+  74.557,
+  81.085,
+  87.142,
+  93.43,
+  101.999,
+  109.052,
+  116.648,
+  123.302,
+  130.881,
+  139.032,
+  146.071,
+  155.207,
+  163.795,
+  169.702,
+  178.666,
+  186.866,
+  193.138,
+  201.247,
+  208.591,
+  216.36,
+  222.521,
+  229.808,
+  237.466,
+  243.492,
+  250.969,
+  259.574,
+  268.072,
+  275.659,
+  284.618,
+  291.449,
+  297.831,
+  306.123,
+  312.95,
+  318.951,
+  324.779,
+  332.765,
+  339.883,
+  347.716,
+  354.512,
+  362.067,
+  368.346,
+  376.568,
+  384.342,
+  393.101,
+  399.862,
+  407.816,
+  415.362,
+  422.929,
+  429.627
+ ],
  "topic": {
   "allowed_sources": [
    "nih.gov",
@@ -1274,8 +1368,9 @@
   "target_minutes": 12,
   "title": "Hafte mein 5 din kaam aur Sunday ki chhutti kisne tay ki?",
   "viral": true,
+  "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-24T13:53:17+00:00",
+ "updated": "2026-12-27T09:15:44+00:00",
  "writer": "claude-session"
 }

@@ -1,0 +1,350 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,86,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.63,Default,,0,0,0,,Sunday ki chhutti kisi raja ne
+Dialogue: 0,0:00:01.63,0:00:02.12,Default,,0,0,0,,nahi di.
+Dialogue: 0,0:00:02.12,0:00:03.75,Default,,0,0,0,,Bombay ke mill mazdooron ne ise
+Dialogue: 0,0:00:03.75,0:00:04.24,Default,,0,0,0,,ladkar liya.
+Dialogue: 0,0:00:04.69,0:00:06.59,Default,,0,0,0,,Lekin Rome mein Sunday ko kaam
+Dialogue: 0,0:00:06.59,0:00:07.43,Default,,0,0,0,,band hota tha.
+Dialogue: 0,0:00:07.43,0:00:08.91,Default,,0,0,0,,Woh bhi saal 321 mein.
+Dialogue: 0,0:00:09.36,0:00:10.91,Default,,0,0,0,,Aapka har weekend kisi ki ladai
+Dialogue: 0,0:00:10.91,0:00:11.68,Default,,0,0,0,,ka nateeja hai.
+Dialogue: 0,0:00:12.13,0:00:13.85,Default,,0,0,0,,Toh Saturday ki chhutti kisne di?
+Dialogue: 0,0:00:13.85,0:00:14.54,Default,,0,0,0,,Aur aakhir mein,
+Dialogue: 0,0:00:14.54,0:00:15.92,Default,,0,0,0,,woh trial jo hafte ko chhota
+Dialogue: 0,0:00:15.92,0:00:16.43,Default,,0,0,0,,karta hai.
+Dialogue: 0,0:00:16.88,0:00:18.83,Default,,0,0,0,,Kahani shuru hoti hai Rome se.
+Dialogue: 0,0:00:18.83,0:00:21.14,Default,,0,0,0,,Saal 321 mein Emperor Constantine ne
+Dialogue: 0,0:00:21.14,0:00:22.21,Default,,0,0,0,,ek farmaan nikala,
+Dialogue: 0,0:00:22.21,0:00:24.16,Default,,0,0,0,,ki Sunday poore samrajya mein aaram
+Dialogue: 0,0:00:24.16,0:00:24.87,Default,,0,0,0,,ka din hoga.
+Dialogue: 0,0:00:25.32,0:00:26.04,Default,,0,0,0,,Farmaan saaf tha.
+Dialogue: 0,0:00:26.04,0:00:28.02,Default,,0,0,0,,Shehar ki adaalatein band rahengi,
+Dialogue: 0,0:00:28.02,0:00:30.19,Default,,0,0,0,,magistrate us din kaam nahi karenge,
+Dialogue: 0,0:00:30.19,0:00:31.81,Default,,0,0,0,,aur shehar ki workshops mein auzaar
+Dialogue: 0,0:00:31.81,0:00:32.89,Default,,0,0,0,,neeche rakh diye jaayenge.
+Dialogue: 0,0:00:33.34,0:00:34.15,Default,,0,0,0,,Par dhyaan dijiye,
+Dialogue: 0,0:00:34.15,0:00:35.76,Default,,0,0,0,,yeh hafte ki ek chhutti thi,
+Dialogue: 0,0:00:35.76,0:00:36.57,Default,,0,0,0,,weekend nahi.
+Dialogue: 0,0:00:36.57,0:00:38.38,Default,,0,0,0,,Baaki saare din kaam chalta tha,
+Dialogue: 0,0:00:38.38,0:00:39.59,Default,,0,0,0,,aur roz kitne ghante,
+Dialogue: 0,0:00:39.59,0:00:41.21,Default,,0,0,0,,iski koi seema nahi thi.
+Dialogue: 0,0:00:41.66,0:00:43.28,Default,,0,0,0,,Sadiyon tak yahi chalta raha.
+Dialogue: 0,0:00:43.28,0:00:44.72,Default,,0,0,0,,Khet mein kisaan suraj ke saath
+Dialogue: 0,0:00:44.72,0:00:45.26,Default,,0,0,0,,uthta tha,
+Dialogue: 0,0:00:45.26,0:00:46.88,Default,,0,0,0,,aur shehar ka kaarigar tab tak
+Dialogue: 0,0:00:46.88,0:00:48.50,Default,,0,0,0,,kaam karta jab tak roshni rehti.
+Dialogue: 0,0:00:48.95,0:00:49.75,Default,,0,0,0,,Phir aayi factory.
+Dialogue: 0,0:00:49.75,0:00:51.03,Default,,0,0,0,,Machine ko na neend chahiye,
+Dialogue: 0,0:00:51.03,0:00:51.51,Default,,0,0,0,,na aaram.
+Dialogue: 0,0:00:51.51,0:00:53.10,Default,,0,0,0,,Aur machine ke saath khade insaan
+Dialogue: 0,0:00:53.10,0:00:54.54,Default,,0,0,0,,se bhi yahi ummeed ki jaane
+Dialogue: 0,0:00:54.54,0:00:54.86,Default,,0,0,0,,lagi.
+Dialogue: 0,0:00:55.31,0:00:56.92,Default,,0,0,0,,Britain mein ek aadmi ne is
+Dialogue: 0,0:00:56.92,0:00:58.73,Default,,0,0,0,,par sabse pehle zor se sawaal
+Dialogue: 0,0:00:58.73,0:00:59.13,Default,,0,0,0,,uthaya.
+Dialogue: 0,0:00:59.13,0:01:00.73,Default,,0,0,0,,Uska naam tha Robert Owen,
+Dialogue: 0,0:01:00.73,0:01:01.54,Default,,0,0,0,,aur saal tha 1817.
+Dialogue: 0,0:01:01.99,0:01:03.47,Default,,0,0,0,,Owen ka formula seedha tha.
+Dialogue: 0,0:01:03.47,0:01:04.94,Default,,0,0,0,,Din ke barabar hisse karo.
+Dialogue: 0,0:01:04.94,0:01:05.93,Default,,0,0,0,,Kaam ke liye 8 ghante,
+Dialogue: 0,0:01:05.93,0:01:07.41,Default,,0,0,0,,aur baaki waqt aaram aur apni
+Dialogue: 0,0:01:07.41,0:01:08.23,Default,,0,0,0,,zindagi ke liye.
+Dialogue: 0,0:01:08.68,0:01:10.03,Default,,0,0,0,,Owen ka kehna tha ki insaan
+Dialogue: 0,0:01:10.03,0:01:11.24,Default,,0,0,0,,sirf kaam ke liye nahi bana.
+Dialogue: 0,0:01:11.24,0:01:11.84,Default,,0,0,0,,Use seekhne,
+Dialogue: 0,0:01:11.84,0:01:13.35,Default,,0,0,0,,khelne aur parivaar ke saath rehne
+Dialogue: 0,0:01:13.35,0:01:14.11,Default,,0,0,0,,ka bhi waqt chahiye.
+Dialogue: 0,0:01:14.56,0:01:16.12,Default,,0,0,0,,Us zamaane mein yeh sapne jaisa
+Dialogue: 0,0:01:16.12,0:01:16.27,Default,,0,0,0,,tha,
+Dialogue: 0,0:01:16.27,0:01:18.14,Default,,0,0,0,,kyunki factory mein mazdoor aksar subah
+Dialogue: 0,0:01:18.14,0:01:19.39,Default,,0,0,0,,se raat tak khade rehte the,
+Dialogue: 0,0:01:19.39,0:01:20.64,Default,,0,0,0,,bina kisi tay chhutti ke.
+Dialogue: 0,0:01:21.08,0:01:22.07,Default,,0,0,0,,Lekin ek baat yaad rakhiye.
+Dialogue: 0,0:01:22.07,0:01:23.61,Default,,0,0,0,,Owen ka nara factory ke andar
+Dialogue: 0,0:01:23.61,0:01:24.45,Default,,0,0,0,,tab tak nahi utra,
+Dialogue: 0,0:01:24.45,0:01:25.71,Default,,0,0,0,,jab tak mazdooron ne khud iske
+Dialogue: 0,0:01:25.71,0:01:26.69,Default,,0,0,0,,liye awaaz nahi uthayi.
+Dialogue: 0,0:01:27.14,0:01:27.87,Default,,0,0,0,,Ab chaliye Bombay,
+Dialogue: 0,0:01:27.87,0:01:29.04,Default,,0,0,0,,kapde ki mills ke sheher mein.
+Dialogue: 0,0:01:29.04,0:01:30.64,Default,,0,0,0,,Wahan mazdoor bina kisi hafte ki
+Dialogue: 0,0:01:30.64,0:01:31.08,Default,,0,0,0,,chhutti ke,
+Dialogue: 0,0:01:31.08,0:01:32.25,Default,,0,0,0,,har din machine ke shor mein
+Dialogue: 0,0:01:32.25,0:01:32.98,Default,,0,0,0,,khade rehte the.
+Dialogue: 0,0:01:33.43,0:01:34.82,Default,,0,0,0,,Phir saamne aaya ek aadmi,
+Dialogue: 0,0:01:34.82,0:01:36.40,Default,,0,0,0,,Narayan Meghaji Lokhande.
+Dialogue: 0,0:01:36.40,0:01:38.58,Default,,0,0,0,,Saal 1884 mein usne Bombay ke
+Dialogue: 0,0:01:38.58,0:01:40.76,Default,,0,0,0,,mill mazdooron ki pehli badi khuli
+Dialogue: 0,0:01:40.76,0:01:41.55,Default,,0,0,0,,sabha bulayi.
+Dialogue: 0,0:01:42.00,0:01:43.75,Default,,0,0,0,,Us sabha mein lagbhag 4,000 mazdoor
+Dialogue: 0,0:01:43.75,0:01:43.94,Default,,0,0,0,,aaye.
+Dialogue: 0,0:01:43.94,0:01:45.88,Default,,0,0,0,,Unki maang koi badi tankhwah nahi
+Dialogue: 0,0:01:45.88,0:01:46.08,Default,,0,0,0,,thi.
+Dialogue: 0,0:01:46.08,0:01:47.63,Default,,0,0,0,,Unhe bas hafte mein ek din
+Dialogue: 0,0:01:47.63,0:01:48.60,Default,,0,0,0,,aaram chahiye tha.
+Dialogue: 0,0:01:49.05,0:01:50.37,Default,,0,0,0,,Maangon ki list mein ek aur
+Dialogue: 0,0:01:50.37,0:01:50.75,Default,,0,0,0,,cheez thi,
+Dialogue: 0,0:01:50.75,0:01:52.06,Default,,0,0,0,,jo aaj chhoti lagti hai.
+Dialogue: 0,0:01:52.06,0:01:53.75,Default,,0,0,0,,Dopahar mein 0.5 ghante ka break,
+Dialogue: 0,0:01:53.75,0:01:55.82,Default,,0,0,0,,taaki lagaatar kaam ki thakaan thodi
+Dialogue: 0,0:01:55.82,0:01:56.20,Default,,0,0,0,,utre.
+Dialogue: 0,0:01:56.65,0:01:57.89,Default,,0,0,0,,Aur ek maang paise ki bhi
+Dialogue: 0,0:01:57.89,0:01:58.07,Default,,0,0,0,,thi.
+Dialogue: 0,0:01:58.07,0:01:59.66,Default,,0,0,0,,Mill maalik tankhwah rok kar rakhte
+Dialogue: 0,0:01:59.66,0:01:59.84,Default,,0,0,0,,the,
+Dialogue: 0,0:01:59.84,0:02:01.26,Default,,0,0,0,,toh maang hui ki mahine ki
+Dialogue: 0,0:02:01.26,0:02:02.85,Default,,0,0,0,,tankhwah 15 tareekh tak mil jaaye.
+Dialogue: 0,0:02:03.30,0:02:03.71,Default,,0,0,0,,Socho,
+Dialogue: 0,0:02:03.71,0:02:05.54,Default,,0,0,0,,yeh mazdoor koi union card lekar
+Dialogue: 0,0:02:05.54,0:02:06.56,Default,,0,0,0,,nahi khade the.
+Dialogue: 0,0:02:06.56,0:02:07.99,Default,,0,0,0,,Na kanoon unke saath tha,
+Dialogue: 0,0:02:07.99,0:02:08.60,Default,,0,0,0,,na sarkaar.
+Dialogue: 0,0:02:08.60,0:02:10.23,Default,,0,0,0,,Unke paas bas aapas ka saath
+Dialogue: 0,0:02:10.23,0:02:10.43,Default,,0,0,0,,tha.
+Dialogue: 0,0:02:10.88,0:02:12.67,Default,,0,0,0,,Saalon ki ladai ke baad nateeja
+Dialogue: 0,0:02:12.67,0:02:13.75,Default,,0,0,0,,aaya 1890 mein.
+Dialogue: 0,0:02:13.75,0:02:15.36,Default,,0,0,0,,Us saal 10 June ko Bombay
+Dialogue: 0,0:02:15.36,0:02:17.15,Default,,0,0,0,,ke mill maalikon ne mazdooron ke
+Dialogue: 0,0:02:17.15,0:02:18.58,Default,,0,0,0,,liye Sunday ki chhutti maan li.
+Dialogue: 0,0:02:19.03,0:02:20.22,Default,,0,0,0,,Toh jab aap Sunday ko der
+Dialogue: 0,0:02:20.22,0:02:20.89,Default,,0,0,0,,tak sote ho,
+Dialogue: 0,0:02:20.89,0:02:21.74,Default,,0,0,0,,toh yeh yaad rakhiye.
+Dialogue: 0,0:02:21.74,0:02:23.43,Default,,0,0,0,,Yeh chhutti kisi daftar ke farmaan
+Dialogue: 0,0:02:23.43,0:02:23.93,Default,,0,0,0,,se nahi,
+Dialogue: 0,0:02:23.93,0:02:25.28,Default,,0,0,0,,ek mill ki sabha se shuru
+Dialogue: 0,0:02:25.28,0:02:25.62,Default,,0,0,0,,hui thi.
+Dialogue: 0,0:02:26.07,0:02:27.52,Default,,0,0,0,,Ek baat par record alag hain.
+Dialogue: 0,0:02:27.52,0:02:29.51,Default,,0,0,0,,Kuch record Bombay Mill Hands Association
+Dialogue: 0,0:02:29.51,0:02:31.32,Default,,0,0,0,,ko 1884 ka batate hain.
+Dialogue: 0,0:02:31.32,0:02:33.49,Default,,0,0,0,,Kuch iski shuruaat 1890 mein maante
+Dialogue: 0,0:02:33.49,0:02:33.67,Default,,0,0,0,,hain,
+Dialogue: 0,0:02:33.67,0:02:34.76,Default,,0,0,0,,pakka saal tay nahi.
+Dialogue: 0,0:02:35.21,0:02:36.25,Default,,0,0,0,,Par asar pakka tha.
+Dialogue: 0,0:02:36.25,0:02:37.98,Default,,0,0,0,,Is aandolan ke baad ek Factory
+Dialogue: 0,0:02:37.98,0:02:39.19,Default,,0,0,0,,Labour Commission bana,
+Dialogue: 0,0:02:39.19,0:02:41.09,Default,,0,0,0,,aur uski salah par 1891 ka
+Dialogue: 0,0:02:41.09,0:02:41.96,Default,,0,0,0,,Factory Act aaya,
+Dialogue: 0,0:02:41.96,0:02:43.17,Default,,0,0,0,,aur kaam ke niyam kanoon ban
+Dialogue: 0,0:02:43.17,0:02:43.34,Default,,0,0,0,,gaye.
+Dialogue: 0,0:02:43.79,0:02:45.08,Default,,0,0,0,,Ab hafte mein ek chhutti mil
+Dialogue: 0,0:02:45.08,0:02:45.40,Default,,0,0,0,,gayi thi.
+Dialogue: 0,0:02:45.40,0:02:46.52,Default,,0,0,0,,Lekin roz kitne ghante?
+Dialogue: 0,0:02:46.52,0:02:47.97,Default,,0,0,0,,Yeh sawaal ab poori duniya ke
+Dialogue: 0,0:02:47.97,0:02:49.25,Default,,0,0,0,,mazdoor uthane lage the.
+Dialogue: 0,0:02:49.70,0:02:51.56,Default,,0,0,0,,America mein railway ke mazdoor aage
+Dialogue: 0,0:02:51.56,0:02:51.87,Default,,0,0,0,,nikle.
+Dialogue: 0,0:02:51.87,0:02:53.88,Default,,0,0,0,,September 1916 mein Adamson Act paas
+Dialogue: 0,0:02:53.88,0:02:54.04,Default,,0,0,0,,hua.
+Dialogue: 0,0:02:54.04,0:02:55.43,Default,,0,0,0,,Isse unke liye 8 ghante ka
+Dialogue: 0,0:02:55.43,0:02:56.67,Default,,0,0,0,,din federal kanoon ban gaya,
+Dialogue: 0,0:02:56.67,0:02:58.22,Default,,0,0,0,,saath mein overtime ka paisa bhi.
+Dialogue: 0,0:02:58.67,0:03:00.22,Default,,0,0,0,,Phir pehla vishwa yudh khatam hua,
+Dialogue: 0,0:03:00.22,0:03:01.59,Default,,0,0,0,,aur duniya ne mazdoor ke liye
+Dialogue: 0,0:03:01.59,0:03:02.63,Default,,0,0,0,,ek nayi sanstha banayi.
+Dialogue: 0,0:03:02.63,0:03:04.87,Default,,0,0,0,,November 1919 mein ILO ne apna
+Dialogue: 0,0:03:04.87,0:03:06.42,Default,,0,0,0,,sabse pehla convention apnaya.
+Dialogue: 0,0:03:06.87,0:03:08.47,Default,,0,0,0,,Us convention ne factory ke hafte
+Dialogue: 0,0:03:08.47,0:03:09.49,Default,,0,0,0,,par ek seema laga di:
+Dialogue: 0,0:03:09.49,0:03:10.79,Default,,0,0,0,,48 ghante se zyada nahi.
+Dialogue: 0,0:03:10.79,0:03:11.81,Default,,0,0,0,,Yeh duniya bhar ke liye ek
+Dialogue: 0,0:03:11.81,0:03:12.69,Default,,0,0,0,,naya paimaana ban gaya.
+Dialogue: 0,0:03:13.14,0:03:15.14,Default,,0,0,0,,Lekin itne ghante ka hafta matlab
+Dialogue: 0,0:03:15.14,0:03:16.42,Default,,0,0,0,,ab bhi Saturday ko kaam.
+Dialogue: 0,0:03:16.42,0:03:18.06,Default,,0,0,0,,Weekend ka khayal kisi ke dimaag
+Dialogue: 0,0:03:18.06,0:03:18.79,Default,,0,0,0,,mein nahi tha,
+Dialogue: 0,0:03:18.79,0:03:20.62,Default,,0,0,0,,sivaay ek car factory ke maalik
+Dialogue: 0,0:03:20.62,0:03:20.80,Default,,0,0,0,,ke.
+Dialogue: 0,0:03:21.25,0:03:22.72,Default,,0,0,0,,Saturday ki chhutti kisne di?
+Dialogue: 0,0:03:22.72,0:03:24.04,Default,,0,0,0,,Jawab hai ek car company.
+Dialogue: 0,0:03:24.04,0:03:25.68,Default,,0,0,0,,Saal 1926 mein Henry Ford ne
+Dialogue: 0,0:03:25.68,0:03:27.16,Default,,0,0,0,,apne plant Saturday aur Sunday,
+Dialogue: 0,0:03:27.16,0:03:28.14,Default,,0,0,0,,dono din band kar diye.
+Dialogue: 0,0:03:28.59,0:03:29.51,Default,,0,0,0,,Yeh May ki baat hai.
+Dialogue: 0,0:03:29.51,0:03:31.15,Default,,0,0,0,,Factory ke liye ab hafta tha
+Dialogue: 0,0:03:31.15,0:03:32.25,Default,,0,0,0,,sirf 40 ghante ka.
+Dialogue: 0,0:03:32.25,0:03:33.35,Default,,0,0,0,,Aur sabse badi baat,
+Dialogue: 0,0:03:33.35,0:03:35.00,Default,,0,0,0,,hafte ki tankhwah ek paisa bhi
+Dialogue: 0,0:03:35.00,0:03:35.91,Default,,0,0,0,,nahi kaati gayi.
+Dialogue: 0,0:03:36.36,0:03:37.28,Default,,0,0,0,,Hisaab seedha tha.
+Dialogue: 0,0:03:37.28,0:03:38.57,Default,,0,0,0,,Roz ki shift ab 8 ghante
+Dialogue: 0,0:03:38.57,0:03:38.94,Default,,0,0,0,,ki thi.
+Dialogue: 0,0:03:38.94,0:03:40.23,Default,,0,0,0,,Kaam ke din bache sirf 5.
+Dialogue: 0,0:03:40.23,0:03:41.70,Default,,0,0,0,,Aur pay check pehle jitna hi
+Dialogue: 0,0:03:41.70,0:03:42.07,Default,,0,0,0,,raha.
+Dialogue: 0,0:03:42.52,0:03:43.78,Default,,0,0,0,,Ab sawaal yeh hai ki ek
+Dialogue: 0,0:03:43.78,0:03:45.58,Default,,0,0,0,,businessman aisa kyun karega?
+Dialogue: 0,0:03:45.58,0:03:46.66,Default,,0,0,0,,Ford ka tark tha ki jo
+Dialogue: 0,0:03:46.66,0:03:48.10,Default,,0,0,0,,mazdoor din raat kaam karega,
+Dialogue: 0,0:03:48.10,0:03:49.36,Default,,0,0,0,,woh car kharidega kab?
+Dialogue: 0,0:03:49.81,0:03:51.32,Default,,0,0,0,,Mazdoor ko khaali waqt chahiye,
+Dialogue: 0,0:03:51.32,0:03:52.27,Default,,0,0,0,,taaki woh ghoome,
+Dialogue: 0,0:03:52.27,0:03:54.36,Default,,0,0,0,,shopping kare aur naye saaman kharide.
+Dialogue: 0,0:03:54.36,0:03:55.88,Default,,0,0,0,,Ford ke liye weekend daan nahi,
+Dialogue: 0,0:03:55.88,0:03:57.01,Default,,0,0,0,,business ki chaal thi.
+Dialogue: 0,0:03:57.47,0:03:58.49,Default,,0,0,0,,Ford ko yeh bhi lagta tha
+Dialogue: 0,0:03:58.49,0:03:59.96,Default,,0,0,0,,ki thaka hua mazdoor galti karta
+Dialogue: 0,0:03:59.96,0:04:00.11,Default,,0,0,0,,hai.
+Dialogue: 0,0:04:00.11,0:04:01.43,Default,,0,0,0,,Aaram kiya hua mazdoor kam ghanton
+Dialogue: 0,0:04:01.43,0:04:02.60,Default,,0,0,0,,mein bhi poori raftaar se kaam
+Dialogue: 0,0:04:02.60,0:04:03.04,Default,,0,0,0,,karta hai.
+Dialogue: 0,0:04:03.49,0:04:05.16,Default,,0,0,0,,Toh aapka Saturday asal mein ek
+Dialogue: 0,0:04:05.16,0:04:06.84,Default,,0,0,0,,car company ka business plan bhi
+Dialogue: 0,0:04:06.84,0:04:07.00,Default,,0,0,0,,hai.
+Dialogue: 0,0:04:07.00,0:04:08.51,Default,,0,0,0,,Use mazdoor ki bhalai ke saath,
+Dialogue: 0,0:04:08.51,0:04:10.18,Default,,0,0,0,,bikri badhane ke liye bhi socha
+Dialogue: 0,0:04:10.18,0:04:10.52,Default,,0,0,0,,gaya tha.
+Dialogue: 0,0:04:10.97,0:04:12.92,Default,,0,0,0,,Baaki America ne baad mein yahi
+Dialogue: 0,0:04:12.92,0:04:13.63,Default,,0,0,0,,raasta pakda.
+Dialogue: 0,0:04:13.63,0:04:15.58,Default,,0,0,0,,Saal 1938 mein Fair Labor Standards
+Dialogue: 0,0:04:15.58,0:04:15.93,Default,,0,0,0,,Act aaya.
+Dialogue: 0,0:04:15.93,0:04:17.71,Default,,0,0,0,,Isne 40 ghante ke hafte ko
+Dialogue: 0,0:04:17.71,0:04:19.12,Default,,0,0,0,,poore desh ka niyam bana diya.
+Dialogue: 0,0:04:19.57,0:04:21.02,Default,,0,0,0,,Aur jo maalik isse zyada kaam
+Dialogue: 0,0:04:21.02,0:04:21.35,Default,,0,0,0,,karwaye,
+Dialogue: 0,0:04:21.35,0:04:22.47,Default,,0,0,0,,use bhaari padega.
+Dialogue: 0,0:04:22.47,0:04:23.92,Default,,0,0,0,,Seema ke upar har ghante ke
+Dialogue: 0,0:04:23.92,0:04:25.69,Default,,0,0,0,,liye 1.5 guna mazdoori deni padti
+Dialogue: 0,0:04:25.69,0:04:25.85,Default,,0,0,0,,thi,
+Dialogue: 0,0:04:25.85,0:04:27.62,Default,,0,0,0,,taaki overtime sasta na pade.
+Dialogue: 0,0:04:28.07,0:04:28.80,Default,,0,0,0,,Toh chain dekhiye.
+Dialogue: 0,0:04:28.80,0:04:30.27,Default,,0,0,0,,Rome ne aaram ka ek din
+Dialogue: 0,0:04:30.27,0:04:30.45,Default,,0,0,0,,diya,
+Dialogue: 0,0:04:30.45,0:04:31.92,Default,,0,0,0,,Bombay ne Sunday ladkar liya,
+Dialogue: 0,0:04:31.92,0:04:33.38,Default,,0,0,0,,aur Ford ne Saturday joda.
+Dialogue: 0,0:04:33.38,0:04:35.21,Default,,0,0,0,,Aise bana aapka poora weekend.
+Dialogue: 0,0:04:35.66,0:04:36.55,Default,,0,0,0,,Ab wapas India.
+Dialogue: 0,0:04:36.55,0:04:38.85,Default,,0,0,0,,Azaadi ke baad Factories Act 1948
+Dialogue: 0,0:04:38.85,0:04:39.03,Default,,0,0,0,,aaya.
+Dialogue: 0,0:04:39.03,0:04:40.80,Default,,0,0,0,,Isne kaha ki kisi vayask mazdoor
+Dialogue: 0,0:04:40.80,0:04:42.40,Default,,0,0,0,,se hafte mein 48 ghante se
+Dialogue: 0,0:04:42.40,0:04:44.17,Default,,0,0,0,,zyada kaam nahi karwaya ja sakta.
+Dialogue: 0,0:04:44.62,0:04:46.17,Default,,0,0,0,,Isliye India mein kai factories aur
+Dialogue: 0,0:04:46.17,0:04:47.89,Default,,0,0,0,,dukaanein aaj bhi Saturday ko khuli
+Dialogue: 0,0:04:47.89,0:04:48.35,Default,,0,0,0,,rehti hain.
+Dialogue: 0,0:04:48.35,0:04:49.91,Default,,0,0,0,,Kanoon ki seema hafte ke ghanton
+Dialogue: 0,0:04:49.91,0:04:50.22,Default,,0,0,0,,par thi,
+Dialogue: 0,0:04:50.22,0:04:51.00,Default,,0,0,0,,dinon par nahi.
+Dialogue: 0,0:04:51.45,0:04:53.30,Default,,0,0,0,,Yaani India mein Sunday ki chhutti
+Dialogue: 0,0:04:53.30,0:04:53.86,Default,,0,0,0,,pehle aayi,
+Dialogue: 0,0:04:53.86,0:04:55.16,Default,,0,0,0,,aur do din ke weekend ki
+Dialogue: 0,0:04:55.16,0:04:55.71,Default,,0,0,0,,soch baad mein,
+Dialogue: 0,0:04:55.71,0:04:57.38,Default,,0,0,0,,woh bhi zyadatar daftaron mein.
+Dialogue: 0,0:04:57.83,0:05:00.26,Default,,0,0,0,,Phir November 2025 mein bada badlaav
+Dialogue: 0,0:05:00.26,0:05:00.44,Default,,0,0,0,,aaya.
+Dialogue: 0,0:05:00.44,0:05:02.12,Default,,0,0,0,,India ne 4 naye labour codes
+Dialogue: 0,0:05:02.12,0:05:02.69,Default,,0,0,0,,laagu kiye.
+Dialogue: 0,0:05:02.69,0:05:05.30,Default,,0,0,0,,Inhone 29 purane kanoonon ki jagah
+Dialogue: 0,0:05:05.30,0:05:05.67,Default,,0,0,0,,le li.
+Dialogue: 0,0:05:06.12,0:05:07.56,Default,,0,0,0,,Naye code mein bhi seema wahi
+Dialogue: 0,0:05:07.56,0:05:08.04,Default,,0,0,0,,rakhi gayi.
+Dialogue: 0,0:05:08.04,0:05:09.47,Default,,0,0,0,,Normal kaam ke ghante hafte mein
+Dialogue: 0,0:05:09.47,0:05:11.06,Default,,0,0,0,,48 se zyada nahi ho sakte,
+Dialogue: 0,0:05:11.06,0:05:12.50,Default,,0,0,0,,chahe factory ho ya daftar.
+Dialogue: 0,0:05:12.95,0:05:14.41,Default,,0,0,0,,Aur agar maalik aapse zyada kaam
+Dialogue: 0,0:05:14.41,0:05:14.70,Default,,0,0,0,,karwaye?
+Dialogue: 0,0:05:14.70,0:05:16.46,Default,,0,0,0,,Toh overtime ka paisa aapki normal
+Dialogue: 0,0:05:16.46,0:05:17.62,Default,,0,0,0,,mazdoori ka kam se kam 2
+Dialogue: 0,0:05:17.62,0:05:18.50,Default,,0,0,0,,guna hona chahiye.
+Dialogue: 0,0:05:18.95,0:05:19.90,Default,,0,0,0,,Ek aur niyam kaam ka hai.
+Dialogue: 0,0:05:19.90,0:05:21.32,Default,,0,0,0,,Naukri chhodi ya nikaale gaye,
+Dialogue: 0,0:05:21.32,0:05:22.75,Default,,0,0,0,,toh maalik ko bacha hua paisa
+Dialogue: 0,0:05:22.75,0:05:24.33,Default,,0,0,0,,2 working days mein chukaana hoga.
+Dialogue: 0,0:05:24.78,0:05:26.20,Default,,0,0,0,,Yaad hai Lokhande ki maang,
+Dialogue: 0,0:05:26.20,0:05:27.63,Default,,0,0,0,,tankhwah 15 tareekh tak?
+Dialogue: 0,0:05:27.63,0:05:29.26,Default,,0,0,0,,Wahi soch aaj bhi kanoon mein
+Dialogue: 0,0:05:29.26,0:05:29.87,Default,,0,0,0,,zinda hai.
+Dialogue: 0,0:05:29.87,0:05:31.70,Default,,0,0,0,,Mazdoor ka paisa rok kar rakhna
+Dialogue: 0,0:05:31.70,0:05:32.31,Default,,0,0,0,,galat hai.
+Dialogue: 0,0:05:32.76,0:05:34.34,Default,,0,0,0,,Toh kya kahani yahin khatam?
+Dialogue: 0,0:05:34.34,0:05:34.69,Default,,0,0,0,,Nahi.
+Dialogue: 0,0:05:34.69,0:05:35.75,Default,,0,0,0,,Ab sawaal ulta hai.
+Dialogue: 0,0:05:35.75,0:05:36.98,Default,,0,0,0,,Agar Ford ke 5 din chal
+Dialogue: 0,0:05:36.98,0:05:37.15,Default,,0,0,0,,gaye,
+Dialogue: 0,0:05:37.15,0:05:38.56,Default,,0,0,0,,toh kya hafte ko aur chhota
+Dialogue: 0,0:05:38.56,0:05:39.43,Default,,0,0,0,,kiya ja sakta hai?
+Dialogue: 0,0:05:39.88,0:05:41.91,Default,,0,0,0,,June 2022 mein Britain mein ek
+Dialogue: 0,0:05:41.91,0:05:43.02,Default,,0,0,0,,bada trial shuru hua.
+Dialogue: 0,0:05:43.02,0:05:44.87,Default,,0,0,0,,Usme 61 companies shamil hui,
+Dialogue: 0,0:05:44.87,0:05:46.53,Default,,0,0,0,,aur unhone apne staff ko ek
+Dialogue: 0,0:05:46.53,0:05:47.27,Default,,0,0,0,,naya hafta diya.
+Dialogue: 0,0:05:47.72,0:05:48.99,Default,,0,0,0,,Kaam ka waqt ghat kar 80
+Dialogue: 0,0:05:48.99,0:05:49.71,Default,,0,0,0,,percent ho gaya.
+Dialogue: 0,0:05:49.71,0:05:51.34,Default,,0,0,0,,Lekin tankhwah poori ki poori,
+Dialogue: 0,0:05:51.34,0:05:52.25,Default,,0,0,0,,100 percent.
+Dialogue: 0,0:05:52.25,0:05:53.88,Default,,0,0,0,,Hafta ab sirf 32 ghante ka
+Dialogue: 0,0:05:53.88,0:05:54.06,Default,,0,0,0,,tha.
+Dialogue: 0,0:05:54.51,0:05:54.87,Default,,0,0,0,,Socho,
+Dialogue: 0,0:05:54.87,0:05:56.64,Default,,0,0,0,,aapke office mein hafte mein ek
+Dialogue: 0,0:05:56.64,0:05:57.71,Default,,0,0,0,,din extra chhutti ho,
+Dialogue: 0,0:05:57.71,0:05:59.31,Default,,0,0,0,,aur salary slip mein ek paisa
+Dialogue: 0,0:05:59.31,0:05:59.84,Default,,0,0,0,,kam na ho.
+Dialogue: 0,0:05:59.84,0:06:01.08,Default,,0,0,0,,Trial mein kai logon ke saath
+Dialogue: 0,0:06:01.08,0:06:01.62,Default,,0,0,0,,yahi hua.
+Dialogue: 0,0:06:02.07,0:06:03.57,Default,,0,0,0,,Yeh bilkul Ford wala daanv tha,
+Dialogue: 0,0:06:03.57,0:06:04.70,Default,,0,0,0,,bas naye zamaane mein.
+Dialogue: 0,0:06:04.70,0:06:05.64,Default,,0,0,0,,Sawaal wahi tha:
+Dialogue: 0,0:06:05.64,0:06:07.14,Default,,0,0,0,,kam ghanton mein kya kaam utna
+Dialogue: 0,0:06:07.14,0:06:07.90,Default,,0,0,0,,hi niklega?
+Dialogue: 0,0:06:08.35,0:06:09.90,Default,,0,0,0,,Nateeja chaukane wala tha.
+Dialogue: 0,0:06:09.90,0:06:11.28,Default,,0,0,0,,Trial ke baad 90 percent se
+Dialogue: 0,0:06:11.28,0:06:13.18,Default,,0,0,0,,zyada companies ne naya hafta jaari
+Dialogue: 0,0:06:13.18,0:06:13.87,Default,,0,0,0,,rakhna chuna.
+Dialogue: 0,0:06:13.87,0:06:14.56,Default,,0,0,0,,Thakaan ghati,
+Dialogue: 0,0:06:14.56,0:06:16.12,Default,,0,0,0,,aur kaam lagbhag utna hi raha.
+Dialogue: 0,0:06:16.57,0:06:18.08,Default,,0,0,0,,Aur yeh sirf Britain ki baat
+Dialogue: 0,0:06:18.08,0:06:18.51,Default,,0,0,0,,nahi.
+Dialogue: 0,0:06:18.51,0:06:20.66,Default,,0,0,0,,Kai deshon mein 141 sansthaon par
+Dialogue: 0,0:06:20.66,0:06:21.09,Default,,0,0,0,,trial hua,
+Dialogue: 0,0:06:21.09,0:06:22.81,Default,,0,0,0,,aur logon mein burnout kam hua,
+Dialogue: 0,0:06:22.81,0:06:23.89,Default,,0,0,0,,sehat behtar hui.
+Dialogue: 0,0:06:24.34,0:06:26.00,Default,,0,0,0,,Lekin yahan ek sach bhi suniye.
+Dialogue: 0,0:06:26.00,0:06:28.40,Default,,0,0,0,,Yeh trials zyadatar office wali companies
+Dialogue: 0,0:06:28.40,0:06:28.77,Default,,0,0,0,,mein hue.
+Dialogue: 0,0:06:28.77,0:06:29.33,Default,,0,0,0,,Aspatal,
+Dialogue: 0,0:06:29.33,0:06:31.17,Default,,0,0,0,,factory aur dukaan mein kaam chhota
+Dialogue: 0,0:06:31.17,0:06:32.65,Default,,0,0,0,,karna itna aasaan nahi.
+Dialogue: 0,0:06:33.10,0:06:34.52,Default,,0,0,0,,Aur trial mein companies khud chunkar
+Dialogue: 0,0:06:34.52,0:06:34.84,Default,,0,0,0,,aayi thi,
+Dialogue: 0,0:06:34.84,0:06:36.26,Default,,0,0,0,,jinhe pehle se bharosa tha.
+Dialogue: 0,0:06:36.26,0:06:38.31,Default,,0,0,0,,Isliye har jagah yahi nateeja milega,
+Dialogue: 0,0:06:38.31,0:06:39.41,Default,,0,0,0,,yeh abhi tay nahi hai.
+Dialogue: 0,0:06:39.86,0:06:41.53,Default,,0,0,0,,Ab apne hafte ko dekhiye.
+Dialogue: 0,0:06:41.53,0:06:42.57,Default,,0,0,0,,Monday ka alarm,
+Dialogue: 0,0:06:42.57,0:06:44.03,Default,,0,0,0,,Friday ki shaam ki khushi,
+Dialogue: 0,0:06:44.03,0:06:45.49,Default,,0,0,0,,aur Sunday ki der tak neend.
+Dialogue: 0,0:06:45.49,0:06:47.37,Default,,0,0,0,,Yeh sab kudrat ne nahi banaya.
+Dialogue: 0,0:06:47.82,0:06:49.20,Default,,0,0,0,,Is har cheez ko kisi ne
+Dialogue: 0,0:06:49.20,0:06:49.79,Default,,0,0,0,,maanga tha,
+Dialogue: 0,0:06:49.79,0:06:51.17,Default,,0,0,0,,kisi ne mana kiya tha,
+Dialogue: 0,0:06:51.17,0:06:52.94,Default,,0,0,0,,aur kisi ne ise kanoon mein
+Dialogue: 0,0:06:52.94,0:06:53.53,Default,,0,0,0,,likhwaya tha.
+Dialogue: 0,0:06:53.53,0:06:54.91,Default,,0,0,0,,Weekend ek samjhauta hai.
+Dialogue: 0,0:06:55.36,0:06:57.10,Default,,0,0,0,,Aur samjhaute badalte rehte hain.
+Dialogue: 0,0:06:57.10,0:06:58.66,Default,,0,0,0,,Jo hafta aapke dada ke liye
+Dialogue: 0,0:06:58.66,0:06:59.18,Default,,0,0,0,,sapna tha,
+Dialogue: 0,0:06:59.18,0:07:00.40,Default,,0,0,0,,woh aapke liye aam baat hai.
+Dialogue: 0,0:07:00.40,0:07:01.96,Default,,0,0,0,,Aapke bachchon ka hafta shayad aur
+Dialogue: 0,0:07:01.96,0:07:02.48,Default,,0,0,0,,chhota ho.
+Dialogue: 0,0:07:02.93,0:07:04.37,Default,,0,0,0,,Toh agli baar jab Saturday ko
+Dialogue: 0,0:07:04.37,0:07:05.33,Default,,0,0,0,,office ka call aaye,
+Dialogue: 0,0:07:05.33,0:07:06.77,Default,,0,0,0,,ya Sunday ko meeting rakhi jaaye,
+Dialogue: 0,0:07:06.77,0:07:08.06,Default,,0,0,0,,toh yaad rakhiye ki yeh chhutti
+Dialogue: 0,0:07:08.06,0:07:09.18,Default,,0,0,0,,kitni mehnat se aayi thi.
+Dialogue: 0,0:07:09.63,0:07:11.12,Default,,0,0,0,,Toh Sunday ki chhutti kisi raja
+Dialogue: 0,0:07:11.12,0:07:11.57,Default,,0,0,0,,ne nahi,
+Dialogue: 0,0:07:11.57,0:07:12.92,Default,,0,0,0,,Bombay ke mill mazdooron ne li,
+Dialogue: 0,0:07:12.92,0:07:14.42,Default,,0,0,0,,aur Saturday Ford ki factory se
+Dialogue: 0,0:07:14.42,0:07:14.57,Default,,0,0,0,,aaya.
+Dialogue: 0,0:07:14.57,0:07:16.06,Default,,0,0,0,,Aapke daftar mein hafte mein kitne
+Dialogue: 0,0:07:16.06,0:07:16.81,Default,,0,0,0,,din kaam hota hai?
