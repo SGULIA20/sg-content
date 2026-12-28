@@ -1,0 +1,21 @@
+{
+ "score": 9,
+ "verdict": "publish",
+ "faults": [
+  {
+   "at": 29,
+   "kind": "captions",
+   "what": "The source pill label truncates the source name with an ellipsis ('PARAMPARA • THE HOLY BIB...').",
+   "fix": "Reduce font size or widen badge so 'THE HOLY BIBLE' displays completely without cutting off."
+  },
+  {
+   "at": 48,
+   "kind": "captions",
+   "what": "The citation badge cuts off the brand name ('KHOJ • OTIS ELEVATO...').",
+   "fix": "Adjust padding or text size so 'OTIS ELEVATORS' fits inside the pill container."
+  }
+ ],
+ "strongest": "The visual pairing is exceptional, especially showing the actual stele, the skipped 13 button on the elevator panel, and the calendar with a salary slip and wedding ring matching the study data.",
+ "weakest": "Several small citation pill overlays cut off source names with an ellipsis due to tight container widths.",
+ "lines_heard": 12
+}
