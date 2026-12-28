@@ -371,7 +371,8 @@
   "script written by Claude in a session (founder's plan)",
   "script written; waiting for the founder's yes until 28 Dec 07:30 UTC, then it is voiced and painted as written",
   "script rewritten in session (27 Dec): the two-sleeps part repeated the 23 Dec Learning long and 24 Dec Learning Short, replaced with Kathakali, nakshatras and the first street lights",
-  "duration: 487.9s, allowed 490-910s"
+  "duration: 487.9s, allowed 490-910s",
+  "audit fix: video came out at 487.9 s, 2 s under the 490 s minimum; two closing lines lengthened with no new facts, voiced again"
  ],
  "script": {
   "captions": {
@@ -1170,7 +1171,7 @@
      "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, an old couple talking quietly in a dark room lit by one lamp, seen from behind",
      "type": "art"
     },
-    "vo": "Us duniya mein log kam dekhte the, par zyada sunte the. Kahaniyan, dhol, aawazein aur taare, raat ko bharne ke yahi saadhan the."
+    "vo": "Us duniya mein log kam dekhte the, par zyada sunte the. Kahaniyan, dhol, aawazein aur taare, raat ko bharne ke yahi saadhan the. Dadi-nani ki kahaniyan isi andhere mein peedhi dar peedhi chalti rahin."
    },
    {
     "facts_used": [],
@@ -1180,7 +1181,7 @@
      "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a family on a rooftop during a power cut looking at a starry sky, a single candle beside them",
      "type": "art"
     },
-    "vo": "Toh agli baar bijli jaaye, toh ek pal ruk kar upar dekhiyega. Shayad wahi aasmaan dikhe jo hamare purvaj roz dekhte the."
+    "vo": "Toh agli baar bijli jaaye, toh phone ko ek minute neeche rakhiye, aur ek pal ruk kar upar dekhiyega. Shayad wahi aasmaan dikhe jo hamare purvaj roz dekhte the."
    },
    {
     "facts_used": [],
@@ -1212,7 +1213,7 @@
   },
   "title": "Bina bijli ke log raat kaise bitate the?"
  },
- "status": "qa_failed",
+ "status": "written",
  "timings": [
   0.0,
   5.704,
@@ -1306,6 +1307,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-28T09:13:25+00:00",
+ "updated": "2026-12-28T09:15:00+00:00",
  "writer": "claude-session"
 }
