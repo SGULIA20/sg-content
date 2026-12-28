@@ -329,8 +329,27 @@
    "drafts": 2,
    "research": 1
   },
+  "cost": {
+   "inr": 99.0,
+   "usd": 0.0,
+   "voice": 66
+  },
   "drafts": 1,
-  "session_script": "4cacd24cf943"
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "The Descent"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 33,
+   "photos": 0,
+   "repainted": [],
+   "seconds": []
+  },
+  "seconds": [],
+  "session_script": "4cacd24cf943",
+  "sound": "track"
  },
  "kind": "long",
  "publish_day": "2026-12-29",
@@ -351,7 +370,8 @@
   "no usable topic (for a mythology Short: its long is not made yet)",
   "script written by Claude in a session (founder's plan)",
   "script written; waiting for the founder's yes until 28 Dec 07:30 UTC, then it is voiced and painted as written",
-  "script rewritten in session (27 Dec): the two-sleeps part repeated the 23 Dec Learning long and 24 Dec Learning Short, replaced with Kathakali, nakshatras and the first street lights"
+  "script rewritten in session (27 Dec): the two-sleeps part repeated the 23 Dec Learning long and 24 Dec Learning Short, replaced with Kathakali, nakshatras and the first street lights",
+  "duration: 487.9s, allowed 490-910s"
  ],
  "script": {
   "captions": {
@@ -1192,8 +1212,75 @@
   },
   "title": "Bina bijli ke log raat kaise bitate the?"
  },
- "status": "written",
- "timings": [],
+ "status": "qa_failed",
+ "timings": [
+  0.0,
+  5.704,
+  9.209,
+  13.628,
+  20.06,
+  28.02,
+  36.147,
+  45.27,
+  54.252,
+  62.314,
+  70.149,
+  78.108,
+  86.749,
+  94.125,
+  103.148,
+  111.246,
+  119.203,
+  126.898,
+  135.412,
+  142.535,
+  149.959,
+  158.236,
+  163.686,
+  171.218,
+  180.443,
+  186.764,
+  192.895,
+  199.091,
+  206.11,
+  212.459,
+  220.584,
+  228.042,
+  235.326,
+  242.628,
+  249.588,
+  256.768,
+  266.824,
+  274.554,
+  281.393,
+  289.267,
+  296.498,
+  304.304,
+  311.223,
+  320.63,
+  328.129,
+  334.933,
+  342.906,
+  351.077,
+  357.22,
+  364.894,
+  372.527,
+  380.547,
+  388.024,
+  395.864,
+  400.956,
+  407.731,
+  415.248,
+  421.542,
+  428.381,
+  435.253,
+  442.293,
+  449.665,
+  455.868,
+  464.954,
+  472.768,
+  479.154
+ ],
  "topic": {
   "allowed_sources": [
    "en.wikipedia.org",
@@ -1216,8 +1303,9 @@
   "target_minutes": 14,
   "title": "Bina bijli ke log raat kaise bitate the?",
   "viral": true,
+  "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-27T13:40:58+00:00",
+ "updated": "2026-12-28T09:13:25+00:00",
  "writer": "claude-session"
 }
