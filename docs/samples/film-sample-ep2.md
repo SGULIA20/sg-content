@@ -25,10 +25,10 @@ sign, a sun, is carved on the door of the house that "always stays closed".
 ## Paste this block at the start of every clip prompt
 > Vertical 9:16 cinematic film shot, photorealistic, same characters, faces, clothes and props in every shot. SG: the saved avatar
 > "SG [locked]", olive field jacket, striped shirt, shoulder bag, burning torch. Bhairav Kaka: old Rajasthani man, saffron turban, white
-> moustache, grey wool shawl, white kurta, brass lantern, wooden stick. Location: the ruined sandstone village of Kuldhara, Rajasthan, at
+> moustache, grey-brown wool shawl, off-white kurta and white dhoti, brass lantern, wooden stick, exactly as in episode 1. Location: the ruined sandstone village of Kuldhara, Rajasthan, at
 > night, full moon, blue moonlight with warm orange torch and lantern light, light film grain. The clip begins already in motion and ends
-> in motion, with no still first or last second. 3 shots in 8 seconds, each with camera movement (fast push-in, whip pan, low tracking
-> shot, crane down). Slow motion on the peak of the action. Loud natural sound for every action (footsteps, cloth, flame, stones, breath).
+> in motion, with no still first or last second. One main action with a visible result, filmed with one or two camera moves (fast push-in, whip pan, low tracking
+> shot, crane down); faces stay steady and clearly visible. Slow motion on the peak of the action. Loud natural sound for every action (footsteps, cloth, flame, stones, breath).
 > Dialogue in Hindi, spoken in the middle of the clip. No music, no text, no subtitles, no watermark.
 
 ## The 10 clips (8 seconds each)
@@ -50,34 +50,36 @@ sign, a sun, is carved on the door of the house that "always stays closed".
 > turns and runs. SG shouts: "Kaun hai wahan? Ruko!"
 
 **Clip 5: the chase** (attach the last frame of clip 4)
-> SG sprints up the steps two at a time; low tracking shot through narrow moonlit lanes, torch light streaking; slow-motion leap over
-> a broken wall, the hooded figure always just ahead. No dialogue, only breath and footsteps.
+> SG sprints up the steps two at a time; low tracking shot through narrow moonlit lanes, torch light streaking; he ducks under a
+> fallen wooden beam in slow motion, the hooded figure always just ahead. No dialogue, only breath and footsteps.
 
 **Clip 6: caught** (attach the last frame of clip 5)
 > The figure trips, the sack bursts open in slow motion: a small digging tool and a rolled old cloth spill onto the sand; SG pulls the
-> hood back: a frightened village boy of about 17. The boy says: "Sahab, main toh bas khazana dhoondh raha tha!"
+> hood back: a frightened village boy of about 17, his face clearly lit by the torch. The boy says: "Sahab, main toh bas khazana dhoondh raha tha!"
 
 **Clip 7: the legend and the truth** (attach B and C, and the last frame of clip 6)
-> Kaka arrives breathless, lantern raised over the boy. Kaka says: "Kehte hain, Paliwal jaate waqt apna sona yahin gaad gaye."
-> SG, looking at the ruins, answers: "Kai itihaaskaar maante hain, paani ki kami ne gaon khaali kiya."
+> Kaka arrives breathless, lantern raised over the boy. Kaka says: "Kehte hain, Paliwal apna sona yahin gaad gaye."
+> SG, looking at the ruins, answers: "Kai itihaaskaar paani ki kami ko wajah maante hain."
 
 **Clip 8: the map** (attach the last frame of clip 7)
-> SG unrolls the old cloth in the torchlight; extreme close-up: a hand-drawn map of the village, the stepwell, and a sun sign drawn on
-> one house. SG says: "Yeh naksha kisne diya?" The boy slowly points at Kaka. Fast push-in on Kaka.
+> SG unrolls the old cloth in the torchlight; extreme close-up: a hand-drawn map with drawings only and no writing: the houses, the
+> stepwell, and a large sun sign on one house. SG says: "Yeh naksha kahan se mila?" The boy points at Kaka: "Kaka ke sandook se uthaya tha."
 
 **Clip 9: Kaka's secret** (attach C and the last frame of clip 8)
-> Kaka's face half in shadow, the lantern trembling in his hand; he slowly lowers it; close-up of his eyes. Kaka says quietly:
-> "Yeh naksha sau saal se hamare ghar mein hai."
+> Kaka snatches the cloth from SG, his hand tightening on it; his face half in shadow, the lantern trembling; close-up of his eyes.
+> Kaka says quietly: "Sau saal se yeh hamare ghar mein chhupa tha."
 
 **Clip 10: the closed house** (attach D and the last frame of clip 9)
-> A cold wind blows out the lantern and the torch at once; darkness; a last ember glows and lights a sun sign carved on the old closed
-> door behind them; SG turns, his face lit from below. SG whispers: "Wahi ghar... jo hamesha band rehta hai."
+> A cold wind blows out the lantern and the torch at once; darkness; a tiny ember glows and slowly lights a sun sign carved on the old
+> closed door behind them; the camera pushes slowly towards the sign; SG whispers: "Wahi ghar... jo hamesha band rehta hai."
+> The door stays shut (it opens in Part 3).
 
 ## Send to the bot
 Captions `clip 2027-12-30-arthvan-short 1` to `clip 2027-12-30-arthvan-short 10`.
 This is a second test slot a year ahead, so episode 1's clips stay safe and nothing is published.
 
 ## The edit (the approved version 2 style)
+- **Ending:** the lights go out, then 2 seconds of black and silence, the ember, the push-in, his whisper, and a hard cut to the end card.
 - **Cold open:** 2 to 3 seconds of the strongest moment (the sun sign lighting up), a bass hit, then the title "रात के राज़ · भाग 2".
 - **Cuts:** 1 to 3 seconds each, cut in the middle of movement; stay on the speaker only while they talk.
 - **Look:** one colour grade (blue night, warm fire) and light film grain on every clip.
@@ -86,6 +88,10 @@ This is a second test slot a year ahead, so episode 1's clips stay safe and noth
 - **Captions:** big Hindi captions low on the screen, with the key word in gold.
 - **End card:** "रात के राज़ · भाग 3: बंद घर का दरवाज़ा" · "Coming soon".
 - **File:** sent to his phone at about 3.5 Mbps (episode 1's first file was too big to open).
+
+## Part 3 (planned)
+Part 3 is the episode of the real history, promised on episode 1's end card. Behind the door: what the records actually show
+about Kuldhara and the Paliwals, kept apart from the legend. No ghost.
 
 ## Facts kept straight
 - Kuldhara was a Paliwal Brahmin village near Jaisalmer, deserted by the 19th century.
