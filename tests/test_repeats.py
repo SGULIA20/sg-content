@@ -51,3 +51,16 @@ def test_only_uploaded_videos_count():
     draft = _p("2026-12-24-sglearning-short", TWO_SLEEPS, "a", status="rejected")
     new = _p("2026-12-29-arthvan-long", TWO_SLEEPS, "b")
     assert repeats.check(new, None, [p for p in FILLER + [draft] if p.status in repeats.DONE]) == []
+
+
+def test_the_same_hinglish_title_is_a_repeat_even_with_new_names_inside():
+    old = _p("2026-12-13-sglearning-short", ["Pyaaz kaatte hi gas banti hai."], "a", title="Pyaaz kaatne par *aansu* kyun aate hain? 🧅")
+    new = _p("2026-12-30-sglearning-short", ["Japan ke researchers ne Nature mein bataya."], "b", title="Pyaaz kaatne par *aansu* kyun aate hain? 🧅")
+    got = repeats.check(new, None, FILLER + [old])
+    assert got and "2026-12-13-sglearning-short" in got[0]
+
+
+def test_titles_sharing_only_common_words_pass():
+    old = _p("2026-12-26-arthvan-long", ["Kaangri ki kahani."], "a", title="Bina Bijli Sardi Ka Rahasya: Kaangri")
+    new = _p("2026-12-29-arthvan-long", ["Kathakali poori raat."], "b", title="Bina bijli ke log raat kaise bitate the?")
+    assert repeats.check(new, None, FILLER + [old]) == []

@@ -7,6 +7,11 @@ every uploaded video on both channels and refuses the script when it shares the 
 (28 Nov 2026 rule; its topic id is the long's id + "#short") is not a repeat.
 
 Measured on the 202 uploads of 27 Dec 2026: known repeats scored 0.44 to 0.76, unrelated pairs stayed under 0.40.
+
+Titles are compared too (founder, 28 Dec 2026: "yes", after the 30 Dec onion-tears Short repeated the 13 Dec one): a Hinglish
+script names few things in capital letters, so the name score missed "Pyaaz kaatne par aansu kyun aate hain?" written twice. Two
+titles that share at least 2 uncommon words, making up half or more of the shorter title's own words, are the same subject. On the
+uploads of 28 Dec this flagged Ram Setu, Chakravyuh, Kailasa, Sanchi, Kedarnath, the health-claim and the gold repeats.
 """
 import math
 import re
@@ -26,6 +31,12 @@ over under after before again once ask send check pay reports cash one two three
 ek do teen chaar char paanch panch chhe chheh saat aath nau das gyarah barah sau hazaar hazar lakh crore""".split())
 _CAP = re.compile(r"(?<![\w])([A-Z][a-zA-Z]{2,}|\d{3,}(?:[.,]\d+)?)")
 _LOW = re.compile(r"(?<![\w])([a-z][a-z]{2,})")
+TITLE_MIN, TITLE_SHARE, TITLE_COMMON = 2, 0.5, 4   # shared title words; their share of the shorter title; a word in more titles is common
+TITLE_STOP = STOP | set("""kyun kyu kya kaise kab kaun kahan kisne kisko kitna kitne kitni hai hain tha the thi ho hota hoti hote hua
+hui hue aate aata aati jaate jaata jaati karte karta karti kar ke ka ki ko se me mein par pe aur ya bhi nahi nahin na sach raaz rahasya
+asli kahani sabut saboot saal din baar yeh woh ye wo is us in un apne apna apni aap hum log logo logon wala wali wale sabse bada badi
+bade naya nayi phir ab toh hi bina""".split())
+_TW = re.compile(r"[a-z\u0900-\u097f]{3,}")
 
 
 def _text(script: dict) -> str:
@@ -35,6 +46,10 @@ def _text(script: dict) -> str:
 
 def _names(text: str) -> set:
     return {w.lower() for w in _CAP.findall(text)} - STOP
+
+
+def _title_words(script: dict) -> set:
+    return set(_TW.findall(str((script or {}).get("title", "")).lower().replace("*", ""))) - TITLE_STOP
 
 
 def _base(topic_id: str) -> str:
@@ -75,7 +90,18 @@ def check(piece, root: Path, done: list | None = None) -> list:
     mine = mine & keep
     w_mine = sum(idf[w] for w in mine)
     out = []
+    tdf = {}
     for p in others:
+        for w in _title_words(p.script):
+            tdf[w] = tdf.get(w, 0) + 1
+    my_title = _title_words(piece.script)
+    for p in others:
+        theirs_t = _title_words(p.script)
+        shared_t = {w for w in my_title & theirs_t if tdf.get(w, 0) <= TITLE_COMMON}
+        if len(shared_t) >= TITLE_MIN and len(shared_t) >= TITLE_SHARE * min(len(my_title), len(theirs_t)):
+            title = str((p.script or {}).get("title", "")).replace("*", "")[:60]
+            out.append((1.0, f"repeat: same title subject as {p.id} '{title}' (shared title words: {', '.join(sorted(shared_t))})"))
+            continue
         theirs = names[p.id] & keep
         shared = mine & theirs
         w_theirs = sum(idf[w] for w in theirs)

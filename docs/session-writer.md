@@ -19,4 +19,7 @@ How the engine takes it: `inbox/scripts/<piece id>.json` = `{"script": {...}, "f
    -f ref=main -f "inputs[only]=<channel>:<kind>" -f "inputs[max]=1"` (never while another produce run is in progress).
 7. Tell the founder one short line only if something needs him.
 
+Learning with SG Shorts from 1 Jan 2027 (founder, 28 Dec 2026: 'B'): a money or job question in Hinglish (gold, FD, SIP, loan, EMI,
+tax, insurance, salary, jobs), researched on credible pages, never an everyday science "why" question. Each must pass the repeat check.
+
 Never change engine code, budgets, ads or account settings in these runs.
