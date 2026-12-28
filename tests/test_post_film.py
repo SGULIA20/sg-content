@@ -20,7 +20,7 @@ class YT:
 
 
 class IG:
-    DEFAULT_REPO, THUMB_OFFSET_MS = "SGULIA20/sg-content", 1000
+    DEFAULT_REPO, THUMB_OFFSET_MS, TRIAL_GRADUATION = "SGULIA20/sg-content", 1000, "SS_PERFORMANCE"
     def __init__(self, secs=137.0): self.secs, self.posts = secs, []
     def mp4_seconds(self, p): return self.secs
     def _create_and_publish(self, ig_id, tok, params, label, call, sleep): self.posts.append(params); return "ig1"
@@ -42,7 +42,7 @@ def _folder(tmp_path, monkeypatch):
     return f
 
 
-def test_posts_once_with_the_ai_flag_and_a_normal_reel(tmp_path, monkeypatch):
+def test_posts_once_with_the_ai_flag_and_a_trial_reel(tmp_path, monkeypatch):
     f = _folder(tmp_path, monkeypatch)
     yt, ig, tg = YT(), IG(), TG()
     assert post_film.main([str(f)], now=NOW, yt=yt, ig=ig, tg=tg) == 0
@@ -50,7 +50,7 @@ def test_posts_once_with_the_ai_flag_and_a_normal_reel(tmp_path, monkeypatch):
     assert st["containsSyntheticMedia"] is True and st["privacyStatus"] == "private" and st["publishAt"] == "2026-12-28T20:20:00Z"
     assert "AI film" in yt.uploads[0]["snippet"]["description"] and "Kevin MacLeod" in yt.uploads[0]["snippet"]["description"]
     p = ig.posts[0]
-    assert "trial_params" not in p and p["share_to_feed"] == "true" and p["video_url"].endswith("/main/films/ep/film.mp4")
+    assert "SS_PERFORMANCE" in p["trial_params"] and "share_to_feed" not in p and p["video_url"].endswith("/main/films/ep/film.mp4")
     assert "youtu.be/vid1" in tg.sent[0]
     assert post_film.main([str(f)], now=NOW, yt=yt, ig=ig, tg=tg) == 0       # a re-run posts nothing again
     assert len(yt.uploads) == 1 and len(ig.posts) == 1

@@ -8,7 +8,8 @@ films/<id>/meta.json   {"channel": "arthvan", "title": ..., "description": ..., 
 films/<id>/thumb.jpg   optional YouTube thumbnail
 
 YouTube: a Short on the channel, private until publish_at, with YouTube's altered-or-synthetic-media flag (containsSyntheticMedia).
-Instagram: a normal Reel to his followers (not a Trial Reel: the 25 Dec Trial Reels reached nobody), video fetched from main on GitHub.
+Instagram: a Trial Reel only, shown to non-followers first (founder, 28 Dec 2026: "Instagram trial reel only not to my followers"),
+video fetched from main on GitHub.
 Each step is done once: what is already posted is recorded in films/<id>/posted.json and skipped on a re-run. He gets the links on
 Telegram."""
 import json
@@ -70,8 +71,9 @@ def main(argv: list, env=None, now=None, yt=youtube, ig=instagram, tg=telegram, 
         token, ig_id = secrets.get("IG_ACCESS_TOKEN", env), secrets.get("IG_USER_ID", env)
         rel = film.relative_to(ROOT).as_posix()
         params = {"media_type": "REELS", "video_url": f"https://raw.githubusercontent.com/{ig.DEFAULT_REPO}/main/{rel}",
-                  "caption": ig_caption(meta), "share_to_feed": "true", "thumb_offset": str(ig.THUMB_OFFSET_MS)}
-        done["instagram"] = ig._create_and_publish(ig_id, token, params, "film reel", ig.call, sleep)
+                  "caption": ig_caption(meta), "thumb_offset": str(ig.THUMB_OFFSET_MS),
+                  "trial_params": json.dumps({"graduation_strategy": ig.TRIAL_GRADUATION})}
+        done["instagram"] = ig._create_and_publish(ig_id, token, params, "film trial reel", ig.call, sleep)
         try:
             done["instagram_link"] = ig.call("GET", f"/{done['instagram']}", token, {"fields": "permalink"}).get("permalink", "")
         except Exception:                                               # noqa: BLE001  the Reel is live; the link is only for the message
