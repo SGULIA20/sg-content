@@ -1,0 +1,51 @@
+name: film-post
+
+# Post a finished AI film episode from films/<id>/ to SG-MYTH on YouTube (synthetic-media flag) and Instagram (founder, 28 Dec 2026:
+# "Build setup"). scripts/post_film.py. What is already posted is kept in films/<id>/posted.json, so a re-run never posts twice.
+on:
+  workflow_dispatch:
+    inputs:
+      folder:
+        description: 'films/<id> folder with film.mp4 and meta.json'
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: film-post
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pip install -r requirements.txt
+      - name: Post the film
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_ARTHVAN_REFRESH_TOKEN: ${{ secrets.YT_ARTHVAN_REFRESH_TOKEN }}
+          YT_SGLEARNING_REFRESH_TOKEN: ${{ secrets.YT_SGLEARNING_REFRESH_TOKEN }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          FOLDER: ${{ github.event.inputs.folder }}
+        run: python scripts/post_film.py "$FOLDER"
+      - name: Save what was posted
+        if: always()
+        run: |
+          git config user.name "sg-content-bot"; git config user.email "sg-content-bot@users.noreply.github.com"
+          python -m engine.gitsync "film-post: $FOLDER [skip ci]" films
+        env:
+          FOLDER: ${{ github.event.inputs.folder }}

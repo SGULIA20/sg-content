@@ -1,0 +1,63 @@
+"""scripts/post_film.py: a finished film goes to YouTube (synthetic flag) and Instagram once each (founder, 28 Dec 2026: 'Build setup')."""
+import json
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+import post_film  # noqa: E402
+
+NOW = datetime(2026, 12, 28, 20, 0, tzinfo=timezone.utc)
+META = {"channel": "arthvan", "title": "Kuldhara ka shraap sach hai?", "description": "Lok-katha.", "tags": ["kuldhara"],
+        "ig_caption": "Raat Ke Raaz", "hashtags": ["#kuldhara"]}
+
+
+class YT:
+    def __init__(self): self.uploads = []
+    def access_token(self, ch, env=None): return "t"
+    def upload(self, tok, path, meta): self.uploads.append(meta); return "vid1"
+    def set_thumbnail(self, *a): return True
+
+
+class IG:
+    DEFAULT_REPO, THUMB_OFFSET_MS = "SGULIA20/sg-content", 1000
+    def __init__(self, secs=137.0): self.secs, self.posts = secs, []
+    def mp4_seconds(self, p): return self.secs
+    def _create_and_publish(self, ig_id, tok, params, label, call, sleep): self.posts.append(params); return "ig1"
+    def call(self, *a): return {"permalink": "https://instagram.com/reel/x"}
+
+
+class TG:
+    def __init__(self): self.sent = []
+    def send(self, text, env=None): self.sent.append(text); return True
+
+
+def _folder(tmp_path, monkeypatch):
+    monkeypatch.setattr(post_film, "ROOT", tmp_path)
+    monkeypatch.setattr(post_film.secrets, "get", lambda k, env=None: "x")
+    f = tmp_path / "films" / "ep"
+    f.mkdir(parents=True)
+    (f / "meta.json").write_text(json.dumps(META))
+    (f / "film.mp4").write_bytes(b"0")
+    return f
+
+
+def test_posts_once_with_the_ai_flag_and_a_normal_reel(tmp_path, monkeypatch):
+    f = _folder(tmp_path, monkeypatch)
+    yt, ig, tg = YT(), IG(), TG()
+    assert post_film.main([str(f)], now=NOW, yt=yt, ig=ig, tg=tg) == 0
+    st = yt.uploads[0]["status"]
+    assert st["containsSyntheticMedia"] is True and st["privacyStatus"] == "private" and st["publishAt"] == "2026-12-28T20:20:00Z"
+    assert "AI film" in yt.uploads[0]["snippet"]["description"] and "Kevin MacLeod" in yt.uploads[0]["snippet"]["description"]
+    p = ig.posts[0]
+    assert "trial_params" not in p and p["share_to_feed"] == "true" and p["video_url"].endswith("/main/films/ep/film.mp4")
+    assert "youtu.be/vid1" in tg.sent[0]
+    assert post_film.main([str(f)], now=NOW, yt=yt, ig=ig, tg=tg) == 0       # a re-run posts nothing again
+    assert len(yt.uploads) == 1 and len(ig.posts) == 1
+
+
+def test_a_film_over_three_minutes_is_refused(tmp_path, monkeypatch):
+    f = _folder(tmp_path, monkeypatch)
+    yt, ig = YT(), IG(secs=190.0)
+    assert post_film.main([str(f)], now=NOW, yt=yt, ig=ig, tg=TG()) == 1
+    assert not yt.uploads and not ig.posts
