@@ -404,16 +404,44 @@
  ],
  "id": "2026-12-29-sglearning-short",
  "ids": {
+  "audit_redo": 1,
   "budget": {
    "day": "2026-12-26",
    "drafts": 2
   },
   "cost": {
-   "inr": 0.0,
+   "inr": 39.0,
    "usd": 0.0,
    "voice": 12
   },
-  "drafts": 2
+  "drafts": 2,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.04,
+    "luma": 88.7
+   },
+   "cuts_per_10s": 1.7,
+   "dark_share": 0.04,
+   "lifted": 1.229,
+   "luma": 103.7,
+   "seconds": 75,
+   "slow": []
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Fretless"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 6,
+   "photos": 0,
+   "repainted": [],
+   "seconds": []
+  },
+  "seconds": [],
+  "sound": "track"
  },
  "kind": "short",
  "publish_day": "2026-12-29",
@@ -421,214 +449,25 @@
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiRq8re99EZbUU7sfAZVp, path: /v1/messages, type: invali",
   "try 1: length: 111 words, allowed 200-330; hashtags: 3 Instagram tags, need 5-8; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken",
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiRqC3mhv5FBaRteqQc1d, path: /v1/messages, type: invali",
-  "waiting for the founder's moving clips until 28 Dec 18:30 UTC; then the scenes without a clip are painted once"
+  "waiting for the founder's moving clips until 28 Dec 18:30 UTC; then the scenes without a clip are painted once",
+  "audit 6/10, fix first: rewritten once with the faults before any upload"
  ],
- "script": {
-  "captions": {
-   "instagram": {
-    "caption": "Sunday ki chhutti kisi sarkar ya raja ne khushi se nahi di thi. Aur Saturday ki chhutti ek car company ka business plan thi! Janiye hafte mein 5 din kaam ki poori kahani.\n\nShare karo us dost ko jo weekend par bhi kaam karta hai.",
-    "hashtags": [
-     "#SeedhiBaat",
-     "#LearningWithSG",
-     "#PaiseKiKhabar",
-     "#MoneyTipsHindi",
-     "#HinglishFinance",
-     "#PersonalFinanceIndia"
-    ]
-   },
-   "threads": {
-    "text": "Sunday ki chhutti kisi raja ne nahi di thi, aur Saturday off ek car company ki business chaal thi. Weekend ki asli kahani kya hai? #PaiseKiKhabar #MoneyTipsHindi"
-   },
-   "youtube": {
-    "chapters": [],
-    "description": "Sunday ki chhutti kisi raja ne nahi di, balki lambi ladai ke baad mili. Aur Saturday ki chhutti ek car company ka business plan thi. Share karo us dost ko jo weekend par bhi kaam karta hai.",
-    "tags": [
-     "Sunday",
-     "chhutti",
-     "weekend",
-     "Henry Ford",
-     "40 hours",
-     "labour law",
-     "Bombay mills",
-     "history",
-     "learning with sg"
-    ],
-    "title": "Sunday Chhutti Sach: 5 Din Kaam Kaise Shuru Hua?"
-   }
-  },
-  "cards": [],
-  "carousel": false,
-  "end_question": "Yeh us dost ko bhejo jo weekend par bhi kaam karta hai.",
-  "hook": "Sunday ki chhutti kisi raja ne khushi se nahi di thi.",
-  "scenes": [
-   {
-    "facts_used": [
-     2
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "A vintage calendar page of Sunday in bold red, lying on an old wooden table beside a vintage clock and worker tools, soft morning light.",
-     "type": "art"
-    },
-    "vo": "Sunday ki chhutti kisi raja ne khushi se nahi di thi."
-   },
-   {
-    "facts_used": [
-     1
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "Narayan Lokhande standing on a raised wooden platform in 1884 Bombay, addressing a massive crowd of 4,000 Indian textile mill workers in an open ground.",
-     "type": "art"
-    },
-    "vo": "Saal 1884 mein Narayan Lokhande ne Bombay mein 4,000 mazdoor ikattha kiye."
-   },
-   {
-    "facts_used": [
-     2
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "Bombay mill owners in formal suits sitting at a mahogany table agreeing to terms, while Indian mill workers celebrate outside factory gates.",
-     "type": "art"
-    },
-    "vo": "Unki maang thi ki hafte mein ek din aaram zaroor mile. Saal 1890 mein mill maalik mane, tab Sunday ki chhutti mili."
-   },
-   {
-    "facts_used": [
-     6
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "Exhausted factory workers walking out of massive iron gates at dusk on a Saturday, shoulders slumped under dim streetlamps.",
-     "type": "art"
-    },
-    "vo": "Lekin iske baad bhi hafte mein 6 din thaka dene wala kaam chalta raha. Weekend ka khayal tab tak kisi ke dimaag mein nahi tha."
-   },
-   {
-    "facts_used": [
-     4,
-     14
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "Henry Ford in a sharp 1920s suit standing beside an early black Ford automobile inside a bustling Detroit assembly plant.",
-     "type": "art"
-    },
-    "vo": "Phir aaya Saturday ki chhutti ka sabse bada twist. Yeh chhutti kisi neta ne nahi, balki ek car factory ke maalik ne di."
-   },
-   {
-    "facts_used": [
-     14,
-     23
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "The large iron gates of a Ford automotive factory closed shut on a sunny Saturday, with quiet machinery inside.",
-     "type": "art"
-    },
-    "vo": "Saal 1926 mein Henry Ford ne factory mein dono din chhutti kar di. Roz ki shift 8 ghante rahi, aur kaam ke din sirf 5."
-   },
-   {
-    "facts_used": [
-     4,
-     22
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "A happy factory worker in overalls receiving his complete wage envelope at a pay counter, smiling at his full pay.",
-     "type": "art"
-    },
-    "vo": "Hafte ka kaam ab ghat kar sirf 40 ghante bacha. Sabse badi baat, mazdooron ki tankhwah mein ek rupaye ki bhi katauti nahi hui."
-   },
-   {
-    "facts_used": [
-     14,
-     22
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "A working-class family admiring a gleaming black passenger car parked on a suburban street on a weekend afternoon.",
-     "type": "art"
-    },
-    "vo": "Ford ka hisaab bilkul saaf tha. Din raat factory mein thakne wala mazdoor car kab chalayega aur khareedega kab?"
-   },
-   {
-    "facts_used": [
-     14,
-     22
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "Crowds of shoppers walking through a bustling downtown shopping street with bags and dining outside cafes on Saturday.",
-     "type": "art"
-    },
-    "vo": "Shopping karne aur ghoomne ke liye logon ko khaali waqt chahiye tha. Ford ke liye weekend koi ehsaan nahi, unka business plan tha."
-   },
-   {
-    "facts_used": [
-     23
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "An energetic factory worker carefully assembling engine parts on a modern assembly line with sharp focus and precision.",
-     "type": "art"
-    },
-    "vo": "Ford ko pata tha ki aaram kiya hua mazdoor kam galti karta hai. Agle hafte woh poori raftaar se kaam karta hai."
-   },
-   {
-    "facts_used": [
-     15,
-     24
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "A vintage legal document titled Fair Labor Standards Act resting beside a wooden gavel and overtime calculation books.",
-     "type": "art"
-    },
-    "vo": "Saal 1938 mein America ne 40 ghante ka kanoon banaya. Is seema ke upar kaam karwane par 1.5 guna overtime dena padta tha."
-   },
-   {
-    "facts_used": [
-     14
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "A lively weekend shopping district filled with families spending money, buying goods, and enjoying leisure time under bright sun.",
-     "type": "art"
-    },
-    "vo": "Toh aapka weekend sirf aaram ke liye nahi bana tha. Yeh baazaar mein kharcha badhane aur economy ko chalane ka ek bada pahiya hai."
-   }
-  ],
-  "thumbnail": {
-   "name": "WEEKEND",
-   "name_hi": "वीकेंड",
-   "scene": "A split view showing exhausted mill workers leaving a dark factory in 1890 on the left, and a happy family driving a vintage car on a sunny Saturday on the right.",
-   "words": [
-    "5 DIN",
-    "SACH?"
-   ],
-   "words_hi": [
-    "5 दिन",
-    "सच?"
-   ]
-  },
-  "title": "Sunday ki chhutti ka *asli* sach 🗓️"
- },
- "status": "voiced",
- "timings": [],
+ "script": null,
+ "status": "qa_failed",
+ "timings": [
+  0.0,
+  2.715,
+  7.06,
+  13.805,
+  20.382,
+  26.407,
+  33.724,
+  40.442,
+  46.027,
+  52.474,
+  58.8,
+  66.211
+ ],
  "topic": {
   "from_long": "2026-12-28-sglearning-long",
   "hook": "Sunday ki chhutti kisi raja ne nahi di. Bombay ke mill mazdooron ne ise ladkar liya.",
@@ -1075,10 +914,11 @@
     "vo": "Aur jo maalik isse zyada kaam karwaye, use bhaari padega. Seema ke upar har ghante ke liye 1.5 guna mazdoori deni padti thi, taaki overtime sasta na pade."
    }
   ],
+  "rewrite": "audit 6/10, fix first. Tell the same story again and fix these faults a viewer found in the finished video: picture-words: A modern family posing with a contemporary Nissan sedan (with visible Nissan badge) is shown while discussing Henry Ford and 1920s factory workers buying cars. -> Replace with a vintage 1920s Ford Model T or era-appropriate archival visual of workers with a Ford car.; picture-words: The AI-generated crowd of 1890s Bombay mill workers is waving modern Indian tricolor flags, which did not exist in 1890. -> Regenerate the crowd scene without modern Indian tricolor flags to avoid historical anachronism.; picture-words: Shows a modern European shopping street with contemporary clothing and modern brand storefronts (such as H&M) while narrating 1920s consumer habits. -> Use vintage 1920s–1930s shopping district imagery or early 20th-century market footage.; quality: AI-generated car chassis and workshop background exhibit warped, melting metal tubes and mangled mechanical details. -> Regenerate or use authentic historical photographs of Henry Ford's assembly plant.. Answer the title's question early, not at the end.",
   "target_minutes": null,
   "title": "Sunday ki chhutti kisne di? Hafte mein 5 din kaam ki kahani",
   "voice": "voice_g8azc8xcwhlu"
  },
- "updated": "2026-12-27T07:28:35+00:00",
+ "updated": "2026-12-28T19:12:56+00:00",
  "writer": "gemini"
 }

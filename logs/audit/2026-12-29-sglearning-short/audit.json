@@ -1,0 +1,33 @@
+{
+ "score": 6,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 40,
+   "kind": "picture-words",
+   "what": "A modern family posing with a contemporary Nissan sedan (with visible Nissan badge) is shown while discussing Henry Ford and 1920s factory workers buying cars.",
+   "fix": "Replace with a vintage 1920s Ford Model T or era-appropriate archival visual of workers with a Ford car."
+  },
+  {
+   "at": 7,
+   "kind": "picture-words",
+   "what": "The AI-generated crowd of 1890s Bombay mill workers is waving modern Indian tricolor flags, which did not exist in 1890.",
+   "fix": "Regenerate the crowd scene without modern Indian tricolor flags to avoid historical anachronism."
+  },
+  {
+   "at": 46,
+   "kind": "picture-words",
+   "what": "Shows a modern European shopping street with contemporary clothing and modern brand storefronts (such as H&M) while narrating 1920s consumer habits.",
+   "fix": "Use vintage 1920s–1930s shopping district imagery or early 20th-century market footage."
+  },
+  {
+   "at": 20,
+   "kind": "quality",
+   "what": "AI-generated car chassis and workshop background exhibit warped, melting metal tubes and mangled mechanical details.",
+   "fix": "Regenerate or use authentic historical photographs of Henry Ford's assembly plant."
+  }
+ ],
+ "strongest": "The voiceover delivery is clear, well-paced, and seamlessly matches every line of the script.",
+ "weakest": "Displaying a modern Nissan sedan with branding visible when discussing Henry Ford's workers creates a jarring historical mismatch.",
+ "lines_heard": 12
+}
