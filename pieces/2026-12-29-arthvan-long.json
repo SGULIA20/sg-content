@@ -385,7 +385,8 @@
   "script rewritten in session (27 Dec): the two-sleeps part repeated the 23 Dec Learning long and 24 Dec Learning Short, replaced with Kathakali, nakshatras and the first street lights",
   "duration: 487.9s, allowed 490-910s",
   "audit fix: video came out at 487.9 s, 2 s under the 490 s minimum; two closing lines lengthened with no new facts, voiced again",
-  "audit 6/10, fix first: held, not uploaded (it is a long). Faults: captions: Caption displays grammatical typo 'bhar kaise te the' following script error. -> Correct caption text to 'kaise bitate the'.; picture-words: Modern empty theater auditorium feels disjointed against traditional Kathakali discourse. -> Replace with traditional performance venue or cultural stage.; quality: Noticeable AI anatomical distortion around hands near nightstand. -> Regenerate frame with cleaner hand proportions."
+  "audit 6/10, fix first: held, not uploaded (it is a long). Faults: captions: Caption displays grammatical typo 'bhar kaise te the' following script error. -> Correct caption text to 'kaise bitate the'.; picture-words: Modern empty theater auditorium feels disjointed against traditional Kathakali discourse. -> Replace with traditional performance venue or cultural stage.; quality: Noticeable AI anatomical distortion around hands near nightstand. -> Regenerate frame with cleaner hand proportions.",
+  "audit fix: scene 4 typo corrected (log kaise bitate the), scene 36 repainted as a temple stage, scene 60 repainted with no hands; voiced again"
  ],
  "script": {
   "captions": {
@@ -503,7 +504,7 @@
      "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a winter village at sunset with long blue shadows creeping over mud houses, the first lamps being lit",
      "type": "art"
     },
-    "vo": "Socho, sardiyon mein suraj dhalte hi andhera ho jaata tha, aur subah tak ka waqt bahut lamba lagta tha. Us lambi raat ko log bhar kaise te the?"
+    "vo": "Socho, sardiyon mein suraj dhalte hi andhera ho jaata tha, aur subah tak ka waqt bahut lamba lagta tha. Us lambi raat ko log kaise bitate the?"
    },
    {
     "facts_used": [],
@@ -868,7 +869,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a modern auditorium stage with a traditional brass lamp lit at the front, stage lights dimmed",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a Kathakali performer in full costume and painted green face beside a tall lit brass lamp on an open-air temple stage, evening",
      "type": "art"
     },
     "vo": "Aaj bhi kai jagah Kathakali shuru hone se pehle wahi diya jalaya jaata hai. Bas ab pradarshan poori raat nahi, kuch ghanton ka hota hai."
@@ -1146,7 +1147,7 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a phone screen glowing in a dark modern bedroom, a hand switching off a lamp",
+     "prompt": "Drawn illustrated panel, 16:9, warm lamp-gold and deep night blue, a phone glowing face-up on a bedside table in a dark modern bedroom, a small switched-off lamp beside it, no people",
      "type": "art"
     },
     "vo": "Aaj hum aadhi raat tak phone dekhte hain aur subah alarm se uthte hain. Jo andhera hamare purvajon ki raat thi, woh hamare liye bas ek switch hai."
@@ -1226,7 +1227,7 @@
   },
   "title": "Bina bijli ke log raat kaise bitate the?"
  },
- "status": "held",
+ "status": "written",
  "timings": [
   0.0,
   5.704,
@@ -1320,6 +1321,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-28T09:34:37+00:00",
+ "updated": "2026-12-28T09:36:40+00:00",
  "writer": "claude-session"
 }
