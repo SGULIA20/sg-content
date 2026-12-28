@@ -1,19 +1,19 @@
 {
  "script": {
-  "title": "Pyaaz kaatne par *aansu* kyun aate hain? 🧅",
-  "hook": "Pyaaz kaatne par aansu dukh se nahi aate.",
+  "title": "Ungliyan *chatkaane* se gathiya hota hai? 🖐️",
+  "hook": "Ungliyan chatkaane ki awaaz haddi tootne ki nahi hai.",
   "scenes": [
    {
     "facts_used": [
-     3
+     0
     ],
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic extreme close-up of a knife blade slicing into a red onion on a wooden board, a fine mist of droplets glinting in kitchen light, bright high contrast",
+     "prompt": "Photorealistic extreme close-up of two hands interlocked and pressing outward, knuckles bulging, a dramatic side light, bright high contrast",
      "type": "art"
     },
-    "vo": "Pyaaz kaatne par aansu dukh se nahi aate. Pyaaz aap par ek chhota sa hamla karta hai."
+    "vo": "Ungliyan chatkaane ki awaaz haddi tootne ki nahi hai. Yeh ek chhota sa gas ka dhamaka hai."
    },
    {
     "facts_used": [
@@ -22,59 +22,46 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic an Indian woman in a home kitchen chopping onions, eyes watering, wiping her eye with her wrist, steel utensils around, warm morning light, bright high contrast",
+     "prompt": "Photorealistic an Indian teenage boy at a dining table cracking his knuckles while his mother looks at him sternly with a ladle in hand, warm home light, bright high contrast",
      "type": "art"
     },
-    "vo": "Har Indian rasoi mein yeh scene roz hota hai. Mummy tadke ke liye pyaaz kaat rahi hain, aankhon se paani beh raha hai, aur sab kehte hain, bas thoda sa aur."
+    "vo": "Har ghar mein koi na koi yeh karta hai. Aur turant Mummy ki awaaz aati hai, mat karo, bade hokar gathiya ho jayega."
    },
    {
     "facts_used": [
-     3
+     0
     ],
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic a whole uncut red onion resting on a kitchen counter beside a knife, calm, nothing happening, bright high contrast",
+     "prompt": "Photorealistic a macro illustration-like close view of a human finger joint glowing softly, the smooth fluid-filled space between two bones, bright high contrast",
      "type": "art"
     },
-    "vo": "Toh pyaaz ke andar aisa kya hai? Saboot pyaaz ko soonghiye, kuch nahi hota. Aansu tabhi aate hain jab chhuri chalti hai."
+    "vo": "Toh sach kya hai? Ungli ke har jod ke andar ek chikna paani bhara hota hai, jo haddiyon ko aaram se ghoomne deta hai."
    },
    {
     "facts_used": [
-     3
+     0
     ],
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic a macro view of the glistening inner layers of a cut onion, translucent cells visible like tiny glass beads, bright high contrast",
+     "prompt": "Photorealistic a finger being gently pulled by another hand in close-up, a faint glow at the knuckle as if something is happening inside, bright high contrast",
      "type": "art"
     },
-    "vo": "Pyaaz ki har parat chhote chhote cells se bani hai. Kuch cells mein sulphur wale padarth hain, aur kuch mein enzymes. Dono alag alag band rehte hain."
+    "vo": "Jab aap ungli kheenchte ho, jod achanak khulta hai. Paani itni jaldi jagah nahi bhar paata, aur wahan ek gas ki jeb ban jaati hai."
    },
    {
     "facts_used": [
-     3,
-     2
+     0
     ],
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic a close-up of an onion half on a board with a faint invisible-looking vapour rising towards the viewer, backlit by a window, bright high contrast",
+     "prompt": "Photorealistic a modern MRI scanner room with a volunteer's hand placed inside a small coil, a scientist watching a screen from behind, cool blue light, bright high contrast",
      "type": "art"
     },
-    "vo": "Chhuri chalte hi deewarein toot jaati hain. Dono mil jaate hain, aur ek gas banti hai jo hawa mein uthkar seedhi aapki aankhon tak pahunchti hai."
-   },
-   {
-    "facts_used": [
-     2
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic an extreme close-up of a human eye with a single tear forming at the lower lid, soft kitchen light reflected in it, bright high contrast",
-     "type": "art"
-    },
-    "vo": "Aankh ko lagta hai koi jalan wali cheez aa gayi. Toh woh turant aansu banati hai, use dhokar bahar nikaalne ke liye. Aansu yahan ek safai ka system hai."
+    "vo": "Yahi pop ki awaaz hai. 2015 mein University of Alberta ke scientists ne ise pehli baar MRI machine ke andar live record kiya."
    },
    {
     "facts_used": [
@@ -83,23 +70,46 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic an old science laboratory bench with glass flasks and a chopped onion in a petri dish, late evening light, bright high contrast",
+     "prompt": "Photorealistic an extreme close-up of an eye mid-blink beside a finger joint, a sense of a split second frozen in time, bright high contrast",
      "type": "art"
     },
-    "vo": "Lekin yahan twist hai. Saalon tak scientists maante rahe ki yeh gas sirf ek enzyme banata hai."
+    "vo": "Poora khel 310 millisecond se bhi kam mein ho jaata hai. Yaani palak jhapakne jitna waqt."
    },
    {
     "facts_used": [
-     0,
-     1
+     2
     ],
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic a modern Japanese laboratory with a researcher in a white coat seen from behind examining onion samples under a microscope, bright high contrast",
+     "prompt": "Photorealistic a wall clock in a quiet room with a hand resting on a table in front of it, soft afternoon light, bright high contrast",
      "type": "art"
     },
-    "vo": "Phir 2002 mein Japan ke researchers ne Nature journal mein bataya, ek doosra, ab tak anjaan enzyme hai jo asli rulane wali gas banata hai."
+    "vo": "Aur kabhi socha, ek hi ungli turant dobara kyun nahi chatakti? Kyunki us gas ko waapas ghulne mein lagbhag 20 minute lagte hain."
+   },
+   {
+    "facts_used": [
+     3
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic an old American doctor's study with books, an elderly man seen from behind looking at his two hands under a desk lamp, bright high contrast",
+     "type": "art"
+    },
+    "vo": "Lekin asli sawaal toh gathiya ka hai. Aur iska jawaab ek doctor ne apne hi haathon par 50 saal ka test karke diya."
+   },
+   {
+    "facts_used": [
+     3
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic two elderly hands resting on a wooden desk, the left one with knuckles slightly bent as if just cracked, the right one flat and still, bright high contrast",
+     "type": "art"
+    },
+    "vo": "Donald Unger roz kam se kam 2 baar sirf baayein haath ki ungliyan chatkaate the. Daayaan haath unhone kabhi nahi chatkaaya."
    },
    {
     "facts_used": [
@@ -108,34 +118,23 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic a small quirky trophy on a stage under a spotlight, a cut onion placed beside it, an empty theatre in the background, bright high contrast",
+     "prompt": "Photorealistic an X-ray light box on a clinic wall showing two hand X-rays side by side, a doctor's silhouette in front of it, bright high contrast",
      "type": "art"
     },
-    "vo": "Is khoj ko 2013 mein Ig Nobel Prize mila. Yeh woh inaam hai jo pehle hansata hai, phir sochne par majboor karta hai."
+    "vo": "50 saal baad unhone dono haathon ki jaanch karwayi. Nateeja? Kisi haath mein gathiya nahi, aur dono mein koi fark nahi."
    },
    {
     "facts_used": [
-     5
+     5,
+     4
     ],
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic a high-speed camera on a tripod pointed at an onion on a cutting board in a bright lab, cables and lights around it, bright high contrast",
+     "prompt": "Photorealistic a small quirky trophy on a podium under a spotlight in an old university hall, applause implied by a blurred audience, bright high contrast",
      "type": "art"
     },
-    "vo": "Aur kahani yahan khatam nahi hui. 2025 mein Cornell University ne high speed camera se pyaaz kaatna record kiya."
-   },
-   {
-    "facts_used": [
-     5
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic a frozen-motion shot of tiny droplets spraying from an onion as a blade presses down, each droplet sharp and glowing, bright high contrast",
-     "type": "art"
-    },
-    "vo": "Chhuri dabaati hai toh parat ke andar pressure banta hai, aur chhoti chhoti boondein 40 meter per second tak ki raftaar se uchhalti hain."
+    "vo": "Is mazedaar prayog ko 2009 mein Ig Nobel Prize mila. Unhone khud bhi maana, yeh sirf ek insaan ka test tha."
    },
    {
     "facts_used": [
@@ -144,22 +143,10 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic two knives side by side on a wooden board, one gleaming sharp, one dull and scratched, half-cut onions beside each, bright high contrast",
+     "prompt": "Photorealistic a bright clinic waiting room full of people of different ages holding up their hands for a doctor to examine, bright high contrast",
      "type": "art"
     },
-    "vo": "Unka nateeja seedha tha. Tez dhaar wali chhuri aur dheere kaatna, toh boondein kam aur dheemi. Bhothri chhuri aur jaldbaazi, toh zyada aansu."
-   },
-   {
-    "facts_used": [
-     7
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "Photorealistic an open home refrigerator with a bowl of onions on the shelf, cool blue light spilling into a dark kitchen, bright high contrast",
-     "type": "art"
-    },
-    "vo": "Aur jo fridge wala nuskha sab batate hain? Cornell ke test mein thanda pyaaz kam nahi, zyada boondein chhod gaya."
+    "vo": "Phir 2011 mein 215 logon par ek study hui. Chatkaane walon aur na chatkaane walon mein gathiya ka koi khaas fark nahi mila."
    },
    {
     "facts_used": [
@@ -168,34 +155,46 @@
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "Photorealistic an Indian man calmly slicing onions with a sharp knife, dry-eyed and smiling, a neat pile of slices on the board, evening kitchen light, bright high contrast",
+     "prompt": "Photorealistic an Indian woman holding her own hand gently with a concerned look while a doctor listens across a clinic desk, bright high contrast",
      "type": "art"
     },
-    "vo": "Toh agli baar chhuri ki dhaar tez kijiye aur aaram se kaatiye. Aapke ghar mein pyaaz kaun kaatta hai, aur aansu kaun bahata hai?"
+    "vo": "Toh ungliyan chatkaana gathiya ki wajah nahi lagta. Haan, agar chatkaate waqt dard ho ya soojan aaye, toh doctor ko zaroor dikhaiye."
+   },
+   {
+    "facts_used": [
+     3
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic an Indian family on a sofa laughing as a grandfather cracks his knuckles playfully, evening living-room light, bright high contrast",
+     "type": "art"
+    },
+    "vo": "Toh agli baar koi kahe gathiya ho jayega, unhe Donald Unger ki kahani sunaiye. Aapke ghar mein sabse zyada ungliyan kaun chatkaata hai?"
    }
   ],
-  "end_question": "Mummy ko bhejo, jo roz pyaaz kaatkar aansu bahati hain.",
+  "end_question": "Mummy ko bhejo, jo kehti hain ungliyan chatkaane se gathiya hota hai.",
   "carousel": false,
   "cards": [],
   "captions": {
    "youtube": {
     "chapters": [],
-    "title": "Pyaaz kaatne par aansu kyun? 40 m/s ka raaz",
-    "description": "Pyaaz kaatne par aansu ek chemical hamle ki wajah se aate hain, aur 2002 mein Japan ke researchers ne uska asli enzyme dhoondha. 2025 mein Cornell ke high speed camera ne dikhaya ki tez chhuri aur dheere kaatne se kam boondein udti hain. Mummy ko bhejo, jo roz pyaaz kaatkar aansu bahati hain.",
+    "title": "Ungliyan chatkaane se gathiya? 50 saal ka test",
+    "description": "Ungliyan chatkaane ki awaaz jod ke andar ek gas ki jeb banne se aati hai, 2015 mein MRI ne ise live dikhaya. Ek doctor ne 50 saal sirf ek haath ki ungliyan chatkaayi, aur gathiya kisi mein nahi mila. Yeh medical salah nahi, aam jaankari hai. Mummy ko bhejo, jo kehti hain ungliyan chatkaane se gathiya hota hai.",
     "tags": [
-     "pyaaz",
-     "onion tears",
-     "pyaaz kaatne par aansu",
-     "onion science hindi",
-     "Cornell onion study",
+     "ungliyan chatkana",
+     "knuckle cracking",
+     "gathiya",
+     "arthritis myth",
+     "Donald Unger",
      "Ig Nobel",
-     "kitchen science",
+     "MRI study",
      "hinglish science",
      "Learning with SG"
     ]
    },
    "instagram": {
-    "caption": "Pyaaz kaatne par aansu dukh se nahi aate. 🧅\nPyaaz ek gas chhodta hai, aur aankh use dhone ke liye aansu banati hai.\nTez chhuri aur dheere kaatna, yahi science ka nuskha hai.\nAapke ghar mein pyaaz kaun kaatta hai?\nMummy ko bhejo, jo roz pyaaz kaatkar aansu bahati hain.",
+    "caption": "Ungliyan chatkaane ki awaaz haddi tootne ki nahi hai. 🖐️\nJod ke andar ek gas ki jeb banti hai, aur ek doctor ne 50 saal apne hi haath par test kiya.\nAapke ghar mein sabse zyada ungliyan kaun chatkaata hai?\nMummy ko bhejo, jo kehti hain ungliyan chatkaane se gathiya hota hai.",
     "hashtags": [
      "#LearningWithSG",
      "#SeedhiBaat",
@@ -205,108 +204,98 @@
     ]
    },
    "threads": {
-    "text": "Pyaaz kaatne par aansu kyun aate hain? Ek gas, ek enzyme, aur 40 m/s ki boondein. Aapke ghar mein pyaaz kaun kaatta hai? #PaiseKiKhabar #MoneyTipsHindi"
+    "text": "Ungliyan chatkaane se gathiya hota hai? Ek doctor ne 50 saal sirf baayein haath par test kiya. Nateeja? Aapke ghar mein kaun chatkaata hai? #PaiseKiKhabar #MoneyTipsHindi"
    }
   },
   "thumbnail": {
-   "name": "PYAAZ",
-   "name_hi": "प्याज़",
+   "name": "UNGLIYAN",
+   "name_hi": "उंगलियाँ",
    "words": [
-    "40 M/S",
-    "ATTACK"
+    "50 SAAL",
+    "MYTH?"
    ],
    "words_hi": [
-    "40 मी/से",
-    "हमला"
+    "50 साल",
+    "झूठ?"
    ],
-   "scene": "An extreme close-up of a knife slicing a red onion with a burst of glowing droplets spraying towards the camera in a dark kitchen."
+   "scene": "LEFT: an old man's left hand with cracked knuckles; RIGHT: his right hand untouched, both shown side by side on an X-ray light box."
   }
  },
  "facts": [
   {
    "label": "reported",
-   "number": 2002.0,
-   "quote": "An onion enzyme that makes the eyes water",
-   "source_date": "2002-10-17",
-   "source_name": "Nature (Imai et al., vol 419, p 685)",
-   "source_url": "https://www.nature.com/articles/419685a",
-   "text": "In 2002 Japanese researchers led by Shinsuke Imai reported in Nature that the tear-causing compound of onions is made by a previously unknown enzyme, lachrymatory-factor synthase.",
+   "number": 2015.0,
+   "quote": "direct evidence from cine MRI that the mechanism of joint cracking is related to cavity formation rather than bubble collapse",
+   "source_date": "2015-04-15",
+   "source_name": "PLOS ONE (Kawchuk et al.)",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4398549",
+   "text": "A 2015 University of Alberta study filmed knuckle cracking inside an MRI and found the crack comes from a gas-filled cavity suddenly forming in the joint fluid, not a bubble bursting.",
    "unit": "year"
   },
   {
    "label": "reported",
-   "number": null,
-   "quote": "this factor is not formed as a by-product of this reaction, but that it is specifically synthesized by a previously undiscovered enzyme, lachrymatory-factor synthase",
-   "source_date": "2002-10-17",
-   "source_name": "PubMed 12384686",
-   "source_url": "https://pubmed.ncbi.nlm.nih.gov/12384686/",
-   "text": "Earlier science believed alliinase alone made the tear compound; the 2002 study showed a second enzyme is needed.",
-   "unit": ""
+   "number": 310.0,
+   "quote": "occurring in less than 310 milliseconds",
+   "source_date": "2015-04-15",
+   "source_name": "University of Alberta",
+   "source_url": "https://www.ualberta.ca/en/rehabilitation/news-and-events/news/2015/april/pull-my-finger-say-scientists-who-solve-knuckle-cracking-riddle.html",
+   "text": "Each crack happened in less than 310 milliseconds.",
+   "unit": "ms"
+  },
+  {
+   "label": "reported",
+   "number": 20.0,
+   "quote": "no further cracking can occur for approximately 20 minutes",
+   "source_date": "2015-04-15",
+   "source_name": "University of Alberta / ScienceDaily",
+   "source_url": "https://sciencedaily.com/releases/2015/04/150415155320.htm",
+   "text": "After a crack the same joint cannot crack again for about 20 minutes.",
+   "unit": "minutes"
+  },
+  {
+   "label": "reported",
+   "number": 50.0,
+   "quote": "For 50 years, the author cracked the knuckles of his left hand at least twice a day, leaving those on the right as a control.",
+   "source_date": "2009-10-02",
+   "source_name": "Live Science / Arthritis & Rheumatism 1998",
+   "source_url": "https://www.livescience.com/9729-knuckle-cracking-ig-nobel-prize.html",
+   "text": "Doctor Donald Unger cracked the knuckles of only his left hand at least twice a day for 50 years, keeping the right hand as a control.",
+   "unit": "years"
   },
   {
    "label": "reported",
    "number": null,
-   "quote": "a volatile liquid that acts as a lachrymatory agent",
-   "source_date": "2026-12-28",
-   "source_name": "Wikipedia: syn-Propanethial-S-oxide",
-   "source_url": "https://en.wikipedia.org/wiki/Syn-Propanethial-S-oxide",
-   "text": "The tear-causing chemical is syn-propanethial-S-oxide, a volatile compound that irritates the eyes, which respond by making tears.",
+   "quote": "There was no arthritis in either hand, and no apparent differences between the two hands.",
+   "source_date": "2009-10-02",
+   "source_name": "Live Science",
+   "source_url": "https://www.livescience.com/9729-knuckle-cracking-ig-nobel-prize.html",
+   "text": "Unger found no arthritis in either hand and no difference between them; he noted it was a one-person test.",
    "unit": ""
   },
   {
    "label": "reported",
-   "number": null,
-   "quote": "When you cut an onion you break cells, releasing their contents",
-   "source_date": "2026-12-28",
-   "source_name": "Library of Congress, Everyday Mysteries",
-   "source_url": "https://www.loc.gov/everyday-mysteries/food-and-nutrition/item/why-does-chopping-an-onion-make-you-cry/",
-   "text": "Cutting an onion breaks its cells; enzymes and sulfur compounds that were kept apart mix and produce the irritating gas.",
-   "unit": ""
+   "number": 2009.0,
+   "quote": "Ig Nobel Prize in Medicine",
+   "source_date": "2009-10-02",
+   "source_name": "The Tech (MIT)",
+   "source_url": "https://thetech.com/2009/10/02/ignobels-v129-n41",
+   "text": "Unger received the 2009 Ig Nobel Prize in Medicine for the experiment.",
+   "unit": "year"
   },
   {
    "label": "reported",
-   "number": 2013.0,
-   "quote": "2013 Ig Nobel Prize in Chemistry",
-   "source_date": "2013-09-12",
+   "number": 215.0,
+   "quote": "no significant difference in the risk of hand osteoarthritis",
+   "source_date": "2011-01-01",
    "source_name": "Scientific American",
-   "source_url": "https://blogs.scientificamerican.com/scicurious-brain/ignobels-2013-the-tearless-onion/",
-   "text": "The Imai team won the 2013 Ig Nobel Prize in Chemistry for showing that the onion's tear process is more complicated than scientists thought.",
-   "unit": "year"
-  },
-  {
-   "label": "reported",
-   "number": 40.0,
-   "quote": "forces out a mist of tiny droplets at estimated rates of 5 to 40 meters per second",
-   "source_date": "2025-10-07",
-   "source_name": "Cornell Chronicle",
-   "source_url": "https://news.cornell.edu/stories/2025/10/mist-opportunity-reveals-how-onions-make-cooks-cry",
-   "text": "A 2025 Cornell study filmed onion cutting with high-speed cameras: pressure inside the layer shoots out a mist of tiny droplets at about 5 to 40 metres per second.",
-   "unit": "m/s"
-  },
-  {
-   "label": "reported",
-   "number": null,
-   "quote": "sharpened blades lead to not only fewer but also slower droplets",
-   "source_date": "2025-05-09",
-   "source_name": "arXiv / PNAS (Wu, Jung et al.)",
-   "source_url": "https://arxiv.org/abs/2505.06016",
-   "text": "Sharper knives and slower cutting release fewer and slower droplets; blunt blades and fast cutting release more.",
-   "unit": ""
-  },
-  {
-   "label": "reported",
-   "number": null,
-   "quote": "refrigerating onions before cutting also produced an increased number of droplets",
-   "source_date": "2025-05-09",
-   "source_name": "arXiv (Wu, Jung et al.)",
-   "source_url": "https://arxiv.org/abs/2505.06016",
-   "text": "In the Cornell tests, chilling onions before cutting did not reduce droplets; it produced more of them.",
-   "unit": ""
+   "source_url": "https://www.scientificamerican.com/article/crack-research/",
+   "text": "A 2011 study of 215 people found no significant difference in hand osteoarthritis between people who crack their knuckles and those who do not.",
+   "unit": "people"
   }
  ],
  "topic": {
-  "title": "Pyaaz kaatne par aansu kyun aate hain?",
-  "summary": "Everyday science: why cutting onions makes us cry (enzyme discovered 2002, Ig Nobel 2013, Cornell 2025 droplet study).",
+  "title": "Ungliyan chatkaane se gathiya hota hai?",
+  "summary": "Everyday science: why knuckles crack (2015 MRI study) and whether it causes arthritis (Unger's 50-year one-hand test, 2009 Ig Nobel; 2011 study of 215 people).",
   "layers": false
  }
 }
