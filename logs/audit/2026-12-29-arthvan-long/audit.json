@@ -1,0 +1,27 @@
+{
+ "score": 6,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 26,
+   "kind": "captions",
+   "what": "Caption displays grammatical typo 'bhar kaise te the' following script error.",
+   "fix": "Correct caption text to 'kaise bitate the'."
+  },
+  {
+   "at": 268,
+   "kind": "picture-words",
+   "what": "Modern empty theater auditorium feels disjointed against traditional Kathakali discourse.",
+   "fix": "Replace with traditional performance venue or cultural stage."
+  },
+  {
+   "at": 443,
+   "kind": "quality",
+   "what": "Noticeable AI anatomical distortion around hands near nightstand.",
+   "fix": "Regenerate frame with cleaner hand proportions."
+  }
+ ],
+ "strongest": "Atmospheric lighting transitions paired with cohesive pacing effectively evoke historical nighttime settings.",
+ "weakest": "Visual continuity breaks abruptly when shifting to a modern auditorium during the cultural dance section.",
+ "lines_heard": 66
+}

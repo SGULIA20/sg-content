@@ -324,6 +324,11 @@
  ],
  "id": "2026-12-29-arthvan-long",
  "ids": {
+  "audit": {
+   "faults": 3,
+   "score": 6,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-12-24",
    "drafts": 2,
@@ -332,9 +337,16 @@
   "cost": {
    "inr": 99.0,
    "usd": 0.0,
-   "voice": 66
+   "voice": 68
   },
   "drafts": 1,
+  "look": {
+   "cuts_per_10s": 0.9,
+   "dark_share": 0.36,
+   "luma": 64.0,
+   "seconds": 495,
+   "slow": []
+  },
   "music": {
    "by": "Kevin MacLeod (incompetech.com)",
    "licence": "CC BY 4.0",
@@ -372,7 +384,8 @@
   "script written; waiting for the founder's yes until 28 Dec 07:30 UTC, then it is voiced and painted as written",
   "script rewritten in session (27 Dec): the two-sleeps part repeated the 23 Dec Learning long and 24 Dec Learning Short, replaced with Kathakali, nakshatras and the first street lights",
   "duration: 487.9s, allowed 490-910s",
-  "audit fix: video came out at 487.9 s, 2 s under the 490 s minimum; two closing lines lengthened with no new facts, voiced again"
+  "audit fix: video came out at 487.9 s, 2 s under the 490 s minimum; two closing lines lengthened with no new facts, voiced again",
+  "audit 6/10, fix first: held, not uploaded (it is a long). Faults: captions: Caption displays grammatical typo 'bhar kaise te the' following script error. -> Correct caption text to 'kaise bitate the'.; picture-words: Modern empty theater auditorium feels disjointed against traditional Kathakali discourse. -> Replace with traditional performance venue or cultural stage.; quality: Noticeable AI anatomical distortion around hands near nightstand. -> Regenerate frame with cleaner hand proportions."
  ],
  "script": {
   "captions": {
@@ -1213,7 +1226,7 @@
   },
   "title": "Bina bijli ke log raat kaise bitate the?"
  },
- "status": "written",
+ "status": "held",
  "timings": [
   0.0,
   5.704,
@@ -1279,8 +1292,8 @@
   449.665,
   455.868,
   464.954,
-  472.768,
-  479.154
+  477.128,
+  485.729
  ],
  "topic": {
   "allowed_sources": [
@@ -1307,6 +1320,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-28T09:15:00+00:00",
+ "updated": "2026-12-28T09:34:37+00:00",
  "writer": "claude-session"
 }
