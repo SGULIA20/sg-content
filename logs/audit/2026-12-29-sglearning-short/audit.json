@@ -1,33 +1,21 @@
 {
- "score": 6,
- "verdict": "fix first",
+ "score": 8,
+ "verdict": "publish",
  "faults": [
   {
-   "at": 40,
-   "kind": "picture-words",
-   "what": "A modern family posing with a contemporary Nissan sedan (with visible Nissan badge) is shown while discussing Henry Ford and 1920s factory workers buying cars.",
-   "fix": "Replace with a vintage 1920s Ford Model T or era-appropriate archival visual of workers with a Ford car."
-  },
-  {
-   "at": 7,
-   "kind": "picture-words",
-   "what": "The AI-generated crowd of 1890s Bombay mill workers is waving modern Indian tricolor flags, which did not exist in 1890.",
-   "fix": "Regenerate the crowd scene without modern Indian tricolor flags to avoid historical anachronism."
-  },
-  {
-   "at": 46,
-   "kind": "picture-words",
-   "what": "Shows a modern European shopping street with contemporary clothing and modern brand storefronts (such as H&M) while narrating 1920s consumer habits.",
-   "fix": "Use vintage 1920s–1930s shopping district imagery or early 20th-century market footage."
-  },
-  {
-   "at": 20,
+   "at": 73,
    "kind": "quality",
-   "what": "AI-generated car chassis and workshop background exhibit warped, melting metal tubes and mangled mechanical details.",
-   "fix": "Regenerate or use authentic historical photographs of Henry Ford's assembly plant."
+   "what": "The woman's smile and facial structure in the balcony family scene are visibly warped and unnatural due to AI image generation artifacts.",
+   "fix": "Regenerate or replace the image with a cleaner shot of a family relaxing without facial warping."
+  },
+  {
+   "at": 6,
+   "kind": "picture-words",
+   "what": "The tear-off calendar sheet displays the future year '2026', which feels slightly out of place for a historical context setup.",
+   "fix": "Use a generic calendar page or one showing a contemporary/historical date."
   }
  ],
- "strongest": "The voiceover delivery is clear, well-paced, and seamlessly matches every line of the script.",
- "weakest": "Displaying a modern Nissan sedan with branding visible when discussing Henry Ford's workers creates a jarring historical mismatch.",
- "lines_heard": 12
+ "strongest": "The script and narration maintain a compelling, fast-paced narrative that seamlessly connects local labor history in Bombay to global workplace norms.",
+ "weakest": "The AI-generated family scene at the very end shows noticeably distorted facial features on the mother that distract right as the call to action is delivered.",
+ "lines_heard": 13
 }

@@ -404,15 +404,20 @@
  ],
  "id": "2026-12-29-sglearning-short",
  "ids": {
+  "audit": {
+   "faults": 2,
+   "score": 8,
+   "verdict": "publish"
+  },
   "audit_redo": 1,
   "budget": {
    "day": "2026-12-28",
    "drafts": 3
   },
   "cost": {
-   "inr": 39.0,
+   "inr": 81.0,
    "usd": 0.0,
-   "voice": 12
+   "voice": 25
   },
   "drafts": 5,
   "ig_story_id": "skipped: Reel over 60 s",
@@ -441,7 +446,9 @@
    "seconds": []
   },
   "seconds": [],
-  "sound": "track"
+  "session_script": "f3f536e10f7b",
+  "sound": "track",
+  "yt_id": "e6V5O4IxvKs"
  },
  "kind": "short",
  "publish_day": "2026-12-29",
@@ -456,170 +463,239 @@
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiVcVYrQQHLJouRfBjXTu, path: /v1/messages, type: invali",
   "try 2: disclaimer: this is not a money video, so take the investment disclaimer out of the spoken lines; disclaimer: this is not a money video, so take the investment disclaimer out of the Instagram caption; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken",
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiVcbqyiLbgy3KSQC211f, path: /v1/messages, type: invali",
-  "try 3: length: 106 words, allowed 200-330"
+  "try 3: length: 106 words, allowed 200-330",
+  "script written by Claude in a session (founder's plan)"
  ],
  "script": {
   "captions": {
    "instagram": {
-    "caption": "Saturday ki chhutti kisi sarkar ne nahi, ek car company ne shuru ki thi. Saal 1926 mein Henry Ford ne 5 din ka hafta isliye banaya taaki mazdooron ke paas ghoomne aur car khareedne ka waqt ho.\n\nYeh us dost ko bhejo jo har Friday shaam weekend ka intezar karta hai.",
+    "caption": "Aapka Sunday kisi boss ki meharbaani nahi. 📅\nBombay ke 4,000 mill mazdooron ne 1884 se ladai ladi, aur 1890 mein chhutti mili.\nAapke office mein hafte mein kitne din ki chhutti hai?\nUs dost ko bhejo jo Sunday ko bhi office ke mail dekhta hai.",
     "hashtags": [
+     "#LearningWithSG",
      "#SeedhiBaat",
      "#HinglishFinance",
      "#PersonalFinanceIndia",
-     "#LearningWithSG",
      "#MoneyTipsHindi"
     ]
    },
    "threads": {
-    "text": "Saturday ki chhutti kisi sarkar ne nahi, ek car company ne shuru ki thi. 1926 mein Henry Ford ne 40 ghante ka hafta banaya taaki log weekend par ghoomein aur car khareedein. #PaiseKiKhabar #MoneyTipsHindi"
+    "text": "Sunday ki chhutti kisne di? Bombay ke 4,000 mill mazdooron ne ladkar li, 1890 mein. Aapke office mein kitni chhutti hai? #SeedhiBaat #MoneyTipsHindi"
    },
    "youtube": {
     "chapters": [],
-    "description": "Saturday ki chhutti sarkar ne nahi, ek car company ne di thi. 1926 mein shuru hua do din ka weekend asal mein ek chalaak business plan tha taaki log car khareed saken.\n\nShare karo us dost ko jo har Friday shaam weekend ka intezar karta hai.",
+    "description": "Sunday ki chhutti kisi company ka tohfa nahi: Bombay ke 4,000 mill mazdooron ne Narayan Meghaji Lokhande ke saath ladkar li, aur 10 June 1890 ko mill maalikon ne maan li. Sunday hi kyun, aur Saturday kisne diya, sab is Short mein. Us dost ko bhejo jo Sunday ko bhi office ke mail dekhta hai.",
     "tags": [
-     "weekend",
-     "history",
-     "henryford",
-     "workweek",
-     "business"
+     "sunday holiday history",
+     "sunday ki chhutti",
+     "Narayan Meghaji Lokhande",
+     "weekly off",
+     "labour history india",
+     "Henry Ford 5 day week",
+     "48 hours work week",
+     "Learning with SG"
     ],
-    "title": "Weekend ki chhutti kisne di? 1926 ka sach"
+    "title": "Sunday ki chhutti kisne di? 1890 ki ladai"
    }
   },
   "cards": [],
   "carousel": false,
-  "end_question": "Yeh us dost ko bhejo jo har Friday shaam weekend ka intezar karta hai.",
-  "hook": "Saturday ki chhutti sarkar ne nahi, ek car company ne di thi.",
+  "end_question": "Us dost ko bhejo jo Sunday ko bhi office ke mail dekhta hai.",
+  "hook": "4,000 mill mazdoor Bombay ke ek maidan mein jama hue, aur unki ek maang aaj aapke calendar mein laal rang se chhapi hai.",
   "scenes": [
    {
     "facts_used": [
-     35
+     1
     ],
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "An industrial vintage car assembly line in the 1920s with rows of black motor cars, overhead factory rafters, warm morning sunlight, wide shot, no text",
+     "prompt": "Photorealistic wide shot of thousands of Indian textile mill workers in white dhotis and caps gathered in an open ground in old Bombay, 1880s, dusty golden light, one man standing on a wooden box speaking",
      "type": "art"
     },
-    "vo": "Saturday ki chhutti sarkar ne nahi, ek car company ne di thi."
+    "vo": "4,000 mill mazdoor Bombay ke ek maidan mein jama hue, aur unki ek maang aaj aapke calendar mein laal rang se chhapi hai."
    },
    {
     "facts_used": [
-     35
+     1,
+     2
     ],
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A tall industrialist in a 1920s suit standing confidently beside a factory calendar showing Saturday crossed off, workers looking surprised in background",
+     "prompt": "Photorealistic close-up of an old wall calendar with Sunday dates printed in red, a hand tearing off a page, warm morning light",
      "type": "art"
     },
-    "vo": "Saal 1926 mein Henry Ford ne factory mein Saturday ki chhutti ghoshit kar di."
+    "vo": "Woh maang thi hafte mein ek din ki chhutti. Jise aap Sunday kehte hain, woh kisi company ka tohfa nahi tha, ladkar liya gaya tha."
    },
    {
     "facts_used": [
-     4,
+     20
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic interior of a 19th-century Bombay cotton mill, rows of clattering looms, tired Indian workers and young boys at the machines, cotton dust in shafts of light",
+     "type": "art"
+    },
+    "vo": "Us zamaane mein Bombay ki mills mein mazdoor bina kisi chhutti ke din-raat kapda bunte the, aur bachche bhi wahan kaam karte the."
+   },
+   {
+    "facts_used": [
+     31,
+     1
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic portrait of an Indian man in an 1880s turban and coat standing on a box addressing a crowd of mill workers, determined face, evening light",
+     "type": "art"
+    },
+    "vo": "Narayan Meghaji Lokhande naam ke ek aadmi ne 1884 mein in mazdooron ki pehli badi sabha bulayi."
+   },
+   {
+    "facts_used": [
+     20,
+     11
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic close-up of an old handwritten petition on yellowed paper being signed by many thumbprints in ink, a lantern beside it",
+     "type": "art"
+    },
+    "vo": "Unki maangein seedhi thi: hafte mein ek chhutti, dopahar mein aadhe ghante ka aaram, aur tankhwah har mahine ki 15 tareekh tak."
+   },
+   {
+    "facts_used": [
+     2
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic shot of a stern British-era mill owner in a three-piece suit in a wooden office, looking out of the window at a crowd of workers below",
+     "type": "art"
+    },
+    "vo": "Mill maalik maanne ko taiyaar nahi the, kyunki ek din machine band matlab ek din ka munafa band."
+   },
+   {
+    "facts_used": [
+     2,
+     33
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic image of the iron gates of an old Bombay mill shut on a sunny day, workers walking home smiling with their families on a quiet street",
+     "type": "art"
+    },
+    "vo": "Lekin mazdoor ruke nahi, aur aakhirkar 10 June 1890 ko Bombay ke mill maalikon ne Sunday ki chhutti maan li."
+   },
+   {
+    "facts_used": [
+     0
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic ancient Roman street at dawn with shuttered workshops and empty stone lanes, soft sunlight",
+     "type": "art"
+    },
+    "vo": "Ab sawaal yeh hai, Sunday hi kyun? Iska jawab bahut purane Rome mein hai."
+   },
+   {
+    "facts_used": [
+     0,
+     8
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic ancient Roman emperor in purple robes sealing a scroll with wax in a marble hall, sunbeam falling on the scroll",
+     "type": "art"
+    },
+    "vo": "Roman samraat Constantine ne saal 321 mein hukm diya tha ki suraj ke din shehar ki dukaanein aur workshop band rahein."
+   },
+   {
+    "facts_used": [
+     2
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "Photorealistic old Bombay harbour with sailing ships and colonial buildings, busy dock workers carrying cotton bales",
+     "type": "art"
+    },
+    "vo": "Angrezon ke raaste wahi din India aaya, aur Lokhande ki ladai ne use mazdoor ka haq bana diya."
+   },
+   {
+    "facts_used": [
+     14,
      22
     ],
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A large vintage industrial punch clock on an exposed brick factory wall, workers hanging up their shift cards, afternoon glow",
+     "prompt": "Photorealistic 1920s American car factory assembly line with black cars, workers in caps leaving through the factory gates on a Friday evening",
      "type": "art"
     },
-    "vo": "Ab unke factory workers ke liye hafta sirf 40 ghante ka tha."
+    "vo": "Phir Saturday ki chhutti? Woh 1926 mein Henry Ford ne di, kyunki unka maanna tha ki thake hue log gaadiyan nahi khareedte."
    },
    {
     "facts_used": [
-     4,
-     14
+     37,
+     38
     ],
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "A factory worker holding a full pay envelope with a relieved smile, standing by an open factory locker, warm lighting",
+     "prompt": "Photorealistic close-up of an Indian office worker's hand stamping out on a punch-clock machine at night, a wall clock behind showing late hours",
      "type": "art"
     },
-    "vo": "Kaam ke din bache sirf 5, par unki tankhwah ek rupaya bhi nahi ghati."
+    "vo": "Aaj India ka kanoon hafte mein 48 ghante kaam ki had rakhta hai, aur usse upar kaam par double tankhwah ka haq deta hai."
    },
    {
     "facts_used": [
-     22
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "A vintage executive boardroom with blueprints of automobiles and sales charts spread across a wooden table, sharp perspective",
-     "type": "art"
-    },
-    "vo": "Ford koi samaaj-sewa nahi kar rahe the, yeh unka chalaak business plan tha."
-   },
-   {
-    "facts_used": [
-     22
+     1
     ],
     "label": "reported",
     "visual": {
      "card": null,
-     "prompt": "An exhausted factory worker in grease-stained overalls walking past a gleaming new black car in a showroom window at dusk",
+     "prompt": "Photorealistic Indian family relaxing on a Sunday morning on a balcony with chai and newspapers, warm sunlight, children laughing",
      "type": "art"
     },
-    "vo": "Unka hisaab tha ki jo mazdoor din-raat kaam karega, woh car kab khareedega?"
-   },
-   {
-    "facts_used": [
-     22
-    ],
-    "label": "reported",
-    "visual": {
-     "card": null,
-     "prompt": "A happy family driving a vintage automobile through a sunny countryside road on a clear weekend afternoon",
-     "type": "art"
-    },
-    "vo": "Khaali waqt milega, tabhi toh log ghoomne nikalenge aur nayi cheezein khareedenge."
-   },
-   {
-    "facts_used": [
-     22,
-     35
-    ],
-    "label": null,
-    "visual": {
-     "card": null,
-     "prompt": "A split view showing factory gates locked on a weekend next to bustling suburban shops with cars parked outside, golden hour lighting",
-     "type": "art"
-    },
-    "vo": "Aapka do din ka weekend, asal mein car bechne ke liye banaya gaya tha."
+    "vo": "Toh aapka Sunday kisi boss ki meharbaani nahi, 4,000 mazdooron ki himmat hai. Aapke office mein hafte mein kitne din ki chhutti milti hai?"
    }
   ],
   "thumbnail": {
-   "name": "WEEKEND",
-   "name_hi": "वीकेंड",
-   "scene": "A vintage 1920s Ford automobile factory closed on a Saturday morning with padlocked iron gates and rows of Model T cars inside.",
+   "name": "SUNDAY",
+   "name_hi": "संडे",
+   "scene": "LEFT: thousands of 1880s Bombay mill workers gathered in a dusty ground; RIGHT: a modern Indian family relaxing on a sunny Sunday balcony.",
    "words": [
-    "1926",
-    "SACH?"
+    "1890",
+    "LADAI"
    ],
    "words_hi": [
-    "1926",
-    "सच?"
+    "1890",
+    "लड़ाई"
    ]
   },
-  "title": "Weekend ki chhutti kisne *shuru* ki? 🚗"
+  "title": "Sunday ki *chhutti* kisne ladkar li? 📅"
  },
- "status": "rejected",
+ "status": "uploaded",
  "timings": [
   0.0,
-  2.715,
-  7.06,
-  13.805,
-  20.382,
-  26.407,
-  33.724,
-  40.442,
-  46.027,
-  52.474,
-  58.8,
-  66.211
+  6.342,
+  13.112,
+  19.841,
+  25.693,
+  32.22,
+  37.417,
+  44.192,
+  48.541,
+  55.802,
+  60.619,
+  67.325,
+  73.26
  ],
  "topic": {
   "from_long": "2026-12-28-sglearning-long",
@@ -1067,10 +1143,11 @@
     "vo": "Aur jo maalik isse zyada kaam karwaye, use bhaari padega. Seema ke upar har ghante ke liye 1.5 guna mazdoori deni padti thi, taaki overtime sasta na pade."
    }
   ],
+  "look": "claymation",
   "target_minutes": null,
   "title": "Sunday ki chhutti kisne di? Hafte mein 5 din kaam ki kahani",
   "voice": "voice_g8azc8xcwhlu"
  },
- "updated": "2026-12-29T07:23:10+00:00",
- "writer": "gemini"
+ "updated": "2026-12-29T10:05:10+00:00",
+ "writer": "claude-session"
 }
