@@ -1,0 +1,39 @@
+name: film-voice
+
+# Record an AI film episode's narration in SG's cloned voice into films/<id>/vo/ (founder, 29 Dec 2026: "Yes record narration").
+on:
+  workflow_dispatch:
+    inputs:
+      folder:
+        description: 'films/<id> folder with narration.json'
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pip install -r requirements.txt
+      - name: Record the narration
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          FOLDER: ${{ github.event.inputs.folder }}
+        run: python scripts/film_voice.py "$FOLDER"
+      - name: Save it
+        if: always()
+        run: |
+          git config user.name "sg-content-bot"; git config user.email "sg-content-bot@users.noreply.github.com"
+          python -m engine.gitsync "film-voice: $FOLDER [skip ci]" films
+        env:
+          FOLDER: ${{ github.event.inputs.folder }}

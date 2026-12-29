@@ -93,8 +93,10 @@ tha." Sunrise over Kuldhara.
 - **Clip 6 is dropped.** Clip 5 already gives Lakhan his entrance and line; the edit cuts from 5 to 7.
 - **Clip 7 (new):** no spade fight. SG pulls the main rope and the whole fake-ghost rig crashes down (sheets, lamps, dust); the gang drop
   their spades and run. SG: "Darr bechne walon ka khel khatam."
-- **Clip 8 (new), with SG out of the shot:** the old cracked wall collapses by itself in a cloud of sand; Lakhan's men run off into the
-  dark; Lakhan is left on his knees, covered in dust, beaten but unhurt. No dialogue.
+- **Clip 8 (new), with SG out of the shot:** the old cracked wall collapses by itself in a huge cloud of sand; his two masked men drop
+  their spades and run into the dark; Lakhan is left on his knees, covered in dust; villagers with lanterns, led by the young man from
+  part 2, slowly surround him. Lakhan says quietly: "Shraap... jhooth tha." No fighting, nobody is touched.
+- **SG's narration** (his cloned voice, 6 lines in films/kuldhara-3/narration.json) joins the story between the clips.
 - **Clip 12:** the five close-ups stay (eyes, scar, burning rope, swinging lamp, Kaka's hand on the box); no fighting in them.
 
 ## Send to the bot

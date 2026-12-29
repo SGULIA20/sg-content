@@ -1,0 +1,30 @@
+"""Record a film episode's narration in SG's cloned voice (founder, 29 Dec 2026: "Yes record narration").
+
+    python scripts/film_voice.py films/<id>
+
+Reads films/<id>/narration.json {"lines": [...]} and writes films/<id>/vo/01.wav, 02.wav ... in the clone voice, the same plain request
+the daily Shorts use. Lines already recorded are kept (the voice cache), so a re-run costs nothing."""
+import json
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from engine import voice  # noqa: E402
+from engine.config import ROOT  # noqa: E402
+
+
+def main(argv: list, say=voice.say) -> int:
+    folder = Path(argv[0])
+    folder = folder if folder.is_absolute() else ROOT / folder
+    lines = json.loads((folder / "narration.json").read_text())["lines"]
+    clone = json.loads((ROOT / "content" / "voice.json").read_text())["clone"]
+    out = folder / "vo"
+    out.mkdir(exist_ok=True)
+    for i, line in enumerate(lines, 1):
+        secs = say(line, clone, out / f"{i:02d}.wav", plain=True)
+        print(f"{i:02d} {secs:.1f}s {line}", flush=True)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
