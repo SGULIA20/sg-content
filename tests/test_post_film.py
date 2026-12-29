@@ -61,3 +61,20 @@ def test_a_film_over_three_minutes_is_refused(tmp_path, monkeypatch):
     yt, ig = YT(), IG(secs=190.0)
     assert post_film.main([str(f)], now=NOW, yt=yt, ig=ig, tg=TG()) == 1
     assert not yt.uploads and not ig.posts
+
+
+def test_a_posted_film_is_taken_down_from_both(tmp_path, monkeypatch):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+    import take_down
+    f = tmp_path / "films" / "ep"
+    f.mkdir(parents=True)
+    (f / "meta.json").write_text(json.dumps(META))
+    (f / "posted.json").write_text(json.dumps({"youtube": "vid1", "instagram": "123"}))
+    calls = []
+    monkeypatch.setattr(take_down, "ROOT", tmp_path)
+    monkeypatch.setattr(take_down, "hide_or_delete", lambda ch, vid: calls.append((ch, vid)) or "deleted")
+    monkeypatch.setattr(take_down.instagram, "call", lambda m, path, tok: calls.append((m, path)) or {})
+    monkeypatch.setattr(take_down.secrets, "get", lambda k, env=None: "x")
+    assert take_down.main(["films/ep"]) == 0
+    assert calls == [("arthvan", "vid1"), ("DELETE", "/123")]
+    assert json.loads((f / "posted.json").read_text())["taken_down"]["youtube"] == "deleted"

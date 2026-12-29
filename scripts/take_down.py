@@ -24,7 +24,28 @@ def _try(fn) -> str:
         return "refused: " + secrets.scrub(str(e))[:160]
 
 
+def film(folder: str, env=os.environ) -> int:
+    """films/<id>: a posted film (scripts/post_film.py) taken down from YouTube and Instagram (founder, 29 Dec 2026: "delete what you
+    posted from Instagram and YouTube", the Kuldhara parts 1-2 film before its remake). The record stays in films/<id>/posted.json."""
+    import json
+    path = ROOT / folder / "posted.json"
+    done = json.loads(path.read_text())
+    meta = json.loads((ROOT / folder / "meta.json").read_text())
+    out = {}
+    if done.get("youtube"):
+        out["youtube"] = hide_or_delete(meta["channel"], done["youtube"])
+    if str(done.get("instagram", "")).isdigit():
+        out["instagram reel"] = _try(lambda: instagram.call("DELETE", f"/{done['instagram']}", secrets.get("IG_ACCESS_TOKEN", env)))
+    done["taken_down"] = {"at": datetime.now(timezone.utc).isoformat(timespec="seconds"), **out}
+    path.write_text(json.dumps(done, indent=1))
+    for k, v in out.items():
+        print(f"{folder} {k}: {v}", flush=True)
+    return 0
+
+
 def main(argv) -> int:
+    if argv[0].startswith("films/"):
+        return film(argv[0])
     p = pieces.load(argv[0], ROOT)
     if p is None:
         print("no such piece"); return 2
