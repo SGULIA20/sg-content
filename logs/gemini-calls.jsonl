@@ -4751,3 +4751,6 @@
 {"at": "2026-12-28T19:14:35+00:00", "model": "gemini-3.8-flash", "caller": "voice.transcribe", "status": 200, "attempt": 0, "in": 217, "out": 40, "thought": 442, "search": false, "search_queries": 0, "modalities": []}
 {"at": "2026-12-28T19:14:42+00:00", "model": "gemini-3.8-flash", "caller": "voice.transcribe", "status": 200, "attempt": 0, "in": 176, "out": 38, "thought": 246, "search": false, "search_queries": 0, "modalities": []}
 {"at": "2026-12-28T19:14:49+00:00", "model": "gemini-3.8-flash", "caller": "voice.transcribe", "status": 200, "attempt": 0, "in": 216, "out": 42, "thought": 395, "search": false, "search_queries": 0, "modalities": []}
+{"at": "2026-12-29T07:20:52+00:00", "model": "gemini-3.8-flash", "caller": "writer._gemini", "status": 200, "attempt": 0, "in": 28653, "out": 1606, "thought": 6965, "search": false, "search_queries": 0, "modalities": []}
+{"at": "2026-12-29T07:22:17+00:00", "model": "gemini-3.8-flash", "caller": "writer._gemini", "status": 200, "attempt": 0, "in": 28185, "out": 2549, "thought": 11580, "search": false, "search_queries": 0, "modalities": []}
+{"at": "2026-12-29T07:23:10+00:00", "model": "gemini-3.8-flash", "caller": "writer._gemini", "status": 200, "attempt": 0, "in": 28298, "out": 1474, "thought": 7525, "search": false, "search_queries": 0, "modalities": []}

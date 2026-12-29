@@ -406,15 +406,15 @@
  "ids": {
   "audit_redo": 1,
   "budget": {
-   "day": "2026-12-26",
-   "drafts": 2
+   "day": "2026-12-28",
+   "drafts": 3
   },
   "cost": {
    "inr": 39.0,
    "usd": 0.0,
    "voice": 12
   },
-  "drafts": 2,
+  "drafts": 5,
   "ig_story_id": "skipped: Reel over 60 s",
   "look": {
    "before": {
@@ -450,10 +450,163 @@
   "try 1: length: 111 words, allowed 200-330; hashtags: 3 Instagram tags, need 5-8; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken",
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiRqC3mhv5FBaRteqQc1d, path: /v1/messages, type: invali",
   "waiting for the founder's moving clips until 28 Dec 18:30 UTC; then the scenes without a clip are painted once",
-  "audit 6/10, fix first: rewritten once with the faults before any upload"
+  "audit 6/10, fix first: rewritten once with the faults before any upload",
+  "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiVcRZZDQ7Pntki9PEpKE, path: /v1/messages, type: invali",
+  "try 1: length: 108 words, allowed 200-330; send: the send line is longer than 14 words",
+  "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiVcVYrQQHLJouRfBjXTu, path: /v1/messages, type: invali",
+  "try 2: disclaimer: this is not a money video, so take the investment disclaimer out of the spoken lines; disclaimer: this is not a money video, so take the investment disclaimer out of the Instagram caption; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken",
+  "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiVcbqyiLbgy3KSQC211f, path: /v1/messages, type: invali",
+  "try 3: length: 106 words, allowed 200-330"
  ],
- "script": null,
- "status": "qa_failed",
+ "script": {
+  "captions": {
+   "instagram": {
+    "caption": "Saturday ki chhutti kisi sarkar ne nahi, ek car company ne shuru ki thi. Saal 1926 mein Henry Ford ne 5 din ka hafta isliye banaya taaki mazdooron ke paas ghoomne aur car khareedne ka waqt ho.\n\nYeh us dost ko bhejo jo har Friday shaam weekend ka intezar karta hai.",
+    "hashtags": [
+     "#SeedhiBaat",
+     "#HinglishFinance",
+     "#PersonalFinanceIndia",
+     "#LearningWithSG",
+     "#MoneyTipsHindi"
+    ]
+   },
+   "threads": {
+    "text": "Saturday ki chhutti kisi sarkar ne nahi, ek car company ne shuru ki thi. 1926 mein Henry Ford ne 40 ghante ka hafta banaya taaki log weekend par ghoomein aur car khareedein. #PaiseKiKhabar #MoneyTipsHindi"
+   },
+   "youtube": {
+    "chapters": [],
+    "description": "Saturday ki chhutti sarkar ne nahi, ek car company ne di thi. 1926 mein shuru hua do din ka weekend asal mein ek chalaak business plan tha taaki log car khareed saken.\n\nShare karo us dost ko jo har Friday shaam weekend ka intezar karta hai.",
+    "tags": [
+     "weekend",
+     "history",
+     "henryford",
+     "workweek",
+     "business"
+    ],
+    "title": "Weekend ki chhutti kisne di? 1926 ka sach"
+   }
+  },
+  "cards": [],
+  "carousel": false,
+  "end_question": "Yeh us dost ko bhejo jo har Friday shaam weekend ka intezar karta hai.",
+  "hook": "Saturday ki chhutti sarkar ne nahi, ek car company ne di thi.",
+  "scenes": [
+   {
+    "facts_used": [
+     35
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "An industrial vintage car assembly line in the 1920s with rows of black motor cars, overhead factory rafters, warm morning sunlight, wide shot, no text",
+     "type": "art"
+    },
+    "vo": "Saturday ki chhutti sarkar ne nahi, ek car company ne di thi."
+   },
+   {
+    "facts_used": [
+     35
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "A tall industrialist in a 1920s suit standing confidently beside a factory calendar showing Saturday crossed off, workers looking surprised in background",
+     "type": "art"
+    },
+    "vo": "Saal 1926 mein Henry Ford ne factory mein Saturday ki chhutti ghoshit kar di."
+   },
+   {
+    "facts_used": [
+     4,
+     22
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "A large vintage industrial punch clock on an exposed brick factory wall, workers hanging up their shift cards, afternoon glow",
+     "type": "art"
+    },
+    "vo": "Ab unke factory workers ke liye hafta sirf 40 ghante ka tha."
+   },
+   {
+    "facts_used": [
+     4,
+     14
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "A factory worker holding a full pay envelope with a relieved smile, standing by an open factory locker, warm lighting",
+     "type": "art"
+    },
+    "vo": "Kaam ke din bache sirf 5, par unki tankhwah ek rupaya bhi nahi ghati."
+   },
+   {
+    "facts_used": [
+     22
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A vintage executive boardroom with blueprints of automobiles and sales charts spread across a wooden table, sharp perspective",
+     "type": "art"
+    },
+    "vo": "Ford koi samaaj-sewa nahi kar rahe the, yeh unka chalaak business plan tha."
+   },
+   {
+    "facts_used": [
+     22
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "An exhausted factory worker in grease-stained overalls walking past a gleaming new black car in a showroom window at dusk",
+     "type": "art"
+    },
+    "vo": "Unka hisaab tha ki jo mazdoor din-raat kaam karega, woh car kab khareedega?"
+   },
+   {
+    "facts_used": [
+     22
+    ],
+    "label": "reported",
+    "visual": {
+     "card": null,
+     "prompt": "A happy family driving a vintage automobile through a sunny countryside road on a clear weekend afternoon",
+     "type": "art"
+    },
+    "vo": "Khaali waqt milega, tabhi toh log ghoomne nikalenge aur nayi cheezein khareedenge."
+   },
+   {
+    "facts_used": [
+     22,
+     35
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A split view showing factory gates locked on a weekend next to bustling suburban shops with cars parked outside, golden hour lighting",
+     "type": "art"
+    },
+    "vo": "Aapka do din ka weekend, asal mein car bechne ke liye banaya gaya tha."
+   }
+  ],
+  "thumbnail": {
+   "name": "WEEKEND",
+   "name_hi": "वीकेंड",
+   "scene": "A vintage 1920s Ford automobile factory closed on a Saturday morning with padlocked iron gates and rows of Model T cars inside.",
+   "words": [
+    "1926",
+    "SACH?"
+   ],
+   "words_hi": [
+    "1926",
+    "सच?"
+   ]
+  },
+  "title": "Weekend ki chhutti kisne *shuru* ki? 🚗"
+ },
+ "status": "rejected",
  "timings": [
   0.0,
   2.715,
@@ -914,11 +1067,10 @@
     "vo": "Aur jo maalik isse zyada kaam karwaye, use bhaari padega. Seema ke upar har ghante ke liye 1.5 guna mazdoori deni padti thi, taaki overtime sasta na pade."
    }
   ],
-  "rewrite": "audit 6/10, fix first. Tell the same story again and fix these faults a viewer found in the finished video: picture-words: A modern family posing with a contemporary Nissan sedan (with visible Nissan badge) is shown while discussing Henry Ford and 1920s factory workers buying cars. -> Replace with a vintage 1920s Ford Model T or era-appropriate archival visual of workers with a Ford car.; picture-words: The AI-generated crowd of 1890s Bombay mill workers is waving modern Indian tricolor flags, which did not exist in 1890. -> Regenerate the crowd scene without modern Indian tricolor flags to avoid historical anachronism.; picture-words: Shows a modern European shopping street with contemporary clothing and modern brand storefronts (such as H&M) while narrating 1920s consumer habits. -> Use vintage 1920s–1930s shopping district imagery or early 20th-century market footage.; quality: AI-generated car chassis and workshop background exhibit warped, melting metal tubes and mangled mechanical details. -> Regenerate or use authentic historical photographs of Henry Ford's assembly plant.. Answer the title's question early, not at the end.",
   "target_minutes": null,
   "title": "Sunday ki chhutti kisne di? Hafte mein 5 din kaam ki kahani",
   "voice": "voice_g8azc8xcwhlu"
  },
- "updated": "2026-12-28T19:12:56+00:00",
+ "updated": "2026-12-29T07:23:10+00:00",
  "writer": "gemini"
 }
