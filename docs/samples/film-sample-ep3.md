@@ -89,6 +89,14 @@ tha." Sunrise over Kuldhara.
 > Five very quick extreme close-ups cut together: SG's eyes in firelight; Lakhan's scar and cold smile; a burning rope snapping; a brass
 > lamp swinging; Kaka's trembling hand on the iron box lid. Loud sound on each.
 
+## Changed on 29 Dec 2026 (Gemini will not put a real person's avatar in a fight, a threat or a face-off)
+- **Clip 6 is dropped.** Clip 5 already gives Lakhan his entrance and line; the edit cuts from 5 to 7.
+- **Clip 7 (new):** no spade fight. SG pulls the main rope and the whole fake-ghost rig crashes down (sheets, lamps, dust); the gang drop
+  their spades and run. SG: "Darr bechne walon ka khel khatam."
+- **Clip 8 (new), with SG out of the shot:** the old cracked wall collapses by itself in a cloud of sand; Lakhan's men run off into the
+  dark; Lakhan is left on his knees, covered in dust, beaten but unhurt. No dialogue.
+- **Clip 12:** the five close-ups stay (eyes, scar, burning rope, swinging lamp, Kaka's hand on the box); no fighting in them.
+
 ## Send to the bot
 Captions `clip 2027-12-31-arthvan-short 1` to `clip 2027-12-31-arthvan-short 12`. This is a test slot a year ahead; nothing is published from it.
 
