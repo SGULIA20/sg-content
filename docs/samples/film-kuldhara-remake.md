@@ -43,12 +43,12 @@ closed house) and at Lakhan's entry (his men); the deeper truth comes from the b
 ## The screen table (R = reused clip and its seconds; N = new clip)
 | # | Shot | Line (who) |
 |---|---|---|
-| 1 | R part 3 clip 4, 0.6-2.6: the ghost bursts into flames (cold open) | bass hit |
-| 2a | **N0** who SG is | SG: "Main SG. Log shraap se darte hain, main saboot dhoondhta hoon. Har raaz ke peeche ek insaan hota hai." |
+| 1 | R part 3 clip 3, 3.0-4.6 (the ghost flying at the camera) and clip 12, 2.0-3.6 (a rope burning): cold open, 3 s; the ghost's burning is kept for shot 22 only | VO: "Kuldhara mein har raat roshni kaun jalata hai?" + bass hit |
+| 2a | **N0** who SG is | SG: "Main SG. Log shraap se darte hain, main saboot dhoondhta hoon. Har raaz mein ek insaan hota hai." |
 | 2 | **N1** the letter | SG reads: "Bina naam ki chitthi... Kuldhara mein har raat roshni jalti hai. Sach jaanna hai, toh aao." |
-| 3 | R part 1 clip 1, 0-3.0: drone over the village at dusk; title "रात के राज़: कुलधरा" | VO: "Sadiyon se khaali gaon. Phir roshni kaun jalata hai?" |
+| 3 | R part 1 clip 1, 0-3.0: drone over the village at dusk; title "रात के राज़: कुलधरा" | VO: "Sadiyon se khaali Kuldhara... lekin har raat yahan roshni jalti hai." |
 | 4 | R part 1 clip 2, 0-3.0 and 5.6-9.6: the jeep; SG kneels with sand | SG: "Shraap? Main yahan kahani nahi, saboot dhoondhne aaya hoon." |
-| 5 | **N2** the chai | Lakhan: "Main Lakhan, yahin chai ki dukaan hai. Sahab, suraj doobne se pehle laut jaana." SG: "Shraap se darr nahi lagta, Lakhan bhai." |
+| 5 | **N2** the chai | Lakhan: "Main Lakhan. Suraj doobne se pehle laut jaana, sahab." SG: "Shraap se darr nahi lagta, Lakhan bhai." |
 | 6 | R part 1 clip 3, 0-2.4: a lantern swings out of a dark doorway (night) | no line |
 | 7 | R part 1 clip 4, 0-8.0: Kaka; the families leaving | VO: "Gaon ke aakhri chowkidaar, Bhairav Kaka." Kaka: "Kehte hain, Paliwal raaton-raat gaon chhod gaye..." |
 | 8 | R part 1 clip 8, 0-9.7: fresh footprints to the stepwell; SG's face | SG: "Yeh nishaan... aaj ke hain." |
@@ -58,19 +58,19 @@ closed house) and at Lakhan's entry (his men); the deeper truth comes from the b
 | 12 | R part 2 clip 4, 5.4-8.0, and clip 5, 0-1.2 and 5.0-6.0: the figure on the rim; the chase | SG: "Kaun hai wahan? Ruko!" |
 | 13 | R part 2 clip 6, 2.6-7.4: the boy caught | Boy: "Sahab, main toh bas khazana dhoondh raha tha!" |
 | 14 | R part 2 clip 8, 0.6-7.4: the cloth map | SG: "Yeh naksha kahan se mila?" Boy: "Kaka ke sandook se uthaya tha." |
-| 15 | **N3** the name | Boy: "Lakhan bhai ne bheja tha. Har raat khudwate hain." SG: "Kaun Lakhan?" Boy: "Wahi chai wala... gaon ka sabse bhala aadmi." |
+| 15 | **N3** the name | Boy: "Lakhan bhai ne bheja. Har raat khudwate hain." SG: "Kaun Lakhan?" Boy: "Wahi chai wala. Gaon ka sabse bhala aadmi." |
 | 16 | R part 2 clip 9, 2.0-8.0: Kaka takes the map back | Kaka: "Sau saal se yeh hamare ghar mein chhupa tha." |
-| 17 | **N4** the reason | Kaka: "Woh ghar purvajon ka hai." SG: "Aur woh chitthi?" Kaka: "Maine likhi. Aap saboot dikhate ho; Lakhan se main darta tha." |
+| 17 | **N4** the reason | Kaka: "Woh ghar purvajon ka hai." SG: "Chitthi?" Kaka: "Maine likhi. Aap saboot dikhate ho. Lakhan se darta tha." |
 | 18 | **N5** the plan | SG to the boy: "Gaon walon ko jagao. Aaj sach saamne aayega." Kaka: "Sandook zameen mein jada hai. Chaabi sirf mere paas hai." |
 | 19 | R part 2 clip 10, 1.6-10, with 0.8 s of black: the lamps blow out; the sun sign glows on the closed door | VO: "Wahi roshni... band ghar ke andar se." SG: "Wahi ghar... jo hamesha band rehta hai." |
-| 20 | R part 3 clip 1, 0.6-7.0: the door bursts open | SG: "Aaj yeh darwaaza bolega." |
+| 20 | R part 1 clip 7, 0-1.6 (SG's hand pushes hard on the old door), then R part 3 clip 1, 1.4-7.0 (the door gives way in a burst of dust; SG walks in) | SG: "Aaj yeh darwaaza bolega." The push comes first, so the door is opened by SG, never by itself. |
 | 21 | R part 3 clip 2, 0.8-3.0, and clip 3, 2.4-7.0: lamps light by themselves; the ghost flies at SG | shriek |
-| 22 | R part 3 clip 4, 0-5.0 and 5.0-9.6: SG burns it; the rope runs out through a hole in the wall | VO: "Rassi deewar ke ched se bahar jaati thi." SG: "Bhoot rassi se nahi udte." |
+| 22 | R part 3 clip 4, 0-5.0 and 5.0-9.6 (the only time the burning is shown): SG burns it; the rope runs out through a hole in the wall | VO: "Rassi deewar ke ched se bahar jaati thi." SG: "Bhoot rassi se nahi udte." |
 | 23 | R part 3 clip 5, 0-8.6: Lakhan steps out with his men | VO: "Wahi chai wala, Lakhan." Lakhan: "Shraap ka darr, mera dhandha hai." |
 | 24 | R part 3 clip 6, 0-3.0, 4.0-7.0, 9.0-10: he points at the box; his men dig around it; SG's hand on the rope | Lakhan: "Gaon ka sona mujhe chahiye." |
 | 25 | R part 3 clip 7, 0-3.0 and 4.0-9.6: SG pulls the rig down | SG: "Darr bechne walon ka khel khatam." |
 | 26 | R part 3 clip 8, 0-2.6, 3.0-6.0, 7.2-9.8: the wall falls; the gang runs; the boy brings the villagers | Lakhan: "Shraap... jhooth tha." |
-| 27 | **N6** the key, then R part 3 clip 9, 2.0-8.4: the box opens | Kaka: "Sau saal se is mein sona nahi tha." |
+| 27 | R part 3 clip 9, 0-2.0 (Kaka kneels at the closed box) → **N6** (his key from under the shawl, into the lock, the click) → R part 3 clip 9, 2.0-8.4 (the lid lifts; the rolled cloth inside) | the lock's click bridges the cut; Kaka's line comes only after the lid is open and the cloth is seen: "Sau saal se is mein sona nahi tha." |
 | 28 | R part 3 clip 10, 0-9.0: the cloth: dry wells, sacks carried away | VO: "Kuein sookh gaye, lagaan bhaari hota gaya. Kai itihaaskaar yahi maante hain." SG: "Shraap nahi tha. Sach chhupa tha." |
 | 29 | R part 3 clip 11, 0-7.0: sunrise; SG, Kaka and the boy walk out | Kaka: "Ab yeh gaon sach bolega." |
 | 30 | end card "रात के राज़ · अगला गाँव: भानगढ़" | VO: "Kuldhara khaali hua, par shraap se nahi. Agla gaon: Bhangarh." |
@@ -81,48 +81,58 @@ Kaka's "Shraap jaag gaya" (it contradicts his reason); the extra titles and the 
 Part 3 clip 12's inserts (torch, burning rope, lamp, sun door) go between the action cuts of shots 20-26.
 
 ## The 7 new clips (one Gemini chat; 10 seconds each; at most 18 spoken words)
-Paste the part 3 identity block first. Add for the boy: "the village boy: about 17, thin, dark cloak over a blue kurta". Make the boy's
+Paste the part 3 identity block first, then these rules (from the 29 Dec review):
+> Every written line is spoken exactly once, by the named character, in natural conversational Hindi: nothing left out, added,
+> reworded or swapped between speakers. Only the speaker's lips move; the others stay silent and react. All lines finish inside the
+> clip, with a short natural pause between speakers. The attached face pictures are identity locks: never change age, face, hair,
+> clothes or build. No text, captions, signs, writing, logos or watermark. No extra people unless the prompt names them. Doors, keys,
+> boxes and lamps never move by themselves.
+
+Add for the boy: "the village boy: about 17, thin, dark cloak over a blue kurta". Make the boy's
 face picture first from part 2 clip 6, like Lakhan's, and attach it whenever he appears.
 
-**N0: who SG is** (SG only; 17 words; the very first spoken clip)
+**N0: who SG is** (SG only; 18 words; the very first spoken clip)
 > Night, SG's study: a wall pinned with old maps, photos of ruined forts and temples and newspaper cuttings, a notebook and a torch on
 > the desk. SG turns from the wall to the camera, calm and confident, a slow push-in. He says in Hindi: "Main SG. Log shraap se darte
-> hain, main saboot dhoondhta hoon. Har raaz ke peeche ek insaan hota hai." Starts and ends in motion.
+> hain, main saboot dhoondhta hoon. Har raaz mein ek insaan hota hai." Starts and ends in motion.
 
-**N1: the letter** (SG only; 17 words; same room, straight after N0)
+**N1: the letter** (SG only; 16 words; same room, straight after N0)
 > Night, a small study in a city flat, a desk lamp. SG tears open an old brown envelope with no name on it and unfolds a handwritten
 > letter (the writing not readable); close-up of his eyes as he reads; he looks up slowly, determined. He reads aloud in Hindi:
 > "Bina naam ki chitthi... Kuldhara mein har raat roshni jalti hai. Sach jaanna hai, toh aao."
 
-**N2: Lakhan's chai** (attach Lakhan's picture; dusk, friendly, nobody threatens anyone; 18 words)
+**N2: Lakhan's chai** (attach Lakhan's picture; dusk, friendly, nobody threatens anyone; 16 words)
 > Dusk at the edge of the ruined village, a tiny roadside tea stall with a clay stove and steam rising. Lakhan, smiling warmly, hands SG
 > a small glass of chai; the camera passes close by an iron spade with fresh wet earth leaning against the wall behind him. Lakhan says
-> kindly in Hindi: "Main Lakhan, yahin chai ki dukaan hai. Sahab, suraj doobne se pehle laut jaana." SG smiles: "Shraap se darr nahi
-> lagta, Lakhan bhai." The sun sets behind them.
+> kindly in Hindi: "Main Lakhan. Suraj doobne se pehle laut jaana, sahab." SG smiles: "Shraap se darr nahi lagta, Lakhan bhai."
+> The spade is seen only in passing, in the background. The sun sets behind them.
 
 **N3: the name** (attach the boy's picture; nobody touches anyone; 18 words)
-> Night, moonlight and torchlight. The scared village boy kneels in the sand; SG crouches to his eye level with the torch; Kaka stands
-> behind with the lantern. The boy looks over his shoulder and whispers in Hindi: "Lakhan bhai ne bheja tha. Har raat khudwate hain."
-> SG asks: "Kaun Lakhan?" The boy: "Wahi chai wala... gaon ka sabse bhala aadmi." SG turns to Kaka, shocked.
+> Night, moonlight and torchlight. The scared village boy, his hands and bare feet caked with fresh dust and earth, kneels in the
+> sand; SG crouches to his eye level with the torch; Kaka stands behind with the lantern. The boy looks over his shoulder and whispers
+> in Hindi: "Lakhan bhai ne bheja. Har raat khudwate hain." SG asks: "Kaun Lakhan?" The boy: "Wahi chai wala. Gaon ka sabse bhala
+> aadmi." SG turns to Kaka, shocked.
 
 **N4: the reason** (attach Kaka's picture; 18 words)
 > Night, lantern light. Kaka holds the rolled cloth map tight against his chest, eyes wet; SG close beside him. Kaka says quietly in
-> Hindi: "Woh ghar purvajon ka hai." SG: "Aur woh chitthi?" Kaka looks at him: "Maine likhi. Aap saboot dikhate ho; Lakhan se main
-> darta tha." Slow push-in on both faces.
+> Hindi: "Woh ghar purvajon ka hai." SG: "Chitthi?" Kaka looks at him: "Maine likhi. Aap saboot dikhate ho. Lakhan se darta tha."
+> Kaka looks frightened and ashamed, never sly. Slow push-in on both faces.
 
 **N5: the plan** (attach the boy's and Kaka's pictures; 17 words)
-> Night. SG puts a hand on the boy's shoulder and points towards the dark village; the boy nods and runs off into the lanes with a
-> lantern. SG says in Hindi: "Gaon walon ko jagao. Aaj sach saamne aayega." Kaka, watching the closed house in the distance, says:
+> Night. SG gives the boy a calm, reassuring look and points towards the dark village (he does not touch him); the boy nods and runs
+> off into the lanes with a lantern. SG says in Hindi: "Gaon walon ko jagao. Aaj sach saamne aayega." Kaka, watching the closed house in the distance, says:
 > "Sandook zameen mein jada hai. Chaabi sirf mere paas hai."
 
 **N6: the key** (hands and objects only, 4 seconds is enough)
-> Extreme close-up in warm lantern light: an old man's wrinkled hand pulls an old iron key on a black thread from under a grey-brown
-> wool shawl, puts it into the heavy lock of an iron box set into a stone floor, and turns it; the lock clicks open. Loud metal sound.
+> Extreme close-up in warm lantern light: Bhairav Kaka's wrinkled hand, his grey-brown wool shawl and off-white kurta sleeve in the
+> frame, pulls an old iron key on a black thread from under the shawl, puts it into the heavy lock of the iron box set into the stone
+> floor, and turns it; the lock clicks open. The lid stays shut. No other hand appears. Loud metal click.
 
 Send them to the bot as `clip 2028-01-01-arthvan-short 1` to `7` (N0 = 1, N1 = 2, ... N6 = 7) (a fresh slot, so no clip is overwritten again).
 
 ## Narration in SG's cloned voice (recorded once the script is approved)
-1. "Sadiyon se khaali gaon. Phir roshni kaun jalata hai?"
+0. "Kuldhara mein har raat roshni kaun jalata hai?" (over the cold open)
+1. "Sadiyon se khaali Kuldhara... lekin har raat yahan roshni jalti hai."
 2. "Gaon ke aakhri chowkidaar, Bhairav Kaka."
 3. "Wahi roshni... band ghar ke andar se."
 4. "Rassi deewar ke ched se bahar jaati thi."
@@ -130,10 +140,12 @@ Send them to the bot as `clip 2028-01-01-arthvan-short 1` to `7` (N0 = 1, N1 = 2
 6. "Kuein sookh gaye, lagaan bhaari hota gaya. Kai itihaaskaar yahi maante hain."
 7. "Kuldhara khaali hua, par shraap se nahi. Agla gaon: Bhangarh." (already recorded)
 
-## Length
+## Length: two timelines, never a rushed ending
 The 31 shots come to about 3:05 at the seconds above; the walking and chase seconds are trimmed in the edit to bring it under 3:00
-(a YouTube Short and a Reel). If it cannot fit without cutting a line, it goes out as one normal YouTube video instead, and the
-Instagram Reel is the first 90 seconds with "poori film YouTube par".
+(a YouTube Short and a Reel). Two cuts are made: the **story master** (every line and action; if it needs 3:05, it goes out as a
+normal YouTube video) and the **short cut** under 3:00, cut only from pauses and repeated movement, never from Kaka's confession, the
+key, the cloth or the history line. The Instagram Reel ends on a cliffhanger at about 90 seconds (the sun sign glowing on the closed
+door) with "poori film YouTube par".
 
 ## Checks before it goes to him
 - Each new clip checked as it arrives: the faces, the costumes (SG's striped shirt, Kaka's grey-brown shawl), and that every line is
