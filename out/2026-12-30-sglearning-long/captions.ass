@@ -1,0 +1,331 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,86,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.03,Default,,0,0,0,,Freud ne kaha sapne chhupi ichhayein
+Dialogue: 0,0:00:02.03,0:00:02.23,Default,,0,0,0,,hain.
+Dialogue: 0,0:00:02.23,0:00:03.65,Default,,0,0,0,,Aaj ka science is baat ko
+Dialogue: 0,0:00:03.65,0:00:04.86,Default,,0,0,0,,lagbhag chhod chuka hai.
+Dialogue: 0,0:00:05.31,0:00:06.48,Default,,0,0,0,,Aur aap har raat 2 ghante
+Dialogue: 0,0:00:06.48,0:00:07.80,Default,,0,0,0,,se zyada sapne dekhte ho.
+Dialogue: 0,0:00:07.80,0:00:09.13,Default,,0,0,0,,Phir bhi subah sab bhool jaate
+Dialogue: 0,0:00:09.13,0:00:09.30,Default,,0,0,0,,ho.
+Dialogue: 0,0:00:09.75,0:00:11.83,Default,,0,0,0,,Poori zindagi mein yeh lagbhag 6
+Dialogue: 0,0:00:11.83,0:00:12.67,Default,,0,0,0,,saal banta hai.
+Dialogue: 0,0:00:12.67,0:00:13.50,Default,,0,0,0,,Sirf sapnon mein.
+Dialogue: 0,0:00:13.95,0:00:15.37,Default,,0,0,0,,Toh hum sapne kyun dekhte hain?
+Dialogue: 0,0:00:15.37,0:00:15.90,Default,,0,0,0,,Aakhir mein,
+Dialogue: 0,0:00:15.90,0:00:17.50,Default,,0,0,0,,woh prayog jisme sapne ke andar
+Dialogue: 0,0:00:17.50,0:00:18.56,Default,,0,0,0,,se signal bheja gaya.
+Dialogue: 0,0:00:19.01,0:00:20.77,Default,,0,0,0,,Kahani shuru hoti hai Chicago ki
+Dialogue: 0,0:00:20.77,0:00:21.21,Default,,0,0,0,,ek lab se.
+Dialogue: 0,0:00:21.21,0:00:23.12,Default,,0,0,0,,1952 mein Nathaniel Kleitman aur unke
+Dialogue: 0,0:00:23.12,0:00:25.17,Default,,0,0,0,,student Eugene Aserinsky sote hue logon
+Dialogue: 0,0:00:25.17,0:00:26.20,Default,,0,0,0,,ki aankhein dekh rahe the.
+Dialogue: 0,0:00:26.65,0:00:28.11,Default,,0,0,0,,Unhone dekha ki neend mein ek
+Dialogue: 0,0:00:28.11,0:00:29.41,Default,,0,0,0,,waqt aisa aata hai jab band
+Dialogue: 0,0:00:29.41,0:00:31.04,Default,,0,0,0,,palkon ke neeche aankhein tezi se
+Dialogue: 0,0:00:31.04,0:00:32.17,Default,,0,0,0,,idhar udhar ghoomti hain,
+Dialogue: 0,0:00:32.17,0:00:33.47,Default,,0,0,0,,jaise koi kuch dekh raha ho.
+Dialogue: 0,0:00:33.92,0:00:35.76,Default,,0,0,0,,1953 mein is daur ko naam
+Dialogue: 0,0:00:35.76,0:00:36.16,Default,,0,0,0,,mila,
+Dialogue: 0,0:00:36.16,0:00:36.57,Default,,0,0,0,,REM neend.
+Dialogue: 0,0:00:36.57,0:00:38.20,Default,,0,0,0,,Yeh baat bahut log jaante hain.
+Dialogue: 0,0:00:38.20,0:00:39.42,Default,,0,0,0,,Par khoj iske baad hui,
+Dialogue: 0,0:00:39.42,0:00:41.05,Default,,0,0,0,,jab scientists ne poocha ki is
+Dialogue: 0,0:00:41.05,0:00:42.67,Default,,0,0,0,,waqt dimaag dekh kya raha hai.
+Dialogue: 0,0:00:43.12,0:00:44.34,Default,,0,0,0,,Kyunki jab logon ko REM ke
+Dialogue: 0,0:00:44.34,0:00:44.95,Default,,0,0,0,,beech jagaya gaya,
+Dialogue: 0,0:00:44.95,0:00:46.31,Default,,0,0,0,,toh zyadatar ne kaha ki woh
+Dialogue: 0,0:00:46.31,0:00:47.83,Default,,0,0,0,,abhi abhi koi sapna dekh rahe
+Dialogue: 0,0:00:47.83,0:00:47.98,Default,,0,0,0,,the.
+Dialogue: 0,0:00:48.43,0:00:50.20,Default,,0,0,0,,Baad ke prayogon mein Kleitman aur
+Dialogue: 0,0:00:50.20,0:00:52.20,Default,,0,0,0,,William Dement ne REM aur sapne
+Dialogue: 0,0:00:52.20,0:00:53.74,Default,,0,0,0,,yaad rehne ke beech 0.80 ka
+Dialogue: 0,0:00:53.74,0:00:55.07,Default,,0,0,0,,gehra rishta naapa.
+Dialogue: 0,0:00:55.07,0:00:57.07,Default,,0,0,0,,Yaani REM aur sapne saath chalte
+Dialogue: 0,0:00:57.07,0:00:57.29,Default,,0,0,0,,hain.
+Dialogue: 0,0:00:57.74,0:00:58.96,Default,,0,0,0,,Yahan ek baat saaf kar doon.
+Dialogue: 0,0:00:58.96,0:01:00.53,Default,,0,0,0,,Sapne sirf REM mein nahi aate,
+Dialogue: 0,0:01:00.53,0:01:01.93,Default,,0,0,0,,baaki neend mein bhi aate hain,
+Dialogue: 0,0:01:01.93,0:01:03.68,Default,,0,0,0,,par REM wale sapne sabse lambe
+Dialogue: 0,0:01:03.68,0:01:04.73,Default,,0,0,0,,aur rangeen hote hain.
+Dialogue: 0,0:01:05.18,0:01:06.73,Default,,0,0,0,,Toh neend ek seedhi line nahi
+Dialogue: 0,0:01:06.73,0:01:06.90,Default,,0,0,0,,hai.
+Dialogue: 0,0:01:06.90,0:01:08.46,Default,,0,0,0,,Woh lehron ki tarah chalti hai,
+Dialogue: 0,0:01:08.46,0:01:09.66,Default,,0,0,0,,aur har lehar mein ek baar
+Dialogue: 0,0:01:09.66,0:01:10.87,Default,,0,0,0,,REM ka mauka aata hai.
+Dialogue: 0,0:01:11.32,0:01:13.18,Default,,0,0,0,,Har lagbhag 90 minute ke chakkar
+Dialogue: 0,0:01:13.18,0:01:14.54,Default,,0,0,0,,ke aakhir mein REM aata hai.
+Dialogue: 0,0:01:14.54,0:01:15.89,Default,,0,0,0,,Aur subah ki taraf yeh daur
+Dialogue: 0,0:01:15.89,0:01:17.08,Default,,0,0,0,,lambe hote jaate hain,
+Dialogue: 0,0:01:17.08,0:01:18.94,Default,,0,0,0,,isliye subah ke sapne sabse zyada
+Dialogue: 0,0:01:18.94,0:01:19.61,Default,,0,0,0,,yaad rehte hain.
+Dialogue: 0,0:01:20.06,0:01:21.50,Default,,0,0,0,,Saat ghante ki neend mein REM
+Dialogue: 0,0:01:21.50,0:01:22.94,Default,,0,0,0,,lagbhag 4 baar aata hai.
+Dialogue: 0,0:01:22.94,0:01:24.37,Default,,0,0,0,,Aur har sapna aam taur par
+Dialogue: 0,0:01:24.37,0:01:26.43,Default,,0,0,0,,5 se 20 minute tak chalta
+Dialogue: 0,0:01:26.43,0:01:26.63,Default,,0,0,0,,hai.
+Dialogue: 0,0:01:27.08,0:01:28.47,Default,,0,0,0,,Aur kul milakar REM hamari neend
+Dialogue: 0,0:01:28.47,0:01:30.13,Default,,0,0,0,,ka lagbhag 20 pratishat hissa hota
+Dialogue: 0,0:01:30.13,0:01:30.27,Default,,0,0,0,,hai.
+Dialogue: 0,0:01:30.27,0:01:31.51,Default,,0,0,0,,Yaani raat ka ek bada hissa
+Dialogue: 0,0:01:31.51,0:01:32.62,Default,,0,0,0,,hum ek alag hi duniya mein
+Dialogue: 0,0:01:32.62,0:01:33.17,Default,,0,0,0,,bitate hain.
+Dialogue: 0,0:01:33.62,0:01:34.84,Default,,0,0,0,,Ab sabse dilchasp prayog.
+Dialogue: 0,0:01:34.84,0:01:36.27,Default,,0,0,0,,Logon ko 5 raat tak REM
+Dialogue: 0,0:01:36.27,0:01:37.09,Default,,0,0,0,,se roka gaya.
+Dialogue: 0,0:01:37.09,0:01:38.72,Default,,0,0,0,,Jaise hi REM shuru hota,
+Dialogue: 0,0:01:38.72,0:01:40.14,Default,,0,0,0,,unhe jaga diya jaata.
+Dialogue: 0,0:01:40.59,0:01:42.27,Default,,0,0,0,,Phir jab unhe chain se sone
+Dialogue: 0,0:01:42.27,0:01:42.69,Default,,0,0,0,,diya gaya,
+Dialogue: 0,0:01:42.69,0:01:44.57,Default,,0,0,0,,toh sharir ne kami poori ki.
+Dialogue: 0,0:01:44.57,0:01:46.25,Default,,0,0,0,,Neend mein REM ka hissa badhkar
+Dialogue: 0,0:01:46.25,0:01:47.92,Default,,0,0,0,,auslan 26.6 pratishat ho gaya.
+Dialogue: 0,0:01:48.37,0:01:50.38,Default,,0,0,0,,Matlab sharir REM ko zaroori maanta
+Dialogue: 0,0:01:50.38,0:01:50.56,Default,,0,0,0,,hai.
+Dialogue: 0,0:01:50.56,0:01:52.57,Default,,0,0,0,,Lekin isse ek bada sawaal khada
+Dialogue: 0,0:01:52.57,0:01:53.11,Default,,0,0,0,,hota hai.
+Dialogue: 0,0:01:53.11,0:01:54.75,Default,,0,0,0,,Agar REM itna zaroori hai,
+Dialogue: 0,0:01:54.75,0:01:56.40,Default,,0,0,0,,toh sapne aakhir karte kya hain?
+Dialogue: 0,0:01:56.85,0:01:58.74,Default,,0,0,0,,Is sawaal ka sabse mashhoor jawab
+Dialogue: 0,0:01:58.74,0:02:00.26,Default,,0,0,0,,REM ki khoj se bahut pehle
+Dialogue: 0,0:02:00.26,0:02:00.64,Default,,0,0,0,,aaya tha.
+Dialogue: 0,0:02:00.64,0:02:01.96,Default,,0,0,0,,Vienna ke ek doctor se,
+Dialogue: 0,0:02:01.96,0:02:03.29,Default,,0,0,0,,jinka naam tha Sigmund Freud.
+Dialogue: 0,0:02:03.74,0:02:05.54,Default,,0,0,0,,November 1899 mein Freud ki kitaab
+Dialogue: 0,0:02:05.54,0:02:05.84,Default,,0,0,0,,chhapi,
+Dialogue: 0,0:02:05.84,0:02:07.04,Default,,0,0,0,,The Interpretation of Dreams.
+Dialogue: 0,0:02:07.04,0:02:08.70,Default,,0,0,0,,Pehli baar uski sirf 600 copies
+Dialogue: 0,0:02:08.70,0:02:09.30,Default,,0,0,0,,chhaapi gayi thi.
+Dialogue: 0,0:02:09.75,0:02:11.48,Default,,0,0,0,,Aur woh 600 copies bhi bikne
+Dialogue: 0,0:02:11.48,0:02:12.34,Default,,0,0,0,,mein 8 saal lag gaye.
+Dialogue: 0,0:02:12.34,0:02:13.90,Default,,0,0,0,,Shuruaat mein duniya ne is kitaab
+Dialogue: 0,0:02:13.90,0:02:15.45,Default,,0,0,0,,ko lagbhag nazarandaaz kar diya.
+Dialogue: 0,0:02:15.90,0:02:17.20,Default,,0,0,0,,Freud ka kehna tha ki sapne
+Dialogue: 0,0:02:17.20,0:02:19.14,Default,,0,0,0,,hamari chhupi ichhaon ko poora karte
+Dialogue: 0,0:02:19.14,0:02:19.31,Default,,0,0,0,,hain.
+Dialogue: 0,0:02:19.31,0:02:20.28,Default,,0,0,0,,Jo baat hum din mein maan
+Dialogue: 0,0:02:20.28,0:02:20.93,Default,,0,0,0,,nahi paate,
+Dialogue: 0,0:02:20.93,0:02:22.06,Default,,0,0,0,,woh raat mein bhes badal kar
+Dialogue: 0,0:02:22.06,0:02:22.54,Default,,0,0,0,,aati hai.
+Dialogue: 0,0:02:23.00,0:02:24.67,Default,,0,0,0,,Unke hisaab se sapne mein dikhne
+Dialogue: 0,0:02:24.67,0:02:26.01,Default,,0,0,0,,wali har cheez ek sanket hai,
+Dialogue: 0,0:02:26.01,0:02:27.51,Default,,0,0,0,,aur use padhkar insaan ke mann
+Dialogue: 0,0:02:27.51,0:02:28.52,Default,,0,0,0,,ki gaanth khol sakte hain.
+Dialogue: 0,0:02:28.97,0:02:30.44,Default,,0,0,0,,Yeh vichaar poori sadi par chhaaya
+Dialogue: 0,0:02:30.44,0:02:30.76,Default,,0,0,0,,raha.
+Dialogue: 0,0:02:30.76,0:02:31.91,Default,,0,0,0,,Aaj bhi jab koi sapne ka
+Dialogue: 0,0:02:31.91,0:02:32.72,Default,,0,0,0,,matlab poochta hai,
+Dialogue: 0,0:02:32.72,0:02:34.36,Default,,0,0,0,,toh uske peeche kahin na kahin
+Dialogue: 0,0:02:34.36,0:02:35.34,Default,,0,0,0,,Freud ki soch hoti hai.
+Dialogue: 0,0:02:35.78,0:02:37.26,Default,,0,0,0,,Lekin science ki ek shart hai.
+Dialogue: 0,0:02:37.26,0:02:38.92,Default,,0,0,0,,Koi vichaar sahi hai ya nahi,
+Dialogue: 0,0:02:38.92,0:02:40.40,Default,,0,0,0,,yeh prayog se jaancha ja sake.
+Dialogue: 0,0:02:40.40,0:02:41.87,Default,,0,0,0,,Aur Freud ki theory yahin phans
+Dialogue: 0,0:02:41.87,0:02:42.06,Default,,0,0,0,,gayi.
+Dialogue: 0,0:02:42.51,0:02:44.18,Default,,0,0,0,,Kyunki har sapne ka matlab nikala
+Dialogue: 0,0:02:44.18,0:02:44.79,Default,,0,0,0,,ja sakta tha,
+Dialogue: 0,0:02:44.79,0:02:46.32,Default,,0,0,0,,par galat saabit kabhi nahi kiya
+Dialogue: 0,0:02:46.32,0:02:46.93,Default,,0,0,0,,ja sakta tha.
+Dialogue: 0,0:02:46.93,0:02:48.76,Default,,0,0,0,,Isliye zyadatar scientist dheere dheere is
+Dialogue: 0,0:02:48.76,0:02:49.68,Default,,0,0,0,,theory se door ho gaye.
+Dialogue: 0,0:02:50.12,0:02:51.87,Default,,0,0,0,,Freud ko sabse seedhi chunauti mili
+Dialogue: 0,0:02:51.87,0:02:52.66,Default,,0,0,0,,1977 mein.
+Dialogue: 0,0:02:52.66,0:02:54.40,Default,,0,0,0,,Harvard ke psychiatrist John Allan Hobson
+Dialogue: 0,0:02:54.40,0:02:55.99,Default,,0,0,0,,aur Robert McCarley ek bilkul alag
+Dialogue: 0,0:02:55.99,0:02:56.78,Default,,0,0,0,,vichaar lekar aaye.
+Dialogue: 0,0:02:57.23,0:02:58.61,Default,,0,0,0,,Unka kehna tha ki REM neend
+Dialogue: 0,0:02:58.61,0:03:00.33,Default,,0,0,0,,mein dimaag ka neeche wala hissa,
+Dialogue: 0,0:03:00.33,0:03:00.68,Default,,0,0,0,,brainstem,
+Dialogue: 0,0:03:00.68,0:03:02.57,Default,,0,0,0,,bina kisi matlab ke signal bhejta
+Dialogue: 0,0:03:02.57,0:03:02.74,Default,,0,0,0,,hai,
+Dialogue: 0,0:03:02.74,0:03:04.12,Default,,0,0,0,,jaise bijli ki chingaariyan.
+Dialogue: 0,0:03:04.57,0:03:05.89,Default,,0,0,0,,Aur dimaag ka upar wala hissa
+Dialogue: 0,0:03:05.89,0:03:07.08,Default,,0,0,0,,in bikhre signals ko jodkar ek
+Dialogue: 0,0:03:07.08,0:03:08.14,Default,,0,0,0,,kahani bana deta hai.
+Dialogue: 0,0:03:08.14,0:03:09.72,Default,,0,0,0,,Wahi kahani humein sapna lagti hai.
+Dialogue: 0,0:03:10.17,0:03:11.81,Default,,0,0,0,,Isse samajh aata hai ki sapne
+Dialogue: 0,0:03:11.81,0:03:13.12,Default,,0,0,0,,itne ajeeb kyun hote hain.
+Dialogue: 0,0:03:13.12,0:03:14.92,Default,,0,0,0,,Kabhi school ka classroom achanak railway
+Dialogue: 0,0:03:14.92,0:03:15.90,Default,,0,0,0,,station ban jaata hai,
+Dialogue: 0,0:03:15.90,0:03:17.37,Default,,0,0,0,,aur hum hairaan bhi nahi hote.
+Dialogue: 0,0:03:17.82,0:03:19.35,Default,,0,0,0,,Lekin is vichaar ki bhi apni
+Dialogue: 0,0:03:19.35,0:03:19.86,Default,,0,0,0,,kami hai.
+Dialogue: 0,0:03:19.86,0:03:21.56,Default,,0,0,0,,Agar sapne sirf bikhre signal hain,
+Dialogue: 0,0:03:21.56,0:03:23.09,Default,,0,0,0,,toh hamare sapnon mein baar baar
+Dialogue: 0,0:03:23.09,0:03:24.44,Default,,0,0,0,,ek jaise dar kyun lautte hain?
+Dialogue: 0,0:03:24.89,0:03:26.50,Default,,0,0,0,,1983 mein ek aur bada naam
+Dialogue: 0,0:03:26.50,0:03:27.46,Default,,0,0,0,,is bahas mein utra.
+Dialogue: 0,0:03:27.46,0:03:27.94,Default,,0,0,0,,Francis Crick,
+Dialogue: 0,0:03:27.94,0:03:29.86,Default,,0,0,0,,jinhone DNA ki banawat samjhane mein
+Dialogue: 0,0:03:29.86,0:03:30.50,Default,,0,0,0,,madad ki thi.
+Dialogue: 0,0:03:30.95,0:03:32.64,Default,,0,0,0,,Crick aur Graeme Mitchison ne Nature
+Dialogue: 0,0:03:32.64,0:03:34.03,Default,,0,0,0,,patrika mein likha ki REM ke
+Dialogue: 0,0:03:34.03,0:03:35.57,Default,,0,0,0,,sapne dimaag ki safai jaise hain.
+Dialogue: 0,0:03:35.57,0:03:37.27,Default,,0,0,0,,Bekaar aur uljhe vichaar mitaane ka
+Dialogue: 0,0:03:37.27,0:03:37.73,Default,,0,0,0,,tareeka.
+Dialogue: 0,0:03:38.18,0:03:40.21,Default,,0,0,0,,Is vichaar ko unhone reverse learning
+Dialogue: 0,0:03:40.21,0:03:40.54,Default,,0,0,0,,kaha.
+Dialogue: 0,0:03:40.54,0:03:42.07,Default,,0,0,0,,Yaani sapna kuch yaad rakhne ke
+Dialogue: 0,0:03:42.07,0:03:42.57,Default,,0,0,0,,liye nahi,
+Dialogue: 0,0:03:42.57,0:03:43.93,Default,,0,0,0,,balki kuch bhoolne ke liye hai.
+Dialogue: 0,0:03:44.38,0:03:45.92,Default,,0,0,0,,Aur yahin se ek purane sawaal
+Dialogue: 0,0:03:45.92,0:03:47.31,Default,,0,0,0,,ka ek mumkin jawab milta hai.
+Dialogue: 0,0:03:47.31,0:03:49.01,Default,,0,0,0,,Hum apne zyadatar sapne subah tak
+Dialogue: 0,0:03:49.01,0:03:49.78,Default,,0,0,0,,bhool kyun jaate hain?
+Dialogue: 0,0:03:50.23,0:03:51.71,Default,,0,0,0,,Ek wajah yeh maani jaati hai
+Dialogue: 0,0:03:51.71,0:03:53.02,Default,,0,0,0,,ki REM neend mein dimaag yaadein
+Dialogue: 0,0:03:53.02,0:03:54.99,Default,,0,0,0,,pakki karne wala system dheema rakhta
+Dialogue: 0,0:03:54.99,0:03:55.16,Default,,0,0,0,,hai.
+Dialogue: 0,0:03:55.16,0:03:56.80,Default,,0,0,0,,Isliye sapna aankh khulte hi phisal
+Dialogue: 0,0:03:56.80,0:03:57.29,Default,,0,0,0,,jaata hai.
+Dialogue: 0,0:03:57.74,0:03:59.31,Default,,0,0,0,,Isliye jo log sapne yaad rakhna
+Dialogue: 0,0:03:59.31,0:03:59.83,Default,,0,0,0,,chahte hain,
+Dialogue: 0,0:03:59.83,0:04:01.40,Default,,0,0,0,,woh bistar ke paas diary rakhte
+Dialogue: 0,0:04:01.40,0:04:02.79,Default,,0,0,0,,hain aur aankh khulte hi pehle
+Dialogue: 0,0:04:02.79,0:04:03.66,Default,,0,0,0,,sapna likhte hain,
+Dialogue: 0,0:04:03.66,0:04:04.36,Default,,0,0,0,,phone baad mein.
+Dialogue: 0,0:04:04.81,0:04:05.61,Default,,0,0,0,,Ab ek aur theory,
+Dialogue: 0,0:04:05.61,0:04:07.05,Default,,0,0,0,,jo shayad aapke apne sapnon se
+Dialogue: 0,0:04:07.05,0:04:07.53,Default,,0,0,0,,mel khaayegi.
+Dialogue: 0,0:04:07.53,0:04:09.29,Default,,0,0,0,,Finland ke scientist Antti Revonsuo ka
+Dialogue: 0,0:04:09.29,0:04:10.72,Default,,0,0,0,,kehna hai ki sapne ek tarah
+Dialogue: 0,0:04:10.72,0:04:11.52,Default,,0,0,0,,ki practice hain.
+Dialogue: 0,0:04:11.97,0:04:12.94,Default,,0,0,0,,Practice kis cheez ki?
+Dialogue: 0,0:04:12.94,0:04:13.43,Default,,0,0,0,,Khatre ki.
+Dialogue: 0,0:04:13.43,0:04:15.22,Default,,0,0,0,,Hamare purvajon ke liye jangal mein
+Dialogue: 0,0:04:15.22,0:04:16.19,Default,,0,0,0,,khatra roz ki baat thi,
+Dialogue: 0,0:04:16.19,0:04:17.48,Default,,0,0,0,,toh dimaag ne raat mein uski
+Dialogue: 0,0:04:17.48,0:04:18.46,Default,,0,0,0,,taiyari shuru kar di.
+Dialogue: 0,0:04:18.91,0:04:20.22,Default,,0,0,0,,Is theory ko jaanchne ke liye
+Dialogue: 0,0:04:20.22,0:04:21.70,Default,,0,0,0,,scientists ne baar baar aane wale
+Dialogue: 0,0:04:21.70,0:04:22.36,Default,,0,0,0,,sapne padhe.
+Dialogue: 0,0:04:22.36,0:04:24.17,Default,,0,0,0,,Unme 66 pratishat sapnon mein kam
+Dialogue: 0,0:04:24.17,0:04:25.15,Default,,0,0,0,,se kam ek khatra tha.
+Dialogue: 0,0:04:25.60,0:04:26.80,Default,,0,0,0,,Peecha karta koi anjaan,
+Dialogue: 0,0:04:26.80,0:04:28.00,Default,,0,0,0,,oonchi jagah se girna,
+Dialogue: 0,0:04:28.00,0:04:29.37,Default,,0,0,0,,exam mein der se pahunchna.
+Dialogue: 0,0:04:29.37,0:04:30.91,Default,,0,0,0,,Yahi woh sapne hain jo bahut
+Dialogue: 0,0:04:30.91,0:04:32.28,Default,,0,0,0,,se logon ko baar baar aate
+Dialogue: 0,0:04:32.28,0:04:32.45,Default,,0,0,0,,hain.
+Dialogue: 0,0:04:32.90,0:04:34.05,Default,,0,0,0,,Lekin yahan ek twist hai.
+Dialogue: 0,0:04:34.05,0:04:35.69,Default,,0,0,0,,Inmein se 15 pratishat se bhi
+Dialogue: 0,0:04:35.69,0:04:37.18,Default,,0,0,0,,kam sapne aise the jo asli
+Dialogue: 0,0:04:37.18,0:04:38.66,Default,,0,0,0,,zindagi mein sach mein ho sakte
+Dialogue: 0,0:04:38.66,0:04:38.82,Default,,0,0,0,,the.
+Dialogue: 0,0:04:39.27,0:04:41.46,Default,,0,0,0,,Matlab dimaag asli khatre ki hubahu
+Dialogue: 0,0:04:41.46,0:04:42.73,Default,,0,0,0,,practice nahi karta.
+Dialogue: 0,0:04:42.73,0:04:43.82,Default,,0,0,0,,Woh dar ka ek ajeeb,
+Dialogue: 0,0:04:43.82,0:04:45.28,Default,,0,0,0,,badla hua roop dikhata hai,
+Dialogue: 0,0:04:45.28,0:04:46.55,Default,,0,0,0,,jaise koi bigdi hui film.
+Dialogue: 0,0:04:47.00,0:04:48.47,Default,,0,0,0,,Toh kya sapne sach mein khatre
+Dialogue: 0,0:04:48.47,0:04:49.38,Default,,0,0,0,,ki practice hain?
+Dialogue: 0,0:04:49.38,0:04:50.66,Default,,0,0,0,,Kuch saboot haan kehte hain.
+Dialogue: 0,0:04:50.66,0:04:52.31,Default,,0,0,0,,Lekin is par bhi scientist abhi
+Dialogue: 0,0:04:52.31,0:04:53.59,Default,,0,0,0,,ek raay nahi bana paaye.
+Dialogue: 0,0:04:54.04,0:04:54.64,Default,,0,0,0,,Aur dhyaan dijiye,
+Dialogue: 0,0:04:54.64,0:04:56.12,Default,,0,0,0,,ek theory sahi hone ka matlab
+Dialogue: 0,0:04:56.12,0:04:57.46,Default,,0,0,0,,yeh nahi ki baaki sab galat
+Dialogue: 0,0:04:57.46,0:04:57.61,Default,,0,0,0,,hain.
+Dialogue: 0,0:04:57.61,0:04:58.79,Default,,0,0,0,,Ho sakta hai sapne ek saath
+Dialogue: 0,0:04:58.79,0:04:59.53,Default,,0,0,0,,kai kaam karte hon.
+Dialogue: 0,0:04:59.98,0:05:01.16,Default,,0,0,0,,Ab woh sawaal jo har kisi
+Dialogue: 0,0:05:01.16,0:05:02.04,Default,,0,0,0,,ke mann mein aata hai.
+Dialogue: 0,0:05:02.04,0:05:03.22,Default,,0,0,0,,Kya koi sapne ke andar jaan
+Dialogue: 0,0:05:03.22,0:05:04.39,Default,,0,0,0,,sakta hai ki woh sapna dekh
+Dialogue: 0,0:05:04.39,0:05:04.83,Default,,0,0,0,,raha hai?
+Dialogue: 0,0:05:05.28,0:05:06.73,Default,,0,0,0,,Iska naam hai lucid dreaming.
+Dialogue: 0,0:05:06.73,0:05:08.72,Default,,0,0,0,,Yeh shabd 1913 mein Dutch psychiatrist
+Dialogue: 0,0:05:08.72,0:05:10.71,Default,,0,0,0,,Frederik van Eeden ne apne paper
+Dialogue: 0,0:05:10.71,0:05:11.97,Default,,0,0,0,,A Study of Dreams mein diya.
+Dialogue: 0,0:05:12.42,0:05:14.31,Default,,0,0,0,,Par lambe samay tak scientist ise
+Dialogue: 0,0:05:14.31,0:05:15.63,Default,,0,0,0,,sirf kisse maante rahe.
+Dialogue: 0,0:05:15.63,0:05:17.33,Default,,0,0,0,,Kaun saabit kare ki koi sote
+Dialogue: 0,0:05:17.33,0:05:18.28,Default,,0,0,0,,hue bhi hosh mein tha?
+Dialogue: 0,0:05:18.73,0:05:20.82,Default,,0,0,0,,Jawab aaya 12 April 1975 ko,
+Dialogue: 0,0:05:20.82,0:05:21.87,Default,,0,0,0,,England ki ek lab mein.
+Dialogue: 0,0:05:21.87,0:05:23.79,Default,,0,0,0,,Psychologist Keith Hearne ne ek aadmi,
+Dialogue: 0,0:05:23.79,0:05:24.48,Default,,0,0,0,,Alan Worsley,
+Dialogue: 0,0:05:24.48,0:05:25.36,Default,,0,0,0,,ki neend record ki.
+Dialogue: 0,0:05:25.81,0:05:27.08,Default,,0,0,0,,Pehle se tay tha ki agar
+Dialogue: 0,0:05:27.08,0:05:28.52,Default,,0,0,0,,Worsley ko sapne mein pata chal
+Dialogue: 0,0:05:28.52,0:05:29.80,Default,,0,0,0,,jaaye ki woh sapna dekh raha
+Dialogue: 0,0:05:29.80,0:05:29.96,Default,,0,0,0,,hai,
+Dialogue: 0,0:05:29.96,0:05:31.40,Default,,0,0,0,,toh woh aankhein ek khaas tareeke
+Dialogue: 0,0:05:31.40,0:05:32.36,Default,,0,0,0,,se baayein daayein ghumayega.
+Dialogue: 0,0:05:32.81,0:05:33.83,Default,,0,0,0,,Aur us raat chart par woh
+Dialogue: 0,0:05:33.83,0:05:34.67,Default,,0,0,0,,pattern ubhar aaya.
+Dialogue: 0,0:05:34.67,0:05:36.19,Default,,0,0,0,,Sapne ke andar se ek insaan
+Dialogue: 0,0:05:36.19,0:05:37.71,Default,,0,0,0,,ne bahar ki duniya ko signal
+Dialogue: 0,0:05:37.71,0:05:38.22,Default,,0,0,0,,bheja tha.
+Dialogue: 0,0:05:38.67,0:05:39.86,Default,,0,0,0,,Yeh woh prayog tha jiska vaada
+Dialogue: 0,0:05:39.86,0:05:40.90,Default,,0,0,0,,maine shuru mein kiya tha.
+Dialogue: 0,0:05:40.90,0:05:42.24,Default,,0,0,0,,Isne saabit kiya ki sapne ke
+Dialogue: 0,0:05:42.24,0:05:43.73,Default,,0,0,0,,andar bhi insaan sochne aur faisla
+Dialogue: 0,0:05:43.73,0:05:45.06,Default,,0,0,0,,karne ki halat mein ho sakta
+Dialogue: 0,0:05:45.06,0:05:45.21,Default,,0,0,0,,hai.
+Dialogue: 0,0:05:45.66,0:05:46.86,Default,,0,0,0,,Ab baat aapki raat ki.
+Dialogue: 0,0:05:46.86,0:05:48.65,Default,,0,0,0,,Sapne tabhi aate hain jab neend
+Dialogue: 0,0:05:48.65,0:05:49.24,Default,,0,0,0,,poori ho.
+Dialogue: 0,0:05:49.24,0:05:49.84,Default,,0,0,0,,Kam soyenge,
+Dialogue: 0,0:05:49.84,0:05:51.03,Default,,0,0,0,,toh REM ke daur bhi kat
+Dialogue: 0,0:05:51.03,0:05:51.63,Default,,0,0,0,,jaate hain.
+Dialogue: 0,0:05:52.08,0:05:53.65,Default,,0,0,0,,Health guidelines kehti hain ki ek
+Dialogue: 0,0:05:53.65,0:05:54.75,Default,,0,0,0,,adult ko raat mein kam se
+Dialogue: 0,0:05:54.75,0:05:56.00,Default,,0,0,0,,kam 7 ghante sona chahiye,
+Dialogue: 0,0:05:56.00,0:05:57.42,Default,,0,0,0,,taaki dimaag aur kaam dono theek
+Dialogue: 0,0:05:57.42,0:05:57.89,Default,,0,0,0,,chal sakein.
+Dialogue: 0,0:05:58.34,0:05:59.51,Default,,0,0,0,,Aur yeh sirf sehat ki baat
+Dialogue: 0,0:05:59.51,0:05:59.85,Default,,0,0,0,,nahi,
+Dialogue: 0,0:05:59.85,0:06:00.68,Default,,0,0,0,,paise ki bhi hai.
+Dialogue: 0,0:06:00.68,0:06:02.86,Default,,0,0,0,,2019 ke ek andaaze ke mutabiq
+Dialogue: 0,0:06:02.86,0:06:04.37,Default,,0,0,0,,kam neend America ko har saal
+Dialogue: 0,0:06:04.37,0:06:06.38,Default,,0,0,0,,400 billion dollar ka nuksaan deti
+Dialogue: 0,0:06:06.38,0:06:06.55,Default,,0,0,0,,hai.
+Dialogue: 0,0:06:07.00,0:06:08.53,Default,,0,0,0,,Japan mein yeh nuksaan har saal
+Dialogue: 0,0:06:08.53,0:06:10.82,Default,,0,0,0,,lagbhag 138 billion dollar aanka gaya.
+Dialogue: 0,0:06:10.82,0:06:12.55,Default,,0,0,0,,Thaka hua dimaag kaam mein galtiyan
+Dialogue: 0,0:06:12.55,0:06:13.12,Default,,0,0,0,,karta hai,
+Dialogue: 0,0:06:13.12,0:06:14.84,Default,,0,0,0,,aur kamai par asar padta hai.
+Dialogue: 0,0:06:15.29,0:06:16.51,Default,,0,0,0,,Toh agli baar jab koi kahe
+Dialogue: 0,0:06:16.51,0:06:17.88,Default,,0,0,0,,ki sona waqt ki barbaadi hai,
+Dialogue: 0,0:06:17.88,0:06:18.48,Default,,0,0,0,,toh yaad rakhiye.
+Dialogue: 0,0:06:18.48,0:06:20.00,Default,,0,0,0,,Neend ke andar dimaag apna sabse
+Dialogue: 0,0:06:20.00,0:06:21.07,Default,,0,0,0,,zaroori kaam karta hai.
+Dialogue: 0,0:06:21.52,0:06:22.86,Default,,0,0,0,,Toh hum sapne kyun dekhte hain?
+Dialogue: 0,0:06:22.86,0:06:23.70,Default,,0,0,0,,Seedha jawab hai,
+Dialogue: 0,0:06:23.70,0:06:25.22,Default,,0,0,0,,abhi pakka koi nahi jaanta.
+Dialogue: 0,0:06:25.22,0:06:26.73,Default,,0,0,0,,Science ne bahut kuch samjha hai,
+Dialogue: 0,0:06:26.73,0:06:28.25,Default,,0,0,0,,par poora sach abhi baaki hai.
+Dialogue: 0,0:06:28.70,0:06:30.05,Default,,0,0,0,,Itna pakka hai ki sapne REM
+Dialogue: 0,0:06:30.05,0:06:30.65,Default,,0,0,0,,se jude hain,
+Dialogue: 0,0:06:30.65,0:06:31.70,Default,,0,0,0,,raat mein kai baar aate hain,
+Dialogue: 0,0:06:31.70,0:06:33.20,Default,,0,0,0,,aur sharir unhe kisi na kisi
+Dialogue: 0,0:06:33.20,0:06:34.55,Default,,0,0,0,,wajah se zaroori maanta hai.
+Dialogue: 0,0:06:35.00,0:06:36.56,Default,,0,0,0,,Freud ka sanket wala vichaar,
+Dialogue: 0,0:06:36.56,0:06:37.72,Default,,0,0,0,,Hobson ki chingaariyan,
+Dialogue: 0,0:06:37.72,0:06:38.50,Default,,0,0,0,,Crick ki safai,
+Dialogue: 0,0:06:38.50,0:06:40.05,Default,,0,0,0,,aur Revonsuo ki practice.
+Dialogue: 0,0:06:40.05,0:06:41.79,Default,,0,0,0,,Har theory sapne ka ek alag
+Dialogue: 0,0:06:41.79,0:06:42.96,Default,,0,0,0,,hissa samjhati hai.
+Dialogue: 0,0:06:43.41,0:06:44.71,Default,,0,0,0,,Aur shayad isi liye sapne aaj
+Dialogue: 0,0:06:44.71,0:06:46.35,Default,,0,0,0,,bhi itne rahasyamay lagte hain.
+Dialogue: 0,0:06:46.35,0:06:47.65,Default,,0,0,0,,Hum roz raat unme jaate hain,
+Dialogue: 0,0:06:47.65,0:06:49.12,Default,,0,0,0,,aur roz subah unhe peeche chhod
+Dialogue: 0,0:06:49.12,0:06:49.61,Default,,0,0,0,,aate hain.
+Dialogue: 0,0:06:50.06,0:06:52.26,Default,,0,0,0,,Aapko sabse zyada kaunsa sapna baar
+Dialogue: 0,0:06:52.26,0:06:53.05,Default,,0,0,0,,baar aata hai?
+Dialogue: 0,0:06:53.05,0:06:53.85,Default,,0,0,0,,Girne wala,
+Dialogue: 0,0:06:53.85,0:06:54.65,Default,,0,0,0,,peecha wala,
+Dialogue: 0,0:06:54.65,0:06:55.65,Default,,0,0,0,,ya exam wala?
+Dialogue: 0,0:06:55.65,0:06:56.64,Default,,0,0,0,,Comments mein bataiye.
