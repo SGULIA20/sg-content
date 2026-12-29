@@ -34,6 +34,6 @@ jobs:
         if: always()
         run: |
           git config user.name "sg-content-bot"; git config user.email "sg-content-bot@users.noreply.github.com"
-          python -m engine.gitsync "film-voice: $FOLDER [skip ci]" films
+          python -m engine.gitsync "film-voice: $FOLDER [skip ci]" films logs
         env:
           FOLDER: ${{ github.event.inputs.folder }}
