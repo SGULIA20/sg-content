@@ -17,13 +17,17 @@ closed house) and at Lakhan's entry (his men); the deeper truth comes from the b
 - Inside is an **iron box set into the floor**. It cannot be carried away, and **only Kaka has the key**, so Lakhan's men dig around it.
 - **Kaka** belongs to the Paliwal family that guarded the house. He knows the box holds no gold, only a cloth record of dry wells and
   heavy taxes. He is afraid of Lakhan, so he keeps quiet in public, but he sent SG an **unsigned letter** so the truth would come out.
-- **SG** searches for proof, not stories.
+- **SG** (the founder himself) is known for one thing: he finds the proof behind curses and legends ("Shraap nahi, saboot"). Calm,
+  sceptical, brave, kind to the weak (he protects the boy instead of handing him over), always with his notebook and torch. That is
+  why the letter came to him, and why Kaka chose him.
 
 ## Every hole checked
 | Question a viewer may ask | Answered where |
 |---|---|
+| Who is SG, what is his role? | N0: "Main SG. Log shraap se darte hain, main saboot dhoondhta hoon." |
 | Why does SG come? | N1: the unsigned letter about the lights |
-| Who sent the letter? | N4: Kaka, "Lakhan ke darr se chup tha" |
+| Why did the letter come to him? | N4: Kaka, "Aap saboot dikhate ho" |
+| Who sent the letter? | N4: Kaka, who was afraid of Lakhan |
 | Who is Lakhan, and why should we care when he appears? | N2: he is met at dusk, friendly, with a muddy spade behind him |
 | Why does Kaka act afraid and tell the legend? | N4: he fears Lakhan, not the curse ("Shraap jaag gaya" is cut) |
 | Whose footprints, who dug the pit? | the boy, caught; N3: Lakhan sent him |
@@ -40,6 +44,7 @@ closed house) and at Lakhan's entry (his men); the deeper truth comes from the b
 | # | Shot | Line (who) |
 |---|---|---|
 | 1 | R part 3 clip 4, 0.6-2.6: the ghost bursts into flames (cold open) | bass hit |
+| 2a | **N0** who SG is | SG: "Main SG. Log shraap se darte hain, main saboot dhoondhta hoon. Har raaz ke peeche ek insaan hota hai." |
 | 2 | **N1** the letter | SG reads: "Bina naam ki chitthi... Kuldhara mein har raat roshni jalti hai. Sach jaanna hai, toh aao." |
 | 3 | R part 1 clip 1, 0-3.0: drone over the village at dusk; title "रात के राज़: कुलधरा" | VO: "Sadiyon se khaali gaon. Phir roshni kaun jalata hai?" |
 | 4 | R part 1 clip 2, 0-3.0 and 5.6-9.6: the jeep; SG kneels with sand | SG: "Shraap? Main yahan kahani nahi, saboot dhoondhne aaya hoon." |
@@ -55,7 +60,7 @@ closed house) and at Lakhan's entry (his men); the deeper truth comes from the b
 | 14 | R part 2 clip 8, 0.6-7.4: the cloth map | SG: "Yeh naksha kahan se mila?" Boy: "Kaka ke sandook se uthaya tha." |
 | 15 | **N3** the name | Boy: "Lakhan bhai ne bheja tha. Har raat khudwate hain." SG: "Kaun Lakhan?" Boy: "Wahi chai wala... gaon ka sabse bhala aadmi." |
 | 16 | R part 2 clip 9, 2.0-8.0: Kaka takes the map back | Kaka: "Sau saal se yeh hamare ghar mein chhupa tha." |
-| 17 | **N4** the reason | Kaka: "Woh band ghar mere purvajon ka hai." SG: "Aur woh chitthi?" Kaka: "Maine likhi thi. Lakhan ke darr se chup tha." |
+| 17 | **N4** the reason | Kaka: "Woh ghar purvajon ka hai." SG: "Aur woh chitthi?" Kaka: "Maine likhi. Aap saboot dikhate ho; Lakhan se main darta tha." |
 | 18 | **N5** the plan | SG to the boy: "Gaon walon ko jagao. Aaj sach saamne aayega." Kaka: "Sandook zameen mein jada hai. Chaabi sirf mere paas hai." |
 | 19 | R part 2 clip 10, 1.6-10, with 0.8 s of black: the lamps blow out; the sun sign glows on the closed door | VO: "Wahi roshni... band ghar ke andar se." SG: "Wahi ghar... jo hamesha band rehta hai." |
 | 20 | R part 3 clip 1, 0.6-7.0: the door bursts open | SG: "Aaj yeh darwaaza bolega." |
@@ -75,11 +80,16 @@ wears a dark shawl there, another costume); part 1 clip 7 (only one door); part 
 Kaka's "Shraap jaag gaya" (it contradicts his reason); the extra titles and the separate truth card. No walking shot over 2 seconds.
 Part 3 clip 12's inserts (torch, burning rope, lamp, sun door) go between the action cuts of shots 20-26.
 
-## The 6 new clips (one Gemini chat; 10 seconds each; at most 18 spoken words)
+## The 7 new clips (one Gemini chat; 10 seconds each; at most 18 spoken words)
 Paste the part 3 identity block first. Add for the boy: "the village boy: about 17, thin, dark cloak over a blue kurta". Make the boy's
 face picture first from part 2 clip 6, like Lakhan's, and attach it whenever he appears.
 
-**N1: the letter** (SG only; 17 words)
+**N0: who SG is** (SG only; 17 words; the very first spoken clip)
+> Night, SG's study: a wall pinned with old maps, photos of ruined forts and temples and newspaper cuttings, a notebook and a torch on
+> the desk. SG turns from the wall to the camera, calm and confident, a slow push-in. He says in Hindi: "Main SG. Log shraap se darte
+> hain, main saboot dhoondhta hoon. Har raaz ke peeche ek insaan hota hai." Starts and ends in motion.
+
+**N1: the letter** (SG only; 17 words; same room, straight after N0)
 > Night, a small study in a city flat, a desk lamp. SG tears open an old brown envelope with no name on it and unfolds a handwritten
 > letter (the writing not readable); close-up of his eyes as he reads; he looks up slowly, determined. He reads aloud in Hindi:
 > "Bina naam ki chitthi... Kuldhara mein har raat roshni jalti hai. Sach jaanna hai, toh aao."
@@ -97,8 +107,8 @@ face picture first from part 2 clip 6, like Lakhan's, and attach it whenever he 
 
 **N4: the reason** (attach Kaka's picture; 18 words)
 > Night, lantern light. Kaka holds the rolled cloth map tight against his chest, eyes wet; SG close beside him. Kaka says quietly in
-> Hindi: "Woh band ghar mere purvajon ka hai." SG: "Aur woh chitthi?" Kaka looks at him: "Maine likhi thi. Lakhan ke darr se chup
-> tha." Slow push-in on both faces.
+> Hindi: "Woh ghar purvajon ka hai." SG: "Aur woh chitthi?" Kaka looks at him: "Maine likhi. Aap saboot dikhate ho; Lakhan se main
+> darta tha." Slow push-in on both faces.
 
 **N5: the plan** (attach the boy's and Kaka's pictures; 17 words)
 > Night. SG puts a hand on the boy's shoulder and points towards the dark village; the boy nods and runs off into the lanes with a
@@ -109,7 +119,7 @@ face picture first from part 2 clip 6, like Lakhan's, and attach it whenever he 
 > Extreme close-up in warm lantern light: an old man's wrinkled hand pulls an old iron key on a black thread from under a grey-brown
 > wool shawl, puts it into the heavy lock of an iron box set into a stone floor, and turns it; the lock clicks open. Loud metal sound.
 
-Send them to the bot as `clip 2028-01-01-arthvan-short 1` to `6` (a fresh slot, so no clip is overwritten again).
+Send them to the bot as `clip 2028-01-01-arthvan-short 1` to `7` (N0 = 1, N1 = 2, ... N6 = 7) (a fresh slot, so no clip is overwritten again).
 
 ## Narration in SG's cloned voice (recorded once the script is approved)
 1. "Sadiyon se khaali gaon. Phir roshni kaun jalata hai?"
@@ -121,7 +131,7 @@ Send them to the bot as `clip 2028-01-01-arthvan-short 1` to `6` (a fresh slot, 
 7. "Kuldhara khaali hua, par shraap se nahi. Agla gaon: Bhangarh." (already recorded)
 
 ## Length
-The 30 shots come to about 3:05 at the seconds above; the walking and chase seconds are trimmed in the edit to bring it under 3:00
+The 31 shots come to about 3:05 at the seconds above; the walking and chase seconds are trimmed in the edit to bring it under 3:00
 (a YouTube Short and a Reel). If it cannot fit without cutting a line, it goes out as one normal YouTube video instead, and the
 Instagram Reel is the first 90 seconds with "poori film YouTube par".
 
