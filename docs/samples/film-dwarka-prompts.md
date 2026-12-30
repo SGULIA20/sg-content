@@ -46,8 +46,8 @@ follow.
 
 **2** (SG)
 > Daytime, SG's bright study: a wall of old maps and photos of forts. SG sits at his desk looking at his phone, then zooms in on a
-> photo of a shining brass coin; he frowns. Slow push-in on his face. He says in Hindi: "Bina naam ka message. Dwarka toh samundar
-> ke neeche hai... phir yeh naya sona kahan se aaya?"
+> photo of a shining brass coin; he frowns. Slow push-in on his face. He says in Hindi: "Bina naam ka message. Agar Dwarka samundar
+> ke neeche hai... toh yeh naya sona kahan se aaya?"
 
 **3** (no speech)
 > Aerial drone shot, bright morning: Dwarka's tall temple with saffron flags, the wide ghat steps, colourful fishing boats, the blue
@@ -208,7 +208,7 @@ follow.
 ### Part 3 (clips 40-59)
 **40** (SG)
 > The ghat, bright morning, the crowd's phones turn towards SG (background). He holds up a coin and asks calmly in Hindi: "Jo sikka
-> sadiyon samundar mein raha, us par ek bhi nishaan kyun nahi?" Slow push-in.
+> sadiyon purana bataya ja raha hai, us par samundar ka koi nishaan kyun nahi?" Slow push-in.
 
 **41** (Bhavesh; no SG)
 > Bhavesh alone in frame by his table, his smile tight, pointing towards the steps. He says loudly in Hindi: "Yeh sahab shehar se

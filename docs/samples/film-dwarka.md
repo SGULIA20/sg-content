@@ -18,8 +18,8 @@ dawn and "found" in front of pilgrims.
   their phones. The videos sell the next lot.
 - **Dhanji**, a fisherman, owes Bhavesh money and works on his boat. His son **Kanha**, 16, dives for fish and knows the sea floor:
   he has seen the real things, big stone anchors with holes, and hates that Bhavesh sells lies about Krishna's city.
-- **Dr Aparna** is a (fictional) marine archaeologist surveying the coast. She knows sea-found objects come up crusted with shells
-  and salt, never shining.
+- **Dr Aparna** is a (fictional) marine archaeologist surveying the coast. She recognises that this particular coin shows no
+  convincing signs of long years in the sea.
 - **SG** comes because of the message that ended the Kuldhara film ("phir se bina naam ka message"): a photo of a shining coin and
   "Dwarka ka sona, 5000 rupaye". A coin that sat in the sea for thousands of years cannot shine like new.
 
@@ -52,7 +52,7 @@ dawn and "found" in front of pilgrims.
 | # | Who / where / camera | Action and result | Line (who) |
 |---|---|---|---|
 | 1 | under the sea, blue water, sun rays; a diver's hand brushes sand off a carved stone block | cold open, wonder not fear | narration 0 |
-| 2 | SG's study by day, close on his phone: a message with a photo of a shining coin | he zooms in, frowns | SG: **"Bina naam ka message. Dwarka toh samundar ke neeche hai... phir yeh naya sona kahan se aaya?"** (17) |
+| 2 | SG's study by day, close on his phone: a message with a photo of a shining coin | he zooms in, frowns | SG: **"Bina naam ka message. Agar Dwarka samundar ke neeche hai... toh yeh naya sona kahan se aaya?"** (17) |
 | 3 | drone over Dwarka at morning: the temple's flags, Gomti ghat, boats, the sea | arrival | narration 1 |
 | 4 | Gomti ghat, crowded with pilgrims; Bhavesh on his boat stall gives a child a free sweet, then holds up a shining coin, wide | the charming seller | Bhavesh: **"Asli Dwarka ka sona! Samundar se nikla! Sirf paanch hazaar, sirf aaj!"** (12) |
 | 5 | a pilgrim couple pays; SG watches from the steps, low angle | the sale | Pilgrim: **"Bhagwan ki nagri ka sona, ghar ke mandir mein rakhenge."** (10) |
@@ -98,7 +98,7 @@ dawn and "found" in front of pilgrims.
 ### Part 3 (clips 40-59, about 2:30): "Dwarka ki asli daulat"
 | # | Who / where / camera | Action and result | Line (who) |
 |---|---|---|---|
-| 40 | the crowd turns to SG; phones turn to him | attention | SG: **"Jo sikka sadiyon samundar mein raha, us par ek bhi nishaan kyun nahi?"** (13) |
+| 40 | the crowd turns to SG; phones turn to him | attention | SG: **"Jo sikka sadiyon purana bataya ja raha hai, us par samundar ka koi nishaan kyun nahi?"** (16) |
 | 41 | Bhavesh alone, smile tight (no SG in the shot) | the villain pushes back | Bhavesh: **"Yeh sahab shehar se aaye hain. Bhagwan ke prasad par shak karte hain!"** (13) |
 | 42 | an old pilgrim woman holds out her coin to Aparna | the crowd asks | Woman: **"Beti, tum hi bata do. Asli hai ya nahi?"** (9) |
 | 43 | Aparna sets the scale and the glass of water on the table | the test in public | Aparna: **"Hawa mein tolo, phir paani mein. Farak se dhaatu ka ghanatva nikalta hai."** (13) |
