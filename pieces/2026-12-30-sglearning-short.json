@@ -74,12 +74,45 @@
  ],
  "id": "2026-12-30-sglearning-short",
  "ids": {
+  "audit": {
+   "faults": 2,
+   "score": 9,
+   "verdict": "publish"
+  },
   "cost": {
-   "inr": 30.0,
+   "inr": 45.0,
    "usd": 0.0,
    "voice": 28
   },
-  "session_script": "0c9b5f1ddf32"
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.08,
+    "luma": 91.1
+   },
+   "cuts_per_10s": 1.6,
+   "dark_share": 0.03,
+   "lifted": 1.198,
+   "luma": 104.3,
+   "seconds": 92,
+   "slow": []
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Sunshine (version 2)"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 7,
+   "photos": 0,
+   "repainted": [],
+   "seconds": []
+  },
+  "seconds": [],
+  "session_script": "0c9b5f1ddf32",
+  "sound": "track",
+  "yt_id": "1LSd0qOn864"
  },
  "kind": "short",
  "publish_day": "2026-12-30",
@@ -317,14 +350,30 @@
   },
   "title": "Ungliyan *chatkaane* se gathiya hota hai? 🖐️"
  },
- "status": "failed-art",
- "timings": [],
+ "status": "uploaded",
+ "timings": [
+  0.0,
+  4.93,
+  10.68,
+  16.632,
+  23.435,
+  30.55,
+  35.205,
+  41.607,
+  49.406,
+  55.861,
+  62.772,
+  68.856,
+  76.01,
+  81.775
+ ],
  "topic": {
   "layers": false,
+  "look": "claymation",
   "summary": "Everyday science: why knuckles crack (2015 MRI study) and whether it causes arthritis (Unger's 50-year one-hand test, 2009 Ig Nobel; 2011 study of 215 people).",
   "title": "Ungliyan chatkaane se gathiya hota hai?",
   "voice": "voice_7o0kddoq6q2z"
  },
- "updated": "2026-12-30T07:20:59+00:00",
+ "updated": "2026-12-30T09:02:21+00:00",
  "writer": "claude-session"
 }
