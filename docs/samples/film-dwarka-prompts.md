@@ -32,7 +32,12 @@ Save all five and SG's own picture; attach the right ones to every clip they app
 > stripe. Kanha's boat = a small faded green wooden boat. The ghat = wide stone steps down to the sea at Dwarka, a tall temple with
 > saffron flags behind.
 
-## Step 3: the clips
+## Step 3: a test day first
+Make the five face pictures and clips **2, 7, 21, 35 and 55** first (SG talking, two faces together, the scale, Kanha under
+water with the sack, the open sea). I check faces, Hindi lip-sync, the coin, the water and the scale; if they pass, the other 54
+follow.
+
+## Step 4: the clips
 
 ### Part 1 (clips 1-19)
 **1** (no people's faces; no speech)
@@ -41,8 +46,8 @@ Save all five and SG's own picture; attach the right ones to every clip they app
 
 **2** (SG)
 > Daytime, SG's bright study: a wall of old maps and photos of forts. SG sits at his desk looking at his phone, then zooms in on a
-> photo of a shining brass coin; he frowns. Slow push-in on his face. He says in Hindi: "Phir se bina naam ka message. Dwarka ka
-> sona... par yeh sikka toh bilkul naya chamak raha hai."
+> photo of a shining brass coin; he frowns. Slow push-in on his face. He says in Hindi: "Bina naam ka message. Dwarka toh samundar
+> ke neeche hai... phir yeh naya sona kahan se aaya?"
 
 **3** (no speech)
 > Aerial drone shot, bright morning: Dwarka's tall temple with saffron flags, the wide ghat steps, colourful fishing boats, the blue
@@ -115,21 +120,21 @@ Save all five and SG's own picture; attach the right ones to every clip they app
 
 **19** (SG)
 > SG alone on the ghat, bright sun. He turns the brass coin in his fingers so it flashes; slow push-in from his face to the coin.
-> He says in Hindi, slowly: "Agar Dwarka samundar ke neeche hai... toh yeh naya sona kahan se aa raha hai?"
+> He says in Hindi, slowly: "Yeh sikka naya hai. Phir samundar se aaya kahan?"
 
 ### Part 2 (clips 20-39)
 **20** (Aparna, SG)
-> Daytime, Aparna's bright field tent by the sea. On a table: a small digital kitchen scale with a hook, a clear glass of water, a
-> thread, the brass coin. Aparna ties the coin on the thread and says in Hindi: "Hawa aur paani mein vazan ka farak batata hai,
+> Daytime, Aparna's bright field tent by the sea. On a table: a small digital hanging scale on a little stand, a clear glass of
+> water below it, a thread, the brass coin. Aparna ties the coin on the thread and says in Hindi: "Hawa aur paani mein vazan ka farak batata hai,
 > sikka kis dhaatu ka hai." SG watches closely.
 
 **21** (SG; the instrument close-up)
-> Extreme close-up: the brass coin hanging from the scale's hook in the air, the scale display glowing; then lowered into the glass
-> of water, the display changes. SG's voice says in Hindi: "Hawa mein battees gram. Paani mein kitna?" Clean, sharp, bright.
+> Extreme close-up: the brass coin hanging on its thread from the digital hanging scale in the air,
+> the display glowing (digits blurred); then lowered into the glass of water below, fully under, not touching the glass. SG's voice says in Hindi: "Hawa mein battees gram. Paani mein kitna?" Clean, sharp, bright.
 
 **22** (Aparna, SG)
-> The tent. Aparna writes a short sum on her tablet with a stylus, then looks up and smiles. She says in Hindi: "Ghanatva saade aath.
-> Sona hota toh unees. Yeh peetal hai." SG nods: "Aur bansuri bhi nakli." Two-shot.
+> The tent. Aparna writes a short sum on her tablet with a stylus, then looks up and smiles. She says in Hindi: "Ghanatva lagbhag saade
+> aath. Sona hota toh unees. Yeh peetal hai." SG nods: "Aur bansuri bhi nakli." Two-shot.
 
 **23** (Kanha, SG)
 > The ghat at golden evening light. Kanha runs up the steps out of breath to SG. He says in Hindi: "Sahab! Captain ki boat subah
@@ -165,7 +170,7 @@ Save all five and SG's own picture; attach the right ones to every clip they app
 
 **31** (Kanha, Dhanji)
 > Night, bright moonlight and a lantern on the sand. Kanha kneels by his father and holds his arm. He says in Hindi: "Baba, SG sahab
-> madad karenge. Kal aap bori daalna, bas jagah yaad rakhna." Dhanji looks at him, then nods.
+> saboot jama karenge. Aap bas sach ka saath dena." Dhanji looks at him, then nods.
 
 **32** (Dhanji; no speech)
 > Dawn, soft pink light and light sea mist. Bhavesh's white-and-blue boat in the shallows. Dhanji lifts a heavy sack and drops it
@@ -181,15 +186,15 @@ Save all five and SG's own picture; attach the right ones to every clip they app
 
 **35** (Kanha, SG)
 > Clear shallow water at dawn, bright light. Kanha in a diving mask opens the sack under water and rubs one coin: sand outside,
-> shining brass beneath. He surfaces by the green boat, holds the coin up to SG and says in Hindi: "Sahab, upar sirf ret lagi hai.
-> Neeche sikke ekdum naye chamak rahe hain."
+> shining brass beneath. He keeps one coin, ties the sack shut again and leaves it on the sand beside the red-cloth stick. He surfaces by the green boat,
+> holds the coin up to SG and says in Hindi: "Sahab, upar sirf ret lagi hai. Neeche sikke ekdum naye chamak rahe hain."
 
 **36** (Bhavesh)
 > Bright morning, the ghat full of pilgrims for the festival (background). Bhavesh stands by a loudspeaker on a table, arms wide. He
 > calls out in Hindi: "Aaj Ekadashi par samundar phir sona dega! Phone nikalo, dekho!" People raise their phones.
 
 **37** (Bhavesh, Raju)
-> The shallows near the ghat. Raju wades out and "finds" a wet sack, holding it up high; the crowd gasps, phones raised (background).
+> The shallows near the ghat. Raju wades out to the red-cloth stick and "finds" the same wet sack there, holding it up high; the crowd gasps, phones raised (background).
 > Bhavesh shouts in Hindi: "Jai Dwarkadhish! Dekha? Samundar ka sona!" Wide, then push-in.
 
 **38** (a pilgrim)
@@ -214,12 +219,12 @@ Save all five and SG's own picture; attach the right ones to every clip they app
 > tum hi bata do. Asli hai ya nahi?" Aparna takes it gently.
 
 **43** (Aparna)
-> Aparna sets the scale and the glass of water on Bhavesh's table and hangs the coin on its thread. She says clearly in Hindi: "Hawa
+> Aparna sets the digital hanging scale and the glass of water on Bhavesh's table and hangs the coin on its thread. She says clearly in Hindi: "Hawa
 > mein tolo, phir paani mein. Farak se dhaatu ka ghanatva nikalta hai." People lean in.
 
 **44** (Aparna)
-> Close-up: the coin goes into the water, the scale display changes; then Aparna's face. She says in Hindi: "Saade aath. Sona unees
-> hota hai. Yeh peetal hai." The old woman's face falls behind her.
+> Close-up: the coin goes into the water, the scale display changes; then Aparna's face. She says in Hindi: "Lagbhag saade aath. Sona
+> unees hota hai. Yeh peetal hai." The old woman's face falls behind her.
 
 **45** (SG)
 > SG holds up his phone to the crowd: on its screen, the dawn video of a sack dropping from a white-and-blue boat. He says in Hindi:
@@ -239,7 +244,7 @@ Save all five and SG's own picture; attach the right ones to every clip they app
 
 **49** (Bhavesh, Raju, an officer; no SG)
 > Two uniformed local police officers walk calmly to Bhavesh and Raju and lead them to a jeep; no force. Bhavesh says in Hindi: "Samundar
-> ka sona sab bechte hain!" The officer replies flatly: "Bechte the."
+> ka sona sab bechte hain!" The officer replies calmly: "Ab kanoon faisla karega."
 
 **50** (old woman, Kanha)
 > An officer opens Bhavesh's cash box at the table; pilgrims take back their money. The old woman takes her notes, then holds Kanha's
