@@ -1,8 +1,9 @@
-# SG Films: Dwarka ka Sona (screenplay for approval, version 1)
+# SG Films: Dwarka ka Sona (screenplay for approval, version 2)
 
 Founder, 30 Dec 2026: "A" (Dwarka under the sea, adventure, daylight), after "continous horror will bore viewers"; Bhangarh follows in
 about two weeks. One film of about 7.5 minutes (52 clips of 10 s) and three parts of about 2:30, each replacing that day's SG-MYTH
-Short. At most 18 spoken words in a clip. Narration: the Shorts' female voice. Bright daylight and sea: brightness 115-125, faces and
+Short. At most 18 spoken words in a clip, all speakers together; narration goes only on clips with no dialogue (version 2, after
+the 30 Dec review: runtime, word counts, the density test, the shell claim, the debt line and the ending were corrected). Narration: the Shorts' female voice. Bright daylight and sea: brightness 115-125, faces and
 clues readable on a phone, 2-4 meaningful picture changes per 10 s (founder, 30 Dec 2026).
 
 ## The one question
@@ -38,12 +39,12 @@ dawn and "found" in front of pilgrims.
 | Who is SG, why does he come? | clip 2: the nameless message, the coin that shines too much |
 | Is the Dwarka legend true? | narration 1 (the Mahabharata's story, told as katha) and narration 2 (what the divers really found) |
 | Why does Kanha care? | clips 6-8: he sees the real anchors, and his father owes Bhavesh |
-| Why can't a sea coin shine? | clip 11: Aparna, salt and shells crust everything |
+| Why doubt the coin at all? | clip 11: Aparna, it carries no sign of long years in the sea (a clue, not a rule) |
 | Where do the coins come from? | clip 13 (the workshop), clips 23-25 (the mould and sand), clips 29-31 (the dawn drop) |
-| How is it proved? | clips 18-20 and 40-42: the water-and-scale test; gold is about 19.3 times as heavy as water, brass about 8.5 |
+| How is it proved? | clips 18-20 and 39-40: weighing in air and then in water gives the coin's density: gold about 19.3, brass about 8.5 |
 | Why doesn't SG fight Bhavesh? | he proves it in public; the crowd and the police do the rest (Gemini refuses SG in a face-off) |
-| What happens to Dhanji's loan? | clip 46: the police case means the "loan" from the fraud is not his to fear; he works for Aparna's survey |
-| What is the real treasure? | clips 47-50: Kanha's stone anchor goes on the survey's record; narration 6 |
+| What happens to Dhanji's loan? | clip 46: SG promises nothing, the law will decide; clip 46b: father and son together again |
+| What is the real treasure? | clips 47-50: Kanha's stone anchor goes on the survey's record; narration 4 |
 
 ## The screen table (52 clips; **bold** = the line in the clip)
 
@@ -53,27 +54,27 @@ dawn and "found" in front of pilgrims.
 | 1 | under the sea, blue water, sun rays; a diver's hand brushes sand off a carved stone block | cold open, wonder not fear | narration 0 |
 | 2 | SG's study by day, close on his phone: a message with a photo of a shining coin | he zooms in, frowns | SG: **"Phir se bina naam ka message. Dwarka ka sona... par yeh sikka toh bilkul naya chamak raha hai."** (18) |
 | 3 | drone over Dwarka at morning: the temple's flags, Gomti ghat, boats, the sea | arrival | narration 1 |
-| 4 | Gomti ghat, crowded with pilgrims; Bhavesh on his boat stall holding up a shining coin, wide | the seller | Bhavesh: **"Asli Dwarka ka sona! Samundar se nikla! Sirf paanch hazaar, sirf aaj!"** (12) |
+| 4 | Gomti ghat, crowded with pilgrims; Bhavesh on his boat stall gives a child a free sweet, then holds up a shining coin, wide | the charming seller | Bhavesh: **"Asli Dwarka ka sona! Samundar se nikla! Sirf paanch hazaar, sirf aaj!"** (12) |
 | 5 | a pilgrim couple pays; SG watches from the steps, low angle | the sale | Pilgrim: **"Bhagwan ki nagri ka sona, ghar ke mandir mein rakhenge."** (10) |
 | 6 | Kanha sits on the ghat edge mending a net, angry; SG sits beside him | the ally | Kanha: **"Woh jhooth bechta hai, sahab. Asli cheez toh samundar mein hai. Main roz dekhta hoon."** (15) |
 | 7 | two-shot, Kanha's eyes light up | the real thing | SG: **"Roz? Kya dekhte ho?"** Kanha: **"Patthar ke bade langar, chhed wale. Bahut purane."** (12) |
 | 8 | Dhanji shouts from Bhavesh's boat; Kanha's face falls | the stakes | Dhanji: **"Kanha! Captain ka karza baaki hai. Chal, kaam pe."** (9) |
 | 9 | Bhavesh strolls over, sunglasses down, big smile at SG | the villain's entry | Bhavesh: **"Sahab, Dwarka darshan? Meri boat pe aaiye, samundar ka sona dikhaunga."** (11) |
 | 10 | a jetty: Aparna checks diving gear with her team; SG walks up with his phone | the expert | Aparna: **"Main Aparna, samundar ke neeche itihaas padhti hoon. Kya dikhana hai?"** (11) |
-| 11 | close on the phone photo, then Aparna's face, amused | the first clue | Aparna: **"Sadiyon samundar mein pada sona aise nahi chamakta. Us par namak aur seep jam jaati hai."** (16) |
-| 12 | Aparna's tablet: underwater photos of a triangular stone anchor with holes, a diver beside it | what is real | Aparna: **"Asli khazana yeh hai. Patthar ke langar."** + narration 2 |
+| 11 | close on the phone photo, then Aparna's face, amused | the first clue | Aparna: **"Yeh sikka naya lagta hai. Is par samundar mein lambe samay rehne ka koi nishaan nahi."** (16) |
+| 12 | Aparna's tablet: underwater photos of a triangular stone anchor with holes, a diver beside it | what is real (no dialogue) | narration 2 |
 | 13 | night, a back-room workshop: a furnace glows, a hand pours molten metal into a mould with a flute design | the secret (no faces: Raju's apron, Bhavesh's gold chain) | Bhavesh's voice: **"Raju, parson Ekadashi hai. Teen sau sikke chahiye."** (8) |
-| 14 | the same, close: new coins tipped into a tub of wet sand and salt | how the shine is hidden (insert) | none |
+| 14 | the same, close: new coins tipped into a tub of wet sand and salt | how the shine is hidden (insert) | narration 3 |
 | 15 | morning, SG writes in his notebook on the ghat, Kanha beside him | the plan | SG: **"Ek sikka khareedte hain. Sach jaanne ke liye kabhi-kabhi jhooth ka daam dena padta hai."** (16) |
 | 16 | Bhavesh's stall, Bhavesh hands SG a coin, all smiles | the buy | Bhavesh: **"Aapke liye special. Saade chaar hazaar."** SG: **"Raseed milegi?"** Bhavesh laughs. (8) |
-| 17 | SG turns the coin in the sun, a slow push-in on the coin, part 1 cliffhanger | the question | SG: **"Agar Dwarka samundar ke neeche hai... toh yeh naya sona kahan se aa raha hai?"** (15) + narration 3 |
+| 17 | SG turns the coin in the sun, a slow push-in on the coin, part 1 cliffhanger | the question | SG: **"Agar Dwarka samundar ke neeche hai... toh yeh naya sona kahan se aa raha hai?"** (15) |
 
 ### Part 2 (clips 18-35, about 2:30): "Sona ya peetal?"
 | # | Who / where / camera | Action and result | Line (who) |
 |---|---|---|---|
-| 18 | Aparna's field tent: a small scale, a glass of water, the coin | the science test | Aparna: **"Sona paani se kareeb unees guna bhaari hota hai. Peetal sirf saade aath guna."** (14) |
-| 19 | close: the coin on the scale, then lowered on a thread into the water | the test, shown | SG: **"Hawa mein vazan, phir paani mein. Farak se pata chalega, kya hai."** (12) |
-| 20 | Aparna reads the numbers, smiles; SG nods | the result | Aparna: **"Saade aath. Yeh sona nahi, SG. Peetal hai."** SG: **"Aur Krishna ji ki bansuri bhi nakli."** (15) |
+| 18 | Aparna's field tent: a small scale, a glass of water, the coin | the science test | Aparna: **"Hawa aur paani mein vazan ka farak batata hai, sikka kis dhaatu ka hai."** (14) |
+| 19 | close: the coin on the scale, then hung on a thread in the water; Aparna writes the sum on her tablet (this instrument close-up is made as its own clip) | the test, shown | SG: **"Hawa mein battees gram. Paani mein kitna?"** (7) |
+| 20 | Aparna reads the numbers, smiles; SG nods | the result | Aparna: **"Ghanatva saade aath. Sona hota toh unees. Yeh peetal hai."** SG: **"Aur bansuri bhi nakli."** (14) |
 | 21 | the ghat, evening; Kanha runs up out of breath | Kanha's news | Kanha: **"Sahab! Captain ki boat subah andhere mein jaati hai, khaali bori le kar."** (13) |
 | 22 | two-shot, SG thinks | the question | SG: **"Khaali bori le kar jaati hai... aur sab ke saamne bhari nikalti hai."** (13) |
 | 23 | Kanha pulls a broken clay mould from his shirt, a flute pattern inside | the planted clue | Kanha: **"Raju ne yeh kachre mein phenka tha. Ismein bansuri bani hai."** (11) |
@@ -88,36 +89,54 @@ dawn and "found" in front of pilgrims.
 | 32 | the ghat fills with pilgrims for Ekadashi; Bhavesh's men set up a loudspeaker | the stage | Bhavesh: **"Aaj Ekadashi par samundar phir sona dega! Phone nikalo, dekho!"** (10) |
 | 33 | Raju wades in, "finds" the sack under the red cloth; the crowd gasps, phones up | the fake find | Bhavesh: **"Jai Dwarkadhish! Dekha? Samundar ka sona!"** (6) |
 | 34 | Bhavesh opens the sack on a table: hundreds of dull coins; people push to buy | the trap is set | Pilgrim: **"Mujhe do! Paanch hazaar, ek mujhe!"** (6) |
-| 35 | SG steps up onto the ghat steps with Aparna and her scale, part 2 cliffhanger | the hero's entry, slow motion | SG: **"Rukiye! Paise dene se pehle, ek sawaal ka jawab sun lijiye."** (11) + narration 4 |
+| 35 | SG steps up onto the ghat steps with Aparna and her scale, part 2 cliffhanger | the hero's entry, slow motion | SG: **"Rukiye! Paise dene se pehle, ek sawaal ka jawab sun lijiye."** (11) |
 
 ### Part 3 (clips 36-52, about 2:30): "Dwarka ki asli daulat"
 | # | Who / where / camera | Action and result | Line (who) |
 |---|---|---|---|
-| 36 | the crowd turns to SG; phones turn to him | attention | SG: **"Jo sikka hazaaron saal samundar mein raha, us par seep kyun nahi jami?"** (13) |
+| 36 | the crowd turns to SG; phones turn to him | attention | SG: **"Jo sikka sadiyon samundar mein raha, us par ek bhi nishaan kyun nahi?"** (13) |
 | 37 | Bhavesh alone, smile tight (no SG in the shot) | the villain pushes back | Bhavesh: **"Yeh sahab shehar se aaye hain. Bhagwan ke prasad par shak karte hain!"** (13) |
 | 38 | an old pilgrim woman holds out her coin to Aparna | the crowd asks | Woman: **"Beti, tum hi bata do. Asli hai ya nahi?"** (9) |
-| 39 | Aparna sets the scale and the glass of water on the table | the test in public | Aparna: **"Hawa mein tolo, phir paani mein. Sona hua, toh unees guna."** (11) |
-| 40 | close on the scale's reading, the crowd leans in | the reading | Aparna: **"Saade aath. Peetal."** (3) |
+| 39 | Aparna sets the scale and the glass of water on the table | the test in public | Aparna: **"Hawa mein tolo, phir paani mein. Farak se dhaatu ka ghanatva nikalta hai."** (13) |
+| 40 | close on the scale's reading, the crowd leans in | the reading | Aparna: **"Saade aath. Sona unees hota hai. Yeh peetal hai."** (9) |
 | 41 | SG holds up his phone: the dawn video plays, the sack going in | the HOW, shown | SG: **"Aaj subah saat baje, yahi bori isi jagah daali gayi. Video sab ke saamne hai."** (15) |
 | 42 | Kanha holds up the broken mould and the coin together | the second proof | Kanha: **"Aur yeh saancha Captain ke godown ka hai. Bansuri dekh lo."** (11) |
 | 43 | the crowd turns on Bhavesh; people wave their coins and demand money back (no SG in the shot) | the defeat begins | Pilgrim: **"Mere paise wapas karo, Captain!"** (5) |
 | 44 | Dhanji steps forward, takes his turban in his hands | the confession | Dhanji: **"Bori maine daali thi. Karze ke darr se. Ab aur nahi."** (11) |
 | 45 | police arrive; an officer takes Bhavesh and Raju to the jeep (no SG) | the law | Bhavesh: **"Samundar ka sona sab bechte hain!"** Officer: **"Bechte the."** (8) |
-| 46 | SG and Dhanji, two-shot | the stakes resolved | SG: **"Dhoke ka karza, karza nahi hota, Dhanji bhai. Aur aapne sach bola."** (12) |
+| 46 | SG and Dhanji, two-shot | the stakes resolved | SG: **"Aap par dabaav tha, Dhanji bhai. Ab sach saamne hai. Baaki kanoon dekhega."** (13) |
+| 46b | the ghat steps: Dhanji hands Kanha back his fishing net and puts a hand on his shoulder; Kanha smiles | father and son | Dhanji: **"Tu sahi tha, beta. Main darr gaya tha."** (8) |
 | 47 | low tide near Bet Dwarka, morning: Kanha leads SG and Aparna across wet rocks to a big stone with holes | the real treasure | Kanha: **"Yahi hai, sahab. Bachpan se dekhta hoon."** (7) |
-| 48 | Aparna kneels, measures the stone anchor with a tape, delighted | the expert's word | Aparna: **"Patthar ka langar! Kanha, yeh hamare survey mein tumhare naam se darj hoga."** (13) |
+| 48 | Aparna kneels, measures the stone anchor with a tape, delighted | the expert's word | Aparna: **"Patthar ka langar! Ise becha nahi, padha jaata hai. Survey mein tumhare naam se darj hoga."** (16) |
 | 49 | underwater: Kanha in a mask swims with Aparna's divers along a line of stone blocks, sun rays | the wonder | none |
-| 50 | sunset at the ghat, temple flags, the sea | the truth | narration 5 |
+| 50 | sunset at the ghat, temple flags, the sea | the truth | narration 4 |
 | 51 | SG on the ghat writing in his notebook, Kanha beside him, slow push-in | the closing line | SG: **"Dwarka ka asli sona itihaas hai. Aur use bechna nahi, bachana hota hai."** (13) |
 | 52 | SG's phone buzzes: a video of a white figure on a fort wall at night, "20 lakh views"; he raises an eyebrow | the next film's hook (Bhangarh) | SG: **"Bhangarh ka bhoot... aur bees lakh views?"** (7) + end card |
 
 ## Narration (the female voice)
 0. "Kehte hain, samundar ke neeche ek nagri soi hai."
-1. "Gujarat ka Dwarka. Mahabharat ki katha kehti hai, Krishna ke jaane ke baad samundar ne yeh nagri dubo di."
-2. "Dwarka ke samundar mein 1983 se khoj chal rahi hai. Gotakhoron ko doobi deewaron ke nishaan aur sau se zyada patthar ke langar mile."
+1. "Mahabharat ki katha kehti hai, Krishna ke jaane ke baad samundar ne Dwarka dubo di."
+2. "1983 se khoj mein gotakhoron ko doobi deewarein aur sau se zyada patthar ke langar mile."
 3. "Ek sikka. Aur uske peeche, ek poora karobaar."
-4. "Kya Ekadashi par samundar sach mein sona dega? Ya aaj sach saamne aayega?"
-5. "Dwarka ke paas khoj aaj bhi jaari hai. In avshesh ki umar par vaigyanikon ki raay alag-alag hai. Katha katha hai, khoj khoj."
+4. "Dwarka mein khoj aaj bhi jaari hai. Avsheshon ki umar par vaigyanikon ki raay alag hai."
+
+## The edit plan, in seconds (each clip is made at 10 s and cut to these)
+Speech is never cut: a clip's seconds always hold its whole line plus a short pause; the rest of the 10 s is trimmed from the
+start and end (a walk-in, a pause), never from the middle of a sentence.
+- **Part 1** (title 3 s + clips + 3 s tease card) = **2:15**: 1: 5 · 2: 9 · 3: 7 · 4: 8 · 5: 6 · 6: 9 · 7: 8 · 8: 6 · 9: 8 · 10: 8 · 11: 9 · 12: 7 · 13: 7 · 14: 6 · 15: 9 · 16: 8 · 17: 9
+- **Part 2** (5 s recap + clips + 3 s tease card) = **2:17**: 18: 9 · 19: 7 · 20: 9 · 21: 8 · 22: 7 · 23: 7 · 24: 5 · 25: 5 · 26: 8 · 27: 8 · 28: 8 · 29: 6 · 30: 8 · 31: 6 · 32: 7 · 33: 6 · 34: 6 · 35: 9
+- **Part 3** (5 s recap + clips + 4 s end card) = **2:21**: 36: 8 · 37: 8 · 38: 7 · 39: 8 · 40: 6 · 41: 9 · 42: 7 · 43: 6 · 44: 8 · 45: 7 · 46: 8 · 46b: 6 · 47: 7 · 48: 9 · 49: 7 · 50: 7 · 51: 8 · 52: 6
+- **The long film** (one title, no recaps, one end card) = **6:37**.
+
+## Locked props and places (the same in every prompt)
+- **The coin**: round, thumb-sized, yellow brass, a flute and a peacock feather stamped on one face, uneven edge.
+- **The mould**: a broken grey clay mould, half a circle, the flute and feather pressed inside.
+- **The ghat**: Gomti ghat steps with the temple flags behind; Bhavesh's boat is white and blue with a red stripe; Kanha's boat is a
+  small faded green wooden boat; the drop spot is marked by Kanha's red cloth on a bamboo stick.
+- **The scale**: a small digital kitchen scale with a hook underneath, a glass of water, a thread; its display close-up is made as
+  its own clip (numbers only, no other text).
+- **Crowds**: kept at a distance or soft in focus; only the named pilgrims are seen close.
+- **Grade**: one warm daylight grade on land, one clear blue under water; brightness 115-125.
 
 ## The three parts (each replaces that day's SG-MYTH Short)
 - **Part 1** clips 1-17; **part 2** opens on "Pichhle bhaag mein: samundar ka sona, aur ek sikka jo zyada chamakta tha" and runs clips
@@ -131,7 +150,8 @@ dawn and "found" in front of pilgrims.
 - Gold is about 19.3 times as dense as water; brass about 8.4 to 8.7 (said as "unees guna" and "saade aath guna").
 - Bhavesh, Raju, Dhanji, Kanha, Dr Aparna and the fraud are fiction; no real person or real survey team member is named; the
   archaeologists and the police are shown doing their job; no faith is mocked (the fraud uses faith; the film respects it).
-- AI label on both platforms; music credited.
+- AI label on both platforms; music credited; the description says: "Kahani aur kirdaar kalpanik hain. Dr Aparna koi asli
+  vaigyanik nahi; Dwarka ki asli khoj ki jaankari ke liye ASI aur NIO ke prakashan dekhein."
 
 Sources: https://en.wikipedia.org/wiki/Shikaripura_Ranganatha_Rao · https://asi.nic.in/pages/Underwater-archaeology/HQ ·
 https://deshgujarat.com/2025/02/20/underwater-archaeology-wing-of-asi-begins-exploration-off-dwarka-coast/ ·
