@@ -1,0 +1,317 @@
+{
+ "channel": "sglearning",
+ "facts": [
+  {
+   "label": "official",
+   "number": 50000.0,
+   "quote": "Also, u/s 194A of the Income Tax Act, 1961 no Tax is Deducted at Source (TDS) on interest payment of up to ₹ 50,000 by the bank, post office or co-operative bank to a Senior Citizen.",
+   "source_date": "2026-05-29",
+   "source_name": "Income Tax Department",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9LgPOkK61MAg673QDYlTFw8p57xGU5DmPSo0P-5uXg94xSA-1GbD0PE2v0XRT-Q0nLatV6GtxzkqSj7UjZdBqzRu4aKl-hlJGGcTcTSheAwJO5yhjwdTHX3jTEMRNSYfYc9ku4yiKe0FKF7QXhs8xMfhDr_x1oR_FZTsCu4gTJBKF",
+   "text": "Under Section 194A of the Income Tax Act, banks and post offices do not deduct tax at source on annual interest payments of up to 50,000 INR made to a resident senior citizen.",
+   "unit": "INR"
+  },
+  {
+   "label": "reported",
+   "number": 10.0,
+   "quote": "This is called Tax deducted at Source and is presently fixed at 10% of the interest.",
+   "source_date": "2026-12-30",
+   "source_name": "Wikipedia",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNKIkwJV1_ulxLXCf2AKH0aVZX2o2QXHgNBiZ43MNkEr_NbksILz9VwqWswHvWv35fY0txVvHbjh1e-WRyXA_lJhZjCnsAzmK6TKO0EzzdEP1oHgbDpkQIV0nh-Ys7Nnmg",
+   "text": "Tax deduction at source on bank fixed deposit interest is charged at a baseline rate of 10 percent when the depositor provides a valid PAN.",
+   "unit": "pct"
+  },
+  {
+   "label": "official",
+   "number": 20.0,
+   "quote": "TDS rate may be charged according to the provisions of the Income-tax Act, 1961 [20% TDS rate in case of 'PANNOTAVBL'].",
+   "source_date": "2026-12-25",
+   "source_name": "Income Tax Department",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnA9juRvSAYxfvX0UKFRQs4tVrX81tDu5gWxG5lEDuvvH_kIqdZjHABvExUg2Sg-RKVjgnvgrLjSpFGN0-g-_uRTR7x84q1ZSUCt8j01eov8sgG8UGlnzewMtC8VMV9gjUvC3nj34IuXHzcBT8XlYBJ6QlVvM12ZX5bw==",
+   "text": "If a depositor fails to provide their PAN to the bank, tax deduction at source is deducted at a higher punitive rate of 20 percent.",
+   "unit": "pct"
+  },
+  {
+   "label": "official",
+   "number": 60.0,
+   "quote": "A Resident Individual less than 60 years or HUF or any other Person (other than Company / Firm) to Bank for not deducting TDS on Interest Income, if the income is below basic exemption limit.",
+   "source_date": "2026-07-09",
+   "source_name": "Income Tax Department",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFD-XVLXa2Vc2DyGlVFw5kUZaNLf3qpKrlzn2WY7fw9nL9t_v_D77x8XlgaegTyw1mvLybeOzU7154scORERGZLjnlLYhve4QzmFPkia7Aaw4oNYq-V7NSE3v2beCTg3VTBQTnl8pDhZGsTeNtMs3HUQbD_UsdKl_m_UZvn0JxYj0C5",
+   "text": "Form 15G is a self-declaration available to resident individuals aged under 60 years whose total income is below the taxable threshold to prevent TDS on bank interest.",
+   "unit": "years"
+  },
+  {
+   "label": "official",
+   "number": 60.0,
+   "quote": "Form 15H - Declaration to be made by a resident individual (who is 60 years age or more) claiming certain receipts without deduction of tax.",
+   "source_date": "2026-07-09",
+   "source_name": "Income Tax Department",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFD-XVLXa2Vc2DyGlVFw5kUZaNLf3qpKrlzn2WY7fw9nL9t_v_D77x8XlgaegTyw1mvLybeOzU7154scORERGZLjnlLYhve4QzmFPkia7Aaw4oNYq-V7NSE3v2beCTg3VTBQTnl8pDhZGsTeNtMs3HUQbD_UsdKl_m_UZvn0JxYj0C5",
+   "text": "Form 15H is a declaration that can be submitted to banks by resident individuals aged 60 years or more to receive deposit interest payments without TDS deduction.",
+   "unit": "years"
+  },
+  {
+   "label": "official",
+   "number": 50000.0,
+   "quote": "According to Section 80D of the Income Tax Act,1961 Senior Citizens may avail a higher deduction of up to ₹ 50,000 for payment of premium towards medical insurance policy.",
+   "source_date": "2026-05-29",
+   "source_name": "Income Tax Department",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9LgPOkK61MAg673QDYlTFw8p57xGU5DmPSo0P-5uXg94xSA-1GbD0PE2v0XRT-Q0nLatV6GtxzkqSj7UjZdBqzRu4aKl-hlJGGcTcTSheAwJO5yhjwdTHX3jTEMRNSYfYc9ku4yiKe0FKF7QXhs8xMfhDr_x1oR_FZTsCu4gTJBKF",
+   "text": "Senior citizen households can claim a medical insurance premium tax deduction of up to 50,000 INR under Section 80D alongside their deposit interest relief.",
+   "unit": "INR"
+  },
+  {
+   "label": "official",
+   "number": 75.0,
+   "quote": "Senior Citizen should be of age 75 years or above.",
+   "source_date": "2026-05-29",
+   "source_name": "Income Tax Department",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9LgPOkK61MAg673QDYlTFw8p57xGU5DmPSo0P-5uXg94xSA-1GbD0PE2v0XRT-Q0nLatV6GtxzkqSj7UjZdBqzRu4aKl-hlJGGcTcTSheAwJO5yhjwdTHX3jTEMRNSYfYc9ku4yiKe0FKF7QXhs8xMfhDr_x1oR_FZTsCu4gTJBKF",
+   "text": "Resident senior citizens aged 75 years and above who earn only pension and interest income from a specified bank are exempt from filing returns under Section 194P.",
+   "unit": "years"
+  },
+  {
+   "label": "reported",
+   "number": 50000.0,
+   "quote": "In the case of bank/post office deposits, for senior citizens, the threshold limit for interest income exemption is Rs 50,000, and for others, it is Rs 40,000",
+   "source_date": "2024-12-09",
+   "source_name": "Outlook Money",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEP5WyfKtQyTXXpN7mbzMWdfQY7rOJoD8qsCh5RLkyBCFfjkY5ves1uB55nw6lIAt37NY5IArQRalbAQH4JOomYuT4hNqt-j1rEgAlXNNCjKJ-0RtdPVK7gAWcmHZnnIHMvWp-ZOmZd-eK0VcUNHEbnzhNOEy3NrvHHUVrH7xSVLc7I2jePOMno0p0KkU47zqt3BxDv1FU=",
+   "text": "For senior citizens, the annual threshold limit for interest income exemption from TDS on bank and post office deposits is 50,000 INR.",
+   "unit": "INR"
+  },
+  {
+   "label": "reported",
+   "number": 10.0,
+   "quote": "The tax shall be deducted at the flat rate of 10 per cent if the aggregate of interest credited/paid exceeds the threshold limit during the Financial Year.",
+   "source_date": "2024-12-09",
+   "source_name": "Outlook Money",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEP5WyfKtQyTXXpN7mbzMWdfQY7rOJoD8qsCh5RLkyBCFfjkY5ves1uB55nw6lIAt37NY5IArQRalbAQH4JOomYuT4hNqt-j1rEgAlXNNCjKJ-0RtdPVK7gAWcmHZnnIHMvWp-ZOmZd-eK0VcUNHEbnzhNOEy3NrvHHUVrH7xSVLc7I2jePOMno0p0KkU47zqt3BxDv1FU=",
+   "text": "When total interest income crosses the exemption threshold, tax is deducted at source at a flat rate of 10 pct if PAN details are provided.",
+   "unit": "pct"
+  },
+  {
+   "label": "reported",
+   "number": 5000.0,
+   "quote": "Rs 5,000 in any cases other than (1) and (2).",
+   "source_date": "2020-12-29",
+   "source_name": "Razorpay Payroll",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2Dojs2XcLUtKZVbPMqOU3UgIg5oR16ZYSL5bS3tV2v3B1ftZqh_x_eoCYvfsXX1BFBqo2JB4Ln0CDwtqWZW92C2snOAydKG4-8RK8WpJVwd4viLJoC-eE1BKkFKtcPMokWCoTbO63N-tFNxMlmeN8grXyIkpH41b9lpbvq8SX-XZ-KZVYAAV_0P6Zu6DKH8f5-yQRLyfX",
+   "text": "For entities other than banks, co-operative societies, and post offices, TDS on interest is triggered once annual payments exceed 5,000 INR.",
+   "unit": "INR"
+  },
+  {
+   "label": "reported",
+   "number": 10000.0,
+   "quote": "Under Section 80TTA, individuals below the age of 60 years and Hindu Undivided Families (HUFs) are eligible for interest deductions up to ₹10,000 solely on savings accounts held in banks, co-operative banks, or post offices.",
+   "source_date": "2024-02-18",
+   "source_name": "Mint",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7-cZmxAAzXu0KWem79ZSo1yznIXAMDCtF3EngVWsSO3-JvoZjlv77CYmt4sKev6vIwTMqxgYlSr3ZeQHqvT_4U8mRlvei8CN-NBxPnh7UFBOkldr4cZxQi1--JSXgTgg9AOCgxUE2kab5YTOx-TUxj4A2mZ3ut7Z8aP2Q7m2YR_eyhWOXqZD9kHQjP43FPZBpAWEqysDWHeKF0zAAThBEsYPwP78Mk6_T0NGnzVJGnV2j70UwOBtnvwluBv6b1IGq_TSacr20GVyFfDbshEfnsYTsNSo9aA2_V-J4IVn3ydZdZs3DIpTrGoQ=",
+   "text": "Under Section 80TTA, taxpayers below 60 years of age can claim an interest deduction of up to 10,000 INR solely on savings accounts, excluding fixed deposits.",
+   "unit": "INR"
+  }
+ ],
+ "id": "2027-01-01-sglearning-short",
+ "ids": {
+  "budget": {
+   "day": "2026-12-30",
+   "drafts": 2,
+   "research": 1
+  },
+  "cost": {
+   "inr": 0.0,
+   "usd": 0.0,
+   "voice": 8
+  },
+  "drafts": 2
+ },
+ "kind": "short",
+ "publish_day": "2027-01-01",
+ "reasons": [
+  "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiY4NeGvsZN8J77mJKLXk, path: /v1/messages, type: invali",
+  "try 1: disclaimer: say it once in the middle, at the end of the scene that names the risk, never in the last two scenes; length: 94 words, allowed 200-330; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken",
+  "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiY4QvJ9FjSxqBBDC5bbu, path: /v1/messages, type: invali",
+  "waiting for the founder's moving clips until 31 Dec 18:30 UTC; then the scenes without a clip are painted once"
+ ],
+ "script": {
+  "captions": {
+   "instagram": {
+    "caption": "FD ke byaaj par bank tax kab kaat leta hai? Agar byaaj 40,000 ya senior citizens ke liye 50,000 se upar gaya, toh bank TDS kaat lega. PAN na hone par seedha 20 percent katata hai. Yeh investment advice nahi hai.\n\nUs bhai ko bhejo jo har saal chupchap FD karwa leta hai.",
+    "hashtags": [
+     "#IncomeTax",
+     "#PersonalFinanceIndia",
+     "#SeedhiBaat",
+     "#MoneyTipsHindi",
+     "#HinglishFinance",
+     "#LearningWithSG"
+    ]
+   },
+   "threads": {
+    "text": "FD ke byaaj par bank tax kab kaatta hai? 40,000 aur 50,000 ki limit ke baad 10% TDS lagta hai, aur bina PAN ke 20%! Kya aapne Form 15G ya 15H bhara? #IncomeTax #MoneyTipsHindi"
+   },
+   "youtube": {
+    "chapters": [],
+    "description": "FD ke byaaj par bank tax kab kaat leta hai? Jaaniye 40,000 aur 50,000 ki limit, aur bina PAN 20 percent ka nuksaan. Form 15G ya 15H se TDS kaise bachayein.\n\nShare karo us dost ko jo abhi bhi FD mein paisa rakhta hai.",
+    "tags": [
+     "FD TDS",
+     "Fixed Deposit Tax",
+     "Form 15G",
+     "Form 15H",
+     "Income Tax India",
+     "Senior Citizen FD",
+     "TDS Rules"
+    ],
+    "title": "FD interest TDS rule: 40,000 par kitna tax?"
+   }
+  },
+  "cards": [],
+  "carousel": false,
+  "end_question": "Yeh Papa ko bhejo, jo har saal chupchap FD renew kar dete hain.",
+  "hook": "FD ke byaaj par bank tax kab kaat leta hai?",
+  "scenes": [
+   {
+    "facts_used": [
+     1,
+     7
+    ],
+    "label": "hook",
+    "visual": {
+     "card": null,
+     "prompt": "A close-up shot of a printed bank fixed deposit certificate on a wooden table, showing an official stamp and figures, bathed in warm morning sunlight.",
+     "type": "art"
+    },
+    "vo": "FD ke byaaj par bank tax kab kaat leta hai? Bahut se log sochte hain, FD ka byaaj poora unka hota hai. Sach yeh hai ki bank pehle hi tax kaat leta hai."
+   },
+   {
+    "facts_used": [
+     0,
+     7
+    ],
+    "label": "threshold",
+    "visual": {
+     "card": null,
+     "prompt": "PAPA in a crisp white kurta sitting on a sofa, looking at a passbook with a confused expression, pointing at a deduction entry.",
+     "type": "art"
+    },
+    "vo": "Kahaani shuru hoti hai ek simple niyam se. Saal ka kul FD byaaj 40,000 rupaye se upar gaya? Toh bank turant TDS kaatna shuru kar deta hai. Senior citizens ke liye yeh limit 50,000 rupaye hai."
+   },
+   {
+    "facts_used": [
+     1,
+     8
+    ],
+    "label": "rate_with_pan",
+    "visual": {
+     "card": null,
+     "prompt": "BANK UNCLE behind a modern wooden counter in a bank branch, calmly stamping documents with an ink pad.",
+     "type": "art"
+    },
+    "vo": "TDS ka matlab hai, aamdani milne se pehle kata hua tax. Valid PAN card hone par bank 10 percent tax kaatta hai. Yeh kata paisa seedha Income Tax department ko jaata hai."
+   },
+   {
+    "facts_used": [
+     2
+    ],
+    "label": "penalty_rate",
+    "visual": {
+     "card": null,
+     "prompt": "surprised",
+     "type": "avatar"
+    },
+    "vo": "Asli nuksaan tab hota hai jab PAN link na ho. Bank 10 percent nahi, balki seedha 20 percent tax kaatta hai. Kamaya hua byaaj pal bhar mein kam ho jaata hai. Yeh investment advice nahi hai."
+   },
+   {
+    "facts_used": [
+     3,
+     4
+    ],
+    "label": "forms_intro",
+    "visual": {
+     "card": null,
+     "prompt": "A clean official income tax declaration form lying on an office desk beside a blue ballpoint pen and reading glasses.",
+     "type": "art"
+    },
+    "vo": "Lekin kya is tax ko poori tarah roka ja sakta hai? Agar saalana aamdani tax ki chhoot ke andar aati hai. Toh aap bank ko ek simple declaration form de sakte hain."
+   },
+   {
+    "facts_used": [
+     3,
+     4
+    ],
+    "label": "form_types",
+    "visual": {
+     "card": null,
+     "prompt": "PAPA standing beside SG in a bright room, both looking over financial papers with calm understanding.",
+     "type": "art"
+    },
+    "vo": "Umar 60 saal se kam hai, toh Form 15G bhariye. Senior citizens, jinki umar 60 saal ya upar hai, Form 15H denge. Yeh form batata hai ki aapka koi tax nahi banta."
+   },
+   {
+    "facts_used": [
+     3,
+     4
+    ],
+    "label": "how_to_submit",
+    "visual": {
+     "card": null,
+     "prompt": "A laptop screen displaying an online banking portal with a green tick mark next to a submitted form.",
+     "type": "art"
+    },
+    "vo": "Yeh form saal ke shuru mein hi jama karna padta hai. Form aate hi bank byaaj se ek rupaya bhi nahi kaatega. Net banking ya bank branch jakar yeh aasaani se ho jaata hai."
+   },
+   {
+    "facts_used": [
+     7
+    ],
+    "label": "closing_action",
+    "visual": {
+     "card": null,
+     "prompt": "end_smile",
+     "type": "avatar"
+    },
+    "vo": "Toh kya aapke bank ne bhi FD byaaj par TDS kaat liya? Aaj hi apna interest certificate check kijiye, aur apna paisa bachaiye."
+   }
+  ],
+  "thumbnail": {
+   "name": "FD TAX",
+   "name_hi": "एफडी टैक्स",
+   "scene": "A large printed bank fixed deposit certificate with a sharp red scissors slicing across the interest amount, surrounded by Indian rupee coins.",
+   "words": [
+    "40,000",
+    "TRAP"
+   ],
+   "words_hi": [
+    "40,000",
+    "ट्रैप"
+   ]
+  },
+  "title": "FD byaaj par *TDS* kab lagta hai? 🏦"
+ },
+ "status": "voiced",
+ "timings": [],
+ "topic": {
+  "allowed_sources": [
+   "rbi.org.in",
+   "incometax.gov.in",
+   "cibil.com",
+   "transunioncibil.com",
+   "economictimes.indiatimes.com",
+   "livemint.com",
+   "business-standard.com",
+   "a bank's own page"
+  ],
+  "follows": "The founder's choice (30 Dec 2026: 'Approved all 4 topics', on Claude's proposals for the empty slots).",
+  "hooks": [],
+  "id": "founder-2027-01-01-sglearning-short-fd-tds",
+  "locked": true,
+  "summary": "Money Short in Hinglish (rule B): TDS on FD interest in India: the yearly interest threshold above which the bank deducts TDS (current limits for senior and other citizens), the rate with and without PAN, and how Form 15G or 15H stops it when total income is below the taxable limit; the viewer's own FD. Current rules only, from the Income Tax Department or reliable finance news.",
+  "target_minutes": null,
+  "title": "FD ke byaaj par bank tax kab kaatta hai?",
+  "viral": true,
+  "voice": "voice_7o0kddoq6q2z",
+  "weekly": true
+ },
+ "updated": "2026-12-30T14:25:32+00:00",
+ "writer": "gemini"
+}
