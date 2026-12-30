@@ -49,65 +49,65 @@ Narration: the Shorts' female voice (founder, 30 Dec).
 | # | Who / where / camera | Action and result | Line (who) |
 |---|---|---|---|
 | 1 | night, the fort wall from outside, wide, moon | a white figure in a sari glides along the dark rampart (cold open) | none (bass hit) |
-| 2 | SG's study, night, close on his face lit by his phone | he watches a video, frowns | SG: **"Bhangarh ka bhoot... bees lakh views. Ajeeb hai, bhoot ko views ki kya zaroorat?"** (13) |
+| 2 | SG's study, night, close on his face lit by his phone | he watches a video, frowns | SG: **"Bhangarh ka bhoot... bees lakh views. Ajeeb hai, bhoot ko views ki kya zaroorat?"** (14) |
 | 3 | same, over the shoulder; he grabs the jacket, bag, torch | he zooms the phone, then stands up and leaves | SG: **"Har raat gyarah baje, ek hi deewar par. Bhoot bhi time table se chalta hai?"** (15) |
 | 4 | day, drone over the ruins: bazaar, temples, palace on the hill, a jeep on the road | arrival | narration 1 |
 | 5 | the gate, low angle, SG walks in slow motion (hero entry); Vicky jumps in smiling with his gimbal | the friendly guide | Vicky: **"Welcome sahab! Main Vicky, yahan ka number one guide. Night ghost tour, sirf paanch sau!"** (15) |
-| 6 | the ruined bazaar street, tracking, both walking | SG asks, Vicky laughs | SG: **"Raat ko andar jaana mana hai na?"** Vicky: **"Andar nahi sahab, bahar se. Bhoot wahin dikhta hai."** (15) |
+| 6 | the ruined bazaar street, tracking, both walking | SG asks, Vicky laughs | SG: **"Raat ko andar jaana mana hai na?"** Vicky: **"Andar nahi sahab, bahar se. Bhoot wahin dikhta hai."** (16) |
 | 7 | Vicky points up at the palace, lowers his voice, close | the warning | Vicky: **"Mera video dekha? Bees lakh log. Raat ko andar mat jaana sahab, jo gaya, nahi lauta."** (16) |
 | 8 | the small temple by the gate, Pujari Ramdas lights a lamp, SG joins his hands | the legend keeper | Pujari: **"Bhangarh ka shraap dekhne aaye ho, beta? Pehle kahani suno."** (10) |
 | 9 | legend picture, warm sepia: an ascetic meditating in a hut on a hill, a palace's shadow creeps over it | lok-katha 1 | narration 2 |
 | 10 | legend picture: a princess at a palace window; a dark hand pours a potion into a bowl of oil; a boulder rolls | lok-katha 2 | narration 3 |
-| 11 | back at the temple, Pujari close, the lamp flickers | the turn | Pujari: **"Kahaniyan purani hain, beta. Par pichhle mahine se raat ko deewar par kuch chalta hai."** (16) |
-| 12 | SG on the temple steps writing in his notebook, close | his doubt | SG: **"Kahaniyan sadiyon purani. Video sirf ek mahina purana. Is mahine kya badla?"** (11) |
-| 13 | a temple courtyard, Meera counting carvings with a clipboard, worried; SG walks up | the ally | Meera: **"Aap SG ho na? Main Meera, yahan ki dekh-rekh karti hoon. Aapko kuch dikhana hai."** (15) |
-| 14 | a gap in the temple wall where a carved panel was, fresh chisel marks, over her shoulder | the loss | Meera: **"Yahan Ganesh ji ki patthar ki murti thi. Teen hafte pehle gayab."** SG: **"Report?"** (12) |
-| 15 | Meera close, tired | why nobody acted | Meera: **"Report likhi. Par koi gawah nahi. Raat ko yahan koi aata hi nahi."** (12) |
-| 16 | extreme close: SG's fingertips on the chisel marks, fresh stone dust | the first clue (insert) | SG: **"Yeh chheni ke nishaan hain. Bhoot chheni nahi chalate."** (8) |
-| 17 | Meera and SG, two-shot | the link | Meera: **"Teen jagah se patthar gayab hain. Har baar usi raat, jab naya video aata hai."** (14) |
-| 18 | SG looks up at the far back wall, wind, low angle | he understands | SG: **"Toh bhoot darata hai... aur koi chura ke le jaata hai."** (10) |
-| 19 | on a wall top far away: only a hand with a silver ring and a leather sleeve holding a phone filming them | the villain, unseen | a man's voice: **"Aaj raat gyarah baje. Truck tayyar rakhna."** (6) |
-| 20 | sunset at the gate; Meera blows a whistle, the gate closes; SG looks back at the darkening fort | part 1 cliffhanger | Meera: **"Suraj dhal gaya. Ab andar koi nahi jaa sakta."** SG: **"Andar nahi. Hum bahar se dekhenge."** (14) + narration 4 |
+| 11 | back at the temple, Pujari close, the lamp flickers | the turn | Pujari: **"Kahaniyan purani hain, beta. Par pichhle mahine se raat ko deewar par kuch chalta hai."** (15) |
+| 12 | SG on the temple steps writing in his notebook, close | his doubt | SG: **"Kahaniyan sadiyon purani. Video sirf ek mahina purana. Is mahine kya badla?"** (12) |
+| 13 | a temple courtyard, Meera counting carvings with a clipboard, worried; SG walks up | the ally | Meera: **"Aap SG ho na? Main Meera, yahan ki dekh-rekh karti hoon. Aapko kuch dikhana hai."** (16) |
+| 14 | a gap in the temple wall where a carved panel was, fresh chisel marks, over her shoulder | the loss | Meera: **"Yahan Ganesh ji ki patthar ki murti thi. Teen hafte pehle gayab."** SG: **"Report?"** (13) |
+| 15 | Meera close, tired | why nobody acted | Meera: **"Report likhi. Par koi gawah nahi. Raat ko yahan koi aata hi nahi."** (13) |
+| 16 | extreme close: SG's fingertips on the chisel marks, fresh stone dust | the first clue (insert) | SG: **"Yeh chheni ke nishaan hain. Bhoot chheni nahi chalate."** (9) |
+| 17 | Meera and SG, two-shot | the link | Meera: **"Teen jagah se patthar gayab hain. Har baar usi raat, jab naya video aata hai."** (15) |
+| 18 | SG looks up at the far back wall, wind, low angle | he understands | SG: **"Toh bhoot darata hai... aur koi chura ke le jaata hai."** (11) |
+| 19 | on a wall top far away: only a hand with a silver ring and a leather sleeve holding a phone filming them | the villain, unseen | a man's voice: **"Aaj raat gyarah baje. Truck tayyar rakhna."** (7) |
+| 20 | sunset at the gate; Meera blows a whistle, the gate closes; SG looks back at the darkening fort | part 1 cliffhanger | Meera: **"Suraj dhal gaya. Ab andar koi nahi jaa sakta."** SG: **"Andar nahi. Hum bahar se dekhenge."** (15) + narration 4 |
 
 ### Part 2 (clips 21-36, about 2:20): "Deewar par kaun chalta hai?"
 | # | Who / where / camera | Action and result | Line (who) |
 |---|---|---|---|
 | 21 | a roadside dhaba behind the fort, night, a laptop; SG plays the video frame by frame | the clue in the video | SG: **"Yeh dekho, Meera. Bhoot ke peeche sadak par... ek truck ki batti."** (12) |
-| 22 | Meera leans in, close on both faces lit by the screen | the second link | Meera: **"Aur har video mein bhoot isi kone par rukta hai."** SG: **"Wahi kona, jahan se patthar gaye."** (14) |
-| 23 | outside the back wall, torchlight on the top stones | the rope groove | SG: **"Rassi ka taaza nishaan. Kuch bhaari yahan se neeche utaara gaya."** (10) |
+| 22 | Meera leans in, close on both faces lit by the screen | the second link | Meera: **"Aur har video mein bhoot isi kone par rukta hai."** SG: **"Wahi kona, jahan se patthar gaye."** (16) |
+| 23 | outside the back wall, torchlight on the top stones | the rope groove | SG: **"Rassi ka taaza nishaan. Kuch bhaari yahan se neeche utaara gaya."** (11) |
 | 24 | five quick close-ups: white cloth on a thorn bush, tyre marks in sand, a coiled thin wire, a pulley wheel, a cigarette | the inserts | none |
-| 25 | SG holds the white cloth to his torch | the ghost's sari | SG: **"Bhoot ki sari... aur is par motor ka grease laga hai."** (10) |
-| 26 | Meera and SG, two-shot | the plan | Meera: **"Police ko bata dein?"** SG: **"Unhe saboot chahiye. Aaj raat saboot milega."** (10) |
-| 27 | a small police post, Inspector Rathore with tea, sceptical | the doubter | Rathore: **"Bhoot ki report likhoon, SG sahab?"** SG: **"Gyarah baje, peeche ki deewar. Bas aa jaiye."** (13) |
-| 28 | Rathore puts the glass down, stands | the law | Rathore: **"Theek hai. Lekin andar koi nahi jaayega. Kanoon sabke liye ek."** (10) |
-| 29 | 10:55 pm, outside the back wall: SG, Meera and Rathore crouch behind a ruined wall, moon | the wait | Meera: **"Agar sach mein bhoot hua?"** SG: **"Toh pehli baar kisi bhoot se haath milaunga."** (12) |
+| 25 | SG holds the white cloth to his torch | the ghost's sari | SG: **"Bhoot ki sari... aur is par motor ka grease laga hai."** (11) |
+| 26 | Meera and SG, two-shot | the plan | Meera: **"Police ko bata dein?"** SG: **"Unhe saboot chahiye. Aaj raat saboot milega."** (11) |
+| 27 | a small police post, Inspector Rathore with tea, sceptical | the doubter | Rathore: **"Bhoot ki report likhoon, SG sahab?"** SG: **"Gyarah baje, peeche ki deewar. Bas aa jaiye."** (14) |
+| 28 | Rathore puts the glass down, stands | the law | Rathore: **"Theek hai. Lekin andar koi nahi jaayega. Kanoon sabke liye ek."** (11) |
+| 29 | 10:55 pm, outside the back wall: SG, Meera and Rathore crouch behind a ruined wall, moon | the wait | Meera: **"Agar sach mein bhoot hua?"** SG: **"Toh pehli baar kisi bhoot se haath milaunga."** (13) |
 | 30 | the rampart, wide: the white figure glides along the top, its light glowing | the big moment | none (shriek, bass hit) |
-| 31 | Rathore close, his tea-time smile gone | fear | Rathore: **"Hey Bhagwan... yeh toh sach mein hai!"** (6) |
+| 31 | Rathore close, his tea-time smile gone | fear | Rathore: **"Hey Bhagwan... yeh toh sach mein hai!"** (7) |
 | 32 | SG with binoculars, then his view: under the figure a thin wire glints | how | SG: **"Bhoot ke pair nahi... par uske neeche taar hai."** (9) |
 | 33 | his view pans down: on the outside of the wall two masked men lower a carved stone panel on ropes to a dark truck | the theft | SG: **"Wahan dekhiye. Bhoot upar, chor neeche."** (6) |
 | 34 | close: a hand with the silver ring on the truck's steering wheel, a leather sleeve | the planted clue returns | none |
 | 35 | Rathore starts up; SG raises a hand | the turn | SG: **"Ruko. Unhe poora saaman truck mein rakhne do."** Rathore: **"Kyun?"** (9) |
-| 36 | SG close, calm | part 2 cliffhanger | SG: **"Taaki kal koi na kahe, bhoot le gaya."** (7) + narration 5 |
+| 36 | SG close, calm | part 2 cliffhanger | SG: **"Taaki kal koi na kahe, bhoot le gaya."** (8) + narration 5 |
 
 ### Part 3 (clips 37-52, about 2:30): "Bhoot ka darr, sabse sasta pehredaar"
 | # | Who / where / camera | Action and result | Line (who) |
 |---|---|---|---|
 | 37 | the men finish loading; one pulls the wire; the "ghost" zips back to a corner | the trick shown | none |
-| 38 | close on the dummy: a white sari on a bamboo frame, a small battery light inside, hanging from a pulley | how, in full | Meera: **"Yeh toh putla hai! Batti wala putla."** (6) |
-| 39 | Rathore on his radio; on the road police jeeps switch on their lights | the trap | Rathore: **"Saari gaadiyaan, peeche wali sadak. Abhi."** (5) |
+| 38 | close on the dummy: a white sari on a bamboo frame, a small battery light inside, hanging from a pulley | how, in full | Meera: **"Yeh toh putla hai! Batti wala putla."** (7) |
+| 39 | Rathore on his radio; on the road police jeeps switch on their lights | the trap | Rathore: **"Saari gaadiyaan, peeche wali sadak. Abhi."** (6) |
 | 40 | the truck's engine starts; jeeps block the road; the masked men drop the ropes and run into the dark | the chase (no SG) | a man: **"Police! Bhaago!"** (2) |
-| 41 | headlights on the cabin; the door opens; Vicky steps down, hands up, a nervous smile | the villain revealed | Vicky: **"Arre Inspector sahab, main toh ghost tour ki shooting kar raha tha."** (11) |
+| 41 | headlights on the cabin; the door opens; Vicky steps down, hands up, a nervous smile | the villain revealed | Vicky: **"Arre Inspector sahab, main toh ghost tour ki shooting kar raha tha."** (12) |
 | 42 | Rathore pulls back the truck's tarpaulin: carved panels in sacks, the Ganesh panel on top; Meera gasps | the proof | Meera: **"Ganesh ji! Teenon murtiyan yahin hain."** (6) |
 | 43 | SG alone in the headlights, slow motion, holding the white cloth (no Vicky in the shot) | the hero's line | SG: **"Video se darr bika. Darr se raat khaali hui. Aur khaali raat mein murtiyan."** (14) |
 | 44 | Vicky alone, close, a bitter smile | the villain's line | Vicky: **"Bhoot ka darr sabse sasta pehredaar hai. Na tankhwah, na chhutti."** (11) |
-| 45 | Rathore handcuffs Vicky (no SG) | the defeat | Vicky: **"Bees lakh log mere bhoot par yakeen karte the!"** Rathore: **"Ab jail mein yakeen dilaana."** (13) |
-| 46 | Meera and SG at the truck, two-shot | thanks | Meera: **"Teen hafte main akeli thi. Shukriya, SG."** SG: **"Shukriya aapka. Aapne ginti rakhi, chori pakdi gayi."** (14) |
+| 45 | Rathore handcuffs Vicky (no SG) | the defeat | Vicky: **"Bees lakh log mere bhoot par yakeen karte the!"** Rathore: **"Ab jail mein yakeen dilaana."** (14) |
+| 46 | Meera and SG at the truck, two-shot | thanks | Meera: **"Teen hafte main akeli thi. Shukriya, SG."** SG: **"Shukriya aapka. Aapne ginti rakhi, chori pakdi gayi."** (15) |
 | 47 | dawn at the gate: police and ASI men carry the Ganesh panel in; Pujari waits with a lamp | home again | Pujari: **"Bhagwan ghar laut aaye. Ab bhoot ka kya hoga, beta?"** (10) |
 | 48 | SG and Pujari, warm light | the moral | SG: **"Bhoot rahega, Pujari ji, kahaniyon mein. Bas ab uske naam par chori nahi hogi."** (14) |
 | 49 | Meera sets the panel back in its niche, sunlight through the arch | the payoff | none |
 | 50 | sunrise drone over the ruins | the truth | narration 6 |
-| 51 | SG walks out of the gate writing in his notebook, slow push-in | the closing line | SG: **"Har raaz mein ek insaan hota hai. Is baar, woh views gin raha tha."** (13) |
-| 52 | SG's phone buzzes: a message from no name; he raises an eyebrow | next film's hook | SG: **"Phir se bina naam ka message."** (5) + end card |
+| 51 | SG walks out of the gate writing in his notebook, slow push-in | the closing line | SG: **"Har raaz mein ek insaan hota hai. Is baar, woh views gin raha tha."** (14) |
+| 52 | SG's phone buzzes: a message from no name; he raises an eyebrow | next film's hook | SG: **"Phir se bina naam ka message."** (6) + end card |
 
 ## Narration (the female voice)
 1. "Rajasthan ke Alwar zile mein Bhangarh ka qila. Kehte hain, suraj dhalne ke baad yahan koi nahi rukta."
