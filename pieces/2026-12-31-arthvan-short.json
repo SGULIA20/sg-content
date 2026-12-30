@@ -40,7 +40,7 @@
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
+   "inr": 27.0,
    "usd": 0.0,
    "voice": 12
   },
@@ -54,7 +54,8 @@
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiVcsorR3EFs2r6wH3Dfx, path: /v1/messages, type: invali",
   "try 2: length: 159 words, allowed 170-300; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken",
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiVcwWAu4y3WESUoTMCTA, path: /v1/messages, type: invali",
-  "waiting for the founder's moving clips until 30 Dec 18:30 UTC; then the scenes without a clip are painted once"
+  "waiting for the founder's moving clips until 30 Dec 18:30 UTC; then the scenes without a clip are painted once",
+  "no picture in the reply: {\"candidates\": [{\"content\": {}, \"finishReason\": \"IMAGE_SAFETY\", \"index\": 0, \"finishMessage\": \"Unable to show the generated image. The image was filtered out because it violated Google's [Generative AI"
  ],
  "script": {
   "captions": {
@@ -252,7 +253,7 @@
   },
   "title": "Pair chhoone ki *parampara* kahan se aayi? 🤯"
  },
- "status": "voiced",
+ "status": "failed-art",
  "timings": [],
  "topic": {
   "allowed_sources": [
@@ -277,6 +278,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-29T07:30:36+00:00",
+ "updated": "2026-12-30T20:33:42+00:00",
  "writer": "gemini"
 }
