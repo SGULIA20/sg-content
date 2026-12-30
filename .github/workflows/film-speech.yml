@@ -1,0 +1,36 @@
+name: film-speech
+
+# Write down what is said in a film's sound, with word times, so captions and lip-sync can be checked (founder, 30 Dec 2026:
+# "Yes add the speech check and run it"). Input: one or more films/<id>/check/*.mp3, separated by spaces.
+on:
+  workflow_dispatch:
+    inputs:
+      files:
+        description: 'films/<id>/check/<name>.mp3 (space separated)'
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  speech:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pip install -r requirements.txt && pip install openai-whisper
+      - name: Transcribe
+        env:
+          FILES: ${{ github.event.inputs.files }}
+        run: python scripts/film_speech.py $FILES
+      - name: Save it
+        if: always()
+        run: |
+          git config user.name "sg-content-bot"; git config user.email "sg-content-bot@users.noreply.github.com"
+          python -m engine.gitsync "film-speech: transcripts [skip ci]" films
