@@ -1,7 +1,86 @@
 {
  "week_of": "2026-12-30",
  "generated": "2026-12-30T06:19:59+00:00",
- "entries": {},
+ "entries": {
+  "2027-01-02-arthvan-long": {
+   "id": "founder-2027-01-02-arthvan-long-roopkund",
+   "title": "Roopkund: kankalon wali jheel ka raaz",
+   "summary": "Roopkund, the 'skeleton lake' at about 5,000 m in Uttarakhand: hundreds of human skeletons; the old stories (a royal pilgrimage, a hailstorm, Nanda Devi's anger) told as legend; then what science found: the 2019 DNA study showing groups who died about 1,000 years apart, including people with eastern Mediterranean ancestry. Legend kept apart from evidence; nothing mocked.",
+   "hooks": [],
+   "weekly": true,
+   "viral": true,
+   "locked": true,
+   "follows": "The founder's choice (30 Dec 2026: 'Approved all 4 topics', on Claude's proposals for the empty slots).",
+   "allowed_sources": [
+    "en.wikipedia.org",
+    "britannica.com",
+    "asi.nic.in",
+    "nature.com",
+    "smithsonianmag.com",
+    "nationalgeographic.com",
+    "a university or museum page"
+   ]
+  },
+  "2027-01-02-arthvan-short": {
+   "id": "founder-2027-01-02-arthvan-short-khajuraho",
+   "title": "Khajuraho ke 85 mein se sirf 25 mandir kyun bache?",
+   "summary": "Khajuraho, Madhya Pradesh: the Chandela temples, about 85 said to have been built and about 25 standing today; why so many were lost (time, neglect, the jungle) and how they were rediscovered in the 19th century; UNESCO World Heritage Site. Told with respect; claims only from the sources.",
+   "hooks": [],
+   "weekly": true,
+   "viral": true,
+   "locked": true,
+   "follows": "The founder's choice (30 Dec 2026: 'Approved all 4 topics', on Claude's proposals for the empty slots).",
+   "allowed_sources": [
+    "en.wikipedia.org",
+    "britannica.com",
+    "asi.nic.in",
+    "nature.com",
+    "smithsonianmag.com",
+    "nationalgeographic.com",
+    "a university or museum page"
+   ]
+  },
+  "2027-01-01-sglearning-short": {
+   "id": "founder-2027-01-01-sglearning-short-fd-tds",
+   "title": "FD ke byaaj par bank tax kab kaatta hai?",
+   "summary": "Money Short in Hinglish (rule B): TDS on FD interest in India: the yearly interest threshold above which the bank deducts TDS (current limits for senior and other citizens), the rate with and without PAN, and how Form 15G or 15H stops it when total income is below the taxable limit; the viewer's own FD. Current rules only, from the Income Tax Department or reliable finance news.",
+   "hooks": [],
+   "weekly": true,
+   "viral": true,
+   "locked": true,
+   "follows": "The founder's choice (30 Dec 2026: 'Approved all 4 topics', on Claude's proposals for the empty slots).",
+   "allowed_sources": [
+    "rbi.org.in",
+    "incometax.gov.in",
+    "cibil.com",
+    "transunioncibil.com",
+    "economictimes.indiatimes.com",
+    "livemint.com",
+    "business-standard.com",
+    "a bank's own page"
+   ]
+  },
+  "2027-01-02-sglearning-short": {
+   "id": "founder-2027-01-02-sglearning-short-late-emi",
+   "title": "Ek EMI late hui toh CIBIL kitna girta hai?",
+   "summary": "Money Short in Hinglish (rule B): what one late or missed EMI does to a credit score in India: when lenders report it, how long the record stays, how much it can hurt future loans and interest rates, and what the borrower can do (pay fast, check the report, dispute errors). Figures only from TransUnion CIBIL, RBI or reliable finance news; never a guaranteed number of points.",
+   "hooks": [],
+   "weekly": true,
+   "viral": true,
+   "locked": true,
+   "follows": "The founder's choice (30 Dec 2026: 'Approved all 4 topics', on Claude's proposals for the empty slots).",
+   "allowed_sources": [
+    "rbi.org.in",
+    "incometax.gov.in",
+    "cibil.com",
+    "transunioncibil.com",
+    "economictimes.indiatimes.com",
+    "livemint.com",
+    "business-standard.com",
+    "a bank's own page"
+   ]
+  }
+ },
  "notes": [
   "sglearning: Claude could not propose topics (400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgr); the banks fill the week",
   "2027-01-01-sglearning-short: no trending topic found; the slot is left empty, never filled from the old banks",
