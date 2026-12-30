@@ -179,13 +179,33 @@
    "drafts": 1,
    "research": 1
   },
-  "drafts": 1
+  "cost": {
+   "inr": 90.0,
+   "usd": 0.0,
+   "voice": 65
+  },
+  "drafts": 1,
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Hitman"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 21,
+   "photos": 0,
+   "repainted": [],
+   "seconds": []
+  },
+  "seconds": [],
+  "sound": "track"
  },
  "kind": "long",
  "publish_day": "2026-12-31",
  "reasons": [
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiSMHhE6VeWwxzHNDFV72, path: /v1/messages, type: invali",
-  "script written; waiting for the founder's yes until 30 Dec 07:30 UTC, then it is voiced and painted as written"
+  "script written; waiting for the founder's yes until 30 Dec 07:30 UTC, then it is voiced and painted as written",
+  "duration: 488.9s, allowed 490-910s"
  ],
  "script": {
   "captions": {
@@ -1070,8 +1090,74 @@
   },
   "title": "Bermuda Triangle: Samundar Ka Sabse Bada Rahasya Ya Banayi Hui Kahani?"
  },
- "status": "written",
- "timings": [],
+ "status": "qa_failed",
+ "timings": [
+  0.0,
+  8.253,
+  17.035,
+  24.283,
+  31.394,
+  39.065,
+  46.117,
+  52.75,
+  59.772,
+  66.821,
+  74.006,
+  82.306,
+  89.662,
+  96.866,
+  104.027,
+  110.125,
+  118.795,
+  126.301,
+  134.745,
+  142.536,
+  150.822,
+  158.357,
+  165.606,
+  172.101,
+  179.059,
+  185.838,
+  193.145,
+  201.173,
+  207.8,
+  214.714,
+  222.372,
+  228.83,
+  235.837,
+  242.863,
+  250.308,
+  259.063,
+  266.674,
+  275.98,
+  282.146,
+  289.378,
+  296.944,
+  303.171,
+  310.681,
+  318.503,
+  325.885,
+  333.151,
+  340.323,
+  347.858,
+  354.978,
+  363.0,
+  370.505,
+  379.181,
+  386.961,
+  394.277,
+  402.456,
+  410.003,
+  417.228,
+  424.411,
+  433.266,
+  440.844,
+  448.514,
+  456.84,
+  463.35,
+  471.252,
+  479.11
+ ],
  "topic": {
   "allowed_sources": [
    "asi.nic.in",
@@ -1094,8 +1180,9 @@
   "target_minutes": 14,
   "title": "Bermuda Triangle: Samundar ka sabse bada rahasya ya ek banayi hui kahani?",
   "viral": true,
+  "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-27T14:02:46+00:00",
+ "updated": "2026-12-30T14:12:32+00:00",
  "writer": "gemini"
 }
