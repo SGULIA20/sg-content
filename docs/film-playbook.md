@@ -54,12 +54,27 @@ Rules for the table:
 - **Truth card** (4 s) before the end when history is involved; **end card** with the next episode's name.
 - **File**: under 3 minutes, about 3.5 Mbps (a crf-19 file with grain was 243 MB and would not open on his phone).
 
+## 5b. Every prompt file carries the effects (founder rule, 30 Dec 2026: "pls make this as rule")
+No film's prompts go to the founder without all of these:
+1. The **cinematic block** pasted at the top of each day's chat: vertical 9:16, photoreal, starts and ends in motion, one big physical
+   moment per clip, bold camera moves (crash zoom, whip pan, low-angle tracking, orbit, drone sweep), slow motion at the peak, loud
+   real sound for every action, no music, no text, bright faces readable on a phone.
+2. A **"Camera and sound:"** line in every clip prompt (no two clips in a row with the same framing).
+3. **Chained clips**: attach each clip's last frame as the start of the next.
+4. A **hero entry** for SG in slow motion, and a **crash zoom** on each clue.
+5. An **edit effects** section (section 5): cold open, 1-2 s cuts in action, speed ramps, whooshes, white flash on reveals, a second
+   of silence before the big reveal, gold-word captions, one ducked music track.
+6. A **test day** first: the face pictures plus 5 hard clips, checked before the rest are made.
+
 ## 6. Gemini limits we learned
 - It refuses a real person's avatar (SG) in a **fight, a threat or a face-off**: such action happens to objects or to other characters,
   with SG out of the shot (the wall falls, the rope pulls the rig down, villagers surround the villain).
 - **12 clips a day**; a busy spell slows clips; at about 80% use it stops until the reset time.
 - Make every recurring character's **face picture first** and attach it whenever they appear (Lakhan); keep costumes in the identity
-  block word for word (SG: olive field jacket, striped shirt, shoulder bag, torch; check the shirt, it drifted to a T-shirt once).
+  block word for word, and check it in every clip (in Kuldhara the shirt drifted to a T-shirt once).
+- **SG wears a new look for every new film** (founder, 30 Dec 2026), the same inside one film and its parts. Make an "SG <film>"
+  full-length picture first from his face picture and attach it, not an older look, to every SG clip. Kuldhara: olive field jacket,
+  striped shirt, shoulder bag, torch. Dwarka: sky-blue linen shirt, beige trousers, tan sling bag, aviator sunglasses.
 - **Listen to the Hindi** in every clip: the audio can drift from the prompt.
 
 ## 7. Facts and labels

@@ -17,6 +17,9 @@ Make each as a photoreal portrait, chest up, bright natural daylight, plain sea-
 5. **Raju**: an Indian workshop helper, about 25, lean, a grey vest, a cloth tied on his head, a soot-stained leather apron with burn
    marks, nervous eyes.
 Save all five and SG's own picture; attach the right ones to every clip they appear in.
+6. **SG's Dwarka look** (founder, 30 Dec 2026: SG's clothes change with every new film): attach SG's own face picture and make
+   him full length on the Dwarka ghat in bright daylight: a sky-blue linen shirt with the sleeves rolled up, beige cotton trousers, a tan leather sling bag across the chest, aviator sunglasses hooked on the shirt, a small notebook; brown sandals. Save it as "SG Dwarka" and attach it, not the
+   old jacket picture, to every SG clip, so Gemini does not bring back the olive jacket.
 
 ## Step 2: paste this once at the top of each day's Gemini chat
 > Every written line is spoken exactly once, by the named character, in natural conversational Hindi: nothing left out, added,
@@ -34,8 +37,8 @@ Save all five and SG's own picture; attach the right ones to every clip they app
 >
 > After each clip, attach its last frame as the start of the next one, so the clips join smoothly.
 >
-> Fixed looks: SG = the man in the attached picture, an olive field jacket over a striped shirt, a brown shoulder bag, a small
-> notebook. The coin = round, thumb-sized, yellow brass, a flute and a peacock feather stamped on its face, an uneven edge. The
+> Fixed looks: SG = the man in the attached "SG Dwarka" picture: a sky-blue linen shirt with the sleeves rolled up, beige cotton trousers, a tan leather sling bag across the chest, aviator sunglasses hooked on the shirt,
+> a small notebook (never the olive jacket). The coin = round, thumb-sized, yellow brass, a flute and a peacock feather stamped on its face, an uneven edge. The
 > mould = a broken grey clay mould, half a circle, the flute and feather pressed inside. Bhavesh's boat = white and blue with a red
 > stripe. Kanha's boat = a small faded green wooden boat. The ghat = wide stone steps down to the sea at Dwarka, a tall temple with
 > saffron flags behind.
