@@ -1,0 +1,33 @@
+{
+ "score": 6,
+ "verdict": "publish",
+ "faults": [
+  {
+   "at": 0,
+   "kind": "opening",
+   "what": "Opening visual shows a tourist street rather than maritime or Bermuda imagery.",
+   "fix": "Replace opening footage with ocean or navigational visuals."
+  },
+  {
+   "at": 17,
+   "kind": "quality",
+   "what": "Minor AI artifacts visible on hands and faces of clerks.",
+   "fix": "Use clearer archival illustrations or clean up generated hands."
+  },
+  {
+   "at": 104,
+   "kind": "picture-words",
+   "what": "Sci-fi spacecraft fleet over Mars appears overly jarring.",
+   "fix": "Use vintage pulp magazine scans instead of modern sci-fi renders."
+  },
+  {
+   "at": 287,
+   "kind": "captions",
+   "what": "Topic badge text is clipped off at screen boundary.",
+   "fix": "Shorten badge text to fit standard title-safe margins."
+  }
+ ],
+ "strongest": "The segment explaining rogue waves at the University of Southampton test tank clearly visualizes the physical oceanographic mechanics.",
+ "weakest": "The opening scene fails to immediately establish the nautical theme of the topic.",
+ "lines_heard": 65
+}

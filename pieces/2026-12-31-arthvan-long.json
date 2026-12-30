@@ -174,6 +174,11 @@
  ],
  "id": "2026-12-31-arthvan-long",
  "ids": {
+  "audit": {
+   "faults": 4,
+   "score": 6,
+   "verdict": "publish"
+  },
   "budget": {
    "day": "2026-12-27",
    "drafts": 1,
@@ -182,9 +187,16 @@
   "cost": {
    "inr": 90.0,
    "usd": 0.0,
-   "voice": 65
+   "voice": 66
   },
   "drafts": 1,
+  "look": {
+   "cuts_per_10s": 1.6,
+   "dark_share": 0.07,
+   "luma": 94.2,
+   "seconds": 494,
+   "slow": []
+  },
   "music": {
    "by": "Kevin MacLeod (incompetech.com)",
    "licence": "CC BY 4.0",
@@ -208,7 +220,8 @@
   "duration: 488.9s, allowed 490-910s",
   "duration: 488.9s, allowed 490-910s",
   "duration: 488.9s, allowed 490-910s",
-  "30 Dec (session): came out 1.1 s under the 490 s minimum; one closing sentence added to scene 64 (no new fact), reset to be voiced and built again"
+  "30 Dec (session): came out 1.1 s under the 490 s minimum; one closing sentence added to scene 64 (no new fact), reset to be voiced and built again",
+  "audit 6/10, publish: held, not uploaded (it is a long). Faults: opening: Opening visual shows a tourist street rather than maritime or Bermuda imagery. -> Replace opening footage with ocean or navigational visuals.; quality: Minor AI artifacts visible on hands and faces of clerks. -> Use clearer archival illustrations or clean up generated hands.; picture-words: Sci-fi spacecraft fleet over Mars appears overly jarring. -> Use vintage pulp magazine scans instead of modern sci-fi renders.; captions: Topic badge text is clipped off at screen boundary. -> Shorten badge text to fit standard title-safe margins."
  ],
  "script": {
   "captions": {
@@ -1093,7 +1106,7 @@
   },
   "title": "Bermuda Triangle: Samundar Ka Sabse Bada Rahasya Ya Banayi Hui Kahani?"
  },
- "status": "written",
+ "status": "held",
  "timings": [
   0.0,
   8.253,
@@ -1159,7 +1172,7 @@
   456.84,
   463.35,
   471.252,
-  479.11
+  484.272
  ],
  "topic": {
   "allowed_sources": [
@@ -1186,6 +1199,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-30T15:29:50+00:00",
+ "updated": "2026-12-30T16:17:06+00:00",
  "writer": "gemini"
 }

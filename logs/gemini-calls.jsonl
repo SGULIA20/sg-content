@@ -5020,3 +5020,4 @@
 {"at": "2026-12-30T15:36:40+00:00", "model": "gemini-3.8-flash", "caller": "research.fact_sheet", "status": 200, "attempt": 0, "in": 1829, "out": 2324, "thought": 6768, "search": true, "search_queries": 0, "modalities": []}
 {"at": "2026-12-30T15:37:30+00:00", "model": "gemini-3.8-flash", "caller": "research.fact_sheet", "status": 200, "attempt": 0, "in": 1523, "out": 2187, "thought": 5027, "search": true, "search_queries": 0, "modalities": []}
 {"at": "2026-12-30T15:41:05+00:00", "model": "gemini-3.8-flash", "caller": "writer._gemini", "status": 200, "attempt": 0, "in": 12199, "out": 9119, "thought": 20503, "search": false, "search_queries": 0, "modalities": []}
+{"at": "2026-12-30T16:03:38+00:00", "model": "gemini-3.8-flash", "caller": "voice.transcribe", "status": 200, "attempt": 0, "in": 393, "out": 62, "thought": 427, "search": false, "search_queries": 0, "modalities": []}
