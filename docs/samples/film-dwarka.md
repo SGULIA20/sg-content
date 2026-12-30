@@ -26,7 +26,7 @@ dawn and "found" in front of pilgrims.
 ## The characters (face pictures first, attached whenever they appear)
 | Who | Look, word for word in every prompt |
 |---|---|
-| SG | the founder, in his Dwarka look: a sky-blue linen shirt with the sleeves rolled up, beige cotton trousers, a tan leather sling bag across the chest, aviator sunglasses hooked on the shirt, a small notebook (a new look for every film; never the Kuldhara jacket) |
+| SG | the founder, in his Dwarka look: a mustard-yellow cotton shirt worn open over a white T-shirt, sleeves rolled up, beige trousers, a brown leather sling bag across the chest, a small notebook (a new look for every film; never the Kuldhara jacket) |
 | Kanha | about 16, fisherman's son: faded red check shirt, rolled-up trousers, barefoot, a black thread on his wrist, salt-curly hair |
 | Dhanji | about 50, his father: white kurta, red Kathiawadi turban, grey stubble, sun-dark face |
 | Dr Aparna | about 35, marine archaeologist: navy-blue field shirt, khaki trousers, sun hat, a tablet; a wetsuit in the diving clips |

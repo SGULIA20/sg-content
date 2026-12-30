@@ -74,7 +74,7 @@ No film's prompts go to the founder without all of these:
   block word for word, and check it in every clip (in Kuldhara the shirt drifted to a T-shirt once).
 - **SG wears a new look for every new film** (founder, 30 Dec 2026), the same inside one film and its parts. Make an "SG <film>"
   full-length picture first from his face picture and attach it, not an older look, to every SG clip. Kuldhara: olive field jacket,
-  striped shirt, shoulder bag, torch. Dwarka: sky-blue linen shirt, beige trousers, tan sling bag, aviator sunglasses.
+  striped shirt, shoulder bag, torch. Dwarka: mustard-yellow shirt open over a white T-shirt, beige trousers, brown sling bag (clip 2 kept in the olive jacket, founder 30 Dec).
 - **Listen to the Hindi** in every clip: the audio can drift from the prompt.
 
 ## 7. Facts and labels
