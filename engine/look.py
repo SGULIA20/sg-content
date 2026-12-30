@@ -4,7 +4,11 @@ measured: how bright it is, how many of its seconds are very dark, how often the
 played slower than SLOW_BELOW. A dark Short is lifted toward the normal range in one pass; a long is measured and reported only: since 11 Dec 2026
 its pictures are lifted one by one before assembly instead (engine/picturefix.py, founder: 'yes D and E'). The founder is told in one line when something was lifted or flagged. Never stops a video.
 
-The targets are starting values (a bright phone video sits near 110-140 of 255; our Reels of 3-5 Dec measured 73-91) and are to be tuned
+Founder, 30 Dec 2026, on the Bermuda long at 94 ("For all YouTube long/Shorts, do not leave the video this dark"): every video, long
+or Short, is lifted toward 115-125 in one pass while keeping the night look, and the picture-change count is reported against his
+2-4 changes per 10 s (a target for the edit, never met with random cuts; suspense may hold longer).
+
+The targets were starting values (a bright phone video sits near 110-140 of 255; our Reels of 3-5 Dec measured 73-91) and are to be tuned
 against the benchmark X-rays in logs/xray/.
 
   python -m engine.look out/<piece id>/reel.mp4        # measure one file
@@ -18,11 +22,12 @@ from pathlib import Path
 
 from .config import ROOT
 
-LUMA_LOW = 95.0          # below this average brightness a Short is lifted
-LUMA_TARGET = 108.0      # where the lift aims
-GAMMA_MAX = 1.35         # never more than this: a harder lift washes out faces and turns night scenes grey
+LUMA_LOW = 112.0         # below this average brightness a video is lifted (founder, 30 Dec 2026: "around 115-125")
+LUMA_TARGET = 120.0      # where the lift aims
+GAMMA_MAX = 1.45         # never more than this: a harder lift washes out faces and turns night scenes grey
 DARK_SECOND = 60.0       # a second whose average brightness is under this counts as very dark
 SLOW_BELOW = 0.7         # a clip played slower than this floats (the "looks AI" slow motion)
+PACE_LOW = 2.0           # founder, 30 Dec 2026: "2-4 meaningful visual changes every 10 seconds"
 SCENE_CUT = 0.30         # ffmpeg scene score above which the picture counts as changed
 
 
@@ -55,7 +60,7 @@ def lift(video: Path, gamma: float, run=_ffmpeg) -> bool:
     """Re-encodes `video` in place a little brighter (sound untouched). False, and the file as it was, when anything goes wrong."""
     video = Path(video)
     tmp = video.with_name(video.stem + ".lift.mp4")
-    run(["-v", "error", "-y", "-i", str(video), "-vf", f"eq=gamma={gamma}:saturation=1.06", "-c:v", "libx264", "-preset", "veryfast",
+    run(["-v", "error", "-y", "-i", str(video), "-vf", f"eq=gamma={gamma}:contrast=1.04:saturation=1.06", "-c:v", "libx264", "-preset", "veryfast",
          "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", str(tmp)])
     if tmp.exists() and tmp.stat().st_size > video.stat().st_size * 0.3:
         tmp.replace(video)
@@ -91,10 +96,12 @@ def message(piece, r: dict) -> str:
                      f"and was lifted to {r['luma']:.0f}")
     elif r.get("luma", 255) < LUMA_LOW:
         parts.append(f"it is dark (brightness {r['luma']:.0f} of 255; a clear video is 110 to 140) and was not changed")
+    if parts and r.get("cuts_per_10s", PACE_LOW) < PACE_LOW:
+        parts.append(f"the picture changes {r['cuts_per_10s']} times per 10 s (target 2-4): more close-ups and detail shots needed")
     if r.get("slow"):
         parts.append(f"{len(r['slow'])} of your clip lines play in heavy slow motion (lines {', '.join(str(i) for i, _s in r['slow'][:8])}): "
                      "more shots per line would fix it")
-    return f"👁 LOOK {piece.id}: " + "; ".join(parts) + f". Picture changes {r.get('cuts_per_10s', 0)} times per 10 s." if parts else ""
+    return f"👁 LOOK {piece.id}: " + "; ".join(parts) + "." if parts else ""
 
 
 def check(piece, video: Path, root: Path = ROOT, notify=None, measure_fn=measure, lift_fn=lift) -> dict | None:
@@ -104,7 +111,7 @@ def check(piece, video: Path, root: Path = ROOT, notify=None, measure_fn=measure
     r = measure_fn(video)
     if not r:
         return None
-    g = gamma_for(r["luma"]) if piece.kind == "short" else 1.0
+    g = gamma_for(r["luma"])                                         # longs too since 30 Dec 2026
     if g > 1.0 and lift_fn(video, g):
         after = measure_fn(video) or r
         r = {**after, "lifted": g, "before": {"luma": r["luma"], "dark_share": r["dark_share"]}}

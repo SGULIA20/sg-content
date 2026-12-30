@@ -35,11 +35,20 @@ def test_a_dark_short_is_lifted_once_and_the_founder_is_told(tmp_path):
     assert look.check(p, "reel.mp4", tmp_path, measure_fn=lambda v: 1 / 0) is None            # built again: not measured or lifted twice
 
 
-def test_a_long_is_measured_and_reported_but_never_lifted(tmp_path):
+def test_a_dark_long_is_lifted_too_and_slow_pace_is_named(tmp_path):
+    # founder, 30 Dec 2026: "For all YouTube long/Shorts, do not leave the video this dark" (the Bermuda long measured 94)
+    p, told, lifted = _piece("long"), [], []
+    readings = iter([{"luma": 94.0, "dark_share": 0.07, "seconds": 494, "cuts_per_10s": 1.6},
+                     {"luma": 119.0, "dark_share": 0.0, "seconds": 494, "cuts_per_10s": 1.6}])
+    r = look.check(p, "long.mp4", tmp_path, notify=told.append, measure_fn=lambda v: next(readings), lift_fn=lambda v, g: lifted.append(g) or True)
+    assert lifted and r["luma"] == 119.0 and "lifted to 119" in told[0] and "target 2-4" in told[0]
+
+
+def test_a_failed_lift_says_the_video_was_not_changed(tmp_path):
     p, told = _piece("long"), []
-    r = look.check(p, "long.mp4", tmp_path, notify=told.append, measure_fn=lambda v: {"luma": 70.0, "dark_share": 0.3, "seconds": 600, "cuts_per_10s": 1.0},
-                   lift_fn=lambda v, g: 1 / 0)
-    assert "lifted" not in r and "was not changed" in told[0]
+    r = look.check(p, "long.mp4", tmp_path, notify=told.append, measure_fn=lambda v: {"luma": 70.0, "dark_share": 0.3, "seconds": 600, "cuts_per_10s": 3.0},
+                   lift_fn=lambda v, g: False)
+    assert "lifted" not in r and "was not changed" in told[0] and "target 2-4" not in told[0]
 
 
 def test_a_bright_video_with_no_slow_motion_says_nothing(tmp_path):
