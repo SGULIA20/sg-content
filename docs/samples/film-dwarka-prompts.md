@@ -1,6 +1,6 @@
 # Dwarka ka Sona: the Gemini prompts (screenplay v2, approved 30 Dec 2026)
 
-59 clips of 10 s (cut to 7:23 for the long film; parts of 2:30, 2:33 and 2:36), 5 face pictures first. At 12 clips a day this is
+60 clips of 10 s (clip 57 dropped, 60-61 added; cut to 7:40 for the long film; parts of 2:32, 2:33 and 2:51), 5 face pictures first. At 12 clips a day this is
 5 days. Send each clip to the bot as `clip 2028-02-01-arthvan-long N` (N = the clip number below; a fresh slot, so nothing
 is overwritten).
 
@@ -340,10 +340,18 @@ follow.
 > hamare saath gotakhor banoge, Kanha." Kanha, thrilled: "Sach mein?"
 > Camera and sound: a two-shot, a push-in on Kanha's smile.
 
-**57** (no speech)
-> Sunset over the ghat: the temple's saffron flags against a golden sky, boats coming home, the sea shining. Slow wide pan. No
-> dialogue.
-> Camera and sound: a slow drone pull-back over the ghat at sunset; temple bells, waves.
+**57**: dropped (truth as the spine, 30 Dec 2026); clips 60 and 61 take its place.
+
+**60** (Aparna, SG; play after 56)
+> The same wooden jetty, bright morning, right after clip 56. Aparna unrolls a large printed sea-floor survey map on a crate (lines and
+> shapes only, no readable text) and points along the coast; SG leans in. She says in Hindi: "Unnees sau tiraasi se yahan khoj ho
+> rahi hai. Doobi deewarein aur sau se zyada patthar ke langar mile."
+> Camera and sound: top-down onto the map, then a push-in on Aparna's face; paper rustle, gulls, waves.
+
+**61** (SG, Aparna, Kanha)
+> Same jetty, two-shot, Kanha listening behind with his new mask. SG asks in Hindi: "Toh Krishna ki Dwarka mil gayi?" Aparna smiles,
+> honest and careful: "Avshesh mile hain. Umar par vaigyanik ek raay nahi. Baaki aastha hai." SG nods, respectful.
+> Camera and sound: a slow orbit round the three, the sea behind; waves, a distant temple bell.
 
 **58** (SG, Kanha)
 > Golden evening on the ghat. SG writes in his notebook, Kanha beside him with his new mask. SG closes the notebook and says in Hindi:

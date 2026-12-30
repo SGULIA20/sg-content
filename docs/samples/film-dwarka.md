@@ -1,13 +1,24 @@
 # SG Films: Dwarka ka Sona (screenplay for approval, version 2)
 
 Founder, 30 Dec 2026: "A" (Dwarka under the sea, adventure, daylight), after "continous horror will bore viewers"; Bhangarh follows in
-about two weeks. One film of about 7.5 minutes (59 clips of 10 s, cut to 7:23) and three parts of about 2:30, each replacing that day's SG-MYTH
+about two weeks. One film of about 7.5 minutes (60 clips of 10 s, cut to 7:40) and three parts of 2:32 to 2:51, each replacing that day's SG-MYTH
 Short. At most 18 spoken words in a clip, all speakers together; narration goes only on clips with no dialogue (version 2, after
 the 30 Dec review: runtime, word counts, the density test, the shell claim, the debt line and the ending were corrected). Narration: the Shorts' female voice. Bright daylight and sea: brightness 115-125, faces and
 clues readable on a phone, 2-4 meaningful picture changes per 10 s (founder, 30 Dec 2026).
 
+## Truth is the spine (founder, 30 Dec 2026: "yes go with truth as spine")
+The viewer clicks for the real Dwarka, so the film answers the real question and says plainly what is invented:
+- The 3 s title card: "Kahani aur kirdaar kalpanik · Dwarka ki khoj asli".
+- The real question opens the film (narration 0) and the fiction is SG's way into it.
+- Clips 60-61, on the jetty after the case is closed, give the real answer in Aparna's words: what divers have found since 1983, that
+  the age of the remains is debated, and that the rest is faith and legend.
+- A 4 s truth card before the end card: "Asli: 1983 se khoj; doobi deewarein, 120+ patthar ke langar. Umar par vivaad. Katha:
+  Mahabharat. Kalpanik: Bhavesh, sikke, saare kirdaar."
+- The title promises only what the film gives, e.g. "Dwarka sach mein samundar mein? 🌊 Asli khoj vs nakli sona | SG Films".
+
 ## The one question
-"Agar Dwarka samundar ke neeche hai, toh yeh naya chamakta sona kahan se aa raha hai?" Asked in the first 10 seconds; answered when SG
+"Kya sach mein Dwarka samundar mein doobi hai?" (the real one, answered in clips 60-61) and inside it the case: "Agar Dwarka samundar
+ke neeche hai, toh yeh naya chamakta sona kahan se aa raha hai?" Asked in the first 10 seconds; answered when SG
 shows on the ghat, with a glass of water and a scale, that the "Dwarka gold coins" are brass from a workshop, dropped in the sea at
 dawn and "found" in front of pilgrims.
 
@@ -37,7 +48,7 @@ dawn and "found" in front of pilgrims.
 | A viewer may ask | Answered in |
 |---|---|
 | Who is SG, why does he come? | clip 2: the nameless message, the coin that shines too much |
-| Is the Dwarka legend true? | narration 1 (the Mahabharata's story, told as katha) and narration 2 (what the divers really found) |
+| Is the Dwarka legend true? | narration 1 (the Mahabharata's story, told as katha), narration 2 and clips 60-61 (what divers really found, and that its age is debated), the truth card |
 | Why does Kanha care? | clips 6-8, 16: he sees the real anchors, and his father owes Bhavesh |
 | Why doubt the coin at all? | clip 12: Aparna, it carries no sign of long years in the sea (a clue, not a rule) |
 | Where do the coins come from? | clip 14 (the workshop), 16 (Kanha sees it), clips 25-27 (the mould and sand), clips 32-35 (the dawn drop) |
@@ -115,25 +126,26 @@ dawn and "found" in front of pilgrims.
 | 54 | Aparna kneels, measures the stone anchor with a tape, delighted | the expert's word | Aparna: **"Patthar ka langar! Ise becha nahi, padha jaata hai. Survey mein tumhare naam se darj hoga."** (16) |
 | 55 | underwater: Kanha in a mask swims with Aparna's divers along a line of stone blocks, sun rays | the wonder | none |
 | 56 | the jetty, morning: Aparna hands Kanha a diving mask; he holds it like a prize | Kanha's future | Aparna: **"Agle survey mein tum hamare saath gotakhor banoge, Kanha."** Kanha: **"Sach mein?"** (11) |
-| 57 | sunset at the ghat, temple flags, the sea | the truth | narration 4 |
+| 60 | the jetty after the case, Aparna shows SG a printed sea-floor map of the survey (no readable text) | the real answer, part 1 | Aparna: **"Unnees sau tiraasi se yahan khoj ho rahi hai. Doobi deewarein aur sau se zyada patthar ke langar mile."** (18) |
+| 61 | same, two-shot, Kanha listening | the real answer, part 2 | SG: **"Toh Krishna ki Dwarka mil gayi?"** Aparna: **"Avshesh mile hain. Umar par vaigyanik ek raay nahi. Baaki aastha hai."** (17) |
 | 58 | SG on the ghat writing in his notebook, Kanha beside him, slow push-in | the closing line | SG: **"Dwarka ka asli sona itihaas hai. Aur use bechna nahi, bachana hota hai."** (13) |
 | 59 | SG's phone buzzes: a video of a white figure on a fort wall at night, "20 lakh views"; he raises an eyebrow | the next film's hook (Bhangarh) | SG: **"Bhangarh ka bhoot... aur bees lakh views?"** (7) + end card |
 
 ## Narration (the female voice)
-0. "Kehte hain, samundar ke neeche ek nagri soi hai."
+0. "Kya sach mein Dwarka samundar mein doobi hai? Kahani kalpanik hai, khoj asli."
 1. "Mahabharat ki katha kehti hai, Krishna ke jaane ke baad samundar ne Dwarka dubo di."
 2. "1983 se khoj mein gotakhoron ko doobi deewarein aur sau se zyada patthar ke langar mile."
 3. "Ek sikka. Aur uske peeche, ek poora karobaar."
-4. "Dwarka mein khoj aaj bhi jaari hai. Avsheshon ki umar par vaigyanikon ki raay alag hai."
 
 ## The edit plan, in seconds (each clip is made at 10 s and cut to these)
 Speech is never cut: a clip's seconds always hold its whole line plus a short pause; the rest of the 10 s is trimmed from the
 start and end (a walk-in, a pause), never from the middle of a sentence.
-- **Part 1** (title 3 s + clips 1-19 + 3 s tease card) = **2:30**: 1: 5 · 2: 9 · 3: 7 · 4: 8 · 5: 6 · 6: 9 · 7: 8 · 8: 6 · 9: 8 · 10: 8 · 11: 8 · 12: 9 · 13: 7 · 14: 7 · 15: 6 · 16: 7 · 17: 9 · 18: 8 · 19: 9
+- **Part 1** (title 3 s + clips 1-19 + 3 s tease card) = **2:32**: 1: 7 · 2: 9 · 3: 7 · 4: 8 · 5: 6 · 6: 9 · 7: 8 · 8: 6 · 9: 8 · 10: 8 · 11: 8 · 12: 9 · 13: 7 · 14: 7 · 15: 6 · 16: 7 · 17: 9 · 18: 8 · 19: 9
 - **Part 2** (5 s recap + clips 20-39 + 3 s tease card) = **2:33**: 20: 9 · 21: 7 · 22: 9 · 23: 8 · 24: 7 · 25: 7 · 26: 5 · 27: 5 · 28: 8 · 29: 8 · 30: 8 · 31: 8 · 32: 6 · 33: 8 · 34: 6 · 35: 8 · 36: 7 · 37: 6 · 38: 6 · 39: 9
-- **Part 3** (5 s recap + clips 40-59 + 4 s end card) = **2:36**: 40: 8 · 41: 8 · 42: 7 · 43: 8 · 44: 6 · 45: 9 · 46: 7 · 47: 6 · 48: 8 · 49: 7 · 50: 8 · 51: 8 · 52: 6 · 53: 7 · 54: 9 · 55: 7 · 56: 7 · 57: 7 · 58: 8 · 59: 6
-- **The long film** (one title, no recaps, one end card) = **7:23**. The parts add up to 7:39 because each part carries its own
-  title or recap and tease or end card (16 s in all) that the long film does not repeat; the clips are the same 7:16 in both.
+- **Part 3** (5 s recap + clips 40-56, 60, 61, 58, 59 + 4 s truth card + 4 s end card) = **2:51**: 40: 8 · 41: 8 · 42: 7 · 43: 8 · 44: 6 · 45: 9 · 46: 7 · 47: 6 · 48: 8 · 49: 7 · 50: 8 · 51: 8 · 52: 6 · 53: 7 · 54: 9 · 55: 7 · 56: 7 · 60: 9 · 61: 9 · 58: 8 · 59: 6
+- **The long film** (one title, no recaps, the truth card, one end card) = **7:40**. The parts add up to 7:56 because each part
+  carries its own title or recap and tease card (16 s in all) that the long film does not repeat; the clips are the same 7:29 in both.
+  Clip 57 (the sunset) is dropped: clips 60-61 now carry the truth it held, and part 3 stays under 3:00.
 
 ## Locked props and places (the same in every prompt)
 - **The coin**: round, thumb-sized, yellow brass, a flute and a peacock feather stamped on one face, uneven edge.
