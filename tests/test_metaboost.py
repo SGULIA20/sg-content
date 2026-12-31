@@ -136,3 +136,20 @@ def test_check_says_which_key_is_missing():
     ok, lines = metaboost.check({"META_ACCESS_TOKEN": "t"}, lambda *a, **k: {})
     assert not ok and any("META_AD_ACCOUNT_ID" in l for l in lines) and any("META_PAGE_ID" in l for l in lines)
     assert metaboost.check({}, lambda *a, **k: {}) == (False, ["META_ACCESS_TOKEN: not set in the repo secrets"])
+
+
+def test_ads_report_lists_recent_ads_with_their_results_and_only_reads():
+    env = {"META_ACCESS_TOKEN": "TOKEN-XYZ", "META_AD_ACCOUNT_ID": "42"}
+    seen = []
+    def fake(method, path, token, params=None):
+        seen.append(method)
+        new = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        return {"data": [
+            {"name": "Noah", "effective_status": "ACTIVE", "created_time": new,
+             "insights": {"data": [{"spend": "120", "impressions": "9000", "reach": "7000",
+                                    "actions": [{"action_type": "ig_profile_visit", "value": "40"}],
+                                    "cost_per_action_type": [{"action_type": "ig_profile_visit", "value": "3"}]}]}},
+            {"name": "old", "effective_status": "PAUSED", "created_time": "2026-01-01T00:00:00+0000"}]}
+    out = metaboost.ads_report(env, fake)
+    assert seen == ["GET"] and "Noah" in out and "Rs 120" in out and "ig_profile_visit 40 (Rs 3 each)" in out
+    assert "old" not in out and "TOKEN-XYZ" not in out

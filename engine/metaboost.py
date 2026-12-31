@@ -273,12 +273,36 @@ def check(env=None, call=call) -> tuple[bool, list[str]]:
     return ok, [secrets.scrub(line) for line in lines]
 
 
+def ads_report(env=None, call=call, days: int = 3) -> str:
+    """Read-only (founder, 31 Dec 2026: 'keep an eye on ad promotion'): every ad in the account made in the last `days` days,
+    including boosts he made himself in the Instagram app, with Meta's own spend, reach and actions. Only GETs; never prints the token."""
+    token = secrets.get("META_ACCESS_TOKEN", env)
+    acct = secrets.get("META_AD_ACCOUNT_ID", env)
+    acct = acct if acct.startswith("act_") else f"act_{acct}"
+    since = (datetime.now(timezone.utc) - timedelta(days=days)).isoformat(timespec="seconds")
+    got = call("GET", f"/{acct}/ads", token, {"limit": 50, "fields": "name,effective_status,created_time,"
+               "insights.date_preset(maximum){spend,impressions,reach,actions,cost_per_action_type}"})
+    lines = []
+    for ad in got.get("data", []):
+        if ad.get("created_time", "") < since:
+            continue
+        ins = ((ad.get("insights") or {}).get("data") or [{}])[0]
+        acts = {a["action_type"]: a["value"] for a in ins.get("actions", [])}
+        cost = {a["action_type"]: a["value"] for a in ins.get("cost_per_action_type", [])}
+        lines.append(f"{ad.get('name')} [{ad.get('effective_status')}, made {ad.get('created_time', '')[:16]}]: spent Rs {ins.get('spend', '0')}, "
+                     f"{ins.get('impressions', 0)} shown, reach {ins.get('reach', 0)}; actions "
+                     + (", ".join(f"{k} {v} (Rs {cost.get(k, '-')} each)" for k, v in sorted(acts.items())) or "none yet"))
+    return secrets.scrub("\n".join(lines) or f"no ads made in the last {days} days")
+
+
 def main(argv=None) -> int:
     args = sys.argv[1:] if argv is None else argv
     if "--check" in args:
         ok, lines = check()
         print("\n".join(lines + ["check: " + ("OK, the token can read all three; nothing was created" if ok else "NOT OK; nothing was created")]))
         return 0 if ok else 1
+    if "--ads" in args:
+        print(ads_report()); return 0
     if "--report" in args:
         print(report()); return 0
     if "--pause" in args:
