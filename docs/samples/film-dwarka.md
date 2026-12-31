@@ -1,7 +1,7 @@
 # SG Films: Dwarka ka Sona (screenplay for approval, version 2)
 
 Founder, 30 Dec 2026: "A" (Dwarka under the sea, adventure, daylight), after "continous horror will bore viewers"; Bhangarh follows in
-about two weeks. One film of about 9:46 and four parts, each replacing that day's SG-MYTH
+about two weeks. One film of about 9:46 and six parts of about 2 minutes, each replacing that day's SG-MYTH
 Short. At most 18 spoken words in a clip, all speakers together; narration goes only on clips with no dialogue (version 2, after
 the 30 Dec review: runtime, word counts, the density test, the shell claim, the debt line and the ending were corrected). Narration: the Shorts' female voice. Bright daylight and sea: brightness 115-125, faces and
 clues readable on a phone, 2-4 meaningful picture changes per 10 s (founder, 30 Dec 2026).
@@ -140,14 +140,24 @@ dawn and "found" in front of pilgrims.
 2. "1983 se khoj mein gotakhoron ko doobi deewarein aur sau se zyada patthar ke langar mile."
 3. "Ek sikka. Aur uske peeche, ek poora karobaar."
 
-## The edit plan, in seconds (four parts, nearly whole clips)
+## The edit plan, in seconds (six parts of about 2 minutes, nearly whole clips)
 Founder, 31 Dec 2026: "Yes go with 4 parts... don't cut forcefully to make 3 parts". Each 10 s clip is used almost whole (about 9.5 s:
 only the frozen first half-second goes), so about 95% of what he makes is on screen. A clip is shortened only to fix a fault (a second
 SG, a second phone, a face) or, in part 1, three clips with no speech so it ends on its cliffhanger under 3:00. Speech is never cut.
-- **Part 1** (title 3 s + clips 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19 + 3 s tease card) = **2:57**: 1: 7 · 2: 9.5 · 3: 7 · 4: 9.5 · 5: 9.5 · 6: 9.5 · 7: 9.5 · 8: 9.5 · 9: 8.5 · 10: 9 · 11: 9.5 · 12: 9.5 · 13: 8 · 14: 9.5 · 15: 8 · 16: 9.5 · 17: 9.5 · 18: 9.5 · 19: 9.5
-- **Part 2** (5 s recap + clips 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35 + 3 s tease card) = **2:38**: 20: 9.5 · 21: 9.5 · 22: 9.5 · 23: 8 · 24: 9.5 · 25: 9.5 · 26: 9.5 · 27: 9.5 · 28: 9.5 · 29: 9.5 · 30: 9.5 · 31: 9.5 · 32: 9.5 · 33: 9.5 · 34: 9.5 · 35: 9.5
-- **Part 3** (5 s recap + clips 36, 37, 38, 39, 40, 42, 43, 44, 45, 62, 63, 46, 47, 48, 64, 49 + 3 s tease card) = **2:40**: 36: 9.5 · 37: 9.5 · 38: 9.5 · 39: 9.5 · 40: 9.5 · 42: 9.5 · 43: 9.5 · 44: 9.5 · 45: 9.5 · 62: 9.5 · 63: 9.5 · 46: 9.5 · 47: 9.5 · 48: 9.5 · 64: 9.5 · 49: 9.5
-- **Part 4** (5 s recap + clips 50, 51, 52, 53, 54, 55, 56, 60, 61, 58, 59 + 4 s truth card + 4 s end card) = **1:54**: 50: 9.5 · 51: 9.5 · 52: 9.5 · 53: 9.5 · 54: 9.5 · 55: 6 · 56: 9.5 · 60: 9.5 · 61: 9.5 · 58: 9.5 · 59: 9.5
+Founder, 31 Dec 2026: "keep 1.8 to 2 minute length which ever suits with suspense in last clip... at last of every part there should be
+suspense question". Six parts, each cut where a question hangs, with a question card at the end.
+- **Part 1** = **1:54** (title 3 s + clips 1-12 + 3 s question card); ends on clip 12; question card: "Agar sikka naya hai... toh Bhavesh ise samundar se kaise nikaalta hai?"
+  Seconds: 1: 7 · 2: 9.5 · 3: 7 · 4: 9.5 · 5: 9.5 · 6: 9.5 · 7: 9.5 · 8: 9.5 · 9: 8.5 · 10: 9 · 11: 9.5 · 12: 9.5
+- **Part 2** = **1:48** (5 s recap + clips 13-23 + 3 s question card); ends on clip 23; question card: "Khaali bori subah andhere mein kahan jaati hai?"
+  Seconds: 13: 8 · 14: 9.5 · 15: 8 · 16: 9.5 · 17: 9.5 · 18: 9.5 · 19: 9.5 · 20: 9.5 · 21: 9.5 · 22: 9.5 · 23: 8
+- **Part 3** = **2:01** (4 s recap + clips 24-35 + 3 s question card); ends on clip 35; question card: "Naye sikke samundar mein... kal Ekadashi par kya hoga?"
+  Seconds: 24: 9.5 · 25: 9.5 · 26: 9.5 · 27: 9.5 · 28: 9.5 · 29: 9.5 · 30: 9.5 · 31: 9.5 · 32: 9.5 · 33: 9.5 · 34: 9.5 · 35: 9.5
+- **Part 4** = **1:43** (5 s recap + clips 36-62 (in film order) + 3 s question card); ends on clip 62; question card: "Saboot hawa mein... kya SG ka phone samundar mein doob jaayega?"
+  Seconds: 36: 9.5 · 37: 9.5 · 38: 9.5 · 39: 9.5 · 40: 9.5 · 42: 9.5 · 43: 9.5 · 44: 9.5 · 45: 9.5 · 62: 9.5
+- **Part 5** = **1:43** (5 s recap + clips 63-53 (in film order) + 3 s question card); ends on clip 53; question card: "Kanha ka 'bada patthar'... asli khazana ya ek aur jhooth?"
+  Seconds: 63: 9.5 · 46: 9.5 · 47: 9.5 · 48: 9.5 · 64: 9.5 · 49: 9.5 · 50: 9.5 · 51: 9.5 · 52: 9.5 · 53: 9.5
+- **Part 6** = **1:16** (5 s recap + clips 54-59 (in film order) + 4 s truth card + 4 s end card); ends on clip 59; question card: "(the end: the truth, then the Bhangarh hook)"
+  Seconds: 54: 9.5 · 55: 6 · 56: 9.5 · 60: 9.5 · 61: 9.5 · 58: 9.5 · 59: 9.5
 - **The long film** (one title, no recaps, the truth card, one end card) = **9:46**; the clips are 9:34 of 10:20 made (93% used).
   Clips 41 and 57 are dropped.
 
@@ -162,14 +172,9 @@ SG, a second phone, a face) or, in part 1, three clips with no speech so it ends
 - **Crowds**: kept at a distance or soft in focus; only the named pilgrims are seen close.
 - **Grade**: one warm daylight grade on land, one clear blue under water; brightness 115-125.
 
-## The four parts (each replaces that day's SG-MYTH Short)
-- **Part 1** clips 1-19, ends on "Yeh sikka naya hai. Phir samundar se aaya kahan?"
-- **Part 2** opens on "Pichhle bhaag mein: samundar ka sona, aur ek sikka jo zyada chamakta tha" and runs clips 20-35, ending on
-  Kanha's find: "Neeche sikke ekdum naye chamak rahe hain."
-- **Part 3** opens on "Pichhle bhaag mein: bori, laal kapda aur naye sikke" and runs clips 36-49 with the action scenes, ending on the
-  arrest.
-- **Part 4** opens on "Pichhle bhaag mein: Ekadashi ka nakli khazana" and runs clips 50-61: the people made whole, father and son, the
-  real anchor, the truth, and the Bhangarh hook. Each part is under 3:00; part 4 is shorter, as the founder allowed.
+## The six parts (each replaces that day's SG-MYTH Short)
+Each opens with a 4-5 s "Pichhle bhaag mein" recap (part 1 with the title card) and ends on a suspense clip and its question card
+(see the edit plan). Parts 1-5 run 1:43 to 2:01; part 6, the ending, is 1:16.
 
 ## Facts and labels
 - The Mahabharata's Mausala Parva tells of the sea swallowing Dwarka after Krishna; told as katha.
