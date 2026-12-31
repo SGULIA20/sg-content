@@ -1,0 +1,12 @@
+# Dwarka: edit notes per clip (founder's and mine)
+- 2: the opening "Bina naam ka message" did not come through (speech check); the question is there. Olive jacket kept (founder).
+- 9: cut the silent pause at 5.9-6.9 s, where SG appears twice (founder).
+- 10: cut around 2.3 s, where a second phone shows (founder).
+- 14: crop the top to hide the face at 2-5 s (founder).
+- 15, 16, 27: lift the dark (luma 96, 53, 86) toward 115-125, keeping the night look in 16.
+- 20: blur the scale display and the smiley (founder). 21: blur the display; the readings go on as cards.
+- 23: start from 2.0 s (founder).
+- 25: remade with SG holding the mould (Gemini refused Kanha, a minor).
+- 55: only the first 6 s (the carved statue at the end clashes with the truth section).
+- No-speech clips (1, 3, 13, 15, 27, 55): keep only their natural sound, low.
+- To listen: 35 ("naye" or "nahi"?), 4 (Bhavesh's line under the crowd), 21 (SG's line).

@@ -90,7 +90,7 @@ dawn and "found" in front of pilgrims.
 | 22 | Aparna reads the numbers, smiles; SG nods | the result | Aparna: **"Ghanatva lagbhag saade aath. Sona hota toh unees. Yeh peetal hai."** SG: **"Aur bansuri bhi nakli."** (14) |
 | 23 | the ghat, evening; Kanha runs up out of breath | Kanha's news | Kanha: **"Sahab! Captain ki boat subah andhere mein jaati hai, khaali bori le kar."** (13) |
 | 24 | two-shot, SG thinks | the question | SG: **"Khaali bori le kar jaati hai... aur sab ke saamne bhari nikalti hai."** (13) |
-| 25 | Kanha pulls a broken clay mould from his shirt, a flute pattern inside | the planted clue | Kanha: **"Raju ne yeh kachre mein phenka tha. Ismein bansuri bani hai."** (11) |
+| 25 | SG holds the broken clay mould in his palm, a flute pattern inside (Gemini refuses Kanha handling it: he is a minor) | the planted clue | SG: **"Kanha ko yeh Raju ke kachre mein mila. Ismein bansuri bani hai."** (12) |
 | 26 | close: SG fits the coin into the mould: it matches | the match (insert) | SG: **"Sikka aur saancha. Ek hi ghar ke."** (7) |
 | 27 | five quick close-ups: wet sand in a tub, salt sacks, a stamp, a coin turning dull, a cash box | the inserts | none |
 | 28 | Bhavesh's boat at dusk; Bhavesh to Dhanji, arm on his shoulder (no SG) | the threat | Bhavesh: **"Kal subah tu bori daalega, Dhanji. Warna karza aaj hi chahiye."** (11) |

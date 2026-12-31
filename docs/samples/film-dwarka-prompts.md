@@ -178,10 +178,10 @@ follow.
 > nikalti hai." Kanha nods hard. Slow push-in on SG.
 > Camera and sound: a slow push-in on SG thinking; waves.
 
-**25** (Kanha, SG)
-> Same place. Kanha pulls a broken grey clay mould, half a circle, from inside his shirt; a flute and feather pattern is pressed
-> inside. He says in Hindi: "Raju ne yeh kachre mein phenka tha. Ismein bansuri bani hai." SG takes it carefully.
-> Camera and sound: a crash zoom onto the mould as Kanha pulls it out.
+**25** (SG; Kanha beside him, out of focus; remade 31 Dec: Gemini refused the first version because Kanha is a minor)
+> Golden evening light on the ghat. SG holds a broken grey clay mould, half a circle, in his open palm; a flute and feather pattern is
+> pressed inside. He turns it to the light and says in Hindi: "Kanha ko yeh Raju ke kachre mein mila. Ismein bansuri bani hai."
+> Camera and sound: a crash zoom from SG's face onto the mould in his palm; waves, a bass hit.
 
 **26** (SG; hands)
 > Close-up, evening light: SG's hands press the brass coin into the broken clay mould; it fits exactly. SG says in Hindi: "Sikka aur
