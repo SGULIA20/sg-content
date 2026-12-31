@@ -13,3 +13,7 @@
 - 26: the mould looks round, not half: use only the tight shots (founder, 31 Dec).
 - 18: remade as Bhavesh alone, seen from the buyer's eyes, "Raseed milegi?" off screen (Gemini refused SG buying).
 - 62B / 63B: backups without SG in the snatch or the dive; if 63B is used, the bot slot clip is still 63.
+- 25: good (mustard shirt, SG holds the mould at 2-6 s).
+- 26: tight hand shots 0-6.3 s (coin set in the mould); SG at 6.5-10 s is fine; the mould reads round in the wide, so keep the close-ups.
+- 30: Dhanji, dusk; dark (luma 97): lift.
+- 28: lost by the bot (Telegram connection reset at 13:05 UTC); founder to forward it again.
