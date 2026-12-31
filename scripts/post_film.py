@@ -10,6 +10,9 @@ films/<id>/thumb.jpg   optional YouTube thumbnail
 YouTube: a Short on the channel, private until publish_at, with YouTube's altered-or-synthetic-media flag (containsSyntheticMedia).
 Instagram: a Trial Reel only, shown to non-followers first (founder, 28 Dec 2026: "Instagram trial reel only not to my followers"),
 video fetched from main on GitHub.
+If publish_at is more than 15 minutes away, only YouTube is done (scheduled, private until then) and Instagram waits: run it again at
+publish time and it posts the Reel then (founder, 31 Dec 2026: "Yes change posting job", so the film shows in YouTube Studio ahead of time
+while the Reel, which Instagram cannot schedule here, still goes live on the day).
 Each step is done once: what is already posted is recorded in films/<id>/posted.json and skipped on a re-run. He gets the links on
 Telegram."""
 import json
@@ -67,6 +70,14 @@ def main(argv: list, env=None, now=None, yt=youtube, ig=instagram, tg=telegram, 
         if (folder / "thumb.jpg").exists():
             yt.set_thumbnail(token, done["youtube"], folder / "thumb.jpg")
         done_path.write_text(json.dumps(done, indent=1))
+    when = meta.get("publish_at")
+    at = datetime.strptime(when, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc) if when else None
+    if not done.get("instagram") and at and now < at - timedelta(minutes=15):
+        msg = (f"🎬 {meta['title']}\nYouTube scheduled (public at {done.get('youtube_public_at', '?')} UTC): https://youtu.be/{done['youtube']}\n"
+               f"Instagram waits; run film-post again at publish time.")
+        print(msg, flush=True)
+        tg.send(msg, env)
+        return 0
     if not done.get("instagram"):
         token, ig_id = secrets.get("IG_ACCESS_TOKEN", env), secrets.get("IG_USER_ID", env)
         rel = film.relative_to(ROOT).as_posix()

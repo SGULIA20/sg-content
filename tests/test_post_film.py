@@ -78,3 +78,14 @@ def test_a_posted_film_is_taken_down_from_both(tmp_path, monkeypatch):
     assert take_down.main(["films/ep"]) == 0
     assert calls == [("arthvan", "vid1"), ("DELETE", "/123")]
     assert json.loads((f / "posted.json").read_text())["taken_down"]["youtube"] == "deleted"
+
+
+def test_a_film_for_a_later_day_schedules_youtube_now_and_instagram_waits_for_that_day(tmp_path, monkeypatch):
+    f = _folder(tmp_path, monkeypatch)
+    (f / "meta.json").write_text(json.dumps({**META, "publish_at": "2026-12-30T14:30:00Z"}))
+    yt, ig, tg = YT(), IG(), TG()
+    assert post_film.main([str(f)], now=NOW, yt=yt, ig=ig, tg=tg) == 0
+    assert yt.uploads[0]["status"]["publishAt"] == "2026-12-30T14:30:00Z" and not ig.posts and "Instagram waits" in tg.sent[0]
+    day = datetime(2026, 12, 30, 14, 20, tzinfo=timezone.utc)
+    assert post_film.main([str(f)], now=day, yt=yt, ig=ig, tg=tg) == 0       # on the day: the Reel goes, YouTube is not uploaded again
+    assert len(yt.uploads) == 1 and len(ig.posts) == 1 and "instagram.com/reel/x" in tg.sent[1]
