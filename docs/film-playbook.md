@@ -64,7 +64,12 @@ No film's prompts go to the founder without all of these:
 4. A **hero entry** for SG in slow motion, and a **crash zoom** on each clue.
 5. An **edit effects** section (section 5): cold open, 1-2 s cuts in action, speed ramps, whooshes, white flash on reveals, a second
    of silence before the big reveal, gold-word captions, one ducked music track.
-6. A **test day** first: the face pictures plus 5 hard clips, checked before the rest are made.
+6. **At least one action scene** (founder rule, 31 Dec 2026, after the metro-fight Reel X-ray: "I want action sequence also"):
+   a chase, a fall, a dive, a save or a rescue, filmed in slow motion with loud sound, plus an action cold open. **SG is never in a
+   fight, a threat or a face-off** (Gemini refuses his avatar, and we never trick it): SG runs, jumps, dives and catches; fights and
+   falls happen to other characters (police against villains, a villain slipping into the sea). No slaps or kicks on screen, no
+   deepfakes of real people, and no minor in an action shot (Gemini refused Kanha).
+7. A **test day** first: the face pictures plus 5 hard clips, checked before the rest are made.
 
 ## 6. Gemini limits we learned
 - It refuses a real person's avatar (SG) in a **fight, a threat or a face-off**: such action happens to objects or to other characters,

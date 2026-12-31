@@ -1,7 +1,7 @@
 # SG Films: Dwarka ka Sona (screenplay for approval, version 2)
 
 Founder, 30 Dec 2026: "A" (Dwarka under the sea, adventure, daylight), after "continous horror will bore viewers"; Bhangarh follows in
-about two weeks. One film of about 7.5 minutes (60 clips of 10 s, cut to 7:40) and three parts of 2:32 to 2:51, each replacing that day's SG-MYTH
+about two weeks. One film of about 7.5 minutes (60 clips of 10 s, cut to 7:46) and three parts of 2:32 to 2:57, each replacing that day's SG-MYTH
 Short. At most 18 spoken words in a clip, all speakers together; narration goes only on clips with no dialogue (version 2, after
 the 30 Dec review: runtime, word counts, the density test, the shell claim, the debt line and the ending were corrected). Narration: the Shorts' female voice. Bright daylight and sea: brightness 115-125, faces and
 clues readable on a phone, 2-4 meaningful picture changes per 10 s (founder, 30 Dec 2026).
@@ -110,15 +110,18 @@ dawn and "found" in front of pilgrims.
 | # | Who / where / camera | Action and result | Line (who) |
 |---|---|---|---|
 | 40 | the crowd turns to SG; phones turn to him | attention | SG: **"Jo sikka sadiyon purana bataya ja raha hai, us par samundar ka koi nishaan kyun nahi?"** (16) |
-| 41 | Bhavesh alone, smile tight (no SG in the shot) | the villain pushes back | Bhavesh: **"Yeh sahab shehar se aaye hain. Bhagwan ke prasad par shak karte hain!"** (13) |
+| 41 | dropped (31 Dec 2026): makes room for the two action scenes, part 3 stays under 3:00 | | |
 | 42 | an old pilgrim woman holds out her coin to Aparna | the crowd asks | Woman: **"Beti, tum hi bata do. Asli hai ya nahi?"** (9) |
 | 43 | Aparna sets the scale and the glass of water on the table | the test in public | Aparna: **"Hawa mein tolo, phir paani mein. Farak se dhaatu ka ghanatva nikalta hai."** (13) |
 | 44 | close on the scale's reading, the crowd leans in | the reading | Aparna: **"Lagbhag saade aath. Sona unees hota hai. Yeh peetal hai."** (10) |
 | 45 | SG holds up his phone: the dawn video plays, the sack going in | the HOW, shown | SG: **"Aaj subah saat baje, yahi bori isi jagah daali gayi. Video sab ke saamne hai."** (15) |
+| 62 | play after 45: a burly boatman of Bhavesh's (black vest, red cloth round his neck) snatches the phone from SG's raised hand and runs along the ghat; he trips over a spread fishing net and the phone flies up (no fight; SG is never touched) | action 1: the proof in danger | Pilgrim: **"Arre! Phone le bhaaga!"** (4) |
+| 63 | slow motion: SG dives along the wet ghat edge and catches the phone just above the water; he gets up, soaked, and holds it up to the crowd | action 1: the hero's save | SG: **"Saboot itni aasani se nahi doobta."** (5) |
 | 46 | Kanha holds up the broken mould and the coin together | the second proof | Kanha: **"Aur yeh saancha Captain ke godown ka hai. Bansuri dekh lo."** (11) |
 | 47 | the crowd turns on Bhavesh; people wave their coins and demand money back (no SG in the shot) | the defeat begins | Pilgrim: **"Mere paise wapas karo, Captain!"** (5) |
 | 48 | Dhanji steps forward, takes his turban in his hands | the confession | Dhanji: **"Bori maine daali thi. Karze ke darr se. Ab aur nahi."** (11) |
-| 49 | police arrive; an officer takes Bhavesh and Raju to the jeep (no SG) | the law | Bhavesh: **"Samundar ka sona sab bechte hain!"** Officer: **"Ab kanoon faisla karega."** (10) |
+| 64 | play after 48: Raju grabs the cash box and runs down the ghat steps; he slips on the wet stone into the shallows, the box splashes; two officers pull him out (no SG) | action 2: the escape that fails | Officer: **"Ruk ja! Bhaagne se kuch nahi milega."** (6) |
+| 49 | the officers lead Bhavesh and a dripping Raju to the jeep (no SG) | the law | Bhavesh: **"Samundar ka sona sab bechte hain!"** Officer: **"Ab kanoon faisla karega."** (10) |
 | 50 | an officer opens Bhavesh's cash box; pilgrims get their money back; the old woman from clip 42 takes her notes, then holds Kanha's face | the people made whole | Woman: **"Kanha beta, tune meri jama poonji bacha li."** (8) |
 | 51 | SG and Dhanji, two-shot | the stakes resolved | SG: **"Aap par dabaav tha, Dhanji bhai. Ab sach saamne hai. Baaki kanoon dekhega."** (13) |
 | 52 | the ghat steps: Dhanji hands Kanha back his fishing net and puts a hand on his shoulder; Kanha smiles | father and son | Dhanji: **"Tu sahi tha, beta. Main darr gaya tha."** (8) |
@@ -142,9 +145,9 @@ Speech is never cut: a clip's seconds always hold its whole line plus a short pa
 start and end (a walk-in, a pause), never from the middle of a sentence.
 - **Part 1** (title 3 s + clips 1-19 + 3 s tease card) = **2:32**: 1: 7 · 2: 9 · 3: 7 · 4: 8 · 5: 6 · 6: 9 · 7: 8 · 8: 6 · 9: 8 · 10: 8 · 11: 8 · 12: 9 · 13: 7 · 14: 7 · 15: 6 · 16: 7 · 17: 9 · 18: 8 · 19: 9
 - **Part 2** (5 s recap + clips 20-39 + 3 s tease card) = **2:33**: 20: 9 · 21: 7 · 22: 9 · 23: 8 · 24: 7 · 25: 7 · 26: 5 · 27: 5 · 28: 8 · 29: 8 · 30: 8 · 31: 8 · 32: 6 · 33: 8 · 34: 6 · 35: 8 · 36: 7 · 37: 6 · 38: 6 · 39: 9
-- **Part 3** (5 s recap + clips 40-56, 60, 61, 58, 59 + 4 s truth card + 4 s end card) = **2:51**: 40: 8 · 41: 8 · 42: 7 · 43: 8 · 44: 6 · 45: 9 · 46: 7 · 47: 6 · 48: 8 · 49: 7 · 50: 8 · 51: 8 · 52: 6 · 53: 7 · 54: 9 · 55: 7 · 56: 7 · 60: 9 · 61: 9 · 58: 8 · 59: 6
-- **The long film** (one title, no recaps, the truth card, one end card) = **7:40**. The parts add up to 7:56 because each part
-  carries its own title or recap and tease card (16 s in all) that the long film does not repeat; the clips are the same 7:29 in both.
+- **Part 3** (5 s recap + clips 40, 42, 43, 44, 45, 62, 63, 46, 47, 48, 64, 49, 50, 51, 52, 53, 54, 55, 56, 60, 61, 58, 59 + 4 s truth card + 4 s end card) = **2:57**: 40: 7 · 42: 6 · 43: 7 · 44: 6 · 45: 9 · 62: 6 · 63: 7 · 46: 7 · 47: 6 · 48: 8 · 64: 7 · 49: 6 · 50: 8 · 51: 7 · 52: 6 · 53: 7 · 54: 8 · 55: 7 · 56: 7 · 60: 9 · 61: 9 · 58: 8 · 59: 6
+- **The long film** (one title, no recaps, the truth card, one end card) = **7:46**. The parts add up to 8:02 because each part
+  carries its own title or recap and tease card (16 s in all) that the long film does not repeat; the clips are the same 7:35 in both.
   Clip 57 (the sunset) is dropped: clips 60-61 now carry the truth it held, and part 3 stays under 3:00.
 
 ## Locked props and places (the same in every prompt)

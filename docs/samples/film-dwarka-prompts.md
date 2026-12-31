@@ -1,6 +1,6 @@
 # Dwarka ka Sona: the Gemini prompts (screenplay v2, approved 30 Dec 2026)
 
-60 clips of 10 s (clip 57 dropped, 60-61 added; cut to 7:40 for the long film; parts of 2:32, 2:33 and 2:51), 5 face pictures first. At 12 clips a day this is
+62 clips of 10 s (clips 41 and 57 dropped; 60-64 added; cut to 7:46 for the long film; parts of 2:32, 2:33 and 2:57), 5 face pictures first. At 12 clips a day this is
 5 days. Send each clip to the bot as `clip 2028-02-01-arthvan-long N` (N = the clip number below; a fresh slot, so nothing
 is overwritten).
 
@@ -260,10 +260,7 @@ follow.
 > sadiyon purana bataya ja raha hai, us par samundar ka koi nishaan kyun nahi?" Slow push-in.
 > Camera and sound: a slow push-in on SG, the coin raised in the light; total silence except the waves.
 
-**41** (Bhavesh; no SG)
-> Bhavesh alone in frame by his table, his smile tight, pointing towards the steps. He says loudly in Hindi: "Yeh sahab shehar se
-> aaye hain. Bhagwan ke prasad par shak karte hain!" A few people murmur.
-> Camera and sound: a whip pan to Bhavesh, low angle; crowd murmurs.
+**41**: dropped (31 Dec 2026), to make room for the action scenes 62-64.
 
 **42** (an old woman, Aparna)
 > An old pilgrim woman in a simple sari steps forward and holds out her coin to Aparna with shaking hands. She says in Hindi: "Beti,
@@ -285,6 +282,20 @@ follow.
 > "Aaj subah saat baje, yahi bori isi jagah daali gayi. Video sab ke saamne hai." Push-in on the screen.
 > Camera and sound: a whip pan from the crowd to the phone screen, a push-in; the splash from the video.
 
+**62** (a boatman, SG; play after 45; action; SG is never touched)
+> The busy ghat, bright morning, crowd in the background. As SG holds his phone up high, a burly boatman (black vest, red cloth round
+> his neck) snatches it from his raised hand and sprints along the ghat edge; he trips over a fishing net spread on the stone and
+> falls flat; the phone spins up into the air over the water. A pilgrim shouts in Hindi: "Arre! Phone le bhaaga!"
+> Camera and sound: handheld chase at running height, a whip pan to the net, slow motion on the trip and the phone in the air;
+> footsteps, crowd shout, a whoosh, a heavy thud.
+
+**63** (SG; action)
+> Continuous from clip 62: slow motion, SG dives along the wet stone edge of the ghat and catches the spinning phone just above the
+> water, spray flying. He stands up soaked, smiles and holds the phone up to the crowd. He says in Hindi: "Saboot itni aasani se nahi
+> doobta." The crowd cheers.
+> Camera and sound: low angle at the water's edge, slow motion on the catch, then normal speed as he stands; a bass hit on the catch,
+> splash, cheers.
+
 **46** (Kanha)
 > Kanha steps up beside SG and holds up the broken clay mould and a coin side by side. He says loudly in Hindi: "Aur yeh saancha
 > Captain ke godown ka hai. Bansuri dekh lo." Close-up of the matching flute.
@@ -300,8 +311,15 @@ follow.
 > "Bori maine daali thi. Karze ke darr se. Ab aur nahi." Silence falls.
 > Camera and sound: slow motion as the turban comes off; the crowd falls silent.
 
+**64** (Raju, two officers; play after 48; action; no SG)
+> The ghat in uproar. Raju grabs the metal cash box off Bhavesh's table and runs down the wet ghat steps towards the sea; he slips on
+> the stone and falls into the shallows with a big splash, the box spilling notes on the water. Two uniformed local police officers
+> wade in and pull him up by the arms, no force beyond that. One officer says firmly in Hindi: "Ruk ja! Bhaagne se kuch nahi milega."
+> Camera and sound: tracking behind Raju down the steps, slow motion on the slip and splash, a crash zoom on the floating notes;
+> footsteps, splash, shouts.
+
 **49** (Bhavesh, Raju, an officer; no SG)
-> Two uniformed local police officers walk calmly to Bhavesh and Raju and lead them to a jeep; no force. Bhavesh says in Hindi: "Samundar
+> The two officers lead Bhavesh and a dripping-wet Raju to a jeep; no force. Bhavesh says in Hindi: "Samundar
 > ka sona sab bechte hain!" The officer replies calmly: "Ab kanoon faisla karega."
 > Camera and sound: tracking with the officers to the jeep; a jeep door slam.
 
