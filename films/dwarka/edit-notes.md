@@ -9,4 +9,4 @@
 - 25: remade with SG holding the mould (Gemini refused Kanha, a minor).
 - 55: only the first 6 s (the carved statue at the end clashes with the truth section).
 - No-speech clips (1, 3, 13, 15, 27, 55): keep only their natural sound, low.
-- To listen: 35 ("naye" or "nahi"?), 4 (Bhavesh's line under the crowd), 21 (SG's line).
+- Listened by the founder, 31 Dec: 35 says "naye", 4 and 21 are clear.
