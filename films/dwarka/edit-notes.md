@@ -10,3 +10,6 @@
 - 55: only the first 6 s (the carved statue at the end clashes with the truth section).
 - No-speech clips (1, 3, 13, 15, 27, 55): keep only their natural sound, low.
 - Listened by the founder, 31 Dec: 35 says "naye", 4 and 21 are clear.
+- 26: the mould looks round, not half: use only the tight shots (founder, 31 Dec).
+- 18: remade as Bhavesh alone, seen from the buyer's eyes, "Raseed milegi?" off screen (Gemini refused SG buying).
+- 62B / 63B: backups without SG in the snatch or the dive; if 63B is used, the bot slot clip is still 63.

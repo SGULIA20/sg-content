@@ -142,10 +142,13 @@ follow.
 > Hindi, quietly: "Ek sikka khareedte hain. Sach jaanne ke liye kabhi-kabhi jhooth ka daam dena padta hai." Kanha grins.
 > Camera and sound: over-the-shoulder on the notebook, a push-in on SG's face.
 
-**18** (Bhavesh, SG)
-> Bhavesh's stall. Bhavesh hands SG a brass coin with both hands, all smiles: "Aapke liye special. Saade chaar hazaar." SG pays and
-> asks in Hindi: "Raseed milegi?" Bhavesh laughs loudly and waves the question away.
-> Camera and sound: a two-shot, a snap zoom onto the coin passing hand to hand; Bhavesh's booming laugh.
+**18** (Bhavesh; remade 31 Dec 2026: Gemini would not show SG's avatar buying the coin)
+> Bhavesh's stall on the ghat, bright morning, temple flags behind him. Seen from the buyer's eyes: Bhavesh leans toward the
+> camera and offers a shiny brass coin on his open palm, all smiles, and says in Hindi: "Aapke liye special. Saade chaar hazaar."
+> A calm man's voice from off screen asks in Hindi: "Raseed milegi?" Bhavesh throws his head back, laughs loudly and waves the
+> question away with his hand.
+> Camera and sound: point-of-view at chest height, a snap zoom onto the coin on his palm, then back out for the laugh; the ghat crowd,
+> his booming laugh.
 
 **19** (SG)
 > SG alone on the ghat, bright sun. He turns the brass coin in his fingers so it flashes; slow push-in from his face to the coin.
@@ -296,6 +299,22 @@ follow.
 > doobta." The crowd cheers.
 > Camera and sound: low angle at the water's edge, slow motion on the catch, then normal speed as he stands; a bass hit on the catch,
 > splash, cheers.
+
+**62B** (backup for 62 if Gemini refuses it; no SG on screen)
+> The busy ghat, bright morning, crowd in the background. A phone stands on a small tripod on the ghat steps, recording, its screen
+> showing the sea. A burly boatman (black vest, red cloth round his neck) looks around, grabs the phone off the tripod and sprints
+> along the ghat edge; he trips over a fishing net spread on the stone and falls flat; the phone spins up into the air over the water.
+> A pilgrim shouts in Hindi: "Arre! Phone le bhaaga!"
+> Camera and sound: handheld chase at running height, a whip pan to the net, slow motion on the trip and the phone in the air;
+> footsteps, crowd shout, a whoosh, a heavy thud.
+
+**63B** (backup for 63 if Gemini refuses it; Dhanji catches it, SG is heard only)
+> Continuous: the phone spins down toward the water in slow motion. Dhanji, the fisherman (white kurta, red turban), standing in
+> his boat, casts his round fishing net in one wide swing; the net opens in the air and catches the phone just above the water,
+> spray flying. He pulls the net in, holds the phone up and grins. A calm man's voice from off screen says in Hindi: "Saboot itni
+> aasani se nahi doobta." The crowd on the ghat cheers.
+> Camera and sound: low angle at the water's edge, slow motion on the net opening and the catch, then normal speed; a bass hit on
+> the catch, splash, cheers.
 
 **46** (Kanha)
 > Kanha steps up beside SG and holds up the broken clay mould and a coin side by side. He says loudly in Hindi: "Aur yeh saancha
