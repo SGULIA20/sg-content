@@ -1,0 +1,27 @@
+{
+ "score": 6,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 64,
+   "kind": "picture-words",
+   "what": "Visual depicts communal Islamic prayer postures rather than touching elders' feet as narrated.",
+   "fix": "Replace with an image depicting respect or feet-touching in the cultural context discussed."
+  },
+  {
+   "at": 17,
+   "kind": "quality",
+   "what": "AI-generated hands and lightning effect show unnatural anatomy and slight warping.",
+   "fix": "Regenerate hands with clearer anatomical structure or use an illustrative diagram."
+  },
+  {
+   "at": 45,
+   "kind": "picture-words",
+   "what": "Visual shows an intact pillar inside a modern gallery before the Kolkata museum is explicitly mentioned.",
+   "fix": "Align excavation visuals with Bharhut stupa dig mention before transitioning to museum display."
+  }
+ ],
+ "strongest": "Clear Hinglish voiceover delivery that follows the provided script consistently.",
+ "weakest": "Mismatched cultural imagery in the concluding section undermines context.",
+ "lines_heard": 12
+}

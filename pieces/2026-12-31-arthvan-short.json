@@ -34,17 +34,45 @@
  ],
  "id": "2026-12-31-arthvan-short",
  "ids": {
+  "audit_redo": 1,
   "budget": {
    "day": "2026-12-28",
    "drafts": 3,
    "research": 1
   },
   "cost": {
-   "inr": 27.0,
+   "inr": 39.0,
    "usd": 0.0,
    "voice": 12
   },
-  "drafts": 3
+  "drafts": 3,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.04,
+    "luma": 86.8
+   },
+   "cuts_per_10s": 1.6,
+   "dark_share": 0.04,
+   "lifted": 1.43,
+   "luma": 112.0,
+   "seconds": 74,
+   "slow": []
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Serpentine Trek"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 5,
+   "photos": 0,
+   "repainted": [],
+   "seconds": []
+  },
+  "seconds": [],
+  "sound": "track"
  },
  "kind": "short",
  "publish_day": "2026-12-31",
@@ -56,206 +84,25 @@
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiVcwWAu4y3WESUoTMCTA, path: /v1/messages, type: invali",
   "waiting for the founder's moving clips until 30 Dec 18:30 UTC; then the scenes without a clip are painted once",
   "no picture in the reply: {\"candidates\": [{\"content\": {}, \"finishReason\": \"IMAGE_SAFETY\", \"index\": 0, \"finishMessage\": \"Unable to show the generated image. The image was filtered out because it violated Google's [Generative AI",
-  "no picture in the reply: {\"candidates\": [{\"content\": {}, \"finishReason\": \"IMAGE_SAFETY\", \"index\": 0, \"finishMessage\": \"Unable to show the generated image. The image was filtered out because it violated Google's [Generative AI"
+  "no picture in the reply: {\"candidates\": [{\"content\": {}, \"finishReason\": \"IMAGE_SAFETY\", \"index\": 0, \"finishMessage\": \"Unable to show the generated image. The image was filtered out because it violated Google's [Generative AI",
+  "audit 6/10, fix first: rewritten once with the faults before any upload"
  ],
- "script": {
-  "captions": {
-   "instagram": {
-    "caption": "Buzurgon ke pair chhoone se kya sharir mein koi energy behti hai? Science aur itihas ke thos saboot kya kehte hain, khud dekhiye.\n\nUs dost ko bhejo jo har baat par logic maangta hai.",
-    "hashtags": [
-     "#SabutKeSaath",
-     "#IndianHistory",
-     "#AncientIndia",
-     "#Itihaas",
-     "#SGMythWorld",
-     "#Sanatan"
-    ]
-   },
-   "threads": {
-    "text": "Buzurgon ke pair chhoone se kya sach mein body mein bioelectric circuit banta hai ya yeh sirf ek parampara hai? 100 BCE ke saboot dekhiye. #SabutKeSaath #IndianHistory"
-   },
-   "youtube": {
-    "chapters": [],
-    "description": "Buzurgon ke pair chhoone se kya sharir mein koi energy behti hai? Jaanie prachin itihas aur vigyan is bare mein kya kehta hai.\n\nUs dost ko bhejo jo har baat par logic maangta hai.",
-    "tags": [
-     "pair chhoona",
-     "charan sparsh",
-     "indian history",
-     "bharhut stupa",
-     "ancient india",
-     "science vs myth",
-     "sabut ke saath"
-    ],
-    "title": "Pair Chhoone Ka Sach: 100 BCE Ka Saboot?"
-   }
-  },
-  "cards": [],
-  "carousel": false,
-  "end_question": "Us dost ko bhejo jo har baat par logic maangta hai.",
-  "hook": "Buzurgon ke pair chhoone se kya sharir mein koi energy behti hai?",
-  "scenes": [
-   {
-    "facts_used": [
-     1
-    ],
-    "label": "disputed",
-    "visual": {
-     "card": null,
-     "prompt": "A dramatic close painting of a young person bending down to touch an elder's feet in traditional Indian attire, warm cinematic lighting, sacred atmosphere",
-     "type": "art"
-    },
-    "vo": "Buzurgon ke pair chhoone se kya sharir mein koi energy behti hai? Yeh dawa sach hai ya sirf kalpana?"
-   },
-   {
-    "facts_used": [
-     2
-    ],
-    "label": "legend",
-    "visual": {
-     "card": null,
-     "prompt": "An artistic depiction of an elder blessing a follower in an ancient courtyard, glowing dust particles around the feet, folk style painting",
-     "type": "art"
-    },
-    "vo": "Humare samaj mein bohot purani manyata hai. Charan raj, yaani pairon ki mitti, buri kismat se bachati hai."
-   },
-   {
-    "facts_used": [
-     2
-    ],
-    "label": "legend",
-    "visual": {
-     "card": null,
-     "prompt": "A silhouette of an Indian family elder placing hands in blessing upon a bowing youth, soft golden aura, temple courtyard background",
-     "type": "art"
-    },
-    "vo": "Log kehte hain ki buzurgo ke charan chhoone se shubh aashirwad milta hai. Par internet par alag hi kahani chali."
-   },
-   {
-    "facts_used": [
-     1
-    ],
-    "label": "disputed",
-    "visual": {
-     "card": null,
-     "prompt": "A conceptual drawn illustration of two human figures connected by glowing blue electric lines running between hands and feet",
-     "type": "art"
-    },
-    "vo": "Kaha gaya ki pair chhoone se electrical circuit ban jata hai. Is dawe ke mutabiq sharir mein urja transfer hoti hai."
-   },
-   {
-    "facts_used": [
-     1
-    ],
-    "label": "disputed",
-    "visual": {
-     "card": null,
-     "prompt": "Modern laboratory setting with scientists examining neuro-electrical waveforms on monitors, muted realistic tones",
-     "type": "art"
-    },
-    "vo": "Lekin vigyan is baat ko poori tarah kharij karta hai. Biophysicists ko jaanch mein koi current nahi mila."
-   },
-   {
-    "facts_used": [
-     1
-    ],
-    "label": "disputed",
-    "visual": {
-     "card": null,
-     "prompt": "A research report with scientific graphs and medical cross-sections of the human nervous system on an analytical desk",
-     "type": "art"
-    },
-    "vo": "Hospitals aur scientific research mein koi bioelectric flow nahi dikha. National Institutes of Health ke mutabiq yeh dawa bilkul galat hai."
-   },
-   {
-    "facts_used": [
-     0
-    ],
-    "label": "archaeology",
-    "visual": {
-     "card": null,
-     "prompt": "An ancient stone archaeological dig site at sunrise, dust swirling around carved pillars and ancient ruins",
-     "type": "art"
-    },
-    "vo": "Toh phir pair chhoone ki yeh parampara aakhir aayi kahan se? Asli itihas is bare mein kya saboot deta hai?"
-   },
-   {
-    "facts_used": [
-     0
-    ],
-    "label": "archaeology",
-    "visual": {
-     "card": null,
-     "prompt": "Close-up drawn rendering of deeply carved ancient sandstone reliefs depicting figures offering salutation to carved sacred feet",
-     "type": "art"
-    },
-    "vo": "Iska sabse pehla thos saboot patharon par tarasha mila hai. Yeh nishan lagbhag 100 BCE ke zamaane ke bataye jaate hain."
-   },
-   {
-    "facts_used": [
-     0
-    ],
-    "label": "archaeology",
-    "visual": {
-     "card": null,
-     "prompt": "A grand carved sandstone stupa pillar preserved inside a quiet classical museum hall, archaeological display lighting",
-     "type": "art"
-    },
-    "vo": "Bharhut stupa ki khudai mein balua patthar ka pillar mila tha. Yeh pillar Kolkata ke mashhoor Indian Museum mein surakshit rakha hai."
-   },
-   {
-    "facts_used": [
-     0
-    ],
-    "label": "archaeology",
-    "visual": {
-     "card": null,
-     "prompt": "Detailed historic sandstone relief carving of King Ajatashatru kneeling humbly before the symbolic carved footprints of the Buddha beneath a parasol",
-     "type": "art"
-    },
-    "vo": "Is pillar par Raja Ajatashatru ko ghutne teke hue dikhaya gaya hai. Woh aadar ke saath Bhagwan Buddha ke pavitra charan chhoo rahe hain."
-   },
-   {
-    "facts_used": [
-     0
-    ],
-    "label": "documented",
-    "visual": {
-     "card": null,
-     "prompt": "An ancient Indian gurukul setting under a banyan tree, a student bowing respectfully with lowered head before an ascetic teacher",
-     "type": "art"
-    },
-    "vo": "Prachin kaal mein yeh pratha kisi electrical circuit ke liye nahi thi. Yeh toh bas badon ke aage apna ahankaar mitane ka prateek thi."
-   },
-   {
-    "facts_used": [
-     0
-    ],
-    "label": "documented",
-    "visual": {
-     "card": null,
-     "prompt": "Warm artistic wide view of an ancient courtyard at twilight where generations bow in mutual respect and humility, glowing oil lamps",
-     "type": "art"
-    },
-    "vo": "Matlab pair chhoona koi bijli ka jhatka ya science ka khel nahi hai. Yeh toh dil se samman aur vinamrata dikhane ka sundar tareeka hai."
-   }
-  ],
-  "thumbnail": {
-   "name": "CHARAN SPARSH",
-   "name_hi": "चरण स्पर्श",
-   "scene": "A carved ancient Indian sandstone pillar in an archaeological hall showing an ancient king bowing before holy footprints.",
-   "words": [
-    "100 BCE",
-    "SACH?"
-   ],
-   "words_hi": [
-    "100 BCE",
-    "सच?"
-   ]
-  },
-  "title": "Pair chhoone ki *parampara* kahan se aayi? 🤯"
- },
- "status": "failed-art",
- "timings": [],
+ "script": null,
+ "status": "qa_failed",
+ "timings": [
+  0.0,
+  5.351,
+  11.765,
+  17.167,
+  22.716,
+  27.875,
+  34.453,
+  39.42,
+  45.286,
+  51.429,
+  57.853,
+  64.024
+ ],
  "topic": {
   "allowed_sources": [
    "en.wikipedia.org",
@@ -272,6 +119,7 @@
   "hooks": [],
   "id": "founder-2026-12-31-arthvan-short-why",
   "locked": true,
+  "rewrite": "audit 6/10, fix first. Tell the same story again and fix these faults a viewer found in the finished video: picture-words: Visual depicts communal Islamic prayer postures rather than touching elders' feet as narrated. -> Replace with an image depicting respect or feet-touching in the cultural context discussed.; quality: AI-generated hands and lightning effect show unnatural anatomy and slight warping. -> Regenerate hands with clearer anatomical structure or use an illustrative diagram.; picture-words: Visual shows an intact pillar inside a modern gallery before the Kolkata museum is explicitly mentioned. -> Align excavation visuals with Bharhut stupa dig mention before transitioning to museum display.. Answer the title's question early, not at the end.",
   "summary": "Touching the feet of elders: the pranama forms in the texts, what the gesture means, and how it compares with bowing customs in Japan, Korea and elsewhere. The belief or custom is told with respect as the tradition tells it, then what texts, history or science show; nothing is mocked and no faith is called false.",
   "target_minutes": null,
   "title": "Pair chhoone ki parampara kahan se aayi?",
@@ -279,6 +127,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-31T15:58:31+00:00",
+ "updated": "2026-12-31T16:33:50+00:00",
  "writer": "gemini"
 }
