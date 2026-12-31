@@ -16,4 +16,4 @@
 - 25: good (mustard shirt, SG holds the mould at 2-6 s).
 - 26: tight hand shots 0-6.3 s (coin set in the mould); SG at 6.5-10 s is fine; the mould reads round in the wide, so keep the close-ups.
 - 30: Dhanji, dusk; dark (luma 97): lift.
-- 28: lost by the bot (Telegram connection reset at 13:05 UTC); founder to forward it again.
+- 28: Bhavesh and Dhanji at the boat, dusk, luma 117: good (re-sent by the founder after the bot lost it).
