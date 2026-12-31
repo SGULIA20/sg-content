@@ -369,7 +369,26 @@
    "drafts": 2,
    "research": 1
   },
-  "drafts": 2
+  "cost": {
+   "inr": 84.0,
+   "usd": 0.0,
+   "voice": 60
+  },
+  "drafts": 2,
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Thinking of You"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 14,
+   "photos": 0,
+   "repainted": [],
+   "seconds": []
+  },
+  "seconds": [],
+  "sound": "track"
  },
  "kind": "long",
  "publish_day": "2027-01-01",
@@ -377,7 +396,8 @@
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiTk2Cv2HVvUM4RTb8fmQ, path: /v1/messages, type: invali",
   "try 1: disclaimer: this is not a money video, so take the investment disclaimer out of the spoken lines; disclaimer: this is not a money video, so take the investment disclaimer out of the Instagram caption; numbers without a source: 100, 100, 100, 100, 100",
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiTk7kPVymXedu9RtqHD8, path: /v1/messages, type: invali",
-  "script written; waiting for the founder's yes until 31 Dec 07:30 UTC, then it is voiced and painted as written"
+  "script written; waiting for the founder's yes until 31 Dec 07:30 UTC, then it is voiced and painted as written",
+  "duration: 398.6s, allowed 420-780s"
  ],
  "script": {
   "captions": {
@@ -1128,8 +1148,69 @@
   },
   "title": "Hum jhooth kyun bolte hain? The Science of Deception"
  },
- "status": "written",
- "timings": [],
+ "status": "qa_failed",
+ "timings": [
+  0.0,
+  6.681,
+  13.53,
+  23.246,
+  30.822,
+  37.088,
+  43.442,
+  50.56,
+  56.458,
+  62.935,
+  68.658,
+  74.545,
+  80.392,
+  86.118,
+  92.619,
+  98.632,
+  106.399,
+  112.952,
+  120.589,
+  127.211,
+  132.786,
+  140.039,
+  146.241,
+  152.385,
+  158.26,
+  164.357,
+  170.428,
+  176.544,
+  183.039,
+  189.982,
+  196.543,
+  202.814,
+  209.921,
+  215.952,
+  222.643,
+  231.364,
+  237.595,
+  243.652,
+  249.044,
+  254.867,
+  259.977,
+  265.836,
+  273.225,
+  279.012,
+  285.745,
+  291.825,
+  296.51,
+  304.285,
+  311.125,
+  318.397,
+  324.378,
+  332.573,
+  339.87,
+  347.461,
+  353.061,
+  359.754,
+  366.473,
+  373.193,
+  380.881,
+  387.932
+ ],
  "topic": {
   "allowed_sources": [
    "nih.gov",
@@ -1152,8 +1233,9 @@
   "target_minutes": 12,
   "title": "Hum jhooth kyun bolte hain?",
   "viral": true,
+  "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-28T07:41:15+00:00",
+ "updated": "2026-12-31T16:54:19+00:00",
  "writer": "gemini"
 }

@@ -1,0 +1,296 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,86,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.28,Default,,0,0,0,,Ek do saal ka bachha jhooth
+Dialogue: 0,0:00:01.28,0:00:02.75,Default,,0,0,0,,bolna kahan se seekhta hai?
+Dialogue: 0,0:00:02.75,0:00:04.03,Default,,0,0,0,,Hum sab sochte hain ki jhooth
+Dialogue: 0,0:00:04.03,0:00:04.58,Default,,0,0,0,,burai hai,
+Dialogue: 0,0:00:04.58,0:00:06.23,Default,,0,0,0,,lekin science kuch aur kehti hai.
+Dialogue: 0,0:00:06.68,0:00:08.28,Default,,0,0,0,,Researchers ne jab 41 do saal
+Dialogue: 0,0:00:08.28,0:00:09.70,Default,,0,0,0,,ke chhote bachhon par test kiya,
+Dialogue: 0,0:00:09.70,0:00:11.30,Default,,0,0,0,,toh dekha ki dimaag ka vikaas
+Dialogue: 0,0:00:11.30,0:00:13.08,Default,,0,0,0,,hote hi pehla jhooth nikalta hai.
+Dialogue: 0,0:00:13.53,0:00:14.82,Default,,0,0,0,,Aaj teen bade sawaal:
+Dialogue: 0,0:00:14.82,0:00:15.25,Default,,0,0,0,,pehla,
+Dialogue: 0,0:00:15.25,0:00:17.41,Default,,0,0,0,,bachhe jhooth bolna kab shuru karte
+Dialogue: 0,0:00:17.41,0:00:17.62,Default,,0,0,0,,hain?
+Dialogue: 0,0:00:17.62,0:00:18.05,Default,,0,0,0,,Doosra,
+Dialogue: 0,0:00:18.05,0:00:19.78,Default,,0,0,0,,hum roz kitne jhooth bolte hain?
+Dialogue: 0,0:00:19.78,0:00:20.43,Default,,0,0,0,,Aur teesra,
+Dialogue: 0,0:00:20.43,0:00:22.58,Default,,0,0,0,,kya koi machine jhooth pakad sakti
+Dialogue: 0,0:00:22.58,0:00:22.80,Default,,0,0,0,,hai?
+Dialogue: 0,0:00:23.25,0:00:25.50,Default,,0,0,0,,Shuruwat karte hain ek mashhoor experiment
+Dialogue: 0,0:00:25.50,0:00:25.68,Default,,0,0,0,,se.
+Dialogue: 0,0:00:25.68,0:00:27.42,Default,,0,0,0,,Ek kamre mein bachhe ko khilone
+Dialogue: 0,0:00:27.42,0:00:28.98,Default,,0,0,0,,ke saath akela chhoda gaya aur
+Dialogue: 0,0:00:28.98,0:00:29.50,Default,,0,0,0,,kaha gaya,
+Dialogue: 0,0:00:29.50,0:00:30.37,Default,,0,0,0,,peeche mat dekhna.
+Dialogue: 0,0:00:30.82,0:00:32.41,Default,,0,0,0,,Jaise hi researcher bahar gaya,
+Dialogue: 0,0:00:32.41,0:00:33.64,Default,,0,0,0,,2 se 3 saal ke 80
+Dialogue: 0,0:00:33.64,0:00:35.05,Default,,0,0,0,,percent bachhon ne ghoom kar us
+Dialogue: 0,0:00:35.05,0:00:36.64,Default,,0,0,0,,khilone ko chupke se dekh liya.
+Dialogue: 0,0:00:37.09,0:00:38.65,Default,,0,0,0,,Asli test tab hua jab researcher
+Dialogue: 0,0:00:38.65,0:00:40.56,Default,,0,0,0,,ne wapas aakar seedha sawaal poocha:
+Dialogue: 0,0:00:40.56,0:00:42.30,Default,,0,0,0,,kya tumne peeche ghoom kar khilone
+Dialogue: 0,0:00:42.30,0:00:42.99,Default,,0,0,0,,ko dekha tha?
+Dialogue: 0,0:00:43.44,0:00:44.78,Default,,0,0,0,,Hairani ki baat yeh hai ki
+Dialogue: 0,0:00:44.78,0:00:45.94,Default,,0,0,0,,jin bachhon ne dekha tha,
+Dialogue: 0,0:00:45.94,0:00:47.61,Default,,0,0,0,,unme se 40 percent bachhon ne
+Dialogue: 0,0:00:47.61,0:00:48.94,Default,,0,0,0,,turant saaf inkaar kar diya ki
+Dialogue: 0,0:00:48.94,0:00:50.11,Default,,0,0,0,,unhone nahi dekha.
+Dialogue: 0,0:00:50.56,0:00:51.96,Default,,0,0,0,,Science batati hai ki 2 se
+Dialogue: 0,0:00:51.96,0:00:53.36,Default,,0,0,0,,3 saal ki umar mein primary
+Dialogue: 0,0:00:53.36,0:00:55.07,Default,,0,0,0,,lying yaani pehla jhooth cognitive growth
+Dialogue: 0,0:00:55.07,0:00:56.01,Default,,0,0,0,,ka saboot hota hai.
+Dialogue: 0,0:00:56.46,0:00:58.04,Default,,0,0,0,,Ise psychology mein theory of mind
+Dialogue: 0,0:00:58.04,0:00:58.47,Default,,0,0,0,,kehte hain.
+Dialogue: 0,0:00:58.47,0:00:59.76,Default,,0,0,0,,Bachha samajh jaata hai ki jo
+Dialogue: 0,0:00:59.76,0:01:00.33,Default,,0,0,0,,main jaanta hoon,
+Dialogue: 0,0:01:00.33,0:01:02.05,Default,,0,0,0,,zaroori nahi samne wala bhi wahi
+Dialogue: 0,0:01:02.05,0:01:02.48,Default,,0,0,0,,jaanta ho.
+Dialogue: 0,0:01:02.94,0:01:04.44,Default,,0,0,0,,Research dikhati hai ki lagbhag 3
+Dialogue: 0,0:01:04.44,0:01:05.80,Default,,0,0,0,,saal ki umar tak aate aate
+Dialogue: 0,0:01:05.80,0:01:07.45,Default,,0,0,0,,50 percent bachhe safalta se jhooth
+Dialogue: 0,0:01:07.45,0:01:08.21,Default,,0,0,0,,bolne lagte hain.
+Dialogue: 0,0:01:08.66,0:01:09.88,Default,,0,0,0,,Pehle parents ko lagta hai ki
+Dialogue: 0,0:01:09.88,0:01:10.83,Default,,0,0,0,,bachha bigad raha hai,
+Dialogue: 0,0:01:10.83,0:01:12.46,Default,,0,0,0,,par doctors kehte hain yeh executive
+Dialogue: 0,0:01:12.46,0:01:13.96,Default,,0,0,0,,function yaani dimaag ki planning power
+Dialogue: 0,0:01:13.96,0:01:14.09,Default,,0,0,0,,hai.
+Dialogue: 0,0:01:14.55,0:01:16.45,Default,,0,0,0,,Bachha dimaag mein do reality banata
+Dialogue: 0,0:01:16.45,0:01:16.61,Default,,0,0,0,,hai:
+Dialogue: 0,0:01:16.61,0:01:17.40,Default,,0,0,0,,ek jo sach mein hui,
+Dialogue: 0,0:01:17.40,0:01:19.15,Default,,0,0,0,,aur doosri kahani jo use doosron
+Dialogue: 0,0:01:19.15,0:01:19.94,Default,,0,0,0,,ko sunani hai.
+Dialogue: 0,0:01:20.39,0:01:21.67,Default,,0,0,0,,Lekin bachpan ke yeh bhole jhooth
+Dialogue: 0,0:01:21.67,0:01:22.82,Default,,0,0,0,,aage chal kar kya roop lete
+Dialogue: 0,0:01:22.82,0:01:22.96,Default,,0,0,0,,hain?
+Dialogue: 0,0:01:22.96,0:01:24.67,Default,,0,0,0,,Jab wahi bachha bada hokar college
+Dialogue: 0,0:01:24.67,0:01:25.67,Default,,0,0,0,,aur office jaata hai?
+Dialogue: 0,0:01:26.12,0:01:27.63,Default,,0,0,0,,Kya hum bade hokar sach bolna
+Dialogue: 0,0:01:27.63,0:01:28.30,Default,,0,0,0,,seekh jaate hain,
+Dialogue: 0,0:01:28.30,0:01:29.82,Default,,0,0,0,,ya humare jhooth sirf pehle se
+Dialogue: 0,0:01:29.82,0:01:31.50,Default,,0,0,0,,zyada hoshiyaar aur chhupi hui baatein
+Dialogue: 0,0:01:31.50,0:01:32.17,Default,,0,0,0,,ban jaate hain?
+Dialogue: 0,0:01:32.62,0:01:34.27,Default,,0,0,0,,Yahan se shuru hota hai humara
+Dialogue: 0,0:01:34.27,0:01:35.17,Default,,0,0,0,,doosra bada hissa.
+Dialogue: 0,0:01:35.17,0:01:36.53,Default,,0,0,0,,Dekhte hain diary studies ne aam
+Dialogue: 0,0:01:36.53,0:01:38.03,Default,,0,0,0,,logon ke baare mein kya khulasa
+Dialogue: 0,0:01:38.03,0:01:38.18,Default,,0,0,0,,kiya.
+Dialogue: 0,0:01:38.63,0:01:41.38,Default,,0,0,0,,Psychologist Bella DePaulo ne 1996 mein
+Dialogue: 0,0:01:41.38,0:01:43.02,Default,,0,0,0,,ek zabardast diary study ki,
+Dialogue: 0,0:01:43.02,0:01:44.67,Default,,0,0,0,,jisme logon se kaha gaya ki
+Dialogue: 0,0:01:44.67,0:01:45.95,Default,,0,0,0,,har jhooth chupke se likhein.
+Dialogue: 0,0:01:46.40,0:01:48.32,Default,,0,0,0,,Is research mein 77 college students
+Dialogue: 0,0:01:48.32,0:01:49.89,Default,,0,0,0,,aur 70 aam shehri logon ne
+Dialogue: 0,0:01:49.89,0:01:51.63,Default,,0,0,0,,poore ek hafte tak apni daily
+Dialogue: 0,0:01:51.63,0:01:52.50,Default,,0,0,0,,baatein note keen.
+Dialogue: 0,0:01:52.95,0:01:54.84,Default,,0,0,0,,Nateeja hairan karne wala tha.
+Dialogue: 0,0:01:54.84,0:01:56.73,Default,,0,0,0,,College students ne roz lagbhag 2
+Dialogue: 0,0:01:56.73,0:01:57.30,Default,,0,0,0,,jhooth bole,
+Dialogue: 0,0:01:57.30,0:01:59.38,Default,,0,0,0,,jabki aam logon ne roz average
+Dialogue: 0,0:01:59.38,0:02:00.14,Default,,0,0,0,,1 jhooth darj kiya.
+Dialogue: 0,0:02:00.59,0:02:02.04,Default,,0,0,0,,Aam logon ke case mein har
+Dialogue: 0,0:02:02.04,0:02:03.86,Default,,0,0,0,,5 social interactions mein se kam
+Dialogue: 0,0:02:03.86,0:02:05.13,Default,,0,0,0,,se kam 1 baat aisi thi
+Dialogue: 0,0:02:05.13,0:02:06.76,Default,,0,0,0,,jo poori tarah sach nahi thi.
+Dialogue: 0,0:02:07.21,0:02:08.45,Default,,0,0,0,,Lekin yeh kis tarah ke jhooth
+Dialogue: 0,0:02:08.45,0:02:08.61,Default,,0,0,0,,the?
+Dialogue: 0,0:02:08.61,0:02:09.85,Default,,0,0,0,,Kya log kisi ko thag rahe
+Dialogue: 0,0:02:09.85,0:02:10.01,Default,,0,0,0,,the,
+Dialogue: 0,0:02:10.01,0:02:11.40,Default,,0,0,0,,ya sirf maamla sambhalne ke liye
+Dialogue: 0,0:02:11.40,0:02:12.34,Default,,0,0,0,,baatein ghumate the?
+Dialogue: 0,0:02:12.79,0:02:14.44,Default,,0,0,0,,Research batati hai ki aam bolchaal
+Dialogue: 0,0:02:14.44,0:02:16.44,Default,,0,0,0,,ki lagbhag 25 percent conversations mein
+Dialogue: 0,0:02:16.44,0:02:17.93,Default,,0,0,0,,kahin na kahin thoda jhooth ya
+Dialogue: 0,0:02:17.93,0:02:19.59,Default,,0,0,0,,baatein chhipana shaamil hota hai.
+Dialogue: 0,0:02:20.04,0:02:21.81,Default,,0,0,0,,Ise samaj mein social lubricant mana
+Dialogue: 0,0:02:21.81,0:02:22.25,Default,,0,0,0,,jaata hai,
+Dialogue: 0,0:02:22.25,0:02:23.58,Default,,0,0,0,,jaise kisi ki bekar dress ki
+Dialogue: 0,0:02:23.58,0:02:24.91,Default,,0,0,0,,tareef karna ya kehna ki main
+Dialogue: 0,0:02:24.91,0:02:25.79,Default,,0,0,0,,bas pahunch raha hoon.
+Dialogue: 0,0:02:26.24,0:02:27.51,Default,,0,0,0,,Log sochte hain ki chhota jhooth
+Dialogue: 0,0:02:27.51,0:02:29.09,Default,,0,0,0,,bolne se rishte bache rehte hain
+Dialogue: 0,0:02:29.09,0:02:30.51,Default,,0,0,0,,aur kisi ka dil nahi dukhta,
+Dialogue: 0,0:02:30.51,0:02:31.94,Default,,0,0,0,,par line kahan cross hoti hai?
+Dialogue: 0,0:02:32.38,0:02:33.70,Default,,0,0,0,,Khatra tab aata hai jab yeh
+Dialogue: 0,0:02:33.70,0:02:35.51,Default,,0,0,0,,aadat dosti aur parivaar ke andar
+Dialogue: 0,0:02:35.51,0:02:37.65,Default,,0,0,0,,paise aur zimmedariyon tak pahunchne lagti
+Dialogue: 0,0:02:37.65,0:02:37.81,Default,,0,0,0,,hai.
+Dialogue: 0,0:02:38.26,0:02:39.92,Default,,0,0,0,,Gharon ke andar sabse bada jhooth
+Dialogue: 0,0:02:39.92,0:02:42.41,Default,,0,0,0,,hota hai financial infidelity yaani partner
+Dialogue: 0,0:02:42.41,0:02:43.91,Default,,0,0,0,,se kharche aur udhaar chhupana.
+Dialogue: 0,0:02:44.36,0:02:46.03,Default,,0,0,0,,Ek national survey mein 43 percent
+Dialogue: 0,0:02:46.03,0:02:47.70,Default,,0,0,0,,logon ne maana ki unhone apne
+Dialogue: 0,0:02:47.70,0:02:48.91,Default,,0,0,0,,partner se koi na koi paise
+Dialogue: 0,0:02:48.91,0:02:49.98,Default,,0,0,0,,ki baat zaroor chhupayi thi.
+Dialogue: 0,0:02:50.43,0:02:51.69,Default,,0,0,0,,Aur jin logon ne paise ka
+Dialogue: 0,0:02:51.69,0:02:52.16,Default,,0,0,0,,jhooth bola,
+Dialogue: 0,0:02:52.16,0:02:53.73,Default,,0,0,0,,unme se 85 percent ne sweekar
+Dialogue: 0,0:02:53.73,0:02:55.15,Default,,0,0,0,,kiya ki isse unke rishte par
+Dialogue: 0,0:02:55.15,0:02:56.09,Default,,0,0,0,,bura asar pada.
+Dialogue: 0,0:02:56.54,0:02:58.27,Default,,0,0,0,,Paise ka jhooth isliye chubhata hai
+Dialogue: 0,0:02:58.27,0:02:59.82,Default,,0,0,0,,kyunki wahan vishwas toot-ta hai.
+Dialogue: 0,0:02:59.82,0:03:01.21,Default,,0,0,0,,Par sawaal yeh hai ki dimaag
+Dialogue: 0,0:03:01.21,0:03:02.59,Default,,0,0,0,,is jhooth ko kaise jhelta hai?
+Dialogue: 0,0:03:03.04,0:03:04.48,Default,,0,0,0,,Jab hum pehli baar jhooth bolte
+Dialogue: 0,0:03:04.48,0:03:05.93,Default,,0,0,0,,hain toh dil zor se dhadakta
+Dialogue: 0,0:03:05.93,0:03:06.10,Default,,0,0,0,,hai,
+Dialogue: 0,0:03:06.10,0:03:07.19,Default,,0,0,0,,paseena aata hai,
+Dialogue: 0,0:03:07.19,0:03:08.99,Default,,0,0,0,,par aage chalkar aadat kaise ban
+Dialogue: 0,0:03:08.99,0:03:09.53,Default,,0,0,0,,jaati hai?
+Dialogue: 0,0:03:09.98,0:03:11.78,Default,,0,0,0,,Dimaag ke andar kya badalta hai?
+Dialogue: 0,0:03:11.78,0:03:13.76,Default,,0,0,0,,Chaliye chalte hain neuroscience lab mein,
+Dialogue: 0,0:03:13.76,0:03:15.55,Default,,0,0,0,,jahan scientists ne jhooth bolte dimaag
+Dialogue: 0,0:03:15.55,0:03:16.09,Default,,0,0,0,,ko scan kiya.
+Dialogue: 0,0:03:16.54,0:03:18.94,Default,,0,0,0,,2016 mein Nature Neuroscience mein ek
+Dialogue: 0,0:03:18.94,0:03:20.14,Default,,0,0,0,,behtareen research chhapi,
+Dialogue: 0,0:03:20.14,0:03:21.85,Default,,0,0,0,,jise Neil Garrett aur unke sathiyon
+Dialogue: 0,0:03:21.85,0:03:22.37,Default,,0,0,0,,ne kiya tha.
+Dialogue: 0,0:03:22.81,0:03:24.76,Default,,0,0,0,,Is experiment mein 80 volunteers ko
+Dialogue: 0,0:03:24.76,0:03:26.39,Default,,0,0,0,,bulaya gaya aur unhe ek computer
+Dialogue: 0,0:03:26.39,0:03:27.69,Default,,0,0,0,,task diya gaya jisme sikkon se
+Dialogue: 0,0:03:27.69,0:03:29.47,Default,,0,0,0,,bhare jar ka andaza lagana tha.
+Dialogue: 0,0:03:29.92,0:03:31.22,Default,,0,0,0,,Rule yeh tha ki volunteer apne
+Dialogue: 0,0:03:31.22,0:03:32.52,Default,,0,0,0,,partner ko galat andaza bhej kar
+Dialogue: 0,0:03:32.52,0:03:34.20,Default,,0,0,0,,apna personal munafa badha sakta tha,
+Dialogue: 0,0:03:34.20,0:03:35.50,Default,,0,0,0,,agar partner ko pata na chale.
+Dialogue: 0,0:03:35.95,0:03:37.69,Default,,0,0,0,,Researchers ne un 80 logon ke
+Dialogue: 0,0:03:37.69,0:03:39.25,Default,,0,0,0,,dimaag ko functional MRI se scan
+Dialogue: 0,0:03:39.25,0:03:39.42,Default,,0,0,0,,kiya,
+Dialogue: 0,0:03:39.42,0:03:41.15,Default,,0,0,0,,taaki dekha ja sake ki pehle
+Dialogue: 0,0:03:41.15,0:03:42.19,Default,,0,0,0,,jhooth par kya hota hai.
+Dialogue: 0,0:03:42.64,0:03:44.50,Default,,0,0,0,,Jab kisi ne pehla swarthi jhooth
+Dialogue: 0,0:03:44.50,0:03:44.92,Default,,0,0,0,,bola,
+Dialogue: 0,0:03:44.92,0:03:46.78,Default,,0,0,0,,toh dimaag ka emotion center,
+Dialogue: 0,0:03:46.78,0:03:48.02,Default,,0,0,0,,yaani amygdala,
+Dialogue: 0,0:03:48.02,0:03:48.85,Default,,0,0,0,,zor se chamka.
+Dialogue: 0,0:03:48.85,0:03:50.71,Default,,0,0,0,,Yeh ghabrahat aur guilt ka signal
+Dialogue: 0,0:03:50.71,0:03:50.91,Default,,0,0,0,,tha.
+Dialogue: 0,0:03:51.36,0:03:53.08,Default,,0,0,0,,Amygdala keh raha tha ki ruko,
+Dialogue: 0,0:03:53.08,0:03:53.71,Default,,0,0,0,,yeh galat hai.
+Dialogue: 0,0:03:53.71,0:03:55.58,Default,,0,0,0,,Lekin jaise jaise game aage badha,
+Dialogue: 0,0:03:55.58,0:03:57.14,Default,,0,0,0,,ek hairatangez badlav saamne aaya.
+Dialogue: 0,0:03:57.59,0:03:59.26,Default,,0,0,0,,Baar-baar jhooth bolne se amygdala ka
+Dialogue: 0,0:03:59.26,0:04:00.93,Default,,0,0,0,,signal dheere-dheere kamzor hota gaya.
+Dialogue: 0,0:04:00.93,0:04:02.44,Default,,0,0,0,,Dimaag ne us bechaini ko mehsoos
+Dialogue: 0,0:04:02.44,0:04:03.20,Default,,0,0,0,,karna band kar diya.
+Dialogue: 0,0:04:03.65,0:04:05.35,Default,,0,0,0,,Ise dimaag ki adaptation kehte hain.
+Dialogue: 0,0:04:05.35,0:04:06.76,Default,,0,0,0,,Theek waise jaise kamre ki teekhi
+Dialogue: 0,0:04:06.76,0:04:08.03,Default,,0,0,0,,khushboo thodi der baad aani band
+Dialogue: 0,0:04:08.03,0:04:08.59,Default,,0,0,0,,ho jaati hai.
+Dialogue: 0,0:04:09.04,0:04:10.58,Default,,0,0,0,,Nateeja yeh hua ki shuruwat mein
+Dialogue: 0,0:04:10.58,0:04:11.96,Default,,0,0,0,,chhota sa jhooth bolne wale log
+Dialogue: 0,0:04:11.96,0:04:13.34,Default,,0,0,0,,aage chal kar bina jhijhak ke
+Dialogue: 0,0:04:13.34,0:04:14.42,Default,,0,0,0,,bade jhooth bolne lage.
+Dialogue: 0,0:04:14.87,0:04:16.47,Default,,0,0,0,,Jab dimaag ka emotional brake fail
+Dialogue: 0,0:04:16.47,0:04:17.05,Default,,0,0,0,,ho jaata hai,
+Dialogue: 0,0:04:17.05,0:04:18.36,Default,,0,0,0,,toh insan ko lagta hi nahi
+Dialogue: 0,0:04:18.36,0:04:19.53,Default,,0,0,0,,ki usne kuch galat kiya hai.
+Dialogue: 0,0:04:19.98,0:04:21.29,Default,,0,0,0,,Yeh sirf lab tak seemit nahi
+Dialogue: 0,0:04:21.29,0:04:21.45,Default,,0,0,0,,hai.
+Dialogue: 0,0:04:21.45,0:04:23.09,Default,,0,0,0,,Real life mein yahi snowball effect
+Dialogue: 0,0:04:23.09,0:04:24.57,Default,,0,0,0,,bade financial frauds aur scams ko
+Dialogue: 0,0:04:24.57,0:04:25.39,Default,,0,0,0,,janam deta hai.
+Dialogue: 0,0:04:25.84,0:04:28.44,Default,,0,0,0,,India mein 2025 mein digital fraud
+Dialogue: 0,0:04:28.44,0:04:30.39,Default,,0,0,0,,ke 28 lakh mamle saamne aaye,
+Dialogue: 0,0:04:30.39,0:04:32.56,Default,,0,0,0,,jisme logon ke ₹22,931 crore thage
+Dialogue: 0,0:04:32.56,0:04:32.77,Default,,0,0,0,,gaye.
+Dialogue: 0,0:04:33.23,0:04:34.90,Default,,0,0,0,,Har bada ghotala shuruwat mein ek
+Dialogue: 0,0:04:34.90,0:04:36.43,Default,,0,0,0,,chhote se galat number ya chhote
+Dialogue: 0,0:04:36.43,0:04:37.65,Default,,0,0,0,,se jhooth se shuru hota hai
+Dialogue: 0,0:04:37.65,0:04:38.56,Default,,0,0,0,,jise chupaya gaya tha.
+Dialogue: 0,0:04:39.01,0:04:40.46,Default,,0,0,0,,Dimaag us jhooth ko normal bana
+Dialogue: 0,0:04:40.46,0:04:40.94,Default,,0,0,0,,deta hai.
+Dialogue: 0,0:04:40.94,0:04:42.56,Default,,0,0,0,,Lekin agar insaan ka dimaag jhooth
+Dialogue: 0,0:04:42.56,0:04:43.69,Default,,0,0,0,,ka aadi ho sakta hai,
+Dialogue: 0,0:04:43.69,0:04:45.30,Default,,0,0,0,,toh hum use pakadte kaise hain?
+Dialogue: 0,0:04:45.75,0:04:47.68,Default,,0,0,0,,Yahan aati hai woh machine jiski
+Dialogue: 0,0:04:47.68,0:04:49.62,Default,,0,0,0,,kahani filmon mein khoob dikhayi jaati
+Dialogue: 0,0:04:49.62,0:04:49.79,Default,,0,0,0,,hai:
+Dialogue: 0,0:04:49.79,0:04:51.37,Default,,0,0,0,,polygraph yaani lie detector.
+Dialogue: 0,0:04:51.82,0:04:52.98,Default,,0,0,0,,Filmon mein dikhate hain ki taar
+Dialogue: 0,0:04:52.98,0:04:54.39,Default,,0,0,0,,laga kar ek machine turant pakad
+Dialogue: 0,0:04:54.39,0:04:55.29,Default,,0,0,0,,leti hai ki kaun sach bol
+Dialogue: 0,0:04:55.29,0:04:56.06,Default,,0,0,0,,raha hai aur kaun jhooth.
+Dialogue: 0,0:04:56.51,0:04:58.72,Default,,0,0,0,,Lekin kaanooni aur scientific sachai bilkul
+Dialogue: 0,0:04:58.72,0:04:59.24,Default,,0,0,0,,alag hai.
+Dialogue: 0,0:04:59.24,0:05:00.43,Default,,0,0,0,,1923 ke Frye v.
+Dialogue: 0,0:05:00.43,0:05:02.13,Default,,0,0,0,,United States case mein court ne
+Dialogue: 0,0:05:02.13,0:05:03.66,Default,,0,0,0,,blood pressure test ko reject kiya
+Dialogue: 0,0:05:03.66,0:05:03.83,Default,,0,0,0,,tha.
+Dialogue: 0,0:05:04.29,0:05:05.47,Default,,0,0,0,,Judge ne saaf kaha tha ki
+Dialogue: 0,0:05:05.47,0:05:07.55,Default,,0,0,0,,yeh technology scientific community mein aam
+Dialogue: 0,0:05:07.55,0:05:08.74,Default,,0,0,0,,taur par maani nahi gayi hai,
+Dialogue: 0,0:05:08.74,0:05:10.38,Default,,0,0,0,,isliye ise saboot nahi mana ja
+Dialogue: 0,0:05:10.38,0:05:10.68,Default,,0,0,0,,sakta.
+Dialogue: 0,0:05:11.12,0:05:13.33,Default,,0,0,0,,Kyunki polygraph machine sach ya jhooth
+Dialogue: 0,0:05:13.33,0:05:13.93,Default,,0,0,0,,ko nahi,
+Dialogue: 0,0:05:13.93,0:05:15.54,Default,,0,0,0,,sirf shareer ke stress ko naapti
+Dialogue: 0,0:05:15.54,0:05:15.74,Default,,0,0,0,,hai:
+Dialogue: 0,0:05:15.74,0:05:16.94,Default,,0,0,0,,jaise dil ki dhadkan,
+Dialogue: 0,0:05:16.94,0:05:17.95,Default,,0,0,0,,paseena aur saans.
+Dialogue: 0,0:05:18.40,0:05:19.78,Default,,0,0,0,,Ek nirdosh aadmi bhi police ya
+Dialogue: 0,0:05:19.78,0:05:21.44,Default,,0,0,0,,machine ke samne ghabra kar paseena
+Dialogue: 0,0:05:21.44,0:05:22.13,Default,,0,0,0,,baha sakta hai,
+Dialogue: 0,0:05:22.13,0:05:23.79,Default,,0,0,0,,aur machine use jhootha bata sakti
+Dialogue: 0,0:05:23.79,0:05:23.93,Default,,0,0,0,,hai.
+Dialogue: 0,0:05:24.38,0:05:26.96,Default,,0,0,0,,2003 mein National Academy of Sciences
+Dialogue: 0,0:05:26.96,0:05:28.16,Default,,0,0,0,,ne jaanch ki toh dekha ki
+Dialogue: 0,0:05:28.16,0:05:30.06,Default,,0,0,0,,polygraph supporters ki 80 mein se
+Dialogue: 0,0:05:30.06,0:05:31.95,Default,,0,0,0,,57 studies scientific roop se kamzor
+Dialogue: 0,0:05:31.95,0:05:32.12,Default,,0,0,0,,theen.
+Dialogue: 0,0:05:32.57,0:05:34.13,Default,,0,0,0,,Controlled lab mein bhi polygraph ki
+Dialogue: 0,0:05:34.13,0:05:36.00,Default,,0,0,0,,accuracy sirf 81 se 91 percent
+Dialogue: 0,0:05:36.00,0:05:36.15,Default,,0,0,0,,aayi,
+Dialogue: 0,0:05:36.15,0:05:37.71,Default,,0,0,0,,jo kisi insaan ki azaadi tay
+Dialogue: 0,0:05:37.71,0:05:39.26,Default,,0,0,0,,karne ke liye bilkul kaafi nahi
+Dialogue: 0,0:05:39.26,0:05:39.42,Default,,0,0,0,,thi.
+Dialogue: 0,0:05:39.87,0:05:41.57,Default,,0,0,0,,US mein 1988 ke kanoon se
+Dialogue: 0,0:05:41.57,0:05:43.10,Default,,0,0,0,,pehle har saal lagbhag 400,000 workers
+Dialogue: 0,0:05:43.10,0:05:44.63,Default,,0,0,0,,ko is galat machine test ki
+Dialogue: 0,0:05:44.63,0:05:46.50,Default,,0,0,0,,wajah se naukri mein nuksan uthana
+Dialogue: 0,0:05:46.50,0:05:47.01,Default,,0,0,0,,padta tha.
+Dialogue: 0,0:05:47.46,0:05:49.05,Default,,0,0,0,,Isi wajah se Bharat ki adalatein
+Dialogue: 0,0:05:49.05,0:05:50.23,Default,,0,0,0,,bhi kisi shaks ko uski marzi
+Dialogue: 0,0:05:50.23,0:05:51.55,Default,,0,0,0,,ke bina polygraph test dene ke
+Dialogue: 0,0:05:51.55,0:05:52.61,Default,,0,0,0,,liye majboor nahi kar saktin.
+Dialogue: 0,0:05:53.06,0:05:54.24,Default,,0,0,0,,Toh kya machine nahi,
+Dialogue: 0,0:05:54.24,0:05:55.59,Default,,0,0,0,,par aam insaan chehra dekh kar
+Dialogue: 0,0:05:55.59,0:05:56.60,Default,,0,0,0,,jhooth pakad sakta hai?
+Dialogue: 0,0:05:56.60,0:05:57.79,Default,,0,0,0,,Hum sab sochte hain ki main
+Dialogue: 0,0:05:57.79,0:05:59.30,Default,,0,0,0,,aankhein dekh kar samajh jaata hoon.
+Dialogue: 0,0:05:59.75,0:06:01.16,Default,,0,0,0,,Lekin science kehti hai ki aam
+Dialogue: 0,0:06:01.16,0:06:02.73,Default,,0,0,0,,insaan ki jhooth pakadne ki taakat
+Dialogue: 0,0:06:02.73,0:06:04.30,Default,,0,0,0,,sirf lagbhag 54 percent hoti hai.
+Dialogue: 0,0:06:04.30,0:06:06.02,Default,,0,0,0,,Yaani ek sikka uchhalne barabar.
+Dialogue: 0,0:06:06.47,0:06:07.96,Default,,0,0,0,,Woh daave ki jhooth bolne wala
+Dialogue: 0,0:06:07.96,0:06:08.78,Default,,0,0,0,,upar dekhega,
+Dialogue: 0,0:06:08.78,0:06:10.27,Default,,0,0,0,,naak chhooega ya palke jhapkega,
+Dialogue: 0,0:06:10.27,0:06:11.75,Default,,0,0,0,,scientific research mein aam taur par
+Dialogue: 0,0:06:11.75,0:06:12.74,Default,,0,0,0,,galat saabit hue hain.
+Dialogue: 0,0:06:13.19,0:06:14.71,Default,,0,0,0,,Asliyat yeh hai ki jhooth insani
+Dialogue: 0,0:06:14.71,0:06:16.22,Default,,0,0,0,,dimaag ka ek aisa hissa hai
+Dialogue: 0,0:06:16.22,0:06:17.91,Default,,0,0,0,,jise na toh koi machine poori
+Dialogue: 0,0:06:17.91,0:06:19.42,Default,,0,0,0,,tarah pakad sakti hai aur na
+Dialogue: 0,0:06:19.42,0:06:20.43,Default,,0,0,0,,koi aasan formula.
+Dialogue: 0,0:06:20.88,0:06:22.44,Default,,0,0,0,,Bachpan ke pehle bhole jhooth se
+Dialogue: 0,0:06:22.44,0:06:24.53,Default,,0,0,0,,lekar daily bolchaal ke chhote sahare
+Dialogue: 0,0:06:24.53,0:06:24.70,Default,,0,0,0,,tak,
+Dialogue: 0,0:06:24.70,0:06:26.79,Default,,0,0,0,,jhooth humari samajik dhoop-chhaanv ka hissa
+Dialogue: 0,0:06:26.79,0:06:27.48,Default,,0,0,0,,ban chuka hai.
+Dialogue: 0,0:06:27.93,0:06:29.46,Default,,0,0,0,,Aapke hisab se kya chhota jhooth
+Dialogue: 0,0:06:29.46,0:06:31.84,Default,,0,0,0,,rishte bachane ke liye kabhi-kabhi zaroori
+Dialogue: 0,0:06:31.84,0:06:32.35,Default,,0,0,0,,hota hai,
+Dialogue: 0,0:06:32.35,0:06:34.22,Default,,0,0,0,,ya sach hamesha pehle aana chahiye?
+Dialogue: 0,0:06:34.22,0:06:35.06,Default,,0,0,0,,Comments mein bataiye.
