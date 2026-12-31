@@ -17,3 +17,7 @@
 - 26: tight hand shots 0-6.3 s (coin set in the mould); SG at 6.5-10 s is fine; the mould reads round in the wide, so keep the close-ups.
 - 30: Dhanji, dusk; dark (luma 97): lift.
 - 28: Bhavesh and Dhanji at the boat, dusk, luma 117: good (re-sent by the founder after the bot lost it).
+- 18: remade clip in (Bhavesh alone, coin to camera); bright (luma 151): toned down a little.
+- 29, 32: good. 31: night, dark (luma 82): lift, keep the night look.
+- 33: start at 1.2 s (an extra shoulder before that); SG speaks from 4.4 s (founder).
+- Part 2 built 31 Dec: recap, clips 13-23, reading cards (32.0 g, 28.2 g, 3.8 g, about 8.4) and a "ye peetal hai" card, question card; 1:44, brightness 114.
