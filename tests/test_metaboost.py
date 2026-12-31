@@ -1,5 +1,5 @@
 import json
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import pytest
@@ -63,7 +63,7 @@ def test_probe_mode_creates_everything_paused_and_spends_nothing(tmp_path):
     posts = [c for c in meta.calls if c[0] == "POST"]
     assert [c[1].split("/")[-1] for c in posts] == ["campaigns", "adsets", "adcreatives", "ads"]
     assert all(c[2].get("status", "PAUSED") == "PAUSED" for c in posts)
-    assert posts[1][2]["daily_budget"] == 35000 and posts[2][2]["source_instagram_media_id"] == "r1"
+    assert posts[1][2]["lifetime_budget"] == 35000 and "daily_budget" not in posts[1][2] and posts[2][2]["source_instagram_media_id"] == "r1"
     assert "PAUSED" in notes[0]
     assert metaboost.spent(metaboost._state(tmp_path), date(2026, 11, 1)) == 0               # a probe costs nothing
 
@@ -101,3 +101,16 @@ def test_the_founders_pause_pauses_live_boosts(tmp_path, monkeypatch):
     meta = FakeMeta()
     assert metaboost.run(tmp_path, NOW, ENV, lambda t: None, dict(CFG), meta) == "paused by the founder"
     assert [c[1] for c in meta.calls] == ["/a", "/s", "/c"] and all(c[2] == {"status": "PAUSED"} for c in meta.calls)
+
+
+def test_the_first_run_is_a_probe_on_a_350_rupee_lifetime_budget_for_one_day(tmp_path):
+    # founder, 31 Dec 2026: probe first so the ad is created paused; one Rs 350 lifetime budget, not a daily one
+    assert CFG["mode"] == "probe" and CFG["lifetime_budget"] == 350 and CFG["days"] == 1 and "daily_budget" not in CFG
+    _piece(tmp_path, "2026-11-07-sglearning-short", date(2026, 11, 7)); _metrics(tmp_path, [{"id": "2026-11-07-sglearning-short", **GOOD}])
+    meta = FakeMeta()
+    assert metaboost.run(tmp_path, NOW, ENV, lambda t: None, CFG, meta).startswith("probe:")
+    adset = next(p for m, path, p in meta.calls if m == "POST" and path.endswith("/adsets"))
+    start, end = (datetime.fromisoformat(adset[k]) for k in ("start_time", "end_time"))
+    assert adset["lifetime_budget"] == 35000 and end - start == timedelta(days=1) and adset["status"] == "PAUSED"
+    assert not any(m == "POST" and p.get("status") == "ACTIVE" for m, path, p in meta.calls)       # nothing switched on
+    assert metaboost._state(tmp_path)["boosts"][0]["planned"] == 350

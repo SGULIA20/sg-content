@@ -1,7 +1,7 @@
 """Gated Instagram Reel boosting (founder, 6 Nov 2026: "start with the gated plan at Rs 350 a day").
 
 Once a day: pick the single best Reel that passed the organic gate (enough views, low skip rate, long watch, carries the founder's
-intro, 12-72 hours old, not boosted before) and turn it into a Meta ad for one day at the daily budget, across both channels in total.
+intro, 12-72 hours old, not boosted before) and turn it into a Meta ad for one day on a lifetime budget (the whole boost costs at most that), across both channels in total.
 Caps keep it from running away: Rs 350 a day, a rolling 7-day cap and a month cap (content/meta-boost.json), all counted from what
 Meta says was really spent, and an ad account whose currency is not the configured one is never touched.
 
@@ -126,9 +126,9 @@ def room(cfg: dict, state: dict, today: date) -> str | None:
     """None when another boost fits under the caps, else why not."""
     if any(b["day"] == today.isoformat() for b in state["boosts"]):
         return "today's boost is already made"
-    if spent(state, today - timedelta(days=6)) + cfg["daily_budget"] * cfg.get("days", 1) > cfg["week_cap"]:
+    if spent(state, today - timedelta(days=6)) + cfg["lifetime_budget"] > cfg["week_cap"]:
         return f"the 7-day cap of {cfg['week_cap']} would be passed"
-    if spent(state, today.replace(day=1)) + cfg["daily_budget"] * cfg.get("days", 1) > cfg["month_cap"]:
+    if spent(state, today.replace(day=1)) + cfg["lifetime_budget"] > cfg["month_cap"]:
         return f"this month's cap of {cfg['month_cap']} would be passed"
     return None
 
@@ -146,7 +146,7 @@ def create_boost(piece, cfg: dict, env=None, now: datetime | None = None, call=c
                                                       "special_ad_categories": []})["id"]
     adset = call("POST", f"/{acct}/adsets", token, {
         "name": name, "campaign_id": camp, "status": "PAUSED", "billing_event": "IMPRESSIONS", "optimization_goal": cfg["optimization_goal"],
-        "destination_type": cfg["destination_type"], "daily_budget": int(cfg["daily_budget"] * 100),
+        "destination_type": cfg["destination_type"], "lifetime_budget": int(cfg["lifetime_budget"] * 100),
         "start_time": now.isoformat(timespec="seconds"), "end_time": (now + timedelta(days=cfg.get("days", 1))).isoformat(timespec="seconds"),
         "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
         "targeting": {"geo_locations": {"countries": cfg["countries"]}, "age_min": cfg["age_min"], "age_max": cfg["age_max"],
@@ -223,11 +223,11 @@ def run(root: Path = ROOT, now: datetime | None = None, env=None, notify=telegra
         return f"failed: {e}"
     mode = "live" if cfg.get("mode") == "live" else "probe"
     state["boosts"].append({"day": now.date().isoformat(), "piece": piece.id, "mode": mode, "ids": ids,
-                            "planned": cfg["daily_budget"] * cfg.get("days", 1), "views": r.get("ig_views"), "skip": r.get("ig_skip_rate"), "watch_s": r.get("ig_watch_s")})
+                            "planned": cfg["lifetime_budget"], "views": r.get("ig_views"), "skip": r.get("ig_skip_rate"), "watch_s": r.get("ig_watch_s")})
     _save(root, state)
     verb = "is running" if mode == "live" else "was created PAUSED (probe mode, nothing spent): review it in Ads Manager"
     notify(f"📣 Boost {verb}: {piece.id} ({r.get('ig_views')} views, {r.get('ig_skip_rate')}% skip, {r.get('ig_watch_s')} s watched). "
-           f"₹{cfg['daily_budget']} for {cfg.get('days', 1)} day.")
+           f"₹{cfg['lifetime_budget']} in total over {cfg.get('days', 1)} day.")
     return f"{mode}: {piece.id}"
 
 
