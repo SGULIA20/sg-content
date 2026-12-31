@@ -1,7 +1,7 @@
 # SG Films: Dwarka ka Sona (screenplay for approval, version 2)
 
 Founder, 30 Dec 2026: "A" (Dwarka under the sea, adventure, daylight), after "continous horror will bore viewers"; Bhangarh follows in
-about two weeks. One film of about 7.5 minutes (60 clips of 10 s, cut to 7:46) and three parts of 2:32 to 2:57, each replacing that day's SG-MYTH
+about two weeks. One film of about 9:46 and four parts, each replacing that day's SG-MYTH
 Short. At most 18 spoken words in a clip, all speakers together; narration goes only on clips with no dialogue (version 2, after
 the 30 Dec review: runtime, word counts, the density test, the shell claim, the debt line and the ending were corrected). Narration: the Shorts' female voice. Bright daylight and sea: brightness 115-125, faces and
 clues readable on a phone, 2-4 meaningful picture changes per 10 s (founder, 30 Dec 2026).
@@ -140,15 +140,16 @@ dawn and "found" in front of pilgrims.
 2. "1983 se khoj mein gotakhoron ko doobi deewarein aur sau se zyada patthar ke langar mile."
 3. "Ek sikka. Aur uske peeche, ek poora karobaar."
 
-## The edit plan, in seconds (each clip is made at 10 s and cut to these)
-Speech is never cut: a clip's seconds always hold its whole line plus a short pause; the rest of the 10 s is trimmed from the
-start and end (a walk-in, a pause), never from the middle of a sentence.
-- **Part 1** (title 3 s + clips 1-19 + 3 s tease card) = **2:32**: 1: 7 · 2: 9 · 3: 7 · 4: 8 · 5: 6 · 6: 9 · 7: 8 · 8: 6 · 9: 8 · 10: 8 · 11: 8 · 12: 9 · 13: 7 · 14: 7 · 15: 6 · 16: 7 · 17: 9 · 18: 8 · 19: 9
-- **Part 2** (5 s recap + clips 20-39 + 3 s tease card) = **2:33**: 20: 9 · 21: 7 · 22: 9 · 23: 8 · 24: 7 · 25: 7 · 26: 5 · 27: 5 · 28: 8 · 29: 8 · 30: 8 · 31: 8 · 32: 6 · 33: 8 · 34: 6 · 35: 8 · 36: 7 · 37: 6 · 38: 6 · 39: 9
-- **Part 3** (5 s recap + clips 40, 42, 43, 44, 45, 62, 63, 46, 47, 48, 64, 49, 50, 51, 52, 53, 54, 55, 56, 60, 61, 58, 59 + 4 s truth card + 4 s end card) = **2:57**: 40: 7 · 42: 6 · 43: 7 · 44: 6 · 45: 9 · 62: 6 · 63: 7 · 46: 7 · 47: 6 · 48: 8 · 64: 7 · 49: 6 · 50: 8 · 51: 7 · 52: 6 · 53: 7 · 54: 8 · 55: 7 · 56: 7 · 60: 9 · 61: 9 · 58: 8 · 59: 6
-- **The long film** (one title, no recaps, the truth card, one end card) = **7:46**. The parts add up to 8:02 because each part
-  carries its own title or recap and tease card (16 s in all) that the long film does not repeat; the clips are the same 7:35 in both.
-  Clip 57 (the sunset) is dropped: clips 60-61 now carry the truth it held, and part 3 stays under 3:00.
+## The edit plan, in seconds (four parts, nearly whole clips)
+Founder, 31 Dec 2026: "Yes go with 4 parts... don't cut forcefully to make 3 parts". Each 10 s clip is used almost whole (about 9.5 s:
+only the frozen first half-second goes), so about 95% of what he makes is on screen. A clip is shortened only to fix a fault (a second
+SG, a second phone, a face) or, in part 1, three clips with no speech so it ends on its cliffhanger under 3:00. Speech is never cut.
+- **Part 1** (title 3 s + clips 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19 + 3 s tease card) = **2:57**: 1: 7 · 2: 9.5 · 3: 7 · 4: 9.5 · 5: 9.5 · 6: 9.5 · 7: 9.5 · 8: 9.5 · 9: 8.5 · 10: 9 · 11: 9.5 · 12: 9.5 · 13: 8 · 14: 9.5 · 15: 8 · 16: 9.5 · 17: 9.5 · 18: 9.5 · 19: 9.5
+- **Part 2** (5 s recap + clips 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35 + 3 s tease card) = **2:38**: 20: 9.5 · 21: 9.5 · 22: 9.5 · 23: 8 · 24: 9.5 · 25: 9.5 · 26: 9.5 · 27: 9.5 · 28: 9.5 · 29: 9.5 · 30: 9.5 · 31: 9.5 · 32: 9.5 · 33: 9.5 · 34: 9.5 · 35: 9.5
+- **Part 3** (5 s recap + clips 36, 37, 38, 39, 40, 42, 43, 44, 45, 62, 63, 46, 47, 48, 64, 49 + 3 s tease card) = **2:40**: 36: 9.5 · 37: 9.5 · 38: 9.5 · 39: 9.5 · 40: 9.5 · 42: 9.5 · 43: 9.5 · 44: 9.5 · 45: 9.5 · 62: 9.5 · 63: 9.5 · 46: 9.5 · 47: 9.5 · 48: 9.5 · 64: 9.5 · 49: 9.5
+- **Part 4** (5 s recap + clips 50, 51, 52, 53, 54, 55, 56, 60, 61, 58, 59 + 4 s truth card + 4 s end card) = **1:54**: 50: 9.5 · 51: 9.5 · 52: 9.5 · 53: 9.5 · 54: 9.5 · 55: 6 · 56: 9.5 · 60: 9.5 · 61: 9.5 · 58: 9.5 · 59: 9.5
+- **The long film** (one title, no recaps, the truth card, one end card) = **9:46**; the clips are 9:34 of 10:20 made (93% used).
+  Clips 41 and 57 are dropped.
 
 ## Locked props and places (the same in every prompt)
 - **The coin**: round, thumb-sized, yellow brass, a flute and a peacock feather stamped on one face, uneven edge.
@@ -161,9 +162,14 @@ start and end (a walk-in, a pause), never from the middle of a sentence.
 - **Crowds**: kept at a distance or soft in focus; only the named pilgrims are seen close.
 - **Grade**: one warm daylight grade on land, one clear blue under water; brightness 115-125.
 
-## The three parts (each replaces that day's SG-MYTH Short)
-- **Part 1** clips 1-19; **part 2** opens on "Pichhle bhaag mein: samundar ka sona, aur ek sikka jo zyada chamakta tha" and runs clips
-  20-39; **part 3** opens on "Pichhle bhaag mein: Ekadashi ka nakli khazana" and runs clips 40-59. Each is under 3:00.
+## The four parts (each replaces that day's SG-MYTH Short)
+- **Part 1** clips 1-19, ends on "Yeh sikka naya hai. Phir samundar se aaya kahan?"
+- **Part 2** opens on "Pichhle bhaag mein: samundar ka sona, aur ek sikka jo zyada chamakta tha" and runs clips 20-35, ending on
+  Kanha's find: "Neeche sikke ekdum naye chamak rahe hain."
+- **Part 3** opens on "Pichhle bhaag mein: bori, laal kapda aur naye sikke" and runs clips 36-49 with the action scenes, ending on the
+  arrest.
+- **Part 4** opens on "Pichhle bhaag mein: Ekadashi ka nakli khazana" and runs clips 50-61: the people made whole, father and son, the
+  real anchor, the truth, and the Bhangarh hook. Each part is under 3:00; part 4 is shorter, as the founder allowed.
 
 ## Facts and labels
 - The Mahabharata's Mausala Parva tells of the sea swallowing Dwarka after Krishna; told as katha.

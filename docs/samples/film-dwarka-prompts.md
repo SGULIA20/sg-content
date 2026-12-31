@@ -1,6 +1,6 @@
 # Dwarka ka Sona: the Gemini prompts (screenplay v2, approved 30 Dec 2026)
 
-62 clips of 10 s (clips 41 and 57 dropped; 60-64 added; cut to 7:46 for the long film; parts of 2:32, 2:33 and 2:57), 5 face pictures first. At 12 clips a day this is
+62 clips of 10 s (clips 41 and 57 dropped; 60-64 added; used almost whole: a long film of 9:46 and four parts), 5 face pictures first. At 12 clips a day this is
 5 days. Send each clip to the bot as `clip 2028-02-01-arthvan-long N` (N = the clip number below; a fresh slot, so nothing
 is overwritten).
 
@@ -22,6 +22,7 @@ Save all five and SG's own picture; attach the right ones to every clip they app
    old jacket picture, to every SG clip, so Gemini does not bring back the olive jacket.
 
 ## Step 2: paste this once at the top of each day's Gemini chat
+> Fill the whole 10 seconds: action before and after the line, and end on a strong frame, never on empty seconds.
 > Every written line is spoken exactly once, by the named character, in natural conversational Hindi: nothing left out, added,
 > reworded or swapped between speakers. Only the speaker's lips move; the others stay silent and react. All lines finish inside the
 > clip, with a short natural pause between speakers. The attached face pictures are identity locks: never change age, face, hair,
