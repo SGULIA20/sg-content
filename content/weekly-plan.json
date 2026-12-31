@@ -1,26 +1,7 @@
 {
- "week_of": "2026-12-30",
- "generated": "2026-12-30T06:19:59+00:00",
+ "week_of": "2026-12-31",
+ "generated": "2026-12-31T06:20:02+00:00",
  "entries": {
-  "2027-01-02-arthvan-long": {
-   "id": "founder-2027-01-02-arthvan-long-roopkund",
-   "title": "Roopkund: kankalon wali jheel ka raaz",
-   "summary": "Roopkund, the 'skeleton lake' at about 5,000 m in Uttarakhand: hundreds of human skeletons; the old stories (a royal pilgrimage, a hailstorm, Nanda Devi's anger) told as legend; then what science found: the 2019 DNA study showing groups who died about 1,000 years apart, including people with eastern Mediterranean ancestry. Legend kept apart from evidence; nothing mocked.",
-   "hooks": [],
-   "weekly": true,
-   "viral": true,
-   "locked": true,
-   "follows": "The founder's choice (30 Dec 2026: 'Approved all 4 topics', on Claude's proposals for the empty slots).",
-   "allowed_sources": [
-    "en.wikipedia.org",
-    "britannica.com",
-    "asi.nic.in",
-    "nature.com",
-    "smithsonianmag.com",
-    "nationalgeographic.com",
-    "a university or museum page"
-   ]
-  },
   "2027-01-02-arthvan-short": {
    "id": "founder-2027-01-02-arthvan-short-khajuraho",
    "title": "Khajuraho ke 85 mein se sirf 25 mandir kyun bache?",
@@ -38,26 +19,6 @@
     "smithsonianmag.com",
     "nationalgeographic.com",
     "a university or museum page"
-   ]
-  },
-  "2027-01-01-sglearning-short": {
-   "id": "founder-2027-01-01-sglearning-short-fd-tds",
-   "title": "FD ke byaaj par bank tax kab kaatta hai?",
-   "summary": "Money Short in Hinglish (rule B): TDS on FD interest in India: the yearly interest threshold above which the bank deducts TDS (current limits for senior and other citizens), the rate with and without PAN, and how Form 15G or 15H stops it when total income is below the taxable limit; the viewer's own FD. Current rules only, from the Income Tax Department or reliable finance news.",
-   "hooks": [],
-   "weekly": true,
-   "viral": true,
-   "locked": true,
-   "follows": "The founder's choice (30 Dec 2026: 'Approved all 4 topics', on Claude's proposals for the empty slots).",
-   "allowed_sources": [
-    "rbi.org.in",
-    "incometax.gov.in",
-    "cibil.com",
-    "transunioncibil.com",
-    "economictimes.indiatimes.com",
-    "livemint.com",
-    "business-standard.com",
-    "a bank's own page"
    ]
   },
   "2027-01-02-sglearning-short": {
@@ -83,8 +44,6 @@
  },
  "notes": [
   "sglearning: Claude could not propose topics (400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgr); the banks fill the week",
-  "2027-01-01-sglearning-short: no trending topic found; the slot is left empty, never filled from the old banks",
-  "2027-01-02-sglearning-short: no trending topic found; the slot is left empty, never filled from the old banks",
   "2027-01-03-sglearning-short: no trending topic found; the slot is left empty, never filled from the old banks",
   "2027-01-04-sglearning-long: no trending topic found; the slot is left empty, never filled from the old banks",
   "2027-01-04-sglearning-short: no trending topic found; the slot is left empty, never filled from the old banks",
@@ -100,12 +59,11 @@
   "2027-01-11-sglearning-short: no trending topic found; the slot is left empty, never filled from the old banks",
   "2027-01-12-sglearning-short: no trending topic found; the slot is left empty, never filled from the old banks",
   "2027-01-13-sglearning-long: no trending topic found; the slot is left empty, never filled from the old banks",
+  "2027-01-13-sglearning-short: no trending topic found; the slot is left empty, never filled from the old banks",
   "2027-01-15-sglearning-long: no trending topic found; the slot is left empty, never filled from the old banks",
   "2027-01-18-sglearning-long: no trending topic found; the slot is left empty, never filled from the old banks",
+  "2027-01-20-sglearning-long: no trending topic found; the slot is left empty, never filled from the old banks",
   "arthvan: Claude could not propose topics (400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgr); the banks fill the week",
-  "2027-01-01-arthvan-short: no trending topic found; the slot is left empty, never filled from the old banks",
-  "2027-01-02-arthvan-long: no trending topic found; the slot is left empty, never filled from the old banks",
-  "2027-01-02-arthvan-short: no trending topic found; the slot is left empty, never filled from the old banks",
   "2027-01-03-arthvan-short: no trending topic found; the slot is left empty, never filled from the old banks",
   "2027-01-04-arthvan-short: no trending topic found; the slot is left empty, never filled from the old banks",
   "2027-01-05-arthvan-long: no trending topic found; the slot is left empty, never filled from the old banks",
@@ -120,109 +78,110 @@
   "2027-01-11-arthvan-short: no trending topic found; the slot is left empty, never filled from the old banks",
   "2027-01-12-arthvan-long: no trending topic found; the slot is left empty, never filled from the old banks",
   "2027-01-12-arthvan-short: no trending topic found; the slot is left empty, never filled from the old banks",
+  "2027-01-13-arthvan-short: no trending topic found; the slot is left empty, never filled from the old banks",
   "2027-01-14-arthvan-long: no trending topic found; the slot is left empty, never filled from the old banks",
   "2027-01-16-arthvan-long: no trending topic found; the slot is left empty, never filled from the old banks",
   "2027-01-19-arthvan-long: no trending topic found; the slot is left empty, never filled from the old banks"
  ],
  "signals": {
   "sglearning": [
-   "9,176,368 Index Funds: What Happens When the Market Crashes?",
-   "6,291,083 KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-Jigar,Ariji",
-   "5,550,047 KISHKINDHA TRAILER | VARANASI TRAILER | किश्किंधा कांड – वानर सेना का ",
-   "4,280,496 What If You Were Born as a Pawn?",
-   "3,760,064 Anuel AA - NEBLINA (Video Oficial) 🌬️❄️ | R.H.L.M 2"
+   "9,592,084 BANGAARU RAVANAMMA Lyrical | KAAKA | Megastar Chiranjeevi | Bobby Koll",
+   "9,424,502 Index Funds: What Happens When the Market Crashes?",
+   "5,570,622 Daddy Cool (KING Version)(Lyrical) |Shah Rukh Khan,Kareena|Sachin-Jiga",
+   "4,729,497 🔴The Last Elevator LIVE ☠️| Ye Lift Haunted Hai!",
+   "3,934,317 #Video | Power Star #Pawan Singh | Ae Raja | #Akanksha Puri | ए राजा |"
   ],
   "arthvan": [
-   "11,364,142 Vrushakarma | Official Hindi Trailer | Naga Chaitanya, Meenakshi Chaud",
-   "5,492,222 भारत की 5 सबसे रहस्यमयी धार्मिक जगहें 😱",
-   "4,984,278 वैष्णो देवी जाएँ तो इस रहस्यमयी शिव गुफा के दर्शन जरूर करें😱🙏🏻 #akshat",
-   "3,836,652 बच्चे की पुकार सुन स्वयं महादेव बन गए मामा! 😭🔱 #Mahadev",
-   "3,693,418 बस एक रात सोया, और 6 महीने बीत गए 🔱 केदारनाथ की कथा · Kedarnath Legend"
+   "11,482,220 Vrushakarma | Official Hindi Trailer | Naga Chaitanya, Meenakshi Chaud",
+   "5,507,112 भारत की 5 सबसे रहस्यमयी धार्मिक जगहें 😱",
+   "3,846,582 जब एक बच्चे के लिए स्वयं महादेव बन गए उसके मामा! 😭🔱 | Mahadev Story #S",
+   "3,781,530 बस एक रात सोया, और 6 महीने बीत गए 🔱 केदारनाथ की कथा · Kedarnath Legend",
+   "2,525,516 इंदिरा गांधी: एक ऐसा नाम जिसने भारतीय इतिहास बदल दिया | पूरी कहानी 198"
   ]
  },
  "viral": {
   "sglearning": [
    {
+    "id": "RaxaMp9rBS0",
+    "title": "BANGAARU RAVANAMMA Lyrical | KAAKA | Megastar Chiranjeevi | Bobby Kolli | Thaman S | Faria | KVN",
+    "views": 9592084
+   },
+   {
     "id": "zBUTzq3um98",
     "title": "Index Funds: What Happens When the Market Crashes?",
-    "views": 9176368
+    "views": 9424502
    },
    {
-    "id": "113i_R6bmzM",
-    "title": "KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-Jigar,Arijit,Ed Sheeran,Madhubanti,Kumaar",
-    "views": 6291083
+    "id": "unrCOPsPP7E",
+    "title": "Daddy Cool (KING Version)(Lyrical) |Shah Rukh Khan,Kareena|Sachin-Jigar,Arijit,Boney M,Shilpa,Kumaar",
+    "views": 5570622
    },
    {
-    "id": "A_fZnOwpj-s",
-    "title": "KISHKINDHA TRAILER | VARANASI TRAILER | किश्किंधा कांड – वानर सेना का उदय | वाल्मीकि रामायण",
-    "views": 5550047
-   },
-   {
-    "id": "o303KKBQHQ8",
-    "title": "What If You Were Born as a Pawn?",
-    "views": 4280496
-   },
-   {
-    "id": "r39o2_VWbNY",
-    "title": "Anuel AA - NEBLINA (Video Oficial) 🌬️❄️ | R.H.L.M 2",
-    "views": 3760064
+    "id": "Jq3wabeDZOk",
+    "title": "🔴The Last Elevator LIVE ☠️| Ye Lift Haunted Hai!",
+    "views": 4729497
    },
    {
     "id": "0ULFtirfkqY",
     "title": "#Video | Power Star #Pawan Singh | Ae Raja | #Akanksha Puri | ए राजा | Shivani Singh | Bhojpuri Song",
-    "views": 3271240
-   },
-   {
-    "id": "SW4O-OCRDPM",
-    "title": "GTA 5 LIVE TRAINS GAMEPLAY  #gta5 #shortsfeed  #gaming",
-    "views": 2783454
+    "views": 3934317
    },
    {
     "id": "XGfpNJFqJWE",
     "title": "Minecraft But Your XP = Wealth!",
-    "views": 2771174
+    "views": 3580700
+   },
+   {
+    "id": "r7UnA6g7uBo",
+    "title": "The Market Wrap Song 2026 | Stock Market Year in Review | Tata Mutual Fund",
+    "views": 3304992
+   },
+   {
+    "id": "3O8krIm-qNg",
+    "title": "#Video | फिर से नहाए के परी | #Khesari Lal Yadav | #Shilpi Raj | Akanksha Puri | New Bhojpuri Song",
+    "views": 3075812
    }
   ],
   "arthvan": [
    {
     "id": "GNUD30IVZTw",
     "title": "Vrushakarma | Official Hindi Trailer | Naga Chaitanya, Meenakshi Chaudhary | Pre 25th Dec on Zee 5",
-    "views": 11364142
+    "views": 11482220
    },
    {
     "id": "hCkNzm__-6Y",
     "title": "भारत की 5 सबसे रहस्यमयी धार्मिक जगहें 😱",
-    "views": 5492222
-   },
-   {
-    "id": "EZFrU-bIUps",
-    "title": "वैष्णो देवी जाएँ तो इस रहस्यमयी शिव गुफा के दर्शन जरूर करें😱🙏🏻 #akshatgupta #shorts",
-    "views": 4984278
+    "views": 5507112
    },
    {
     "id": "A4io5L3IveE",
-    "title": "बच्चे की पुकार सुन स्वयं महादेव बन गए मामा! 😭🔱 #Mahadev",
-    "views": 3836652
+    "title": "जब एक बच्चे के लिए स्वयं महादेव बन गए उसके मामा! 😭🔱 | Mahadev Story #Shorts",
+    "views": 3846582
    },
    {
     "id": "M9qAUZkrrKs",
     "title": "बस एक रात सोया, और 6 महीने बीत गए 🔱 केदारनाथ की कथा · Kedarnath Legend in 3D",
-    "views": 3693418
+    "views": 3781530
    },
    {
     "id": "74CBkKIdr2o",
     "title": "इंदिरा गांधी: एक ऐसा नाम जिसने भारतीय इतिहास बदल दिया | पूरी कहानी 1984 #documentary",
-    "views": 2450229
+    "views": 2525516
    },
    {
     "id": "lGDt1jzj10k",
     "title": "AI Ramayan Ke Ye Visuals Dekhkar Rongte Khade Ho Jayenge! 🔥 | Kishkindha Kand | Ramayan",
-    "views": 2302243
+    "views": 2335208
    },
    {
     "id": "9oyRI-RvZR4",
     "title": "क्या सांता क्लॉज़ सच में एक असली इंसान थे? #facts",
-    "views": 2144746
+    "views": 2146586
+   },
+   {
+    "id": "8Ob1E_UVWa4",
+    "title": "99% लोग आज भी नहीं जानते रामायण का यह अनसुना सच 🙏✨ #shorts #ramayan #sanatan #trending hu",
+    "views": 2134059
    }
   ]
  }
