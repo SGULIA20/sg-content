@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: 'run (default) | check (read-only: can the token read the ad account, Page and Instagram?) | ads (read-only: every ad of the last 3 days with Meta's spend and results) | report | pause (pause every live boost now)'
+        description: 'run (default) | check (read-only: can the token read the ad account, Page and Instagram?) | ads (read-only: every ad of the last 3 days with Meta spend and results) | report | pause (pause every live boost now)'
         required: false
         default: 'run'
 
