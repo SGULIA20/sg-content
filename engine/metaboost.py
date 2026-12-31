@@ -240,8 +240,45 @@ def report(root: Path = ROOT, today: date | None = None, cfg: dict | None = None
             f"this month ₹{spent(state, today.replace(day=1)):.0f} of ₹{cfg.get('month_cap')}.")
 
 
+def check(env=None, call=call) -> tuple[bool, list[str]]:
+    """Read-only (founder, 31 Dec 2026): can the token read the ad account, the Page and the Instagram account? Only GETs,
+    nothing is created or changed, and every line goes through secrets.scrub so the token is never printed."""
+    lines, ok = [], True
+    try:
+        token = secrets.get("META_ACCESS_TOKEN", env)
+    except secrets.MissingSecret:
+        return False, ["META_ACCESS_TOKEN: not set in the repo secrets"]
+    for label, key, path, fields in (
+            ("ad account", "META_AD_ACCOUNT_ID", "/{}", "name,currency,account_status"),
+            ("Page", "META_PAGE_ID", "/{}", "name"),
+            ("Instagram account", "IG_USER_ID", "/{}", "username")):
+        try:
+            ident = secrets.get(key, env)
+        except secrets.MissingSecret:
+            ok = False; lines.append(f"{label}: {key} is not set in the repo secrets"); continue
+        if key == "META_AD_ACCOUNT_ID" and not ident.startswith("act_"):
+            ident = f"act_{ident}"
+        try:
+            got = call("GET", path.format(ident), token, {"fields": fields})
+            if key == "META_AD_ACCOUNT_ID":
+                status = {1: "active", 2: "disabled", 3: "unsettled", 7: "pending review", 9: "in grace period", 101: "closed"}.get(
+                    got.get("account_status"), f"status {got.get('account_status')}")
+                lines.append(f"ad account: can read '{got.get('name')}' ({got.get('currency')}, {status})")
+                if got.get("account_status") != 1:
+                    ok = False
+            else:
+                lines.append(f"{label}: can read '{got.get('name') or got.get('username')}'")
+        except BoostError as e:
+            ok = False; lines.append(f"{label}: cannot read it ({e})")
+    return ok, [secrets.scrub(line) for line in lines]
+
+
 def main(argv=None) -> int:
     args = sys.argv[1:] if argv is None else argv
+    if "--check" in args:
+        ok, lines = check()
+        print("\n".join(lines + ["check: " + ("OK, the token can read all three; nothing was created" if ok else "NOT OK; nothing was created")]))
+        return 0 if ok else 1
     if "--report" in args:
         print(report()); return 0
     if "--pause" in args:

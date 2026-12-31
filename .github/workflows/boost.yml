@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: 'run (default) | report | pause (pause every live boost now)'
+        description: 'run (default) | check (read-only: can the token read the ad account, Page and Instagram?) | report | pause (pause every live boost now)'
         required: false
         default: 'run'
 
@@ -46,6 +46,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
           case "${{ inputs.action }}" in
+            check) python -m engine.metaboost --check ;;
             report) python -m engine.metaboost --report ;;
             pause) python -m engine.metaboost --pause ;;
             *) python -m engine.metaboost ;;

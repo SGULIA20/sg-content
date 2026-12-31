@@ -114,3 +114,25 @@ def test_the_first_run_is_a_probe_on_a_350_rupee_lifetime_budget_for_one_day(tmp
     assert adset["lifetime_budget"] == 35000 and end - start == timedelta(days=1) and adset["status"] == "PAUSED"
     assert not any(m == "POST" and p.get("status") == "ACTIVE" for m, path, p in meta.calls)       # nothing switched on
     assert metaboost._state(tmp_path)["boosts"][0]["planned"] == 350
+
+
+def test_check_only_reads_and_never_prints_the_token():
+    # founder, 31 Dec 2026: a read-only check of the ad account, the Page and the Instagram account
+    env = {"META_ACCESS_TOKEN": "SECRET-TOKEN-123", "META_AD_ACCOUNT_ID": "42", "META_PAGE_ID": "p9", "IG_USER_ID": "ig7"}
+    seen = []
+    def fake(method, path, token, params=None):
+        seen.append((method, path))
+        return {"/act_42": {"name": "SG ads", "currency": "INR", "account_status": 1}, "/p9": {"name": "SG Page"}, "/ig7": {"username": "sg"}}[path]
+    ok, lines = metaboost.check(env, fake)
+    assert ok and [m for m, _ in seen] == ["GET", "GET", "GET"] and [p for _, p in seen] == ["/act_42", "/p9", "/ig7"]
+    assert "SG ads" in lines[0] and "SG Page" in lines[1] and "sg" in lines[2]
+    def failing(method, path, token, params=None):
+        raise metaboost.BoostError("HTTP 400: bad token SECRET-TOKEN-123")
+    ok, lines = metaboost.check(env, failing)
+    assert not ok and all("cannot read" in l and "SECRET-TOKEN-123" not in l for l in lines)
+
+
+def test_check_says_which_key_is_missing():
+    ok, lines = metaboost.check({"META_ACCESS_TOKEN": "t"}, lambda *a, **k: {})
+    assert not ok and any("META_AD_ACCOUNT_ID" in l for l in lines) and any("META_PAGE_ID" in l for l in lines)
+    assert metaboost.check({}, lambda *a, **k: {}) == (False, ["META_ACCESS_TOKEN: not set in the repo secrets"])
