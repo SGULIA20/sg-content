@@ -327,12 +327,12 @@ def conversion(cfg: dict | None = None, env=None, notify=telegram.send, call=ads
     return 0 if tag and send_to else 1
 
 
-GOAL_KEEP = {("ENGAGEMENT", "YOUTUBE_HOSTED"), ("YOUTUBE_FOLLOW_ON_VIEWS", "YOUTUBE_HOSTED")}     # channel subscriptions and follow-on views
+GOAL_KEEP = {("YOUTUBE_FOLLOW_ON_VIEWS", "YOUTUBE_HOSTED")}     # follow-on views only (founder, 31 Dec 2026); channel subscriptions stay off
 
 
 def goal(cfg: dict | None = None, env=None, notify=telegram.send, call=ads.call_full, token=None, live: bool = False) -> int:
     """Turns the run_only test campaign from 'Maximize clicks' to 'Maximize conversions' that counts ONLY YouTube channel
-    subscriptions and follow-on views (founder, 2 Dec 2026: 'Change goal to views and subscribers', after 80 clicks cost $0.16:
+    follow-on views (founder, 31 Dec 2026: subscriptions switched off by hand in Google Ads; earlier, 2 Dec 2026: 'Change goal to views and subscribers', after 80 clicks cost $0.16:
     a fifth of a cent a click buys accidental taps, and in November 41,000 clicks gave 1,500 views). The campaign's other goals
     (app installs, the ScoreMyBiz form) stop being bid for on this campaign only. Check-only unless live; budget, end date,
     status and ads are untouched."""
@@ -360,7 +360,7 @@ def goal(cfg: dict | None = None, env=None, notify=telegram.send, call=ads.call_
              f"campaign_conversion_goal.biddable FROM campaign_conversion_goal WHERE campaign.resource_name = '{camp['resourceName']}'", tok, cfg, call)]
     have = {(g.get("category"), g.get("origin")) for g in goals}
     if not GOAL_KEEP <= have:
-        notify("📣 Ads goal: the account has no YouTube subscription and follow-on view goals for this campaign (is the channel linked to "
+        notify("📣 Ads goal: the account has no YouTube follow-on view goal for this campaign (is the channel linked to "
                "Google Ads?); nothing changed.")
         return 1
     ops = [{"campaignConversionGoalOperation": {"update": {"resourceName": g["resourceName"], "biddable": (g.get("category"), g.get("origin")) in GOAL_KEEP},
@@ -374,7 +374,7 @@ def goal(cfg: dict | None = None, env=None, notify=telegram.send, call=ads.call_
         return 1
     off = ", ".join(sorted(f"{c} ({o})".lower() for c, o in have - GOAL_KEEP)) or "none"
     notify(f"📣 Ads goal {'set' if live else 'check passed'}: {camp['name']} goes from {camp.get('biddingStrategyType', '?')} to Maximize conversions, "
-           f"counting only YouTube channel subscriptions and follow-on views (no longer bid for on this campaign: {off}). Budget and end date unchanged.")
+           f"counting only YouTube follow-on views (no longer bid for on this campaign: {off}). Budget and end date unchanged.")
     return 0
 
 

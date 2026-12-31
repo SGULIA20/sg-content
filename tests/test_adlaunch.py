@@ -255,7 +255,7 @@ def test_the_goal_becomes_subscribers_and_views_on_the_named_campaign_only():
     assert body["validateOnly"] is True                                    # check-only unless live
     goals = {o["campaignConversionGoalOperation"]["update"]["resourceName"].split("~", 1)[1]: o["campaignConversionGoalOperation"]["update"]["biddable"]
              for o in body["mutateOperations"] if "campaignConversionGoalOperation" in o}
-    assert goals == {"DOWNLOAD~APP": False, "SUBMIT_LEAD_FORM~WEBSITE": False, "ENGAGEMENT~YOUTUBE_HOSTED": True, "YOUTUBE_FOLLOW_ON_VIEWS~YOUTUBE_HOSTED": True}
+    assert goals == {"DOWNLOAD~APP": False, "SUBMIT_LEAD_FORM~WEBSITE": False, "ENGAGEMENT~YOUTUBE_HOSTED": False, "YOUTUBE_FOLLOW_ON_VIEWS~YOUTUBE_HOSTED": True}   # 31 Dec 2026: subscriptions stay off
     camp = [o["campaignOperation"] for o in body["mutateOperations"] if "campaignOperation" in o]
     assert len(camp) == 1 and camp[0]["update"]["resourceName"] == "customers/1/campaigns/6" and "maximizeConversions" in camp[0]["update"]
     assert set(camp[0]["update"]) == {"resourceName", "maximizeConversions"}            # budget, end date and status untouched
