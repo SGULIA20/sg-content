@@ -1,13 +1,15 @@
 {
  "day": "2026-12-31",
  "currency": "USD",
- "spend_today": 0.0,
- "spend_test": 608.84,
- "spend_month": 294.52,
+ "spend_today": 6.79,
+ "spend_test": 615.62,
+ "spend_month": 301.31,
  "test_start": "2026-10-31",
- "subs_gained": 15710,
- "subs_above_usual": 15679,
+ "subs_gained": 15993,
+ "subs_above_usual": 15962,
  "cost_per_sub": 0.04,
- "paused_now": [],
- "reason": ""
+ "paused_now": [
+  "24417057068"
+ ],
+ "reason": "this month's spend reached the $300 cap"
 }
