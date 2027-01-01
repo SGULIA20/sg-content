@@ -136,6 +136,8 @@ def run(env=None, now: datetime | None = None, call=instagram.call, meta_call=me
         except instagram.InstagramError as e:
             errors.append(f"{mid}: {e}")
             continue
+        own = sum(1 for c in comments if (c.get("from") or {}).get("id") == ig_id or c.get("username") == m.get("username"))
+        print(f"reel {mid}: {len(comments)} comment(s) read, {own} by the account itself", flush=True)   # counts only, never text
         for c in comments:
             if len(replied) + len(risky) >= MAX_PER_RUN:
                 break
