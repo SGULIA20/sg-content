@@ -188,3 +188,11 @@ def test_when_claude_cannot_plan_gemini_is_asked_with_the_same_prompt(monkeypatc
                         {"candidates": [{"content": {"parts": [{"text": "[]"}]}}]})
     assert weekly._ask_claude("plan these slots") == "[]"
     assert seen["body"]["contents"][0]["parts"][0]["text"] == "plan these slots"
+
+
+def test_a_famous_belief_shown_wrong_scores_higher_and_the_planner_is_told():
+    from engine import topicscore
+    a, _ = topicscore.score({"title": "Napoleon chhote nahi the? Ek cartoon ka jhooth"}, "arthvan")
+    b, _ = topicscore.score({"title": "Napoleon ki lambai kitni thi?"}, "arthvan")
+    assert a >= b + 3
+    assert "WRONG" in weekly._prompt("arthvan", [], [], TODAY, [], [])

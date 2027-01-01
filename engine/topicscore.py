@@ -26,6 +26,7 @@ WALLET = ["gold", "silver", "sona", "chandi", "petrol", "diesel", "emi", "loan",
           "salary", "pension", "ppf", "epf", "nps", "rent", "insurance", "credit card", "cibil", "gst", "rupee", "inflation", "mehngai", "lpg",
           "savings", "deposit", "refund", "atm"]
 DECISION = ["should you", "sahi", "khareed", "becho", "rukein", "stop", "band karein", "kaun sa", "ya ", "better", "galti", "mistake", "trick"]
+BELIEF_WRONG = ["jhooth", "galat", "nahi the", "nahi tha", "nahi thi", "hai hi nahi", "tha hi nahi", "myth", "sach ya", "asli sach", "really", "actually", "not ", "never", "wrong"]
 QUESTION = ["?", "kyun", "kyon", "kaise", "kya ", "kab ", "kitna", "kisne", "kaun", "why", "how", "what"]
 NUMBER = re.compile(r"\d|lakh|crore|%|\$|₹")
 CORPORATE = ["quarterly", "q1 ", "q2 ", "q3 ", "q4 ", "net profit", "profit rises", "profit jumps", "profit falls", "results", "earnings", "revenue",
@@ -115,6 +116,10 @@ def score(topic, channel: str, today: date | None = None, calendar: list | None 
         fest = festival(both, today, calendar if calendar is not None else load_calendar())
         if fest:
             add(3, f"timely: {fest}")
+    if any(w in head for w in BELIEF_WRONG) and (channel == "arthvan" or any(w in both for w in FAMOUS + TOP_FAMOUS + WORLD_MYTH)):
+        # founder, 1 Jan 2027 ('Start all 8', item 1): every Short above 1,300 Instagram views opened by saying a world-famous belief is
+        # wrong (Noah's Ark is not a ship, Napoleon was not short, Einstein never failed maths); the ones under 50 did not
+        add(3, "a famous belief shown wrong")
     if NUMBER.search(head):
         add(1, "a concrete number")
     if any(w in head for w in QUESTION):

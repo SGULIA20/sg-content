@@ -328,3 +328,9 @@ def test_a_long_opens_on_a_name_or_number_too_never_on_a_year():
     assert any(r.startswith("opening:") for r in lint.check_opening(p))
     p.script["hook"] = "Noah ki baadh ka saboot zameen ke neeche mil gaya? 1929 mein Ur mein Woolley ki team ruk gayi."
     assert lint.check_opening(p) == []
+
+
+def test_the_length_test_gives_short_arm_days_the_shorter_word_range():
+    from engine.config import length_arm
+    assert length_arm("2027-01-04-arthvan-short") == "short" and length_arm("2027-01-05-arthvan-short") == ""
+    assert length_arm("2027-01-04-arthvan-long", "long") == "" and length_arm("2027-01-20-arthvan-short") == ""

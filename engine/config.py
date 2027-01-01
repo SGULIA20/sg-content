@@ -109,7 +109,25 @@ def image_cap(day) -> float:
     """The day's picture ceiling in rupees: BUDGETS, or a one-day raise the founder approved (IMAGE_CAP_DAYS)."""
     return IMAGE_CAP_DAYS.get(str(day), BUDGETS["image_inr_per_day"])
 
-PLAYBOOK_WORDS = {"sglearning": (200, 330), "arthvan": (170, 300)}     # Shorts of 75-120 s told in flowing sentences (in-field viral Shorts: 92-172 s; ours ran 47-91 s)
+PLAYBOOK_WORDS = {"sglearning": (200, 330), "arthvan": (170, 300)}
+
+# founder, 1 Jan 2027 ('Start all 8', item 2): a two-week length test. On alternate days a Short is told in 100-145 words (about 40-55 s)
+# instead of the playbook's 75-120 s; the swipe-away rate and watch time of the two arms are compared at the end
+# (logs/whatworks.json carries each Short's numbers). Only the ordinary Short: news, extra and Top 10 keep their own lengths.
+LENGTH_TEST = {"from": "2027-01-03", "until": "2027-01-16", "words": {"sglearning": (105, 145), "arthvan": (100, 140)}}
+
+
+def length_arm(piece_id, kind: str = "short") -> str:
+    """'short' on the test's odd days (by date ordinal) for a Short, else ''."""
+    from datetime import date as _d
+    day = str(piece_id)[:10]
+    if kind != "short" or not (LENGTH_TEST["from"] <= day <= LENGTH_TEST["until"]):
+        return ""
+    try:
+        return "short" if _d.fromisoformat(day).toordinal() % 2 else ""
+    except ValueError:
+        return ""
+     # Shorts of 75-120 s told in flowing sentences (in-field viral Shorts: 92-172 s; ours ran 47-91 s)
 
 
 def playbook(piece_id) -> bool:

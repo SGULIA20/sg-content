@@ -62,6 +62,12 @@ RULES = {
 }
 
 
+SHORT_RULE = ("SHORT SLOTS, BOTH CHANNELS (founder, 1 Jan 2027: every Short of ours above 1,300 Instagram views did this, the ones under 50 "
+              "did not): prefer a world-famous name, place or belief that most people have WRONG, said as a flat correction in the title "
+              "('Noah ki kashti asal mein kashti hai hi nahi', 'Napoleon chhote nahi the', 'Einstein maths mein fail nahi hue'). Subjects known "
+              "worldwide beat India-only subjects for Shorts.")
+
+
 def _ask_claude(prompt: str) -> str:
     """Claude first; if Claude cannot answer (founder, 1 Jan 2027: the Anthropic credit ran out and every slot from 3 Jan was left empty,
     so no reserve could be built), the same prompt goes to Gemini."""
@@ -202,7 +208,7 @@ def _prompt(channel: str, slots_: list, rows: list, today: date, calendar: list,
     spare_s, spare_l = (SPARE_SHORTS if n_short else 0), (SPARE_LONGS if n_long else 0)
     todo = "\n".join(f"- {pid} ({kind}, goes out {day:%a %d %b})" for pid, _c, kind, day in slots_)
     intel = intel_for(channel)
-    return (f"You plan next week's topics for a YouTube channel. {RULES[channel]}\n\n"
+    return (f"You plan next week's topics for a YouTube channel. {RULES[channel]}\n\n{SHORT_RULE}\n\n"
             f"What Hindi viewers in India watched most on YouTube in the last 14 days (their topics, hooks and lengths are the signal):\n{signals}\n\n"
             + (f"SHORT videos (under 3 minutes) that took off in the last {SHORT_SIGNAL_DAYS} days: the signal for the Short slots. Take the subject that is "
                f"pulling viewers and find our own angle on it; never copy a title:\n{shorts}\n\n" if shorts else "")

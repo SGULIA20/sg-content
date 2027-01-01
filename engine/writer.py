@@ -228,6 +228,11 @@ def claude_params(piece, sheet, library, hashtags, formula=None) -> dict:
     from .config import playbook as in_playbook
     if playbook.exists() and in_playbook(piece.id) and not ((piece.topic or {}).get("news") or (piece.topic or {}).get("extra")) and piece.kind in ("short", "long"):
         system += playbook.read_text()
+        from .config import length_arm, LENGTH_TEST
+        if piece.kind == "short" and length_arm(piece.id):                 # founder, 1 Jan 2027: the short arm of the two-week length test
+            lo, hi = LENGTH_TEST["words"].get(piece.channel, (100, 140))
+            system += (f"\n\nLENGTH TEST (founder, 1 Jan 2027; this overrides LENGTH above for THIS Short): {lo}-{hi} words in total, about 40-55 "
+                       "seconds. Keep the first-sentence rule. One rising beat instead of three, then the reveal; cut every line the reveal does not need.")
     return {"model": model_for(piece), "max_tokens": MAX_TOKENS,
             "output_config": {"effort": "high", "format": {"type": "json_schema", "schema": schema.api_schema(schema.PIECE_SCHEMA)}},
             "system": [{"type": "text", "text": system, "cache_control": {"type": "ephemeral"}}],

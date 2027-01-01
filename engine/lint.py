@@ -357,6 +357,9 @@ def check_script(piece: Piece, banned: dict, prior_scripts: list) -> list:
         lo, hi = story_words(piece.channel, piece.topic) if is_story(piece.channel, piece.kind) else SHORT_WORDS
         if playbook(piece.id) and is_story(piece.channel, piece.kind) and (lo, hi) in (STORY_WORDS, STORY_WORDS_BY_CHANNEL.get(piece.channel)):
             lo, hi = PLAYBOOK_WORDS.get(piece.channel, (lo, hi))      # the ordinary Short only: a news item, an extra Reel and the Top 10 keep their own lengths
+            from .config import length_arm, LENGTH_TEST
+            if length_arm(piece.id):                                        # founder, 1 Jan 2027: the short arm of the length test
+                lo, hi = LENGTH_TEST["words"].get(piece.channel, (lo, hi))
     else:
         target = int(piece.topic.get("target_minutes") or 15) * LONG_WORDS_PER_MIN
         lo, hi = int(target * 0.8), int(target * 1.2)

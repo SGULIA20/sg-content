@@ -1,0 +1,44 @@
+# Next-morning readout (founder, 1 Jan 2027: 'Start all 8', item 7): every morning the last four weeks of Shorts numbers are read again,
+# so logs/hook-lessons.json (the openings that worked and failed, with their swipe-away rates) is fresh for the day's scripts instead of
+# weekly. Silent: nothing is sent; the Monday report still goes out as before.
+name: daily-readout
+on:
+  schedule:
+    - cron: '23 4 * * *'   # 05:23 Lagos, before the morning scripts
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: daily-readout
+  cancel-in-progress: false
+jobs:
+  readout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Read the numbers
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_SGLEARNING_REFRESH_TOKEN: ${{ secrets.YT_SGLEARNING_REFRESH_TOKEN }}
+          YT_ARTHVAN_REFRESH_TOKEN: ${{ secrets.YT_ARTHVAN_REFRESH_TOKEN }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+        run: python -m engine.whatworks
+      - name: Save
+        run: |
+          git config user.name "sg-content-bot"
+          git config user.email "sg-content-bot@users.noreply.github.com"
+          git add -f logs/whatworks.json logs/hook-lessons.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "daily readout: Shorts numbers and opening lessons [skip ci]"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 15; done
