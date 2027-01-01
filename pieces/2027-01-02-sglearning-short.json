@@ -60,7 +60,8 @@
     "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Cic8CpT4JJGED3fZFZkwm, path: /v1/messages, type: invali",
     "waiting for the founder's moving clips until 01 Jan 18:30 UTC; then the scenes without a clip are painted once",
     "image budget of ₹200 reached for 2027-01-01",
-    "image budget of ₹200 reached for 2027-01-01"
+    "image budget of ₹200 reached for 2027-01-01",
+    "parked overnight 1-2 Jan so tonight's run writes and voices the next days instead of stopping at the spent picture cap; back at 08:00 WAT"
   ],
   "script": {
     "captions": {
@@ -197,7 +198,7 @@
     },
     "title": "Late EMI se *CIBIL* score kitna girta hai? 📉"
   },
-  "status": "failed-art",
+  "status": "held",
   "timings": [],
   "topic": {
     "allowed_sources": [
@@ -249,7 +250,8 @@
       ],
       "prompt": "9:16 vertical, 1080x1920, 10 seconds, photorealistic, bright morning daylight. A busy, modern Indian city street: a generic modern bank building and an ATM kiosk behind him with no readable signs, logos or screens, people and scooters moving past. The first frame already shows him mid-stride, three steps away, seen from the knees up and fully lit. He walks toward the camera like a TV reporter breaking news and stops at a waist-up shot on the last words; the camera holds its place at eye level with a slight handheld feel. SG [locked]: navy blazer, white shirt, no tie, clean forehead with no mark. Excited and lively: eyebrows lift on the first line, a quick point back at the bank, then an open palm to the viewer and a firm nod on the last line. He speaks from the first frame, lips matched, eyes on the lens. Warm key light on his face, soft rim light. His whole head stays in frame with space above his hair. Empty hands. No text, no letters, no watermark, no captions, no screens or charts anywhere in the frame.",
       "by": "founder review, 1 Jan 2027"
-    }
+    },
+    "parked_from": "failed-art"
   },
   "updated": "2027-01-01T21:05:20+00:00",
   "writer": "gemini"
