@@ -16,8 +16,9 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from types import SimpleNamespace
 
-from . import buffer, pieces, secrets, slots, telegram, themes, topics, topicscore, ytresearch
+from . import buffer, gemini, pieces, secrets, slots, telegram, themes, topics, topicscore, ytresearch
 from .config import CHANNELS, CONTENT_DIR, ROOT
+GEMINI_MODEL = "gemini-3.8-flash"           # the planner's fallback when Claude cannot answer (1 Jan 2027)
 
 PLAN = CONTENT_DIR / "weekly-plan.json"
 MIN_SCORE = 6                                   # a proposal below this is replaced by a spare, then from the banks
@@ -62,6 +63,20 @@ RULES = {
 
 
 def _ask_claude(prompt: str) -> str:
+    """Claude first; if Claude cannot answer (founder, 1 Jan 2027: the Anthropic credit ran out and every slot from 3 Jan was left empty,
+    so no reserve could be built), the same prompt goes to Gemini."""
+    try:
+        return _ask_claude_only(prompt)
+    except Exception as e:                                              # noqa: BLE001
+        print(f"weekly plan: Claude failed ({secrets.scrub(str(e))[:100]}); asking Gemini", flush=True)
+        body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}], "generationConfig": {"maxOutputTokens": 32000}}
+        text = gemini.text(gemini.generate(GEMINI_MODEL, body)).strip()
+        if not text:
+            raise
+        return text
+
+
+def _ask_claude_only(prompt: str) -> str:
     import anthropic
     client = anthropic.Anthropic(api_key=secrets.get("ANTHROPIC_API_KEY"))
     # 23 Nov 2026: with spares the plan no longer fitted in 14,000 tokens (the model's thinking counts too): one channel came back cut off

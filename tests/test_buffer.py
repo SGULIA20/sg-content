@@ -30,13 +30,13 @@ def test_needed_retries_rejected_and_failed(tmp_path):
     assert (date(2026, 10, 19), "sglearning", "short") in need and (date(2026, 10, 20), "sglearning", "short") in need
 
 
-def test_two_days_of_stock_for_shorts_and_longs_on_both_channels(tmp_path, monkeypatch):
-    """founder, 28 Nov 2026: 'keep at least 2 day stock for everything short/long so in case of any problem uploading will not stop'."""
+def test_three_shorts_and_one_long_of_stock_on_both_channels(tmp_path, monkeypatch):
+    """founder, 1 Jan 2027: 'Do 5 only': a reserve of at least 3 finished Shorts and 1 finished long per channel (was 2 days, 28 Nov 2026)."""
     from engine import config
     monkeypatch.setattr(config, "ENABLED_KINDS", {"short", "long"})
     need = buffer.needed(tmp_path, date(2026, 10, 21), horizon_short=7, horizon_long=10)
     for ch in ("sglearning", "arthvan"):
-        assert sorted(d for d, c, k in need if c == ch and k == "short") == [date(2026, 10, 21), date(2026, 10, 22), date(2026, 10, 23)]
+        assert sorted(d for d, c, k in need if c == ch and k == "short") == [date(2026, 10, 21), date(2026, 10, 22), date(2026, 10, 23), date(2026, 10, 24)]
     assert sorted((d, c) for d, c, k in need if k == "long") == [(date(2026, 10, 21), "sglearning"), (date(2026, 10, 22), "arthvan"), (date(2026, 10, 24), "sglearning"),
                                                                    (date(2026, 10, 25), "arthvan")]   # five days hold today's long and the next one (old table, before 29 Nov)
 

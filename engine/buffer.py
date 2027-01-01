@@ -13,7 +13,9 @@ DONE = {"uploaded", "posted"}
 # founder, 28 Nov 2026 (the morning the same-day long was still unwritten at 09:40 WAT): "keep at least 2 day stock for everything
 # short/long so in case of any problem uploading will not stop for both channels". Days counted from today: 3 = today and the next
 # two days, for Shorts and longs alike. Replaces "max 1 days advance and long videos no advance" of 27 Nov.
-HORIZON = {"sglearning": {"short": 3, "long": 5}, "arthvan": {"short": 3, "long": 5}}   # 28 Nov 2026: with a long every other day, 5 days hold today's long and the next two
+# founder, 1 Jan 2027 ('Do 5 only', on keeping a reserve of at least 3 finished Shorts and 1 finished long per channel, after a broken
+# test stopped every build for a day and nothing was in stock): Shorts 4 = today and the next three; longs 5 holds today's long and the next one.
+HORIZON = {"sglearning": {"short": 4, "long": 5}, "arthvan": {"short": 4, "long": 5}}   # 28 Nov 2026: with a long every other day, 5 days hold today's long and the next two
 
 
 def long_for_short(channel: str, day: date) -> str:

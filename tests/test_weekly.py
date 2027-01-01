@@ -136,11 +136,11 @@ def test_learning_takes_any_viral_subject_without_the_theme_wait_or_the_money_sc
     assert len(longs) <= 1                                                           # a long slot may take a viral subject too
 
 
-def test_both_channels_keep_two_days_of_stock():
+def test_both_channels_keep_three_days_of_shorts_in_stock():
     from engine import buffer
     need = buffer.needed(Path("/nonexistent"), date(2026, 12, 2))                # a Wednesday
     days = lambda ch, kind: [(d - date(2026, 12, 2)).days for d, c, k in need if c == ch and k == kind]
-    assert max(days("sglearning", "short")) == 2 and max(days("arthvan", "short")) == 2
+    assert max(days("sglearning", "short")) == 3 and max(days("arthvan", "short")) == 3   # today and three ahead (1 Jan 2027)
     assert days("sglearning", "long") == [0, 2] and days("arthvan", "long") == [1, 3]   # a long every other day: today's and the next one, 5 days in view
 
 
@@ -178,3 +178,13 @@ def test_a_topic_the_founder_locked_survives_every_replan(tmp_path):
     assert plan["entries"][FINANCE_SLOT] == locked                                  # kept exactly
     assert plan["entries"][MYTH_SLOT]["id"] != "wk-old"                              # an unlocked one is planned afresh
     assert weekly.build(tmp_path, TODAY, {}, ask=_ask, calendar=[], keep={FINANCE_SLOT: locked})["entries"][FINANCE_SLOT]["title"].startswith("Japan")
+
+
+def test_when_claude_cannot_plan_gemini_is_asked_with_the_same_prompt(monkeypatch):
+    from engine import gemini
+    monkeypatch.setattr(weekly, "_ask_claude_only", lambda prompt: (_ for _ in ()).throw(RuntimeError("400 credit balance is too low")))
+    seen = {}
+    monkeypatch.setattr(gemini, "generate", lambda model, body, key=None, post=None: seen.update(body=body) or
+                        {"candidates": [{"content": {"parts": [{"text": "[]"}]}}]})
+    assert weekly._ask_claude("plan these slots") == "[]"
+    assert seen["body"]["contents"][0]["parts"][0]["text"] == "plan these slots"
