@@ -116,16 +116,15 @@
  "ids": {
   "audit_redo": 1,
   "budget": {
-   "day": "2026-12-30",
-   "drafts": 2,
-   "research": 1
+   "day": "2027-01-01",
+   "drafts": 2
   },
   "cost": {
-   "inr": 27.0,
+   "inr": 54.0,
    "usd": 0.0,
-   "voice": 8
+   "voice": 16
   },
-  "drafts": 2,
+  "drafts": 4,
   "ig_story_id": "skipped: Reel over 60 s",
   "look": {
    "before": {
@@ -152,7 +151,8 @@
    "seconds": []
   },
   "seconds": [],
-  "sound": "track"
+  "sound": "track",
+  "yt_id": "XmWF4rzLl0I"
  },
  "kind": "short",
  "publish_day": "2027-01-01",
@@ -161,19 +161,179 @@
   "try 1: disclaimer: say it once in the middle, at the end of the scene that names the risk, never in the last two scenes; length: 94 words, allowed 200-330; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken",
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiY4QvJ9FjSxqBBDC5bbu, path: /v1/messages, type: invali",
   "waiting for the founder's moving clips until 31 Dec 18:30 UTC; then the scenes without a clip are painted once",
-  "audit 5/10, fix first: rewritten once with the faults before any upload"
+  "audit 5/10, fix first: rewritten once with the faults before any upload",
+  "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibxihiRMqvTxv7XRt5eJ, path: /v1/messages, type: invali",
+  "try 1: disclaimer: say it once in the middle, at the end of the scene that names the risk, never in the last two scenes; length: 108 words, allowed 200-330; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken",
+  "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CibxmZ6asjggHJLQjDJBm, path: /v1/messages, type: invali"
  ],
- "script": null,
- "status": "qa_failed",
+ "script": {
+  "captions": {
+   "instagram": {
+    "caption": "Aapke FD ke byaaj se bank 10 percent tax kab kaatta hai?\nSenior citizens ke liye 50,000 rupaye tak koi TDS nahi hai, par PAN na dene par 20 percent tak kat sakta hai. Form 15G aur 15H time par jama karke aap apna kata hua byaaj bacha sakte hain.\nYeh investment advice nahi hai.\n\nShare karo us dost ko jo abhi bhi FD mein paisa rakhta hai.",
+    "hashtags": [
+     "#IncomeTax",
+     "#PaiseKiKhabar",
+     "#SeedhiBaat",
+     "#PersonalFinanceIndia",
+     "#HinglishFinance",
+     "#LearningWithSG"
+    ]
+   },
+   "threads": {
+    "text": "FD ke byaaj se bank 10 percent tax kab kaatta hai? Senior citizens ke liye 50,000 rupaye ki chhoot hai, lekin PAN na ho toh 20 percent tak kat sakta hai. Form 15G ya 15H se aap yeh tax rok sakte hain. Kya aapka TDS kabhi kata hai? #PaiseKiKhabar #MoneyTipsHindi"
+   },
+   "youtube": {
+    "chapters": [],
+    "description": "Aapke FD ke byaaj se bank 10 percent tax kab kaatta hai? Agar total income taxable nahi hai, toh Form 15G ya 15H se yeh TDS roka ja sakta hai.\n\nShare karo us dost ko jo abhi bhi FD mein paisa rakhta hai.",
+    "tags": [
+     "FD TDS",
+     "Fixed Deposit Tax",
+     "Form 15G",
+     "Form 15H",
+     "Income Tax India",
+     "Bank Interest",
+     "Personal Finance India"
+    ],
+    "title": "FD par 10% TDS kab kat-ta hai?"
+   }
+  },
+  "cards": [],
+  "carousel": false,
+  "end_question": "Yeh Papa ko bhejo, jo har saal FD ka byaaj check karte hain.",
+  "hook": "Aapke FD ke byaaj se bank 10 percent tax kab kaatta hai?",
+  "scenes": [
+   {
+    "facts_used": [
+     1
+    ],
+    "label": "hook",
+    "visual": {
+     "card": null,
+     "prompt": "A close-up shot of an official Indian bank fixed deposit certificate resting on a polished wooden desk, with an inked red TDS deduction stamp visible beside the interest figure.",
+     "type": "art"
+    },
+    "vo": "Aapke FD ke byaaj se bank 10 percent tax kab kaatta hai?"
+   },
+   {
+    "facts_used": [],
+    "label": "setup",
+    "visual": {
+     "card": null,
+     "prompt": "An elderly Indian man, PAPA, wearing a neat khadi kurta, sitting at a dining table holding an open bank passbook with a confused and concerned expression under warm indoor lighting.",
+     "type": "art"
+    },
+    "vo": "Papa ne saal ke aakhir mein apna bank passbook dekha, toh byaaj ummeed se kaafi kam mila. Unhe laga bank ne galti ki hai, lekin yeh sarkar ka TDS niyam tha."
+   },
+   {
+    "facts_used": [
+     0,
+     4,
+     7
+    ],
+    "label": "threshold",
+    "visual": {
+     "card": null,
+     "prompt": "A calm Indian senior citizen sitting across from an executive at a modern bank branch counter, reviewing deposit paperwork in bright morning daylight.",
+     "type": "art"
+    },
+    "vo": "Niyam seedha hai. Agar aap senior citizen hain, yaani aapki umar 60 saal ya usse zyada hai, toh saal mein 50,000 rupaye tak ke byaaj par koi TDS nahi kat-ta."
+   },
+   {
+    "facts_used": [
+     1,
+     2,
+     8
+    ],
+    "label": "risk_and_disclaimer",
+    "visual": {
+     "card": null,
+     "prompt": "A digital tablet screen displaying a bank deduction breakdown with a red highlighter line separating the interest payout from tax withheld, placed next to a blue ballpoint pen.",
+     "type": "art"
+    },
+    "vo": "Lekin jaise hi saal ka kul byaaj is limit se upar jaata hai, bank seedha 10 percent tax kaat leta hai. Aur agar aapne bank ko PAN nahi diya, toh yeh TDS seedha 20 percent katega. Yeh investment advice nahi hai."
+   },
+   {
+    "facts_used": [
+     3,
+     4
+    ],
+    "label": "relief",
+    "visual": {
+     "card": null,
+     "prompt": "A neat home study desk with an Indian tax slab brochure, a calculator showing zero tax payable, and a cup of chai in the soft afternoon light.",
+     "type": "art"
+    },
+    "vo": "Par yahan ek bada bachav hai. Agar aapki saal bhar ki poori aamdani tax slab se kam hai, toh aapko ek rupaya bhi tax dene ki zaroorat nahi hai. Aap bank ko TDS kaatne se rok sakte hain."
+   },
+   {
+    "facts_used": [
+     3,
+     4
+    ],
+    "label": "forms",
+    "visual": {
+     "card": null,
+     "prompt": "A pair of official bank self-declaration forms, Form 15G and Form 15H, neatly aligned side by side on a counter ready for signature.",
+     "type": "art"
+    },
+    "vo": "Iske liye bank mein bas ek form bharna hota hai. Agar aapki umar 60 saal se kam hai, toh Form 15G bhariye. Aur agar umar 60 saal ya usse upar hai, toh Form 15H jama kijiye."
+   },
+   {
+    "facts_used": [],
+    "label": "process",
+    "visual": {
+     "card": null,
+     "prompt": "A desktop calendar flipped to the month of April with an ink circle around the first week, resting next to a banking laptop screen.",
+     "type": "art"
+    },
+    "vo": "Dhyan rahe, yeh declaration form har saal financial year ke shuru mein jama karna padta hai. Agar aapne der kar di aur bank ne tax kaat liya, toh phir refund ke liye return bharna padega."
+   },
+   {
+    "facts_used": [],
+    "label": "closing",
+    "visual": {
+     "card": null,
+     "prompt": "A middle-aged Indian professional seated at a study table inspecting an online banking statement on a screen, nodding with clarity.",
+     "type": "art"
+    },
+    "vo": "Isliye agle mahine apni FD statement aur bank portal zaroor check kijiye. Kahi aapka mehnatan ka byaaj bina wajah tax mein toh nahi ja raha?"
+   }
+  ],
+  "short_section": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "thumbnail": {
+   "name": "FD TAX",
+   "name_hi": "एफडी टैक्स",
+   "scene": "A close-up of a printed bank fixed deposit certificate with a red tax deduction stamp over the interest figure.",
+   "words": [
+    "10% TDS",
+    "BACHAO"
+   ],
+   "words_hi": [
+    "10% टीडीएस",
+    "बचाओ"
+   ]
+  },
+  "title": "FD ke byaaj par *TDS* kab kat-ta hai? 🏦"
+ },
+ "status": "uploaded",
  "timings": [
   0.0,
-  8.329,
-  19.059,
-  27.605,
-  36.485,
-  43.91,
-  54.048,
-  62.638
+  3.496,
+  12.437,
+  20.545,
+  30.776,
+  39.373,
+  48.671,
+  57.643
  ],
  "topic": {
   "allowed_sources": [
@@ -190,7 +350,7 @@
   "hooks": [],
   "id": "founder-2027-01-01-sglearning-short-fd-tds",
   "locked": true,
-  "rewrite": "audit 5/10, fix first. Tell the same story again and fix these faults a viewer found in the finished video: respect: Visual depicts an AI-generated likeness resembling Amitabh Bachchan along with the SBI logo. -> Replace with generic senior citizen footage without celebrity likenesses or bank logos.; picture-words: Screen shows Bank of America branding for an Indian income tax procedure. -> Show a generic banking portal or an Indian income tax portal interface.; picture-words: Subject expresses excitement while voiceover discusses financial loss from higher tax deduction. -> Use footage depicting concern or serious financial review.; picture-words: Fixed deposit certificate displays British pounds and UK bank details instead of Indian currency. -> Use an Indian Rupee fixed deposit document graphic.; picture-words: Outdoor scenic footage unrelated to checking an interest certificate. -> Show a person reviewing a bank statement or using a banking app.. Answer the title's question early, not at the end.",
+  "look": "claymation",
   "summary": "Money Short in Hinglish (rule B): TDS on FD interest in India: the yearly interest threshold above which the bank deducts TDS (current limits for senior and other citizens), the rate with and without PAN, and how Form 15G or 15H stops it when total income is below the taxable limit; the viewer's own FD. Current rules only, from the Income Tax Department or reliable finance news.",
   "target_minutes": null,
   "title": "FD ke byaaj par bank tax kab kaatta hai?",
@@ -198,6 +358,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2027-01-01T14:28:18+00:00",
+ "updated": "2027-01-01T15:56:45+00:00",
  "writer": "gemini"
 }
