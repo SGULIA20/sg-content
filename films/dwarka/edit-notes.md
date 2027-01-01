@@ -25,3 +25,4 @@
 - 39: Gemini refused SG on screen; use 39B (Aparna climbs with the scale and glass, raises her hand, the crowd turns, SG's line off screen) (founder, 1 Jan 2027).
 - 37: blur the hand at about 4.5 s. 38: keep the coin close-up at 3.4 s short (founder, 1 Jan 2027).
 - Part 3 built 1 Jan: recap, clips 24-35 (26 tight shots only, 27/30/31 lifted, 33 from 1.2 s), Raju name tag, place cards (dusk, night, next morning 7:05), question card (line 7); 1:57, brightness 115. Ready for 6 Jan.
+- Part 3 reworked 1 Jan after the founder's x-ray ask: action cold open (the 7:05 splash, then Kanha finding new coins underwater), recap pictures now match its words (furnace, brass, empty sack; no Aparna talking), dead lead-ins trimmed (26, 28-31, 34), the five close-ups of 27 at 1.5x, captions bigger (44px) and higher (out of the Shorts buttons), an Ekadashi chip on Raju/Bhavesh for new viewers, silent action captioned (32, 35). 1:48.
