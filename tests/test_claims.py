@@ -1,3 +1,4 @@
+from datetime import date
 from engine import claims
 
 
@@ -38,9 +39,15 @@ def test_small_counts_are_not_claims():
 
 
 def test_load_library_has_sourced_entries():
-    lib = claims.load_library()
+    # 1 Jan 2027: this read today's date, so when four facts reached their valid_until on 31 Dec the count fell to 11 and every
+    # produce run stopped at its unit tests. The count is now checked on a fixed day; expiry itself is tested below.
+    lib = claims.load_library(today=date(2026, 12, 1))
     assert len(lib) >= 12
-    assert all(e["source_url"].startswith("http") and e["number"] is not None for e in lib)
+    assert all(e["source_url"].startswith("http") and e["number"] is not None for e in claims.load_library())
+
+
+def test_expired_facts_drop_out_of_the_library():
+    assert {e["id"] for e in claims.load_library(today=date(2027, 1, 1))}.isdisjoint({"epf-interest", "ppf-interest", "crude-import-share"})
 
 
 def test_match_scales_by_fact_unit_crore_and_lakh():
