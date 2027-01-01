@@ -1,0 +1,70 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,422,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.64,Default,,0,0,0,,Bermuda Triangle mein jahaz gayab hone
+Dialogue: 0,0:00:01.64,0:00:03.13,Default,,0,0,0,,ka koi anokha record nahi hai.
+Dialogue: 0,0:00:03.58,0:00:04.97,Default,,0,0,0,,Log maante hain yahan aate hi
+Dialogue: 0,0:00:04.97,0:00:06.05,Default,,0,0,0,,jahaz gayab ho jaate hain.
+Dialogue: 0,0:00:06.05,0:00:07.59,Default,,0,0,0,,Har taraf compass ghoomne lagte hain
+Dialogue: 0,0:00:07.59,0:00:08.51,Default,,0,0,0,,aur roshni dikhti hai.
+Dialogue: 0,0:00:08.96,0:00:10.86,Default,,0,0,0,,Yeh afwahein sadiyon purani nahi hain,
+Dialogue: 0,0:00:10.86,0:00:12.61,Default,,0,0,0,,balki aam magazines se shuru hui
+Dialogue: 0,0:00:12.61,0:00:12.77,Default,,0,0,0,,thin.
+Dialogue: 0,0:00:12.77,0:00:14.98,Default,,0,0,0,,Lekhakon ne bina sabut romanchak kahaniyan
+Dialogue: 0,0:00:14.98,0:00:15.46,Default,,0,0,0,,chapwa din.
+Dialogue: 0,0:00:15.91,0:00:17.67,Default,,0,0,0,,Lekin Lloyd's of London ke insurance
+Dialogue: 0,0:00:17.67,0:00:19.11,Default,,0,0,0,,records ne sachai samne la di.
+Dialogue: 0,0:00:19.11,0:00:20.70,Default,,0,0,0,,Unke paas doobne wale har jahaz
+Dialogue: 0,0:00:20.70,0:00:21.98,Default,,0,0,0,,ka pura hisaab hota hai.
+Dialogue: 0,0:00:22.43,0:00:24.45,Default,,0,0,0,,Is ilaqe se guzarne wale jahazon
+Dialogue: 0,0:00:24.45,0:00:26.48,Default,,0,0,0,,ka insurance kharcha kabhi nahi badhaya
+Dialogue: 0,0:00:26.48,0:00:26.63,Default,,0,0,0,,gaya.
+Dialogue: 0,0:00:26.63,0:00:28.50,Default,,0,0,0,,Actuarial data mein khatra aam samundar
+Dialogue: 0,0:00:28.50,0:00:29.28,Default,,0,0,0,,jitna hi nikla.
+Dialogue: 0,0:00:29.73,0:00:31.61,Default,,0,0,0,,American agency NOAA ne bataya ki
+Dialogue: 0,0:00:31.61,0:00:33.49,Default,,0,0,0,,yahan koi anokhi ghatna nahi hoti.
+Dialogue: 0,0:00:33.49,0:00:35.38,Default,,0,0,0,,Sarkari nakshon par Bermuda Triangle naam
+Dialogue: 0,0:00:35.38,0:00:36.63,Default,,0,0,0,,ki koi jagah darj nahi hai.
+Dialogue: 0,0:00:37.08,0:00:38.65,Default,,0,0,0,,Atlantic Ocean ke toofan aur andhi
+Dialogue: 0,0:00:38.65,0:00:40.08,Default,,0,0,0,,achanak is raste par aate hain.
+Dialogue: 0,0:00:40.08,0:00:41.80,Default,,0,0,0,,Purane zamaane mein radar na hone
+Dialogue: 0,0:00:41.80,0:00:42.80,Default,,0,0,0,,se haadse badh jaate the.
+Dialogue: 0,0:00:43.25,0:00:45.73,Default,,0,0,0,,University of Southampton ke oceanographers ne
+Dialogue: 0,0:00:45.73,0:00:46.35,Default,,0,0,0,,ek lab test kiya.
+Dialogue: 0,0:00:46.35,0:00:48.05,Default,,0,0,0,,Alag alag dishaon ki lehrein milkar
+Dialogue: 0,0:00:48.05,0:00:49.91,Default,,0,0,0,,30 metre unchi deewar bana sakti
+Dialogue: 0,0:00:49.91,0:00:50.06,Default,,0,0,0,,hain.
+Dialogue: 0,0:00:50.51,0:00:52.28,Default,,0,0,0,,Itni unchi rogue wave bade cargo
+Dialogue: 0,0:00:52.28,0:00:53.31,Default,,0,0,0,,jahaz ko beech mein se tod
+Dialogue: 0,0:00:53.31,0:00:53.75,Default,,0,0,0,,sakti hai.
+Dialogue: 0,0:00:53.75,0:00:55.22,Default,,0,0,0,,Jahaz ko sanket bhejne ka mauka
+Dialogue: 0,0:00:55.22,0:00:56.10,Default,,0,0,0,,tak nahi mil pata.
+Dialogue: 0,0:00:56.55,0:00:57.93,Default,,0,0,0,,Kuch lekhak samundar ke tal se
+Dialogue: 0,0:00:57.93,0:00:59.77,Default,,0,0,0,,methane gas nikalne ka dawa karte
+Dialogue: 0,0:00:59.77,0:00:59.93,Default,,0,0,0,,hain.
+Dialogue: 0,0:00:59.93,0:01:02.07,Default,,0,0,0,,Lekin marine geologists ke mutabik yahan
+Dialogue: 0,0:01:02.07,0:01:03.30,Default,,0,0,0,,aisi koi gas nahi phooti.
+Dialogue: 0,0:01:03.75,0:01:05.81,Default,,0,0,0,,Asal mein Puerto Rico Trench lagbhag
+Dialogue: 0,0:01:05.81,0:01:08.08,Default,,0,0,0,,8,400 metre gehra andhera gaddha hai.
+Dialogue: 0,0:01:08.08,0:01:10.14,Default,,0,0,0,,Itni gehraai se dooba hua malba
+Dialogue: 0,0:01:10.14,0:01:12.00,Default,,0,0,0,,nikaalna bilkul namumkin hai.
+Dialogue: 0,0:01:12.45,0:01:14.02,Default,,0,0,0,,Aaj har roz saikdon commercial jahaz
+Dialogue: 0,0:01:14.02,0:01:15.75,Default,,0,0,0,,aur hawai plane yahan se nikalte
+Dialogue: 0,0:01:15.75,0:01:15.90,Default,,0,0,0,,hain.
+Dialogue: 0,0:01:15.90,0:01:17.47,Default,,0,0,0,,Modern GPS aur satellite se sab
+Dialogue: 0,0:01:17.47,0:01:18.57,Default,,0,0,0,,kuch surakshit rehta hai.
+Dialogue: 0,0:01:19.02,0:01:20.48,Default,,0,0,0,,Vigyan ne saabit kiya hai ki
+Dialogue: 0,0:01:20.48,0:01:21.58,Default,,0,0,0,,samundar gehra hai,
+Dialogue: 0,0:01:21.58,0:01:22.67,Default,,0,0,0,,par koi shraap nahi hai.
+Dialogue: 0,0:01:22.67,0:01:24.13,Default,,0,0,0,,Kya aapko bhi lagta hai yeh
+Dialogue: 0,0:01:24.13,0:01:25.77,Default,,0,0,0,,sirf ek banayi hui kahani hai?

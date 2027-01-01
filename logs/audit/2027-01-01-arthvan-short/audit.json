@@ -1,0 +1,27 @@
+{
+ "score": 8,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 72,
+   "kind": "respect",
+   "what": "Commercial airline brand 'DELTA' is clearly visible and readable on the aircraft fuselage and tail fin.",
+   "fix": "Blur or remove the Delta Airlines logo and livery from the aircraft."
+  },
+  {
+   "at": 0,
+   "kind": "captions",
+   "what": "Source citation pill on the middle-left is truncated with an ellipsis throughout the video (e.g. 'NATIONAL OCE...', 'UNIVERSITY O...').",
+   "fix": "Widen the source badge container or reduce font size so citation titles display fully without cutoffs."
+  },
+  {
+   "at": 9,
+   "kind": "quality",
+   "what": "AI-generated ship painting displays garbled, warped lettering on the hull and awkward debris physics.",
+   "fix": "Use a cleaner historical illustration or fix the AI text artifact on the ship bow."
+  }
+ ],
+ "strongest": "The Southampton wave tank lab test visual at 00:43 directly illustrates rogue waves with exceptional clarity and credibility.",
+ "weakest": "The Delta airplane footage at 01:12 displays prominent real-world commercial branding that breaches unbranded media standards.",
+ "lines_heard": 13
+}
