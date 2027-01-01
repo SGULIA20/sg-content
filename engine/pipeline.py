@@ -44,6 +44,7 @@ class Deps:
     pack: Callable = None        # (piece) -> parts, for the Gemini presenter-clip path
     pack_send: Callable = None   # (piece, text) -> Path
     cartoon: Callable = None     # (wav, seconds, size, out, mood) -> mp4: code-animated cartoon presenter for avatar scenes
+    opening_xray: Callable = None  # (piece, video, review) -> {"action", "faults", "scenes"}: engine/openingxray.py (founder, 1 Jan 2027)
     story_build: Callable = None # (piece, lines, panels, size, out_dir) -> mp4: illustrated-story frame (title band, panel, caption band)
     cast_refs: Callable = None   # (prompt) -> reference PNGs of the cast members the panel names
     subtitles: Callable = None   # (piece, out_dir, video) -> writes SRTs and adds YouTube caption tracks (longs)
@@ -342,6 +343,11 @@ def _visual_for(piece: Piece, i: int, scene: dict, deps: Deps, out_dir: Path, si
         if photo:
             return photo
     if is_story(piece):
+        if kind == "avatar":
+            # founder, 1 Jan 2027: a presenter scene in a story video was painted from its pose name ("explaining_front") and came out
+            # as a stranger in a European street (24 Dec and Roopkund longs); it is painted from its own line instead
+            v = {**v, "type": "art", "prompt": f"A cinematic illustration of exactly what this line describes: {scene.get('vo', '')}"}
+            scene["visual"] = v
         kind = "art"
         if i in clip_scenes(piece):                                    # his clip is this scene's picture: its first frame stands in, nothing is painted
             still = storyframe.clip_still(storyframe.SCENE_CLIPS / str(piece.id) / f"{i:02d}.mp4", out)
@@ -892,9 +898,10 @@ def _make(piece: Piece, deps: Deps, root: Path = ROOT, dry_run: bool = False, pa
     if dry_run:
         pieces.save(piece, root)
         return piece
+    review = None
     if deps.watch is not None:                                           # 24 Nov 2026: the pictures are looked at, not only the file
         try:
-            r = deps.watch(piece, video, out_dir)
+            review = r = deps.watch(piece, video, out_dir)
             if r and r.get("redrawn"):                                   # the review acts: back to the drawing step, once, with the fixes in the prompts
                 pieces.save(pieces.transition(piece, "voiced", f"review: redrawing {len(r['redrawn'])} picture(s) before upload"), root)
                 return piece
@@ -905,6 +912,22 @@ def _make(piece: Piece, deps: Deps, root: Path = ROOT, dry_run: bool = False, pa
             deps.look(piece, video)
         except Exception as e:                                           # a bonus check: it never stops a video
             print(f"look skipped for {piece.id}: {secrets.scrub(str(e))[:200]}", flush=True)
+    if deps.opening_xray and not dry_run:
+        # founder, 1 Jan 2027 (after the look step has lifted a dark file): the opening of every Short and long is x-rayed before
+        # posting (brightness, movement, the review's opening score); a failing one is reworked once by the engine and x-rayed again, then posts ('rework and post'); he is told what remains
+        try:
+            x = deps.opening_xray(piece, video, review)
+        except Exception as e:                                           # a broken check never stops a video
+            print(f"opening x-ray skipped for {piece.id}: {secrets.scrub(str(e))[:200]}", flush=True)
+            x = {"action": "pass"}
+        if x["action"] == "rework":
+            pieces.save(pieces.transition(piece, "voiced", f"opening x-ray: {'; '.join(x['faults'])[:300]}; repainting scene(s) "
+                                                           f"{', '.join(str(i + 1) for i in x['scenes'])} and building again"), root)
+            (deps.intro_notify or (lambda text: None))(f"🔁 {piece.id}: opening x-ray failed ({'; '.join(x['faults'])[:200]}). "
+                                                        "Reworking the opening and checking again before it posts.")
+            return piece
+        if x.get("note"):
+            (deps.intro_notify or (lambda text: None))(f"ℹ️ {piece.id}: {x['note'][:300]}. It posts as made.")
     # 10: the founder's intro first (engine/intro.py: his clip composed in, or ask and wait, or plain at the deadline), then the upload
     if deps.intro_notify is not None and intro.enabled(piece):
         action = intro.before_upload(piece, root, out_dir, deps.intro_notify)
@@ -1083,6 +1106,7 @@ def real_deps(root: Path = ROOT, env=None) -> Deps:
                 look=lambda piece, video: __import__("engine.look", fromlist=["check"]).check(piece, video, root, notify=telegram.send),
                 pictures=lambda piece, visuals, deps, out_dir, lines: __import__("engine.picturefix", fromlist=["improve"]).improve(piece, visuals, deps, out_dir, lines),
                 watch=lambda piece, video, out_dir: __import__("engine.watch", fromlist=["look"]).look(piece, video, out_dir, notify=telegram.send),
+                opening_xray=lambda piece, video, review: __import__("engine.openingxray", fromlist=["check"]).check(piece, video, review),
                 audit=lambda piece, video: audit_and_share(piece, video, root))
     # voice.batched (several scenes per TTS request) stays unwired: on 22 Oct 2026 the model's paragraph pauses were not distinct enough
     # to cut on, and the transcript check sent every group back to line-by-line. Wire it in once the cut is reliable.

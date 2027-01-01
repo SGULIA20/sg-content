@@ -66,7 +66,36 @@ def frame(video: Path, second: float, out: Path) -> Path:
     return out
 
 
+GEMINI_MODEL = "gemini-3.8-flash"   # founder, 1 Jan 2027: the checks fall back to Gemini when Claude cannot answer
+
+
+def _to_gemini(content: list) -> dict:
+    """The same review request (Claude's text and image blocks) in Gemini's format."""
+    parts = []
+    for b in content:
+        if b.get("type") == "text":
+            parts.append({"text": b["text"]})
+        elif b.get("type") == "image":
+            src = b.get("source") or {}
+            parts.append({"inline_data": {"mime_type": src.get("media_type", "image/jpeg"), "data": src.get("data", "")}})
+    return {"contents": [{"role": "user", "parts": parts}], "generationConfig": {"maxOutputTokens": 8000}}
+
+
 def _ask(content: list) -> str:
+    """Claude first; if Claude cannot answer, Gemini (founder, 1 Jan 2027: with the Anthropic credit gone, the picture check, the opening
+    review and the second pictures were all skipped from about 29 Dec, and a woman in a European street opened the Roopkund long)."""
+    try:
+        return _ask_claude(content)
+    except Exception as e:                                          # noqa: BLE001
+        print(f"review: Claude failed ({secrets.scrub(str(e))[:100]}); asking Gemini", flush=True)
+        from . import gemini
+        out = gemini.text(gemini.generate(GEMINI_MODEL, _to_gemini(content))).strip()
+        if not out:
+            raise
+        return out
+
+
+def _ask_claude(content: list) -> str:
     import anthropic
     client = anthropic.Anthropic(api_key=secrets.get("ANTHROPIC_API_KEY"))
     r = client.messages.create(model=MODEL, max_tokens=8000, messages=[{"role": "user", "content": content}])
