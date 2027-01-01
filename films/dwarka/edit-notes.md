@@ -22,3 +22,5 @@
 - 33: start at 1.2 s (an extra shoulder before that); SG speaks from 4.4 s (founder).
 - Part 2 built 31 Dec: recap, clips 13-23, reading cards (32.0 g, 28.2 g, 3.8 g, about 8.4) and a "ye peetal hai" card, question card; 1:44, brightness 114.
 - Part 2 x-ray fixes (31 Dec): place cards (godown at midnight, ghat next morning, Aparna's tent), speaker labels on Bhavesh's off-screen lines, a card explaining why the coins go in sand and salt water, two bridge captions (Kanha told SG; SG takes the coin to Aparna), punch-ins on long shots (17 to 24 cuts), night lifted; average brightness 117.
+- 39: Gemini refused SG on screen; use 39B (Aparna climbs with the scale and glass, raises her hand, the crowd turns, SG's line off screen) (founder, 1 Jan 2027).
+- 37: blur the hand at about 4.5 s. 38: keep the coin close-up at 3.4 s short (founder, 1 Jan 2027).

@@ -258,6 +258,12 @@ follow.
 > his hand calmly and says in Hindi: "Rukiye! Paise dene se pehle, ek sawaal ka jawab sun lijiye." The crowd turns.
 > Camera and sound: hero entry: low angle, slow motion, wind lifting SG's jacket, the crowd parting; a bass hit, the crowd goes quiet.
 
+**39B** (Aparna; use this one: Gemini refused 39 with SG on screen, founder, 1 Jan 2027; no SG on screen)
+> Slow motion: Aparna (navy shirt, khaki hat) climbs the ghat steps above the crowd, holding the hanging scale in one hand and a glass
+> of water in the other. At the top she turns and raises her hand. A calm man's voice is heard from off screen, close to the camera,
+> in Hindi: "Rukiye! Paise dene se pehle, ek sawaal ka jawab sun lijiye." The crowd stops and turns to look towards the voice.
+> Camera and sound: low angle, slow motion, wind lifting her shirt and the flags, the crowd turning as one; a bass hit, the crowd goes quiet.
+
 ### Part 3 (clips 40-59)
 **40** (SG)
 > The ghat, bright morning, the crowd's phones turn towards SG (background). He holds up a coin and asks calmly in Hindi: "Jo sikka
