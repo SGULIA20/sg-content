@@ -118,7 +118,8 @@ def check(piece, video: Path, now: datetime | None = None, measure_fn=measure, r
     if faults and not piece.ids.get("av_release"):
         from . import slots
         try:
-            due = slots.publish_at(piece.channel, piece.kind, datetime.strptime(str(piece.id)[:10], "%Y-%m-%d").date())
+            day = getattr(piece, "publish_day", None) or datetime.strptime(str(piece.id)[:10], "%Y-%m-%d").date()
+            due = slots.publish_at(piece.channel, piece.kind, day)
             hours = (due - (now or datetime.now(timezone.utc))).total_seconds() / 3600
         except Exception:                                                # noqa: BLE001  no slot known: post, and tell him
             hours = 0
