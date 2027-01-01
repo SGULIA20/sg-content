@@ -1,6 +1,12 @@
 """engine/igreplies.py: automatic Hinglish replies on boosted Reels only (founder, 1 Jan 2027)."""
 from datetime import datetime, timezone
-from engine import igreplies, instagram
+import pytest
+from engine import igreplies, instagram, writer
+
+
+@pytest.fixture(autouse=True)
+def _no_real_spend_log(tmp_path, monkeypatch):
+    monkeypatch.setattr(writer, "LOGS_DIR", tmp_path)       # the reply cost log of a test run never lands in the repo's logs
 
 NOW = datetime(2027, 1, 2, 10, 0, tzinfo=timezone.utc)
 ENV = {"META_ACCESS_TOKEN": "m", "META_AD_ACCOUNT_ID": "1", "IG_ACCESS_TOKEN": "t", "IG_USER_ID": "me"}
