@@ -16,12 +16,13 @@
  "age_min": 21,
  "age_max": 55,
  "gate": {
-  "min_views": 300,
-  "max_skip_rate": 40,
-  "min_watch_s": 12,
+  "min_views": 150,
+  "max_skip_rate": 60,
+  "min_watch_s": 8,
   "min_age_hours": 12,
-  "max_age_hours": 72,
-  "intro_required": true
+  "max_age_hours": 40,
+  "intro_required": false
  },
- "_mode_note": "Founder, 31 Dec 2026: probe for the first run, so the ad is created PAUSED and nothing is spent until he looks at it in Ads Manager; then 'live'. lifetime_budget is the whole boost's cost (Rs 350 for one day), so Meta cannot overspend the day; week_cap 2500, month_cap 10000. Skips itself until META_ACCESS_TOKEN, META_AD_ACCOUNT_ID and META_PAGE_ID are in the repo secrets."
+ "_mode_note": "Founder, 31 Dec 2026: probe for the first run, so the ad is created PAUSED and nothing is spent until he looks at it in Ads Manager; then 'live'. lifetime_budget is the whole boost's cost (Rs 350 for one day), so Meta cannot overspend the day; week_cap 2500, month_cap 10000. Skips itself until META_ACCESS_TOKEN, META_AD_ACCOUNT_ID and META_PAGE_ID are in the repo secrets.",
+ "_gate_note": "Founder, 1 Jan 2027 ('B'): boost one Reel every day for Rs 350, 1 day, the better of the last day's two (one per channel). Gate loosened to how the daily Reels really perform (about 170-350 organic views, 45-68% skip, 8-10 s watched) and the intro rule dropped (none of the last 27 Reels carries it), so a weak day is still skipped. Judge after 7 days by followers gained per Rs 100, not clicks. Rs 350 x 31 = Rs 10,850, so the Rs 10,000 month cap stops the last 2-3 days of a long month."
 }

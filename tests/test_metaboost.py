@@ -45,14 +45,14 @@ def test_the_gate_picks_the_best_reel_with_the_intro(tmp_path):
     _piece(tmp_path, "2026-11-06-sglearning-short", date(2026, 11, 6), ig="r3", intro=False)          # no intro: never boosted
     _piece(tmp_path, "2026-11-05-sglearning-short", date(2026, 11, 5), ig="r4", extra={"ig_reposted_from": {"x": 1}})   # stale numbers
     _metrics(tmp_path, [{"id": "2026-11-07-sglearning-short", **GOOD},
-                        {"id": "2026-11-07-arthvan-short", "ig_views": 900, "ig_skip_rate": 55, "ig_watch_s": 30},      # skipped too often
+                        {"id": "2026-11-07-arthvan-short", "ig_views": 900, "ig_skip_rate": 65, "ig_watch_s": 30},      # skipped too often
                         {"id": "2026-11-06-sglearning-short", **GOOD}, {"id": "2026-11-05-sglearning-short", **GOOD}])
     got = [p.id for _s, p, _r in metrics_candidates(tmp_path)]
     assert got == ["2026-11-07-sglearning-short"]
 
 
 def metrics_candidates(root):
-    return metaboost.candidates(root, CFG, NOW)
+    return metaboost.candidates(root, {**CFG, "gate": {**CFG["gate"], "intro_required": True}}, NOW)
 
 
 def test_probe_mode_creates_everything_paused_and_spends_nothing(tmp_path):
@@ -153,3 +153,16 @@ def test_ads_report_lists_recent_ads_with_their_results_and_only_reads():
     out = metaboost.ads_report(env, fake)
     assert seen == ["GET"] and "Noah" in out and "Rs 120" in out and "ig_profile_visit 40 (Rs 3 each)" in out
     assert "old" not in out and "TOKEN-XYZ" not in out
+
+
+def test_the_daily_pick_uses_todays_instagram_numbers_and_no_longer_needs_the_intro(tmp_path):
+    cfg = json.loads((Path(__file__).resolve().parent.parent / "content" / "meta-boost.json").read_text())
+    assert cfg["gate"]["intro_required"] is False and cfg["lifetime_budget"] == 350 and cfg["days"] == 1
+    a = _piece(tmp_path, "2026-11-06-arthvan-short", date(2026, 11, 6), ig="weak", intro=False)
+    b = _piece(tmp_path, "2026-11-06-sglearning-short", date(2026, 11, 6), ig="strong", intro=False)
+    nums = {"weak": {"ig_views": 400, "ig_skip_rate": 58, "ig_watch_s": 8.5}, "strong": {"ig_views": 300, "ig_skip_rate": 40, "ig_watch_s": 11}}
+    now = metaboost._posted_at(b) + timedelta(hours=14)
+    got = metaboost.candidates(tmp_path, cfg, now, live=lambda mid: nums[mid])
+    assert [p.id for _s, p, _r in got] == ["2026-11-06-sglearning-short", "2026-11-06-arthvan-short"]
+    nums["strong"]["ig_skip_rate"] = 75                                  # a weak Reel is never boosted
+    assert [p.id for _s, p, _r in metaboost.candidates(tmp_path, cfg, now, live=lambda mid: nums[mid])] == ["2026-11-06-arthvan-short"]

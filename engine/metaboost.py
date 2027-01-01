@@ -91,8 +91,18 @@ def _posted_at(piece) -> datetime | None:
     return slots.utc_for(piece.publish_day, ch.ig_slot_ist)
 
 
-def candidates(root: Path, cfg: dict, now: datetime) -> list:
-    """Reels that passed the gate, best first: (score, piece, metrics). Watch time counts most, skip rate next."""
+def live_numbers(media_id: str, env=None) -> dict:
+    """Today's Instagram numbers for one Reel, in the report's field names (founder, 1 Jan 2027: 'B', a daily boost needs numbers from
+    the same day; the saved report refreshes only twice a week)."""
+    from . import whatworks
+    i = whatworks.instagram_numbers(media_id, secrets.get("IG_ACCESS_TOKEN", env))
+    w = i.get("ig_reels_avg_watch_time")
+    return {"ig_views": i.get("views"), "ig_skip_rate": i.get("reels_skip_rate"), "ig_watch_s": round(w / 1000, 1) if w else None}
+
+
+def candidates(root: Path, cfg: dict, now: datetime, live=None) -> list:
+    """Reels that passed the gate, best first: (score, piece, metrics). Watch time counts most, skip rate next.
+    live(media_id) -> numbers, when given, is asked for each Reel in the age window so the pick uses today's figures."""
     g = cfg.get("gate", {})
     m = _metrics(root)
     boosted = {b["piece"] for b in _state(root)["boosts"]}
@@ -109,6 +119,11 @@ def candidates(root: Path, cfg: dict, now: datetime) -> list:
         if not (g.get("min_age_hours", 12) <= age <= g.get("max_age_hours", 72)):
             continue
         r = m.get(p.id) or {}
+        if live is not None:
+            try:
+                r = {**r, **{k: v for k, v in live(p.ids["ig_reel_id"]).items() if v is not None}}
+            except Exception:                                           # noqa: BLE001  no numbers: judged on the saved ones
+                pass
         views, skip, watch = r.get("ig_views") or 0, r.get("ig_skip_rate"), r.get("ig_watch_s") or 0
         if views < g.get("min_views", 300) or skip is None or skip > g.get("max_skip_rate", 40) or watch < g.get("min_watch_s", 12):
             continue
@@ -208,7 +223,7 @@ def run(root: Path = ROOT, now: datetime | None = None, env=None, notify=telegra
     if why:
         _save(root, state)
         return f"no boost: {why}"
-    found = candidates(root, cfg, now)
+    found = candidates(root, cfg, now, live=lambda mid: live_numbers(mid, env))
     if not found:
         _save(root, state)
         return "no boost: no Reel passed the gate today"
