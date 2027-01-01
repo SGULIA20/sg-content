@@ -59,6 +59,7 @@
   "try 1: disclaimer: say it once in the middle, at the end of the scene that names the risk, never in the last two scenes; length: 107 words, allowed 200-330; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken",
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Cic8CpT4JJGED3fZFZkwm, path: /v1/messages, type: invali",
   "waiting for the founder's moving clips until 01 Jan 18:30 UTC; then the scenes without a clip are painted once",
+  "image budget of ₹200 reached for 2027-01-01",
   "image budget of ₹200 reached for 2027-01-01"
  ],
  "script": {
@@ -220,6 +221,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2027-01-01T18:45:44+00:00",
+ "updated": "2027-01-01T21:05:20+00:00",
  "writer": "gemini"
 }
