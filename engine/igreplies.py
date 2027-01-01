@@ -1,7 +1,7 @@
 """Instagram comment replies on boosted Reels only (founder, 1 Jan 2027: "automatic replies on boosted posts only").
 
 Every hour: the Reels that carry a Meta ad made in the last 14 days (the daily boost and any boost he makes himself in the Instagram
-app) get a short Hinglish reply, written by Claude in SG's voice, to each new comment from the last 7 days, once each
+app) get a short Hinglish reply, written by Gemini in SG's voice, to each new comment from the last 7 days, once each
 (logs/ig-replies.json). Boosted Reels bring comments from people who do not follow yet; a reply that asks something back helps turn
 them into followers. Spam and abuse get nothing. A comment that is risky to answer automatically (politics, a religious argument, a
 complaint, a money question, anything about his family) gets no reply: the founder is told on Telegram instead.
@@ -18,8 +18,8 @@ from . import instagram, metaboost, secrets, telegram
 from .config import ROOT
 
 STATE = ROOT / "logs" / "ig-replies.json"
-MODEL = "claude-haiku-5-5"
-HAIKU_VS_OPUS = 0.025
+MODEL = "claude-haiku-5-5"            # only when a Claude client is passed in
+GEMINI_MODEL = "gemini-3.8-flash"
 WINDOW = timedelta(days=7)
 BOOST_WINDOW = timedelta(days=14)
 MAX_PER_RUN = 20
@@ -70,19 +70,15 @@ def boosted_media(env=None, now: datetime | None = None, call=metaboost.call) ->
 
 def draft(comment: dict, caption: str, client=None) -> str:
     """The reply text, or 'SKIP' / 'RISKY'."""
-    if client is None:
-        import anthropic
-        client = anthropic.Anthropic(api_key=secrets.get("ANTHROPIC_API_KEY"))
-    msg = client.messages.create(model=MODEL, max_tokens=2000, messages=[{"role": "user", "content": PROMPT.format(
-        caption=(caption or "")[:300], author=comment.get("username") or "someone", text=comment.get("text") or "")}])
-    try:                                # every Claude call records its cost, in a file of its own job (founder, 12 Dec 2026)
-        from . import writer
-        writer.record_spend(msg.usage, writer.LOGS_DIR / "claude-spend-igreplies.json", None, factor=HAIKU_VS_OPUS)
-    except Exception:
-        pass
-    text = "".join(b.text for b in msg.content if getattr(b, "type", "") == "text").strip()
+    prompt = PROMPT.format(caption=(caption or "")[:300], author=comment.get("username") or "someone", text=comment.get("text") or "")
+    if client is None:                  # Gemini (founder, 1 Jan 2027: "Switch to Gemini", after the Anthropic credit ran out)
+        from . import gemini
+        text = gemini.text(gemini.generate(GEMINI_MODEL, {"contents": [{"role": "user", "parts": [{"text": prompt}]}]})).strip()
+    else:
+        msg = client.messages.create(model=MODEL, max_tokens=2000, messages=[{"role": "user", "content": prompt}])
+        text = "".join(b.text for b in msg.content if getattr(b, "type", "") == "text").strip()
     if not text:
-        raise RuntimeError(f"no reply text (stop: {getattr(msg, 'stop_reason', '?')})")
+        raise RuntimeError("no reply text")
     head = text.upper()
     return "SKIP" if head.startswith("SKIP") else "RISKY" if head.startswith("RISKY") else text[:500]
 

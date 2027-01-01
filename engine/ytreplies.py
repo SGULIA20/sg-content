@@ -17,6 +17,7 @@ from .config import CHANNELS, ROOT
 API = "https://www.googleapis.com/youtube/v3"
 STATE = ROOT / "logs" / "yt-replies.json"
 MODEL = "claude-haiku-5-5"
+GEMINI_MODEL = "gemini-3.8-flash"
 HAIKU_VS_OPUS = 0.025                   # Haiku 5.5 $0.10 / $0.50 per million tokens against Opus 5.5 $4 / $20
 WINDOW = timedelta(days=10)          # 24 Nov 2026: was 3 days; comments from 18-21 Nov sat unanswered and are picked up once more
 AUTO_FILE = ROOT / "content" / "replies.json"   # {"auto": true}: friendly replies are posted at once (founder, 24 Nov 2026)
@@ -68,20 +69,21 @@ def video_title(token: str, video_id: str, call=youtube.call) -> str:
 
 
 def draft(channel: str, comment: dict, title: str, client=None) -> str | None:
-    import anthropic
-    client = client or anthropic.Anthropic(api_key=secrets.get("ANTHROPIC_API_KEY"))
-    # 24 Nov 2026: the first automatic run read four comments and wrote no reply to any. 300 tokens leaves no room once the model thinks
-    # first, and an empty answer was taken for SKIP. An empty answer is now an error (the comment is tried again next run).
-    msg = client.messages.create(model=MODEL, max_tokens=2000, messages=[{"role": "user", "content": PROMPT.format(
-        channel=CHANNELS[channel].display_name, about=ABOUT[channel], title=title, author=comment["author"], text=comment["text"])}])
-    try:                                # founder, 12 Dec 2026: every Claude call records its cost, in a file of its own job
-        from . import writer
-        writer.record_spend(msg.usage, writer.LOGS_DIR / "claude-spend-ytreplies.json", None, factor=HAIKU_VS_OPUS)
-    except Exception:
-        pass
-    text = "".join(b.text for b in msg.content if getattr(b, "type", "") == "text").strip()
+    prompt = PROMPT.format(channel=CHANNELS[channel].display_name, about=ABOUT[channel], title=title, author=comment["author"], text=comment["text"])
+    if client is None:                  # Gemini (founder, 1 Jan 2027: "Switch to Gemini", after the Anthropic credit ran out)
+        from . import gemini
+        text = gemini.text(gemini.generate(GEMINI_MODEL, {"contents": [{"role": "user", "parts": [{"text": prompt}]}]})).strip()
+    else:
+        # 24 Nov 2026: an empty answer is an error (the comment is tried again next run), never a SKIP.
+        msg = client.messages.create(model=MODEL, max_tokens=2000, messages=[{"role": "user", "content": prompt}])
+        try:                            # founder, 12 Dec 2026: every Claude call records its cost, in a file of its own job
+            from . import writer
+            writer.record_spend(msg.usage, writer.LOGS_DIR / "claude-spend-ytreplies.json", None, factor=HAIKU_VS_OPUS)
+        except Exception:
+            pass
+        text = "".join(b.text for b in msg.content if getattr(b, "type", "") == "text").strip()
     if not text:
-        raise RuntimeError(f"no reply text (stop: {getattr(msg, 'stop_reason', '?')})")
+        raise RuntimeError("no reply text")
     skip = text.upper().startswith("SKIP")
     print(f"comment by {comment['author'][:20]}: \"{comment['text'][:60]}\" -> {'SKIP' if skip else 'reply'}", flush=True)
     return None if skip else text[:500]

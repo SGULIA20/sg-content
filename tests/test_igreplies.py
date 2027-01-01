@@ -71,3 +71,12 @@ def test_no_boosted_reels_means_no_replies(tmp_path):
     r = igreplies.run(ENV, NOW, call=ig, meta_call=lambda *a, **k: {"data": []}, client=Client({}), notify=print,
                       state_path=tmp_path / "s.json")
     assert r["replied"] == 0 and not ig.posts
+
+
+def test_without_a_claude_client_the_reply_is_written_by_gemini(monkeypatch):
+    from engine import gemini
+    seen = {}
+    monkeypatch.setattr(gemini, "generate", lambda model, body, key=None, post=None: seen.update(model=model, body=body) or
+                        {"candidates": [{"content": {"parts": [{"text": "Shukriya! Aapko kaunsi kahani pasand aayi?"}]}}]})
+    assert igreplies.draft({"username": "a", "text": "Wah"}, "Noah") == "Shukriya! Aapko kaunsi kahani pasand aayi?"
+    assert seen["model"].startswith("gemini") and "Wah" in seen["body"]["contents"][0]["parts"][0]["text"]
