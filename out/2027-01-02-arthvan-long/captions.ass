@@ -1,0 +1,339 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,86,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.10,Default,,0,0,0,,Himalaya ki 5,029 metre unchai par,
+Dialogue: 0,0:00:02.10,0:00:04.20,Default,,0,0,0,,dafan hain saikdo insani kankaal.
+Dialogue: 0,0:00:04.20,0:00:05.87,Default,,0,0,0,,Har saal jab barf pighalti hai,
+Dialogue: 0,0:00:05.87,0:00:07.97,Default,,0,0,0,,yeh khaufnaak jheel achanak khul jaati
+Dialogue: 0,0:00:07.97,0:00:08.18,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:08.63,0:00:10.62,Default,,0,0,0,,Uttarakhand ke Chamoli zille mein sthit
+Dialogue: 0,0:00:10.62,0:00:11.12,Default,,0,0,0,,Roopkund ko,
+Dialogue: 0,0:00:11.12,0:00:12.77,Default,,0,0,0,,log kankalon wali jheel kehte hain.
+Dialogue: 0,0:00:12.77,0:00:14.10,Default,,0,0,0,,Yahan ka bhayanak sannata,
+Dialogue: 0,0:00:14.10,0:00:15.59,Default,,0,0,0,,har aane wale ko hairan kar
+Dialogue: 0,0:00:15.59,0:00:16.09,Default,,0,0,0,,deta hai.
+Dialogue: 0,0:00:16.54,0:00:17.64,Default,,0,0,0,,Saal 1942 mein,
+Dialogue: 0,0:00:17.64,0:00:19.86,Default,,0,0,0,,Nanda Devi game reserve ke ranger
+Dialogue: 0,0:00:19.86,0:00:22.07,Default,,0,0,0,,Hari Kishan Madhwal yahan pahuche the.
+Dialogue: 0,0:00:22.07,0:00:23.73,Default,,0,0,0,,Unhone barf ke beech aisi cheez
+Dialogue: 0,0:00:23.73,0:00:25.39,Default,,0,0,0,,dekhi jispar vishwas nahi hua.
+Dialogue: 0,0:00:25.84,0:00:27.25,Default,,0,0,0,,Jheel ke chamakdar kinare par,
+Dialogue: 0,0:00:27.25,0:00:28.96,Default,,0,0,0,,har taraf insani haddiyan aur khopdiyan
+Dialogue: 0,0:00:28.96,0:00:29.58,Default,,0,0,0,,bikhri hui thi.
+Dialogue: 0,0:00:29.58,0:00:30.83,Default,,0,0,0,,Kuch shareeron par to maans aur
+Dialogue: 0,0:00:30.83,0:00:31.77,Default,,0,0,0,,baal bhi bache hue the.
+Dialogue: 0,0:00:32.22,0:00:33.46,Default,,0,0,0,,Woh daur doosre vishva yudh ka
+Dialogue: 0,0:00:33.46,0:00:33.62,Default,,0,0,0,,tha,
+Dialogue: 0,0:00:33.62,0:00:35.48,Default,,0,0,0,,isliye angrez hakumat buri tarah darr
+Dialogue: 0,0:00:35.48,0:00:35.64,Default,,0,0,0,,gayi.
+Dialogue: 0,0:00:35.64,0:00:37.04,Default,,0,0,0,,Unhe laga yeh dushman fauj ke
+Dialogue: 0,0:00:37.04,0:00:37.66,Default,,0,0,0,,ghuspaithiye the.
+Dialogue: 0,0:00:38.11,0:00:39.06,Default,,0,0,0,,Lekin jab jaanch hui,
+Dialogue: 0,0:00:39.06,0:00:40.76,Default,,0,0,0,,toh pata chala yeh haddiyan nayi
+Dialogue: 0,0:00:40.76,0:00:41.32,Default,,0,0,0,,nahi thi.
+Dialogue: 0,0:00:41.32,0:00:43.02,Default,,0,0,0,,Yeh kankaal sadiyon purane the,
+Dialogue: 0,0:00:43.02,0:00:44.91,Default,,0,0,0,,jo thandi barf mein bilkul surakshit
+Dialogue: 0,0:00:44.91,0:00:45.48,Default,,0,0,0,,reh gaye the.
+Dialogue: 0,0:00:45.93,0:00:47.48,Default,,0,0,0,,Himalaya ki itni unchi choti par,
+Dialogue: 0,0:00:47.48,0:00:48.89,Default,,0,0,0,,bina kisi pakke raste ke yeh
+Dialogue: 0,0:00:48.89,0:00:49.73,Default,,0,0,0,,log kaise pahuche?
+Dialogue: 0,0:00:49.73,0:00:51.00,Default,,0,0,0,,Kya yeh log kisi bhishan toofan
+Dialogue: 0,0:00:51.00,0:00:51.56,Default,,0,0,0,,mein phas gaye the?
+Dialogue: 0,0:00:52.02,0:00:53.68,Default,,0,0,0,,Vigyan ke paas pehle iska koi
+Dialogue: 0,0:00:53.68,0:00:54.97,Default,,0,0,0,,pakka jawab nahi tha.
+Dialogue: 0,0:00:54.97,0:00:56.08,Default,,0,0,0,,Par pahaad ke gaon mein,
+Dialogue: 0,0:00:56.08,0:00:58.11,Default,,0,0,0,,sadiyon se ek anokhi katha sunayi
+Dialogue: 0,0:00:58.11,0:00:58.66,Default,,0,0,0,,jaati thi.
+Dialogue: 0,0:00:59.11,0:01:00.51,Default,,0,0,0,,Garhwal ke lok geeton mein ek
+Dialogue: 0,0:01:00.51,0:01:01.91,Default,,0,0,0,,raja ki dastan milti hai.
+Dialogue: 0,0:01:01.91,0:01:03.31,Default,,0,0,0,,Pahaad ke buzurg aaj bhi yeh
+Dialogue: 0,0:01:03.31,0:01:05.24,Default,,0,0,0,,katha bade aadar ke sath sunate
+Dialogue: 0,0:01:05.24,0:01:05.41,Default,,0,0,0,,hain.
+Dialogue: 0,0:01:05.86,0:01:07.85,Default,,0,0,0,,Yeh katha Kannauj ke Raja Jasdhaval
+Dialogue: 0,0:01:07.85,0:01:08.21,Default,,0,0,0,,ki hai,
+Dialogue: 0,0:01:08.21,0:01:10.01,Default,,0,0,0,,jo apni rani Balampa ke sath
+Dialogue: 0,0:01:10.01,0:01:11.27,Default,,0,0,0,,teerth yatra par nikle the.
+Dialogue: 0,0:01:11.27,0:01:13.08,Default,,0,0,0,,Sath mein unka bada shahi kafla
+Dialogue: 0,0:01:13.08,0:01:13.26,Default,,0,0,0,,tha.
+Dialogue: 0,0:01:13.71,0:01:14.98,Default,,0,0,0,,Kaha jata hai ki raja ke
+Dialogue: 0,0:01:14.98,0:01:16.39,Default,,0,0,0,,rajya mein bhishan akaal pada tha.
+Dialogue: 0,0:01:16.39,0:01:17.80,Default,,0,0,0,,Famine se mukti paane ke liye,
+Dialogue: 0,0:01:17.80,0:01:19.36,Default,,0,0,0,,panditon ne Nanda Devi yatra ki
+Dialogue: 0,0:01:19.36,0:01:19.92,Default,,0,0,0,,salah di thi.
+Dialogue: 0,0:01:20.37,0:01:22.37,Default,,0,0,0,,Lekin Raja Jasdhaval ne is pavitra
+Dialogue: 0,0:01:22.37,0:01:24.04,Default,,0,0,0,,yatra ke kathin niyamon ka paalan
+Dialogue: 0,0:01:24.04,0:01:24.53,Default,,0,0,0,,nahi kiya.
+Dialogue: 0,0:01:24.53,0:01:26.87,Default,,0,0,0,,Raja apne sath nachne-gaane wali mandali
+Dialogue: 0,0:01:26.87,0:01:28.20,Default,,0,0,0,,lekar pahaad chadhne lage.
+Dialogue: 0,0:01:28.65,0:01:30.26,Default,,0,0,0,,Himalaya ki is shant yatra par
+Dialogue: 0,0:01:30.26,0:01:32.58,Default,,0,0,0,,gaana-bajana aur shor machana manaa tha.
+Dialogue: 0,0:01:32.58,0:01:34.01,Default,,0,0,0,,Parampara ke mutabik,
+Dialogue: 0,0:01:34.01,0:01:36.33,Default,,0,0,0,,aisi harkaton se pahaadi devi krodhit
+Dialogue: 0,0:01:36.33,0:01:37.04,Default,,0,0,0,,ho sakti thi.
+Dialogue: 0,0:01:37.49,0:01:38.60,Default,,0,0,0,,Lok geet kehte hain ki devi
+Dialogue: 0,0:01:38.60,0:01:40.12,Default,,0,0,0,,ne nrityangnaon ko wahi pathar bana
+Dialogue: 0,0:01:40.12,0:01:40.26,Default,,0,0,0,,diya.
+Dialogue: 0,0:01:40.26,0:01:41.51,Default,,0,0,0,,Aaj bhi us pahaadi jagah ko
+Dialogue: 0,0:01:41.51,0:01:42.89,Default,,0,0,0,,Pathar Nachauni ke naam se jaana
+Dialogue: 0,0:01:42.89,0:01:43.31,Default,,0,0,0,,jata hai.
+Dialogue: 0,0:01:43.75,0:01:45.77,Default,,0,0,0,,Iske baad Rani Balampa ne Balpa
+Dialogue: 0,0:01:45.77,0:01:47.23,Default,,0,0,0,,Sul naam ki gufa mein bachhe
+Dialogue: 0,0:01:47.23,0:01:47.96,Default,,0,0,0,,ko janam diya.
+Dialogue: 0,0:01:47.96,0:01:50.34,Default,,0,0,0,,Pavitra raste par ise ashuddhi maankar
+Dialogue: 0,0:01:50.34,0:01:51.08,Default,,0,0,0,,krodh aur badh gaya.
+Dialogue: 0,0:01:51.53,0:01:54.09,Default,,0,0,0,,Achanak barafili ghatiyon mein bhishan toofan
+Dialogue: 0,0:01:54.09,0:01:55.56,Default,,0,0,0,,utha aur andhera chha gaya.
+Dialogue: 0,0:01:55.56,0:01:56.85,Default,,0,0,0,,Kafla aage badh pata,
+Dialogue: 0,0:01:56.85,0:01:58.69,Default,,0,0,0,,usse pehle aasmaan se azaab toot
+Dialogue: 0,0:01:58.69,0:01:59.05,Default,,0,0,0,,pada.
+Dialogue: 0,0:01:59.50,0:02:01.17,Default,,0,0,0,,Lok geeton ke mutabik devi ne
+Dialogue: 0,0:02:01.17,0:02:03.00,Default,,0,0,0,,lohe ke gole jaise bhari ole
+Dialogue: 0,0:02:03.00,0:02:03.34,Default,,0,0,0,,barsaye.
+Dialogue: 0,0:02:03.34,0:02:03.67,Default,,0,0,0,,Raja,
+Dialogue: 0,0:02:03.67,0:02:05.51,Default,,0,0,0,,rani aur unke saare sevak wahi
+Dialogue: 0,0:02:05.51,0:02:06.51,Default,,0,0,0,,dabkar khatam ho gaye.
+Dialogue: 0,0:02:06.96,0:02:08.18,Default,,0,0,0,,Lekin kya yeh geet sirf ek
+Dialogue: 0,0:02:08.18,0:02:09.40,Default,,0,0,0,,purani kahani the?
+Dialogue: 0,0:02:09.40,0:02:10.97,Default,,0,0,0,,Vigyanik saboot dhoondhne ke liye,
+Dialogue: 0,0:02:10.97,0:02:12.53,Default,,0,0,0,,Bharat sarkar ne ek badi team
+Dialogue: 0,0:02:12.53,0:02:13.58,Default,,0,0,0,,bhejne ka faisla kiya.
+Dialogue: 0,0:02:14.03,0:02:15.08,Default,,0,0,0,,Saal 1956 mein,
+Dialogue: 0,0:02:15.08,0:02:17.34,Default,,0,0,0,,Anthropological Survey of India ki ek
+Dialogue: 0,0:02:17.34,0:02:19.44,Default,,0,0,0,,team kathin chadai karke Roopkund pahuche.
+Dialogue: 0,0:02:19.44,0:02:21.36,Default,,0,0,0,,Unka maksad haddiyon ki sachai jaanna
+Dialogue: 0,0:02:21.36,0:02:21.53,Default,,0,0,0,,tha.
+Dialogue: 0,0:02:21.98,0:02:23.53,Default,,0,0,0,,Archaeologists ne jheel ke tal aur
+Dialogue: 0,0:02:23.53,0:02:25.24,Default,,0,0,0,,kinaron se haddiyan ikatthi ki.
+Dialogue: 0,0:02:25.24,0:02:26.79,Default,,0,0,0,,Wahan se lakdi ke bartan aur
+Dialogue: 0,0:02:26.79,0:02:28.34,Default,,0,0,0,,sundar chhatriyan bhi baramad hui.
+Dialogue: 0,0:02:28.78,0:02:30.28,Default,,0,0,0,,Saath hi chamde ke joote aur
+Dialogue: 0,0:02:30.28,0:02:31.77,Default,,0,0,0,,lohe ke bhaale mile the.
+Dialogue: 0,0:02:31.77,0:02:33.45,Default,,0,0,0,,Yeh cheezein saaf dikha rahi thi
+Dialogue: 0,0:02:33.45,0:02:34.94,Default,,0,0,0,,ki yeh aam yaatriyon ka kafla
+Dialogue: 0,0:02:34.94,0:02:35.12,Default,,0,0,0,,tha.
+Dialogue: 0,0:02:35.57,0:02:38.26,Default,,0,0,0,,Lucknow University ke anthropologists ne wahan
+Dialogue: 0,0:02:38.26,0:02:40.61,Default,,0,0,0,,2 alag-alag shareerik banawat ke kankaal
+Dialogue: 0,0:02:40.61,0:02:40.94,Default,,0,0,0,,dekhe.
+Dialogue: 0,0:02:40.94,0:02:42.28,Default,,0,0,0,,Kuch log kaafi lambe the aur
+Dialogue: 0,0:02:42.28,0:02:43.12,Default,,0,0,0,,kuch aam kad ke the.
+Dialogue: 0,0:02:43.57,0:02:45.41,Default,,0,0,0,,Kankaalon ki khopdiyon par upar se
+Dialogue: 0,0:02:45.41,0:02:47.26,Default,,0,0,0,,lagi gehri choton ke nishan the.
+Dialogue: 0,0:02:47.26,0:02:48.92,Default,,0,0,0,,Jaise aasmaan se koi bhaari cheez
+Dialogue: 0,0:02:48.92,0:02:50.57,Default,,0,0,0,,unpar seedhi aakar giri ho.
+Dialogue: 0,0:02:51.03,0:02:52.50,Default,,0,0,0,,In choton par haddi judne ka
+Dialogue: 0,0:02:52.50,0:02:53.65,Default,,0,0,0,,koi nishan nahi mila.
+Dialogue: 0,0:02:53.65,0:02:55.12,Default,,0,0,0,,Iska seedha matlab tha ki chot
+Dialogue: 0,0:02:55.12,0:02:56.60,Default,,0,0,0,,lagte hi logon ki turant maut
+Dialogue: 0,0:02:56.60,0:02:57.09,Default,,0,0,0,,ho gayi thi.
+Dialogue: 0,0:02:57.54,0:02:59.60,Default,,0,0,0,,Lekin sabse bada sawaal abhi bhi
+Dialogue: 0,0:02:59.60,0:03:00.54,Default,,0,0,0,,wahi khada tha.
+Dialogue: 0,0:03:00.54,0:03:01.85,Default,,0,0,0,,Yeh log aakhir kaun the aur
+Dialogue: 0,0:03:01.85,0:03:03.54,Default,,0,0,0,,yeh haddiyan kis zamane ki thi?
+Dialogue: 0,0:03:03.99,0:03:05.29,Default,,0,0,0,,Is raaz ko suljhane ke liye
+Dialogue: 0,0:03:05.29,0:03:07.08,Default,,0,0,0,,kankaalon ke samples videsh bheje gaye.
+Dialogue: 0,0:03:07.08,0:03:08.05,Default,,0,0,0,,Saal 2004 mein,
+Dialogue: 0,0:03:08.05,0:03:10.00,Default,,0,0,0,,Oxford University ki lab ne inki
+Dialogue: 0,0:03:10.00,0:03:10.65,Default,,0,0,0,,jaanch shuru ki.
+Dialogue: 0,0:03:11.10,0:03:13.44,Default,,0,0,0,,Oxford Radiocarbon Accelerator Unit ne haddiyon
+Dialogue: 0,0:03:13.44,0:03:14.90,Default,,0,0,0,,par carbon dating technique lagayi.
+Dialogue: 0,0:03:14.90,0:03:16.66,Default,,0,0,0,,Carbon dating yaani kisi purani cheez
+Dialogue: 0,0:03:16.66,0:03:17.97,Default,,0,0,0,,ki umar ka vigyanik hisaab.
+Dialogue: 0,0:03:18.42,0:03:19.97,Default,,0,0,0,,Jab tests ke nateeje bahar aaye,
+Dialogue: 0,0:03:19.97,0:03:21.18,Default,,0,0,0,,toh sabhi hairan reh gaye.
+Dialogue: 0,0:03:21.18,0:03:22.73,Default,,0,0,0,,Dating se pata chala ki yeh
+Dialogue: 0,0:03:22.73,0:03:24.45,Default,,0,0,0,,haddiyan lagbhag 850 CE ki thi.
+Dialogue: 0,0:03:24.90,0:03:26.46,Default,,0,0,0,,Yeh samay sadiyon purana tha.
+Dialogue: 0,0:03:26.46,0:03:28.88,Default,,0,0,0,,Itihaskaaron ko laga ki Raja Jasdhaval
+Dialogue: 0,0:03:28.88,0:03:30.61,Default,,0,0,0,,ki purani kahani ka ab ek
+Dialogue: 0,0:03:30.61,0:03:32.34,Default,,0,0,0,,mazboot vigyanik saboot mil gaya hai.
+Dialogue: 0,0:03:32.79,0:03:33.90,Default,,0,0,0,,Geet mein batai gayi baat aur
+Dialogue: 0,0:03:33.90,0:03:35.32,Default,,0,0,0,,carbon dating ka daur aapas mein
+Dialogue: 0,0:03:35.32,0:03:35.95,Default,,0,0,0,,mil rahe the.
+Dialogue: 0,0:03:35.95,0:03:37.53,Default,,0,0,0,,Sabhi ko laga ki kankalon ki
+Dialogue: 0,0:03:37.53,0:03:38.95,Default,,0,0,0,,paheli ab sulajh chuki hai.
+Dialogue: 0,0:03:39.40,0:03:41.19,Default,,0,0,0,,Khopdiyon ki chotein bhi wahi kahani
+Dialogue: 0,0:03:41.19,0:03:42.66,Default,,0,0,0,,dohra rahi thi jo lok geeton
+Dialogue: 0,0:03:42.66,0:03:42.99,Default,,0,0,0,,mein thi.
+Dialogue: 0,0:03:42.99,0:03:44.62,Default,,0,0,0,,Aasmaan se gire bade olon ne
+Dialogue: 0,0:03:44.62,0:03:45.76,Default,,0,0,0,,shayad sabki jaan le li thi.
+Dialogue: 0,0:03:46.21,0:03:47.87,Default,,0,0,0,,Lekin vigyan kabhi ek jawab par
+Dialogue: 0,0:03:47.87,0:03:49.03,Default,,0,0,0,,aakar rukta nahi hai.
+Dialogue: 0,0:03:49.03,0:03:50.68,Default,,0,0,0,,Samay ke sath nayi scientific testing
+Dialogue: 0,0:03:50.68,0:03:52.34,Default,,0,0,0,,methods aur lab research saamne aane
+Dialogue: 0,0:03:52.34,0:03:52.67,Default,,0,0,0,,lagi.
+Dialogue: 0,0:03:53.12,0:03:54.74,Default,,0,0,0,,Ancient DNA sequencing aate hi,
+Dialogue: 0,0:03:54.74,0:03:56.73,Default,,0,0,0,,Roopkund ke kankalon ki dubara jaanch
+Dialogue: 0,0:03:56.73,0:03:57.27,Default,,0,0,0,,shuru hui.
+Dialogue: 0,0:03:57.27,0:03:58.53,Default,,0,0,0,,Aur is baar jo sach nikla,
+Dialogue: 0,0:03:58.53,0:04:00.15,Default,,0,0,0,,usne sabhi theories hila di.
+Dialogue: 0,0:04:00.60,0:04:02.29,Default,,0,0,0,,International researchers ki team ne jheel
+Dialogue: 0,0:04:02.29,0:04:03.84,Default,,0,0,0,,ke kankaalon se ancient DNA nikala.
+Dialogue: 0,0:04:03.84,0:04:05.40,Default,,0,0,0,,Unka yeh naya research paper Nature
+Dialogue: 0,0:04:05.40,0:04:06.95,Default,,0,0,0,,Communications journal mein publish hua.
+Dialogue: 0,0:04:07.40,0:04:09.14,Default,,0,0,0,,Scientists ne kul 38 kankalon ka
+Dialogue: 0,0:04:09.14,0:04:10.88,Default,,0,0,0,,poora genome sequence taiyaar kiya.
+Dialogue: 0,0:04:10.88,0:04:12.28,Default,,0,0,0,,DNA testing se unke vansh aur
+Dialogue: 0,0:04:12.28,0:04:13.85,Default,,0,0,0,,parivaar ka pata chalna tha.
+Dialogue: 0,0:04:14.30,0:04:15.79,Default,,0,0,0,,Sabka manna tha ki yeh sabhi
+Dialogue: 0,0:04:15.79,0:04:17.28,Default,,0,0,0,,log Kannauj ke shahi kaafle ke
+Dialogue: 0,0:04:17.28,0:04:17.62,Default,,0,0,0,,honge.
+Dialogue: 0,0:04:17.62,0:04:19.60,Default,,0,0,0,,Lekin nateeje aate hi pura panna
+Dialogue: 0,0:04:19.60,0:04:20.60,Default,,0,0,0,,achanak palat gaya.
+Dialogue: 0,0:04:21.05,0:04:22.17,Default,,0,0,0,,Test se saabit hua ki yeh
+Dialogue: 0,0:04:22.17,0:04:23.77,Default,,0,0,0,,38 kankaal kisi ek samuh ke
+Dialogue: 0,0:04:23.77,0:04:24.25,Default,,0,0,0,,nahi the.
+Dialogue: 0,0:04:24.25,0:04:26.01,Default,,0,0,0,,Yeh alag-alag aabadi ke log the,
+Dialogue: 0,0:04:26.01,0:04:27.30,Default,,0,0,0,,jo alag waqt par mare the.
+Dialogue: 0,0:04:27.75,0:04:29.20,Default,,0,0,0,,Genome data ke mutabik,
+Dialogue: 0,0:04:29.20,0:04:30.65,Default,,0,0,0,,23 logon ka DNA South Asian
+Dialogue: 0,0:04:30.65,0:04:31.61,Default,,0,0,0,,aabadi se match hua.
+Dialogue: 0,0:04:31.61,0:04:33.55,Default,,0,0,0,,Yeh log Bharat ke alag-alag ilaqon
+Dialogue: 0,0:04:33.55,0:04:34.51,Default,,0,0,0,,ke rehne wale the.
+Dialogue: 0,0:04:34.96,0:04:36.46,Default,,0,0,0,,In logon ke sath mahilayein bhi
+Dialogue: 0,0:04:36.46,0:04:36.96,Default,,0,0,0,,shamil thi.
+Dialogue: 0,0:04:36.96,0:04:38.12,Default,,0,0,0,,Isse saaf hua ki yeh koi
+Dialogue: 0,0:04:38.12,0:04:39.12,Default,,0,0,0,,fauji tukdi nahi,
+Dialogue: 0,0:04:39.12,0:04:40.78,Default,,0,0,0,,balki aam teerthyatriyon ka samuh tha.
+Dialogue: 0,0:04:41.23,0:04:42.56,Default,,0,0,0,,Is khoj ne yeh toh saabit
+Dialogue: 0,0:04:42.56,0:04:44.46,Default,,0,0,0,,kiya ki teerth yatra sadiyon purani
+Dialogue: 0,0:04:44.46,0:04:44.65,Default,,0,0,0,,thi.
+Dialogue: 0,0:04:44.65,0:04:46.36,Default,,0,0,0,,Par asli jhatka tab laga jab
+Dialogue: 0,0:04:46.36,0:04:48.07,Default,,0,0,0,,baaki haddiyon ka DNA samne aaya.
+Dialogue: 0,0:04:48.52,0:04:50.30,Default,,0,0,0,,Himalaya ki barfili choti par kuch
+Dialogue: 0,0:04:50.30,0:04:51.26,Default,,0,0,0,,aise kankaal mile,
+Dialogue: 0,0:04:51.26,0:04:52.72,Default,,0,0,0,,jinka Bharat se koi taalluk hi
+Dialogue: 0,0:04:52.72,0:04:53.20,Default,,0,0,0,,nahi tha.
+Dialogue: 0,0:04:53.20,0:04:54.49,Default,,0,0,0,,Yeh dekhkar scientists dang reh gaye.
+Dialogue: 0,0:04:54.94,0:04:56.45,Default,,0,0,0,,DNA data ne khulasa kiya ki
+Dialogue: 0,0:04:56.45,0:04:58.64,Default,,0,0,0,,wahan 14 kankaal bilkul anjaan aabadi
+Dialogue: 0,0:04:58.64,0:04:58.98,Default,,0,0,0,,ke the.
+Dialogue: 0,0:04:58.98,0:05:01.00,Default,,0,0,0,,Inka genetic code Greece aur Crete
+Dialogue: 0,0:05:01.00,0:05:02.00,Default,,0,0,0,,se match ho raha tha.
+Dialogue: 0,0:05:02.45,0:05:04.78,Default,,0,0,0,,Eastern Mediterranean aabadi ke yeh 14
+Dialogue: 0,0:05:04.78,0:05:04.95,Default,,0,0,0,,log,
+Dialogue: 0,0:05:04.95,0:05:06.44,Default,,0,0,0,,itni unchai par kya kar rahe
+Dialogue: 0,0:05:06.44,0:05:06.61,Default,,0,0,0,,the?
+Dialogue: 0,0:05:06.61,0:05:08.27,Default,,0,0,0,,Greece se itni door yeh musafir
+Dialogue: 0,0:05:08.27,0:05:09.60,Default,,0,0,0,,pahaad par kaise pahuche?
+Dialogue: 0,0:05:10.05,0:05:11.25,Default,,0,0,0,,Khoon ke rishte ke hisaab se
+Dialogue: 0,0:05:11.25,0:05:13.19,Default,,0,0,0,,inka aapas mein koi parivaarik connection
+Dialogue: 0,0:05:13.19,0:05:13.64,Default,,0,0,0,,nahi tha.
+Dialogue: 0,0:05:13.64,0:05:14.99,Default,,0,0,0,,Yeh koi ek parivaar nahi tha,
+Dialogue: 0,0:05:14.99,0:05:16.19,Default,,0,0,0,,balki anjaan musafir the.
+Dialogue: 0,0:05:16.64,0:05:18.43,Default,,0,0,0,,Scientists ne unke daanton ka isotope
+Dialogue: 0,0:05:18.43,0:05:18.72,Default,,0,0,0,,test kiya.
+Dialogue: 0,0:05:18.72,0:05:20.96,Default,,0,0,0,,Isotope analysis yaani insaan ke khan-paan
+Dialogue: 0,0:05:20.96,0:05:22.44,Default,,0,0,0,,aur uske ilaqe ka vigyan se
+Dialogue: 0,0:05:22.44,0:05:23.19,Default,,0,0,0,,hisaab lagana.
+Dialogue: 0,0:05:23.64,0:05:25.10,Default,,0,0,0,,Dono groups ke khan-paan mein zameen
+Dialogue: 0,0:05:25.10,0:05:26.24,Default,,0,0,0,,aasmaan ka farq dekha gaya.
+Dialogue: 0,0:05:26.24,0:05:27.86,Default,,0,0,0,,South Asian log alag anaaj khate
+Dialogue: 0,0:05:27.86,0:05:29.81,Default,,0,0,0,,the aur Mediterranean log alag bhojan.
+Dialogue: 0,0:05:30.26,0:05:32.42,Default,,0,0,0,,Iske baad radiocarbon analysis ne sabse
+Dialogue: 0,0:05:32.42,0:05:33.34,Default,,0,0,0,,bada dhamaaka kiya.
+Dialogue: 0,0:05:33.34,0:05:34.88,Default,,0,0,0,,Pata chala ki dono samuh ek
+Dialogue: 0,0:05:34.88,0:05:36.12,Default,,0,0,0,,sath is jheel par nahi mare
+Dialogue: 0,0:05:36.12,0:05:36.27,Default,,0,0,0,,the.
+Dialogue: 0,0:05:36.72,0:05:38.54,Default,,0,0,0,,In dono ghatnaon ke beech lagbhag
+Dialogue: 0,0:05:38.54,0:05:40.16,Default,,0,0,0,,1,000 saal ka lamba faasla tha.
+Dialogue: 0,0:05:40.16,0:05:41.57,Default,,0,0,0,,Ek ghatna ke 1,000 saal baad,
+Dialogue: 0,0:05:41.57,0:05:43.79,Default,,0,0,0,,doosra samuh yahan aakar mara tha.
+Dialogue: 0,0:05:44.24,0:05:45.73,Default,,0,0,0,,Ek hi jagah par sadiyon ke
+Dialogue: 0,0:05:45.73,0:05:47.97,Default,,0,0,0,,lambe antar mein alag-alag samuh kyon
+Dialogue: 0,0:05:47.97,0:05:48.34,Default,,0,0,0,,mare?
+Dialogue: 0,0:05:48.34,0:05:50.58,Default,,0,0,0,,Is an-suljhe sawaal ne poore itihaas
+Dialogue: 0,0:05:50.58,0:05:51.51,Default,,0,0,0,,ko hairan kar diya.
+Dialogue: 0,0:05:51.96,0:05:53.47,Default,,0,0,0,,Pehle kankaal prachin daur mein yahan
+Dialogue: 0,0:05:53.47,0:05:54.07,Default,,0,0,0,,dafan hue the.
+Dialogue: 0,0:05:54.07,0:05:55.88,Default,,0,0,0,,Jabki videshi kankalon ka group sadiyon
+Dialogue: 0,0:05:55.88,0:05:57.24,Default,,0,0,0,,baad pahaad par aakar khatam hua
+Dialogue: 0,0:05:57.24,0:05:57.39,Default,,0,0,0,,tha.
+Dialogue: 0,0:05:57.84,0:05:59.62,Default,,0,0,0,,Kuch itihaskaaron ka kehna tha ki
+Dialogue: 0,0:05:59.62,0:06:01.39,Default,,0,0,0,,yeh haddiyan General Zorawar Singh ke
+Dialogue: 0,0:06:01.39,0:06:02.20,Default,,0,0,0,,sainikon ki hain.
+Dialogue: 0,0:06:02.20,0:06:03.82,Default,,0,0,0,,Jo saal 1841 mein Tibet yudh
+Dialogue: 0,0:06:03.82,0:06:04.62,Default,,0,0,0,,se laut rahe the.
+Dialogue: 0,0:06:05.07,0:06:06.41,Default,,0,0,0,,Kaha gaya ki Zorawar Singh ki
+Dialogue: 0,0:06:06.41,0:06:08.04,Default,,0,0,0,,fauj rasta bhatak kar barfili tufan
+Dialogue: 0,0:06:08.04,0:06:08.63,Default,,0,0,0,,mein mar gayi thi.
+Dialogue: 0,0:06:08.63,0:06:09.82,Default,,0,0,0,,Lekin jaanch ne is dawe ko
+Dialogue: 0,0:06:09.82,0:06:10.56,Default,,0,0,0,,jhooth saabit kar diya.
+Dialogue: 0,0:06:11.01,0:06:12.49,Default,,0,0,0,,Jheel par mili haddiyon mein badi
+Dialogue: 0,0:06:12.49,0:06:13.97,Default,,0,0,0,,sankhya mein mahilayein shamil thi.
+Dialogue: 0,0:06:13.97,0:06:15.45,Default,,0,0,0,,Kisi bhi yudh ladne wali fauj
+Dialogue: 0,0:06:15.45,0:06:17.26,Default,,0,0,0,,mein aamtaur par mahilayein nahi hoti
+Dialogue: 0,0:06:17.26,0:06:17.42,Default,,0,0,0,,thi.
+Dialogue: 0,0:06:17.87,0:06:19.65,Default,,0,0,0,,Saath hi wahan koi military hathiyar
+Dialogue: 0,0:06:19.65,0:06:21.11,Default,,0,0,0,,ya talwarein nahi mili thi.
+Dialogue: 0,0:06:21.11,0:06:23.22,Default,,0,0,0,,Isliye fauji yatra wali purani theory
+Dialogue: 0,0:06:23.22,0:06:24.67,Default,,0,0,0,,ko poori tarah kharij kar diya
+Dialogue: 0,0:06:24.67,0:06:24.83,Default,,0,0,0,,gaya.
+Dialogue: 0,0:06:25.29,0:06:26.81,Default,,0,0,0,,Toh phir saal 1800 mein Greece
+Dialogue: 0,0:06:26.81,0:06:28.49,Default,,0,0,0,,se yeh log Uttarakhand ke pahaadon
+Dialogue: 0,0:06:28.49,0:06:29.10,Default,,0,0,0,,par kyon aaye the?
+Dialogue: 0,0:06:29.10,0:06:30.92,Default,,0,0,0,,Geneticists ka manna hai yeh Ottoman
+Dialogue: 0,0:06:30.92,0:06:31.99,Default,,0,0,0,,vyaapari ho sakte hain.
+Dialogue: 0,0:06:32.44,0:06:34.28,Default,,0,0,0,,Lekin prasiddh vidwan William Sax kehte
+Dialogue: 0,0:06:34.28,0:06:35.62,Default,,0,0,0,,hain ki yeh baat gale nahi
+Dialogue: 0,0:06:35.62,0:06:36.13,Default,,0,0,0,,utarti.
+Dialogue: 0,0:06:36.13,0:06:37.80,Default,,0,0,0,,Unke mutabik na kisi geet mein
+Dialogue: 0,0:06:37.80,0:06:39.14,Default,,0,0,0,,aur na records mein iska zikr
+Dialogue: 0,0:06:39.14,0:06:39.31,Default,,0,0,0,,hai.
+Dialogue: 0,0:06:39.76,0:06:41.74,Default,,0,0,0,,British daur ke itne bade prashasan
+Dialogue: 0,0:06:41.74,0:06:41.92,Default,,0,0,0,,mein,
+Dialogue: 0,0:06:41.92,0:06:43.55,Default,,0,0,0,,videshiyon ke pure dal ka gayab
+Dialogue: 0,0:06:43.55,0:06:45.53,Default,,0,0,0,,hona bina kisi record ke bilkul
+Dialogue: 0,0:06:45.53,0:06:46.61,Default,,0,0,0,,asambhav lagta hai.
+Dialogue: 0,0:06:47.06,0:06:48.19,Default,,0,0,0,,Saal 2024 mein,
+Dialogue: 0,0:06:48.19,0:06:50.26,Default,,0,0,0,,Indian Journal of History of Science
+Dialogue: 0,0:06:50.26,0:06:51.39,Default,,0,0,0,,mein ek naya paper aaya.
+Dialogue: 0,0:06:51.39,0:06:53.09,Default,,0,0,0,,Jismein haddiyon ke strontium aur zinc
+Dialogue: 0,0:06:53.09,0:06:54.04,Default,,0,0,0,,ka vishleshan hua.
+Dialogue: 0,0:06:54.49,0:06:55.86,Default,,0,0,0,,Is latest study ne saabit kiya
+Dialogue: 0,0:06:55.86,0:06:57.08,Default,,0,0,0,,ki in logon ka khan-paan aur
+Dialogue: 0,0:06:57.08,0:06:58.61,Default,,0,0,0,,samajik sthiti bilkul alag thi.
+Dialogue: 0,0:06:58.61,0:07:00.60,Default,,0,0,0,,Sabhi log alag-alag jagahon se pahaad
+Dialogue: 0,0:07:00.60,0:07:01.36,Default,,0,0,0,,par pahuche the.
+Dialogue: 0,0:07:01.81,0:07:03.12,Default,,0,0,0,,Aaj tak yeh saaf nahi ho
+Dialogue: 0,0:07:03.12,0:07:04.61,Default,,0,0,0,,paya ki unki maut ka aakhri
+Dialogue: 0,0:07:04.61,0:07:05.36,Default,,0,0,0,,kaaran kya tha.
+Dialogue: 0,0:07:05.36,0:07:06.66,Default,,0,0,0,,Kya sach mein koi toofan aaya
+Dialogue: 0,0:07:06.66,0:07:06.85,Default,,0,0,0,,tha,
+Dialogue: 0,0:07:06.85,0:07:08.71,Default,,0,0,0,,ya achanak koi bhaskhalan hua tha?
+Dialogue: 0,0:07:09.16,0:07:10.53,Default,,0,0,0,,Garhwal ke log aaj bhi Nanda
+Dialogue: 0,0:07:10.53,0:07:12.06,Default,,0,0,0,,Raj Jat yatra poore aadar ke
+Dialogue: 0,0:07:12.06,0:07:12.92,Default,,0,0,0,,sath nikalte hain.
+Dialogue: 0,0:07:12.92,0:07:15.48,Default,,0,0,0,,Samay-samay par hazaron shradhalu is pavitra
+Dialogue: 0,0:07:15.48,0:07:16.85,Default,,0,0,0,,pahaadi marg par chalte hain.
+Dialogue: 0,0:07:17.30,0:07:18.93,Default,,0,0,0,,Aaj Roopkund aane wale trekkers ko
+Dialogue: 0,0:07:18.93,0:07:20.72,Default,,0,0,0,,barf pighalne par kankaal nazar aate
+Dialogue: 0,0:07:20.72,0:07:20.88,Default,,0,0,0,,hain.
+Dialogue: 0,0:07:20.88,0:07:22.83,Default,,0,0,0,,Paryavaran ko bachane ke liye sarkar
+Dialogue: 0,0:07:22.83,0:07:24.14,Default,,0,0,0,,ne ab yahan niyam kade kar
+Dialogue: 0,0:07:24.14,0:07:24.46,Default,,0,0,0,,diye hain.
+Dialogue: 0,0:07:24.91,0:07:27.00,Default,,0,0,0,,Roopkund humein sikhata hai ki purani
+Dialogue: 0,0:07:27.00,0:07:28.73,Default,,0,0,0,,lok kathaon mein itihaas ki sachai
+Dialogue: 0,0:07:28.73,0:07:29.60,Default,,0,0,0,,chhupi hoti hai.
+Dialogue: 0,0:07:29.60,0:07:30.81,Default,,0,0,0,,Par vigyan har bar naye raaz
+Dialogue: 0,0:07:30.81,0:07:31.85,Default,,0,0,0,,khol kar rakh deta hai.
+Dialogue: 0,0:07:32.30,0:07:33.77,Default,,0,0,0,,Pahaad ke geet aur modern DNA
+Dialogue: 0,0:07:33.77,0:07:34.14,Default,,0,0,0,,data,
+Dialogue: 0,0:07:34.14,0:07:35.61,Default,,0,0,0,,dono ne milkar is jheel ko
+Dialogue: 0,0:07:35.61,0:07:36.71,Default,,0,0,0,,anokha bana diya.
+Dialogue: 0,0:07:36.71,0:07:38.91,Default,,0,0,0,,Lekin videshi yatriyon ka aana abhi
+Dialogue: 0,0:07:38.91,0:07:40.01,Default,,0,0,0,,bhi an-suljha raaz hai.
+Dialogue: 0,0:07:40.46,0:07:41.27,Default,,0,0,0,,Aapke mutabik,
+Dialogue: 0,0:07:41.27,0:07:42.89,Default,,0,0,0,,Greece ke yeh anjaan musafir is
+Dialogue: 0,0:07:42.89,0:07:44.83,Default,,0,0,0,,barfili pahaadi jheel par kyon pahuche
+Dialogue: 0,0:07:44.83,0:07:45.00,Default,,0,0,0,,the?
+Dialogue: 0,0:07:45.00,0:07:46.62,Default,,0,0,0,,Apni raye comments mein zaroor batayein.

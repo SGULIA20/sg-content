@@ -270,11 +270,25 @@
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
+   "inr": 84.0,
    "usd": 0.0,
-   "voice": 1
+   "voice": 66
   },
-  "drafts": 1
+  "drafts": 1,
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "The Descent"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 11,
+   "photos": 0,
+   "repainted": [],
+   "seconds": []
+  },
+  "seconds": [],
+  "sound": "track"
  },
  "kind": "long",
  "publish_day": "2027-01-02",
@@ -286,7 +300,8 @@
   "no usable topic (for a mythology Short: its long is not made yet)",
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiYACqX29r4rhepFo4L8T, path: /v1/messages, type: invali",
   "script written; waiting for the founder's yes until 01 Jan 07:30 UTC, then it is voiced and painted as written",
-  "voice synthesis failed (402): Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact C"
+  "voice synthesis failed (402): Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact C",
+  "duration: 470.1s, allowed 490-910s"
  ],
  "script": {
   "captions": {
@@ -1181,8 +1196,74 @@
   },
   "title": "Roopkund: Kankalon Wali Jheel Ka Asli Raaz"
  },
- "status": "failed-voice",
- "timings": [],
+ "status": "qa_failed",
+ "timings": [
+  0.0,
+  8.632,
+  16.535,
+  25.843,
+  32.216,
+  38.114,
+  45.928,
+  52.015,
+  59.112,
+  65.863,
+  73.707,
+  80.371,
+  88.651,
+  97.49,
+  103.755,
+  111.525,
+  119.502,
+  126.956,
+  134.03,
+  141.981,
+  148.785,
+  155.574,
+  163.572,
+  171.025,
+  177.539,
+  183.993,
+  191.098,
+  198.423,
+  204.9,
+  212.79,
+  219.396,
+  226.209,
+  233.121,
+  240.603,
+  247.396,
+  254.302,
+  261.047,
+  267.746,
+  274.963,
+  281.226,
+  288.524,
+  294.94,
+  302.454,
+  310.049,
+  316.638,
+  323.64,
+  330.259,
+  336.722,
+  344.242,
+  351.96,
+  357.841,
+  365.075,
+  371.01,
+  377.874,
+  385.285,
+  392.44,
+  399.761,
+  407.058,
+  414.485,
+  421.814,
+  429.159,
+  437.296,
+  444.914,
+  452.304,
+  460.459
+ ],
  "topic": {
   "allowed_sources": [
    "en.wikipedia.org",
@@ -1204,6 +1285,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2027-01-01T16:18:15+00:00",
+ "updated": "2027-01-01T17:14:05+00:00",
  "writer": "gemini"
 }
