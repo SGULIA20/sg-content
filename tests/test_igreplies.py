@@ -29,15 +29,17 @@ def meta(method, path, token, params=None):
 
 
 class IG:
-    def __init__(self, fail=None): self.posts, self.fail = [], fail
+    def __init__(self, fail=None, media=None): self.posts, self.fail, self.media = [], fail, media or []
     def __call__(self, method, path, token, params=None):
+        if path == "/me/media":
+            return {"data": self.media}
         if method == "POST":
             if self.fail:
                 raise instagram.InstagramError(self.fail)
             self.posts.append((path, params["message"])); return {"id": "r"}
-        if path == "/boosted":
+        if path in ("/boosted", "/trial"):
             return {"caption": "Noah ki kashti", "permalink": "https://instagram.com/reel/n", "username": "sanjeev_gulia"}
-        assert path == "/boosted/comments", "only boosted Reels are read"
+        assert path in ("/boosted/comments", "/trial/comments"), "only boosted and trial Reels are read"
         return {"data": [
             {"id": "c1", "text": "Wah kya baat hai", "timestamp": "2027-01-02T08:00:00+0000", "username": "a"},
             {"id": "c2", "text": "buy followers cheap", "timestamp": "2027-01-02T08:00:00+0000", "username": "b"},
@@ -80,3 +82,16 @@ def test_without_a_claude_client_the_reply_is_written_by_gemini(monkeypatch):
                         {"candidates": [{"content": {"parts": [{"text": "Shukriya! Aapko kaunsi kahani pasand aayi?"}]}}]})
     assert igreplies.draft({"username": "a", "text": "Wah"}, "Noah") == "Shukriya! Aapko kaunsi kahani pasand aayi?"
     assert seen["model"].startswith("gemini") and "Wah" in seen["body"]["contents"][0]["parts"][0]["text"]
+
+
+def test_trial_reels_are_answered_too_and_feed_reels_are_not(tmp_path):
+    media = [{"id": "trial", "timestamp": "2027-01-01T08:00:00+0000", "media_product_type": "REELS", "is_shared_to_feed": False},
+             {"id": "feed", "timestamp": "2027-01-01T08:00:00+0000", "media_product_type": "REELS", "is_shared_to_feed": True},
+             {"id": "old", "timestamp": "2026-12-01T08:00:00+0000", "media_product_type": "REELS", "is_shared_to_feed": False}]
+    ig = IG(media=media)
+    c = Client({"Wah": "Shukriya!", "buy": "SKIP", "politics": "RISKY"})
+    nometa = lambda *a, **k: {"data": []}
+    r = igreplies.run(ENV, NOW, call=ig, meta_call=nometa, client=c, notify=lambda t: None, state_path=tmp_path / "s.json")
+    assert r["replied"] == 1 and ig.posts == [("/c1/replies", "Shukriya!")]
+    import json
+    assert json.loads((tmp_path / "ig-reels.json").read_text())["trial"] == ["trial"]

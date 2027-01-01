@@ -55,6 +55,6 @@ jobs:
         run: |
           git config user.name "sg-content-bot"
           git config user.email "sg-content-bot@users.noreply.github.com"
-          for f in logs/comment-dm.json logs/ig-replies.json logs/claude-spend-igreplies.json; do [ -f "$f" ] && git add -f "$f"; done; true
+          for f in logs/comment-dm.json logs/ig-replies.json logs/ig-reels.json logs/claude-spend-igreplies.json; do [ -f "$f" ] && git add -f "$f"; done; true
           git diff --cached --quiet || git commit -m "comment-dm [skip ci]"
           git pull --rebase origin main && git push origin HEAD:main
