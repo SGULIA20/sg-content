@@ -114,17 +114,45 @@
  ],
  "id": "2027-01-01-sglearning-short",
  "ids": {
+  "audit_redo": 1,
   "budget": {
    "day": "2026-12-30",
    "drafts": 2,
    "research": 1
   },
   "cost": {
-   "inr": 0.0,
+   "inr": 27.0,
    "usd": 0.0,
    "voice": 8
   },
-  "drafts": 2
+  "drafts": 2,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "look": {
+   "before": {
+    "dark_share": 0.05,
+    "luma": 104.1
+   },
+   "cuts_per_10s": 1.9,
+   "dark_share": 0.04,
+   "lifted": 1.189,
+   "luma": 114.6,
+   "seconds": 73,
+   "slow": []
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Clear Air"
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 1,
+   "photos": 0,
+   "repainted": [],
+   "seconds": []
+  },
+  "seconds": [],
+  "sound": "track"
  },
  "kind": "short",
  "publish_day": "2027-01-01",
@@ -132,164 +160,21 @@
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiY4NeGvsZN8J77mJKLXk, path: /v1/messages, type: invali",
   "try 1: disclaimer: say it once in the middle, at the end of the scene that names the risk, never in the last two scenes; length: 94 words, allowed 200-330; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken",
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiY4QvJ9FjSxqBBDC5bbu, path: /v1/messages, type: invali",
-  "waiting for the founder's moving clips until 31 Dec 18:30 UTC; then the scenes without a clip are painted once"
+  "waiting for the founder's moving clips until 31 Dec 18:30 UTC; then the scenes without a clip are painted once",
+  "audit 5/10, fix first: rewritten once with the faults before any upload"
  ],
- "script": {
-  "captions": {
-   "instagram": {
-    "caption": "FD ke byaaj par bank tax kab kaat leta hai? Agar byaaj 40,000 ya senior citizens ke liye 50,000 se upar gaya, toh bank TDS kaat lega. PAN na hone par seedha 20 percent katata hai. Yeh investment advice nahi hai.\n\nUs bhai ko bhejo jo har saal chupchap FD karwa leta hai.",
-    "hashtags": [
-     "#IncomeTax",
-     "#PersonalFinanceIndia",
-     "#SeedhiBaat",
-     "#MoneyTipsHindi",
-     "#HinglishFinance",
-     "#LearningWithSG"
-    ]
-   },
-   "threads": {
-    "text": "FD ke byaaj par bank tax kab kaatta hai? 40,000 aur 50,000 ki limit ke baad 10% TDS lagta hai, aur bina PAN ke 20%! Kya aapne Form 15G ya 15H bhara? #IncomeTax #MoneyTipsHindi"
-   },
-   "youtube": {
-    "chapters": [],
-    "description": "FD ke byaaj par bank tax kab kaat leta hai? Jaaniye 40,000 aur 50,000 ki limit, aur bina PAN 20 percent ka nuksaan. Form 15G ya 15H se TDS kaise bachayein.\n\nShare karo us dost ko jo abhi bhi FD mein paisa rakhta hai.",
-    "tags": [
-     "FD TDS",
-     "Fixed Deposit Tax",
-     "Form 15G",
-     "Form 15H",
-     "Income Tax India",
-     "Senior Citizen FD",
-     "TDS Rules"
-    ],
-    "title": "FD interest TDS rule: 40,000 par kitna tax?"
-   }
-  },
-  "cards": [],
-  "carousel": false,
-  "end_question": "Yeh Papa ko bhejo, jo har saal chupchap FD renew kar dete hain.",
-  "hook": "FD ke byaaj par bank tax kab kaat leta hai?",
-  "scenes": [
-   {
-    "facts_used": [
-     1,
-     7
-    ],
-    "label": "hook",
-    "visual": {
-     "card": null,
-     "prompt": "A close-up shot of a printed bank fixed deposit certificate on a wooden table, showing an official stamp and figures, bathed in warm morning sunlight.",
-     "type": "art"
-    },
-    "vo": "FD ke byaaj par bank tax kab kaat leta hai? Bahut se log sochte hain, FD ka byaaj poora unka hota hai. Sach yeh hai ki bank pehle hi tax kaat leta hai."
-   },
-   {
-    "facts_used": [
-     0,
-     7
-    ],
-    "label": "threshold",
-    "visual": {
-     "card": null,
-     "prompt": "PAPA in a crisp white kurta sitting on a sofa, looking at a passbook with a confused expression, pointing at a deduction entry.",
-     "type": "art"
-    },
-    "vo": "Kahaani shuru hoti hai ek simple niyam se. Saal ka kul FD byaaj 40,000 rupaye se upar gaya? Toh bank turant TDS kaatna shuru kar deta hai. Senior citizens ke liye yeh limit 50,000 rupaye hai."
-   },
-   {
-    "facts_used": [
-     1,
-     8
-    ],
-    "label": "rate_with_pan",
-    "visual": {
-     "card": null,
-     "prompt": "BANK UNCLE behind a modern wooden counter in a bank branch, calmly stamping documents with an ink pad.",
-     "type": "art"
-    },
-    "vo": "TDS ka matlab hai, aamdani milne se pehle kata hua tax. Valid PAN card hone par bank 10 percent tax kaatta hai. Yeh kata paisa seedha Income Tax department ko jaata hai."
-   },
-   {
-    "facts_used": [
-     2
-    ],
-    "label": "penalty_rate",
-    "visual": {
-     "card": null,
-     "prompt": "surprised",
-     "type": "avatar"
-    },
-    "vo": "Asli nuksaan tab hota hai jab PAN link na ho. Bank 10 percent nahi, balki seedha 20 percent tax kaatta hai. Kamaya hua byaaj pal bhar mein kam ho jaata hai. Yeh investment advice nahi hai."
-   },
-   {
-    "facts_used": [
-     3,
-     4
-    ],
-    "label": "forms_intro",
-    "visual": {
-     "card": null,
-     "prompt": "A clean official income tax declaration form lying on an office desk beside a blue ballpoint pen and reading glasses.",
-     "type": "art"
-    },
-    "vo": "Lekin kya is tax ko poori tarah roka ja sakta hai? Agar saalana aamdani tax ki chhoot ke andar aati hai. Toh aap bank ko ek simple declaration form de sakte hain."
-   },
-   {
-    "facts_used": [
-     3,
-     4
-    ],
-    "label": "form_types",
-    "visual": {
-     "card": null,
-     "prompt": "PAPA standing beside SG in a bright room, both looking over financial papers with calm understanding.",
-     "type": "art"
-    },
-    "vo": "Umar 60 saal se kam hai, toh Form 15G bhariye. Senior citizens, jinki umar 60 saal ya upar hai, Form 15H denge. Yeh form batata hai ki aapka koi tax nahi banta."
-   },
-   {
-    "facts_used": [
-     3,
-     4
-    ],
-    "label": "how_to_submit",
-    "visual": {
-     "card": null,
-     "prompt": "A laptop screen displaying an online banking portal with a green tick mark next to a submitted form.",
-     "type": "art"
-    },
-    "vo": "Yeh form saal ke shuru mein hi jama karna padta hai. Form aate hi bank byaaj se ek rupaya bhi nahi kaatega. Net banking ya bank branch jakar yeh aasaani se ho jaata hai."
-   },
-   {
-    "facts_used": [
-     7
-    ],
-    "label": "closing_action",
-    "visual": {
-     "card": null,
-     "prompt": "end_smile",
-     "type": "avatar"
-    },
-    "vo": "Toh kya aapke bank ne bhi FD byaaj par TDS kaat liya? Aaj hi apna interest certificate check kijiye, aur apna paisa bachaiye."
-   }
-  ],
-  "thumbnail": {
-   "name": "FD TAX",
-   "name_hi": "एफडी टैक्स",
-   "scene": "A large printed bank fixed deposit certificate with a sharp red scissors slicing across the interest amount, surrounded by Indian rupee coins.",
-   "words": [
-    "40,000",
-    "TRAP"
-   ],
-   "words_hi": [
-    "40,000",
-    "ट्रैप"
-   ]
-  },
-  "title": "FD byaaj par *TDS* kab lagta hai? 🏦"
- },
- "status": "voiced",
- "timings": [],
+ "script": null,
+ "status": "qa_failed",
+ "timings": [
+  0.0,
+  8.329,
+  19.059,
+  27.605,
+  36.485,
+  43.91,
+  54.048,
+  62.638
+ ],
  "topic": {
   "allowed_sources": [
    "rbi.org.in",
@@ -305,6 +190,7 @@
   "hooks": [],
   "id": "founder-2027-01-01-sglearning-short-fd-tds",
   "locked": true,
+  "rewrite": "audit 5/10, fix first. Tell the same story again and fix these faults a viewer found in the finished video: respect: Visual depicts an AI-generated likeness resembling Amitabh Bachchan along with the SBI logo. -> Replace with generic senior citizen footage without celebrity likenesses or bank logos.; picture-words: Screen shows Bank of America branding for an Indian income tax procedure. -> Show a generic banking portal or an Indian income tax portal interface.; picture-words: Subject expresses excitement while voiceover discusses financial loss from higher tax deduction. -> Use footage depicting concern or serious financial review.; picture-words: Fixed deposit certificate displays British pounds and UK bank details instead of Indian currency. -> Use an Indian Rupee fixed deposit document graphic.; picture-words: Outdoor scenic footage unrelated to checking an interest certificate. -> Show a person reviewing a bank statement or using a banking app.. Answer the title's question early, not at the end.",
   "summary": "Money Short in Hinglish (rule B): TDS on FD interest in India: the yearly interest threshold above which the bank deducts TDS (current limits for senior and other citizens), the rate with and without PAN, and how Form 15G or 15H stops it when total income is below the taxable limit; the viewer's own FD. Current rules only, from the Income Tax Department or reliable finance news.",
   "target_minutes": null,
   "title": "FD ke byaaj par bank tax kab kaatta hai?",
@@ -312,6 +198,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2026-12-30T14:25:32+00:00",
+ "updated": "2027-01-01T14:28:18+00:00",
  "writer": "gemini"
 }

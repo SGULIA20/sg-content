@@ -1,0 +1,68 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,422,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.15,Default,,0,0,0,,FD ke byaaj par bank tax
+Dialogue: 0,0:00:01.15,0:00:02.11,Default,,0,0,0,,kab kaat leta hai?
+Dialogue: 0,0:00:02.11,0:00:03.46,Default,,0,0,0,,Bahut se log sochte hain,
+Dialogue: 0,0:00:03.46,0:00:05.19,Default,,0,0,0,,FD ka byaaj poora unka hota
+Dialogue: 0,0:00:05.19,0:00:05.38,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:05.38,0:00:06.73,Default,,0,0,0,,Sach yeh hai ki bank pehle
+Dialogue: 0,0:00:06.73,0:00:07.88,Default,,0,0,0,,hi tax kaat leta hai.
+Dialogue: 0,0:00:08.33,0:00:10.50,Default,,0,0,0,,Kahaani shuru hoti hai ek simple
+Dialogue: 0,0:00:10.50,0:00:10.90,Default,,0,0,0,,niyam se.
+Dialogue: 0,0:00:10.90,0:00:12.09,Default,,0,0,0,,Saal ka kul FD byaaj 40,000
+Dialogue: 0,0:00:12.09,0:00:13.27,Default,,0,0,0,,rupaye se upar gaya?
+Dialogue: 0,0:00:13.27,0:00:15.05,Default,,0,0,0,,Toh bank turant TDS kaatna shuru
+Dialogue: 0,0:00:15.05,0:00:15.84,Default,,0,0,0,,kar deta hai.
+Dialogue: 0,0:00:15.84,0:00:17.82,Default,,0,0,0,,Senior citizens ke liye yeh limit
+Dialogue: 0,0:00:17.82,0:00:18.61,Default,,0,0,0,,50,000 rupaye hai.
+Dialogue: 0,0:00:19.06,0:00:19.85,Default,,0,0,0,,TDS ka matlab hai,
+Dialogue: 0,0:00:19.85,0:00:21.60,Default,,0,0,0,,aamdani milne se pehle kata hua
+Dialogue: 0,0:00:21.60,0:00:21.76,Default,,0,0,0,,tax.
+Dialogue: 0,0:00:21.76,0:00:23.03,Default,,0,0,0,,Valid PAN card hone par bank
+Dialogue: 0,0:00:23.03,0:00:24.30,Default,,0,0,0,,10 percent tax kaatta hai.
+Dialogue: 0,0:00:24.30,0:00:26.04,Default,,0,0,0,,Yeh kata paisa seedha Income Tax
+Dialogue: 0,0:00:26.04,0:00:27.16,Default,,0,0,0,,department ko jaata hai.
+Dialogue: 0,0:00:27.61,0:00:29.01,Default,,0,0,0,,Asli nuksaan tab hota hai jab
+Dialogue: 0,0:00:29.01,0:00:29.63,Default,,0,0,0,,PAN link na ho.
+Dialogue: 0,0:00:29.63,0:00:30.73,Default,,0,0,0,,Bank 10 percent nahi,
+Dialogue: 0,0:00:30.73,0:00:32.44,Default,,0,0,0,,balki seedha 20 percent tax kaatta
+Dialogue: 0,0:00:32.44,0:00:32.60,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:32.60,0:00:33.69,Default,,0,0,0,,Kamaya hua byaaj pal bhar mein
+Dialogue: 0,0:00:33.69,0:00:34.47,Default,,0,0,0,,kam ho jaata hai.
+Dialogue: 0,0:00:34.47,0:00:36.03,Default,,0,0,0,,Yeh investment advice nahi hai.
+Dialogue: 0,0:00:36.48,0:00:37.62,Default,,0,0,0,,Lekin kya is tax ko poori
+Dialogue: 0,0:00:37.62,0:00:38.76,Default,,0,0,0,,tarah roka ja sakta hai?
+Dialogue: 0,0:00:38.76,0:00:40.33,Default,,0,0,0,,Agar saalana aamdani tax ki chhoot
+Dialogue: 0,0:00:40.33,0:00:41.18,Default,,0,0,0,,ke andar aati hai.
+Dialogue: 0,0:00:41.18,0:00:42.18,Default,,0,0,0,,Toh aap bank ko ek simple
+Dialogue: 0,0:00:42.18,0:00:43.46,Default,,0,0,0,,declaration form de sakte hain.
+Dialogue: 0,0:00:43.91,0:00:45.52,Default,,0,0,0,,Umar 60 saal se kam hai,
+Dialogue: 0,0:00:45.52,0:00:46.53,Default,,0,0,0,,toh Form 15G bhariye.
+Dialogue: 0,0:00:46.53,0:00:47.54,Default,,0,0,0,,Senior citizens,
+Dialogue: 0,0:00:47.54,0:00:49.56,Default,,0,0,0,,jinki umar 60 saal ya upar
+Dialogue: 0,0:00:49.56,0:00:49.76,Default,,0,0,0,,hai,
+Dialogue: 0,0:00:49.76,0:00:50.57,Default,,0,0,0,,Form 15H denge.
+Dialogue: 0,0:00:50.57,0:00:52.39,Default,,0,0,0,,Yeh form batata hai ki aapka
+Dialogue: 0,0:00:52.39,0:00:53.60,Default,,0,0,0,,koi tax nahi banta.
+Dialogue: 0,0:00:54.05,0:00:55.23,Default,,0,0,0,,Yeh form saal ke shuru mein
+Dialogue: 0,0:00:55.23,0:00:56.59,Default,,0,0,0,,hi jama karna padta hai.
+Dialogue: 0,0:00:56.59,0:00:57.78,Default,,0,0,0,,Form aate hi bank byaaj se
+Dialogue: 0,0:00:57.78,0:00:59.30,Default,,0,0,0,,ek rupaya bhi nahi kaatega.
+Dialogue: 0,0:00:59.30,0:01:00.66,Default,,0,0,0,,Net banking ya bank branch jakar
+Dialogue: 0,0:01:00.66,0:01:02.19,Default,,0,0,0,,yeh aasaani se ho jaata hai.
+Dialogue: 0,0:01:02.64,0:01:03.97,Default,,0,0,0,,Toh kya aapke bank ne bhi
+Dialogue: 0,0:01:03.97,0:01:05.11,Default,,0,0,0,,FD byaaj par TDS kaat liya?
+Dialogue: 0,0:01:05.11,0:01:07.58,Default,,0,0,0,,Aaj hi apna interest certificate check
+Dialogue: 0,0:01:07.58,0:01:07.96,Default,,0,0,0,,kijiye,
+Dialogue: 0,0:01:07.96,0:01:09.29,Default,,0,0,0,,aur apna paisa bachaiye.

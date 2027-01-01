@@ -1,0 +1,39 @@
+{
+ "score": 5,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 8,
+   "kind": "respect",
+   "what": "Visual depicts an AI-generated likeness resembling Amitabh Bachchan along with the SBI logo.",
+   "fix": "Replace with generic senior citizen footage without celebrity likenesses or bank logos."
+  },
+  {
+   "at": 54,
+   "kind": "picture-words",
+   "what": "Screen shows Bank of America branding for an Indian income tax procedure.",
+   "fix": "Show a generic banking portal or an Indian income tax portal interface."
+  },
+  {
+   "at": 28,
+   "kind": "picture-words",
+   "what": "Subject expresses excitement while voiceover discusses financial loss from higher tax deduction.",
+   "fix": "Use footage depicting concern or serious financial review."
+  },
+  {
+   "at": 0,
+   "kind": "picture-words",
+   "what": "Fixed deposit certificate displays British pounds and UK bank details instead of Indian currency.",
+   "fix": "Use an Indian Rupee fixed deposit document graphic."
+  },
+  {
+   "at": 63,
+   "kind": "picture-words",
+   "what": "Outdoor scenic footage unrelated to checking an interest certificate.",
+   "fix": "Show a person reviewing a bank statement or using a banking app."
+  }
+ ],
+ "strongest": "The voiceover explanation of TDS thresholds and exemption forms is clear and well-paced.",
+ "weakest": "Mismatched stock visuals including foreign banks, irrelevant emotional reactions, and celebrity likenesses undermine credibility.",
+ "lines_heard": 8
+}
