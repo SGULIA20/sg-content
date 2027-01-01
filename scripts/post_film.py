@@ -62,6 +62,19 @@ def main(argv: list, env=None, now=None, yt=youtube, ig=instagram, tg=telegram, 
     done_path = folder / "posted.json"
     done = json.loads(done_path.read_text()) if done_path.exists() else {}
     now = now or datetime.now(timezone.utc)
+    if done.get("replace") and done.get("youtube"):
+        # founder, 1 Jan 2027 ('Replace Dwarka part 3 with the fixed sound'): a new file goes up on the same schedule; the old upload is
+        # taken off its schedule and left private (never deleted), so only the new one goes public
+        token = yt.access_token(meta["channel"], env)
+        old_id = done.pop("youtube")
+        m = youtube_meta(meta, now)
+        done["youtube"] = yt.upload(token, film, m)
+        done["youtube_public_at"] = m["status"]["publishAt"]
+        if (folder / "thumb.jpg").exists():
+            yt.set_thumbnail(token, done["youtube"], folder / "thumb.jpg")
+        done["replaced"] = old_id if yt.unschedule(token, old_id) else f"{old_id} (NOT unscheduled: take it down in Studio)"
+        done.pop("replace")
+        done_path.write_text(json.dumps(done, indent=1))
     if not done.get("youtube"):
         token = yt.access_token(meta["channel"], env)
         m = youtube_meta(meta, now)

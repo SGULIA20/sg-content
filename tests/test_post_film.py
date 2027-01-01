@@ -89,3 +89,15 @@ def test_a_film_for_a_later_day_schedules_youtube_now_and_instagram_waits_for_th
     day = datetime(2026, 12, 30, 14, 20, tzinfo=timezone.utc)
     assert post_film.main([str(f)], now=day, yt=yt, ig=ig, tg=tg) == 0       # on the day: the Reel goes, YouTube is not uploaded again
     assert len(yt.uploads) == 1 and len(ig.posts) == 1 and "instagram.com/reel/x" in tg.sent[1]
+
+
+def test_replace_uploads_the_new_file_on_schedule_and_parks_the_old_one_private(tmp_path, monkeypatch):
+    f = _folder(tmp_path, monkeypatch)
+    (f / "meta.json").write_text(json.dumps({**META, "publish_at": "2027-01-06T14:30:00Z"}))
+    (f / "posted.json").write_text(json.dumps({"youtube": "old1", "youtube_public_at": "2027-01-06T14:30:00Z", "replace": True}))
+    yt, parked = YT(), []
+    yt.unschedule = lambda tok, vid: parked.append(vid) or True
+    assert post_film.main([str(f)], now=NOW, yt=yt, ig=IG(), tg=TG()) == 0
+    done = json.loads((f / "posted.json").read_text())
+    assert done["youtube"] == "vid1" and done["replaced"] == "old1" and "replace" not in done and parked == ["old1"]
+    assert "instagram" not in done                                            # Instagram still waits for its day
