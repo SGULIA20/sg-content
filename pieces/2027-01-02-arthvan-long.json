@@ -264,11 +264,6 @@
  ],
  "id": "2027-01-02-arthvan-long",
  "ids": {
-  "audit": {
-   "faults": 5,
-   "score": 6,
-   "verdict": "fix first"
-  },
   "budget": {
    "day": "2026-12-30",
    "drafts": 1,
@@ -321,7 +316,8 @@
   "duration: 470.1s, allowed 490-910s",
   "duration: 470.1s, allowed 490-910s",
   "target set to 10 min (founder: restart Roopkund): the voiced video is 7:50, which a 10 min target at 1.2x accepts (350-650 s); the same render is checked again and uploaded, no new spend",
-  "audit 6/10, fix first: held, not uploaded (it is a long). Faults: opening: Opening visual displays a woman leading a European city walking tour while narrating high-altitude Himalayan skeleton mysteries. -> Replace opening imagery with visuals of snowy Himalayan peaks or Roopkund lake.; picture-words: Visual cuts to a woman looking shocked in an urban European market while discussing ancient DNA sequencing of Roopkund remains. -> Use laboratory, genetics research, or archaeological excavation imagery.; picture-words: Footage shows green coastal/moorland hills instead of snowy Himalayan summits described in narration. -> Substitute with high-altitude snow mountain footage.; picture-words: European city street tour clip repeats during summary about Himalayan folk memory and science. -> Replace with Himalayan landscape or Roopkund archival imagery.; picture-words: Closing scene shows coastal ocean cliffs while the voiceover asks about reaching a frozen mo"
+  "audit 6/10, fix first: held, not uploaded (it is a long). Faults: opening: Opening visual displays a woman leading a European city walking tour while narrating high-altitude Himalayan skeleton mysteries. -> Replace opening imagery with visuals of snowy Himalayan peaks or Roopkund lake.; picture-words: Visual cuts to a woman looking shocked in an urban European market while discussing ancient DNA sequencing of Roopkund remains. -> Use laboratory, genetics research, or archaeological excavation imagery.; picture-words: Footage shows green coastal/moorland hills instead of snowy Himalayan summits described in narration. -> Substitute with high-altitude snow mountain footage.; picture-words: European city street tour clip repeats during summary about Himalayan folk memory and science. -> Replace with Himalayan landscape or Roopkund archival imagery.; picture-words: Closing scene shows coastal ocean cliffs while the voiceover asks about reaching a frozen mo",
+  "audit fix 1 Jan (founder: restart Roopkund): the 5 presenter scenes had been painted from pose names (a woman in a European street, moorland hikers); they get Himalayan pictures matching their lines; the voice and the other 60 pictures come from the cache"
  ],
  "script": {
   "captions": {
@@ -394,8 +390,8 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "explaining_front",
-     "type": "avatar"
+     "prompt": "Roopkund, a small glacial lake at 5,029 metres in the Himalaya, half frozen, hundreds of old human skulls and bones scattered on its icy shore as the snow melts, snowy jagged peaks around, cold dawn light, wide cinematic shot",
+     "type": "art"
     },
     "vo": "Himalaya ki 5,029 metre unchai par, dafan hain saikdo insani kankaal. Har saal jab barf pighalti hai, yeh khaufnaak jheel achanak khul jaati hai."
    },
@@ -480,8 +476,8 @@
     "label": "legend",
     "visual": {
      "card": null,
-     "prompt": "thinking",
-     "type": "avatar"
+     "prompt": "A small stone-and-wood Garhwali mountain village clinging to a Himalayan slope at dusk, smoke from chimneys, an old woman telling a story to children on a veranda, snowy peaks behind",
+     "type": "art"
     },
     "vo": "Vigyan ke paas pehle iska koi pakka jawab nahi tha. Par pahaad ke gaon mein, sadiyon se ek anokhi katha sunayi jaati thi."
    },
@@ -602,8 +598,8 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "pointing_right",
-     "type": "avatar"
+     "prompt": "1950s Indian survey team with porters, rucksacks and ice axes setting out on a snowy Himalayan trail toward Roopkund, black-and-white archival look with warm tint",
+     "type": "art"
     },
     "vo": "Lekin kya yeh geet sirf ek purani kahani the? Vigyanik saboot dhoondhne ke liye, Bharat sarkar ne ek badi team bhejne ka faisla kiya."
    },
@@ -788,8 +784,8 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "surprised",
-     "type": "avatar"
+     "prompt": "A modern ancient-DNA laboratory: a scientist in a white suit, mask and gloves holds a small old bone fragment over a sterile bench, a DNA sequencer and screens with genetic code glowing behind, cool blue light",
+     "type": "art"
     },
     "vo": "Ancient DNA sequencing aate hi, Roopkund ke kankalon ki dubara jaanch shuru hui. Aur is baar jo sach nikla, usne sabhi theories hila di."
    },
@@ -892,8 +888,8 @@
     "label": "archaeology",
     "visual": {
      "card": null,
-     "prompt": "thinking",
-     "type": "avatar"
+     "prompt": "Scientists in cold-weather gear kneel on a snowy Himalayan ridge beside the frozen Roopkund lake, carefully lifting old skeletal remains from the scree, one looks up in astonishment, overcast high-altitude light",
+     "type": "art"
     },
     "vo": "Himalaya ki barfili choti par kuch aise kankaal mile, jinka Bharat se koi taalluk hi nahi tha. Yeh dekhkar scientists dang reh gaye."
    },
@@ -1169,8 +1165,8 @@
     "label": "documented",
     "visual": {
      "card": null,
-     "prompt": "explaining_front",
-     "type": "avatar"
+     "prompt": "An old Garhwali village elder singing a folk song beside a fire in a Himalayan village at dusk, villagers listening, snowy peaks glowing behind, warm firelight",
+     "type": "art"
     },
     "vo": "Roopkund humein sikhata hai ki purani lok kathaon mein itihaas ki sachai chhupi hoti hai. Par vigyan har bar naye raaz khol kar rakh deta hai."
    },
@@ -1195,8 +1191,8 @@
     "label": "disputed",
     "visual": {
      "card": null,
-     "prompt": "end_smile",
-     "type": "avatar"
+     "prompt": "A lone trekker in red jacket on a snowy Himalayan pass looks down at the small frozen Roopkund lake far below, dramatic clouds, a faint ancient footpath in the snow, wide shot",
+     "type": "art"
     },
     "vo": "Aapke mutabik, Greece ke yeh anjaan musafir is barfili pahaadi jheel par kyon pahuche the? Apni raye comments mein zaroor batayein."
    }
@@ -1216,7 +1212,7 @@
   },
   "title": "Roopkund: Kankalon Wali Jheel Ka Asli Raaz"
  },
- "status": "held",
+ "status": "voiced",
  "timings": [
   0.0,
   8.632,
@@ -1305,6 +1301,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2027-01-01T18:10:55+00:00",
+ "updated": "2027-01-01T18:15:04+00:00",
  "writer": "gemini"
 }
