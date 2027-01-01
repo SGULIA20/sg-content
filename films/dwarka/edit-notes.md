@@ -24,3 +24,4 @@
 - Part 2 x-ray fixes (31 Dec): place cards (godown at midnight, ghat next morning, Aparna's tent), speaker labels on Bhavesh's off-screen lines, a card explaining why the coins go in sand and salt water, two bridge captions (Kanha told SG; SG takes the coin to Aparna), punch-ins on long shots (17 to 24 cuts), night lifted; average brightness 117.
 - 39: Gemini refused SG on screen; use 39B (Aparna climbs with the scale and glass, raises her hand, the crowd turns, SG's line off screen) (founder, 1 Jan 2027).
 - 37: blur the hand at about 4.5 s. 38: keep the coin close-up at 3.4 s short (founder, 1 Jan 2027).
+- Part 3 built 1 Jan: recap, clips 24-35 (26 tight shots only, 27/30/31 lifted, 33 from 1.2 s), Raju name tag, place cards (dusk, night, next morning 7:05), question card (line 7); 1:57, brightness 115. Ready for 6 Jan.
