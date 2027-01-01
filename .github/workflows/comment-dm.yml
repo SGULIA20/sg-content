@@ -38,11 +38,23 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python -m engine.commentdm ${{ github.event.inputs.check == 'yes' && '--check' || '' }}
+      - name: Reply to comments on boosted Reels (founder, 1 Jan 2027)
+        if: github.event.inputs.check != 'yes'
+        continue-on-error: true
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          META_AD_ACCOUNT_ID: ${{ secrets.META_AD_ACCOUNT_ID }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m engine.igreplies
       - name: Remember who was answered
         if: always()
         run: |
           git config user.name "sg-content-bot"
           git config user.email "sg-content-bot@users.noreply.github.com"
-          git add -f logs/comment-dm.json || true
+          for f in logs/comment-dm.json logs/ig-replies.json logs/claude-spend-igreplies.json; do [ -f "$f" ] && git add -f "$f"; done; true
           git diff --cached --quiet || git commit -m "comment-dm [skip ci]"
           git pull --rebase origin main && git push origin HEAD:main
