@@ -37,8 +37,9 @@
   },
   {
    "day": "2027-01-01",
-   "inr": null,
-   "note": "founder topped up on 1 Jan about 18:00 WAT after the 402s that afternoon ('Gemini credit topped up'); amount not told yet"
+   "inr": 2000.0,
+   "note": "founder topped up Rs 2,000 on 1 Jan about 18:00 WAT ('Added 2000') after the 402s that afternoon; the Rs 2,000 of 10 Dec lasted until the 402s of 1 Jan, so about Rs 2,000 was really spent since then (teaches the meter)",
+   "spent_since_previous": 2000.0
   }
  ]
 }
