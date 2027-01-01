@@ -1,0 +1,42 @@
+{
+ "channel": "sglearning",
+ "facts": [],
+ "id": "2027-01-02-sglearning-short",
+ "ids": {
+  "budget": {
+   "day": "2027-01-01",
+   "research": 1
+  }
+ },
+ "kind": "short",
+ "publish_day": "2027-01-02",
+ "reasons": [
+  "try 1, stopped: gemini-3.8-flash failed (402): Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you t"
+ ],
+ "script": null,
+ "status": "failed-research",
+ "timings": [],
+ "topic": {
+  "allowed_sources": [
+   "rbi.org.in",
+   "incometax.gov.in",
+   "cibil.com",
+   "transunioncibil.com",
+   "economictimes.indiatimes.com",
+   "livemint.com",
+   "business-standard.com",
+   "a bank's own page"
+  ],
+  "follows": "The founder's choice (30 Dec 2026: 'Approved all 4 topics', on Claude's proposals for the empty slots).",
+  "hooks": [],
+  "id": "founder-2027-01-02-sglearning-short-late-emi",
+  "locked": true,
+  "summary": "Money Short in Hinglish (rule B): what one late or missed EMI does to a credit score in India: when lenders report it, how long the record stays, how much it can hurt future loans and interest rates, and what the borrower can do (pay fast, check the report, dispute errors). Figures only from TransUnion CIBIL, RBI or reliable finance news; never a guaranteed number of points.",
+  "target_minutes": null,
+  "title": "Ek EMI late hui toh CIBIL kitna girta hai?",
+  "viral": true,
+  "weekly": true
+ },
+ "updated": "2027-01-01T16:06:37+00:00",
+ "writer": ""
+}
