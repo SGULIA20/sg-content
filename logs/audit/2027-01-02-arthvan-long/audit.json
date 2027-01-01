@@ -1,0 +1,39 @@
+{
+ "score": 6,
+ "verdict": "fix first",
+ "faults": [
+  {
+   "at": 0,
+   "kind": "opening",
+   "what": "Opening visual displays a woman leading a European city walking tour while narrating high-altitude Himalayan skeleton mysteries.",
+   "fix": "Replace opening imagery with visuals of snowy Himalayan peaks or Roopkund lake."
+  },
+  {
+   "at": 233,
+   "kind": "picture-words",
+   "what": "Visual cuts to a woman looking shocked in an urban European market while discussing ancient DNA sequencing of Roopkund remains.",
+   "fix": "Use laboratory, genetics research, or archaeological excavation imagery."
+  },
+  {
+   "at": 288,
+   "kind": "picture-words",
+   "what": "Footage shows green coastal/moorland hills instead of snowy Himalayan summits described in narration.",
+   "fix": "Substitute with high-altitude snow mountain footage."
+  },
+  {
+   "at": 444,
+   "kind": "picture-words",
+   "what": "European city street tour clip repeats during summary about Himalayan folk memory and science.",
+   "fix": "Replace with Himalayan landscape or Roopkund archival imagery."
+  },
+  {
+   "at": 460,
+   "kind": "picture-words",
+   "what": "Closing scene shows coastal ocean cliffs while the voiceover asks about reaching a frozen mountain lake.",
+   "fix": "Show an alpine glacial lake or snowy pass."
+  }
+ ],
+ "strongest": "Audio narration and scientific explanations from 1956 to 2024 are clear, well-timed, and engaging.",
+ "weakest": "Recurrent generic stock scenes of European streets and coastal cliffs break immersion from the Himalayan mystery.",
+ "lines_heard": 65
+}

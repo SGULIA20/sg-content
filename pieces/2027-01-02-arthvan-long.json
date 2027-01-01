@@ -264,6 +264,11 @@
  ],
  "id": "2027-01-02-arthvan-long",
  "ids": {
+  "audit": {
+   "faults": 5,
+   "score": 6,
+   "verdict": "fix first"
+  },
   "budget": {
    "day": "2026-12-30",
    "drafts": 1,
@@ -275,6 +280,18 @@
    "voice": 66
   },
   "drafts": 1,
+  "look": {
+   "before": {
+    "dark_share": 0.04,
+    "luma": 98.6
+   },
+   "cuts_per_10s": 2.6,
+   "dark_share": 0.01,
+   "lifted": 1.261,
+   "luma": 111.9,
+   "seconds": 470,
+   "slow": []
+  },
   "music": {
    "by": "Kevin MacLeod (incompetech.com)",
    "licence": "CC BY 4.0",
@@ -303,7 +320,8 @@
   "voice synthesis failed (402): Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact C",
   "duration: 470.1s, allowed 490-910s",
   "duration: 470.1s, allowed 490-910s",
-  "target set to 10 min (founder: restart Roopkund): the voiced video is 7:50, which a 10 min target at 1.2x accepts (350-650 s); the same render is checked again and uploaded, no new spend"
+  "target set to 10 min (founder: restart Roopkund): the voiced video is 7:50, which a 10 min target at 1.2x accepts (350-650 s); the same render is checked again and uploaded, no new spend",
+  "audit 6/10, fix first: held, not uploaded (it is a long). Faults: opening: Opening visual displays a woman leading a European city walking tour while narrating high-altitude Himalayan skeleton mysteries. -> Replace opening imagery with visuals of snowy Himalayan peaks or Roopkund lake.; picture-words: Visual cuts to a woman looking shocked in an urban European market while discussing ancient DNA sequencing of Roopkund remains. -> Use laboratory, genetics research, or archaeological excavation imagery.; picture-words: Footage shows green coastal/moorland hills instead of snowy Himalayan summits described in narration. -> Substitute with high-altitude snow mountain footage.; picture-words: European city street tour clip repeats during summary about Himalayan folk memory and science. -> Replace with Himalayan landscape or Roopkund archival imagery.; picture-words: Closing scene shows coastal ocean cliffs while the voiceover asks about reaching a frozen mo"
  ],
  "script": {
   "captions": {
@@ -1198,7 +1216,7 @@
   },
   "title": "Roopkund: Kankalon Wali Jheel Ka Asli Raaz"
  },
- "status": "qa_failed",
+ "status": "held",
  "timings": [
   0.0,
   8.632,
@@ -1287,6 +1305,6 @@
   "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2027-01-01T17:37:47+00:00",
+ "updated": "2027-01-01T18:10:55+00:00",
  "writer": "gemini"
 }
