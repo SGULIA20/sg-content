@@ -1,0 +1,6 @@
+{
+ "_note": "Claude API prepaid top-ups in US dollars, newest last (the credit alert counts down from the newest one; add a line when the founder tops up). Without an amount the alert asks for it.",
+ "topups": [
+  {"day": "2026-12-31", "usd": 0, "note": "the credit ran out about 31 Dec (400 'credit balance is too low'); the writer and planner fall back to Gemini until a top-up"}
+ ]
+}

@@ -180,6 +180,13 @@ def run(root: Path = ROOT, today: date | None = None, max_pieces: int = MAX_DEFA
         print(f"pending clips line: {e}", flush=True)
     if out_of_credit(root, made):
         text = CREDIT_ALERT + "\n\n" + text
+    if not dry_run:
+        try:                                                # founder, 1 Jan 2027: a credit warning of its own, before it runs out, once a day
+            from . import creditalert
+            if creditalert.check(root, notify):
+                gitsync.safe_commit(root, "produce: credit alert sent")
+        except Exception as e:
+            print(f"credit alert: {e}", flush=True)
     if stopped:
         text += f"\nStopped for today: {stopped}. It carries on at the next run."
     alerts = digest.alerts(root, today)
