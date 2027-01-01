@@ -269,6 +269,11 @@
    "drafts": 1,
    "research": 1
   },
+  "cost": {
+   "inr": 0.0,
+   "usd": 0.0,
+   "voice": 1
+  },
   "drafts": 1
  },
  "kind": "long",
@@ -280,7 +285,8 @@
   "no usable topic (for a mythology Short: its long is not made yet)",
   "no usable topic (for a mythology Short: its long is not made yet)",
   "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiYACqX29r4rhepFo4L8T, path: /v1/messages, type: invali",
-  "script written; waiting for the founder's yes until 01 Jan 07:30 UTC, then it is voiced and painted as written"
+  "script written; waiting for the founder's yes until 01 Jan 07:30 UTC, then it is voiced and painted as written",
+  "voice synthesis failed (402): Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact C"
  ],
  "script": {
   "captions": {
@@ -1175,7 +1181,7 @@
   },
   "title": "Roopkund: Kankalon Wali Jheel Ka Asli Raaz"
  },
- "status": "written",
+ "status": "failed-voice",
  "timings": [],
  "topic": {
   "allowed_sources": [
@@ -1195,8 +1201,9 @@
   "target_minutes": 14,
   "title": "Roopkund: kankalon wali jheel ka raaz",
   "viral": true,
+  "voice": "voice_g8azc8xcwhlu",
   "weekly": true
  },
- "updated": "2026-12-30T15:41:05+00:00",
+ "updated": "2027-01-01T16:18:15+00:00",
  "writer": "gemini"
 }
