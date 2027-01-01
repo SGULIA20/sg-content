@@ -45,6 +45,7 @@ class Deps:
     pack_send: Callable = None   # (piece, text) -> Path
     cartoon: Callable = None     # (wav, seconds, size, out, mood) -> mp4: code-animated cartoon presenter for avatar scenes
     opening_xray: Callable = None  # (piece, video, review) -> {"action", "faults", "scenes"}: engine/openingxray.py (founder, 1 Jan 2027)
+    av_xray: Callable = None       # (piece, video) -> {"action", "fixed", "faults"}: engine/avxray.py, the final file's sound and picture
     story_build: Callable = None # (piece, lines, panels, size, out_dir) -> mp4: illustrated-story frame (title band, panel, caption band)
     cast_refs: Callable = None   # (prompt) -> reference PNGs of the cast members the panel names
     subtitles: Callable = None   # (piece, out_dir, video) -> writes SRTs and adds YouTube caption tracks (longs)
@@ -994,6 +995,23 @@ def after_weak_audit(piece: Piece, r: dict, deps: Deps, root: Path) -> Piece:
 
 def finish_upload(piece: Piece, deps: Deps, root: Path, video: Path, thumb: Path, out_dir: Path) -> Piece:
     """The scheduled upload and the long's caption tracks; shared by the plain path and the intro path."""
+    if getattr(deps, "av_xray", None) is not None and Path(video).exists():
+        # founder, 1 Jan 2027: the sound and the picture of the FINAL file (his intro joined) are x-rayed and put right before upload
+        try:
+            x = deps.av_xray(piece, video)
+        except Exception as e:                                         # a broken check never stops a video
+            print(f"av x-ray skipped for {piece.id}: {secrets.scrub(str(e))[:200]}", flush=True)
+            x = None
+        say = deps.intro_notify or (lambda text: None)
+        if x and x["action"] == "hold":
+            why = f"sound/picture x-ray: {'; '.join(x['faults'])[:400]}"
+            pieces.save(pieces.transition(piece, "held", why), root)
+            say(f"✋ {piece.id}: HELD before upload, {why}" + (f" (already fixed: {'; '.join(x['fixed'])})" if x["fixed"] else "")
+                + ". There is time before its slot: tell Claude to fix it, or to release it as it is.")
+            return piece
+        if x and x["faults"]:
+            say(f"ℹ️ {piece.id}: sound/picture x-ray before upload: {'; '.join(x['faults'])[:400]}"
+                + (f" (fixed: {'; '.join(x['fixed'])})" if x["fixed"] else "") + ". It goes up: its slot is too close to hold.")
     if getattr(deps, "audit", None) is not None and not piece.ids.get("audit"):          # founder, 27 Nov 2026: "Before uploading we need to do audit"
         r = None
         try:
@@ -1107,6 +1125,7 @@ def real_deps(root: Path = ROOT, env=None) -> Deps:
                 pictures=lambda piece, visuals, deps, out_dir, lines: __import__("engine.picturefix", fromlist=["improve"]).improve(piece, visuals, deps, out_dir, lines),
                 watch=lambda piece, video, out_dir: __import__("engine.watch", fromlist=["look"]).look(piece, video, out_dir, notify=telegram.send),
                 opening_xray=lambda piece, video, review: __import__("engine.openingxray", fromlist=["check"]).check(piece, video, review),
+                av_xray=lambda piece, video: __import__("engine.avxray", fromlist=["check"]).check(piece, video),
                 audit=lambda piece, video: audit_and_share(piece, video, root))
     # voice.batched (several scenes per TTS request) stays unwired: on 22 Oct 2026 the model's paragraph pauses were not distinct enough
     # to cut on, and the transcript check sent every group back to line-by-line. Wire it in once the cut is reliable.
