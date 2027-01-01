@@ -26,3 +26,10 @@
 - 37: blur the hand at about 4.5 s. 38: keep the coin close-up at 3.4 s short (founder, 1 Jan 2027).
 - Part 3 built 1 Jan: recap, clips 24-35 (26 tight shots only, 27/30/31 lifted, 33 from 1.2 s), Raju name tag, place cards (dusk, night, next morning 7:05), question card (line 7); 1:57, brightness 115. Ready for 6 Jan.
 - Part 3 reworked 1 Jan after the founder's x-ray ask: action cold open (the 7:05 splash, then Kanha finding new coins underwater), recap pictures now match its words (furnace, brass, empty sack; no Aparna talking), dead lead-ins trimmed (26, 28-31, 34), the five close-ups of 27 at 1.5x, captions bigger (44px) and higher (out of the Shorts buttons), an Ekadashi chip on Raju/Bhavesh for new viewers, silent action captioned (32, 35). 1:48.
+
+## Clips in on 1 Jan 2027 (founder): 50 of 62 made
+- In: 39B (sent as clip 39), 42, 43, 44, 45, 46, 48, 51, 62, 63. 62B and 63B are not needed.
+- 43: blur the smiley on the scale.
+- 44: cover the wrong scale number with the 28.2 g card; a stranger in a mustard shirt stands behind from 6.6 s (cut before it or crop).
+- 62: cut at 9.0 s, before the phone hits the water.
+- Still to make: 47, 49, 50, 52, 53, 54, 56, 58, 59, 60, 61, 64.
