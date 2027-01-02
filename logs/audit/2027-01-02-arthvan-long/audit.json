@@ -1,39 +1,33 @@
 {
- "score": 6,
+ "score": 8,
  "verdict": "fix first",
  "faults": [
   {
+   "at": 104,
+   "kind": "captions",
+   "what": "Caption displays corrupted and garbled text 'Pathar Nachajatȧ hahaam se jaana jata hai' instead of 'Pathar Nachauni ke naam se jaana jata hai'",
+   "fix": "Re-render the caption cleanly to read 'Pathar Nachauni ke naam se jaana jata hai'"
+  },
+  {
    "at": 0,
-   "kind": "opening",
-   "what": "Opening visual displays a woman leading a European city walking tour while narrating high-altitude Himalayan skeleton mysteries.",
-   "fix": "Replace opening imagery with visuals of snowy Himalayan peaks or Roopkund lake."
+   "kind": "narration",
+   "what": "The opening sentence of script line 1 ('Himalaya ki 5,029 metre unchai par, dafan hain saikdo insani kankaal') was dropped in favor of presenter dialogue",
+   "fix": "Voice over the opening sentence or align script record with presenter dialogue"
   },
   {
-   "at": 233,
-   "kind": "picture-words",
-   "what": "Visual cuts to a woman looking shocked in an urban European market while discussing ancient DNA sequencing of Roopkund remains.",
-   "fix": "Use laboratory, genetics research, or archaeological excavation imagery."
+   "at": 472,
+   "kind": "captions",
+   "what": "End screen subtitle displays 'Greece ke yeh anjaan musafir' while the spoken voiceover says 'Mediterranean vansh ke yeh anjaan musafir'",
+   "fix": "Correct subtitle on end screen to match spoken audio"
   },
   {
-   "at": 288,
-   "kind": "picture-words",
-   "what": "Footage shows green coastal/moorland hills instead of snowy Himalayan summits described in narration.",
-   "fix": "Substitute with high-altitude snow mountain footage."
-  },
-  {
-   "at": 444,
-   "kind": "picture-words",
-   "what": "European city street tour clip repeats during summary about Himalayan folk memory and science.",
-   "fix": "Replace with Himalayan landscape or Roopkund archival imagery."
-  },
-  {
-   "at": 460,
-   "kind": "picture-words",
-   "what": "Closing scene shows coastal ocean cliffs while the voiceover asks about reaching a frozen mountain lake.",
-   "fix": "Show an alpine glacial lake or snowy pass."
+   "at": 389,
+   "kind": "quality",
+   "what": "AI artifacting on the hands and fingers of merchants leaning over the table map",
+   "fix": "Regenerate or retouch hand anatomy in this visual frame"
   }
  ],
- "strongest": "Audio narration and scientific explanations from 1956 to 2024 are clear, well-timed, and engaging.",
- "weakest": "Recurrent generic stock scenes of European streets and coastal cliffs break immersion from the Himalayan mystery.",
- "lines_heard": 65
+ "strongest": "The pacing, scientific clarity, and seamless transition from local folk legend to modern radiocarbon and genomic discoveries make the storytelling exceptionally compelling.",
+ "weakest": "The corrupted caption glitch at 01:44 distracts from an otherwise polished, professional documentary presentation.",
+ "lines_heard": 64
 }
