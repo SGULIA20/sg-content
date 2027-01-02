@@ -4,20 +4,23 @@
  "entries": {
   "2027-01-03-sglearning-short": {
    "id": "wk-2027-01-03-sglearning-short",
-   "title": "Kutte sach mein black and white dekhte hain?",
-   "summary": "Explains dichromatic vision in dogs, showing they see shades of blue and yellow rather than pure monochrome. Facts to check: canine cone photoreceptors versus human trichromacy.",
+   "title": "Agle tax slab mein aate hi poori salary par zyada tax? Galat!",
+   "summary": "Corrects the common belief that crossing into a higher slab taxes the whole income at the higher rate: only the part above each threshold is taxed at that rate (marginal slabs). Use the current new-regime slabs from the Income Tax Department; one worked example with a salary just over a threshold.",
    "hooks": [
-    "Kya aapka kutta poori duniya black and white dekhta hai?",
-    "Science kutto ki aankhon ke baare mein kya kehti hai?"
+    "Increment aaya aur log kehte hain ab poori salary par zyada tax lagega.",
+    "Slab badalne par asal mein kitna extra tax lagta hai?"
    ],
    "weekly": true,
-   "topic_score": 2,
+   "topic_score": 6,
    "topic_score_why": [
-    "+1 a choice the viewer faces",
-    "+1 asks a question"
+    "+3 a famous belief shown wrong",
+    "+3 touches the viewer's own money"
    ],
-   "follows": "Classic global animal science misconception busted as a counterintuitive fact short.",
-   "trend": true
+   "follows": "replaced 2 Jan 2027: 'Kutte sach mein black and white dekhte hain?' broke the founder's 28 Dec rule (Learning Shorts on money from 1 Jan)",
+   "allowed_sources": [
+    "incometaxindia.gov.in",
+    "incometax.gov.in"
+   ]
   },
   "2027-01-04-sglearning-long": {
    "id": "wk-2027-01-04-sglearning-long",
@@ -40,38 +43,42 @@
   },
   "2027-01-04-sglearning-short": {
    "id": "wk-2027-01-04-sglearning-short",
-   "title": "Vitamins ki goli har roz khana faydemand hai?",
-   "summary": "Reviews clinical trials showing multivitamin overdoses create no mortality benefits and can cause organ stress. Facts to check: US Preventive Services Task Force systematic reviews on multivitamin supplementation.",
+   "title": "Term insurance mein kuch na hua toh paisa barbaad? Sochiye dobara",
+   "summary": "Corrects the belief that a term plan 'wastes' the premium if nothing happens: compare term cover cost with a money-back or endowment plan for the same cover, and what the difference could earn. Use IRDAI and insurer figures only; no product names.",
    "hooks": [
-    "Kya daily multivitamin khane se sach mein bimaariyan rukti hain?",
-    "Medical studies roz vitamin lene par kya warning deti hain?"
+    "Log kehte hain term insurance ka paisa toh doob jaata hai.",
+    "Same cover ke liye term aur money-back mein kitna fark?"
    ],
    "weekly": true,
-   "topic_score": 2,
+   "topic_score": 6,
    "topic_score_why": [
-    "+1 a choice the viewer faces",
-    "+1 asks a question"
+    "+3 a famous belief shown wrong",
+    "+3 touches the viewer's own money"
    ],
-   "follows": "Universal health and consumer wellness myth.",
-   "spare": true,
-   "trend": true
+   "follows": "replaced 2 Jan 2027: 'Vitamins ki goli har roz khana faydemand hai?' broke the founder's 28 Dec rule (Learning Shorts on money from 1 Jan)",
+   "allowed_sources": [
+    "irdai.gov.in",
+    "policyholder.gov.in"
+   ]
   },
   "2027-01-05-sglearning-short": {
    "id": "wk-2027-01-05-sglearning-short",
-   "title": "Chewing gum pet mein saat saal tak atki rehti hai?",
-   "summary": "Dispels the myth that swallowed gum stays inside the gut for seven years, explaining normal bowel transit. Facts to check: insoluble gum base excretion in human gastrointestinal tracts.",
+   "title": "Credit card ka minimum due bhar diya, toh sab theek? Bilkul nahi",
+   "summary": "Corrects the belief that paying the minimum due avoids interest: interest runs on the whole outstanding and new purchases lose the interest-free period. Use RBI credit card directions and a typical monthly rate with one worked example.",
    "hooks": [
-    "Bachpan mein nigla hua chewing gum pet se kab nikalta hai?",
-    "Kya chewing gum pet mein saalon tak chipak sakti hai?"
+    "Sab kehte hain minimum due bhar do, koi dikkat nahi.",
+    "Minimum due bharne par asal mein kitna byaaj lagta hai?"
    ],
    "weekly": true,
-   "topic_score": 2,
+   "topic_score": 6,
    "topic_score_why": [
-    "+1 a choice the viewer faces",
-    "+1 asks a question"
+    "+3 a famous belief shown wrong",
+    "+3 touches the viewer's own money"
    ],
-   "follows": "Worldwide childhood health belief busted plainly with medical science.",
-   "trend": true
+   "follows": "replaced 2 Jan 2027: 'Chewing gum pet mein saat saal tak atki rehti hai?' broke the founder's 28 Dec rule (Learning Shorts on money from 1 Jan)",
+   "allowed_sources": [
+    "rbi.org.in"
+   ]
   },
   "2027-01-06-sglearning-long": {
    "id": "wk-2027-01-06-sglearning-long",
@@ -96,38 +103,43 @@
   },
   "2027-01-06-sglearning-short": {
    "id": "wk-2027-01-06-sglearning-short",
-   "title": "Chameleons background dekh kar rang badalte hain?",
-   "summary": "Explains that chameleons change skin colour primarily for temperature regulation and social communication, not camouflage. Facts to check: nanocrystal lattice shifting in chameleon dermal iridophore cells.",
+   "title": "Kiraye par rehna paisa barbaad karna hai? Hisaab kuch aur kehta hai",
+   "summary": "Corrects 'rent is money thrown away': compare rent with the interest, maintenance and lost returns of buying the same flat with a loan, using current home loan rates and typical rental yields in Indian cities (2-3 percent). Not advice: show both sides.",
    "hooks": [
-    "Kya girgit chhipne ke liye rang badalta hai?",
-    "Girgit ke rang badalne ki asli scientific wajah kya hai?"
+    "Sab kehte hain kiraya dena matlab paisa doobna.",
+    "Kiraye aur EMI ka asli hisaab kya kehta hai?"
    ],
    "weekly": true,
-   "topic_score": 2,
+   "topic_score": 6,
    "topic_score_why": [
-    "+1 a choice the viewer faces",
-    "+1 asks a question"
+    "+3 a famous belief shown wrong",
+    "+3 touches the viewer's own money"
    ],
-   "follows": "World-famous nature myth correction with broad international appeal.",
-   "trend": true
+   "follows": "replaced 2 Jan 2027: 'Chameleons background dekh kar rang badalte hain?' broke the founder's 28 Dec rule (Learning Shorts on money from 1 Jan)",
+   "allowed_sources": [
+    "rbi.org.in",
+    "nhb.org.in"
+   ]
   },
   "2027-01-07-sglearning-short": {
    "id": "wk-2027-01-07-sglearning-short",
-   "title": "Lightning ek jagah do baar kabhi nahi girti?",
-   "summary": "Corrects the belief that lightning never strikes the same place twice, noting the Empire State Building gets hit repeatedly. Facts to check: NOAA lightning strike records on tall global structures.",
+   "title": "Job chhodte hi PF nikaal lo? Yeh galti bahut mehngi padti hai",
+   "summary": "Corrects the habit of withdrawing EPF at every job change: the interest it keeps earning, tax on early withdrawal before 5 years of service, and how to transfer it instead. Use EPFO rules and the current EPF interest rate.",
    "hooks": [
-    "Kya aasmani bijli ek hi jagah do baar nahi girti?",
-    "Tall buildings par saal mein 25 baar bijli kyun girti hai?"
+    "Log kehte hain naukri badli toh PF nikaal lo.",
+    "PF nikaalne se asal mein kitna nuksaan hota hai?"
    ],
    "weekly": true,
-   "topic_score": 3,
+   "topic_score": 6,
    "topic_score_why": [
-    "+1 a choice the viewer faces",
-    "+1 a concrete number",
-    "+1 asks a question"
+    "+3 a famous belief shown wrong",
+    "+3 touches the viewer's own money"
    ],
-   "follows": "Worldwide common weather misconception debunked via verified meteorological records.",
-   "trend": true
+   "follows": "replaced 2 Jan 2027: 'Lightning ek jagah do baar kabhi nahi girti?' broke the founder's 28 Dec rule (Learning Shorts on money from 1 Jan)",
+   "allowed_sources": [
+    "epfindia.gov.in",
+    "incometaxindia.gov.in"
+   ]
   },
   "2027-01-08-sglearning-long": {
    "id": "wk-2027-01-08-sglearning-long",
@@ -148,38 +160,43 @@
   },
   "2027-01-08-sglearning-short": {
    "id": "wk-2027-01-08-sglearning-short",
-   "title": "Bulletproof glass sach mein bilkul abhedya hota hai?",
-   "summary": "Explains laminated polycarbonate glass mechanics, spalling, and how sustained ballistic fire eventually fractures laminates. Facts to check: UL 752 ballistic protection standard levels and bullet velocities.",
+   "title": "Home loan jaldi chuka dena hamesha samajhdaari? Har baar nahi",
+   "summary": "Corrects the belief that prepaying a home loan is always best: compare the loan rate after tax benefits with what the same money could earn, and when prepaying clearly wins (high rate, no tax benefit). RBI rules on no prepayment charges for floating-rate loans to individuals.",
    "hooks": [
-    "Kya bulletproof glass har tarah ki goli rok sakta hai?",
-    "Kitni goliyon ke baad bulletproof sheesha tootne lagta hai?"
+    "Sab kehte hain loan jitni jaldi chukao utna achha.",
+    "Prepayment kab fayda aur kab nuksaan?"
    ],
    "weekly": true,
-   "topic_score": 2,
+   "topic_score": 6,
    "topic_score_why": [
-    "+1 a choice the viewer faces",
-    "+1 asks a question"
+    "+3 a famous belief shown wrong",
+    "+3 touches the viewer's own money"
    ],
-   "follows": "Worldwide action movie trope and engineering reality.",
-   "spare": true,
-   "trend": true
+   "follows": "replaced 2 Jan 2027: 'Bulletproof glass sach mein bilkul abhedya hota hai?' broke the founder's 28 Dec rule (Learning Shorts on money from 1 Jan)",
+   "allowed_sources": [
+    "rbi.org.in",
+    "incometaxindia.gov.in"
+   ]
   },
   "2027-01-09-sglearning-short": {
    "id": "wk-2027-01-09-sglearning-short",
-   "title": "Microwave khane ko radioactive bana deta hai?",
-   "summary": "Explains non-ionizing radiation and dielectric heating showing microwaves only vibrate water molecules. Facts to check: WHO electromagnetic safety standards for consumer microwave ovens.",
+   "title": "Bank mein 5 lakh se zyada rakhna safe nahi? Sach jaaniye",
+   "summary": "Explains DICGC deposit insurance: up to 5 lakh per depositor per bank, what it covers and what it does not, and what happens to money above it. Correct the belief that money above 5 lakh is simply lost when a bank fails. DICGC and RBI only.",
    "hooks": [
-    "Kya microwave mein garam kiya khana cancer kar sakta hai?",
-    "Microwave ki radiation aur X-ray mein kya farq hai?"
+    "Sab kehte hain bank mein 5 lakh se zyada mat rakho.",
+    "Bank doobe toh 5 lakh se upar ka paisa kahan jaata hai?"
    ],
    "weekly": true,
-   "topic_score": 2,
+   "topic_score": 6,
    "topic_score_why": [
-    "+1 a choice the viewer faces",
-    "+1 asks a question"
+    "+3 a famous belief shown wrong",
+    "+3 touches the viewer's own money"
    ],
-   "follows": "Ubiquitous household technology fear answered simply through physics.",
-   "trend": true
+   "follows": "replaced 2 Jan 2027: 'Microwave khane ko radioactive bana deta hai?' broke the founder's 28 Dec rule (Learning Shorts on money from 1 Jan)",
+   "allowed_sources": [
+    "dicgc.org.in",
+    "rbi.org.in"
+   ]
   },
   "2027-01-10-sglearning-short": {
    "id": "wk-2027-01-10-sglearning-short",

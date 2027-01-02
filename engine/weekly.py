@@ -65,7 +65,9 @@ RULES = {
 SHORT_RULE = ("SHORT SLOTS, BOTH CHANNELS (founder, 1 Jan 2027: every Short of ours above 1,300 Instagram views did this, the ones under 50 "
               "did not): prefer a world-famous name, place or belief that most people have WRONG, said as a flat correction in the title "
               "('Noah ki kashti asal mein kashti hai hi nahi', 'Napoleon chhote nahi the', 'Einstein maths mein fail nahi hue'). Subjects known "
-              "worldwide beat India-only subjects for Shorts.")
+              "worldwide beat India-only subjects for Shorts. LEARNING WITH SG Shorts stay on the viewer's own money or job (founder, 28 Dec "
+              "2026: gold, FD, SIP, loan, EMI, tax, insurance, salary, jobs): the belief shown wrong is a MONEY belief ('Sab kehte hain ek late EMI "
+              "se CIBIL barbaad'); never an animal, body or science myth on that channel.")
 
 
 def _ask_claude(prompt: str) -> str:

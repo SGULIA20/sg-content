@@ -196,3 +196,8 @@ def test_a_famous_belief_shown_wrong_scores_higher_and_the_planner_is_told():
     b, _ = topicscore.score({"title": "Napoleon ki lambai kitni thi?"}, "arthvan")
     assert a >= b + 3
     assert "WRONG" in weekly._prompt("arthvan", [], [], TODAY, [], [])
+
+
+def test_the_famous_belief_rule_keeps_learning_shorts_on_money():
+    from engine import weekly
+    assert "MONEY belief" in weekly.SHORT_RULE and "never an animal, body or science myth" in weekly.SHORT_RULE
