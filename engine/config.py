@@ -102,7 +102,7 @@ def voice_cap(day) -> int:
     return VOICE_CAP_DAYS.get(str(day), BUDGETS["voice_requests_per_day"])
 
 
-IMAGE_CAP_DAYS = {"2026-12-15": 500, "2026-12-16": 500, "2026-12-17": 500, "2026-12-18": 500, "2027-01-02": 500, "2027-01-03": 500}   # founder, 15 Dec 2026: 'Yes raise picture cap to ₹500 for tonight' (Pacific day, ends 09:00 WAT 16 Dec), then ₹200 again; 17 Dec too (founder: "build all with clips now"); 18 Dec ("Yes raise picture cap to ₹500 for today"); 2-3 Jan 2027 ("raise picture budget to ₹500": the 4-6 Jan longs made ahead so the x-rays have time)
+IMAGE_CAP_DAYS = {"2026-12-15": 500, "2026-12-16": 500, "2026-12-17": 500, "2026-12-18": 500, "2027-01-02": 500, "2027-01-03": 500, "2027-01-04": 500, "2027-01-05": 500, "2027-01-06": 500, "2027-01-07": 500, "2027-01-08": 500}   # founder, 15 Dec 2026: 'Yes raise picture cap to ₹500 for tonight' (Pacific day, ends 09:00 WAT 16 Dec), then ₹200 again; 17 Dec too (founder: "build all with clips now"); 18 Dec ("Yes raise picture cap to ₹500 for today"); 2-3 Jan 2027 ("raise picture budget to ₹500": the 4-6 Jan longs made ahead so the x-rays have time); 4-8 Jan ("Yes raise cap", 2 Jan 2027: fill the 7-day reserve), then ₹200 again
 
 
 def image_cap(day) -> float:
