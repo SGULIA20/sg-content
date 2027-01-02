@@ -3,31 +3,25 @@
  "verdict": "fix first",
  "faults": [
   {
-   "at": 1,
+   "at": 0,
    "kind": "narration",
-   "what": "Spoken dialogue does not match script line 1; presenter says 'Sab kehte hain ek late EMI se CIBIL barbaad! Lekin asli baat hai, EMI kitne din late hui hai. Suniye.' instead of the scripted hook.",
-   "fix": "Re-record or update script so spoken voiceover matches the provided text."
+   "what": "Spoken opening hook deviates noticeably from line 1 of script.",
+   "fix": "Re-record line 1 to align with original script or update script."
   },
   {
-   "at": 8,
-   "kind": "sound",
-   "what": "Jarring audio transition between live-action on-camera presenter audio (0:00-0:07) and studio/synthetic voiceover starting at 0:08.",
-   "fix": "Match acoustic environments and equalize audio between the live intro and subsequent voiceover narration."
-  },
-  {
-   "at": 36,
+   "at": 2,
    "kind": "quality",
-   "what": "Grievance document contains AI hallucinated text and future date '26 OCT 2026'.",
-   "fix": "Replace with a realistic banking form graphic or clean template without futuristic dates."
+   "what": "Abrupt cut from intro actor to outdoor host.",
+   "fix": "Improve transition pacing between opener and presenter."
   },
   {
-   "at": 43,
-   "kind": "quality",
-   "what": "RBI guideline book cover shows garbled Devnagari and futuristic date 'OCTOBER 2026'.",
-   "fix": "Use genuine or accurately rendered RBI guideline artwork and current dates."
+   "at": 25,
+   "kind": "picture-words",
+   "what": "Generic stock stamp animation over loan paper feels static.",
+   "fix": "Use clearer on-screen visual representation of interest hike."
   }
  ],
- "strongest": "Clear, practical legal explanation regarding RBI's 21-day rectification rule and ₹100/day compensation penalty.",
- "weakest": "Audio shift at 0:08 where the outdoor live presenter voice abruptly transitions into a different studio voiceover track.",
+ "strongest": "Clear pacing and informative regulatory details conveyed well in the middle section.",
+ "weakest": "Opening hook dialogue mismatch with the approved script.",
  "lines_heard": 7
 }
