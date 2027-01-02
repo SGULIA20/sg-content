@@ -768,3 +768,21 @@ def test_sg_myth_presenter_dresses_for_the_place_and_keeps_traditional_wear_for_
     learn = P(id="2026-12-03-sglearning-short", channel="sglearning", kind="short", publish_day=date(2026, 12, 3), topic={"title": "Pyramid scheme kya hai?"}, script={"title": "Pyramid scheme", "scenes": [{}]})
     assert intro.outfit_for(learn) in intro.BLAZERS                                           # Learning keeps its blazers whatever the subject
     assert not any("pharaoh" in c or "robe" in c or "toga" in c for _p, c in intro.PLACE_OUTFITS)   # a reporter's clothes, never a costume
+
+
+def test_a_clip_he_sent_is_used_even_though_nothing_waits_for_one(tmp_path, monkeypatch):
+    from engine import intro, config, pieces as P
+    from datetime import date
+    monkeypatch.setattr(config, "INTRO_WAIT", False)
+    p = P.Piece(id="2027-01-02-sglearning-short", channel="sglearning", kind="short", publish_day=date(2027, 1, 2))
+    assert not intro.enabled(p) and not intro.has_clip(tmp_path, p)
+    (tmp_path / "inbox" / "intro").mkdir(parents=True)
+    (tmp_path / "inbox" / "intro" / f"{p.id}.mp4").write_bytes(b"x")
+    assert intro.has_clip(tmp_path, p)
+    p.topic = {"intro": {"text": "Sab kehte hain", "closing": ""}}
+    def down(clip):
+        raise RuntimeError("no transcription")
+    done = []
+    monkeypatch.setattr(intro, "check", lambda *a, **k: (_ for _ in ()).throw(intro.TranscriptionDown("down")))
+    r = intro.before_upload(p, tmp_path, tmp_path / "out", compose_fn=lambda *a: done.append(1))
+    assert r == "compose" and done == [1]

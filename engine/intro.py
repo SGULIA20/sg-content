@@ -1078,10 +1078,14 @@ def before_upload(piece, root: Path, out_dir: Path, notify=None, now: datetime |
         try:
             problems = [] if piece.ids.get("intro_checked") == _sha(clip) else check(clip, piece.topic["intro"], transcribe)
         except TranscriptionDown as e:
-            if piece.ids.get("intro_unheard") != _sha(clip):
+            from . import config as _c
+            if not _c.INTRO_WAIT:                                    # nothing waits any more (1 Dec 2026): his clip goes in unchecked
+                problems = []                                        # rather than the video going out without it
+            elif piece.ids.get("intro_unheard") != _sha(clip):
                 piece.ids["intro_unheard"] = _sha(clip)
                 notify(f"⏳ {piece.id}: your clip is in but could not be checked yet ({e}); it is tried again at the next poll.")
-            return "wait"
+            if _c.INTRO_WAIT:
+                return "wait"
         if not problems:
             piece.ids["intro_checked"] = _sha(clip)
             (compose_fn or compose)(piece, clip, out_dir)
@@ -1324,6 +1328,11 @@ def ask_scheduled(root: Path, notify, now: datetime | None = None, ask=_ask_clau
         pieces.save(p, root)
         asked.append(p.id)
     return asked
+
+
+def has_clip(root: Path, p) -> bool:
+    """His clip for this piece is in and not turned down (used even though nothing waits for one, founder 1 Dec 2026)."""
+    return _usable_clip(root, p)
 
 
 def _usable_clip(root: Path, p) -> bool:

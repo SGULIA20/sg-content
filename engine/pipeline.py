@@ -930,7 +930,9 @@ def _make(piece: Piece, deps: Deps, root: Path = ROOT, dry_run: bool = False, pa
         if x.get("note"):
             (deps.intro_notify or (lambda text: None))(f"ℹ️ {piece.id}: {x['note'][:300]}. It posts as made.")
     # 10: the founder's intro first (engine/intro.py: his clip composed in, or ask and wait, or plain at the deadline), then the upload
-    if deps.intro_notify is not None and intro.enabled(piece):
+    # 2 Jan 2027: with INTRO_WAIT off, enabled() was False for every piece, so a clip he had sent was never joined (0 of 27 Reels carried
+    # his opening); his clip now goes in whenever it is there
+    if deps.intro_notify is not None and (intro.enabled(piece) or intro.has_clip(root, piece)):
         action = intro.before_upload(piece, root, out_dir, deps.intro_notify)
         if action == "wait":
             if piece.kind == "long":                                     # too big for git: re-made from the caches when the clip comes
