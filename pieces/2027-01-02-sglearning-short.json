@@ -1,360 +1,366 @@
 {
-  "channel": "sglearning",
-  "facts": [
+ "channel": "sglearning",
+ "facts": [
+  {
+   "label": "official",
+   "number": 7.0,
+   "quote": "The fortnightly submission of credit information by CIs to CICs shall be ensured within seven (7) calendar days of the relevant reporting fortnight.",
+   "source_date": "2024-08-08",
+   "source_name": "Reserve Bank of India",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaOUYKPNhY25w4WdTYzijM78_Oy3GkAlaPnOx0mzWCWr4F8xr3UkGZeF58pMF7t52u_sFgSkmt4PDwfzRKqZqwg3IVDCPpCm7NNOY7Vg6zEElYC88wepbO3iENDv6GoxyRD2XAlcmg5_zHfaPR5ZHrqXa8",
+   "text": "The Reserve Bank of India mandates credit institutions to submit fortnightly borrower payment records to credit bureaus within 7 calendar days.",
+   "unit": "calendar days"
+  },
+  {
+   "label": "official",
+   "number": 100.0,
+   "quote": "Complainants shall be entitled to a compensation of ₹100 per calendar day in case their complaint is not resolved within a period of thirty (30) calendar days from the date of the initial filing of the complaint by the complainant with a CI/ CIC.",
+   "source_date": "2023-10-26",
+   "source_name": "Reserve Bank of India",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEO9Bos0oYI1E0HOCUWcmF8xuiNzIzlXEaWMitBbtSHSgTYk2O0neTrZNvR3auXsyGIGHL9k-TrX-lP2YuMJ451gX-lNOJEIn8BlhomlnwsaELPgpYQmunR6BDDiCxJrbfoz_34JHJ64MalGyJrptM=",
+   "text": "The Reserve Bank of India requires credit institutions and bureaus to pay ₹100 per calendar day in compensation to a complainant if a credit report dispute is not resolved within 30 calendar days.",
+   "unit": "INR per calendar day"
+  },
+  {
+   "label": "official",
+   "number": 21.0,
+   "quote": "Rule 20 (3) (c) of CIC Rules, 2006 provides that the CI shall forward the corrected particulars of the credit information to the CIC or complainant within a period of twenty-one (21) days from the date when the CI was informed of the inaccuracy in the credit information.",
+   "source_date": "2025-01-06",
+   "source_name": "Reserve Bank of India",
+   "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETlfj0uqi0lWPYGCPmEo2ivX9whB1P8N5lifjeY9vQ8H-IlWs58XdgTOUgBPLmoyXy_SyI-ZSyqgS9tvKTa4IfL_m0gVo-QX3HxyX-JCiY2iMuQlrkBkzme9eAmraVR-z7N3TSvOVHfudKxT6JHMFZG2I4e9M=",
+   "text": "Under RBI directions citing the Credit Information Companies Rules, credit institutions must send corrected borrower information within 21 days of being notified about an inaccuracy.",
+   "unit": "days"
+  }
+ ],
+ "id": "2027-01-02-sglearning-short",
+ "ids": {
+  "audit": {
+   "faults": 3,
+   "score": 6,
+   "verdict": "fix first"
+  },
+  "audit_ok": "founder, 2 Jan 2027: 'Yes release it' (audit 6/10: his intro read as a line-1 mismatch, the cut into his intro, a static stamp)",
+  "audit_redo": 1,
+  "av_xray": {
+   "action": "pass",
+   "faults": [],
+   "fixed": [
+    "peaks at -0.8 dB (clipping risk)"
+   ],
+   "intro_jump": 2.2,
+   "lufs": -16.0,
+   "tp": -1.5
+  },
+  "budget": {
+   "day": "2027-01-02",
+   "drafts": 2
+  },
+  "cost": {
+   "inr": 90.0,
+   "usd": 0.0,
+   "voice": 16
+  },
+  "drafts": 4,
+  "ig_story_id": "skipped: Reel over 60 s",
+  "intro": {
+   "clip": "2027-01-02-sglearning-short.mp4",
+   "clip_seconds": 1,
+   "composed": "2027-01-02T10:33:22+00:00",
+   "seconds": 8.29
+  },
+  "intro_checked": "e5f85273784b12eb",
+  "look": {
+   "before": {
+    "dark_share": 0.05,
+    "luma": 95.0
+   },
+   "cuts_per_10s": 1.9,
+   "dark_share": 0.05,
+   "lifted": 1.31,
+   "luma": 112.6,
+   "seconds": 63,
+   "slow": []
+  },
+  "music": {
+   "by": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "title": "Dreamer"
+  },
+  "open_test": "picture",
+  "opening_redo": [
+   0
+  ],
+  "opening_xray": {
+   "action": "pass",
+   "faults": [],
+   "measure": {
+    "luma": 114.0,
+    "motion": 11.17
+   }
+  },
+  "pictures": {
+   "asks": [],
+   "lifted": 2,
+   "photos": 0,
+   "repainted": [
     {
-      "label": "official",
-      "number": 7.0,
-      "quote": "The fortnightly submission of credit information by CIs to CICs shall be ensured within seven (7) calendar days of the relevant reporting fortnight.",
-      "source_date": "2024-08-08",
-      "source_name": "Reserve Bank of India",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaOUYKPNhY25w4WdTYzijM78_Oy3GkAlaPnOx0mzWCWr4F8xr3UkGZeF58pMF7t52u_sFgSkmt4PDwfzRKqZqwg3IVDCPpCm7NNOY7Vg6zEElYC88wepbO3iENDv6GoxyRD2XAlcmg5_zHfaPR5ZHrqXa8",
-      "text": "The Reserve Bank of India mandates credit institutions to submit fortnightly borrower payment records to credit bureaus within 7 calendar days.",
-      "unit": "calendar days"
+     "id": "03a",
+     "problem": "Contains prominent written text with a duplicate word ('RATE RATE')."
     },
     {
-      "label": "official",
-      "number": 100.0,
-      "quote": "Complainants shall be entitled to a compensation of ₹100 per calendar day in case their complaint is not resolved within a period of thirty (30) calendar days from the date of the initial filing of the complaint by the complainant with a CI/ CIC.",
-      "source_date": "2023-10-26",
-      "source_name": "Reserve Bank of India",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEO9Bos0oYI1E0HOCUWcmF8xuiNzIzlXEaWMitBbtSHSgTYk2O0neTrZNvR3auXsyGIGHL9k-TrX-lP2YuMJ451gX-lNOJEIn8BlhomlnwsaELPgpYQmunR6BDDiCxJrbfoz_34JHJ64MalGyJrptM=",
-      "text": "The Reserve Bank of India requires credit institutions and bureaus to pay ₹100 per calendar day in compensation to a complainant if a credit report dispute is not resolved within 30 calendar days.",
-      "unit": "INR per calendar day"
-    },
-    {
-      "label": "official",
-      "number": 21.0,
-      "quote": "Rule 20 (3) (c) of CIC Rules, 2006 provides that the CI shall forward the corrected particulars of the credit information to the CIC or complainant within a period of twenty-one (21) days from the date when the CI was informed of the inaccuracy in the credit information.",
-      "source_date": "2025-01-06",
-      "source_name": "Reserve Bank of India",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETlfj0uqi0lWPYGCPmEo2ivX9whB1P8N5lifjeY9vQ8H-IlWs58XdgTOUgBPLmoyXy_SyI-ZSyqgS9tvKTa4IfL_m0gVo-QX3HxyX-JCiY2iMuQlrkBkzme9eAmraVR-z7N3TSvOVHfudKxT6JHMFZG2I4e9M=",
-      "text": "Under RBI directions citing the Credit Information Companies Rules, credit institutions must send corrected borrower information within 21 days of being notified about an inaccuracy.",
-      "unit": "days"
+     "id": "05a",
+     "problem": "Shows a 10-rupee coin instead of the 100 rupees mentioned."
     }
-  ],
-  "id": "2027-01-02-sglearning-short",
-  "ids": {
-    "audit": {
-      "faults": 3,
-      "score": 6,
-      "verdict": "fix first"
-    },
-    "audit_redo": 1,
-    "av_xray": {
-      "action": "pass",
-      "faults": [],
-      "fixed": [
-        "peaks at -0.8 dB (clipping risk)"
-      ],
-      "intro_jump": 2.2,
-      "lufs": -16.0,
-      "tp": -1.5
-    },
-    "budget": {
-      "day": "2027-01-02",
-      "drafts": 2
-    },
-    "cost": {
-      "inr": 84.0,
-      "usd": 0.0,
-      "voice": 16
-    },
-    "drafts": 4,
-    "ig_story_id": "skipped: Reel over 60 s",
-    "intro": {
-      "clip": "2027-01-02-sglearning-short.mp4",
-      "clip_seconds": 1,
-      "composed": "2027-01-02T09:46:57+00:00",
-      "seconds": 8.29
-    },
-    "intro_checked": "e5f85273784b12eb",
-    "look": {
-      "before": {
-        "dark_share": 0.05,
-        "luma": 95.0
-      },
-      "cuts_per_10s": 1.9,
-      "dark_share": 0.05,
-      "lifted": 1.31,
-      "luma": 112.6,
-      "seconds": 63,
-      "slow": []
-    },
-    "music": {
-      "by": "Kevin MacLeod (incompetech.com)",
-      "licence": "CC BY 4.0",
-      "title": "Dreamer"
-    },
-    "open_test": "picture",
-    "opening_redo": [
-      0
-    ],
-    "opening_xray": {
-      "action": "pass",
-      "faults": [],
-      "measure": {
-        "luma": 114.0,
-        "motion": 11.17
-      }
-    },
-    "pictures": {
-      "asks": [],
-      "lifted": 2,
-      "photos": 0,
-      "repainted": [
-        {
-          "id": "05a",
-          "problem": "Shows an antique European gold coin instead of modern Indian currency or bank compensation."
-        }
-      ],
-      "seconds": []
-    },
-    "redraw_asks": [],
-    "seconds": [],
-    "sound": "track",
-    "watch": {
-      "best_change": "Clean up the AI-garbled text on the phone screen in frame 8 so it looks like a genuine banking app confirmation.",
-      "issues": 1,
-      "opening": 8,
-      "verdict": "good"
-    },
-    "watch_redo": [],
-    "audit_ok": "founder, 2 Jan 2027: 'Yes release it' (audit 6/10: his intro read as a line-1 mismatch, the cut into his intro, a static stamp)"
+   ],
+   "seconds": []
   },
-  "kind": "short",
-  "publish_day": "2027-01-02",
-  "reasons": [
-    "try 1, stopped: gemini-3.8-flash failed (402): Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you t",
-    "no usable topic (for a mythology Short: its long is not made yet)",
-    "no usable topic (for a mythology Short: its long is not made yet)",
-    "no usable topic (for a mythology Short: its long is not made yet)",
-    "no usable topic (for a mythology Short: its long is not made yet)",
-    "reset 1 Jan after the Gemini top-up (founder: restart tomorrow's Short): the 402 outage had left its own locked topic counted as used, so every run found no topic",
-    "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Cic8AFkjyURecwWmrmLuu, path: /v1/messages, type: invali",
-    "try 1: disclaimer: say it once in the middle, at the end of the scene that names the risk, never in the last two scenes; length: 107 words, allowed 200-330; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken",
-    "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Cic8CpT4JJGED3fZFZkwm, path: /v1/messages, type: invali",
-    "waiting for the founder's moving clips until 01 Jan 18:30 UTC; then the scenes without a clip are painted once",
-    "image budget of ₹200 reached for 2027-01-01",
-    "image budget of ₹200 reached for 2027-01-01",
-    "parked overnight 1-2 Jan so tonight's run writes and voices the next days instead of stopping at the spent picture cap; back at 08:00 WAT",
-    "unparked: tonight's run could not start new videos before the day's topic plan (founder's 27 Nov rule); pictures from 09:00 WAT",
-    "image budget of ₹200 reached for 2027-01-01",
-    "image budget of ₹200 reached for 2027-01-01",
-    "image budget of ₹200 reached for 2027-01-01",
-    "image budget of ₹200 reached for 2027-01-01",
-    "reset 2 Jan 08:10 UTC: the picture budget opened (₹500 today)",
-    "opening x-ray: too bright; repainting scene(s) 1 and building again",
-    "audit 6/10, fix first: rewritten once with the faults before any upload",
-    "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidLWtkRnsAXFoHJ7V6Rq, path: /v1/messages, type: invali",
-    "try 1: disclaimer: say it once in the middle, at the end of the scene that names the risk, never in the last two scenes; length: 105 words, allowed 200-330; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken",
-    "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidLZ7BqstrvZ1zWj2P6w, path: /v1/messages, type: invali",
-    "audit 6/10, fix first: held, not uploaded (it is still weak after its one rewrite). Faults: narration: Spoken dialogue does not match script line 1; presenter says 'Sab kehte hain ek late EMI se CIBIL barbaad! Lekin asli baat hai, EMI kitne din late hui hai. Suniye.' instead of the scripted hook. -> Re-record or update script so spoken voiceover matches the provided text.; sound: Jarring audio transition between live-action on-camera presenter audio (0:00-0:07) and studio/synthetic voiceover starting at 0:08. -> Match acoustic environments and equalize audio between the live intro and subsequent voiceover narration.; quality: Grievance document contains AI hallucinated text and future date '26 OCT 2026'. -> Replace with a realistic banking form graphic or clean template without futuristic dates.; quality: RBI guideline book cover shows garbled Devnagari and futuristic date 'OCTOBER 2026'. -> Use genuine or accurately rendered RBI guideline artwork and current dates.",
-    "scenes 4 and 5 repainted without readable text (audit: garbled text and dates); rebuilt and audited again",
-    "founder's sample review 2 Jan: scene 0 (three hands), scene 2 (face spoiled by the zoom) and scene 7 (a woman shown as SG) repainted",
-    "audit 6/10, fix first: held, not uploaded (it is still weak after its one rewrite). Faults: narration: Spoken opening hook deviates noticeably from line 1 of script. -> Re-record line 1 to align with original script or update script.; quality: Abrupt cut from intro actor to outdoor host. -> Improve transition pacing between opener and presenter.; picture-words: Generic stock stamp animation over loan paper feels static. -> Use clearer on-screen visual representation of interest hike.",
-    "released by the founder after the 6/10 audit; built from the cached pictures and uploaded for 15:30 WAT"
-  ],
-  "script": {
-    "captions": {
-      "instagram": {
-        "caption": "Ek late EMI se CIBIL score par kitna farak padta hai? Bank 7 din ke andar bureau ko data bhejte hain, lekin agar record mein galti ho toh bank ko 21 din mein theek karna hota hai. Yeh investment advice nahi hai.\n\nUs dost ko bhejo jo har mahine EMI bhool jaata hai.",
-        "hashtags": [
-          "#EMI",
-          "#RBI",
-          "#PersonalFinanceIndia",
-          "#MoneyTipsHindi",
-          "#HinglishFinance",
-          "#LearningWithSG"
-        ]
-      },
-      "threads": {
-        "text": "Ek late EMI se CIBIL kitna girta hai? Banks ab har do hafte ka data agle 7 din mein report karte hain. Par dispute par har din 100 rupaye harzana bhi milta hai. Kya aap apna score check karte hain? #PaiseKiKhabar #MoneyTipsHindi"
-      },
-      "youtube": {
-        "chapters": [],
-        "description": "Ek late EMI se kya CIBIL score hamesha ke liye kharab ho jaata hai? Janiye bank kab report karta hai aur galat entry par roz kitna compensation milta hai.\n\nShare karo us dost ko jo har mahine EMI bhool jaata hai.",
-        "tags": [
-          "CIBIL",
-          "EMI",
-          "PersonalFinance",
-          "CreditScore",
-          "RBI",
-          "BankingRules",
-          "LoanTips"
-        ],
-        "title": "Late EMI CIBIL girta hai? 7 din rule"
-      }
-    },
-    "cards": [],
-    "carousel": false,
-    "end_question": "Yeh us dost ko bhejo jo har mahine EMI bhool jaata hai.",
-    "hook": "Ek late EMI se kya aapka CIBIL score hamesha ke liye barbaad ho jaata hai?",
-    "scenes": [
-      {
-        "facts_used": [],
-        "label": null,
-        "visual": {
-          "card": null,
-          "prompt": "An unnamed young Indian man at a wooden desk, holding ONE smartphone in both hands in front of him and looking at it worried, a red alert glow on the screen, morning window light. Natural anatomy: exactly two arms and two hands, no phone at his ear, no second phone.",
-          "type": "art"
-        },
-        "vo": "Ek late EMI se kya aapka CIBIL score hamesha ke liye barbaad ho jaata hai? Bohot se log sochte hain ki bas ek din chook gaye, toh bank loan dena band kar dega."
-      },
-      {
-        "facts_used": [],
-        "label": null,
-        "visual": {
-          "card": null,
-          "prompt": "BHAI in a hoodie relaxing on a living room sofa, holding his brand new smartphone carelessly, tea cup on the table.",
-          "type": "art"
-        },
-        "vo": "Bhai ne naya phone liya tha, aur salary do din late aayi. Usne socha mahine ke aakhiri hafte mein de dunga, koi badi baat nahi hai. Yahan sabse badi galti hoti hai."
-      },
-      {
-        "facts_used": [
-          0
-        ],
-        "label": null,
-        "visual": {
-          "card": null,
-          "prompt": "Seen from behind and over the shoulder: an older bank officer in a blue shirt typing loan records at a bank computer counter, his face not visible, the busy bank hall softly out of focus. No readable text on the screen.",
-          "type": "art"
-        },
-        "vo": "Bank ab mahine bhar ka intezaar nahi karta. Naye niyam ke mutabiq, banks ko har do hafte ka hisaab agle 7 din ke andar bureau ko bhejna hota hai. Deri turant darj hoti hai."
-      },
-      {
-        "facts_used": [],
-        "label": null,
-        "visual": {
-          "card": null,
-          "prompt": "A home loan application paper on an office desk stamped with a red higher interest rate marker, bank manager's hands in background. Show the document stamped cleanly with 'HIGHER INTEREST RATE'.",
-          "type": "art"
-        },
-        "vo": "Agar late payment report ho gaya, toh naya loan lene par byaaj dar badh sakti hai. Bank aapko zyada risk wala customer maanne lagta hai. Yeh investment advice nahi hai."
-      },
-      {
-        "facts_used": [
-          2
-        ],
-        "label": null,
-        "visual": {
-          "card": null,
-          "prompt": "A bank officer's hand pressing a round official rubber stamp onto a plain sheet of paper on a clean wooden table, shallow depth of field. The paper is blank or out of focus: absolutely no readable text, letters, numbers or dates anywhere.",
-          "type": "art"
-        },
-        "vo": "Lekin agar bank ki galti se late payment dikh raha hai, toh ghabraiye mat. RBI ke niyam ke hisaab se, complaint milne ke baad bank ko 21 din ke andar galat record theek karna padega."
-      },
-      {
-        "facts_used": [
-          1
-        ],
-        "label": null,
-        "visual": {
-          "card": null,
-          "prompt": "A single golden coin resting on a closed plain dark-blue hardbound booklet on an office desk, soft window light. The cover is completely plain: no text, no letters, no logo, no emblem, no dates. Show modern Indian rupee currency or a digital banking notification indicating a penalty compensation.",
-          "type": "art"
-        },
-        "vo": "Aur agar bank ya credit bureau ne aapki complaint 30 din mein solve nahi ki, toh unhe har din ke hisaab se 100 rupaye harzana dena hoga. Yeh aapka seedha adhikaar hai."
-      },
-      {
-        "facts_used": [],
-        "label": null,
-        "visual": {
-          "card": null,
-          "prompt": "A glowing credit score meter showing the pointer climbing from an orange zone steadily back toward a green zone.",
-          "type": "art"
-        },
-        "vo": "Isliye jab bhi EMI mein deri ho, turant poora payment kijiye aur apna credit score check kijiye. Ek baar payment clear ho gaya, toh score samay ke saath dheere-dheere wapas sudhar jaata hai."
-      },
-      {
-        "facts_used": [],
-        "label": null,
-        "visual": {
-          "card": null,
-          "prompt": "A wall calendar with one date circled in red beside a smartphone on a tidy desk showing a plain payment reminder bell icon, warm light. No people. No readable text, numbers or dates.",
-          "type": "art"
-        },
-        "vo": "Toh kya aap har mahine apni loan report check karte hain, ya bas bhool jaate hain? Asli samajhdaari time par nazar rakhne mein hai."
-      }
-    ],
-    "thumbnail": {
-      "name": "CIBIL",
-      "name_hi": "सिबिल",
-      "scene": "A dramatic unpaid loan document with a red warning seal beside a damaged credit meter needle dropping rapidly.",
-      "words": [
-        "7 DIN",
-        "KHATRA"
-      ],
-      "words_hi": [
-        "7 दिन",
-        "खतरा"
-      ]
-    },
-    "title": "Ek late *EMI* se CIBIL khatam? 📉"
+  "redraw_asks": [],
+  "seconds": [],
+  "sound": "track",
+  "watch": {
+   "best_change": "Clean up the AI-garbled text on the phone screen in frame 8 so it looks like a genuine banking app confirmation.",
+   "issues": 1,
+   "opening": 8,
+   "verdict": "good"
   },
-  "status": "voiced",
-  "timings": [
-    0.0,
-    7.511,
-    15.659,
-    24.399,
-    31.622,
-    40.03,
-    47.965,
-    57.286
-  ],
-  "topic": {
-    "allowed_sources": [
-      "rbi.org.in",
-      "incometax.gov.in",
-      "cibil.com",
-      "transunioncibil.com",
-      "economictimes.indiatimes.com",
-      "livemint.com",
-      "business-standard.com",
-      "a bank's own page"
+  "watch_redo": [],
+  "yt_id": "lsGhPHLH1bg"
+ },
+ "kind": "short",
+ "publish_day": "2027-01-02",
+ "reasons": [
+  "try 1, stopped: gemini-3.8-flash failed (402): Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you t",
+  "no usable topic (for a mythology Short: its long is not made yet)",
+  "no usable topic (for a mythology Short: its long is not made yet)",
+  "no usable topic (for a mythology Short: its long is not made yet)",
+  "no usable topic (for a mythology Short: its long is not made yet)",
+  "reset 1 Jan after the Gemini top-up (founder: restart tomorrow's Short): the 402 outage had left its own locked topic counted as used, so every run found no topic",
+  "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Cic8AFkjyURecwWmrmLuu, path: /v1/messages, type: invali",
+  "try 1: disclaimer: say it once in the middle, at the end of the scene that names the risk, never in the last two scenes; length: 107 words, allowed 200-330; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken",
+  "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Cic8CpT4JJGED3fZFZkwm, path: /v1/messages, type: invali",
+  "waiting for the founder's moving clips until 01 Jan 18:30 UTC; then the scenes without a clip are painted once",
+  "image budget of ₹200 reached for 2027-01-01",
+  "image budget of ₹200 reached for 2027-01-01",
+  "parked overnight 1-2 Jan so tonight's run writes and voices the next days instead of stopping at the spent picture cap; back at 08:00 WAT",
+  "unparked: tonight's run could not start new videos before the day's topic plan (founder's 27 Nov rule); pictures from 09:00 WAT",
+  "image budget of ₹200 reached for 2027-01-01",
+  "image budget of ₹200 reached for 2027-01-01",
+  "image budget of ₹200 reached for 2027-01-01",
+  "image budget of ₹200 reached for 2027-01-01",
+  "reset 2 Jan 08:10 UTC: the picture budget opened (₹500 today)",
+  "opening x-ray: too bright; repainting scene(s) 1 and building again",
+  "audit 6/10, fix first: rewritten once with the faults before any upload",
+  "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidLWtkRnsAXFoHJ7V6Rq, path: /v1/messages, type: invali",
+  "try 1: disclaimer: say it once in the middle, at the end of the scene that names the risk, never in the last two scenes; length: 105 words, allowed 200-330; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken",
+  "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidLZ7BqstrvZ1zWj2P6w, path: /v1/messages, type: invali",
+  "audit 6/10, fix first: held, not uploaded (it is still weak after its one rewrite). Faults: narration: Spoken dialogue does not match script line 1; presenter says 'Sab kehte hain ek late EMI se CIBIL barbaad! Lekin asli baat hai, EMI kitne din late hui hai. Suniye.' instead of the scripted hook. -> Re-record or update script so spoken voiceover matches the provided text.; sound: Jarring audio transition between live-action on-camera presenter audio (0:00-0:07) and studio/synthetic voiceover starting at 0:08. -> Match acoustic environments and equalize audio between the live intro and subsequent voiceover narration.; quality: Grievance document contains AI hallucinated text and future date '26 OCT 2026'. -> Replace with a realistic banking form graphic or clean template without futuristic dates.; quality: RBI guideline book cover shows garbled Devnagari and futuristic date 'OCTOBER 2026'. -> Use genuine or accurately rendered RBI guideline artwork and current dates.",
+  "scenes 4 and 5 repainted without readable text (audit: garbled text and dates); rebuilt and audited again",
+  "founder's sample review 2 Jan: scene 0 (three hands), scene 2 (face spoiled by the zoom) and scene 7 (a woman shown as SG) repainted",
+  "audit 6/10, fix first: held, not uploaded (it is still weak after its one rewrite). Faults: narration: Spoken opening hook deviates noticeably from line 1 of script. -> Re-record line 1 to align with original script or update script.; quality: Abrupt cut from intro actor to outdoor host. -> Improve transition pacing between opener and presenter.; picture-words: Generic stock stamp animation over loan paper feels static. -> Use clearer on-screen visual representation of interest hike.",
+  "released by the founder after the 6/10 audit; built from the cached pictures and uploaded for 15:30 WAT"
+ ],
+ "script": {
+  "captions": {
+   "instagram": {
+    "caption": "Ek late EMI se CIBIL score par kitna farak padta hai? Bank 7 din ke andar bureau ko data bhejte hain, lekin agar record mein galti ho toh bank ko 21 din mein theek karna hota hai. Yeh investment advice nahi hai.\n\nUs dost ko bhejo jo har mahine EMI bhool jaata hai.",
+    "hashtags": [
+     "#EMI",
+     "#RBI",
+     "#PersonalFinanceIndia",
+     "#MoneyTipsHindi",
+     "#HinglishFinance",
+     "#LearningWithSG"
+    ]
+   },
+   "threads": {
+    "text": "Ek late EMI se CIBIL kitna girta hai? Banks ab har do hafte ka data agle 7 din mein report karte hain. Par dispute par har din 100 rupaye harzana bhi milta hai. Kya aap apna score check karte hain? #PaiseKiKhabar #MoneyTipsHindi"
+   },
+   "youtube": {
+    "chapters": [],
+    "description": "Ek late EMI se kya CIBIL score hamesha ke liye kharab ho jaata hai? Janiye bank kab report karta hai aur galat entry par roz kitna compensation milta hai.\n\nShare karo us dost ko jo har mahine EMI bhool jaata hai.",
+    "tags": [
+     "CIBIL",
+     "EMI",
+     "PersonalFinance",
+     "CreditScore",
+     "RBI",
+     "BankingRules",
+     "LoanTips"
     ],
-    "follows": "The founder's choice (30 Dec 2026: 'Approved all 4 topics', on Claude's proposals for the empty slots).",
-    "hooks": [],
-    "id": "founder-2027-01-02-sglearning-short-late-emi",
-    "intro": {
-      "aspect": "9:16",
-      "bridge": "",
-      "by": "founder review, 1 Jan 2027",
-      "closing": "",
-      "options": [
-        {
-          "closing": "",
-          "question": "Sab kehte hain ek late EMI se CIBIL barbaad! Lekin asli baat hai, EMI kitne din late hui. Suniye!",
-          "text": "Sab kehte hain ek late EMI se CIBIL barbaad! Lekin asli baat hai, EMI kitne din late hui. Suniye!",
-          "words": 19
-        },
-        {
-          "closing": "",
-          "question": "EMI late hui, aur CIBIL score gaya? Bank asal mein kya report karta hai, ye koi nahi batata!",
-          "text": "EMI late hui, aur CIBIL score gaya? Bank asal mein kya report karta hai, ye koi nahi batata!",
-          "words": 18
-        },
-        {
-          "closing": "",
-          "question": "Late EMI ka charge toh dikhta hai. Asli asar chhupa hai aapki CIBIL report mein. Chaliye, dikhata hoon!",
-          "text": "Late EMI ka charge toh dikhta hai. Asli asar chhupa hai aapki CIBIL report mein. Chaliye, dikhata hoon!",
-          "words": 18
-        }
-      ],
-      "prompt": "9:16 vertical, 1080x1920, 10 seconds, photorealistic, bright morning daylight. A busy, modern Indian city street: a generic modern bank building and an ATM kiosk behind him with no readable signs, logos or screens, people and scooters moving past. The first frame already shows him mid-stride, three steps away, seen from the knees up and fully lit. He walks toward the camera like a TV reporter breaking news and stops at a waist-up shot on the last words; the camera holds its place at eye level with a slight handheld feel. SG [locked]: navy blazer, white shirt, no tie, clean forehead with no mark. Excited and lively: eyebrows lift on the first line, a quick point back at the bank, then an open palm to the viewer and a firm nod on the last line. He speaks from the first frame, lips matched, eyes on the lens. Warm key light on his face, soft rim light. His whole head stays in frame with space above his hair. Empty hands. No text, no letters, no watermark, no captions, no screens or charts anywhere in the frame.",
-      "question": "Sab kehte hain ek late EMI se CIBIL barbaad! Lekin asli baat hai, EMI kitne din late hui. Suniye!",
-      "text": "Sab kehte hain ek late EMI se CIBIL barbaad! Lekin asli baat hai, EMI kitne din late hui. Suniye!",
-      "words": 19
-    },
-    "locked": true,
-    "summary": "Money Short in Hinglish (rule B): what one late or missed EMI does to a credit score in India: when lenders report it, how long the record stays, how much it can hurt future loans and interest rates, and what the borrower can do (pay fast, check the report, dispute errors). Figures only from TransUnion CIBIL, RBI or reliable finance news; never a guaranteed number of points.",
-    "target_minutes": null,
-    "title": "Ek EMI late hui toh CIBIL kitna girta hai?",
-    "viral": true,
-    "voice": "voice_7o0kddoq6q2z",
-    "weekly": true
+    "title": "Late EMI CIBIL girta hai? 7 din rule"
+   }
   },
-  "updated": "2027-01-02T09:47:49+00:00",
-  "writer": "gemini"
+  "cards": [],
+  "carousel": false,
+  "end_question": "Yeh us dost ko bhejo jo har mahine EMI bhool jaata hai.",
+  "hook": "Ek late EMI se kya aapka CIBIL score hamesha ke liye barbaad ho jaata hai?",
+  "scenes": [
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "An unnamed young Indian man at a wooden desk, holding ONE smartphone in both hands in front of him and looking at it worried, a red alert glow on the screen, morning window light. Natural anatomy: exactly two arms and two hands, no phone at his ear, no second phone.",
+     "type": "art"
+    },
+    "vo": "Ek late EMI se kya aapka CIBIL score hamesha ke liye barbaad ho jaata hai? Bohot se log sochte hain ki bas ek din chook gaye, toh bank loan dena band kar dega."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "BHAI in a hoodie relaxing on a living room sofa, holding his brand new smartphone carelessly, tea cup on the table.",
+     "type": "art"
+    },
+    "vo": "Bhai ne naya phone liya tha, aur salary do din late aayi. Usne socha mahine ke aakhiri hafte mein de dunga, koi badi baat nahi hai. Yahan sabse badi galti hoti hai."
+   },
+   {
+    "facts_used": [
+     0
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "Seen from behind and over the shoulder: an older bank officer in a blue shirt typing loan records at a bank computer counter, his face not visible, the busy bank hall softly out of focus. No readable text on the screen.",
+     "type": "art"
+    },
+    "vo": "Bank ab mahine bhar ka intezaar nahi karta. Naye niyam ke mutabiq, banks ko har do hafte ka hisaab agle 7 din ke andar bureau ko bhejna hota hai. Deri turant darj hoti hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A home loan application paper on an office desk stamped with a red higher interest rate marker, bank manager's hands in background. Show the document stamped cleanly with 'HIGHER INTEREST RATE'. Show a loan document on a desk without legible text or stamps.",
+     "type": "art"
+    },
+    "vo": "Agar late payment report ho gaya, toh naya loan lene par byaaj dar badh sakti hai. Bank aapko zyada risk wala customer maanne lagta hai. Yeh investment advice nahi hai."
+   },
+   {
+    "facts_used": [
+     2
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A bank officer's hand pressing a round official rubber stamp onto a plain sheet of paper on a clean wooden table, shallow depth of field. The paper is blank or out of focus: absolutely no readable text, letters, numbers or dates anywhere.",
+     "type": "art"
+    },
+    "vo": "Lekin agar bank ki galti se late payment dikh raha hai, toh ghabraiye mat. RBI ke niyam ke hisaab se, complaint milne ke baad bank ko 21 din ke andar galat record theek karna padega."
+   },
+   {
+    "facts_used": [
+     1
+    ],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A single golden coin resting on a closed plain dark-blue hardbound booklet on an office desk, soft window light. The cover is completely plain: no text, no letters, no logo, no emblem, no dates. Show modern Indian rupee currency or a digital banking notification indicating a penalty compensation. Show a 100-rupee note instead of a 10-rupee coin.",
+     "type": "art"
+    },
+    "vo": "Aur agar bank ya credit bureau ne aapki complaint 30 din mein solve nahi ki, toh unhe har din ke hisaab se 100 rupaye harzana dena hoga. Yeh aapka seedha adhikaar hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A glowing credit score meter showing the pointer climbing from an orange zone steadily back toward a green zone.",
+     "type": "art"
+    },
+    "vo": "Isliye jab bhi EMI mein deri ho, turant poora payment kijiye aur apna credit score check kijiye. Ek baar payment clear ho gaya, toh score samay ke saath dheere-dheere wapas sudhar jaata hai."
+   },
+   {
+    "facts_used": [],
+    "label": null,
+    "visual": {
+     "card": null,
+     "prompt": "A wall calendar with one date circled in red beside a smartphone on a tidy desk showing a plain payment reminder bell icon, warm light. No people. No readable text, numbers or dates.",
+     "type": "art"
+    },
+    "vo": "Toh kya aap har mahine apni loan report check karte hain, ya bas bhool jaate hain? Asli samajhdaari time par nazar rakhne mein hai."
+   }
+  ],
+  "thumbnail": {
+   "name": "CIBIL",
+   "name_hi": "सिबिल",
+   "scene": "A dramatic unpaid loan document with a red warning seal beside a damaged credit meter needle dropping rapidly.",
+   "words": [
+    "7 DIN",
+    "KHATRA"
+   ],
+   "words_hi": [
+    "7 दिन",
+    "खतरा"
+   ]
+  },
+  "title": "Ek late *EMI* se CIBIL khatam? 📉"
+ },
+ "status": "uploaded",
+ "timings": [
+  0.0,
+  7.511,
+  15.659,
+  24.399,
+  31.622,
+  40.03,
+  47.965,
+  57.286
+ ],
+ "topic": {
+  "allowed_sources": [
+   "rbi.org.in",
+   "incometax.gov.in",
+   "cibil.com",
+   "transunioncibil.com",
+   "economictimes.indiatimes.com",
+   "livemint.com",
+   "business-standard.com",
+   "a bank's own page"
+  ],
+  "follows": "The founder's choice (30 Dec 2026: 'Approved all 4 topics', on Claude's proposals for the empty slots).",
+  "hooks": [],
+  "id": "founder-2027-01-02-sglearning-short-late-emi",
+  "intro": {
+   "aspect": "9:16",
+   "bridge": "",
+   "by": "founder review, 1 Jan 2027",
+   "closing": "",
+   "options": [
+    {
+     "closing": "",
+     "question": "Sab kehte hain ek late EMI se CIBIL barbaad! Lekin asli baat hai, EMI kitne din late hui. Suniye!",
+     "text": "Sab kehte hain ek late EMI se CIBIL barbaad! Lekin asli baat hai, EMI kitne din late hui. Suniye!",
+     "words": 19
+    },
+    {
+     "closing": "",
+     "question": "EMI late hui, aur CIBIL score gaya? Bank asal mein kya report karta hai, ye koi nahi batata!",
+     "text": "EMI late hui, aur CIBIL score gaya? Bank asal mein kya report karta hai, ye koi nahi batata!",
+     "words": 18
+    },
+    {
+     "closing": "",
+     "question": "Late EMI ka charge toh dikhta hai. Asli asar chhupa hai aapki CIBIL report mein. Chaliye, dikhata hoon!",
+     "text": "Late EMI ka charge toh dikhta hai. Asli asar chhupa hai aapki CIBIL report mein. Chaliye, dikhata hoon!",
+     "words": 18
+    }
+   ],
+   "prompt": "9:16 vertical, 1080x1920, 10 seconds, photorealistic, bright morning daylight. A busy, modern Indian city street: a generic modern bank building and an ATM kiosk behind him with no readable signs, logos or screens, people and scooters moving past. The first frame already shows him mid-stride, three steps away, seen from the knees up and fully lit. He walks toward the camera like a TV reporter breaking news and stops at a waist-up shot on the last words; the camera holds its place at eye level with a slight handheld feel. SG [locked]: navy blazer, white shirt, no tie, clean forehead with no mark. Excited and lively: eyebrows lift on the first line, a quick point back at the bank, then an open palm to the viewer and a firm nod on the last line. He speaks from the first frame, lips matched, eyes on the lens. Warm key light on his face, soft rim light. His whole head stays in frame with space above his hair. Empty hands. No text, no letters, no watermark, no captions, no screens or charts anywhere in the frame.",
+   "question": "Sab kehte hain ek late EMI se CIBIL barbaad! Lekin asli baat hai, EMI kitne din late hui. Suniye!",
+   "text": "Sab kehte hain ek late EMI se CIBIL barbaad! Lekin asli baat hai, EMI kitne din late hui. Suniye!",
+   "words": 19
+  },
+  "locked": true,
+  "look": "claymation",
+  "summary": "Money Short in Hinglish (rule B): what one late or missed EMI does to a credit score in India: when lenders report it, how long the record stays, how much it can hurt future loans and interest rates, and what the borrower can do (pay fast, check the report, dispute errors). Figures only from TransUnion CIBIL, RBI or reliable finance news; never a guaranteed number of points.",
+  "target_minutes": null,
+  "title": "Ek EMI late hui toh CIBIL kitna girta hai?",
+  "viral": true,
+  "voice": "voice_7o0kddoq6q2z",
+  "weekly": true
+ },
+ "updated": "2027-01-02T10:33:55+00:00",
+ "writer": "gemini"
 }
