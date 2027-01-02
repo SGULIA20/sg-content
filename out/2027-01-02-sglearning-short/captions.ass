@@ -1,0 +1,60 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,422,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.03,Default,,0,0,0,,Sirf ek EMI late bhari,
+Dialogue: 0,0:00:01.03,0:00:02.19,Default,,0,0,0,,toh kya aapka CIBIL score sach
+Dialogue: 0,0:00:02.19,0:00:02.96,Default,,0,0,0,,mein barbaad ho jaayega?
+Dialogue: 0,0:00:03.41,0:00:04.76,Default,,0,0,0,,Bhai ne naya phone EMI par
+Dialogue: 0,0:00:04.76,0:00:04.93,Default,,0,0,0,,liya,
+Dialogue: 0,0:00:04.93,0:00:06.61,Default,,0,0,0,,par salary aane mein thodi der
+Dialogue: 0,0:00:06.61,0:00:06.95,Default,,0,0,0,,ho gayi.
+Dialogue: 0,0:00:06.95,0:00:07.62,Default,,0,0,0,,Bhai ne socha,
+Dialogue: 0,0:00:07.62,0:00:08.80,Default,,0,0,0,,kuch din ki deri se bank
+Dialogue: 0,0:00:08.80,0:00:09.98,Default,,0,0,0,,ko kya farak padta hai,
+Dialogue: 0,0:00:09.98,0:00:11.16,Default,,0,0,0,,agle hafte bhar dunga.
+Dialogue: 0,0:00:11.61,0:00:12.94,Default,,0,0,0,,Hum mein se zyadatar log yahi
+Dialogue: 0,0:00:12.94,0:00:14.41,Default,,0,0,0,,sochte hain ki thoda late hone
+Dialogue: 0,0:00:14.41,0:00:15.74,Default,,0,0,0,,par sirf chhota fine lagega.
+Dialogue: 0,0:00:15.74,0:00:16.91,Default,,0,0,0,,Lekin bank ke system mein har
+Dialogue: 0,0:00:16.91,0:00:18.39,Default,,0,0,0,,ek late din ka hisaab baqayda
+Dialogue: 0,0:00:18.39,0:00:18.98,Default,,0,0,0,,darj hota hai.
+Dialogue: 0,0:00:19.43,0:00:21.26,Default,,0,0,0,,Score kitne points girega yeh bureau
+Dialogue: 0,0:00:21.26,0:00:21.93,Default,,0,0,0,,tay karta hai,
+Dialogue: 0,0:00:21.93,0:00:23.26,Default,,0,0,0,,par daag lagte hi agla car
+Dialogue: 0,0:00:23.26,0:00:24.59,Default,,0,0,0,,ya home loan ruk sakta hai,
+Dialogue: 0,0:00:24.59,0:00:25.93,Default,,0,0,0,,ya mehnge byaaj par milega.
+Dialogue: 0,0:00:25.93,0:00:27.59,Default,,0,0,0,,Yeh investment advice nahi hai.
+Dialogue: 0,0:00:28.04,0:00:29.48,Default,,0,0,0,,Pehle bank mahine mein ek baar
+Dialogue: 0,0:00:29.48,0:00:30.76,Default,,0,0,0,,bureau ko data dete the.
+Dialogue: 0,0:00:30.76,0:00:32.03,Default,,0,0,0,,Ab RBI ke niyam ke mutabiq,
+Dialogue: 0,0:00:32.03,0:00:33.79,Default,,0,0,0,,banks ko fortnightly payment record agle
+Dialogue: 0,0:00:33.79,0:00:35.39,Default,,0,0,0,,7 calendar days ke andar credit
+Dialogue: 0,0:00:35.39,0:00:36.67,Default,,0,0,0,,bureau ko bhejna padta hai.
+Dialogue: 0,0:00:37.12,0:00:38.87,Default,,0,0,0,,Matlab aapki deri ab fauran pakdi
+Dialogue: 0,0:00:38.87,0:00:39.19,Default,,0,0,0,,jaayegi.
+Dialogue: 0,0:00:39.19,0:00:40.78,Default,,0,0,0,,Lekin agar galti bank ki taraf
+Dialogue: 0,0:00:40.78,0:00:41.26,Default,,0,0,0,,se hui hai,
+Dialogue: 0,0:00:41.26,0:00:42.53,Default,,0,0,0,,toh turant dispute karein.
+Dialogue: 0,0:00:42.53,0:00:43.97,Default,,0,0,0,,Niyam ke mutabiq bank ko 21
+Dialogue: 0,0:00:43.97,0:00:45.40,Default,,0,0,0,,days mein report theek karke bhejni
+Dialogue: 0,0:00:45.40,0:00:45.88,Default,,0,0,0,,hoti hai.
+Dialogue: 0,0:00:46.33,0:00:48.03,Default,,0,0,0,,Aur agar aapki complaint 30 calendar
+Dialogue: 0,0:00:48.03,0:00:49.31,Default,,0,0,0,,days ke andar solve nahi hui,
+Dialogue: 0,0:00:49.31,0:00:50.30,Default,,0,0,0,,toh bank ya bureau ko roz
+Dialogue: 0,0:00:50.30,0:00:52.44,Default,,0,0,0,,100 rupaye harzana aapko dena padega.
+Dialogue: 0,0:00:52.89,0:00:54.62,Default,,0,0,0,,Ek choti si laparwahi saalon tak
+Dialogue: 0,0:00:54.62,0:00:55.87,Default,,0,0,0,,mehnge byaaj ka dard de sakti
+Dialogue: 0,0:00:55.87,0:00:56.03,Default,,0,0,0,,hai.
+Dialogue: 0,0:00:56.03,0:00:57.92,Default,,0,0,0,,Isliye auto-debit hamesha on rakhein.
+Dialogue: 0,0:00:57.92,0:00:59.49,Default,,0,0,0,,Kya aapne apna credit score check
+Dialogue: 0,0:00:59.49,0:00:59.65,Default,,0,0,0,,kiya?
