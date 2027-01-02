@@ -63,6 +63,11 @@ def watch(video: Path, piece, *, key: str | None = None, req=xray._req) -> dict:
     key = secrets.get("GEMINI_API_KEY") if key is None else key
     scenes = (piece.script or {}).get("scenes") or []
     script = "\n".join(f"{i + 1}. {sc.get('vo', '')}" for i, sc in enumerate(scenes))
+    joined = (piece.ids or {}).get("intro") and ((piece.topic or {}).get("intro") or {}).get("text")
+    if joined:                                                # founder, 2 Jan 2027: his own clip replaced line 1 and was marked down for it
+        script = (f"NOTE: the video opens with the founder himself on camera speaking his own intro, which REPLACES line 1. His words "
+                  f"are: \"{joined}\". Do not report his intro as a mismatch with line 1, and the cut from his clip to the narrated "
+                  f"pictures is the intended format, not a fault.\n" + script)
     f = xray.upload(video, key, req=req)
     body = {"contents": [{"parts": [{"file_data": {"mime_type": f.get("mimeType", "video/mp4"), "file_uri": f["uri"]}},
                                     {"text": PROMPT.format(n=len(scenes), script=script)}]}],
