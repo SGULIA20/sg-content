@@ -33,3 +33,10 @@
 - 44: cover the wrong scale number with the 28.2 g card; a stranger in a mustard shirt stands behind from 6.6 s (cut before it or crop).
 - 62: cut at 9.0 s, before the phone hits the water.
 - Still to make: 47, 49, 50, 52, 53, 54, 56, 58, 59, 60, 61, 64.
+
+## Clips in on 2 Jan 2027 (founder): 60 of 62 made
+- In: 47, 50, 52, 53, 54, 56, 58, 60, 61, 64 (sent to the bot at 10:24 WAT).
+- 53 and 54: the anchor stone stands upright in 53 and lies flat in 54; put a close-up between them.
+- 60: blur the small map labels if they are readable.
+- 61: speech starts at 0.6 s; do not trim the start.
+- Still to make: 49 and 59 (planned for the afternoon of 2 Jan).
