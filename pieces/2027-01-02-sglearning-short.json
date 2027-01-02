@@ -34,18 +34,36 @@
  ],
  "id": "2027-01-02-sglearning-short",
  "ids": {
+  "audit_redo": 1,
+  "av_xray": {
+   "action": "pass",
+   "faults": [],
+   "fixed": [
+    "peaks at -0.8 dB (clipping risk)"
+   ],
+   "intro_jump": 1.4,
+   "lufs": -15.9,
+   "tp": -1.5
+  },
   "budget": {
    "day": "2027-01-01",
    "drafts": 2,
    "research": 1
   },
   "cost": {
-   "inr": 30.0,
+   "inr": 36.0,
    "usd": 0.0,
    "voice": 8
   },
   "drafts": 2,
   "ig_story_id": "skipped: Reel over 60 s",
+  "intro": {
+   "clip": "2027-01-02-sglearning-short.mp4",
+   "clip_seconds": 1,
+   "composed": "2027-01-02T08:46:18+00:00",
+   "seconds": 8.29
+  },
+  "intro_checked": "e5f85273784b12eb",
   "look": {
    "before": {
     "dark_share": 0.05,
@@ -63,17 +81,16 @@
    "licence": "CC BY 4.0",
    "title": "Dreamer"
   },
+  "open_test": "picture",
   "opening_redo": [
    0
   ],
   "opening_xray": {
-   "action": "rework",
-   "faults": [
-    "too bright"
-   ],
+   "action": "pass",
+   "faults": [],
    "measure": {
-    "luma": 158.9,
-    "motion": 8.45
+    "luma": 114.0,
+    "motion": 11.17
    }
   },
   "pictures": {
@@ -82,15 +99,22 @@
    "photos": 0,
    "repainted": [
     {
-     "id": "07a",
-     "problem": "The screen displays dollar amounts ($) in a corporate setting instead of Indian Rupees (₹) for personal banking."
+     "id": "00a",
+     "problem": "The wall calendar contains garbled and out-of-order dates."
     }
    ],
    "seconds": []
   },
   "redraw_asks": [],
   "seconds": [],
-  "sound": "track"
+  "sound": "track",
+  "watch": {
+   "best_change": "Clean up the AI-garbled text on the phone screen in frame 8 so it looks like a genuine banking app confirmation.",
+   "issues": 1,
+   "opening": 8,
+   "verdict": "good"
+  },
+  "watch_redo": []
  },
  "kind": "short",
  "publish_day": "2027-01-02",
@@ -114,144 +138,11 @@
   "image budget of ₹200 reached for 2027-01-01",
   "image budget of ₹200 reached for 2027-01-01",
   "reset 2 Jan 08:10 UTC: the picture budget opened (₹500 today)",
-  "opening x-ray: too bright; repainting scene(s) 1 and building again"
+  "opening x-ray: too bright; repainting scene(s) 1 and building again",
+  "audit 6/10, fix first: rewritten once with the faults before any upload"
  ],
- "script": {
-  "captions": {
-   "instagram": {
-    "caption": "Sirf ek EMI late bhari, toh kya aapka CIBIL score barbaad ho jaayega?\n\nRBI ke niyam ke mutabiq banks ko har fortnight ka record 7 calendar days mein bhejna padta hai. Aur galti hone par resolution mein deri ho toh roz 100 rupaye ka fine lagta hai.\n\nYeh investment advice nahi hai.\n\nShare karo us dost ko jo har mahine EMI late bharta hai.",
-    "hashtags": [
-     "#EMI",
-     "#RBI",
-     "#MoneyTipsHindi",
-     "#PersonalFinanceIndia",
-     "#LearningWithSG"
-    ]
-   },
-   "threads": {
-    "text": "Sirf ek EMI late bhari, toh kya CIBIL score sach mein barbaad ho jaayega? Jaaniye RBI ke naye reporting niyam aur 30 days ka harzana rule. #MoneyTipsHindi #PaiseKiKhabar"
-   },
-   "youtube": {
-    "chapters": [],
-    "description": "Sirf ek EMI late bhari, toh kya aapka CIBIL score sach mein barbaad ho jaayega? Jaaniye RBI ke naye reporting niyam aur apne adhikaar. Share karo us dost ko jo har mahine EMI late bharta hai.",
-    "tags": [
-     "cibil score",
-     "emi payment",
-     "credit score",
-     "rbi rules",
-     "loan interest"
-    ],
-    "title": "Late EMI se CIBIL Score kitna girta hai?"
-   }
-  },
-  "cards": [],
-  "carousel": false,
-  "end_question": "Yeh reel us dost ko bhejo, jo har mahine EMI late bharta hai.",
-  "hook": "Sirf ek EMI late bhari, toh kya aapka CIBIL score sach mein barbaad ho jaayega?",
-  "scenes": [
-   {
-    "facts_used": [],
-    "label": "hook",
-    "visual": {
-     "card": null,
-     "prompt": "A close-up of a wall calendar with a bright red circle on yesterday's date, beside a smartphone displaying a red loan overdue alert on the screen. Softer, evenly lit picture; no blown-out white areas.",
-     "type": "art"
-    },
-    "vo": "Sirf ek EMI late bhari, toh kya aapka CIBIL score sach mein barbaad ho jaayega?"
-   },
-   {
-    "facts_used": [],
-    "label": "setup",
-    "visual": {
-     "card": null,
-     "prompt": "BHAI lounging casually on a sofa in a living room, sipping chai while his smartphone rests on the table with an unread bank payment notification.",
-     "type": "art"
-    },
-    "vo": "Bhai ne naya phone EMI par liya, par salary aane mein thodi der ho gayi. Bhai ne socha, kuch din ki deri se bank ko kya farak padta hai, agle hafte bhar dunga."
-   },
-   {
-    "facts_used": [],
-    "label": "choice",
-    "visual": {
-     "card": null,
-     "prompt": "BANK UNCLE behind a bank counter working on a desktop computer, typing records calmly as loan files lie stacked beside him.",
-     "type": "art"
-    },
-    "vo": "Hum mein se zyadatar log yahi sochte hain ki thoda late hone par sirf chhota fine lagega. Lekin bank ke system mein har ek late din ka hisaab baqayda darj hota hai."
-   },
-   {
-    "facts_used": [],
-    "label": "risk_disclaimer",
-    "visual": {
-     "card": null,
-     "prompt": "A loan application form on an office desk marked with a large question mark stamp, beside a chart showing loan interest rates climbing higher.",
-     "type": "art"
-    },
-    "vo": "Score kitne points girega yeh bureau tay karta hai, par daag lagte hi agla car ya home loan ruk sakta hai, ya mehnge byaaj par milega. Yeh investment advice nahi hai."
-   },
-   {
-    "facts_used": [
-     0
-    ],
-    "label": "rbi_rule",
-    "visual": {
-     "card": null,
-     "prompt": "An illustrated grand RBI building in the background with digital data packets streaming quickly from commercial bank servers into a central bureau database.",
-     "type": "art"
-    },
-    "vo": "Pehle bank mahine mein ek baar bureau ko data dete the. Ab RBI ke niyam ke mutabiq, banks ko fortnightly payment record agle 7 calendar days ke andar credit bureau ko bhejna padta hai."
-   },
-   {
-    "facts_used": [
-     2
-    ],
-    "label": "dispute_right",
-    "visual": {
-     "card": null,
-     "prompt": "BEHEN sitting at an office desk looking determined, pointing at an error flag on an online credit bureau dispute portal on her laptop screen.",
-     "type": "art"
-    },
-    "vo": "Matlab aapki deri ab fauran pakdi jaayegi. Lekin agar galti bank ki taraf se hui hai, toh turant dispute karein. Niyam ke mutabiq bank ko 21 days mein report theek karke bhejni hoti hai."
-   },
-   {
-    "facts_used": [
-     1
-    ],
-    "label": "penalty_rule",
-    "visual": {
-     "card": null,
-     "prompt": "A desk calendar showing thirty days crossed out, with crisp 100-rupee currency notes appearing beside a legal compensation claim document.",
-     "type": "art"
-    },
-    "vo": "Aur agar aapki complaint 30 calendar days ke andar solve nahi hui, toh bank ya bureau ko roz 100 rupaye harzana aapko dena padega."
-   },
-   {
-    "facts_used": [],
-    "label": "payoff",
-    "visual": {
-     "card": null,
-     "prompt": "SG standing beside a clean digital financial dashboard showing successful green auto-debit ticks, giving an encouraging, thoughtful expression. Show an Indian user checking a successful auto-debit confirmation on their smartphone banking app in rupees.",
-     "type": "art"
-    },
-    "vo": "Ek choti si laparwahi saalon tak mehnge byaaj ka dard de sakti hai. Isliye auto-debit hamesha on rakhein. Kya aapne apna credit score check kiya?"
-   }
-  ],
-  "thumbnail": {
-   "name": "CIBIL",
-   "name_hi": "सिबिल",
-   "scene": "A large credit score meter dial dropping steeply towards the red danger zone with a past-due bank EMI invoice in the foreground.",
-   "words": [
-    "7 DAYS",
-    "KHATRA"
-   ],
-   "words_hi": [
-    "7 दिन",
-    "खतरा"
-   ]
-  },
-  "title": "Late EMI se *CIBIL* score kitna girta hai? 📉"
- },
- "status": "voiced",
+ "script": null,
+ "status": "qa_failed",
  "timings": [
   0.0,
   3.409,
@@ -307,6 +198,7 @@
    "words": 19
   },
   "locked": true,
+  "rewrite": "audit 6/10, fix first. Tell the same story again and fix these faults a viewer found in the finished video: narration: Spoken line deviates significantly from Script line 1 ('Sab kehte hain ek late EMI se CIBIL barbaad...' instead of 'Sirf ek EMI late bhari, toh kya aapka CIBIL score sach mein barbaad ho jaayega?'). -> Re-record line 1 to follow the approved script exactly.; sound: Jarring voice transition from live street audio of the on-camera presenter to a studio AI voiceover without transition or normalization. -> Use a consistent narrator voice across the entire reel, or normalize tone and add ambient room tone so the cut is smooth.; quality: An incomplete/truncated overlay pill badge 'SARKARI • RESERVE BANK...' stays stuck on the screen from 00:33 to 00:57. -> Remove or properly format the lingering badge graphic.; quality: Floating AI hand holding smartphone on the right side looks unnatural with distorted grip and perspective. -> Replace with clean B-roll footage or a polished UI mock-up graphic of an auto-debit transaction.. Answer the title's question early, not at the end.",
   "summary": "Money Short in Hinglish (rule B): what one late or missed EMI does to a credit score in India: when lenders report it, how long the record stays, how much it can hurt future loans and interest rates, and what the borrower can do (pay fast, check the report, dispute errors). Figures only from TransUnion CIBIL, RBI or reliable finance news; never a guaranteed number of points.",
   "target_minutes": null,
   "title": "Ek EMI late hui toh CIBIL kitna girta hai?",
@@ -314,6 +206,6 @@
   "voice": "voice_7o0kddoq6q2z",
   "weekly": true
  },
- "updated": "2027-01-02T08:23:10+00:00",
+ "updated": "2027-01-02T08:47:18+00:00",
  "writer": "gemini"
 }
