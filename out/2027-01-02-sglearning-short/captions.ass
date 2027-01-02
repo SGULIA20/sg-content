@@ -11,50 +11,54 @@ Style: Default,Noto Sans Devanagari,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H800000
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:01.03,Default,,0,0,0,,Sirf ek EMI late bhari,
-Dialogue: 0,0:00:01.03,0:00:02.19,Default,,0,0,0,,toh kya aapka CIBIL score sach
-Dialogue: 0,0:00:02.19,0:00:02.96,Default,,0,0,0,,mein barbaad ho jaayega?
-Dialogue: 0,0:00:03.41,0:00:04.76,Default,,0,0,0,,Bhai ne naya phone EMI par
-Dialogue: 0,0:00:04.76,0:00:04.93,Default,,0,0,0,,liya,
-Dialogue: 0,0:00:04.93,0:00:06.61,Default,,0,0,0,,par salary aane mein thodi der
-Dialogue: 0,0:00:06.61,0:00:06.95,Default,,0,0,0,,ho gayi.
-Dialogue: 0,0:00:06.95,0:00:07.62,Default,,0,0,0,,Bhai ne socha,
-Dialogue: 0,0:00:07.62,0:00:08.80,Default,,0,0,0,,kuch din ki deri se bank
-Dialogue: 0,0:00:08.80,0:00:09.98,Default,,0,0,0,,ko kya farak padta hai,
-Dialogue: 0,0:00:09.98,0:00:11.16,Default,,0,0,0,,agle hafte bhar dunga.
-Dialogue: 0,0:00:11.61,0:00:12.94,Default,,0,0,0,,Hum mein se zyadatar log yahi
-Dialogue: 0,0:00:12.94,0:00:14.41,Default,,0,0,0,,sochte hain ki thoda late hone
-Dialogue: 0,0:00:14.41,0:00:15.74,Default,,0,0,0,,par sirf chhota fine lagega.
-Dialogue: 0,0:00:15.74,0:00:16.91,Default,,0,0,0,,Lekin bank ke system mein har
-Dialogue: 0,0:00:16.91,0:00:18.39,Default,,0,0,0,,ek late din ka hisaab baqayda
-Dialogue: 0,0:00:18.39,0:00:18.98,Default,,0,0,0,,darj hota hai.
-Dialogue: 0,0:00:19.43,0:00:21.26,Default,,0,0,0,,Score kitne points girega yeh bureau
-Dialogue: 0,0:00:21.26,0:00:21.93,Default,,0,0,0,,tay karta hai,
-Dialogue: 0,0:00:21.93,0:00:23.26,Default,,0,0,0,,par daag lagte hi agla car
-Dialogue: 0,0:00:23.26,0:00:24.59,Default,,0,0,0,,ya home loan ruk sakta hai,
-Dialogue: 0,0:00:24.59,0:00:25.93,Default,,0,0,0,,ya mehnge byaaj par milega.
-Dialogue: 0,0:00:25.93,0:00:27.59,Default,,0,0,0,,Yeh investment advice nahi hai.
-Dialogue: 0,0:00:28.04,0:00:29.48,Default,,0,0,0,,Pehle bank mahine mein ek baar
-Dialogue: 0,0:00:29.48,0:00:30.76,Default,,0,0,0,,bureau ko data dete the.
-Dialogue: 0,0:00:30.76,0:00:32.03,Default,,0,0,0,,Ab RBI ke niyam ke mutabiq,
-Dialogue: 0,0:00:32.03,0:00:33.79,Default,,0,0,0,,banks ko fortnightly payment record agle
-Dialogue: 0,0:00:33.79,0:00:35.39,Default,,0,0,0,,7 calendar days ke andar credit
-Dialogue: 0,0:00:35.39,0:00:36.67,Default,,0,0,0,,bureau ko bhejna padta hai.
-Dialogue: 0,0:00:37.12,0:00:38.87,Default,,0,0,0,,Matlab aapki deri ab fauran pakdi
-Dialogue: 0,0:00:38.87,0:00:39.19,Default,,0,0,0,,jaayegi.
-Dialogue: 0,0:00:39.19,0:00:40.78,Default,,0,0,0,,Lekin agar galti bank ki taraf
-Dialogue: 0,0:00:40.78,0:00:41.26,Default,,0,0,0,,se hui hai,
-Dialogue: 0,0:00:41.26,0:00:42.53,Default,,0,0,0,,toh turant dispute karein.
-Dialogue: 0,0:00:42.53,0:00:43.97,Default,,0,0,0,,Niyam ke mutabiq bank ko 21
-Dialogue: 0,0:00:43.97,0:00:45.40,Default,,0,0,0,,days mein report theek karke bhejni
-Dialogue: 0,0:00:45.40,0:00:45.88,Default,,0,0,0,,hoti hai.
-Dialogue: 0,0:00:46.33,0:00:48.03,Default,,0,0,0,,Aur agar aapki complaint 30 calendar
-Dialogue: 0,0:00:48.03,0:00:49.31,Default,,0,0,0,,days ke andar solve nahi hui,
-Dialogue: 0,0:00:49.31,0:00:50.30,Default,,0,0,0,,toh bank ya bureau ko roz
-Dialogue: 0,0:00:50.30,0:00:52.44,Default,,0,0,0,,100 rupaye harzana aapko dena padega.
-Dialogue: 0,0:00:52.89,0:00:54.62,Default,,0,0,0,,Ek choti si laparwahi saalon tak
-Dialogue: 0,0:00:54.62,0:00:55.87,Default,,0,0,0,,mehnge byaaj ka dard de sakti
-Dialogue: 0,0:00:55.87,0:00:56.03,Default,,0,0,0,,hai.
-Dialogue: 0,0:00:56.03,0:00:57.92,Default,,0,0,0,,Isliye auto-debit hamesha on rakhein.
-Dialogue: 0,0:00:57.92,0:00:59.49,Default,,0,0,0,,Kya aapne apna credit score check
-Dialogue: 0,0:00:59.49,0:00:59.65,Default,,0,0,0,,kiya?
+Dialogue: 0,0:00:00.00,0:00:01.38,Default,,0,0,0,,Ek late EMI se kya aapka
+Dialogue: 0,0:00:01.38,0:00:03.07,Default,,0,0,0,,CIBIL score hamesha ke liye barbaad
+Dialogue: 0,0:00:03.07,0:00:03.68,Default,,0,0,0,,ho jaata hai?
+Dialogue: 0,0:00:03.68,0:00:04.91,Default,,0,0,0,,Bohot se log sochte hain ki
+Dialogue: 0,0:00:04.91,0:00:05.68,Default,,0,0,0,,bas ek din chook gaye,
+Dialogue: 0,0:00:05.68,0:00:06.75,Default,,0,0,0,,toh bank loan dena band kar
+Dialogue: 0,0:00:06.75,0:00:07.06,Default,,0,0,0,,dega.
+Dialogue: 0,0:00:07.51,0:00:08.57,Default,,0,0,0,,Bhai ne naya phone liya tha,
+Dialogue: 0,0:00:08.57,0:00:09.93,Default,,0,0,0,,aur salary do din late aayi.
+Dialogue: 0,0:00:09.93,0:00:11.89,Default,,0,0,0,,Usne socha mahine ke aakhiri hafte
+Dialogue: 0,0:00:11.89,0:00:12.49,Default,,0,0,0,,mein de dunga,
+Dialogue: 0,0:00:12.49,0:00:13.55,Default,,0,0,0,,koi badi baat nahi hai.
+Dialogue: 0,0:00:13.55,0:00:15.21,Default,,0,0,0,,Yahan sabse badi galti hoti hai.
+Dialogue: 0,0:00:15.66,0:00:17.25,Default,,0,0,0,,Bank ab mahine bhar ka intezaar
+Dialogue: 0,0:00:17.25,0:00:17.89,Default,,0,0,0,,nahi karta.
+Dialogue: 0,0:00:17.89,0:00:18.85,Default,,0,0,0,,Naye niyam ke mutabiq,
+Dialogue: 0,0:00:18.85,0:00:19.96,Default,,0,0,0,,banks ko har do hafte ka
+Dialogue: 0,0:00:19.96,0:00:21.40,Default,,0,0,0,,hisaab agle 7 din ke andar
+Dialogue: 0,0:00:21.40,0:00:22.67,Default,,0,0,0,,bureau ko bhejna hota hai.
+Dialogue: 0,0:00:22.67,0:00:23.95,Default,,0,0,0,,Deri turant darj hoti hai.
+Dialogue: 0,0:00:24.40,0:00:25.81,Default,,0,0,0,,Agar late payment report ho gaya,
+Dialogue: 0,0:00:25.81,0:00:26.80,Default,,0,0,0,,toh naya loan lene par byaaj
+Dialogue: 0,0:00:26.80,0:00:27.50,Default,,0,0,0,,dar badh sakti hai.
+Dialogue: 0,0:00:27.50,0:00:29.06,Default,,0,0,0,,Bank aapko zyada risk wala customer
+Dialogue: 0,0:00:29.06,0:00:29.76,Default,,0,0,0,,maanne lagta hai.
+Dialogue: 0,0:00:29.76,0:00:31.17,Default,,0,0,0,,Yeh investment advice nahi hai.
+Dialogue: 0,0:00:31.62,0:00:33.00,Default,,0,0,0,,Lekin agar bank ki galti se
+Dialogue: 0,0:00:33.00,0:00:34.22,Default,,0,0,0,,late payment dikh raha hai,
+Dialogue: 0,0:00:34.22,0:00:34.84,Default,,0,0,0,,toh ghabraiye mat.
+Dialogue: 0,0:00:34.84,0:00:35.91,Default,,0,0,0,,RBI ke niyam ke hisaab se,
+Dialogue: 0,0:00:35.91,0:00:37.13,Default,,0,0,0,,complaint milne ke baad bank ko
+Dialogue: 0,0:00:37.13,0:00:38.66,Default,,0,0,0,,21 din ke andar galat record
+Dialogue: 0,0:00:38.66,0:00:39.58,Default,,0,0,0,,theek karna padega.
+Dialogue: 0,0:00:40.03,0:00:41.30,Default,,0,0,0,,Aur agar bank ya credit bureau
+Dialogue: 0,0:00:41.30,0:00:42.57,Default,,0,0,0,,ne aapki complaint 30 din mein
+Dialogue: 0,0:00:42.57,0:00:43.28,Default,,0,0,0,,solve nahi ki,
+Dialogue: 0,0:00:43.28,0:00:44.41,Default,,0,0,0,,toh unhe har din ke hisaab
+Dialogue: 0,0:00:44.41,0:00:46.24,Default,,0,0,0,,se 100 rupaye harzana dena hoga.
+Dialogue: 0,0:00:46.24,0:00:47.52,Default,,0,0,0,,Yeh aapka seedha adhikaar hai.
+Dialogue: 0,0:00:47.97,0:00:49.47,Default,,0,0,0,,Isliye jab bhi EMI mein deri
+Dialogue: 0,0:00:49.47,0:00:49.64,Default,,0,0,0,,ho,
+Dialogue: 0,0:00:49.64,0:00:51.48,Default,,0,0,0,,turant poora payment kijiye aur apna
+Dialogue: 0,0:00:51.48,0:00:52.65,Default,,0,0,0,,credit score check kijiye.
+Dialogue: 0,0:00:52.65,0:00:53.82,Default,,0,0,0,,Ek baar payment clear ho gaya,
+Dialogue: 0,0:00:53.82,0:00:55.66,Default,,0,0,0,,toh score samay ke saath dheere-dheere
+Dialogue: 0,0:00:55.66,0:00:56.84,Default,,0,0,0,,wapas sudhar jaata hai.
+Dialogue: 0,0:00:57.29,0:00:58.88,Default,,0,0,0,,Toh kya aap har mahine apni
+Dialogue: 0,0:00:58.88,0:01:00.11,Default,,0,0,0,,loan report check karte hain,
+Dialogue: 0,0:01:00.11,0:01:01.17,Default,,0,0,0,,ya bas bhool jaate hain?
+Dialogue: 0,0:01:01.17,0:01:03.47,Default,,0,0,0,,Asli samajhdaari time par nazar rakhne
+Dialogue: 0,0:01:03.47,0:01:03.82,Default,,0,0,0,,mein hai.

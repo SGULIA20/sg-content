@@ -5,29 +5,29 @@
   {
    "at": 1,
    "kind": "narration",
-   "what": "Spoken line deviates significantly from Script line 1 ('Sab kehte hain ek late EMI se CIBIL barbaad...' instead of 'Sirf ek EMI late bhari, toh kya aapka CIBIL score sach mein barbaad ho jaayega?').",
-   "fix": "Re-record line 1 to follow the approved script exactly."
+   "what": "Spoken dialogue does not match script line 1; presenter says 'Sab kehte hain ek late EMI se CIBIL barbaad! Lekin asli baat hai, EMI kitne din late hui hai. Suniye.' instead of the scripted hook.",
+   "fix": "Re-record or update script so spoken voiceover matches the provided text."
   },
   {
    "at": 8,
    "kind": "sound",
-   "what": "Jarring voice transition from live street audio of the on-camera presenter to a studio AI voiceover without transition or normalization.",
-   "fix": "Use a consistent narrator voice across the entire reel, or normalize tone and add ambient room tone so the cut is smooth."
+   "what": "Jarring audio transition between live-action on-camera presenter audio (0:00-0:07) and studio/synthetic voiceover starting at 0:08.",
+   "fix": "Match acoustic environments and equalize audio between the live intro and subsequent voiceover narration."
   },
   {
-   "at": 33,
+   "at": 36,
    "kind": "quality",
-   "what": "An incomplete/truncated overlay pill badge 'SARKARI • RESERVE BANK...' stays stuck on the screen from 00:33 to 00:57.",
-   "fix": "Remove or properly format the lingering badge graphic."
+   "what": "Grievance document contains AI hallucinated text and future date '26 OCT 2026'.",
+   "fix": "Replace with a realistic banking form graphic or clean template without futuristic dates."
   },
   {
-   "at": 58,
+   "at": 43,
    "kind": "quality",
-   "what": "Floating AI hand holding smartphone on the right side looks unnatural with distorted grip and perspective.",
-   "fix": "Replace with clean B-roll footage or a polished UI mock-up graphic of an auto-debit transaction."
+   "what": "RBI guideline book cover shows garbled Devnagari and futuristic date 'OCTOBER 2026'.",
+   "fix": "Use genuine or accurately rendered RBI guideline artwork and current dates."
   }
  ],
- "strongest": "Pacing and information flow regarding RBI fortnightly reporting and grievance redressal rules are clear and informative.",
- "weakest": "The abrupt switch from the live outdoor presenter to synthetic AI voiceover at 00:08 breaks viewer immersion.",
+ "strongest": "Clear, practical legal explanation regarding RBI's 21-day rectification rule and ₹100/day compensation penalty.",
+ "weakest": "Audio shift at 0:08 where the outdoor live presenter voice abruptly transitions into a different studio voiceover track.",
  "lines_heard": 7
 }
