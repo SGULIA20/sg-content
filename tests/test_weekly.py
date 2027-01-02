@@ -136,12 +136,12 @@ def test_learning_takes_any_viral_subject_without_the_theme_wait_or_the_money_sc
     assert len(longs) <= 1                                                           # a long slot may take a viral subject too
 
 
-def test_both_channels_keep_three_days_of_shorts_in_stock():
+def test_both_channels_keep_seven_days_in_stock():
     from engine import buffer
     need = buffer.needed(Path("/nonexistent"), date(2026, 12, 2))                # a Wednesday
     days = lambda ch, kind: [(d - date(2026, 12, 2)).days for d, c, k in need if c == ch and k == kind]
-    assert max(days("sglearning", "short")) == 3 and max(days("arthvan", "short")) == 3   # today and three ahead (1 Jan 2027)
-    assert days("sglearning", "long") == [0, 2] and days("arthvan", "long") == [1, 3]   # a long every other day: today's and the next one, 5 days in view
+    assert max(days("sglearning", "short")) == 6 and max(days("arthvan", "short")) == 6   # today and six ahead (founder, 2 Jan 2027: 7 days)
+    assert days("sglearning", "long") == [0, 2, 5] and days("arthvan", "long") == [1, 3, 6]   # the long calendar, 7 days in view
 
 
 def test_a_subject_made_weeks_ago_is_still_remembered_and_a_market_rally_is_not_politics(tmp_path):
