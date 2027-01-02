@@ -43,7 +43,8 @@ def test_no_new_video_starts_on_yesterdays_plan_and_a_video_due_soon_skips_the_s
     assert pipeline.due_soon(P(channel="sglearning", kind="short", publish_day=date(2026, 12, 5)), now) is False
 
 
-def test_a_started_video_beyond_the_one_day_lead_keeps_moving(tmp_path):
+def test_a_started_video_beyond_the_one_day_lead_keeps_moving(tmp_path, monkeypatch):
+    monkeypatch.setattr(__import__("engine.buffer").buffer, "HORIZON", {"sglearning": {"short": 4, "long": 5}, "arthvan": {"short": 4, "long": 5}})   # the mechanics at the old 4/5-day reserve
     """27 Nov 2026: the 3 Dec Short, sent back to be put together with the founder's moving clips, must not wait until 2 Dec."""
     from datetime import date, datetime, timezone
     from engine import pieces, produce

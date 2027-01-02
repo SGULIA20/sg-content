@@ -15,7 +15,7 @@ DONE = {"uploaded", "posted"}
 # two days, for Shorts and longs alike. Replaces "max 1 days advance and long videos no advance" of 27 Nov.
 # founder, 1 Jan 2027 ('Do 5 only', on keeping a reserve of at least 3 finished Shorts and 1 finished long per channel, after a broken
 # test stopped every build for a day and nothing was in stock): Shorts 4 = today and the next three; longs 5 holds today's long and the next one.
-HORIZON = {"sglearning": {"short": 4, "long": 5}, "arthvan": {"short": 4, "long": 5}}   # 28 Nov 2026: with a long every other day, 5 days hold today's long and the next two
+HORIZON = {"sglearning": {"short": 7, "long": 7}, "arthvan": {"short": 7, "long": 7}}   # founder, 2 Jan 2027: "raise reserve to 7 days" (was Shorts 4, longs 5: "Do 5 only", 1 Jan)
 
 
 def long_for_short(channel: str, day: date) -> str:

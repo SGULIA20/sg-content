@@ -31,6 +31,7 @@ def test_needed_retries_rejected_and_failed(tmp_path):
 
 
 def test_three_shorts_and_one_long_of_stock_on_both_channels(tmp_path, monkeypatch):
+    monkeypatch.setattr(buffer, "HORIZON", {"sglearning": {"short": 4, "long": 5}, "arthvan": {"short": 4, "long": 5}})   # the mechanics at the old 4/5-day reserve
     """founder, 1 Jan 2027: 'Do 5 only': a reserve of at least 3 finished Shorts and 1 finished long per channel (was 2 days, 28 Nov 2026)."""
     from engine import config
     monkeypatch.setattr(config, "ENABLED_KINDS", {"short", "long"})
@@ -73,7 +74,8 @@ def test_long_before_is_only_the_day_after_a_long():
     assert buffer.long_before("arthvan", date(2026, 12, 1)) is None
 
 
-def test_short_with_all_clips_in_is_built_early(tmp_path):
+def test_short_with_all_clips_in_is_built_early(tmp_path, monkeypatch):
+    monkeypatch.setattr(buffer, "HORIZON", {"sglearning": {"short": 4, "long": 5}, "arthvan": {"short": 4, "long": 5}})   # the mechanics at the old 4/5-day reserve
     """founder, 17 Dec 2026: 'Yes change engine, build all with clips now'. A Short beyond the 3-day window joins the plan once its 6 clips are in."""
     far = date(2026, 10, 25)
     pid = f"{far}-sglearning-short"
@@ -87,3 +89,8 @@ def test_short_with_all_clips_in_is_built_early(tmp_path):
     assert (far, "sglearning", "short") in buffer.needed(tmp_path, date(2026, 10, 21))
     _ready(tmp_path, pid, "sglearning", "short", far)
     assert (far, "sglearning", "short") not in buffer.needed(tmp_path, date(2026, 10, 21))      # uploaded: done
+
+
+def test_the_reserve_is_seven_days_on_both_channels():
+    """founder, 2 Jan 2027: 'raise reserve to 7 days'."""
+    assert all(v == {"short": 7, "long": 7} for v in buffer.HORIZON.values())
