@@ -913,7 +913,7 @@ def _make(piece: Piece, deps: Deps, root: Path = ROOT, dry_run: bool = False, pa
             deps.look(piece, video)
         except Exception as e:                                           # a bonus check: it never stops a video
             print(f"look skipped for {piece.id}: {secrets.scrub(str(e))[:200]}", flush=True)
-    if deps.opening_xray and not dry_run:
+    if deps.opening_xray and not dry_run and not intro.has_clip(root, piece):     # his intro plays first: the final file's sound/picture x-ray judges it
         # founder, 1 Jan 2027 (after the look step has lifted a dark file): the opening of every Short and long is x-rayed before
         # posting (brightness, movement, the review's opening score); a failing one is reworked once by the engine and x-rayed again, then posts ('rework and post'); he is told what remains
         try:
