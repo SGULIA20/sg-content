@@ -143,7 +143,8 @@
     "try 1: disclaimer: say it once in the middle, at the end of the scene that names the risk, never in the last two scenes; length: 105 words, allowed 200-330; send: the last spoken scene must be the story's last line (the answer, the twist or a question); the send line goes in `end_question` only, it is shown on the end card and not spoken",
     "claude failed: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CidLZ7BqstrvZ1zWj2P6w, path: /v1/messages, type: invali",
     "audit 6/10, fix first: held, not uploaded (it is still weak after its one rewrite). Faults: narration: Spoken dialogue does not match script line 1; presenter says 'Sab kehte hain ek late EMI se CIBIL barbaad! Lekin asli baat hai, EMI kitne din late hui hai. Suniye.' instead of the scripted hook. -> Re-record or update script so spoken voiceover matches the provided text.; sound: Jarring audio transition between live-action on-camera presenter audio (0:00-0:07) and studio/synthetic voiceover starting at 0:08. -> Match acoustic environments and equalize audio between the live intro and subsequent voiceover narration.; quality: Grievance document contains AI hallucinated text and future date '26 OCT 2026'. -> Replace with a realistic banking form graphic or clean template without futuristic dates.; quality: RBI guideline book cover shows garbled Devnagari and futuristic date 'OCTOBER 2026'. -> Use genuine or accurately rendered RBI guideline artwork and current dates.",
-    "scenes 4 and 5 repainted without readable text (audit: garbled text and dates); rebuilt and audited again"
+    "scenes 4 and 5 repainted without readable text (audit: garbled text and dates); rebuilt and audited again",
+    "founder's sample review 2 Jan: scene 0 (three hands), scene 2 (face spoiled by the zoom) and scene 7 (a woman shown as SG) repainted"
   ],
   "script": {
     "captions": {
@@ -186,7 +187,7 @@
         "label": null,
         "visual": {
           "card": null,
-          "prompt": "An unnamed young Indian man sitting at a wooden desk looking worried at a red unpaid EMI alert on a smartphone screen, morning sunlight through a window.",
+          "prompt": "An unnamed young Indian man at a wooden desk, holding ONE smartphone in both hands in front of him and looking at it worried, a red alert glow on the screen, morning window light. Natural anatomy: exactly two arms and two hands, no phone at his ear, no second phone.",
           "type": "art"
         },
         "vo": "Ek late EMI se kya aapka CIBIL score hamesha ke liye barbaad ho jaata hai? Bohot se log sochte hain ki bas ek din chook gaye, toh bank loan dena band kar dega."
@@ -208,7 +209,7 @@
         "label": null,
         "visual": {
           "card": null,
-          "prompt": "BANK UNCLE behind a bank computer counter, typing customer loan records into a centralized reporting terminal, serious expression.",
+          "prompt": "Seen from behind and over the shoulder: an older bank officer in a blue shirt typing loan records at a bank computer counter, his face not visible, the busy bank hall softly out of focus. No readable text on the screen.",
           "type": "art"
         },
         "vo": "Bank ab mahine bhar ka intezaar nahi karta. Naye niyam ke mutabiq, banks ko har do hafte ka hisaab agle 7 din ke andar bureau ko bhejna hota hai. Deri turant darj hoti hai."
@@ -262,7 +263,7 @@
         "label": null,
         "visual": {
           "card": null,
-          "prompt": "SG in a striped shirt standing beside a tidy desk with a smiling, reassuring expression, warm studio lighting.",
+          "prompt": "A wall calendar with one date circled in red beside a smartphone on a tidy desk showing a plain payment reminder bell icon, warm light. No people. No readable text, numbers or dates.",
           "type": "art"
         },
         "vo": "Toh kya aap har mahine apni loan report check karte hain, ya bas bhool jaate hain? Asli samajhdaari time par nazar rakhne mein hai."
