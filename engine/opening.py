@@ -97,6 +97,12 @@ def picture_first(piece, root: Path = None):
     return (date.fromisoformat(day).toordinal() + (piece.channel == "arthvan")) % 2 == 0
 
 
+def look_3d(piece, root: Path = None) -> bool:
+    """A Short painted in the 3D animated look: its channel's date in content/hero-test.json look_3d is reached (founder, 2 Jan 2027)."""
+    start = (_config(root).get("look_3d") or {}).get(piece.channel)
+    return piece.kind == "short" and bool(start) and str(piece.id)[:10] >= str(start)
+
+
 def cutout_on(root: Path = None) -> bool:
     """Whether the founder is cut out and placed over the story's pictures (off: his clip full-screen, its own background set in the prompt)."""
     return bool(_config(root).get("cutout", False))

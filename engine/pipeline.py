@@ -99,6 +99,8 @@ def is_hero(piece: Piece, i: int, root: Path = None) -> bool:
 def panel_request(piece: Piece, prompt: str, hero: bool = False) -> tuple:
     """(full prompt, aspect) for one story panel. The half-price batch and the per-scene call must send exactly this, or the scene
     call misses the batch's cached picture and paints it again at full price (26-31 Oct 2026: every panel was paid twice)."""
+    if piece.kind == "short" and opening.look_3d(piece):            # Learning Shorts from 3 Jan 2027: 3D animated, not realistic
+        return art.style_3d_prompt(prompt + SHORT_PANEL_NOTE), "2:3"
     if piece.kind == "short" and hero:
         return art.hero_style_prompt(prompt + SHORT_PANEL_NOTE), "2:3"
     if hero:                                                       # a new-style long: the picture fills the 16:9 screen

@@ -137,6 +137,18 @@ HERO_STYLE = ("Photorealistic cinematic photograph look: natural colours, sharp 
               "not a drawing, not a comic. No text, no watermark, no logo.")
 
 
+STYLE_3D = ("Stylised 3D animated film look, like a modern feature animation: soft rounded characters with simple friendly faces and "
+            "clean, correctly drawn hands (two hands, five fingers), smooth materials, warm bright cinematic lighting, gentle depth of field, "
+            "Indian middle-class settings and clothes; not a photograph, not photorealistic. No text, no letters, no numbers, no logo, no watermark.")
+
+
+def style_3d_prompt(scene_prompt: str) -> str:
+    """Learning with SG Shorts from 3 Jan 2027 (founder, 2 Jan: 'Go ahead', after realistic pictures gave three hands, garbled text and a
+    broken face): the same scene in a 3D animated look. Realistic words in the scene prompt are dropped so the two looks never fight."""
+    clean = re.sub(r"\b(photo-?realistic|photographic(-looking)?|realistic|photograph(ic)?|cinematic photo)\b,?\s*", "", scene_prompt, flags=re.I)
+    return f"{clean.strip()}. {STYLE_3D}"
+
+
 HERO_FRAME_NOTE = " Vertical 9:16, full-bleed to every edge, no border or frame; keep the lower third calm (water, ground or sky) for captions."
 
 

@@ -50,7 +50,7 @@ def test_trial_shorts_use_the_35_to_45_second_length_and_the_writer_gets_the_new
     # founder, 11 Nov 2026: "do not compromise with scripts": the writer is told about the pictures only
     for ch in ("arthvan", "sglearning"):
         text = opening.addendum(ch)
-        assert "REALISTIC PICTURES" in text and "stay as the rules above say" in text
+        assert ("REALISTIC PICTURES" if ch == "arthvan" else "3D ANIMATED PICTURES") in text and "stay as the rules above say" in text
         assert "PAYOFF" not in text and "PIVOT" not in text and "LENGTH:" not in text
     assert "PAYOFF" not in opening.addendum("arthvan", kind="long")
 
@@ -70,7 +70,7 @@ def test_both_channels_can_run_the_new_style_each_from_its_own_day_with_no_end_d
     assert not opening.is_trial(_piece("2026-11-16", ch="sglearning"), root) and opening.is_trial(_piece("2026-11-17", ch="sglearning"), root)
     assert not opening.is_trial(_piece("2026-11-18", kind="long", ch="sglearning"), root)
     assert opening.is_hero_scene(_piece("2026-11-17", ch="sglearning"), 7, root) and opening.active(date(2027, 1, 5), root)
-    assert "REALISTIC PICTURES" in opening.addendum("sglearning") and "disclaimer" in opening.addendum("sglearning")
+    assert "3D ANIMATED PICTURES" in opening.addendum("sglearning") and "disclaimer" in opening.addendum("sglearning")
 
 
 def test_a_money_fact_gets_a_pill_from_the_facts_own_label():
@@ -115,3 +115,15 @@ def test_long_videos_are_spoken_faster_only_from_the_day_the_founder_set(tmp_pat
     assert opening.speed(_piece("2026-11-25", kind="long"), root) == 1.0
     assert opening.speed(_piece("2026-11-17"), root) == 1.2
 
+
+
+def test_learning_shorts_from_3_jan_are_painted_in_3d():
+    from types import SimpleNamespace
+    from engine import opening, pipeline
+    new = SimpleNamespace(id="2027-01-03-sglearning-short", channel="sglearning", kind="short")
+    old = SimpleNamespace(id="2027-01-02-sglearning-short", channel="sglearning", kind="short")
+    myth = SimpleNamespace(id="2027-01-03-arthvan-short", channel="arthvan", kind="short")
+    assert opening.look_3d(new) and not opening.look_3d(old) and not opening.look_3d(myth)
+    prompt, aspect = pipeline.panel_request(new, "A photorealistic bank counter", hero=True)
+    assert "3D animated" in prompt and "photorealistic" not in prompt.lower().split("not photorealistic")[0] and aspect == "2:3"
+    assert "Photorealistic cinematic" in pipeline.panel_request(myth, "A temple", hero=True)[0]
